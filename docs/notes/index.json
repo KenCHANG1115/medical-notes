@@ -547,6 +547,10 @@
         {
           "id": "cns-infection-encephalitis-chronic",
           "name": "CNS Infection (二)：腦炎、神經性梅毒與普利昂病"
+        },
+        {
+          "id": "brain-tumor",
+          "name": "Brain Tumor：腦膜瘤、膠質瘤、中樞神經淋巴瘤、腦轉移與神經皮膚症候群"
         }
       ]
     },
