@@ -526,6 +526,10 @@
           "heading": "脊髓、周邊與肌肉"
         },
         {
+          "id": "als-electrodiagnosis",
+          "name": "ALS & Electrodiagnosis：肌萎縮側索硬化症、運動神經元疾病與神經電生理檢查"
+        },
+        {
           "id": "nmj-muscle",
           "name": "NMJ & Muscle：重症肌無力、肌肉失養症、肌炎與週期性麻痺"
         },
