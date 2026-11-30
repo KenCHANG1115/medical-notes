@@ -507,6 +507,10 @@
           "heading": "失智與動作障礙"
         },
         {
+          "id": "dementia",
+          "name": "Dementia：阿茲海默症、路易氏體、血管性、常壓性水腦與譫妄"
+        },
+        {
           "id": "parkinsonism",
           "name": "Parkinsonism：巴金森氏病、非典型巴金森與震顫鑑別"
         },
