@@ -562,6 +562,10 @@
         {
           "id": "metabolic-nutritional-neuro",
           "name": "Metabolic & Nutritional：滲透壓去髓鞘、Wernicke、B12 缺乏與糖尿病神經病變"
+        },
+        {
+          "id": "neuroimaging",
+          "name": "Neuroimaging：CT 與 MRI 序列、梗塞與出血影像判讀"
         }
       ]
     },
