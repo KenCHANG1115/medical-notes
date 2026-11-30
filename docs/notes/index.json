@@ -555,6 +555,13 @@
         {
           "id": "brain-tumor",
           "name": "Brain Tumor：腦膜瘤、膠質瘤、中樞神經淋巴瘤、腦轉移與神經皮膚症候群"
+        },
+        {
+          "heading": "代謝與其他"
+        },
+        {
+          "id": "metabolic-nutritional-neuro",
+          "name": "Metabolic & Nutritional：滲透壓去髓鞘、Wernicke、B12 缺乏與糖尿病神經病變"
         }
       ]
     },
