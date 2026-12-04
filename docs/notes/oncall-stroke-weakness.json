@@ -1,0 +1,483 @@
+{
+  "id": "oncall-stroke-weakness",
+  "title": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）",
+  "title_en": "On Call: Acute Focal Weakness / In-hospital Stroke and Raised ICP",
+  "title_zh": "值班：新的無力或口齒不清",
+  "specialty": "值班守則",
+  "sources": [
+    "Harrison's 22e - Ch.438 Ischemic Stroke (p.3440–3442；Table 438-1 alteplase 0.9 mg/kg、tenecteplase 0.25 mg/kg、禁忌、給藥後照護；aspirin p.3442；血壓 > 220/120 p.3440)；Ch.439 Intracerebral Hemorrhage (p.3455–3456 抗凝逆轉)；Ch.318 Table 318-2 顱內壓處置 (p.2345)",
+    "On Call Principles and Protocols Survival Guide Ver2（院內流傳版）- Stroke p.36–39（血栓溶解前降壓 labetalol／nicardipine 劑量、給藥後監測頻率、aspirin 塞劑；源自 2013 AHA）",
+    "劑型與 PCC、降壓藥劑量依院內品項與 protocol"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "stroke-ischemic-acute",
+      "name": "Stroke (一)：缺血性中風急性處置與 TIA"
+    },
+    {
+      "id": "stroke-hemorrhagic-cvst-pres",
+      "name": "Stroke (三)：出血性中風、腦靜脈竇血栓與 PRES"
+    },
+    {
+      "id": "neuroimaging",
+      "name": "Neuroimaging：CT 與 MRI 序列、梗塞與出血影像判讀"
+    },
+    {
+      "id": "localization-cortex-vascular-aphasia",
+      "name": "Localization (三)：大腦血管供應區、小洞、視丘與失語"
+    },
+    {
+      "id": "confusion-decreased-consciousness",
+      "name": "Confusion / Decreased Level of Consciousness (意識不清)"
+    },
+    {
+      "id": "oncall-dizziness",
+      "name": "On Call: 頭暈與眩暈（先排除危險的，再分周邊與中樞）"
+    },
+    {
+      "id": "oncall-glucose",
+      "name": "On Call: 血糖異常（低血糖、住院高血糖、DKA／HHS）"
+    },
+    {
+      "id": "oncall-high-bp",
+      "name": "On Call: 血壓很高（嚴重高血壓 vs 高血壓急症）"
+    }
+  ],
+  "sections": [
+    {
+      "title": "第一分鐘卡：「病人突然一邊沒力、講話不清楚」",
+      "content": [
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "**電話中就做**\n1. **記下最後一次被看到正常的時間**（last known well；睡醒才發現 → 以入睡時間計）\n2. **指尖血糖**（低血糖會像中風）\n3. **生命徵象**、SpO₂、心律；**禁食**（還沒做吞嚥篩檢前不要吃東西、不要口服藥）\n4. **啟動院內中風流程**／通知神經科；聯絡 **STAT 頭部 CT**\n5. 我馬上到"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**時間就是腦**：血栓溶解劑要在**最後正常後 4.5 小時內**給；大血管阻塞取栓最長可到 **24 小時**（需影像評估）（Harrison）\n**紅旗 → 想出血或腦疝**：**意識變差**、**瞳孔不等大**、劇烈頭痛、反覆嘔吐、血壓極高；**吃抗凝血劑**\n**不要做的事**：等 CT 之前先給 aspirin 或抗凝；把血壓**降太低**（缺血區靠血壓灌流）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.438 Fig.438-2、Table 438-1 p.3440–3441"
+        }
+      ]
+    },
+    {
+      "title": "電話中：要問什麼、可以先開什麼",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "問",
+            "為什麼"
+          ],
+          "rows": [
+            [
+              "**最後正常是幾點**？誰看到的？",
+              "決定能不能打血栓溶解劑、取栓"
+            ],
+            [
+              "什麼症狀：臉歪、手腳無力、講不出話或聽不懂、看不見、走不穩",
+              "定位、確認是不是中風"
+            ],
+            [
+              "**血糖**",
+              "低血糖是最常見的擬態"
+            ],
+            [
+              "**抗凝血劑、抗血小板**：哪一種、最後一劑幾點",
+              "出血風險、血栓溶解禁忌、逆轉"
+            ],
+            [
+              "**最近手術或侵入性處置**、腸胃道出血",
+              "Harrison：14 天內大手術、21 天內腸胃道出血 → 血栓溶解禁忌"
+            ],
+            [
+              "有沒有**抽搐**",
+              "抽搐後的 Todd's 麻痺會像中風"
+            ],
+            [
+              "生命徵象、心律（**心房顫動**？）",
+              "心因性栓塞；血壓決定處置"
+            ],
+            [
+              "意識、頭痛、嘔吐",
+              "出血、顱內壓上升"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**電話中可以先開**\n- 指尖血糖；**vital signs、神經學檢查（GCS、瞳孔）q15min**\n- **NPO**；**兩條周邊靜脈**（Harrison：避免動脈或中心靜脈穿刺）\n- 抽血：**CBC、血小板、PT/INR、aPTT**、電解質、血糖、BUN／Cr、troponin\n- **心電圖**\n- **STAT 非顯影頭部 CT**（依院內流程加 CTA）\n- **暫停抗凝與抗血小板**，等 CT"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.438 Table 438-1 p.3441"
+        },
+        {
+          "type": "source",
+          "book": "On Call Principles and Protocols Survival Guide Ver2（院內流傳版）",
+          "pages": "Stroke p.36"
+        }
+      ]
+    },
+    {
+      "title": "走廊上想：真的是中風嗎？缺血還是出血？",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "中風擬態（stroke mimics）",
+            "線索"
+          ],
+          "rows": [
+            [
+              "**低血糖**",
+              "糖尿病用藥、血糖低、意識差 → 先驗血糖"
+            ],
+            [
+              "**抽搐後麻痺（Todd's）**",
+              "有人看到抽搐、癲癇病史；數小時內恢復"
+            ],
+            [
+              "複雜性偏頭痛",
+              "以前有類似發作、先兆後頭痛"
+            ],
+            [
+              "高血壓腦病變",
+              "頭痛、譫妄、血壓非常高、腦水腫"
+            ],
+            [
+              "腦膜炎、腦炎",
+              "發燒、頸部僵硬"
+            ],
+            [
+              "周邊顏面神經麻痺（Bell's）",
+              "**額頭也動不了**（中風的中樞性顏面麻痺額頭保留）"
+            ],
+            [
+              "脊髓壓迫或發炎",
+              "雙下肢、感覺平面、大小便"
+            ],
+            [
+              "轉化症",
+              "徵象不符合血管分布、沒有腦神經徵象"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**臨床上分不出缺血或出血 → 一定要 CT**\n- **出血**：意識變差、頭痛嘔吐、血壓很高、吃抗凝血劑——但沒有一項能可靠區分\n- CT 沒出血、在時間窗內 → 評估**血栓溶解**；CTA 看**大血管阻塞** → 取栓"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 CT 之前什麼都不能給？**\n- 血栓溶解劑、aspirin、抗凝血劑對缺血性中風有幫助，對**出血性中風卻可能致命**\n- 而光靠症狀**分不出**缺血還是出血 → 先 CT 排除出血，才決定要不要「打通」\n- 唯一一定要先處理的是**血糖**：低血糖會造成局部神經缺損，給糖就好"
+        },
+        {
+          "type": "source",
+          "book": "On Call Principles and Protocols Survival Guide Ver2（院內流傳版）",
+          "pages": "Stroke（mimics） p.37"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.438 p.3440"
+        }
+      ]
+    },
+    {
+      "title": "床邊評估：ABC、意識、瞳孔、NIHSS",
+      "content": [
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**依序**\n1. **ABC**：呼吸道（意識差、嘔吐 → 吸入風險）、SpO₂（**< 94% 才給氧**）\n2. **GCS、瞳孔**（大小、對光反應）——之後每次比較用\n3. **血壓、心律**（心房顫動）、體溫\n4. **快速神經學檢查**：臉（額頭有沒有保留）、上下肢舉起是否下垂、講話（構音、找字、理解）、視野、凝視偏向、感覺、忽略\n5. **NIHSS**（依院內表單；0–42 分）\n6. 抗凝血劑的最後一劑時間、體重（算血栓溶解劑劑量）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "影像結果",
+            "下一步"
+          ],
+          "rows": [
+            [
+              "**CT 有出血**",
+              "腦出血流程：控制血壓、**逆轉抗凝**、神經外科（見下方 Order）"
+            ],
+            [
+              "CT 沒出血、**≤ 4.5 小時**、沒有禁忌",
+              "**靜脈血栓溶解**（神經科決定）"
+            ],
+            [
+              "CTA **大血管阻塞**（ICA、M1–M2、基底動脈）",
+              "**取栓**：發作 6 小時內；**6–24 小時**依灌流影像選擇（Harrison）"
+            ],
+            [
+              "超過時間窗或有禁忌、沒有大血管阻塞",
+              "**一般中風照護**：aspirin（吞嚥篩檢後）、容許性高血壓、預防併發症"
+            ]
+          ]
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.438 Fig.438-2 p.3440"
+        }
+      ]
+    },
+    {
+      "title": "Order 範本：缺血性中風",
+      "content": [
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "劑型與換算：劑型依院內品項，**請以院內 formulary 與 protocol 為準**。血栓溶解劑由**神經科決定與開立**，下表供核對；**簽署同意書**依院內流程。"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**Alteplase（rtPA）**｜**0.9 mg/kg IV（最多 90 mg）**：總量 **10% 在 1 分鐘內推注**，其餘 **60 分鐘**滴注（Harrison Table 438-1）\n- 劑型：依院內品項\n- 注意：**≤ 4.5 小時**；CT 無出血、無超過 1/3 MCA 區水腫；≥ 18 歲"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**Tenecteplase（替代）**｜**0.25 mg/kg IV（最多 25 mg）**，**5 秒內一次推注**（Harrison Table 438-1）\n- 劑型：依院內品項\n- 注意：依院內是否有此品項與流程"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**血栓溶解禁忌（Harrison Table 438-1）**｜治療後血壓仍 **> 185/110**、出血傾向、近期頭部外傷或腦出血、**14 天內大手術**、**21 天內腸胃道出血**、近期心肌梗塞\n- 注意：完整禁忌見仿單與院內表單；吃 warfarin 且 INR > 1.7、48 小時內吃過 NOAC 也不能打（見〈Stroke (一)〉）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**血栓溶解前血壓 > 185/110**｜**Labetalol 10–20 mg IV**（1–2 分鐘，可重複一次）或 **nicardipine 5 mg/h IV**，每 5–15 分鐘加 2.5 mg/h，最多 15 mg/h\n- 劑型：依院內泡法\n- 注意：**院內流傳版；Harrison 未列劑量**；降不到 185/110 就不能打"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**血栓溶解後監測**｜血壓**維持 ≤ 180/105**；**每 15 分鐘量 2 小時 → 每 30 分鐘 6 小時 → 每小時 16 小時**；神經學檢查同步\n- 注意：監測頻率：院內流傳版（2013 AHA）；**24 小時內不給其他抗血栓藥**；**2 小時內避免放導尿管**（Harrison）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**血栓溶解中惡化**｜神經學變差或血壓控制不住 → **停止輸注**、給 **cryoprecipitate**、**緊急重做影像**（Harrison Table 438-1）\n- 注意：通知神經科"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**不打血栓溶解者：aspirin**｜**48 小時內**給（Harrison：IST 試驗 aspirin 300 mg/d、CAST 160 mg）；不能吞 → 鼻胃管，或肛門塞劑 300 mg\n- 劑型：依院內品項\n- 注意：**先做吞嚥篩檢**；血栓溶解後 24 小時、確認無出血才開始；輕中風或高風險 TIA 的雙重抗血小板見〈Stroke (一)〉"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**不打血栓溶解者：血壓**｜**> 220/120 才降**；目標第一天降 15–25%（院內流傳版）\n- 注意：容許性高血壓：缺血區靠血壓灌流（Harrison）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**一般照護**｜**生理食鹽水**（不用含糖點滴）；血糖目標 **140–180**；**發燒要退**；**SpO₂ < 94% 才給氧**；吞嚥篩檢前 NPO；心電圖監視器（心房顫動）\n- 注意：見〈Stroke (一)〉住院早期照護"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**DVT 預防**｜**間歇性氣動加壓（IPC）**；之後可皮下 heparin\n- 注意：彈性壓力襪無益且可能有害"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼不打血栓溶解時血壓反而不急著降？**\n- 梗塞周圍有一圈「缺血半影區」，自動調節能力壞掉了，血流**直接跟著血壓走**\n- 把血壓降下來 → 半影區灌流變差 → 梗塞變大\n- 打血栓溶解劑時情況不同：血管打通後，高血壓會讓受損血管**出血** → 所以打之前要 < 185/110、打完維持 ≤ 180/105"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.438 Table 438-1、Fig.438-2 p.3440–3442"
+        },
+        {
+          "type": "source",
+          "book": "On Call Principles and Protocols Survival Guide Ver2（院內流傳版）",
+          "pages": "Stroke（BP、post-tPA 監測、ASA） p.38–39"
+        }
+      ]
+    },
+    {
+      "title": "Order 範本：腦出血",
+      "content": [
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**血壓**｜目標 **SBP 約 140（維持 130–150）**；**不要降到 120 以下**（見〈Stroke (三)〉）\n- 劑型：依院內泡法（nicardipine、labetalol 等）\n- 注意：降壓藥起始劑量依院內 protocol；Harrison 未列"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**Warfarin**｜**4 因子 PCC＋維生素 K**；PCC 比 FFP 快、量少（Harrison）\n- 劑型：劑量依院內 protocol（依 INR、體重）\n- 注意：FFP 只在沒有 PCC 時用"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**Dabigatran**｜**Idarucizumab**（兩劑）（Harrison）\n- 劑型：依院內品項"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**Xa 抑制劑（apixaban、rivaroxaban）**｜**Andexanet alfa**；沒有 → **PCC**（Harrison）\n- 劑型：依院內品項"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**血小板 < 50,000**｜輸血小板（Harrison）\n- 注意：**吃抗血小板但血小板正常、不開刀 → 不要輸**（無益、可能有害）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**其他**｜**床頭抬高**、頭正中；**不要腰椎穿刺**（可誘發腦疝）；**不用類固醇**；**通知神經外科**（小腦出血、腦室出血合併水腦）\n- 注意：rFVIIa、tranexamic acid 不改善預後（Harrison）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.439 腦出血急性處置 p.3455–3456"
+        }
+      ]
+    },
+    {
+      "title": "顱內壓上升與腦疝：看到就要升級",
+      "content": [
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "**警訊**\n- **意識逐漸變差**（GCS 下降）\n- **單側瞳孔放大**、對光反應變慢（動眼神經被鉤回壓迫）\n- 頭痛加劇、**反覆嘔吐**\n- **Cushing 反應**：血壓升高、心跳變慢、呼吸不規則（晚期徵象；FC）\n- 大範圍 MCA 梗塞**第 2–3 天**、**小腦梗塞或出血**（少量水腫就壓迫腦幹、造成水腦）\n→ **立刻找學長姐、神經外科；重做 CT**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "步驟（Harrison Table 318-2）",
+            "做法"
+          ],
+          "rows": [
+            [
+              "1. 姿勢",
+              "**床頭抬高**、頭保持正中（避免頸靜脈受壓）"
+            ],
+            [
+              "2. 引流",
+              "有腦室引流 → 引流 CSF"
+            ],
+            [
+              "3. **滲透治療**",
+              "**Mannitol 25–100 g IV q4h** 需要時（血清滲透壓維持 **< 320**）或**高張食鹽水**（Harrison 列 23.4% NaCl 30 mL bolus；院內濃度與流程為準）"
+            ],
+            [
+              "4. 類固醇",
+              "**dexamethasone 4 mg q6h 只用於腫瘤、膿瘍的血管性水腫**；**中風、腦出血、頭部外傷不要用**"
+            ],
+            [
+              "5. 鎮靜",
+              "需要時鎮靜、必要時肌肉鬆弛（此時已需插管）"
+            ],
+            [
+              "6. 過度換氣",
+              "PaCO₂ 30–35 mmHg，**只能短暫使用**"
+            ],
+            [
+              "7. 維持灌流",
+              "升壓藥維持 **CPP ≥ 60**；維持正常容積"
+            ],
+            [
+              "8. 難治",
+              "**減壓顱骨切除**、巴比妥、低體溫"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼過度換氣只能撐一下？**\n- CO₂ 是很強的腦血管擴張劑；PaCO₂ 降低 → 腦血管收縮 → 腦血容量下降 → 顱內壓暫時下降\n- 但血管收縮也讓**腦血流減少**，缺血區更缺血；而且幾小時後身體代償，效果就消失\n- 所以只當作送去開刀或等 mannitol 起效前的**橋接**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "昏迷病人的整體評估（GCS、腦幹反射、代謝中毒原因、腦死）見〈Confusion / Decreased Level of Consciousness（意識不清）〉。"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.318 Table 318-2 p.2345"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.438 惡性腦水腫 p.3441–3444"
+        }
+      ]
+    },
+    {
+      "title": "再評估、升級、家屬溝通與白天追蹤",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**升級**\n- 所有疑似中風 → **神經科**（院內中風流程）\n- CT 出血、小腦病灶、意識變差、瞳孔不等 → **神經外科**\n- 需要插管、血栓溶解後監測 → **加護病房或中風加護**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**家屬溝通**：說明是中風（缺血或出血）、目前的時間窗、**血栓溶解或取栓的好處與出血風險**（同意書）、接下來 24–72 小時可能惡化（水腫、出血轉化）。\n**交給白天團隊**：最後正常時間、NIHSS、影像結果、給了什麼（血栓溶解劑時間、逆轉劑）、血壓目標、吞嚥篩檢結果、抗血栓藥何時開始、原本抗凝血劑的處理、病因檢查（心電圖監測、心臟超音波、頸動脈）。"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**SBAR**\n- **S**：床號、姓名，**02:10 護理師發現右側無力、失語**；**最後正常 01:20**（巡房時對答正常）\n- **B**：心房顫動，**apixaban 昨天 21:00 最後一劑**；肺炎住院\n- **A**：血糖 136、BP 178/96、NIHSS 14；**CT 無出血**；48 小時內吃過 NOAC → **不能打血栓溶解**；CTA **左 M1 阻塞**\n- **R**：已通知神經科與神經介入評估**取栓**；NPO、血壓 ≤ 185/110、q15min 神經學檢查；意識變差 → 重做 CT"
+        }
+      ]
+    },
+    {
+      "title": "常見錯誤",
+      "content": [
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "- 沒記下**最後正常時間**，或把「發現時間」當成發作時間\n- **沒驗血糖**就啟動中風流程\n- CT 之前就給 **aspirin** 或抗凝\n- 把不打血栓溶解者的血壓**降太低**；打了血栓溶解的人血壓卻**沒控制在 ≤ 180/105**\n- 沒做**吞嚥篩檢**就給口服藥或進食 → 吸入性肺炎\n- 用**含糖點滴**；忘記退燒\n- 腦出血吃抗凝血劑**沒有立刻逆轉**；對吃抗血小板的人**輸血小板**\n- 中風或腦出血用**類固醇**降腦壓\n- 小腦梗塞以為「範圍小沒關係」——水腫會壓迫腦幹"
+        }
+      ]
+    },
+    {
+      "title": "情境範例：凌晨的電話",
+      "content": [
+        {
+          "type": "collapsible",
+          "summary": "凌晨 2 點：「膝關節置換術後第 3 天的阿嬤，剛剛發現左手左腳沒力、嘴歪。」",
+          "text": "1. **最後正常時間**？血糖？\n2. **STAT CT**、通知神經科\n3. **術後 3 天 → 14 天內大手術 = 血栓溶解禁忌**（Harrison）\n4. CTA 有**大血管阻塞** → 請神經科評估**取栓**\n5. 沒有 → aspirin（吞嚥篩檢後）、容許性高血壓、DVT 預防用 IPC"
+        },
+        {
+          "type": "collapsible",
+          "summary": "晚上 11 點：「吃 warfarin 的病人說頭很痛，吐了兩次，現在叫比較不醒。」",
+          "text": "1. **抗凝＋頭痛嘔吐＋意識變差** → **腦出血**直到證明不是\n2. 停 warfarin、STAT CT、INR\n3. 出血 → **4 因子 PCC＋維生素 K**、SBP 目標約 140、床頭抬高\n4. **神經外科**；瞳孔不等 → 腦疝處置（mannitol 或高張食鹽水）、準備插管\n5. 加護病房"
+        },
+        {
+          "type": "collapsible",
+          "summary": "早上 5 點：「病人右手沒力，但血糖 38。」",
+          "text": "1. **低血糖造成的局部缺損**最可能\n2. **IV 葡萄糖**（見〈On Call: 血糖異常〉）\n3. 15–30 分鐘後重新檢查神經學\n4. 完全恢復 → 找低血糖原因；**沒有恢復 → 仍要當中風處理**（CT、神經科）"
+        }
+      ]
+    },
+    {
+      "title": "延伸與相關筆記",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**相關筆記**：血栓溶解禁忌、取栓與住院照護的完整版見〈Stroke (一)〉；腦出血、靜脈竇栓塞、PRES 見〈Stroke (三)〉；影像判讀見〈Neuroimaging〉；症狀定位見〈Localization (三)〉；昏迷與腦疝的整體評估見〈Confusion / Decreased Level of Consciousness（意識不清）〉；後循環中風造成的眩暈見〈On Call: 頭暈與眩暈〉。"
+        }
+      ]
+    }
+  ]
+}

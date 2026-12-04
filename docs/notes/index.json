@@ -651,6 +651,14 @@
         {
           "id": "oncall-constipation-diarrhea",
           "name": "On Call: 便秘與腹瀉（住院病人的排便問題）"
+        },
+        {
+          "id": "oncall-dizziness",
+          "name": "On Call: 頭暈與眩暈（先排除危險的，再分周邊與中樞）"
+        },
+        {
+          "id": "oncall-stroke-weakness",
+          "name": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）"
         }
       ]
     }
