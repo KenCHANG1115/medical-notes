@@ -210,6 +210,10 @@
         {
           "id": "endo-adrenal",
           "name": "Adrenal：庫欣氏症候群、腎上腺功能不足、原發性醛固酮症、嗜鉻細胞瘤與偶見瘤"
+        },
+        {
+          "id": "endo-calcium-bone",
+          "name": "Calcium & Bone：副甲狀腺、高低血鈣、維生素 D 與骨質疏鬆"
         }
       ]
     },
