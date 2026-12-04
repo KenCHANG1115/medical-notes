@@ -586,6 +586,13 @@
         {
           "id": "rheum-other-ctd",
           "name": "Other CTD：乾燥症、全身性硬化症、皮肌炎／多發性肌炎與 MCTD"
+        },
+        {
+          "heading": "血管炎"
+        },
+        {
+          "id": "rheum-vasculitis",
+          "name": "Vasculitis：血管炎（大、中、小血管、ANCA 相關與 Behçet）"
         }
       ]
     },

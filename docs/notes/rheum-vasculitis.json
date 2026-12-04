@@ -1,0 +1,580 @@
+{
+  "id": "rheum-vasculitis",
+  "title": "Vasculitis：血管炎（大、中、小血管、ANCA 相關與 Behçet）",
+  "title_en": "Vasculitis: Large-, Medium-, Small-vessel, ANCA-associated Vasculitis & Behçet",
+  "title_zh": "血管炎：大中小血管、ANCA 相關血管炎與貝賽特症",
+  "specialty": "免疫風濕科",
+  "sources": [
+    "Harrison's 22e - Ch.375 The Vasculitis Syndromes (p.2893-2908)；Ch.376 Behçet Syndrome (p.2908-2909)",
+    "First Choice 醫學(三) 第4冊 - 丁、血管炎 (講義 p.83-96；考題 p.86-96，15 題)；丙 章首 ANCA 題 (p.57)"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "nephritic-syndrome",
+      "name": "Nephritic Syndrome (腎炎症候群)"
+    },
+    {
+      "id": "rheum-other-ctd",
+      "name": "Other CTD：乾燥症、全身性硬化症、皮肌炎／多發性肌炎與 MCTD"
+    },
+    {
+      "id": "rheum-sle-aps",
+      "name": "SLE & APS：紅斑性狼瘡與抗磷脂症候群"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 16 題｜最常考：GPA＝cANCA/PR3、上下呼吸道＋腎；EGPA＝氣喘＋嗜酸性球；巨細胞動脈炎＋風濕性多肌痛、tocilizumab；HCV＋紫斑＋神經病變＝冷凝球蛋白；Behçet＝口腔＋生殖器潰瘍＋葡萄膜炎、pathergy test\n1. **看到這些線索就想血管炎**：可觸摸的紫斑、肺部浸潤、顯微血尿（紅血球圓柱）、慢性鼻竇炎、多發單神經炎、不明原因發燒與體重減輕\n2. **依血管大小分類**（2012 CHCC）：\n   - **大血管**：**巨細胞動脈炎**（> 50 歲、頭痛、視力）、**Takayasu**（年輕亞洲女性、無脈）\n   - **中血管**：**PAN**（B 肝、動脈瘤、ANCA 陰性）、川崎病\n   - **小血管**：**ANCA 相關**（GPA、MPA、EGPA）、**免疫複合物**（IgA 血管炎、冷凝球蛋白、anti-GBM）\n   - **各種大小**：**Behçet**\n3. 用**抗體與補體**分小血管炎：**ANCA 陽性、補體正常（pauci-immune）** vs **免疫複合物、補體低**\n4. 治療：大血管 → **類固醇**（＋tocilizumab）；ANCA 相關 → **類固醇＋cyclophosphamide 或 rituximab**；感染相關（B 肝、C 肝）→ **治感染**"
+        }
+      ]
+    },
+    {
+      "title": "總論、分類與 ANCA　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 血管傷害三機轉：**免疫複合物沉積**（HBV-PAN、HCV 冷凝球蛋白、IgA 血管炎、SLE）、**ANCA**（GPA、MPA、EGPA）、**T 細胞與肉芽腫**（GCA、Takayasu、GPA、EGPA）\n- **cANCA**（細胞質型）→ 抗原 **proteinase-3（PR3）** → **GPA**：活動期 **> 90%** 有 anti-PR3\n- **pANCA**（核周型）→ 抗原 **myeloperoxidase（MPO）** → **MPA**、**EGPA**、少數 GPA、單純壞死性新月型腎絲球腎炎\n- 非 MPO 的 pANCA 也見於 IBD、自體免疫病、藥物、感染（心內膜炎）→ **要驗 PR3/MPO**，不是只看螢光\n- ANCA 相關腎炎是 **pauci-immune**：腎臟**沒有免疫複合物或補體沉積**、**血清補體正常**\n- 2012 CHCC 分類見下表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "血管大小",
+            "疾病",
+            "記憶點"
+          ],
+          "rows": [
+            [
+              "**大**",
+              "巨細胞動脈炎、Takayasu",
+              "老人 vs 年輕女性"
+            ],
+            [
+              "**中**",
+              "PAN、川崎病",
+              "PAN：B 肝、動脈瘤、ANCA 陰性"
+            ],
+            [
+              "**小（ANCA）**",
+              "GPA、MPA、EGPA",
+              "PR3 / MPO；pauci-immune"
+            ],
+            [
+              "**小（免疫複合物）**",
+              "IgA 血管炎、冷凝球蛋白、anti-GBM、低補體蕁麻疹血管炎",
+              "補體低（anti-GBM 除外）"
+            ],
+            [
+              "**各種大小**",
+              "Behçet、Cogan",
+              "口腔生殖器潰瘍、靜脈栓塞"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 ANCA 腎炎「補體正常」？**\n- ANCA 直接活化**嗜中性球**，讓它在血管壁釋放酵素與自由基 → 血管壞死\n- 這過程**不需要大量免疫複合物沉積**，所以腎切片免疫螢光幾乎是空的（pauci-immune）、血清補體不掉\n- 反過來，鏈球菌感染後腎炎、狼瘡腎炎、冷凝球蛋白是**免疫複合物**病 → **補體低**\n- 所以「腎炎＋補體明顯下降」時，GPA 反而是最不可能的"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 血清會有 ANCA 的血管炎 → **GPA**（不是血清病、川崎病、結締組織病相關血管炎）\n- cANCA 出現比例最高 → **Wegener（GPA）**\n- 18 歲喉嚨痛 10 天後發燒、高血壓、少尿、補體明顯下降、紅血球圓柱 → 最不可能是 **GPA**（PSGN、狼瘡腎炎、心內膜炎都會補體低）\n- ANCA 最常出現在 → **Wegener**（不是 Behçet、RA、乾燥症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充：血管炎的擬態",
+          "text": "- 感染性心內膜炎、敗血栓塞、梅毒、HIV\n- 心房黏液瘤、膽固醇栓塞\n- 抗磷脂症候群、藥物（cocaine 混 levamisole）\n- 淋巴瘤等惡性腫瘤\n- Harrison：先確立診斷、找致病抗原（藥物、感染）與潛在疾病，能去除的先去除"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.375 p.2893–2896（Table 375-1、375-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 講義 p.83–86"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙 章首 p.57；丁、血管炎 考題 p.86–87"
+        }
+      ]
+    },
+    {
+      "title": "大血管炎：巨細胞動脈炎與 Takayasu　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **巨細胞動脈炎（GCA，顳動脈炎）**：中大型動脈；**幾乎只在 > 50 歲**；**女性較多**；HLA-DR4\n- 表現：**新的頭痛**、顳動脈壓痛變粗、**下顎跛行**、發燒、貧血、**ESR/CRP 高**；最怕的是**缺血性視神經病變 → 突然失明**；約 1/3 有大血管侵犯（鎖骨下動脈狹窄、**胸主動脈瘤**）\n- **風濕性多肌痛（PMR）**：頸、肩、下背、髖、大腿**疼痛僵硬**；**40–50% 的 GCA 合併 PMR**；同一疾病的不同表現；CK 正常、RF 與 anti-CCP 陰性\n- 診斷：**顳動脈切片**（3–5 cm，可跳躍分布）、超音波 **halo sign**；**不要等檢查才治療**（類固醇後約 14 天切片仍可見）\n- 治療：**prednisone 40–60 mg/天**約 1 個月後慢慢減；**有視力症狀 → methylprednisolone 1,000 mg × 3 天**；**tocilizumab（anti-IL-6R）**可減少類固醇與復發；單純 PMR 只需低劑量 prednisone（FC：10–20 mg/天）\n- **Takayasu 動脈炎**：**年輕亞洲女性**（FC 15–35 歲）；主動脈與分支（**鎖骨下動脈最常見**）；**無脈症**、兩臂血壓差、跛行、雜音；類固醇為主，難治 → MTX、tocilizumab"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "巨細胞動脈炎",
+            "Takayasu"
+          ],
+          "rows": [
+            [
+              "年齡",
+              "**> 50 歲**",
+              "**< 40 歲**（年輕女性、亞洲）"
+            ],
+            [
+              "主要血管",
+              "顳動脈（頸動脈分支）、主動脈",
+              "主動脈弓與分支（鎖骨下）"
+            ],
+            [
+              "招牌",
+              "頭痛、下顎跛行、**失明**、PMR",
+              "**無脈**、兩臂血壓差、跛行"
+            ],
+            [
+              "治療",
+              "類固醇＋tocilizumab",
+              "類固醇＋MTX／tocilizumab"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 GCA 一懷疑就要先給類固醇？**\n- 顳動脈的分支供應視神經；發炎阻塞 → **缺血性視神經病變** → 失明多半**不可逆**\n- 類固醇幾天內就能控制發炎，而切片在用藥後約兩週內仍看得到血管炎\n- 所以先保住視力、再補切片，順序不能反"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- GCA「大多 < 50 歲」「男性較多」「約 5% 合併 PMR」→ 都**錯**；**可用 tocilizumab → 對**\n- 顳動脈炎「屬中小型血管炎」「好發 20–40 歲女性」「類固醇反應不佳」→ 都**錯**；**常與 PMR 一起發生 → 對**\n- GCA 常與哪個病共同發生 → **PMR**（不是 RA、乾燥症、PBC）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- GCA 病人胸主動脈瘤風險為一般人 18 倍\n- 類固醇減量時 60–85% 復發；類固醇毒性 35–65%\n- 用 IL-6 抑制劑後 **CRP、ESR 會被壓到正常** → 不能再用來追蹤活性或判斷感染\n- Tocilizumab 162 mg 皮下每週或隔週，合併 26 週 prednisone 減量\n- 約 10–20% 單純 PMR 之後發展成 GCA"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.375 p.2901–2904（Table 375-7）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 講義 p.87–88"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 考題 p.93–95"
+        }
+      ]
+    },
+    {
+      "title": "中小血管：PAN、IgA 血管炎、冷凝球蛋白與皮膚血管炎　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **結節性多發動脈炎（PAN）**：中小型**動脈**（不侵犯靜脈、微血管）；FC：中年男性、約 30% 合併 **B 肝**；**ANCA 陰性**（和 MPA 區分）、**沒有腎絲球腎炎**；表現：體重減輕、網狀青斑、**睪丸痛**、多發單神經炎、高血壓、腎功能變差、**血管攝影見動脈瘤**；治療：類固醇 ± cyclophosphamide；**B 肝 → 抗病毒**\n- **IgA 血管炎（Henoch-Schönlein）**：**兒童**（FC 4–7 歲）、上呼吸道感染後；**下肢可觸摸紫斑**、**腹痛**、**關節痛**、**血尿**；皮膚切片 leukocytoclastic vasculitis＋**IgA 沉積**；兒童多自癒，**成人腎臟侵犯較多、預後較差**\n- **冷凝球蛋白血管炎**：**C 型肝炎**最常見相關；**紫斑、關節痛、周邊神經病變、腎絲球腎炎（MPGN）**、補體低 → 驗 **cryoglobulin**；第一型（單株）見於多發性骨髓瘤\n- **皮膚血管炎（過敏性血管炎）**：**最常見的血管炎**；藥物、感染後；下肢可觸摸紫斑；**微靜脈（postcapillary venule）**的 leukocytoclastic vasculitis；移除誘因、類固醇快速減量"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼血管炎的紫斑「摸得到」？**\n- 一般血小板低下的瘀點是血液漏到皮膚、皮膚是平的\n- 血管炎是**血管壁本身發炎**，白血球浸潤加上水腫、出血 → 病灶**隆起**、按壓不褪色\n- 好發在**下肢**：站立時靜水壓高，免疫複合物容易在下肢小靜脈沉積"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 數年 C 肝、下肢有壓痛的小紅疹、四肢麻痛、輕度蛋白尿 → 最具診斷價值 **cryoglobulin**（不是 RF、ANA、病毒量）\n- FC 103 年題（題幹 OCR 不清）答案 **Henoch-Schönlein purpura**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- HBV 相關 PAN：血中可找到 B 肝抗原與免疫球蛋白形成的免疫複合物\n- 所有 PAN 都應篩 B、C 肝\n- 冷凝球蛋白血管炎多與 C 肝相關，C 肝抗原—抗體複合物可在血管壁找到"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.375 p.2894、2899–2901"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 講義 p.89、91–92"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 考題 p.87"
+        }
+      ]
+    },
+    {
+      "title": "ANCA 相關血管炎：GPA、MPA、EGPA　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **肉芽腫性多血管炎（GPA，Wegener）**：**上呼吸道 → 下呼吸道 → 腎**；鼻竇炎、**血膿鼻涕**、鼻中隔穿孔、**鞍鼻**；肺：**多發性開洞結節**、咳血；腎：**急進性腎絲球腎炎**；病理：**壞死性肉芽腫性血管炎**；**anti-PR3（cANCA）> 90%**\n- **顯微性多血管炎（MPA）**：小血管（含微血管、小靜脈）；**無肉芽腫、無嗜酸性球**；**肺出血＋pauci-immune 腎炎**；**pANCA（MPO）**\n- **嗜酸性肉芽腫性多血管炎（EGPA，Churg-Strauss）**：**氣喘**、**周邊嗜酸性球增多**（> 10%）、**多發單神經炎**、游走性肺浸潤、鼻竇炎；IgE 高；ANCA（MPO）只在部分病人陽性\n- **誘導緩解（嚴重疾病，Harrison）**：**類固醇＋cyclophosphamide 或 rituximab**（兩者效果相當；**復發型 rituximab 較好**）；可考慮 **avacopan**（C5a 受體抑制劑）減少類固醇；**類固醇單用只能緩解症狀**\n- **維持**：rituximab（復發率低於 azathioprine）、azathioprine、MTX、MMF\n- **EGPA**：類固醇對多數有效；嚴重 → cyclophosphamide 或 rituximab；**非危及生命的復發或難治 → mepolizumab（anti-IL-5）**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h375-3.png",
+          "label": "圖 375-3 GPA 的胸部 CT",
+          "caption": "兩側多發、大小不一的開洞浸潤。",
+          "explain": "多顆、兩側、會開洞的結節——鑑別肺癌（多單一）、結核（上肺）、敗血栓塞；再加上鼻竇炎和血尿，就是 GPA 的「上呼吸道＋肺＋腎」。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "GPA",
+            "MPA",
+            "EGPA"
+          ],
+          "rows": [
+            [
+              "肉芽腫",
+              "**有**",
+              "無",
+              "**有**"
+            ],
+            [
+              "上呼吸道",
+              "**鼻竇炎、鞍鼻**",
+              "少",
+              "鼻竇炎、**氣喘**"
+            ],
+            [
+              "肺",
+              "**開洞結節**",
+              "**肺出血**",
+              "游走性浸潤"
+            ],
+            [
+              "腎",
+              "RPGN",
+              "**RPGN**（常見）",
+              "較少"
+            ],
+            [
+              "嗜酸性球",
+              "—",
+              "—",
+              "**明顯增多**"
+            ],
+            [
+              "ANCA",
+              "**PR3（c）**",
+              "**MPO（p）**",
+              "MPO（部分）"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **GPA 誘導治療：Harrison 22e 比 FC 講義新**\n- FC 講義：最有效是**口服 cyclophosphamide＋prednisolone**；rituximab 與 cyclophosphamide 一樣有效\n- Harrison 22e：cyclophosphamide **或** rituximab（復發型病人 rituximab 優於 cyclophosphamide）；**降低劑量的類固醇**與標準劑量一樣有效且感染較少；可加 **avacopan** 讓類固醇快速撤除；**血漿置換**在大型試驗沒有降低末期腎病或死亡（合併 anti-GBM 才用）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 EGPA 先有氣喘、後有血管炎？**\n- Harrison 描述 EGPA 有三個成分：**氣喘**、**嗜酸性球增多**、**肉芽腫與血管炎**\n- Harrison：EGPA 的**肺部表現（氣喘發作、肺浸潤）常主導臨床**，再加上明顯的周邊嗜酸性球增多\n- 所以「氣喘＋嗜酸性球很高」再出現紫斑或多發單神經炎（血管炎）就要想 EGPA，驗 ANCA"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 28 歲反覆隆起性紫斑、3 次急性氣喘、嗜酸性球 27% → 最有幫助是 **ANCA**（不是 IgE、IgG4、痰抹片）\n- 血管炎配對：**Churg-Strauss—氣喘發作 → 對**；GPA—蕁麻疹、MPA—慢性鼻竇炎、PAN—嚴重偏頭痛 → 錯\n- 會有氣喘發作的血管炎 → **Churg-Strauss**\n- 63 歲反覆流鼻血、鼻竇炎鼻黏膜潰瘍，之後久咳、咳血、胸部多顆大小不等腫塊、貧血 → **GPA**\n- Wegener 最正確：**血中可測到 anti-proteinase-3**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- GPA 肺侵犯 85–90%\n- 活動期 GPA ANCA 陽性預測值約 90%\n- 腎小球腎炎一律視為嚴重疾病，即使腎功能正常\n- Rituximab 誘導：375 mg/m² 每週 × 4；使用前篩 **B 肝**（再活化）\n- 血漿置換與 rituximab 要間隔 ≥ 48 小時"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.375 p.2896–2899"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 講義 p.89–91"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 考題 p.94–95"
+        }
+      ]
+    },
+    {
+      "title": "Behçet 症候群　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 各種大小血管的血管炎；FC：約 30 歲、**HLA-B51**；**男性病情較嚴重**\n- **反覆疼痛的口腔潰瘍**（必要條件）＋以下 ≥ 2 項：**反覆生殖器潰瘍**（會痛；梅毒的不痛）、**眼睛**（**雙側全葡萄膜炎**最常見，可致失明，男性可達 70%）、**皮膚**（結節性紅斑、假性毛囊炎）、**pathergy test 陽性**（FC：皮內針刺 24 小時後出現 > 2 mm 紅疹；Harrison：對 Behçet 相當獨特）\n- 關節炎約一半：下肢單或少數關節、**非侵蝕性**\n- **血管**：**靜脈栓塞**為主（DVT、Budd-Chiari、腦靜脈竇栓塞）、**肺動脈瘤**\n- 神經約 5%：腦幹、間腦實質病灶，或靜脈竇栓塞\n- 腸胃：迴盲部深圓潰瘍，像 Crohn\n- 治療：口腔生殖器潰瘍 → 局部類固醇、**colchicine**、apremilast；**眼睛 → 類固醇＋azathioprine**、**anti-TNF（infliximab、adalimumab）**、cyclosporine；靜脈栓塞 → **免疫抑制**為主"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h376-1.png",
+          "label": "圖 376-1 Behçet 症候群",
+          "caption": "A 口腔潰瘍；B 陰囊潰瘍。",
+          "explain": "口腔潰瘍像普通的口瘡，但**反覆發作、加上生殖器潰瘍**才是 Behçet；生殖器潰瘍會痛（梅毒硬性下疳不痛）。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 Behçet 的血栓要用免疫抑制、不是抗凝為主？**\n- Behçet 的靜脈血栓來自**血管壁發炎**（Harrison：與強烈的血栓傾向相關），不是單純凝血異常\n- 控制發炎（azathioprine，嚴重時 cyclophosphamide）才能治本"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- Behçet「很少攻擊眼睛」「女性較多較嚴重」「很少關節痛」→ 都**錯**；**反覆口腔與生殖器潰瘍 → 對**\n- 32 歲男性反覆葡萄膜炎、口腔潰瘍、下肢壓痛紅疹、沒有下背痛 → **pathergy test**（Schober 是 AS、Schirmer 是乾燥症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 前房積膿（hypopyon）見於約 10% 眼睛侵犯者，對 Behçet 相當特異\n- 眼睛侵犯多在符合診斷後 2 年內出現；男性、後段侵犯、每年 > 3 次發作是預後差因子\n- 肺動脈瘤 5 年死亡率 20–25%\n- 多數病人症狀逐年減少，2–3 年改善後可嘗試減藥"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.376 p.2908–2909"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 講義 p.96"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丁、血管炎 考題 p.94、96"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 104 年）：63 歲男性多次流鼻血、慢性鼻竇炎鼻黏膜潰瘍；三個月後久咳三週、多次小咳血；胸部 X 光多顆大小不等腫塊；Hb 8.9、CRP 3.2",
+          "text": "1. **上呼吸道**：鼻竇炎、鼻黏膜潰瘍、流鼻血\n2. **下呼吸道**：咳血、多發腫塊（CT 常開洞）\n3. **下一步看腎**：尿液紅血球、紅血球圓柱、腎功能\n4. **診斷**：**GPA**；驗 **anti-PR3（cANCA）**、必要時切片\n5. **治療**：類固醇＋rituximab 或 cyclophosphamide；用 rituximab 前篩 B 肝"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 110 年）：28 歲女性 2 年來反覆隆起性紫斑、3 次急性氣喘發作；類固醇 30 mg 3 天後很快消失；嗜酸性球 27%",
+          "text": "1. **氣喘＋嗜酸性球明顯增多＋可觸摸紫斑（血管炎）**\n2. **診斷**：**EGPA（Churg-Strauss）**\n3. **最有幫助**：**ANCA**（MPO）；組織切片見嗜酸性球與肉芽腫\n4. **找器官**：神經（多發單神經炎）、心臟、腎\n5. **治療**：類固醇；嚴重 → cyclophosphamide 或 rituximab；復發難治 → mepolizumab"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（FC 107 年）：多年 C 型肝炎，近數週兩下肢多處有壓痛的小紅疹、四肢麻木疼痛、輕度蛋白尿",
+          "text": "1. **皮膚**：下肢紫斑（小血管炎）\n2. **神經**：周邊神經病變\n3. **腎**：蛋白尿（MPGN）\n4. **背景**：**C 肝** → **冷凝球蛋白血管炎**\n5. **驗**：**cryoglobulin**、補體（C4 常低）、RF；治療 C 肝為根本"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第4冊 OCR 整理，看不清處已標明；題號為本篇重編。Q1 原在丙章章首。"
+        },
+        {
+          "type": "heading",
+          "text": "總論與 ANCA（§總論）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：Anti-neutrophil cytoplasmic antibodies 最常出現在哪種疾病？（A Wegener's granulomatosis B Behçet's disease C rheumatoid arthritis D Sjögren's syndrome）（FC 101 年）",
+          "text": "**答：(A)。** 原題在 FC 丙章章首。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：下列何種血管炎患者的血清會出現 antineutrophil cytoplasmic antibodies？（題幹 OCR 部分不清）（A serum sickness B Kawasaki disease C granulomatosis with polyangiitis D 結締組織病相關血管炎）（FC 112 年）",
+          "text": "**答：(C)。** GPA 為 cANCA 陽性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：Cytoplasmic ANCA 在下列哪一種全身性血管炎中出現的百分比最高？（A polyarteritis nodosa B Wegener's granulomatosis C Goodpasture's syndrome D Takayasu's arteritis）（FC 110 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：18 歲男性 10 天前喉嚨痛（當時 Cr 1.0），最近 4 天發燒、高血壓、少尿、水腫、運動性呼吸困難；Cr 1.6、補體明顯下降、尿 RBC 25–40/HPF、紅血球圓柱 (+)、蛋白 1+。最不可能的診斷？（A 鏈球菌感染後腎絲球腎炎 B Wegener's granulomatosis C 狼瘡腎炎 D 感染性心內膜炎）（FC 110 年）",
+          "text": "**答：(B)。** GPA 屬 pauci-immune，不消耗補體。"
+        },
+        {
+          "type": "heading",
+          "text": "大血管（§大血管炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：有關 giant cell arteritis，下列敘述何者最適當？（A 大多發生在 < 50 歲病人 B 男性比女性常見 C 可以用 tocilizumab 治療 D 約 5% 病人會合併 polymyalgia rheumatica）（FC 113 年）",
+          "text": "**答：(C)。** GCA 主要 > 50 歲、女性較多；約 40–50%（FC 40–60%）合併 PMR。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：有關顳動脈血管炎（temporal arteritis）的敘述，下列何者正確？（A 屬於中小型血管炎 B 常與風濕性多肌痛一起發生 C 好發於 20–40 歲女性 D 通常對類固醇治療反應不佳）（FC 108 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：巨大細胞血管炎常與下列何種疾病共同發生？（A rheumatoid arthritis B Sjögren's syndrome C polymyalgia rheumatica D primary biliary cirrhosis）（FC 104 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "heading",
+          "text": "中小血管（§中小血管）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：32 歲（題幹 OCR 部分不清）C 型肝炎已數年，最近數星期兩下肢皮膚出現許多有壓痛的小紅疹，且四肢麻木疼痛；檢查發現輕度蛋白尿。下列哪一項檢查陽性最具診斷價值？（A RF B ANA C cryoglobulin D C 肝病毒量）（FC 107 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：（題幹 OCR 無法辨識）下列何者？（A Takayasu's arteritis B Henoch-Schönlein purpura C Churg-Strauss syndrome D giant cell arteritis）（FC 103 年）",
+          "text": "**答：(B)。** 題幹 OCR 缺損，僅保留答案。"
+        },
+        {
+          "type": "heading",
+          "text": "ANCA 相關（§ANCA 相關血管炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：28 歲女性近 2 年下肢偶有隆起性紫斑，並有 3 次急性氣喘發作；類固醇 30 mg/天 3 天後氣喘及紫斑很快消失；WBC 9,600、血小板 287,000、嗜酸性球 27%；ANA 1:80、ESR 17、CRP 0.81。下列何種檢查陽性對診斷最有幫助？（A ANCA B IgE C IgG4 D sputum smear）（FC 110 年）",
+          "text": "**答：(A)。** 懷疑 EGPA。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：下列有關各種血管炎臨床特徵的描述，何者最為正確？（A GPA—urticaria B MPA—chronic sinusitis C Churg-Strauss syndrome—asthmatic attack D PAN—severe migraine）（FC 107 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：下列何種全身性血管炎會有氣喘病的發作？（A Churg-Strauss syndrome B Goodpasture's syndrome C essential mixed cryoglobulinemia D drug-induced vasculitis）（FC 106 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：63 歲男性多次流鼻血，耳鼻喉科診斷慢性鼻竇炎引起鼻黏膜潰瘍出血；三個月後因感冒久咳三週，偶有多次小咳血；胸部 X 光可見數顆大小不等的腫塊；ANA 1:40 (−)、Hb 8.9、ESR 21、CRP 3.2。最可能的診斷？（A lung cancer B GPA（Wegener's） C Behçet's disease D lung tuberculoma）（FC 104 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：下列有關 Wegener's granulomatosis 之敘述，何者最正確？（D 選項 OCR 不清）（A 血中可測到 anti-proteinase-3 抗體 B 黑人較白人常見 C 腎切片 > 50% 組織可見肉芽組織 D OCR 不清（與鞏膜炎有關的敘述））（FC 104 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "heading",
+          "text": "Behçet（§Behçet 症候群）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：有關 Behçet's syndrome 的敘述，下列何者正確？（A 病人常常會反覆口腔與生殖器潰瘍 B 很少攻擊眼睛 C 女性病人比男性多，而且病情較嚴重 D 很少會併發關節痛）（FC 108 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：32 歲男性因反覆發作葡萄膜炎從眼科轉診；詢問病史已有一年多常有口腔潰瘍疼痛，兩下肢也常出現有壓痛的皮膚紅疹，但無慢性下背痛病史。下列哪一項檢查可能具診斷價值？（A pathergy test B Schober test C Schirmer's test D PPD skin test）（FC 106 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "疾病",
+            "族群",
+            "招牌",
+            "抗體／檢查",
+            "治療"
+          ],
+          "rows": [
+            [
+              "GCA",
+              "> 50 歲女性",
+              "頭痛、下顎跛行、失明、PMR",
+              "ESR/CRP、顳動脈切片",
+              "prednisone 40–60（視力 → 脈衝）＋tocilizumab"
+            ],
+            [
+              "Takayasu",
+              "年輕亞洲女性",
+              "無脈、兩臂血壓差",
+              "血管攝影",
+              "類固醇＋MTX／tocilizumab"
+            ],
+            [
+              "PAN",
+              "中年男性、B 肝",
+              "睪丸痛、動脈瘤、多發單神經炎",
+              "ANCA 陰性",
+              "類固醇±CYC；抗 B 肝"
+            ],
+            [
+              "GPA",
+              "成人",
+              "鼻竇、肺開洞、RPGN",
+              "**PR3-cANCA**",
+              "類固醇＋CYC／RTX"
+            ],
+            [
+              "MPA",
+              "成人",
+              "肺出血＋RPGN",
+              "**MPO-pANCA**",
+              "同上"
+            ],
+            [
+              "EGPA",
+              "成人",
+              "**氣喘＋嗜酸性球**、神經",
+              "MPO（部分）",
+              "類固醇；mepolizumab"
+            ],
+            [
+              "IgA 血管炎",
+              "兒童",
+              "紫斑、腹痛、關節痛、血尿",
+              "IgA 沉積",
+              "多自癒；成人腎較差"
+            ],
+            [
+              "冷凝球蛋白",
+              "C 肝",
+              "紫斑、神經、MPGN",
+              "cryoglobulin、C4↓",
+              "治 C 肝"
+            ],
+            [
+              "Behçet",
+              "年輕男性較重",
+              "口腔＋生殖器潰瘍、葡萄膜炎、靜脈栓塞",
+              "pathergy、HLA-B51",
+              "colchicine；眼睛 AZA／anti-TNF"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
