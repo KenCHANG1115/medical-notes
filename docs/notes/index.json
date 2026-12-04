@@ -604,6 +604,13 @@
         {
           "id": "rheum-arthritis-crystal",
           "name": "Arthritis：關節炎鑑別、退化性關節炎、痛風、CPPD 與感染性關節炎"
+        },
+        {
+          "heading": "過敏與免疫"
+        },
+        {
+          "id": "rheum-allergy-immunology",
+          "name": "Allergy & Immunology：蕁麻疹、血管性水腫、過敏、自體免疫與免疫缺陷"
         }
       ]
     },

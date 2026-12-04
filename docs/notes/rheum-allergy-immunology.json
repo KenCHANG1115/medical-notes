@@ -1,0 +1,360 @@
+{
+  "id": "rheum-allergy-immunology",
+  "title": "Allergy & Immunology：蕁麻疹、血管性水腫、過敏、自體免疫與免疫缺陷",
+  "title_en": "Allergy & Immunology: Urticaria, Angioedema, Allergy, Autoimmunity & Immunodeficiency",
+  "title_zh": "過敏與免疫學：蕁麻疹、血管性水腫、過敏、自體免疫與免疫缺陷",
+  "specialty": "免疫風濕科",
+  "sources": [
+    "Harrison's 22e - Ch.360 Introduction to the Immune System；Ch.362 Primary Immune Deficiency Diseases (p.2797 補體)；Ch.363 Urticaria, Angioedema, and Allergic Rhinitis (p.2804-2812)；Ch.364 Anaphylaxis (p.2812-2814)；Ch.367 Autoimmunity；Ch.380 IgG4-Related Disease",
+    "First Choice 醫學(三) 第4冊 - 庚、過敏疾病 (講義 p.126-132；考題 p.128-133)；辛、免疫學觀念 (講義 p.134-144；考題 p.137-144)，共 17 題"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "rheum-ra",
+      "name": "Rheumatoid Arthritis：類風濕性關節炎"
+    },
+    {
+      "id": "oncall-hypotension",
+      "name": "On Call: 低血壓與休克（血壓掉了）"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 17 題｜最常考：慢性蕁麻疹用第二代抗組織胺、遺傳性血管性水腫（C1 抑制劑缺乏、C4 低、沒有蕁麻疹）、過敏的皮膚測試、HLA 配對、補體缺陷易得奈瑟氏菌、Th1／Th2 細胞激素、IFN-γ/IL-12 缺陷與分枝桿菌、IgG4 相關疾病\n1. **蕁麻疹＋血管性水腫**：有膨疹 → 多為**組織胺（肥大細胞）**；**只有血管性水腫、沒有蕁麻疹、反覆腹痛喉頭水腫** → **緩激肽（bradykinin）**——遺傳性血管性水腫、ACEI\n2. **過敏（第一型）**：IgE 結合肥大細胞 → 診斷用**皮膚測試**或特異性 IgE；最嚴重是**全身性過敏 → 肌注 epinephrine**\n3. **自體免疫**：抗體媒介（MG、Graves、Goodpasture）vs **T 細胞媒介（第一型糖尿病）**；記重要的 HLA 配對\n4. **免疫缺陷看「哪種菌」**：奈瑟氏菌 → **終端補體（C5–C9）**；分枝桿菌、沙門氏菌、李斯特菌 → **IFN-γ/IL-12 軸（Th1）**；有莢膜菌 → 抗體；黴菌病毒 → T 細胞"
+        }
+      ]
+    },
+    {
+      "title": "蕁麻疹與血管性水腫　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **急性蕁麻疹**常有明確誘因（食物、藥物、感染）；**慢性蕁麻疹（> 6 週）**多找不到過敏原（FC：IgG 抗 FcεRIα 自體抗體是主因之一）\n- **治療首選：第二代 H1 抗組織胺**（desloratadine、loratadine、cetirizine、fexofenadine）——鎮靜少、適合長期；第一代（diphenhydramine）嗜睡、抗膽鹼；**全身類固醇只短期用於嚴重或難治**；**局部類固醇效果有限**\n- **蕁麻疹性血管炎**（膨疹持續 > 24 小時、留瘀斑）→ **hydroxychloroquine** 等可輔助\n- 機轉：**食物過敏是 IgE 依賴性**；ACEI 血管性水腫是 **bradykinin**；顯影劑是**非 IgE**（直接活化肥大細胞）\n- **遺傳性血管性水腫（HAE）**：**C1 抑制劑（C1-INH）缺乏或功能異常** → C1 持續活化、消耗 **C4（發作時下降）**、緩激肽增加；反覆**喉頭水腫**、**腹痛（腸壁水腫）**、臉手腳腫，**沒有蕁麻疹**；**驗 C4、C1-INH**；預防：**danazol**（增加肝臟製造 C1-INH）；驗 total IgE 沒有幫助"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 HAE 沒有蕁麻疹、抗組織胺也沒用？**\n- 一般蕁麻疹是**組織胺**讓表淺真皮血管漏 → 癢、膨疹\n- HAE 的元兇是**緩激肽**：C1-INH 不足 → 激肽系統失控 → 深層真皮與黏膜下水腫 → 腫、不癢、沒膨疹\n- 所以抗組織胺、類固醇、甚至 epinephrine 效果都差；要補 C1-INH 或用阻斷緩激肽路徑的藥\n- 喉頭水腫可致命 → 這就是「反覆不明原因喉頭水腫＋腹痛＋沒有蕁麻疹」要想到 HAE 的原因"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 6 個月傍晚癢膨疹、無特殊疾病、無過敏原 → **desloratadine 5 mg**（不是長期 diphenhydramine、prednisolone、局部 clobetasol）\n- 蕁麻疹治療最正確 → **持續性蕁麻疹性血管炎可用 HCQ 輔助**；局部類固醇、全身類固醇都不是首選\n- 蕁麻疹原因配對：**食物過敏—IgE 依賴性 → 對**\n- 34 歲反覆不明喉頭水腫、腹痛腹水、臉手腳腫、從無蕁麻疹 → 最沒幫助是 **驗 total IgE**；C4、C1 esterase inhibitor、danazol 都有用\n- HAE 是缺乏 **C1 inhibitor**\n- FC 106 年慢性蕁麻疹病因題：答 **allergen-specific IgE**（題幹 OCR 不清；FC 註記現在認為自體抗體是主因）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- HAE 發作時 **C4 下降**；後天性血管性水腫 **C1q 下降**（Harrison Table 364）\n- 皮內皮膚測試對過敏有高預測價值；皮內注射更敏感但偽陽性較多"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.363 p.2804–2810；Ch.364 Table p.2813"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "庚、過敏疾病 講義 p.126–128"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "庚、過敏疾病 考題 p.128–131"
+        }
+      ]
+    },
+    {
+      "title": "過敏性鼻炎與全身性過敏　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **過敏性鼻炎**：IgE 媒介的第一型過敏；診斷：**即時型皮膚測試陽性**或特異性 IgE；鼻分泌物找嗜酸性球\n- 過敏性鼻炎病人**冬天半夜到清晨咳嗽** → 想**氣喘**（同屬過敏性氣道疾病）\n- **全身性過敏（anaphylaxis）**：數分鐘內可致命 → **首選肌注 epinephrine 1:1000（1 mg/mL）0.3–0.5 mL**，嚴重時每 5–20 分鐘重複（Harrison）；**20 分鐘內沒給 epinephrine 是預後差的危險因子**\n- 四型過敏反應：**I 型 IgE**（過敏、全身性過敏）、**II 型抗體攻擊細胞**（自體免疫溶血、Goodpasture、MG、Graves）、**III 型免疫複合物**（SLE、血清病）、**IV 型 T 細胞延遲型**（接觸性皮膚炎、結核菌素、第一型糖尿病）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 有助診斷過敏性鼻炎 → **即時型皮內注射陽性**（不是鼻液有肥大細胞、單株球蛋白、ANA）\n- 過敏性鼻炎病史、冬天半夜到清晨咳嗽 → **氣喘**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸",
+          "text": "全身性過敏的值班處置（epinephrine、輸液、氣道）見〈On Call: 低血壓與休克〉與〈On Call: 輸血反應〉。"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.364 p.2812–2813；Ch.363 p.2810"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "庚、過敏疾病 講義 p.126–127、131"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "庚、過敏疾病 考題 p.131"
+        }
+      ]
+    },
+    {
+      "title": "自體免疫與 HLA　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 抗體媒介：**MG**（抗 AChR）、**Graves**（刺激 TSH 受體）、橋本（抗甲狀腺球蛋白、微粒體）、惡性貧血（抗壁細胞、內在因子）、ITP、**尋常型天疱瘡**（desmoglein-3）、**Goodpasture**（第四型膠原）\n- **T 細胞媒介**：**第一型糖尿病**（自體反應性 T 細胞攻擊 β 細胞）\n- 自體抗原配對：**多發性硬化—myelin basic protein**\n- **HLA 配對**：**RA—DR4**、**Behçet—B51**、**AS—B27**、乾燥症—DR3、SLE—DR3（FC）、乾癬—C*06、第一型糖尿病—DR3/DR4\n- MHC：**Class I（HLA-A、B、C）**所有有核細胞、呈現**內生性**抗原給 **CD8**；**Class II（DP、DQ、DR）**專業 APC、呈現**外來**抗原給 **CD4**（記法：1×8＝8、2×4＝8）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 組織傷害主要由**自體反應性 T 淋巴球**引起 → **第一型糖尿病**（MG、Goodpasture、Graves 是抗體）\n- 自體抗原配對最正確 → **MS—myelin basic protein**\n- HLA 相關性最高 → **RA—DR4**；**Behçet—B51**（不是 C51）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.367 p.2821–2827"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "庚、過敏疾病 講義 p.131–132"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "庚、過敏疾病 考題 p.130、133"
+        }
+      ]
+    },
+    {
+      "title": "免疫學基礎與免疫缺陷　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **先天免疫**：PAMP／DAMP → **PRR**（膜上 TLR、細胞質 NLR）→ IL-1、TNF、IFN；LPS—TLR4；痛風尿酸結晶—NLRP3 發炎體 → IL-1\n- **補體缺陷**：**終端補體（C5–C9，膜攻擊複合物）或替代路徑（factor D、properdin）缺乏 → 反覆奈瑟氏菌感染**；C1-INH 缺乏 → HAE\n- **T 細胞活化兩訊號**：TCR＋MHC（第一）、**CD28＋B7（CD80/86）**（第二）；CTLA-4 給抑制訊號（ipilimumab 為 anti-CTLA-4）\n- **Th1**（T-bet）：**IFN-γ、IL-2、IL-12、TNF-β** → 巨噬細胞、細胞內病原（**結核靠 CD4 Th1**）\n- **Th2**（GATA-3）：**IL-4、IL-5、IL-10、IL-13** → 嗜酸性球、肥大細胞、IgE、寄生蟲與過敏\n- **Th17**（RORγt）：IL-17 → 嗜中性球、自體免疫；**Treg**（FoxP3）：TGF-β、IL-10\n- **IFN-γ/IL-12 軸缺陷** → **非結核分枝桿菌、結核、沙門氏菌、李斯特菌**等細胞內菌（**綠膿桿菌不是**）\n- 免疫球蛋白：**IgM** 最早產生、五聚體、活化補體最強；**IgG** 通過胎盤、血清最多；**IgA** 分泌物最多；**IgE** 血中最少、結合肥大細胞\n- **IgG4 相關疾病**：IgG4 漿細胞浸潤＋纖維化、腫大；胰臟（自體免疫胰臟炎）、**眼眶與淚腺**、唾液腺（Mikulicz）、膽管、腎、主動脈；可合併過敏與嗜酸性球；**血清 IgG4 只有 60–70% 升高**、與嚴重度不一定相關；**中等劑量類固醇**，難治 rituximab\n- 原發免疫缺陷：**Bruton**（X 性聯，BTK，沒有 B 細胞）、**DiGeorge**（22q11，胸腺與副甲狀腺發育不全、低血鈣）、**Wiskott-Aldrich**（血小板少、濕疹、反覆感染）、**高 IgM**（CD40L）、**選擇性 IgA 缺乏**（最常見；輸血過敏）、ataxia-telangiectasia"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼補體缺陷特別怕奈瑟氏菌？**\n- 奈瑟氏菌（腦膜炎雙球菌、淋菌）是**革蘭陰性**、有外膜\n- 清除它主要靠補體 C5b–C9 組成的**膜攻擊複合物**在細菌膜上打洞\n- 這段缺了 → 抗體與吞噬細胞還在，但就是殺不死奈瑟氏菌 → 反覆、甚至侵襲性感染\n- 所以反覆腦膜炎雙球菌感染的病人要驗**補體（CH50）**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 最應考慮補體缺損 → **反覆奈瑟氏菌感染**\n- T 細胞：「對抗結核菌，CD4 T 細胞的活化增生最重要」→ **對**；Th1 製造 IFN-γ（**不是** IL-4、IL-5）；Th2 製造 IL-4、5、10、13（**不是** IL-2）\n- IFN-γ/IL-12 缺陷**除外** → **綠膿桿菌**\n- Th2 產生 → **IL-10**（IFN-γ、IL-12、TNF-β 是 Th1）\n- IgG4-RD 最適當 → **可侵犯眼部造成眼眶周圍腫脹，可能合併過敏與嗜酸性球**；不是血管內沉積、不是 > 90% 血清升高、不是急性破壞要大量類固醇"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸",
+          "text": "免疫抑制劑與生物製劑的機轉（calcineurin、CD80/86、anti-TNF）見〈Rheumatoid Arthritis〉；HIV 造成的後天免疫缺陷見感染科 HIV 系列。"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.360 p.2755–2784；Ch.362 p.2793–2804；Ch.380 IgG4-RD"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "辛、免疫學觀念 講義 p.134–144"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "辛、免疫學觀念 考題 p.137、140、142–144"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 113 年）：34 歲女性多次不明原因喉頭水腫（一次嚴重到無法插管），從小多次嚴重腹痛合併腹水，常臉、手掌、腳掌突然腫起；從來沒有蕁麻疹，找不到過敏原",
+          "text": "1. **血管性水腫、沒有蕁麻疹** → 不是組織胺型\n2. **反覆腹痛**（腸壁水腫）＋**喉頭水腫**＋從小發作 → **遺傳性血管性水腫**\n3. **驗**：**C4（發作時低）**、**C1-INH 濃度與功能**\n4. **不要**：驗 total IgE、以為抗組織胺有效\n5. **預防**：danazol；急性喉頭水腫 → 保護呼吸道、補 C1-INH"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 112 年）：病人反覆奈瑟氏菌感染",
+          "text": "1. 奈瑟氏菌靠**膜攻擊複合物**殺死\n2. **終端補體（C5–C9）**或替代路徑缺陷\n3. **篩檢**：CH50（總補體活性）\n4. 對照：反覆分枝桿菌 → IFN-γ/IL-12 軸；帶狀疱疹 → T 細胞；葡萄球菌 → 吞噬細胞\n5. **處置**：接種腦膜炎雙球菌疫苗、感染時盡早抗生素"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第4冊 OCR 整理，看不清處已標明；題號為本篇重編。"
+        },
+        {
+          "type": "heading",
+          "text": "蕁麻疹與血管性水腫（§蕁麻疹）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：小李是計程車司機，近 6 個月每到傍晚身上就出現奇癢的膨疹；驗血沒有發現特別疾病，也沒有驗到過敏原。治療下列何者最適當？（A desloratadine 5 mg daily B diphenhydramine 50 mg q6h daily C prednisolone 0.5 mg/kg daily D topical clobetasol as-needed）（FC 113 年）",
+          "text": "**答：(A)。** 慢性蕁麻疹首選第二代 H1 抗組織胺。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：17 歲（題幹 OCR 不清）反覆紅斑膨疹，抗組織胺有效但無法根除。下列哪一種檢查對病因追查最有幫助？（A 血清補體 B 嗜酸性球總數 C allergen-specific IgE titer D 血清冷凝球蛋白）（FC 106 年）",
+          "text": "**答：(C)。** FC 註記：現在認為 IgG 抗 FcεRIα 自體抗體是慢性蕁麻疹主因，特異性 IgE 結果供參考。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：下列有關治療 urticaria/angioedema 的描述，何者最為正確？（B 選項 OCR 不清）（A 局部類固醇對急性蕁麻疹最有效 B H2 抗組織胺（OCR 不清） C 全身類固醇對慢性蕁麻疹最有效 D 持續性蕁麻疹性血管炎可用 hydroxychloroquine 輔助）（FC 105 年）",
+          "text": "**答：(D)。** 主要以口服抗組織胺治療。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：蕁麻疹的原因很多，下列敘述何者最正確？（選項部分 OCR 不清）（A （OCR 不清）引起的過敏是 bradykinin-mediated B （OCR 不清）引起的過敏是 complement-dependent C 食物過敏是 IgE-dependent D 抗生素引起的過敏是 immune complex-mediated）（FC 103 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：遺傳性血管性水腫是由於缺乏下列何者所致？（A C1 inhibitor B C3 inhibitor C C4 inhibitor D C5 inhibitor）（FC 93 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：34 歲陳女士多次不明原因 laryngeal edema 掛急診，其中一次嚴重到無法插管；從小多次因嚴重腹痛合併腹水住院但找不到原因，常臉、手掌、腳掌突然腫起；發作時從無蕁麻疹，也找不到過敏原。下列處置何者對病情最沒有幫助？（A 驗血中 C4 B 驗 C1 esterase inhibitor C 驗 total IgE D 給予 danazol）（FC 113 年）",
+          "text": "**答：(C)。** 懷疑 HAE；C1-INH 缺乏 → C4 消耗；danazol 增加肝臟製造 C1-INH。"
+        },
+        {
+          "type": "heading",
+          "text": "過敏性鼻炎（§過敏性鼻炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：對一位罹患多年鼻炎的患者，下列哪一項檢查結果有助於診斷為過敏性鼻炎？（A 鼻液中有 mast cell B 單株性高免疫球蛋白血症 C ANA 陽性 D 即時型皮內注射陽性）（FC 94 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：20 歲女性有過敏性鼻炎病史，每到冬天尤其半夜至清晨易咳嗽，最可能的診斷？（A 氣喘 B COPD C 心臟衰竭 D 支氣管擴張症）（FC 94 年）",
+          "text": "**答：(A)。** 夜間咳嗽需考慮氣喘。"
+        },
+        {
+          "type": "heading",
+          "text": "自體免疫與 HLA（§自體免疫）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：下列哪一種自體免疫組織傷害主要是由自體反應性 T 淋巴球所引起？（A 第一型糖尿病 B 重症肌無力 C Goodpasture's syndrome D Graves' disease）（FC 103 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：下列有關自體免疫疾病及其自體抗原的配對中，何者最為正確？（A multiple sclerosis—myelin basic protein B RA—F-actin C autoimmune hepatitis—collagen type II D Sjögren's—deoxyribonucleoprotein）（FC 104 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：下列有關自體免疫疾病與 HLA 的配對中，何者相關性最高？（A SLE—HLA-A8 B RA—HLA-DR4 C Behçet—HLA-C51 D chronic active hepatitis—HLA-B27）（FC 103 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：風濕及免疫疾病的致病機轉與免疫遺傳學有關，下列相關性何者最為強烈？（A SLE 與 HLA-DR2 B AS 與 HLA-B2704 C Behçet 與 HLA-B51 D Graves 與 HLA-B8 E chronic active hepatitis 與 DR3）（FC 101 年）",
+          "text": "**答：(C)。** FC 標示答案 (C)。"
+        },
+        {
+          "type": "heading",
+          "text": "免疫學與免疫缺陷（§免疫學基礎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：病人出現下列何種感染時，最應考慮補體系統缺損？（A 反覆分枝桿菌感染 B 反覆奈瑟氏菌感染 C 帶狀疱疹 D 葡萄球菌感染）（FC 112 年）",
+          "text": "**答：(B)。** 終端補體（C5–C9）缺陷無法形成膜攻擊複合物。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：有關 T 淋巴球的敘述，下列何者正確？（A 活化的 CD8 T 細胞可分化成分泌細胞激素的 Th1 或 Th2 細胞 B 宿主對抗結核菌感染，CD4 T 細胞的活化和增生最重要 C Th1 主要製造 IFN-γ 以及 IL-4 和 IL-5 D Th2 主要製造 IL-2、IL-10 和 IL-13）（FC 103 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：病人有 interferon-γ/interleukin-12 pathway 缺陷，較易罹患一些特殊感染，下列何者除外？（A non-tuberculous mycobacteria B Mycobacterium tuberculosis C Listeria monocytogenes D Pseudomonas aeruginosa）（FC 103 年）",
+          "text": "**答：(D)。** Th1 細胞激素負責清除細胞內微生物。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：下列何者為第二型輔助 T 細胞（Th2）產生之細胞激素？（A IFN-γ B IL-10 C IL-12 D TNF-β）（FC 92 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：關於 IgG4-related disease 的描述，下列何者最適當？（A 可侵犯眼部造成 periocular tissue swelling，可能合併 allergy 和 eosinophilia B 主要病理特點為 IgG4 在組織血管內沉積，但不會看到 B 淋巴球浸潤 C 大於 90% 病人血中 IgG4 上升，且濃度與嚴重度成正相關 D 大量 IgG4 在組織活化 T 淋巴球，常造成急性器官破壞而應給大量 steroid）（FC 113 年）",
+          "text": "**答：(A)。** 血清 IgG4 只有 60–70% 升高；第一線為中等劑量類固醇。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主題",
+            "速記"
+          ],
+          "rows": [
+            [
+              "慢性蕁麻疹",
+              "> 6 週；第二代 H1；類固醇只短期"
+            ],
+            [
+              "HAE",
+              "C1-INH 缺乏、C4↓、緩激肽；喉頭水腫＋腹痛、無蕁麻疹；danazol"
+            ],
+            [
+              "全身性過敏",
+              "epinephrine 1:1000 0.3–0.5 mL 肌注，5–20 分鐘可重複"
+            ],
+            [
+              "過敏性鼻炎",
+              "皮膚測試、特異性 IgE；夜咳想氣喘"
+            ],
+            [
+              "HLA",
+              "RA–DR4、AS–B27、Behçet–B51、乾燥症–DR3、乾癬–C*06"
+            ],
+            [
+              "T 細胞媒介",
+              "第一型糖尿病"
+            ],
+            [
+              "補體",
+              "C5–C9／替代路徑 → 奈瑟氏菌；C1-INH → HAE"
+            ],
+            [
+              "Th1／Th2",
+              "Th1：IFN-γ、IL-2、IL-12（結核、細胞內菌）；Th2：IL-4、5、10、13"
+            ],
+            [
+              "IgG4-RD",
+              "胰、眼眶淚腺、唾液腺、膽管；血清 IgG4 60–70% 升高；類固醇"
+            ],
+            [
+              "原發免疫缺陷",
+              "Bruton（BTK）、DiGeorge（22q11）、WAS、高 IgM（CD40L）、IgA 缺乏"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
