@@ -214,6 +214,10 @@
         {
           "id": "endo-calcium-bone",
           "name": "Calcium & Bone：副甲狀腺、高低血鈣、維生素 D 與骨質疏鬆"
+        },
+        {
+          "id": "endo-gonad-men-net",
+          "name": "Gonad & Others：性腺低下、更年期與多毛症、MEN 與神經內分泌腫瘤"
         }
       ]
     },

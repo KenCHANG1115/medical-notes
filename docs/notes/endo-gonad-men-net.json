@@ -1,0 +1,332 @@
+{
+  "id": "endo-gonad-men-net",
+  "title": "Gonad & Others：性腺低下、更年期與多毛症、MEN 與神經內分泌腫瘤",
+  "title_en": "Gonad & Others: Hypogonadism, Menopause & Hirsutism, MEN and Neuroendocrine Tumors",
+  "title_zh": "性腺與其他：性腺低下、更年期與多毛症、多發性內分泌腫瘤與神經內分泌腫瘤",
+  "specialty": "新陳代謝科",
+  "sources": [
+    "Harrison's 22e - Ch.403 Disorders of the Testes and Male Reproductive System (p.3107-3121)；Ch.406 Hirsutism (p.3138)；Ch.407 Menopause and Postmenopausal Hormone Therapy (p.3142-3145)；Ch.400 Multiple Endocrine Neoplasia (p.3080-3086)；Ch.89 Gastrointestinal Neuroendocrine Tumors (p.677-682)",
+    "First Choice 醫學(三) 第2冊 - 庚、性腺疾病 (講義 p.343-348；考題 p.344-349) 8 題；辛、其他 (講義 p.351-352；考題 p.352-354) 6 題，共 14 題"
+  ],
+  "generated": "2026-12-05",
+  "updated": "2026-12-05",
+  "related": [
+    {
+      "id": "endo-pituitary",
+      "name": "Pituitary：腦垂體低下、腦垂體腫瘤（泌乳素瘤、肢端肥大）與尿崩症"
+    },
+    {
+      "id": "endo-calcium-bone",
+      "name": "Calcium & Bone：副甲狀腺、高低血鈣、維生素 D 與骨質疏鬆"
+    },
+    {
+      "id": "thyroid-nodules-cancer",
+      "name": "Thyroid (三)：甲狀腺結節與甲狀腺癌"
+    },
+    {
+      "id": "esophagus-peptic-ulcer",
+      "name": "Esophagus & Peptic Ulcer (食道疾病與消化性潰瘍)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 14 題｜最常考：**Kallmann**（嗅覺差＋低促性腺性腺低下）、男性性腺低下先驗 **FSH、LH、testosterone**、低促性腺要驗 **prolactin**；停經後 **FSH 高、E2 低**；MEN 1 的 **3P**、MEN 2 的 **RET**、MEN 2A／2B 共同是**髓質癌＋嗜鉻細胞瘤**；Zollinger-Ellison = gastrinoma\n1. **性腺低下先分上下游**：testosterone（或 E2）低 → 看 **LH/FSH**——**高 = 原發（睪丸、卵巢壞了；Klinefelter）**、**低或不高 = 次發（下視丘—腦垂體；Kallmann、泌乳素瘤、腫瘤）**\n2. **次發性要找原因**：**prolactin**、其他腦垂體激素、鐵蛋白、腦垂體 MRI\n3. **女性**：停經 → 卵巢衰竭 → **E2 低、FSH 高**；多毛症先問**藥物**、再分 PCOS、腫瘤、CAH、Cushing\n4. **MEN**：**MEN 1（menin）= 副甲狀腺、胰臟 NET、腦垂體**；**MEN 2（RET）= 甲狀腺髓質癌＋嗜鉻細胞瘤**，2A 加副甲狀腺、2B 加黏膜神經瘤與類馬凡體型\n5. **NET**：chromogranin A、Ki-67 分級、**第一線是手術**，體抑素類似物控制症狀（類癌症候群）"
+        }
+      ]
+    },
+    {
+      "title": "性腺低下：Klinefelter、Kallmann 與睪固酮　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **睪固酮**：93% 直接作用（精子製造、肌肉骨骼）、6–8% 經 **5α-reductase → DHT**（外生殖器、前列腺、毛髮、青春痘）、0.3% 經 **aromatase → estradiol**\n- **原發性（高促性腺）**：**FSH、LH 高、testosterone 低**——**Klinefelter（47,XXY）**最常見：**小而硬的睪丸**（1–2 mL）、無精、長腿、男性女乳；其他：隱睪、睪丸炎後、化放療、HIV → 驗**染色體**\n- **次發性（低促性腺）**：**FSH、LH 低或不高、testosterone 低**——**Kallmann 症候群**：*KAL1*（*ANOS1*，X 性聯）等基因 → GnRH 神經元無法從**嗅板遷移到下視丘** → **嗅覺喪失＋性腺低下**；MRI 嗅球、嗅溝發育不良；**睪丸小而軟**、無第二性徵、**類閹人體型（手臂張開長度 > 身高 2 cm 以上）**；後天：**鞍區腫瘤、高泌乳素**、慢性病、血色素沉著症、類固醇、opioid、合成類固醇、酒精\n- **次發性要驗 prolactin、鐵蛋白、其他腦垂體激素、做腦垂體 MRI**\n- **低睪固酮的關聯**（Harrison）：性慾下降、肌肉量減少、內臟脂肪與**胰島素阻抗**、**第二型糖尿病**、冠心病、死亡率增加 → 反過來**高睪固酮與較低的糖尿病風險相關**\n- **治療**：想生育 → **脈衝式 GnRH** 或 **hCG／重組 LH＋FSH**；只要第二性徵與性功能 → **睪固酮**\n- **睪固酮禁忌**：**前列腺癌、乳癌**；未評估的前列腺結節、PSA 不明升高（> 3 ng/mL）、**血球比容 ≥ 50%**、嚴重未治療 OSA、控制不良心衰竭、4 個月內心肌梗塞或中風；治療中 Hct > 54% 要停"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 Kallmann 是「睪丸小而軟」、Klinefelter 是「小而硬」？**\n- 睪丸大小主要來自**生精小管**（受 FSH 刺激）\n- **Kallmann**：GnRH 根本沒出來 → FSH/LH 一直很低 → 生精小管**從沒被刺激長大** → 小，但組織本身正常、**軟**（像青春期前的睪丸）；給 GnRH 或 hCG／FSH 可以長大、甚至生育\n- **Klinefelter**：FSH/LH 很高（睪丸壞了、沒有負回饋），但生精小管**玻璃樣變性、纖維化** → 小而**硬**，給激素也救不回生育力\n- 兩者都有**類閹人體型**：雄性素在**生長板閉合前**就不足 → 長骨一直長 → 手臂張開長度大於身高、長腿\n- 所以題目看到「**嗅覺不佳**」→ Kallmann（不是 47,XXY）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 男性雄性素濃度較高時**最不可能** → **罹患糖尿病機率較高**（高睪固酮 ↔ 較低胰島素阻抗）\n- 20 歲男性睪丸在陰囊但小而軟 → 下一步 **抽血 FSH、LH、testosterone**（先分原發或次發，不是直接打睪固酮或先做 MRI）\n- 24 歲手臂張開比身高長兩吋、陰莖短小、無陰毛、**嗅覺不佳** → Kallmann → **睪丸小而軟**（不是 47,XXY、矮小三角臉、肥胖智障）\n- 50 歲有一個 20 歲兒子、5 年來倦怠性慾減、陽痿，**FSH 2、LH 1、testosterone 0.4 都低** → 次發性 → **應測 prolactin**（不是直接當男性更年期治療；睪丸小而硬是 Klinefelter）\n- 32 歲女性原發性無月經、**嗅覺差**、LH/E2 低、骨鬆骨折 → **estrogen**（同題亦收錄於〈Calcium & Bone〉）\n- Kallmann 敘述錯誤題（FC 104 年）**一律給分**；依 Harrison，Kallmann 的相關表現是腎發育不全、聯帶運動、唇顎裂等，**智能不足不是典型表現**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸：男性女乳與男性更年期（Harrison）",
+          "text": "- 睪固酮隨年齡每年緩慢下降（從 30 多歲開始）；「andropause」一詞不恰當，要有**症狀＋重複清晨低睪固酮**才診斷\n- 男性女乳：雌激素／雄性素比例上升——Klinefelter、肝硬化、肥胖（aromatase）、藥物（spironolactone、ketoconazole 等）、睪丸或腎上腺腫瘤\n- 睪固酮治療監測：Hct（基線、3–6 個月、之後每年）、PSA、前列腺症狀"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.403 p.3107（體檢與類閹人體型）、p.3111（Kallmann）、p.3114（高泌乳素、Klinefelter）、p.3117（低睪固酮的關聯）、p.3118–3119（診斷流程）、p.3121（禁忌）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第2冊",
+          "pages": "庚、性腺疾病 講義 p.343–344"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第2冊",
+          "pages": "庚、性腺疾病 考題 p.344–346"
+        }
+      ]
+    },
+    {
+      "title": "女性：更年期、荷爾蒙治療與多毛症　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 女性 **35 歲後**卵巢功能與生育力明顯下降；更年期症狀：**熱潮紅、夜間盜汗**、生殖泌尿道萎縮、睡眠與情緒\n- **停經後：E2 明顯下降、FSH（比 LH 更）明顯上升**（失去 inhibin 與雌激素的負回饋）；停經前後期荷爾蒙「不規則地不規則」\n- **荷爾蒙治療**：確定改善**熱潮紅、泌尿生殖症狀、骨密度**；**單用雌激素 → 子宮內膜癌**（有子宮要加黃體素）；**雌激素＋黃體素 > 5 年 → 乳癌增加**；**靜脈血栓、肺栓塞、膽囊疾病、中風**增加 → 用於有症狀者、最低有效劑量\n- **多毛症**原因：**常見：PCOS、特發性、非典型 21-hydroxylase 缺乏**；少見：卵巢腫瘤（Sertoli-Leydig）、腎上腺腫瘤、Cushing、CAH、高泌乳素、嚴重胰島素阻抗、藥物（**雄性素、danazol**）\n- **phenytoin、minoxidil、cyclosporine** 造成的是**非雄性素依賴的毛髮增生（hypertrichosis）**\n- 快速進展、男性化（聲音低沉、陰蒂肥大）、骨盆或腹部腫塊 → **想腫瘤**，驗 testosterone、DHEAS\n- **PCOS（NIH 準則）**：**排卵少或不排卵 → 月經不規則**＋**雄性素過多**（臨床多毛、青春痘、禿頭，或生化）＋**排除** CAH、分泌雄性素腫瘤、高泌乳素"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼停經後 FSH 會「高」，不是「低」？**\n- 卵巢濾泡會分泌 **estradiol** 和 **inhibin**，兩者都在**負回饋壓抑 FSH**\n- 停經 = 濾泡耗盡 → E2、inhibin 都沒了 → 下視丘腦垂體「**拚命叫**」→ **FSH 大幅上升**（inhibin 主要壓 FSH，所以 FSH 升得比 LH 多）\n- 這就是**原發性（高促性腺）性腺低下**的道理，和男性 Klinefelter 一樣\n- 對照 Kallmann、高泌乳素、腦垂體腫瘤：是上游出問題 → **FSH/LH 低、E2 低**（低促性腺）\n- FC 113 年「停經後 FSH 和 E2 會持續偏低」→ **錯**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 更年期敘述**最不適當** → 「停經後 FSH 及 estradiol 會持續偏低」（正確：**FSH 高**、E2 低）；35 歲後卵巢功能下降、熱潮紅盜汗、雌激素增加子宮內膜癌與靜脈血栓都對\n- **不會**造成多毛症的藥 → **methimazole**（androgens、minoxidil、phenytoin 會）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸",
+          "text": "停經後骨鬆用藥（雌激素、raloxifene）見〈Calcium & Bone〉；CAH 見〈Adrenal〉；高泌乳素見〈Pituitary〉。"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.406 p.3138（藥物 hypertrichosis）；Ch.407 p.3142（停經荷爾蒙變化）、p.3145（荷爾蒙治療風險）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第2冊",
+          "pages": "庚、性腺疾病 講義 p.346–348"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第2冊",
+          "pages": "庚、性腺疾病 考題 p.349"
+        }
+      ]
+    },
+    {
+      "title": "MEN、多腺體症候群與神經內分泌腫瘤　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **MEN 1（Wermer）**：*MEN1* 基因（**menin**，腫瘤抑制基因），AD；**3P**：**副甲狀腺**（~90%，最常見）、**胰臟／十二指腸 NET**（30–70%；FC：**gastrinoma 最多**）、**腦垂體腺瘤**（15–50%，**泌乳素瘤最多**）；另有腎上腺皮質腫瘤、類癌、脂肪瘤、血管纖維瘤\n- **MEN 2（Sipple）**：**RET 原致癌基因**，AD；**MEN 2A（約 95%）**：**甲狀腺髓質癌（幾乎全部）＋嗜鉻細胞瘤（約 50%）＋副甲狀腺（約 20%）**；**MEN 2B（約 5%，Harrison 也稱 MEN 3）**：髓質癌＋嗜鉻細胞瘤＋**黏膜神經瘤**（唇、舌、眼瞼）＋**類馬凡體型**＋腸道神經節異常，**通常沒有副甲狀腺腫瘤**\n- **2A 與 2B 的共同點 = 髓質癌＋嗜鉻細胞瘤**；髓質癌病人與家屬要驗 **RET**；**帶 RET 突變者在幼兒期（< 1–5 歲，依突變風險）預防性全甲狀腺切除**可降低死亡\n- 口訣（FC）：MEN 1 = **3P**（Pituitary、Parathyroid、Pancreas）；MEN 2A = **2 個 M＋1 個 P**（MTC、pheo、parathyroid）；2B = **MMMP**（MTC、Marfanoid、mucosal neuroma、pheo）；「**有 M 要想 2**」\n- **Zollinger-Ellison 症候群**：**gastrinoma**（胃泌素來自 **G 細胞**，不是 β 細胞）→ 大量胃酸 → **多發、難治、不尋常位置的潰瘍**＋**腹瀉**（常見）、嚴重食道炎；佔消化性潰瘍 0.1–1%；約 **20% 合併 MEN 1**；**常為惡性、會轉移**；高劑量 PPI\n- **NET**：可發生在全身內分泌腺、肺、腸胃道；**chromogranin A**（免疫染色、血中標記）；分級看 **Ki-67 與核分裂數**（G1 < 3%、G2 3–20%、G3 > 20%）；**第一線是手術切除**；**體抑素類似物**控制**類癌症候群**（serotonin：潮紅、腹瀉、心悸）與腫瘤生長\n- **自體免疫多腺體症候群**（FC：參考即可）：**APS-1**（*AIRE*，AR，兒童）：**黏膜皮膚念珠菌＋副甲狀腺低下＋Addison**；**APS-2**（較常見、成人女性、HLA-DR3/4）：**Addison（100%）＋自體免疫甲狀腺病＋第 1 型糖尿病**；IPEX（*FOXP3*）；POEMS"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼「低血糖＋高血鈣」要排除甲狀腺髓質癌？**\n- 低血糖、血中胰島素不適當地高 → **胰島素瘤**（胰臟 NET）\n- 高血鈣 → 最常見是**副甲狀腺亢進**\n- 胰臟 NET＋副甲狀腺 = MEN 1 的兩個 P → 再查**腦垂體**（泌乳素瘤）就湊滿 3P\n- **甲狀腺髓質癌是 MEN 2 的**（RET），不屬於 MEN 1 → FC 110 年選它為「最不可能」\n- 反過來：看到**髓質癌＋嗜鉻細胞瘤** → MEN 2 → 病人和**小孩**都要驗 **RET**；MEN 2 病人手術前一定**先排除嗜鉻細胞瘤**（否則麻醉時高血壓危象）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 25 歲意識不清、血糖 35、隔天又低血糖、血鈣 13 → **最不可能**是**甲狀腺髓質癌**（胰島素瘤、副甲狀腺瘤、泌乳素瘤都是 MEN 1）\n- Zollinger-Ellison 正確 → **佔 PUD 0.1–1%、gastrinoma、與 MEN 1 相關**（不是 β 細胞；腹瀉不罕見；常惡性轉移）\n- NET 診治**錯誤** → 「MEN 1 是 **VHL** 基因缺陷」（應為 **menin**）；chromogranin A 染色、Ki-67 分級、體抑素類似物控制類癌症候群都對\n- NET 最正確 → **可能合併腦垂體腫瘤或副甲狀腺瘤**（MEN 1）；不是都良性、不只在腸胃胰、第一線是手術不是體抑素類似物\n- 甲狀腺結節＋高血壓 → 髓質癌＋嗜鉻細胞瘤 → 本人與小孩驗 **RET**\n- MEN 敘述**錯誤** → 「MEN 2A 與 2B 共同特徵是髓質癌及**副甲狀腺瘤**」（應為髓質癌＋**嗜鉻細胞瘤**）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸：Harrison 22e 補充",
+          "text": "- MEN 1 胰臟 NET：gastrinoma 佔**功能性**胰臟 NET 的一半以上，但 Harrison 指出**無功能 NET 可能才是 MEN 1 最常見的胰臟腫瘤**（因為沒症狀常被低估），且預後較差\n- MEN 1 腦垂體腺瘤：約 60% 泌乳素瘤、< 25% GH、5% ACTH\n- 高血鈣本身也會讓胃泌素升高 → MEN 1 病人診斷 ZES 較困難\n- 進展性 RET 突變髓質癌可用 **selpercatinib**（選擇性 RET 抑制劑）\n- 甲狀腺髓質癌的細節（calcitonin、CEA）見〈Thyroid (三)〉；ZES 的消化道表現見〈Esophagus & Peptic Ulcer〉；類癌症候群的腹瀉見〈Diarrhea〉；胰島素瘤的低血糖見〈Diabetes (三)〉"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.400 p.3080–3086（Table 400-1 p.3080；MEN 1 p.3081–3083；MEN 2 p.3085–3086）；Ch.89 p.677（NET 分級）、p.681（chromogranin A）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第2冊",
+          "pages": "辛、其他 講義 p.351–352"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第2冊",
+          "pages": "辛、其他 考題 p.352–354"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 106 年）：50 歲男性已育有一個 20 歲兒子，5 年來倦怠、性慾減少、陽痿；FSH 2、LH 1、testosterone 0.4 ng/mL 都偏低",
+          "text": "1. 睪固酮低 → 先看 LH/FSH：**都低** → **次發性（低促性腺）性腺低下**\n2. 曾經有生育 → 不是先天（Kallmann、Klinefelter），是**後天**\n3. 後天次發性原因：**高泌乳素（泌乳素瘤）**、鞍區腫瘤、慢性病、血色素沉著症、opioid、類固醇、酒精\n4. **下一步：驗 prolactin**（＋鐵蛋白、其他腦垂體激素）→ 異常再做腦垂體 MRI\n5. 不要直接當「男性更年期」給睪固酮：可能漏掉腦垂體腫瘤"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 106 年）：50 歲女性甲狀腺結節併高血壓，後來證實甲狀腺髓質癌合併嗜鉻細胞瘤",
+          "text": "1. 髓質癌＋嗜鉻細胞瘤 → **MEN 2**\n2. 致病基因：**RET 原致癌基因**（AD）→ 本人與**子女**都要驗 RET\n3. 有沒有副甲狀腺亢進？有 → 2A；黏膜神經瘤、類馬凡體型 → 2B\n4. 手術順序：**先處理嗜鉻細胞瘤**（α 阻斷後切除），再做甲狀腺全切除＋頸部淋巴廓清\n5. 子女帶 RET 突變 → **幼兒期預防性甲狀腺全切除**"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第2冊 OCR 整理，看不清處已標明；題號為本篇重編。"
+        },
+        {
+          "type": "heading",
+          "text": "性腺低下（§性腺低下）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：（題幹前半 OCR 不清）男性之雄性激素濃度較高時，下列疾病或狀況何者最不可能發生？（A 性慾較強（OCR 推測） B 罹患冠狀動脈疾病機率較低 C 罹患糖尿病機率較高 D 死亡率較低）（FC 112 年）",
+          "text": "**答：(C)。** 較高的睪固酮與較低的胰島素阻抗有關，通常與較低的糖尿病風險相關。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：一位 20 歲男性（主訴 OCR 不清），睪丸在陰囊中但小而軟，下一步最適當的處置？（A 安排（OCR 不清） B 注射男性荷爾蒙 C 安排腦下垂體與下視丘 MRI D 抽血測量 FSH、LH、testosterone）（FC 109 年）",
+          "text": "**答：(D)。** 先分原發（高促性腺）或次發（低促性腺）性腺低下。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：24 歲男性兩手張開長度較身高多兩吋，陰莖短小、無陰毛、嗅覺不佳。下列何者是此病人的檢查結果？（A 睪丸小而軟 B 性染色體 47,XXY C 身材矮小、三角臉 D 重度肥胖、智障）（FC 106 年）",
+          "text": "**答：(A)。** Kallmann 症候群的考古題。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：50 歲男性業務經理，倦怠、性慾減少、陽痿；已婚育有一子 20 歲，症狀 5 年來每況愈下，工作與夫妻關係良好。FSH 2 mIU/mL、LH 1 mIU/mL、testosterone 0.4 ng/mL 皆低，睪固酮注射後症狀改善。下列何者最恰當？（A 此為男性更年期，可以睪固酮症狀治療 B 睪丸應小而硬 C 應測定血中 prolactin D 應以超音波測量陰莖血流）（FC 106 年）",
+          "text": "**答：(C)。** 有生育能力、近期才變差，抽血為低促性腺性腺低下；高泌乳素、腦垂體腫瘤、慢性病、癌症、藥物濫用都要考量。(B) 是 Klinefelter（高促性腺）的表現。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：32 歲女性長期無月經，最近打籃球肋骨骨折，T-score −2.8。20 歲時因原發性無月經住院，發現嗅覺不佳且子宮很小，曾服口服避孕藥 2 年後自行停藥。LH < 0.8 IU/L、estradiol < 20 pg/mL。骨鬆治療何者最恰當？（A bisphosphonate B estrogen C calcium＋Vit D D human recombinant PTH）（FC 105 年）",
+          "text": "**答：(B)。** 低促性腺性腺低下＋嗅覺不佳 → Kallmann；治療為補充 estrogen（同題亦在〈Calcium & Bone〉）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：下列有關卡門氏症（Kallmann syndrome）之敘述，何者錯誤？（D 選項 OCR 不清）（A KAL 基因作用在於引導性釋素細胞由嗅覺板移至下視丘 B MRI 出現嗅球及嗅溝發育不良 C 伴有智能不足 D （OCR 不清））（FC 104 年）",
+          "text": "**答：本題一律給分。** 依 Harrison，智能不足不是 Kallmann 的典型表現，(C) 最像錯誤選項。"
+        },
+        {
+          "type": "heading",
+          "text": "女性（§更年期與多毛症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：下列有關女性更年期停經的敘述，何者最不適當？（A 女性 35 歲後卵巢功能及生育能力開始下降 B 更年期症狀包括潮紅及夜間盜汗 C 停經後 FSH 及 estradiol 會持續偏低 D 停經後補充雌激素可改善症狀，但可能增加子宮內膜癌或靜脈血栓症風險）（FC 113 年）",
+          "text": "**答：(C)。** 停經時卵巢功能衰退、E2 下降，FSH 因負回饋而升高。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：下列何種藥物不會造成多毛症（hirsutism）？（A androgens B minoxidil C phenytoin D methimazole）（FC 103 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "heading",
+          "text": "MEN 與 NET（§MEN）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：25 歲女性無病史，因神智不清送急診，血糖 35 mg/dL，靜脈葡萄糖後恢復；隔天清晨又低血糖 45 mg/dL，同時發現高血鈣 13 mg/dL。她最不可能有的病灶？（A 胰島素瘤 B 副甲狀腺瘤 C 甲狀腺髓質癌 D 泌乳激素瘤）（FC 110 年）",
+          "text": "**答：(C)。** 低血糖＋高血鈣 → 胰島素瘤＋副甲狀腺腫瘤，已湊出 MEN 1 的兩個 P；甲狀腺髓質癌是 MEN 2。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：關於 Zollinger-Ellison syndrome，下列何者正確？（A 成因為 β cell 腫瘤不正常分泌 gastrin，造成難治性潰瘍 B 在 peptic ulcer disease 病患中佔 0.1–1%，由 gastrinoma 造成，與 MEN 1 相關 C 臨床以 peptic ulcer 及 erosive esophagitis 為主，下消化道腹瀉相當罕見 D gastrinoma 罕有惡性，遠處轉移相當少見）（FC 108 年）",
+          "text": "**答：(B)。** gastrin 由 G 細胞分泌；症狀常有腹瀉；gastrinoma 很常惡性且容易轉移。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：有關 neuroendocrine tumors（NETs）的診治，以下何者錯誤？（A 組織病理經常使用 chromogranin A 免疫染色協助診斷 B 分級依 Ki-67 及 mitotic count 分為 Grade 1、2、3 C MEN 1 是體染色體顯性遺傳，為 VHL 基因的缺陷 D 控制腸胃道 NET 導致的 carcinoid syndrome 可用 somatostatin analogues）（FC 107 年）",
+          "text": "**答：(C)。** MEN 1 缺陷的是 menin。carcinoid syndrome 是過多 serotonin 造成潮紅、心悸、腹瀉。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：對於神經內分泌瘤的敘述，下列何者最正確？（A 為良性腫瘤 B 只發生在腸胃道與胰臟 C 注射體抑素類似物為最有效的治療方式 D 可能合併腦下垂體腫瘤或副甲狀腺瘤）（FC 107 年）",
+          "text": "**答：(D)。** 可發生於所有內分泌腺體、肺、腸胃道；第一線是手術完全或大部分切除；(D) 即家族遺傳性 MEN 1。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：50 歲女性有甲狀腺結節併高血壓，後來發現是甲狀腺髓質癌併嗜鉻細胞瘤。她及她的小孩要作何種致癌基因檢查？（A RAS B TRK C ERK D RET）（FC 106 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：關於多發性內分泌腫瘤（MEN）之敘述，下列何者錯誤？（A MEN 1 包含腦下腺、副甲狀腺及胰島素瘤 B MEN 2A 與 MEN 2B 之共同特徵是甲狀腺髓質癌及副甲狀腺瘤 C MEN 2A 與 MEN 2B 都是 RET 致癌基因突變所致 D 對於 MEN 2，在嬰幼兒期作全甲狀腺切除，大多有助於減少甲狀腺髓質癌之死亡）（FC 104 年）",
+          "text": "**答：(B)。** 共同特徵是髓質癌與嗜鉻細胞瘤；MEN 2B 通常沒有副甲狀腺腫瘤。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主題",
+            "速記"
+          ],
+          "rows": [
+            [
+              "原發 vs 次發性腺低下",
+              "原發：FSH/LH 高（Klinefelter、停經）；次發：FSH/LH 低或不高（Kallmann、泌乳素瘤）"
+            ],
+            [
+              "Klinefelter",
+              "47,XXY、小而硬睪丸、無精、男性女乳、長腿；驗染色體"
+            ],
+            [
+              "Kallmann",
+              "嗅覺喪失＋低促性腺；GnRH 神經元遷移失敗（KAL1/ANOS1）；睪丸小而軟、類閹人體型"
+            ],
+            [
+              "次發性要驗",
+              "prolactin、鐵蛋白、其他腦垂體激素、MRI"
+            ],
+            [
+              "睪固酮禁忌",
+              "前列腺癌、乳癌、Hct ≥ 50%、未評估前列腺結節或 PSA、嚴重 OSA、控制不良心衰"
+            ],
+            [
+              "停經",
+              "E2 低、FSH 高（> LH）；荷爾蒙治療：子宮內膜癌（單用雌激素）、乳癌（> 5 年合併）、VTE"
+            ],
+            [
+              "多毛症",
+              "PCOS 最常見；雄性素、danazol；phenytoin、minoxidil 是 hypertrichosis；methimazole 不會"
+            ],
+            [
+              "MEN 1",
+              "menin；副甲狀腺、胰臟 NET（gastrinoma）、腦垂體（泌乳素瘤）"
+            ],
+            [
+              "MEN 2A／2B",
+              "RET；共同：髓質癌＋嗜鉻細胞瘤；2A 加副甲狀腺；2B 加黏膜神經瘤、類馬凡；幼兒預防性甲狀腺切除"
+            ],
+            [
+              "ZES",
+              "gastrinoma（G 細胞）、多發潰瘍＋腹瀉、20% MEN 1、常惡性"
+            ],
+            [
+              "NET",
+              "chromogranin A；Ki-67 G1 < 3%、G2 3–20%、G3 > 20%；手術第一線；體抑素類似物控制類癌症候群"
+            ],
+            [
+              "APS",
+              "APS-1：念珠菌＋副甲狀腺低下＋Addison（AIRE）；APS-2：Addison＋甲狀腺＋T1DM"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
