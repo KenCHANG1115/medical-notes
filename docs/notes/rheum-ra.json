@@ -1,0 +1,557 @@
+{
+  "id": "rheum-ra",
+  "title": "Rheumatoid Arthritis：類風濕性關節炎",
+  "title_en": "Rheumatoid Arthritis",
+  "title_zh": "類風濕性關節炎",
+  "specialty": "免疫風濕科",
+  "sources": [
+    "Harrison's 22e - Ch.370 Rheumatoid Arthritis (p.2839-2854)；Ch.325 Table 325-3 (p.2408)；Ch.63 Cutaneous Drug Reactions (p.419)",
+    "First Choice 醫學(三) 第4冊 - 乙、類風濕性關節炎 (講義 p.39-48；考題 p.49-54，14 題)"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "rheum-sle-aps",
+      "name": "SLE & APS：紅斑性狼瘡與抗磷脂症候群"
+    },
+    {
+      "id": "chest-ild-occupational",
+      "name": "Chest (六)：間質性肺病與職業肺病——IPF、過敏性肺炎、塵肺症、石綿與類肉瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 14 題｜最常考：對稱小關節（MCP、PIP、腕）＋晨僵 > 1 小時、DIP 侵犯多是合併 OA、anti-CCP 比 RF 特異、HLA-DR4、關節外表現、MTX 為首選、MTX 失敗加 anti-TNF、anti-TNF 的結核與 B 肝、藥物性狼瘡、懷孕用藥、免疫抑制劑機轉\n1. **對稱、小關節、晨僵 > 1 小時、持續 ≥ 6 週** → 想 **RA**（OA 是 DIP、晨僵短；SpA 是中軸、肌腱附著點）\n2. **驗 RF 與 anti-CCP**：兩者敏感度約 75–80%，**anti-CCP 特異性約 95%**、預後價值最高\n3. 看**骨侵蝕**（X 光晚、超音波與 MRI 早）與**關節外表現**（結節、ILD、血管炎、Felty、骨鬆）\n4. **一診斷就開始 DMARD**：**methotrexate 首選** → 3–6 個月未達標 → **合併 csDMARD 或加生物製劑／JAK 抑制劑**；目標低疾病活性或緩解（treat-to-target）\n5. 生物製劑前**篩結核與 B 肝**；懷孕：**HCQ、sulfasalazine、低劑量類固醇**可，**MTX、leflunomide 禁**"
+        }
+      ]
+    },
+    {
+      "title": "臨床表現與關節外表現　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **最常見的慢性發炎性關節炎**；25–55 歲發生率上升；女性多（FC 男:女 1:3）\n- 危險因子：**HLA-DR4**（shared epitope，HLA-DRB1）、PTPN22、**吸菸**\n- 關節：**手腕、MCP、PIP** 最常見，**對稱**；**晨僵 > 1 小時**、活動後改善；早期也常侵犯 **MTP**\n- **DIP 受影響時，通常是同時有 OA**（RA 主要是 PIP、MCP）\n- **屈肌腱鞘炎很常見**（是 RA 的特徵），可造成扳機指、肌腱斷裂\n- 變形：**尺側偏移**（MCP 半脫位）、**天鵝頸**（PIP 過伸、DIP 屈曲）、**鈕扣指**（PIP 屈曲、DIP 過伸）、拇指 **Z 形**\n- 中軸只侵犯**上頸椎**：**寰樞椎半脫位**（< 10%）→ 頸部脊髓壓迫；**胸腰椎很少**（不像 SpA）\n- 關節外表現（最多 40%）：吸菸、早期失能、**RF 或 ACPA 陽性**者較多"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h370-1.png",
+          "label": "圖 370-1 RA 的掌指關節腫脹與半脫位",
+          "caption": "手背可見多個 MCP 關節腫脹，手指往尺側偏。",
+          "explain": "腫的是**掌指關節（指根）**，而且左右多個關節一起——這是 RA 的分布；OA 的骨刺腫大則在**遠端指間關節**（Heberden 結節）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "關節外表現",
+            "重點（Harrison）"
+          ],
+          "rows": [
+            [
+              "**類風濕結節**",
+              "30–40%（FC 25%）；伸側、骨突、受壓處；高活性、RF 陽性、骨侵蝕者較多；長期 MTX 可加速長大"
+            ],
+            [
+              "**肺**",
+              "**肋膜炎最常見**（滲出液）；**ILD** 可達 12%（UIP、NSIP；限制型、DLCO↓）；肺結節；**Caplan 症候群**＝塵肺＋結節"
+            ],
+            [
+              "心",
+              "**心包膜最常侵犯**（多無症狀）；**心血管疾病是 RA 最常見死因**"
+            ],
+            [
+              "血液",
+              "**正球性貧血最常見**（慢性發炎）；血小板可升高；**Felty**：嗜中性球低下＋脾腫大＋結節性 RA（< 1%）；淋巴瘤風險 2–4 倍"
+            ],
+            [
+              "血管炎",
+              "久病、RF/ACPA 陽性、低補體；皮膚潰瘍、指尖壞死、多發單神經炎"
+            ],
+            [
+              "**骨質疏鬆**",
+              "停經後 RA 女性約 1/3；發炎活化破骨細胞＋類固醇＋不動"
+            ],
+            [
+              "其他",
+              "續發性乾燥症（約 10%）；鞏膜炎；**性腺功能低下（hypoandrogenism）**；類澱粉沉積"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 RA 會「吃掉」骨頭？**\n- 滲透到滑膜的巨噬細胞與 T 細胞釋放 **TNF-α、IL-1、IL-6** → 滑膜增生成「**血管翳（pannus）**」\n- 血管翳侵入軟骨與骨頭交界；發炎訊號活化**破骨細胞** → 關節邊緣的**骨侵蝕**\n- 同樣的細胞激素跑到全身 → 骨鬆、貧血、加速動脈硬化\n- 這也是治療的邏輯：**阻斷 TNF、IL-6、T 細胞共刺激、B 細胞、JAK 訊號**都能控制發炎、減緩破壞"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- RA 的關節外表現「最常見」→ FC 答 **骨質疏鬆**；選項中的 hyperandrogenism 是錯的（RA 是**性腺功能低下**）\n- 「RA 一開始以不對稱大關節為主」→ **錯**；「伸側肌腱滑膜炎比屈側常見很多」→ **錯**（屈側常見）\n- 「DIP 受影響通常代表同時有 OA」→ **對**\n- HLA 配對：**RA–HLA-DR4** 正確；Behçet 是 **HLA-B51**；乾燥症 DR3（FC）；第一型糖尿病 DR3/DR4；**HLA-B5801** 是 allopurinol、**HLA-B1502** 是 carbamazepine 的 SJS/TEN 相關基因（Harrison Ch.63，台灣漢人研究）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 發燒 > 38.3 °C → 想**血管炎或感染**\n- T 細胞大顆粒淋巴球白血病（T-LGL）也會嗜中性球低下＋脾腫大，可在 RA 早期發生\n- RA 心衰竭約為一般人 2 倍；整體死亡率 2 倍、壽命縮短（男 7 年、女 3 年）\n- 寰樞椎病變很少以神經症狀表現，但可慢慢惡化\n- 約 10% 符合分類準則者 6 個月內自行緩解（多為血清陰性）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.370 p.2839–2842（Fig.370-1、370-2）；Ch.63 p.419（HLA 與藥物過敏）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 講義 p.39–41"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 考題 p.49–50"
+        }
+      ]
+    },
+    {
+      "title": "診斷：RF、anti-CCP、影像與分類準則　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **RF**（多測 IgM，對抗 IgG Fc）：約 **75%**（FC 80%）；**不特異**——乾燥症、SLE、**第二型冷凝球蛋白血症**、**亞急性心內膜炎**、**B、C 型肝炎**、健康人 1–5% 都可陽性\n- **anti-CCP（ACPA）**：敏感度與 RF 相近，**特異性約 95%** → 早期發炎性關節炎中**最能區分 RA**；**預後價值最高**（關節破壞）\n- ACPA 形成：**PAD 酵素**把 **arginine 轉成 citrulline**；吸菸、shared epitope 增加風險\n- anti-CCP 濃度**相對穩定、不隨活性起伏**；anti-TNF 治療後**不一定下降**\n- 約 1/4 的 RA 是**血清陰性**；RA 約 30% ANA 陽性\n- 關節液：WBC 5,000–50,000/μL、嗜中性球為主（OA < 2,000）\n- 影像：X 光最早是**關節旁骨質減少** → **對稱性關節腔變窄** → **邊緣骨侵蝕**（腕、MCP、PIP、MTP，第五 MTP 外側常最早）；**MRI 對滑膜炎最敏感**（骨髓水腫預測骨侵蝕）；超音波可早期看到滑膜炎與骨侵蝕\n- **2010 ACR/EULAR 分類準則**：至少 1 個滑膜炎關節、無其他解釋 → 關節數（0–5）＋血清學（0–3）＋發炎指數（0–1）＋病程 ≥ 6 週（0–1）→ **≥ 6 分**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "2010 ACR/EULAR（Harrison Table 370-1）",
+            "分數"
+          ],
+          "rows": [
+            [
+              "1 個大關節／2–10 個大關節",
+              "0／1"
+            ],
+            [
+              "1–3 個小關節／4–10 個小關節／> 10 個（含 ≥ 1 小關節）",
+              "2／3／5"
+            ],
+            [
+              "RF 與 ACPA 都陰性／低陽性（≤ 3 倍）／高陽性（> 3 倍）",
+              "0／2／3"
+            ],
+            [
+              "CRP 與 ESR 正常／任一異常",
+              "0／1"
+            ],
+            [
+              "症狀 < 6 週／≥ 6 週",
+              "0／1"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h370-5.png",
+          "label": "圖 370-5 晚期 RA 的手部 X 光",
+          "caption": "黃箭頭：腕骨擁擠；綠箭頭：第五 MCP 關節腔消失與半脫位；紅箭頭：第四 PIP 骨侵蝕。",
+          "explain": "對稱的關節腔變窄、關節邊緣的「咬痕」（骨侵蝕）、腕骨擠在一起——這是 RA 長期發炎的結果。OA 則是關節腔不對稱變窄＋骨刺、軟骨下硬化。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 anti-CCP 比 RF 有用？**\n- RF 是「抗自己 IgG 的抗體」，任何讓免疫複合物增加的慢性刺激（感染、肝炎、其他結締組織病）都可能產生 → **不特異**\n- Citrulline 化的蛋白在 RA 滑膜中大量出現，對它的抗體幾乎只在 RA 出現 → **特異性 ~95%**\n- 所以 B 肝帶原或 C 肝病人關節痛＋RF 陽性時，**anti-CCP** 才能分辨是不是 RA（Harrison：C 肝關節病變一半 RF 陽性，但 ACPA 通常陰性）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 38 歲反覆單關節腫痛 3–5 天自癒（palindromic），近 2 個月腕與 MCP、PIP 持續腫痛 → 確診 RA 最重要是 **anti-CCP**\n- 63 歲 B 肝帶原、多關節痛、RF 29.7 → 鑑別最有幫助是 **anti-CCP**\n- FC 106 年 anti-CCP 題：(B)「抗體高低與嚴重度相關」與 (D)「anti-TNF 治療後 anti-CCP 不會下降」**兩個都給分**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充：RA 的鑑別",
+          "text": "- **原發性乾燥症**：約 50% RF 陽性，但多為 ANA、anti-Ro 陽性\n- **脊椎關節炎**：薦腸關節炎、肌腱附著點炎、乾癬或 IBD\n- **風濕性多肌痛（老人）**：頸肩與髖帶疼痛僵硬；RA 以手腕、手、腳踝、腳為主\n- **RS3PE**：遠端明顯凹陷性水腫，低劑量 prednisone 反應極快\n- 慢性痛風石痛風可像嚴重 RA；**C 肝關節病變**一半 RF 陽性、ACPA 通常陰性\n- 病毒感染可短暫造成多關節炎與 RF，通常 2–3 週"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.370 p.2846–2848（Table 370-1、Fig.370-5）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 講義 p.42–43"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 考題 p.52–53"
+        }
+      ]
+    },
+    {
+      "title": "治療：csDMARD、生物製劑與 JAK 抑制劑　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 原則：**早期積極**、**treat-to-target**（低疾病活性或緩解，DAS28、SDAI、CDAI 追蹤）、**盡量少長期類固醇**\n- **NSAID**：只是輔助止痛消炎，**不能減緩骨侵蝕**；COX-2 選擇性最高 → **celecoxib**\n- **類固醇**：等 DMARD 起效前的「橋接」、急性發作 1–2 週；長期低劑量（5–10 mg/天）盡量避免（骨鬆）\n- **Methotrexate = DMARD 首選與合併治療的基石**：每週 10–25 mg（口服或皮下）＋**葉酸 1 mg/天**；副作用：肝毒性、骨髓抑制、感染、**間質性肺炎**、口腔潰瘍、**致畸**\n- 其他 csDMARD：**leflunomide**（抑制 pyrimidine 合成，效果與 MTX 相近，致畸）；**sulfasalazine**（G6PD 缺乏 → 溶血）；**hydroxychloroquine**（早期輕症或輔助；不能延緩 X 光進展；≤ 5 mg/kg、視網膜追蹤）；**三合一口服**（MTX＋SSZ＋HCQ）\n- **MTX 3–6 個月未達標** → 合併 csDMARD，或 **加 anti-TNF**（或非 TNF 生物製劑、JAK 抑制劑）\n- 生物製劑：**anti-TNF**（infliximab、adalimumab、golimumab、certolizumab、etanercept）、**abatacept**（CTLA-4–Ig）、**rituximab**（anti-CD20，anti-TNF 失敗後）、**tocilizumab、sarilumab**（anti-IL-6R）、anakinra（anti-IL-1，效果較差）\n- **anti-TNF 前篩結核（PPD 或 IGRA）**，潛伏結核先治療 ≥ 1 個月；**慢性 B 肝、NYHA III/IV 心衰竭禁用**；可造成**藥物性狼瘡**\n- **anti-TNF 誘發狼瘡樣症候群** → **停藥、改不同機轉**（如 rituximab），不是換另一個 anti-TNF\n- **anti-TNF 不用於 SLE**（可誘發或加重）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "藥物（Harrison Table 370-2）",
+            "標的",
+            "重要注意"
+          ],
+          "rows": [
+            [
+              "Methotrexate",
+              "葉酸拮抗（RA 劑量促進 adenosine 釋放）",
+              "肝、骨髓、肺炎、致畸；併葉酸；腎功能差減量"
+            ],
+            [
+              "Leflunomide",
+              "pyrimidine 合成",
+              "肝、骨髓、致畸"
+            ],
+            [
+              "Sulfasalazine",
+              "—",
+              "顆粒球低下、**G6PD 缺乏溶血**"
+            ],
+            [
+              "Hydroxychloroquine",
+              "—",
+              "**視網膜**（每 12 個月 OCT、視野）"
+            ],
+            [
+              "Anti-TNF",
+              "TNF-α",
+              "**結核再活化**、黴菌與細菌感染、藥物性狼瘡；B 肝、重度心衰竭禁"
+            ],
+            [
+              "Abatacept",
+              "CD80/86（阻斷 CD28 共刺激）",
+              "感染、疫苗反應差"
+            ],
+            [
+              "Rituximab",
+              "CD20（B 細胞）",
+              "輸注反應、**B 肝再活化**、PML（罕見）、疫苗反應差"
+            ],
+            [
+              "Tocilizumab、sarilumab",
+              "IL-6 受體",
+              "感染、嗜中性球與血小板低、LDL↑、**腸胃道穿孔**（憩室炎避免）"
+            ],
+            [
+              "JAK 抑制劑（tofacitinib、baricitinib、upadacitinib）",
+              "JAK（口服）",
+              "感染（**帶狀疱疹**）、血脂、肝指數；**血栓、MACE、惡性腫瘤**（老人最明顯）"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **治療順序：FC 講義的「金字塔」已過時**\n- FC 講義：1st NSAID → 2nd 類固醇 → 3rd DMARD → 4th 生物製劑 → 5th 免疫抑制劑\n- Harrison 22e／2021 ACR：**一診斷就開始 DMARD（MTX 首選）**；NSAID 只是輔助；類固醇只當橋接；3–6 個月未達標**快速升級**（合併 csDMARD 或加生物製劑／JAK 抑制劑）\n- 作答：FC 103 年「X 光已有骨侵蝕，除 NSAID 外最適合加的免疫調節劑」→ **methotrexate**（兩者觀念一致）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **JAK 抑制劑的安全性：Harrison 比 FC 新**\n- FC 講義：JAK 抑制劑「療效甚至比 anti-TNF 還好」\n- Harrison 22e：tofacitinib 與 anti-TNF 比較，**血栓、重大心血管事件（MACE）、惡性腫瘤**風險較高，**老人最明顯**；也較易**帶狀疱疹**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 anti-TNF 前一定要篩結核？**\n- **TNF-α 是維持肉芽腫的關鍵**：巨噬細胞靠 TNF 把結核菌圍在肉芽腫裡\n- 阻斷 TNF → 肉芽腫鬆動 → **潛伏結核再活化**（常是肺外、播散性）\n- 同理，TNF 與細胞性免疫有關 → 黴菌、細胞內病原體感染增加；B 肝也可能再活化\n- 台灣結核與 B 肝盛行率都高 → 開生物製劑前 **IGRA／PPD、胸部 X 光、HBsAg、anti-HBc** 是基本功"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 34 歲 RA，MTX 15 mg/週＋SSZ＋prednisolone 10 mg 半年無效 → 下一步 **anti-TNF**（不是 anakinra、類固醇脈衝、再加 anti-pyrimidine）\n- adalimumab 治療中出現光敏感疹、ANA 與 anti-dsDNA 轉陽 → **停 adalimumab、改 rituximab**（不是換 etanercept 或 infliximab，也不是加高劑量類固醇）\n- adalimumab 最不建議用於 → **SLE**（Crohn、AS、RA 都是適應症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充：劑量與監測",
+          "text": "- HCQ 200–400 mg/天；SSZ 起始 500 mg bid、維持 1,000–1,500 mg bid；leflunomide 10–20 mg/天\n- Infliximab 3 mg/kg 第 0、2、6 週後每 8 週；etanercept 50 mg 每週；adalimumab 40 mg 隔週；golimumab 50 mg 每月\n- Rituximab 1,000 mg 第 0、14 天，間隔 ≥ 24 週可重複；前給 methylprednisolone 100 mg\n- 關節內注射 triamcinolone 前要先排除感染\n- RA-ILD：MTX、leflunomide 有肺毒性 → 常用高劑量類固醇＋azathioprine、MMF 或 rituximab\n- 緩解定義：SDAI < 3.3，或 Boolean（壓痛、腫脹關節數、CRP、病人整體評估都 ≤ 1）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.370 p.2848–2853（Table 370-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 講義 p.43–48"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 考題 p.51–54"
+        }
+      ]
+    },
+    {
+      "title": "免疫抑制劑機轉與懷孕用藥　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **Calcineurin 抑制劑**：**cyclosporine 結合 cyclophilin**、**tacrolimus 結合 FKBP-12** → 抑制 calcineurin → **IL-2 減少** → T 細胞不活化\n- **Sirolimus**：也結合 FKBP-12，但抑制的是 **mTOR**（不抑制 IL-2 產生）\n- **MMF**：抑制 IMPDH（purine 新合成）\n- **共刺激路徑（costimulatory pathway）**：**abatacept、belatacept**（CTLA-4–Ig）結合 APC 上的 **CD80/86**，阻斷 CD28 第二訊號；belatacept 親和力較高，用於腎移植\n- **懷孕**：約 75% RA 懷孕時改善、**產後常復發**；**hydroxychloroquine、sulfasalazine 最安全**；**低劑量 prednisone** 可用；anti-TNF 一般可接受（第三孕期停）；**MTX、leflunomide 禁忌（致畸）**；abatacept、IL-6、rituximab、JAK 抑制劑資料不足 → 受孕時停"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "藥物",
+            "結合／標的",
+            "結果"
+          ],
+          "rows": [
+            [
+              "Cyclosporine",
+              "cyclophilin → calcineurin",
+              "IL-2↓"
+            ],
+            [
+              "**Tacrolimus**",
+              "**FKBP-12** → calcineurin",
+              "**IL-2↓**"
+            ],
+            [
+              "Sirolimus",
+              "FKBP-12 → **mTOR**",
+              "IL-2 訊號下游被阻斷"
+            ],
+            [
+              "MMF",
+              "IMPDH",
+              "purine 合成↓（淋巴球）"
+            ],
+            [
+              "Abatacept／**belatacept**",
+              "**CD80/86**",
+              "**阻斷共刺激**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 T 細胞需要「兩個訊號」？**\n- 第一訊號：T 細胞受體辨識 APC 上 MHC 呈現的抗原\n- 第二訊號（共刺激）：APC 的 **CD80/86** 結合 T 細胞的 **CD28**\n- 只有第一訊號沒有第二訊號 → T 細胞不活化甚至失能\n- Abatacept／belatacept 模仿天然的 CTLA-4，搶先抓住 CD80/86 → 第二訊號被切斷 → 這就是「共刺激路徑抑制劑」"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 作用在共刺激路徑 → **belatacept**（不是 tacrolimus、MMF、sirolimus）\n- 與 FKBP-12 結合「並減少 IL-2」→ **tacrolimus**（sirolimus 也結合 FKBP-12，但作用在 mTOR）\n- 30 歲 RA 準備懷孕：「MTX 與 leflunomide 驗到懷孕再停即可」→ **錯**（要事先停）；「所有生物製劑都可全程使用」→ **錯**；「低劑量類固醇懷孕就不能用」→ **錯**；**HCQ 與 sulfasalazine 可全程使用 → 對**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸",
+          "text": "- Cyclosporine 與 tacrolimus 的副作用比較見〈SLE & APS〉治療段"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.370 p.2851、2853；Ch.325 Table 325-3 p.2408"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 講義 p.45–46"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "乙、RA 考題 p.50–51、53"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 107 年）：38 歲男性半年來陣發性單關節腫痛，每次 3–5 天自癒；近 2 個月雙腕、雙手第 2–3 MCP、右手第 2 PIP 持續腫痛不消",
+          "text": "1. **型態**：從反覆單關節（palindromic）→ 持續**對稱小關節**多關節炎\n2. **分布**：腕、MCP、PIP → RA 典型；沒有腳趾、沒有 DIP\n3. **鑑別**：痛風（第一 MTP、尿酸）、SpA（中軸、肌腱附著點）、OA（DIP）\n4. **確診最重要**：**anti-CCP**（特異性 95%、預測破壞）\n5. **之後**：RF、CRP/ESR、手腳 X 光或超音波；符合 → 盡早 MTX"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 105 年）：34 歲 RA，PIP、MCP、腕、肘腫脹變形；ESR 83、CRP 5.36、RF 635；MTX 15 mg/週＋SSZ＋prednisolone 10 mg 半年無效",
+          "text": "1. **高活性**：多關節、CRP 與 RF 很高 → 預後差的指標\n2. **csDMARD 合併治療失敗**\n3. **下一步**：**加生物製劑（anti-TNF）**——非 TNF 生物製劑或 JAK 抑制劑也是選項\n4. **開始前**：**結核篩檢**（IGRA／PPD、胸部 X 光）、**B 肝**（HBsAg、anti-HBc）\n5. **目標**：3 個月改善、6 個月達低活性或緩解；長期類固醇盡量減"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（FC 111 年）：42 歲 RA 用 adalimumab 1 年，3 週前臉、手臂伸側、上背出現紅疹，ANA 與 anti-dsDNA 由陰轉陽",
+          "text": "1. **時間關係**：anti-TNF 使用後出現狼瘡樣皮疹與自體抗體\n2. **診斷**：**anti-TNF 誘發狼瘡樣症候群（TILL）**\n3. **處置**：**停 adalimumab**，通常會緩解\n4. **RA 怎麼辦**：改**不同機轉**的藥（rituximab、abatacept、IL-6、JAK）\n5. **不要**：換另一個 anti-TNF、加高劑量類固醇繼續用"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第4冊 OCR 整理，看不清處已標明；題號為本篇重編。"
+        },
+        {
+          "type": "heading",
+          "text": "臨床表現（§臨床表現與關節外表現）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：有關類風濕性關節炎的關節外表現，下列何者最常見？（A hyperandrogenism B osteoporosis C pulmonary artery hypertension D lumbar myelopathy）（FC 113 年）",
+          "text": "**答：(B)。** 慢性發炎（TNF-α、IL-1、IL-6 促進骨吸收）＋類固醇。Harrison 列的是性腺功能低下（hypoandrogenism）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：下列疾病與 HLA 之相關性，何者最高？（A 第一型糖尿病與 HLA-B5801 B Behçet 病與 HLA-B1502 C 乾燥症與 HLA-DR8 D 類風濕性關節炎與 HLA-DR4）（FC 113 年）",
+          "text": "**答：(D)。** FC 詳解：T1DM–DR3/DR4、Behçet–B51、乾燥症–DR3、RA–DR4。HLA-B5801、HLA-B1502 是 allopurinol、carbamazepine 的 SJS/TEN 相關基因（Harrison Ch.63）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：有關類風濕性關節炎臨床表現，下列何者正確？（選項 OCR 部分不清）（A 通常一開始以左右不對稱、大關節發炎為主，後期才影響小關節 B 當遠端指間關節（DIP）也受影響時，通常代表同時也患有退化性關節炎 C 伸側肌腱發生腱鞘滑膜炎的機會比屈側常見很多 D 頸椎發炎雖然少見，但是通常發生在疾病早期（OCR 推定））（FC 112 年）",
+          "text": "**答：(B)。** OA 常影響 DIP，RA 主要侵犯 PIP 和 MCP。"
+        },
+        {
+          "type": "heading",
+          "text": "診斷（§診斷）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：38 歲謝先生半年來陣發性關節腫痛（左膝、雙腕、多個 MCP、右手第 2 PIP、右肘），每次只侵犯 1 個關節，3–5 天自癒，從未痛過足部；近 2 個月雙腕、雙手第 2–3 MCP 與右手第 2 PIP 腫痛一直不消退。以下何種檢查對確診 RA 最為重要？（D 選項 OCR 缺損）（A 血清尿酸 B 雙手 X 光 C anti-CCP 抗體 D OCR 缺損）（FC 107 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：下列有關 anti-CCP 之敘述，何者錯誤？（A 多出現在 RA B 一般而言此抗體高低與 RA 疾病嚴重度相關 C CCP 是由 arginine 經 PAD 酵素轉換成 citrulline D 使用 anti-TNF 治療 RA，anti-CCP 抗體不會下降）（FC 106 年）",
+          "text": "**答：(B)、(D) 皆給分。** anti-CCP 與骨侵蝕和預後差有關，但濃度相對穩定，不一定反映當下活性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：63 歲男性 B 肝帶原；5 年來兩手小關節、手腕、手肘、膝、踝酸痛；RF 29.7、ESR 18、CRP 1.0、ALT 62。下列何種檢查結果陽性對鑑別診斷最有幫助？（A ANA B anti-SSA/anti-SSB C anti-CCP D C3 與 C4）（FC 105 年）",
+          "text": "**答：(C)。** B、C 肝也可 RF 陽性；anti-CCP 特異性高。"
+        },
+        {
+          "type": "heading",
+          "text": "治療（§治療）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：42 歲周女士因 RA 自 1 年前開始使用 adalimumab 40 mg 每 2 週；3 週前臉上、手臂伸側、上背部及頸後出現紅疹，ANA 與 anti-dsDNA 由用藥前陰性轉為陽性。下列處置何者最適當？（A 停 adalimumab、改 etanercept B 加 prednisolone 1 mg/kg/天、繼續 adalimumab C 停 adalimumab、改 rituximab D 停 adalimumab、改 infliximab）（FC 111 年）",
+          "text": "**答：(C)。** TNF 抑制劑誘發狼瘡樣症候群 → 停藥並改用不同機轉的藥物。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：Adalimumab 為抗 TNF 單株抗體，最不建議用於治療下列何種疾病？（A Crohn's disease B ankylosing spondylitis C rheumatoid arthritis D SLE）（FC 107 年）",
+          "text": "**答：(D)。** anti-TNF 可能誘發或加重狼瘡。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：34 歲 RA 患者兩手 PIP、MCP 腫脹，腕關節腫脹且活動受限，兩肘腫脹變形；ESR 83、CRP 5.36、RF 635；經 methotrexate 15 mg/週＋sulfasalazine 500 mg QID＋prednisolone 10 mg QD 約半年無顯著效果，下一步最恰當？（A anti-TNF-α B IL-1 receptor antagonist C prednisolone 1,000 mg/天 脈衝 3 天 D anti-pyrimidine agent）（FC 105 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：46 歲女性兩側手腕及手指關節腫痛 3 個多月；ESR、CRP 明顯上升，RF 陽性；雙手 X 光有關節邊緣性腐蝕。除 NSAID 外，最適宜再給予的免疫調節劑？（A methotrexate B cyclosporine C cyclophosphamide D azathioprine）（FC 103 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：下列何者對 COX-2 的選擇性抑制最高？（A aspirin B celecoxib C ibuprofen D indomethacin）（FC 102 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "heading",
+          "text": "免疫抑制劑與懷孕（§免疫抑制劑機轉與懷孕用藥）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：下列何種免疫抑制劑作用於 T 淋巴球活化過程中的 costimulatory pathway？（A tacrolimus B mycophenolate mofetil C sirolimus D belatacept）（FC 111 年）",
+          "text": "**答：(D)。** 模仿 CTLA-4，與 APC 上的 CD80/86 結合。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：下列何者免疫抑制劑與 FKBP-12 結合，可減少 IL-2 之產生？（A cyclosporine B tacrolimus C mycophenolate mofetil D sirolimus）（FC 105 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：30 歲女性類風濕性關節炎長期吃藥控制，最近要準備懷孕，下列何種用藥建議最適當？（選項部分 OCR 不清）（A methotrexate 與 leflunomide 都可在懷孕前使用，驗到受孕再停即可 B 所有生物製劑都可以在懷孕中全程使用 C hydroxychloroquine 與 sulfasalazine 都可以在懷孕中全程使用 D 低劑量類固醇在懷孕前可以使用，但驗到受孕就不能再使用）（FC 111 年）",
+          "text": "**答：(C)。** MTX、LEF 高度致畸要事先停；rituximab 等懷孕應避免；低劑量類固醇（< 10 mg/天）懷孕中仍可用。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主題",
+            "速記"
+          ],
+          "rows": [
+            [
+              "表現",
+              "對稱小關節（腕、MCP、PIP、MTP）、晨僵 > 1 小時；DIP → 合併 OA；屈肌腱鞘炎；上頸椎寰樞椎"
+            ],
+            [
+              "變形",
+              "尺偏、天鵝頸（PIP 過伸）、鈕扣（PIP 屈）、拇指 Z 形"
+            ],
+            [
+              "關節外",
+              "結節、肋膜炎（肺最常見）、ILD、Caplan、心包膜、Felty、血管炎、骨鬆、心血管死因"
+            ],
+            [
+              "基因",
+              "HLA-DR4（shared epitope）、PTPN22、吸菸"
+            ],
+            [
+              "RF",
+              "~75%、IgM 抗 IgG Fc；不特異（乾燥症、SLE、冷凝球蛋白、SBE、B/C 肝）"
+            ],
+            [
+              "anti-CCP",
+              "敏感度相近、特異 ~95%、預後最好的指標；PAD：arginine → citrulline"
+            ],
+            [
+              "影像",
+              "關節旁骨鬆 → 對稱變窄 → 邊緣骨侵蝕；MRI 最敏感"
+            ],
+            [
+              "分類",
+              "2010 ACR/EULAR ≥ 6 分"
+            ],
+            [
+              "治療",
+              "MTX 首選＋葉酸 → 3–6 個月未達標 → 合併 csDMARD 或加 bDMARD／JAK；treat-to-target"
+            ],
+            [
+              "anti-TNF",
+              "篩結核、B 肝；重度心衰竭禁；藥物性狼瘡 → 換機轉"
+            ],
+            [
+              "JAK",
+              "口服；帶狀疱疹、血栓、MACE、惡性腫瘤"
+            ],
+            [
+              "機轉",
+              "CsA–cyclophilin；tacrolimus–FKBP12（IL-2↓）；sirolimus–mTOR；abatacept/belatacept–CD80/86"
+            ],
+            [
+              "懷孕",
+              "HCQ、SSZ、低劑量類固醇可；MTX、LEF 禁；anti-TNF 第三孕期停"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

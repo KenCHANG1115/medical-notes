@@ -578,6 +578,10 @@
         {
           "id": "rheum-sle-aps",
           "name": "SLE & APS：紅斑性狼瘡與抗磷脂症候群"
+        },
+        {
+          "id": "rheum-ra",
+          "name": "Rheumatoid Arthritis：類風濕性關節炎"
         }
       ]
     },
