@@ -1,0 +1,736 @@
+{
+  "id": "rheum-sle-aps",
+  "title": "SLE & APS：紅斑性狼瘡與抗磷脂症候群",
+  "title_en": "SLE & APS: Systemic Lupus Erythematosus and Antiphospholipid Syndrome",
+  "title_zh": "紅斑性狼瘡與抗磷脂症候群",
+  "specialty": "免疫風濕科",
+  "sources": [
+    "Harrison's 22e - Ch.368 Systemic Lupus Erythematosus (p.2827-2837)；Ch.369 Antiphospholipid Syndrome (p.2837-2839)；Ch.325 Table 325-3 (p.2408)",
+    "First Choice 醫學(三) 第4冊 - 前言 ANA (p.12-14)；甲、紅斑性狼瘡 (講義 p.17-25；考題 p.26-36，21 題)"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "nephritic-syndrome",
+      "name": "Nephritic Syndrome (腎炎症候群)"
+    },
+    {
+      "id": "thrombosis-vte",
+      "name": "Thrombosis (血栓：易栓症、靜脈血栓與抗凝治療)"
+    },
+    {
+      "id": "anemia-hemolytic",
+      "name": "Anemia (三)：正球性貧血——溶血與骨髓衰竭"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 21 題｜最常考：哪個抗體做什麼（ANA 篩檢、anti-dsDNA 追活性與腎炎、anti-Sm 最特異、anti-Ro 新生兒心臟傳導阻滯、anti-histone 藥物性、抗磷脂抗體流產血栓）、狼瘡腎炎分型與治療、懷孕用藥、lupus anticoagulant 的矛盾（aPTT 延長卻栓塞）\n1. **年輕女性＋多系統**（發燒、關節痛、皮疹、口腔潰瘍、漿膜炎、血球低下、蛋白尿）→ 想 **SLE**\n2. **先篩 ANA**（95% 以上陽性，陰性幾乎排除）→ 再用 **anti-dsDNA、anti-Sm** 確認特異性\n3. **分器官評估嚴重度**：腎（尿蛋白、腎功能、切片分型）、腦、血液、心肺 → 決定治療強度\n4. 治療主軸：**所有人都用 hydroxychloroquine**；類固醇盡量少；重要器官侵犯 → 免疫抑制劑（MMF、cyclophosphamide）＋新藥\n5. **反覆流產、年輕人血栓、血小板低、aPTT 延長** → **抗磷脂症候群**：驗 lupus anticoagulant、anticardiolipin、anti-β2GPI；長期用 **warfarin**"
+        }
+      ]
+    },
+    {
+      "title": "自體抗體與診斷　★ 7 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **ANA**：約 **95%** 陽性 → **最好的篩檢**；**重複陰性幾乎可排除**；但**不特異**（其他自體免疫病、健康人也可陽性）；2019 EULAR/ACR 分類以 **≥ 1:80** 為進入條件\n- **anti-dsDNA**：約 70%（Harrison 文字 40–60%）、**特異性高**；**濃度隨疾病活性變動**、**與腎炎相關** → **追蹤活性**\n- **anti-Sm**：約 30%，**對 SLE 最特異**；**和活性無關**\n- **anti-Ro (SSA)**：**穿過胎盤 → 新生兒狼瘡、先天心臟傳導阻滯**；亞急性皮膚狼瘡（SCLE）、乾燥症狀；不是 SLE 專屬（乾燥症也有）\n- **anti-ribosomal P**：**中樞神經侵犯**（精神症狀）\n- **anti-histone**：**藥物性狼瘡**\n- **抗磷脂抗體**：**血栓、流產、血小板低下**\n- **C3、C4、CH50**：活性高時**下降**（免疫複合物消耗）→ 與 anti-dsDNA 一起追蹤\n- **確診 SLE 最沒幫助的**：anti-SSA（不特異）、肺部 CT"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Harrison Table 368-2",
+            "盛行率",
+            "臨床意義"
+          ],
+          "rows": [
+            [
+              "**ANA**",
+              "95%",
+              "≥ 1:80 為陽性；敏感但不特異"
+            ],
+            [
+              "**anti-dsDNA**",
+              "70%",
+              "高濃度較特異；**隨活性與腎炎變動**"
+            ],
+            [
+              "**anti-Sm**",
+              "30%",
+              "**最特異**；可能與中樞、腎炎相關"
+            ],
+            [
+              "anti-RNP",
+              "25%",
+              "不特異；重疊症候群、肺高壓"
+            ],
+            [
+              "**anti-Ro (SSA)**",
+              "30%",
+              "不特異；乾燥症狀、**新生兒狼瘡與先天心臟傳導阻滯**、SCLE"
+            ],
+            [
+              "anti-La (SSB)",
+              "20%",
+              "與 anti-Ro 一起出現"
+            ],
+            [
+              "**anti-ribosomal P**",
+              "15%",
+              "**中樞神經**；特異但不敏感"
+            ],
+            [
+              "**anti-histone**",
+              "70%",
+              "**藥物性狼瘡**"
+            ],
+            [
+              "**抗磷脂抗體**",
+              "50%",
+              "**動靜脈血栓、流產、血小板低下**；中樞、Libman-Sacks"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "ANA 螢光型態（FC 講義）",
+            "標的抗體",
+            "相關疾病"
+          ],
+          "rows": [
+            [
+              "Homogeneous",
+              "dsDNA、histone",
+              "SLE、藥物性狼瘡"
+            ],
+            [
+              "Fine speckled",
+              "SSA/Ro、SSB/La；Scl-70；MDA5",
+              "乾燥症；瀰漫型 SSc；皮肌炎（快速惡化 ILD）"
+            ],
+            [
+              "Coarse speckled",
+              "Sm、U1-RNP",
+              "SLE；MCTD"
+            ],
+            [
+              "Nucleolar",
+              "Scl-70、PM/Scl、RNA polymerase III",
+              "SSc（RNA pol III → 腎危象）"
+            ],
+            [
+              "**Centromere**",
+              "centromere",
+              "**侷限型 SSc（CREST）**"
+            ],
+            [
+              "Cytoplasmic",
+              "Jo-1；粒線體（AMA）；ribosomal P",
+              "抗合成酶症候群（ILD）；PBC；SLE"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 anti-dsDNA 能追活性，anti-Sm 不行？**\n- Harrison：anti-dsDNA 由**壽命短、快速更替的漿母細胞**產生 → 濃度直接反映當下的免疫活性\n- 高濃度的 anti-dsDNA 與 DNA 形成免疫複合物，沉積在腎絲球、消耗補體 → 所以 **anti-dsDNA 上升＋C3/C4 下降**常預告**腎炎發作**\n- anti-Sm 一旦出現就相對固定 → 適合**診斷**、不適合追蹤"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「anti-RNP 對 SLE 特異性最高」→ **錯**（最特異是 anti-Sm）\n- 「anti-histone 與狼瘡腎炎最相關」→ **錯**（藥物性狼瘡；腎炎是 anti-dsDNA）\n- 「anti-Sm 與 psychosis 最相關」→ FC 判**錯**（精神症狀看 **anti-ribosomal P**）；Harrison 註記 anti-Sm「可能」與中樞表現相關\n- 確診 SLE 最沒幫助：**anti-SSA**、**CRP**、**ANCA**、**肺部 CT**\n- 24 歲手腕手指關節痛＋口腔潰瘍＋發燒＋白血球低，陽性機率最高的是 **ANA**（不是 RF、anti-CCP）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 約 5% 的 SLE 是 ANA 陰性；這時 **anti-Ro 陽性**仍強烈支持 SLE\n- 抗磷脂抗體 IgG、IgA 型的 anticardiolipin 與 anti-β2GP1 和血栓、流產關係較強\n- 無症狀病人建議**每 3 個月**驗血球與尿液（腎炎可無症狀）\n- 2019 EULAR/ACR 與 2012 SLICC 都是**分類準則**（研究收案用），不是診斷準則"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.368 p.2827–2828、2831–2833（Table 368-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "前言 ANA p.12–14；甲、SLE 講義 p.20"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 考題 p.26–27、28–29、30、31–32、34–36"
+        }
+      ]
+    },
+    {
+      "title": "臨床表現、分類準則與藥物性狼瘡　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **20–40 歲女性**（男:女 ≈ 1:9）；多基因與環境交互作用（**不是**單一基因的發炎體病）\n- **關節**：多關節炎（腕、MCP、PIP、膝）；**Jaccoud 變形**：可用手矯正、**沒有骨侵蝕**（RA 有骨侵蝕、無法矯正）；單一大關節不成比例的痛 → 想**缺血性骨壞死**（類固醇）\n- **皮膚**：**光敏感**；急性 = **蝶形紅斑（不侵犯鼻唇溝）**；亞急性（SCLE）= 環狀或乾癬樣、**anti-Ro**；慢性 = **盤狀狼瘡**（中央萎縮、結疤）；非結疤性掉髮、口鼻潰瘍；雷諾氏現象約 1/3\n- **腎**：Harrison 約 35%（FC 50%）；見下一段\n- **神經精神**：**最常見是認知功能障礙（brain fog）**；頭痛、癲癇；精神病與意識混亂少見（先排除類固醇與感染）；橫貫性脊髓炎罕見\n- **心肺**：**肋膜炎最常見的肺部表現**；**心包膜炎最常見的心臟表現**；Libman-Sacks 心內膜炎（無菌性，與抗磷脂抗體相關）；加速動脈硬化\n- **血液**：**貧血最常見**；白血球低下以**淋巴球低下**為主；血小板低下；溶血\n- **藥物性狼瘡**：**procainamide**（最高）、**hydralazine**、methyldopa、INH、minocycline、quinidine、chlorpromazine、**anti-TNF**；**anti-histone**；少侵犯腎與腦；**停藥後數週緩解**；anti-TNF 誘發者 anti-dsDNA 較常陽性、補體下降"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h368-2.png",
+          "label": "圖 368-2 SLE 的關節與皮膚表現",
+          "caption": "A Jaccoud 關節病變；B 非結疤性斑塊掉髮；C 結疤性掉髮；D 盤狀狼瘡造成的結疤掉髮；E 光敏感的蝶形紅斑；F 亞急性皮膚狼瘡（SCLE）。",
+          "explain": "E 的蝶形紅斑跨過鼻樑、但**鼻唇溝沒有紅**——這是和酒糟（rosacea）的分別；A 的手指偏斜可以被推回去、X 光沒有骨侵蝕，這是和 RA 的分別。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "1997 ACR",
+            "2012 SLICC",
+            "2019 EULAR/ACR"
+          ],
+          "rows": [
+            [
+              "規則",
+              "11 項中 ≥ 4 項",
+              "≥ 4 項，且至少 1 臨床＋1 免疫",
+              "**ANA ≥ 1:80 為進入條件**，加權計分 **≥ 10 分**且至少 1 項臨床"
+            ],
+            [
+              "特色",
+              "研究最常用",
+              "加入掉髮、神經、低補體、直接 Coombs；敏感度較高",
+              "早期病人收得較多；**只有腎切片 class III/IV 單項就達 10 分**"
+            ],
+            [
+              "腎臟項目",
+              "蛋白尿 > 0.5 g/天或 **cellular casts**",
+              "腎臟",
+              "蛋白尿 > 0.5 g（4）、class II/V（8）、**class III/IV（10）**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 SLE 什麼器官都能侵犯？**\n- 核心是**清除凋亡細胞與核物質的能力不足** → 核抗原持續暴露 → 產生大量抗核抗體\n- 抗體與抗原形成**免疫複合物**，沉積在腎、皮膚、關節、漿膜等**微血管豐富**的地方 → 補體活化 → 發炎\n- 有些抗體則直接攻擊細胞（溶血、血小板低下）或影響凝血（抗磷脂抗體）\n- 所以同一個病人可以同時有腎炎、皮疹、血球低下——都是同一套免疫失調在不同器官的表現"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- SLE 最常見的神經精神表現 → **認知功能障礙**（不是橫貫性脊髓炎、腦出血、自律神經失調）\n- 1997 ACR 準則包含 → 尿液 **cellular casts**（不是「多關節痛」——準則要的是**非侵蝕性關節炎**；也不是不明原因多發單神經炎、慢性皮膚潰瘍）\n- 「SLE 是單一基因造成發炎體過度活化的疾病」→ **錯**；那是 FMF、Muckle-Wells、家族性寒冷自體發炎症候群（自體發炎疾病）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- Type 1 lupus（腎炎、關節炎、血管炎等免疫發炎）對免疫抑制反應好；type 2 lupus（疲倦、廣泛疼痛、憂鬱、腦霧）反應差\n- RA 與 SLE 重疊稱 rhupus\n- 中風在 SLE 可達 19%（動脈硬化＋抗磷脂症候群）\n- 罕見：彌漫性肺泡出血、shrinking lung syndrome、腸繫膜血管炎、非典型溶血性尿毒症\n- 藥物性狼瘡占所有狼瘡 6–12%；anti-histone 在藥物性約 75% 陽性，但多數 SLE 也有"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.368 p.2827、2829–2831（Table 368-1、Fig.368-2）、2835–2836（藥物性）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 講義 p.17–19"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 考題 p.27、36"
+        }
+      ]
+    },
+    {
+      "title": "狼瘡腎炎　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 通常伴隨 **anti-dsDNA 上升、C3/C4 下降**；可無症狀 → **定期驗尿蛋白（每 3 個月）**\n- **尿蛋白/肌酸酐 > 0.5** 或腎功能變差 → **腎切片**（ISN/RPS 分類）\n- **Class I** 微小系膜、**Class II** 系膜增生 → 輕微，通常不需免疫抑制\n- **Class III（局部 < 50%）、Class IV（瀰漫 ≥ 50%）增生性** → **內皮下沉積** → **最活躍、積極治療**\n- **Class V 膜性** → **上皮下沉積** → 腎病症候群；預後比 III/IV 好；合併 III/IV 時一起積極治療\n- **Class VI** → 90% 以上腎絲球硬化 → 治療無效（末期）\n- **FSGS 不是狼瘡腎炎的典型病理**\n- 誘導治療：**類固醇（脈衝 methylprednisolone → 口服）＋ MMF 或 cyclophosphamide**（低劑量 500 mg q2w × 6 或高劑量每月）；維持：**MMF（優於 azathioprine）或 azathioprine**\n- 全部 class III/IV/V → **ACEI 或 ARB**；腎功能下降考慮 **SGLT2 抑制劑**\n- **腎功能差（Cr 2.0）時最不適合 cyclosporine**（腎毒性）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h368-3.png",
+          "label": "圖 368-3 狼瘡腎炎分型（電顯示意）",
+          "caption": "Class I：系膜沉積；Class II：系膜沉積＋系膜細胞增生；Class III/IV：內皮下沉積＋白血球浸潤；Class V：上皮下沉積、無白血球浸潤；Class III/IV＋V：兩種沉積都有。",
+          "explain": "看灰色沉積物的位置：**在內皮下（靠血管腔那側）→ 白血球被吸引來 → 增生性發炎（III/IV）**；**在上皮下（靠尿那側）→ 隔著基底膜、白血球碰不到 → 只有蛋白尿（V）**。這解釋了為什麼 III/IV 要積極治療、V 主要表現是腎病症候群。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Class",
+            "病理",
+            "臨床與治療"
+          ],
+          "rows": [
+            [
+              "I",
+              "微小系膜沉積",
+              "預後佳、不需治療"
+            ],
+            [
+              "II",
+              "系膜增生",
+              "通常不需免疫抑制"
+            ],
+            [
+              "**III**",
+              "局部（< 50%）增生、**內皮下**沉積",
+              "**積極誘導＋維持**"
+            ],
+            [
+              "**IV**",
+              "瀰漫（≥ 50%）增生、**內皮下**沉積",
+              "**常見且嚴重；積極誘導＋維持**"
+            ],
+            [
+              "**V**",
+              "膜性、**上皮下**沉積",
+              "腎病症候群；合併 III/IV 時積極治療"
+            ],
+            [
+              "VI",
+              "> 90% 硬化",
+              "末期、免疫抑制無效"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **Harrison 22e 採用 EULAR 2023 的狼瘡腎炎治療（FC 講義是較舊的方案）**\n- 誘導可直接用「**三合一**」：**MMF 或低劑量 cyclophosphamide＋belimumab**，或 **MMF＋calcineurin 抑制劑（voclosporin、tacrolimus）**（加上類固醇）\n- 類固醇：脈衝 methylprednisolone 後 **0.3–0.5 mg/kg/天**，盡快減到 **≤ 5 mg/天**（FC 講義寫 ≥ 1 mg/kg/天）\n- 治療目標：3 個月尿蛋白降 ≥ 25%、6 個月降 ≥ 50% 且 < 3 g/天、12–24 個月 < 0.5–0.7 g/天\n- Belimumab（2020）、voclosporin（2021）為 FDA 核准用於狼瘡腎炎；rituximab 用於復發或難治"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 cyclophosphamide 要改成「低劑量」或 MMF？**\n- Cyclophosphamide 是烷化劑，效果強但**累積劑量越高副作用越多**：骨髓抑制、**出血性膀胱炎**、**卵巢衰竭**（年輕女性）\n- 歐洲的低劑量方案（500 mg q2w × 6）效果和高劑量相當、耐受性較好\n- MMF 誘導效果與 cyclophosphamide 相近，且是很好的維持藥 → 現在常是第一線"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「anti-dsDNA 濃度不能當狼瘡腎炎活性指標」→ **錯**\n- 25 歲 SLE、RBC 50–75/HPF、尿蛋白 3.2 g、Cr 3 個月內 1.2 → 2.4 → 最可能 **class IV**；脈衝類固醇＋cyclophosphamide（也可脈衝）都對\n- Cr 2.0 的狼瘡腎炎「最不適合」→ **cyclosporine**（腎毒性）；leflunomide、rituximab、MMF 不受腎功能明顯限制"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- Class V 約占有明顯蛋白尿者的 20%\n- 美國 class IV 約 20% 在 10 年內死亡或進入末期腎病；非白人較嚴重\n- 黑人與西語裔 MMF（2–3 g/天）反應較好；白人與亞洲人 MMF 或 cyclophosphamide 都可\n- 高劑量 cyclophosphamide 前可給 GnRH agonist 保護卵巢\n- 合併抗磷脂腎病變 → 加 vitamin K 拮抗劑或 heparin\n- KDIGO：完全緩解後，免疫抑制總療程不少於 36 個月\n- Azathioprine 前要檢查 **TPMT** 是否同型合子缺乏（嚴重骨髓抑制）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.368 p.2829、2831（Fig.368-3）、2834–2835（Fig.368-5）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 講義 p.21–24"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 考題 p.26、32–33"
+        }
+      ]
+    },
+    {
+      "title": "治療、懷孕與免疫抑制劑　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **所有 SLE 都用 hydroxychloroquine（HCQ）**（除非禁忌）：減少復發、改善存活、減少腎侵犯與動脈硬化；皮膚與關節第一線；**懷孕、哺乳安全**；劑量 **≤ 5 mg/kg/天**、**每年視網膜檢查**（黃斑病變）\n- 一般措施：**防曬**、戒菸、運動、疫苗、控制血壓血脂血糖\n- 關節痛、輕微漿膜炎：NSAID（小心無菌性腦膜炎、腎功能、肝指數）\n- **類固醇**：盡量短期、**減到 ≤ 5 mg/天**並盡可能停（Harrison／EULAR 2023）；嚴重器官侵犯可脈衝 methylprednisolone 125–1,000 mg × 1–3 天\n- **重要器官侵犯**（腎炎、腦、溶血、血管炎、肺出血）→ 高劑量類固醇＋**MMF 或 cyclophosphamide**；難治 → rituximab\n- **生物製劑**：**belimumab**（anti-BAFF/BLyS）、**anifrolumab**（anti–type 1 IFN 受體）；**嚴重神經精神狼瘡不建議**這兩者\n- **懷孕**：**病情穩定（低活性或緩解）時再懷孕**——受孕時有活性者孕期較易發作；**繼續 HCQ**；可用 **azathioprine、tacrolimus**、低劑量類固醇；**MMF、methotrexate 致畸 → 停**；cyclophosphamide 避免；**低劑量 aspirin** 預防子癇前症；有抗磷脂症候群 → **LMWH**（warfarin 致畸）\n- **Prednisolone 胎盤會代謝**（較少到胎兒）；**胎兒心臟傳導阻滯**才用能通過胎盤的**含氟類固醇（dexamethasone）**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "免疫抑制劑",
+            "機轉",
+            "重要副作用"
+          ],
+          "rows": [
+            [
+              "Cyclophosphamide",
+              "烷化 DNA",
+              "骨髓抑制、**出血性膀胱炎**、**卵巢衰竭**"
+            ],
+            [
+              "Azathioprine",
+              "轉成 6-MP、抑制 purine 合成",
+              "骨髓抑制；**TPMT 缺乏**；併用 **allopurinol** 要減量"
+            ],
+            [
+              "MMF",
+              "抑制 IMPDH（purine 新合成）",
+              "腸胃（腹瀉）；**致畸**"
+            ],
+            [
+              "Cyclosporine",
+              "與 cyclophilin 結合 → 抑制 calcineurin → IL-2↓",
+              "**腎毒性**、高血壓、高血脂、**多毛、牙齦增生**、葡萄糖不耐（Harrison）"
+            ],
+            [
+              "**Tacrolimus**",
+              "與 FKBP-12 結合 → 抑制 calcineurin",
+              "類似 cyclosporine，**較少多毛牙齦增生、更容易糖尿病**；可用於懷孕"
+            ],
+            [
+              "Sirolimus",
+              "mTOR 抑制",
+              "高血脂、傷口癒合差、口腔潰瘍"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **FC 105 年「cyclosporine 的常見副作用」題與 Harrison 不同**\n- 題目問「下列何者不是 CsA 常見副作用」（A 高血壓 B 高血脂 C **高血糖** D 腎毒性），FC 答 **(C)**\n- Harrison Table 325-3：cyclosporine 的副作用**包含葡萄糖不耐（glucose intolerance）**；tacrolimus「**更容易**」糖尿病\n- 作答：四個選項裡高血糖確實是**相對最不突出**的那一個，依 FC 選 (C)；但要知道 CsA 也會讓血糖變差，移植後糖尿病**最常見**是 tacrolimus（FC 105 年另一題）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **類固醇目標劑量：EULAR 2023（Harrison）比 FC 講義嚴格**\n- FC 講義：低劑量 = **< 10 mg/天** prednisolone\n- Harrison 22e：維持 **≤ 5 mg/天**、能停就停；低疾病活性（SLEDAI ≤ 4）或緩解（SLEDAI 0）都以 ≤ 5 mg/天為條件"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 HCQ 要「所有人」都吃，懷孕也不停？**\n- HCQ 是溫和的免疫調節劑，不會造成骨髓抑制\n- 長期使用可**減少復發、減少腎炎、改善存活**；懷孕時停藥反而**復發增加、妊娠結果變差**（Harrison 列為不良預後因子）\n- 對有 anti-Ro 而前胎有心臟傳導阻滯的媽媽，HCQ 還能**降低再發**\n- 主要代價是長期使用的黃斑病變 → 每年看眼睛"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 31 歲狼瘡腎炎緩解 5 年、prednisolone 5 mg＋HCQ，想懷孕 → **維持目前用藥**；不要換成 dexamethasone（會通過胎盤）、不要停 HCQ、不需加 azathioprine\n- 移植後糖尿病**最容易** → **tacrolimus**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 避孕：有抗磷脂抗體或中重度活性 → **避免含雌激素**；可用單純黃體素（子宮內避孕器、植入劑）\n- 懷孕高風險（應強烈考慮避免懷孕）：肺動脈高壓、曾有動脈栓塞、嚴重器官損傷\n- Belimumab、anifrolumab、voclosporin 懷孕安全資料不足 → 改 azathioprine 或 tacrolimus\n- Rituximab 受孕時停，器官危急時懷孕中仍可使用\n- 新藥：obinutuzumab（第三期試驗對狼瘡腎炎有效）、deucravacitinib、CAR-T（CD19）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.368 p.2833–2836（Fig.368-4）；Ch.325 Table 325-3 p.2408"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 講義 p.20–24"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 考題 p.30–31、33、35"
+        }
+      ]
+    },
+    {
+      "title": "抗磷脂症候群（APS）　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 自體抗體造成的**後天易栓症**：**動脈或靜脈血栓**、**微血管病變**、**妊娠併發症**；主要是年輕女性；可原發或合併 SLE（SLE 約 1/3 有抗體、10–15% 發展成 APS）\n- **三種抗體**：**lupus anticoagulant（LA）**、**anticardiolipin**、**anti-β2GPI**；需**間隔 12 週兩次**陽性\n- **LA 的矛盾**：試管內 **aPTT 延長**（干擾試劑磷脂）、**混合正常血漿也不會矯正**，但病人**容易栓塞、不會出血**；可造成 **VDRL 偽陽性**；不是 SLE 也可出現\n- 表現：**DVT 最常見**、肺栓塞、**中風**、心肌梗塞、Budd-Chiari；**網狀青斑（livedo reticularis）**；Libman-Sacks；**血小板低下**、溶血；**反覆流產**（早期 < 10 週）、子癇前症\n- 年輕人血栓或中風、反覆流產＋血小板低 → **驗 LA、anticardiolipin、anti-β2GPI**（**不是**抗血小板抗體）\n- 治療：第一次血栓後 **終身 vitamin K 拮抗劑（warfarin）**，靜脈 INR 2–3；**DOAC 不建議**（動脈事件增加，特別是三陽性或曾動脈栓塞）\n- **懷孕**：產科 APS → **低劑量 aspirin＋預防劑量 LMWH**；血栓型 APS → aspirin＋**治療劑量 LMWH**\n- **災難性 APS（CAPS）**：一週內 ≥ 3 個器官血栓 → **heparin＋高劑量類固醇＋血漿置換或 IVIG**；難治 → rituximab、eculizumab"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **分類準則：Harrison 22e 改用 2023 ACR/EULAR（FC 講義是舊的 Sapporo）**\n- 2023 版：**臨床 ≥ 3 分＋實驗室 ≥ 3 分**；臨床分六個領域——靜脈血栓、動脈血栓、**微血管**、產科、**心臟瓣膜**、**血液（血小板低下 20–130 × 10⁹/L）**\n- 實驗室：LA、anticardiolipin、anti-β2GPI（中高效價 ≥ 40 units，間隔 12 週兩次）\n- 差別：**血小板低下從「非準則表現」（FC 105 年詳解）變成正式計分項目**；Sapporo 是「≥ 1 項臨床＋≥ 1 項實驗室」\n- 作答：FC 105 年「APS 與何者最相關 → 血小板低下」答案不變"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "抗體",
+            "測法",
+            "臨床意義"
+          ],
+          "rows": [
+            [
+              "Lupus anticoagulant",
+              "aPTT、dRVVT 篩檢 → **混合試驗（不矯正）** → 確認",
+              "與血栓、流產關係最強；抗凝中判讀要小心"
+            ],
+            [
+              "Anticardiolipin",
+              "ELISA",
+              "IgG 風險高於 IgM"
+            ],
+            [
+              "Anti-β2GPI",
+              "ELISA",
+              "domain I IgG 與血栓風險相關"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 lupus anticoagulant 叫「抗凝血」卻讓人栓塞？**\n- 試管裡的 aPTT 需要**磷脂**當凝血反應的平台；LA 搶走磷脂 → 試管內凝血變慢 → aPTT 延長（名稱來自這個試管現象）\n- 混合正常血漿後，缺的不是凝血因子而是被抗體干擾 → **不會矯正**（和凝血因子缺乏相反）\n- 在體內，這些抗體作用在**內皮細胞、血小板、單核球、補體** → 促發炎、促凝血 → 實際上是**易栓**\n- 所以看到「aPTT 延長＋血栓」這個矛盾組合，第一個想到 LA"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「LA 陽性的 aPTT 延長在混合正常血漿後會變正常」→ **錯**\n- 36 歲無藥物史、DVT、aPTT 55 秒（control 28）→ 最優先驗 **lupus anticoagulant**（不是 factor VIII、protein C/S）\n- 33 歲反覆流產 3 次、血小板 91,000 → 最沒幫助是 **抗血小板抗體**\n- 懷疑 APS 時（FC 103 年選項中）最重要的是 **PT 與 aPTT**（LA 篩檢）\n- APS **長期 warfarin**；懷孕改 **LMWH＋aspirin**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 發生率 1–2/10 萬人年；一般人 1–5% 有抗磷脂抗體，隨年齡增加\n- 機轉：內皮受傷（感染、手術、外傷）→ 抗體結合 → 單核球、血小板、補體、中性球胞外陷阱活化 → 血栓\n- 動脈栓塞：INR 3–4，或 2–3 ± 低劑量 aspirin\n- 高風險抗體型態但無症狀者（含 SLE）→ 低劑量 aspirin 預防\n- 標準治療下仍反覆產科併發症 → LMWH 加到治療劑量，或 HCQ 400 mg/天、第一孕期低劑量 prednisolone\n- CAPS 鑑別：TTP、HUS、DIC、HIT"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.369 p.2837–2839（Table 369-1、369-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 講義 p.24–25"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "甲、SLE 考題 p.28–29、34、36"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 107 年）：33 歲女性持續發燒 1 個多月；12 歲曾因紫斑、牙齦出血診斷自體免疫血小板低下；WBC 3,200、Hb 8.5、血小板 60,000、尿蛋白 3+、RBC 10–20/HPF",
+          "text": "1. **年輕女性＋多系統**：發燒、三系血球低下、腎炎\n2. **過去的 ITP** 可能是 SLE 的早期血液表現\n3. **第一步**：**ANA**（篩檢，陰性幾乎排除）\n4. **接著**：anti-dsDNA、anti-Sm、C3/C4、尿蛋白/肌酸酐、抗磷脂抗體\n5. **尿蛋白/肌酸酐 > 0.5** → 腎切片分型 → 決定治療強度"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 104 年）：30 歲女性發燒、下肢凹陷性水腫、BP 170/100、Cr 3.0；ANCA 陰性、ANA 陽性；尿蛋白 3+、RBC 25–30/HPF、紅血球圓柱",
+          "text": "1. **腎炎症候群**：高血壓、血尿＋紅血球圓柱、腎功能下降\n2. **ANCA 陰性、ANA 陽性** → 往 SLE 方向\n3. **確立診斷**：**anti-dsDNA**（特異、與腎炎活性相關）；RF、C 肝、冷凝球蛋白較不相干\n4. **補體低**支持免疫複合物腎炎\n5. **處置**：腎切片（多為 class III/IV）→ 類固醇＋MMF 或 cyclophosphamide（±belimumab）、ACEI/ARB"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（FC 111 年）：33 歲女性反覆流產 3 次（8–9 週兩次、16 週一次），血小板 91,000",
+          "text": "1. **反覆流產＋血小板低下** → **APS**\n2. **驗**：lupus anticoagulant、anticardiolipin、anti-β2GPI（間隔 12 週兩次）\n3. **不是**：抗血小板抗體（那是 ITP）\n4. **也要問**：血栓史、SLE 症狀（ANA）\n5. **下次懷孕**：低劑量 aspirin＋LMWH；不用 warfarin（致畸）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 4（FC 108 年）：31 歲狼瘡腎炎緩解 5 年（尿蛋白 < 0.5 g、Cr 0.6），prednisolone 5 mg＋HCQ 200 mg，計畫懷孕",
+          "text": "1. **懷孕時機**：病情穩定、已緩解多年 → 適合\n2. **HCQ**：繼續（停藥會增加復發）\n3. **Prednisolone**：胎盤會代謝，低劑量可續用；**不要換 dexamethasone**\n4. **不需加** azathioprine（沒有活性疾病）\n5. **再確認**：抗磷脂抗體、anti-Ro（胎兒心臟傳導阻滯）、低劑量 aspirin 預防子癇前症"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第4冊 OCR 整理，看不清處已標明；題號為本篇重編。前言的「風濕病侵犯的解剖構造」題放在〈關節炎鑑別〉篇。"
+        },
+        {
+          "type": "heading",
+          "text": "自體抗體與診斷（§自體抗體與診斷）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：22 歲蔡小姐反覆發燒、多處關節腫痛及下肢水腫約一個月；WBC 3,200、Hb 10、血小板 56,000、尿蛋白/肌酸酐 3,800 mg/g，胸部 X 光兩側少量肋膜積水。下列何項處置對疾病確診最無幫助？（A 驗 ANA B 驗抗磷脂質抗體 C 安排肺部 CT D 安排腎臟切片）（FC 113 年）",
+          "text": "**答：(C)。** 肺部 CT 對 SLE 診斷缺乏特異性；腎切片可評估狼瘡腎炎。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：下列何項檢驗對確診 SLE 幫助最小？（A ANA B C4 C CBC 與分類 D anti-SSA）（FC 110 年）",
+          "text": "**答：(D)。** anti-SSA 更常見於乾燥症等，對 SLE 特異性低。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：27 歲女性兩手小關節酸痛、光過敏、雷諾氏現象；ANA 1:160 speckled、RF 42、Hb 10.7、ESR 37、CRP 0.06、anti-dsDNA 144（< 120）、anti-SSB 164、anti-RNP 241；尿液正常。最可能的診斷？（A RA B SLE C 乾燥症 D 全身性硬化症）（FC 110 年）",
+          "text": "**答：(B)。** anti-dsDNA 對 SLE 特異；配合光過敏。anti-SSB、anti-RNP 雖可見於其他病，整體最符合 SLE。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：33 歲女性持續發燒 1 個多月；12 歲曾診斷自體免疫血小板低下；WBC 3,200、Hgb 8.5、血小板 60,000、尿蛋白 3+、尿 RBC 10–20/HPF。下列何項檢查對確立診斷最有幫助？（A CRP B ANCA C ANA D 間接 Coombs）（FC 107 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：下列對於 SLE 病人血清中各種自體抗體的描述，何者最正確？（A anti-RNP 對診斷 SLE 特異性最高 B anti-histone 與 SLE 腎炎最有相關 C anti-Sm 與 SLE 的 psychosis 最有相關 D 抗磷脂抗體與習慣性流產最有相關）（FC 105 年）",
+          "text": "**答：(D)。** (A) 最特異是 anti-Sm；(B) anti-histone 是藥物性狼瘡；(C) FC：psychosis 與 anti-ribosomal P 相關（Harrison 另註 anti-Sm 可能與中樞表現相關）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：30 歲女性發燒及下肢水腫一週；38.2 °C、BP 170/100；下肢明顯凹陷性水腫；BUN 35、Cr 3.0；ANCA 陰性、ANA 陽性；尿蛋白 3+、RBC 25–30/HPF、紅血球圓柱 (+)。下列何項檢查對確立診斷有幫助？（A RF B anti-HCV C anti-dsDNA D 冷凝球蛋白）（FC 104 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：24 歲女性雙側手腕及手指關節痛一個多月，最近常口腔潰瘍及無故發燒，白血球偏低。下列哪一項檢驗陽性機率最高？（A ANA B RF C anti-dsDNA D anti-CCP）（FC 103 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "heading",
+          "text": "臨床表現與分類（§臨床表現）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：SLE 病人的神經及精神症狀中，下列何者最為常見？（A cognitive dysfunction B transverse myelopathy C cerebral hemorrhage D autonomic nerve imbalance）（FC 112 年）",
+          "text": "**答：(A)。** 認知功能障礙約 40–50%；橫貫性脊髓炎、腦出血約 1–2%。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：下列哪個疾病通常「不是」因為單一基因突變造成發炎體過度活化所引起？（A SLE B 家族性地中海熱 C Muckle-Wells 症候群 D 家族性寒冷自體發炎症候群）（FC 111 年）",
+          "text": "**答：(A)。** SLE 是多基因的自體免疫疾病。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：下列何者為 1997 年美國風濕病學院所訂 SLE 診斷基準之一？（A 多發性關節痛 B 不明原因的 mononeuritis multiplex C 尿液有 cellular casts D 慢性皮膚潰瘍）（FC 103 年）",
+          "text": "**答：(C)。** 準則要的是「非侵蝕性關節炎」，不是關節痛。"
+        },
+        {
+          "type": "heading",
+          "text": "狼瘡腎炎（§狼瘡腎炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：26 歲女性多年 SLE 未規則追蹤，二週來喘、水腫、尿量減少、體重增加近 5 公斤；BP 160/94、BUN 110、Cr 4.0、尿蛋白 4+；腎切片為狼瘡腎炎。下列何者病理變化最不可能出現？（A 瀰漫增生合併瀰漫性內皮下沉積 B 局部節段性腎絲球硬化 C 膜性腎絲球腎炎合併上皮下免疫複合物沉積 D 全面性內皮增生、新月體形成）（FC 113 年）",
+          "text": "**答：(B)。** FSGS 見於原發性 FSGS 或其他慢性腎病，不是狼瘡腎炎的主要病理。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：25 歲 SLE 女性，最近尿 RBC 50–75/HPF，每日尿蛋白 3.2 公克，Cr 3 個月內由 1.2 升至 2.4。下列敘述何者錯誤？（A 腎切片最可能是瀰漫增生性腎絲球腎炎 B 給予靜脈脈衝類固醇 C 給予 cyclophosphamide，也可用脈衝方式 D anti-dsDNA 檢驗值高低不可當狼瘡腎炎活性指標）（FC 106 年）",
+          "text": "**答：(D)。** anti-dsDNA 常用來評估腎炎活性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：狼瘡腎炎病人尿蛋白 2.0 g/天，合併腎功能不足（Cr 2.0），下列何種藥物最不適用？（A cyclosporine B leflunomide C rituximab D mycophenolate mofetil）（FC 106 年）",
+          "text": "**答：(A)。** Cyclosporine 有明顯腎毒性。"
+        },
+        {
+          "type": "heading",
+          "text": "治療與藥物（§治療、懷孕與免疫抑制劑）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：31 歲王小姐 SLE 併腎炎約 7 年，經 prednisolone 與 mycophenolate 治療後，近 5 年 24 小時尿蛋白都 < 0.5 克、Cr 0.6；目前 prednisolone 5 mg/天＋hydroxychloroquine 200 mg，即將結婚、計畫懷孕。下列何項處置最適當？（A 將 prednisolone 換成等強度 dexamethasone B 維持目前用藥不需改變 C 停掉 hydroxychloroquine D 加上 azathioprine）（FC 108 年）",
+          "text": "**答：(B)。** Dexamethasone 胎盤穿透率高；HCQ 可降低孕期併發症與活性，不宜停。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：最容易造成移植後糖尿病之免疫抑制劑為：（A cyclosporine B tacrolimus C mycophenolate mofetil D sirolimus）（FC 105 年）",
+          "text": "**答：(B)。** Harrison Table 325-3：tacrolimus 類似 cyclosporine，但「更容易糖尿病」。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：Cyclosporine-A 是異體造血幹細胞移植預防 GVHD 的重要免疫抑制劑，下列何者不是 CsA 常見副作用？（A hypertension B hyperlipidemia C hyperglycemia D nephrotoxicity）（FC 105 年）",
+          "text": "**答：FC 列 (C)。** 但 Harrison Table 325-3 把 glucose intolerance 列為 cyclosporine 副作用，見 §治療的 📌 框。"
+        },
+        {
+          "type": "heading",
+          "text": "抗磷脂症候群（§APS）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：33 歲趙小姐反覆流產 3 次（兩次 8–9 週、一次 16 週）；WBC 5,180、Hb 12.0、血小板 91,000。下列何項檢驗對確立診斷最無幫助？（題幹 OCR 部分不清）（A lupus anticoagulant B anti-platelet antibodies C anti-cardiolipin antibodies D anti-β2 glycoprotein I antibodies）（FC 111 年）",
+          "text": "**答：(B)。** 抗血小板抗體與 ITP 相關。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：下列有關 lupus anticoagulant 陽性病患的描述，何者錯誤？（A 通常沒有出血傾向 B aPTT 經常延長，但混合正常血漿後會變正常 C 不是 SLE 也可能出現 D VDRL 可能陽性）（FC 110 年）",
+          "text": "**答：(B)。** 混合正常血漿後通常不會完全矯正。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：抗磷脂質抗體症候群與下列何種異常最有相關？（A thrombocytopenia B proteinuria C photosensitivity D arthritis）（FC 105 年）",
+          "text": "**答：(A)。** FC 詳解稱之為 non-criteria manifestation；2023 ACR/EULAR 已列為正式計分項目（見 📌）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：36 歲女性無特殊病史、未服藥，兩天來左下肢腫痛，超音波為深層靜脈栓塞；Hb 12.1、白血球 8,750、血小板 123,000、PT INR 1.1、aPTT 55 秒（control 28）、thrombin time 14.7 秒（control 5.1，OCR 數字存疑）。最優先要做的檢查？（A lupus anticoagulant B factor VIII C protein S D protein C）（FC 105 年）",
+          "text": "**答：(A)。** aPTT 延長卻發生血栓 → LA。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：懷疑抗磷脂質抗體症候群時，下列何種檢查最為重要？（A C3 及 C4 B PT 及 aPTT C ESR 及 CRP D cholesterol 及 triglyceride）（FC 103 年）",
+          "text": "**答：(B)。** 選項中只有凝血時間可篩檢 lupus anticoagulant；確診仍需三種抗體。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主題",
+            "速記"
+          ],
+          "rows": [
+            [
+              "族群",
+              "20–40 歲女性、男:女 1:9；多基因"
+            ],
+            [
+              "抗體",
+              "ANA 篩檢；anti-dsDNA 追活性與腎炎；anti-Sm 最特異；anti-Ro 新生兒心臟傳導阻滯；ribosomal P 中樞；histone 藥物性；抗磷脂血栓流產"
+            ],
+            [
+              "補體",
+              "C3/C4/CH50 活性高時下降"
+            ],
+            [
+              "皮膚",
+              "蝶形紅斑（鼻唇溝不侵犯）、SCLE（anti-Ro）、盤狀（結疤）"
+            ],
+            [
+              "關節",
+              "Jaccoud：可矯正、無骨侵蝕"
+            ],
+            [
+              "神經",
+              "最常見認知障礙"
+            ],
+            [
+              "分類",
+              "1997 ≥ 4/11；SLICC ≥ 4（1 臨床＋1 免疫）；2019 ANA ≥ 1:80＋≥ 10 分"
+            ],
+            [
+              "藥物性",
+              "procainamide、hydralazine、INH、minocycline、anti-TNF；anti-histone；停藥緩解"
+            ],
+            [
+              "狼瘡腎炎",
+              "III/IV 內皮下 → 積極；V 上皮下 → 腎病症候群；VI 硬化無效；FSGS 不典型"
+            ],
+            [
+              "腎炎治療",
+              "類固醇＋MMF 或 CYC；維持 MMF／AZA；±belimumab 或 CNI；ACEI/ARB"
+            ],
+            [
+              "HCQ",
+              "所有人、懷孕不停、每年視網膜"
+            ],
+            [
+              "類固醇",
+              "≤ 5 mg/天（EULAR 2023）"
+            ],
+            [
+              "懷孕",
+              "穩定後懷孕；HCQ、AZA、tacrolimus、prednisolone 可；MMF、MTX 停；胎兒傳導阻滯用 dexamethasone"
+            ],
+            [
+              "CNI",
+              "CsA 腎毒性、多毛牙齦、高血壓高血脂；tacrolimus 更易糖尿病"
+            ],
+            [
+              "APS",
+              "LA、aCL、anti-β2GPI ×2（12 週）；aPTT 延長不矯正卻栓塞；血小板低；warfarin 終身、避免 DOAC；懷孕 aspirin＋LMWH；CAPS heparin＋類固醇＋PLEX/IVIG"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -570,6 +570,18 @@
       ]
     },
     {
+      "name": "免疫風濕科",
+      "diseases": [
+        {
+          "heading": "結締組織病"
+        },
+        {
+          "id": "rheum-sle-aps",
+          "name": "SLE & APS：紅斑性狼瘡與抗磷脂症候群"
+        }
+      ]
+    },
+    {
       "name": "值班守則",
       "diseases": [
         {
