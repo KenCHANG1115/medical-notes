@@ -1,0 +1,344 @@
+{
+  "id": "rheum-spa",
+  "title": "Spondyloarthritis：僵直性脊椎炎、乾癬性關節炎與反應性關節炎",
+  "title_en": "Spondyloarthritis: Ankylosing Spondylitis, Psoriatic Arthritis & Reactive Arthritis",
+  "title_zh": "脊椎關節炎：僵直性脊椎炎、乾癬性關節炎與反應性關節炎",
+  "specialty": "免疫風濕科",
+  "sources": [
+    "Harrison's 22e - Ch.374 Spondyloarthritis (p.2879-2893)",
+    "First Choice 醫學(三) 第4冊 - 戊、脊椎關節炎 (講義 p.99-107；考題 p.108-112，14 題)；前言 (p.14，1 題)"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "rheum-ra",
+      "name": "Rheumatoid Arthritis：類風濕性關節炎"
+    },
+    {
+      "id": "skin-soft-tissue-bone-joint",
+      "name": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 15 題｜最常考：最早的病灶是肌腱附著點、HLA-B27（多數陽性但不是必要）、發炎性下背痛、薦腸關節炎（X 光、MRI）、急性前葡萄膜炎（局部類固醇）、NSAID 第一線、anti-TNF、乾癬性關節炎的 DIP 與香腸指、HLA-C*06、反應性關節炎的尿道炎＋結膜炎＋關節炎\n1. **年輕人下背痛 > 3 個月**：**休息不改善、活動後改善、下半夜痛醒、晨僵 > 30 分鐘** → **發炎性下背痛** → 想 **axial SpA**\n2. **看薦腸關節**：X 光有明確薦腸關節炎 → **僵直性脊椎炎（放射學型）**；X 光正常但 MRI 有骨髓水腫或臨床強烈懷疑＋HLA-B27 → **非放射學型 axial SpA**\n3. **周邊型**：不對稱下肢大關節、**肌腱附著點炎**（跟腱、足底筋膜）、**香腸指** → 再找**乾癬**、**前驅感染**、**IBD**\n4. 共同點：**RF 陰性**（血清陰性）、**HLA-B27**、**急性前葡萄膜炎**\n5. 治療：**NSAID 第一線** → 無效改 **anti-TNF 或 anti-IL-17**；csDMARD（SSZ、MTX）**只對周邊關節**有效"
+        }
+      ]
+    },
+    {
+      "title": "總論與僵直性脊椎炎（axial SpA）　★ 9 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- SpA 的**最起始病灶是肌腱附著點（enthesis）**：肌腱、韌帶附著骨頭處（跟腱、足底筋膜）；AS 主要侵犯 enthesis（不是 bony end plate）\n- 與 RA 一樣會滑膜炎、骨侵蝕，但 **RF 陰性**；分 **axial**（放射學型＝AS、非放射學型）與 **peripheral**（乾癬性、反應性、IBD 相關）\n- **HLA-B27**：多數 AS 陽性（FC 約 90%）；但**陰性不能排除**、陽性也不能確診；HLA-B27 陽性者約 5% 會得 axSpA，一等親有病者升到約 20%（Harrison）\n- **好發 20–30 歲**；放射學型男:女約 2:1（FC 3:1）；非放射學型約 1:1\n- **發炎性下背痛**：< 45 歲起病、慢性 > 3 個月、**運動改善、休息不改善**、**下半夜痛**、晨僵 > 30 分鐘\n- **薦腸關節炎**是最早的影像表現：**雙側對稱**；X 光分級 0–4（2 級以上雙側或 3 級以上單側＝modified New York）；早期看 **MRI（STIR 骨髓水腫）**\n- 脊椎：椎體**方形化** → **韌帶骨贅（syndesmophyte）** → **竹竿脊椎**\n- **Schober test**：腰椎活動度；胸廓擴張受限\n- **最常見的關節外表現：急性前葡萄膜炎**（約 40%；**單側、急性、前段**）→ **局部類固醇**\n- 其他：IBD（10%）、乾癬（10%）、骨鬆、心臟傳導阻滯、主動脈瓣閉鎖不全、肺尖纖維化、IgA 腎病、類澱粉沉積\n- 治療：運動、物理治療；**NSAID 第一線**（足量 4 週無效再升級）→ **anti-TNF 或 anti-IL-17**；JAK 抑制劑用於 TNF 失敗者；**SSZ、MTX 只對周邊關節有效**、對脊椎無效；**anti-TNF 不需併用 MTX**；**全身類固醇效果差**，局部注射可用於周邊關節"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h374-3.png",
+          "label": "圖 374-3 放射學型 axial SpA",
+          "caption": "A 雙側薦腸關節炎（modified New York 3 級，硬化與侵蝕）；B 頸椎側面 X 光：韌帶骨贅與關節黏連。",
+          "explain": "A 看薦腸關節兩側骨頭變白（硬化）、關節面邊緣被啃蝕——**雙側對稱**是 AS 的特徵（乾癬性、反應性常不對稱）。B 椎體之間被骨橋連起來，長期下去就是竹竿脊椎。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "發炎性下背痛（SpA）",
+            "機械性下背痛"
+          ],
+          "rows": [
+            [
+              "起病年齡",
+              "**< 45 歲**",
+              "任何年齡"
+            ],
+            [
+              "起病",
+              "慢慢",
+              "常較急"
+            ],
+            [
+              "活動",
+              "**改善**",
+              "加重"
+            ],
+            [
+              "休息",
+              "**不改善**、下半夜痛醒",
+              "改善"
+            ],
+            [
+              "晨僵",
+              "**> 30 分鐘**",
+              "短"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 SpA 會「越長越硬」，RA 卻是「越吃越爛」？**\n- RA 的戰場在**滑膜** → 血管翳侵蝕軟骨與骨頭 → 關節破壞、變形\n- SpA 的戰場在**肌腱附著點** → 發炎後啟動**修復與新骨形成**（Harrison：前列腺素 E2、IL-17、IL-22 參與）→ 韌帶骨化、韌帶骨贅、關節黏連\n- 所以 AS 的終點是**黏連（ankylosis）**，不是破壞\n- IL-17 是 SpA 的關鍵細胞激素 → anti-IL-17 對 AS 有效（但 **IBD 活動期禁用** anti-IL-17）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「HLA-B27 陰性就不是 AS」→ **錯**；「AS 大多數 HLA-B27 陽性」→ **對**；AS 常見眼睛表現是**葡萄膜炎**（不是結膜炎）；男性較多\n- 對診斷 AS 最有幫助 → **X 光雙側對稱薦腸關節炎**（HLA-B27 陽性、老人下背痛、胸廓擴張痛都不夠）\n- FC 106 年 AS 題：(C)「一般人 20% HLA-B27 陽性會出現 AS」與 (D)「HLA-B27 在北美印第安人盛行率遠高於台灣原住民」都給分\n- AS 患者突然左眼腫脹、怕光、視力模糊（急性前葡萄膜炎）→ **局部類固醇**\n- 55 歲下背痛＋晨僵 > 30 分鐘 2 年、骨盆 X 光正常、曾有跟腱炎 → **axial SpA（非放射學型）**，不是 AS（X 光要有薦腸關節炎）\n- 22 歲膝腫痛、下半夜下背痛、葡萄膜炎 → **骨盆腔 X 光**\n- AS 治療：「SSZ 對脊椎比較有效」「anti-TNF 只對周邊有效」「MTX 每人都要併用 anti-TNF」→ 都**錯**；**NSAID 第一線 → 對**\n- 前言題：「AS—bony end plate」是錯誤配對 → AS 侵犯 **enthesis**；RA—滑膜、OA—軟骨、痛風—關節腔"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 美國一般人 HLA-B27 約 6%；歐洲由南往北增加\n- 只有約 15% 的「發炎性下背痛」病人真的有中軸發炎 → 要排除機械性背痛與 fibromyalgia\n- ESR、CRP 只在 30–40% 活動期病人升高\n- 約 50% 非放射學型在 20 年內進展成放射學型；< 10% 變成竹竿脊椎\n- 生物製劑或 JAK 抑制劑前篩**結核、B 肝、C 肝**\n- 下肢承重肌腱附著點不要局部注射類固醇（斷裂風險）\n- 2009 ASAS axial SpA：背痛 > 3 個月、< 45 歲起病，「影像薦腸關節炎＋≥ 1 SpA 特徵」或「HLA-B27＋≥ 2 SpA 特徵」"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.374 p.2879–2890（Fig.374-2、374-3）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "前言 p.14；戊、SpA 講義 p.99–103"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "戊、SpA 考題 p.108–111"
+        }
+      ]
+    },
+    {
+      "title": "乾癬性關節炎與反應性關節炎（peripheral SpA）　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **乾癬性關節炎（PsA）**：男女相當；**60–70% 先有乾癬**、約 20% 先有關節炎\n- 基因：**HLA-Cw6（HLA-C*06）與乾癬**（尤其早發型、guttate）最相關；HLA-B27 約 20% PsA\n- 關節：**DIP 侵犯**（和指甲病變相關）、**不對稱**、可侵犯脊椎與**不對稱**薦腸關節；X 光 **pencil-in-cup**；嚴重型 arthritis mutilans\n- **香腸指（dactylitis）**、**肌腱附著點炎**（足底筋膜、跟腱）\n- **指甲**：點狀凹陷（pitting）、甲剝離、甲下角化；PsA 約 90% 有指甲病變\n- 眼睛：結膜炎；葡萄膜炎多為**雙側、慢性、後段**（AS 是急性前段單側）\n- 2006 **CASPAR**：發炎性關節／脊椎／肌腱附著點病變＋以下 ≥ 3 分：乾癬（現在 2 分、病史或家族史 1 分）、指甲病變、**RF 陰性**、香腸指、關節旁新骨形成\n- 治療：NSAID；**MTX、SSZ**（周邊關節）；**anti-TNF**（皮膚與關節都改善、減緩進展）；**anti-IL-12/23（ustekinumab）、anti-IL-17**\n- **反應性關節炎（ReA）**：感染後 1–4 週；**腸胃**（Salmonella、Shigella、Yersinia、Campylobacter）或**泌尿生殖**（**Chlamydia trachomatis**）；HLA-B27 相關；年輕男性\n- ReA 表現：**不對稱下肢**大關節炎、肌腱附著點炎、香腸指；**尿道炎**、**結膜炎**或葡萄膜炎；**環狀龜頭炎**、**膿漏性角皮症**；多數 3–5 個月緩解、約 15% 慢性\n- ReA 治療：NSAID；持續性 → SSZ"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "AS",
+            "PsA",
+            "ReA"
+          ],
+          "rows": [
+            [
+              "關節",
+              "中軸＋下肢大關節",
+              "**DIP**、不對稱、香腸指",
+              "**不對稱下肢**"
+            ],
+            [
+              "薦腸關節",
+              "**雙側對稱**",
+              "不對稱",
+              "不對稱（晚期）"
+            ],
+            [
+              "皮膚指甲",
+              "—",
+              "**乾癬、指甲凹陷**",
+              "環狀龜頭炎、膿漏性角皮症"
+            ],
+            [
+              "眼睛",
+              "**急性前段單側葡萄膜炎**",
+              "雙側慢性後段葡萄膜炎、結膜炎",
+              "**結膜炎**、葡萄膜炎"
+            ],
+            [
+              "誘因",
+              "—",
+              "—",
+              "**腸胃或泌尿生殖感染**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼乾癬性關節炎特別愛侵犯 DIP？**\n- Harrison：**指甲床與 DIP 關節緊密相連**（共用肌腱附著點的解剖結構）\n- 所以指甲病變（凹陷、甲剝離）常和 DIP 關節炎一起出現\n- 看到 DIP 關節炎，先分：**OA**（沒有明顯紅腫熱痛、Heberden 結節）、**痛風**（痛風石）、**PsA**（指甲病變、乾癬、香腸指）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 35 歲非淋菌性尿道炎治癒 4 週後膝、踝、薦椎關節炎＋結膜炎、葡萄膜炎、手掌腳底丘疹 → **反應性關節炎**（Chlamydia）；「病人發生葡萄球菌心內膜炎與化膿性關節炎」→ **錯**\n- 乾癬病人較常見的基因 → **HLA-Cw*06**（不是 B27、DR4、A2）\n- 61 歲乾癬 7 年後手指腫脹像香腸、DIP 發炎、指甲變厚易脆 → **乾癬性關節炎**\n- 30 歲男性 DIP 紅腫熱痛 3 週＋下肢突起脫屑紅疹塊 → **乾癬性關節炎**\n- FC 104 年眼病變配對題：(B) 或 (D) 或 (BD) 均給分\n- 超音波最適合診斷 → **腱鞘炎**（超音波對骨頭穿透力差）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸",
+          "text": "- 誘發乾癬的藥物：β 阻斷劑、lithium、抗瘧藥（FC）；鏈球菌感染與 guttate 乾癬相關\n- Harrison：anti-IL-17A 在活動性 IBD 禁用（IL-17 有保護腸道屏障的作用）；IL-23 與 IL-17 抑制劑對 PsA 都有效\n- IBD 相關關節炎見〈IBD／IBS〉；淋菌性關節炎與化膿性關節炎見〈軟組織、骨與關節感染〉"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.374 p.2891–2893"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "戊、SpA 講義 p.103–107"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "戊、SpA 考題 p.108–112"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 104 年）：22 歲男性右膝腫痛一個多月；半年來常睡到下半夜因下背痠痛醒來；上星期突然眼痛、視力模糊，診斷葡萄膜炎",
+          "text": "1. **發炎性下背痛**：年輕、下半夜痛醒\n2. **周邊**：單側下肢大關節（膝）\n3. **關節外**：急性葡萄膜炎（多為前段、單側）\n4. **最有幫助**：**骨盆腔 X 光**看薦腸關節炎（X 光正常 → MRI）；HLA-B27 輔助\n5. **治療**：NSAID 第一線；葡萄膜炎 → 局部類固醇、眼科；NSAID 無效 → anti-TNF 或 anti-IL-17"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 112 年）：35 歲男性非淋菌性尿道炎治癒約 4 週後，膝、踝、薦椎關節炎，結膜炎與葡萄膜炎，手掌與腳部丘疹",
+          "text": "1. **時間**：感染後 1–4 週\n2. **三聯**：關節炎＋尿道炎（前驅）＋結膜炎\n3. **皮膚**：膿漏性角皮症\n4. **診斷**：**反應性關節炎**；前驅病原 **Chlamydia trachomatis**；HLA-B27 相關\n5. **排除**：化膿性關節炎（關節液培養）；治療 NSAID，持續 → SSZ"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第4冊 OCR 整理，看不清處已標明；題號為本篇重編。Q1 原在 FC 前言。"
+        },
+        {
+          "type": "heading",
+          "text": "總論與 AS（§總論與僵直性脊椎炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：下列風濕病主要侵犯的組織之解剖構造配對中，哪一項錯誤？（A RA—synovium B AS—bony end plate C OA—cartilage D Gout—joint space）（FC 100 年）",
+          "text": "**答：(B)。** AS 的特徵是肌腱附著點炎（跟腱炎、足底筋膜炎）。原題在 FC 前言。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：目前認為脊椎關節炎最起始之病灶為何處？（A 軟骨 B 肌腱附著點 C 硬骨 D 滑膜）（FC 111 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：有關僵直性脊椎炎的治療，下列何者正確？（A sulfasalazine 對脊椎發炎比較有效 B anti-TNF 只對周邊關節炎有效，對脊椎發炎沒有明顯幫助 C NSAID 是第一線藥物 D MTX 對於輔助 anti-TNF 治療 AS 很重要，最好每個病人都要併用）（FC 109 年）",
+          "text": "**答：(C)。** SSZ 對周邊關節較有效；anti-TNF 是 NSAID 無效後的重要藥物；併用 MTX 沒有額外好處。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：有關僵直性脊椎炎，下列敘述何者正確？（A HLA-B27 陰性就不是 AS B 結膜炎是 AS 常見的眼睛表現 C AS 病人大多數是 HLA-B27 陽性 D AS 病人女性比較多）（FC 109 年）",
+          "text": "**答：(C)。** 眼睛常見是葡萄膜炎；男性較多。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：下列何種發現對診斷 ankylosing spondylitis 最有幫助？（A positive HLA-B27 B 老年人下背痛病史 C 胸廓擴張時疼痛 D X 光雙側對稱性薦腸關節炎）（FC 107 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：有關僵直性脊椎炎之敘述，下列何者錯誤？（C、D 選項 OCR 部分不清）（A HLA-B27 陽性者較陰性者易出現葡萄膜炎 B HLA-B27 陽性者較陰性者家族傾向較高 C 一般人口中 20% 之 HLA-B27 陽性者可出現 AS D HLA-B27 在北美印第安人盛行率遠高於臺灣原住民）（FC 106 年）",
+          "text": "**答：(C)、(D) 皆給分。** Harrison：HLA-B27 陽性者約 5% 得 axSpA。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：罹患僵直性脊椎炎的患者突覺左眼腫脹、怕光及視力模糊，首選治療藥物？（A methotrexate B hydroxychloroquine C local glucocorticoid D azathioprine）（FC 105 年）",
+          "text": "**答：(C)。** 急性前葡萄膜炎。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：55 歲男性下背痛伴隨晨間僵硬（> 30 分鐘）兩年，骨盆 X 光無明顯異常，曾有左跟腱發炎病史。最可能的疾病？（A 僵直性脊椎炎 B 中軸脊椎關節炎 C 退化性關節炎 D 乾癬性關節炎）（FC 105 年）",
+          "text": "**答：(B)。** X 光沒有薦腸關節炎 → 非放射學型 axial SpA。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：22 歲男性右膝關節腫痛一個多月，半年來常睡到下半夜因下背痠痛醒來，上星期突然眼痛、視力模糊，診斷為葡萄膜炎。下列哪一種檢查對診斷最有幫助？（A 骨盆腔 X 光 B 右膝 X 光 C RF 與 ANA D 右膝關節液檢查）（FC 104 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "heading",
+          "text": "乾癬性與反應性（§peripheral SpA）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：35 歲病人兩天尿道分泌物與灼熱痛，診斷 nongonococcal urethritis；治癒約四週後出現膝、踝和薦椎部關節炎，同時有結膜炎與葡萄膜炎、手掌與腳部丘疹。下列敘述何者錯誤？（A 病人發生葡萄球菌心內膜炎和化膿性關節炎 B 病人發生 reactive arthritis C 先前的尿道炎與後續病症最可能和 Chlamydia trachomatis 相關 D 發生這些併發症的病人超過 80% 帶有 HLA-B27）（FC 112 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：乾癬病人較常出現下列何種基因？（A HLA-A2 B HLA-B27 C HLA-Cw*06 D HLA-DR4）（FC 110 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：61 歲乾癬病患，7 年後兩側手指逐漸腫脹如香腸指，遠端指間關節發炎，指甲變厚易脆（本篇無附圖）。最可能的診斷？（A osteoarthritis B rheumatoid arthritis C fungal infection D psoriatic arthritis）（FC 106 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：30 歲男病人左手第 2、3 指及右手第 3、4 指遠端指間關節紅腫熱痛 3 星期，兩側下肢皮膚出現許多突出會脫屑的紅疹塊。最可能的診斷？（A 類風濕性關節炎 B 細菌性關節炎 C SLE D 乾癬性關節炎）（FC 106 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：有關風濕免疫疾病合併眼病變，下列何種組合最正確？（選項 OCR 嚴重缺損）（A RA 合併葡萄膜炎、SLE 合併視網膜病變 B RA 合併鞏膜炎、原發乾燥症合併乾眼 C AS 合併後房葡萄膜炎、SLE 合併視網膜病變 D PsA 合併前房葡萄膜炎（OCR 推定））（FC 104 年）",
+          "text": "**答：(B) 或 (D) 或 (BD) 均給分。** FC 講義：Behçet 全葡萄膜炎；AS 急性前段單側；PsA 雙側慢性後段；ReA 結膜炎；RA、血管炎鞏膜炎；SLE、血管炎視神經炎。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：超音波最適合用來診斷下列何種肌肉骨骼疾病？（A 轉移性骨病灶 B 慢性骨感染 C 缺血性骨壞死 D 腱鞘炎）（FC 104 年）",
+          "text": "**答：(D)。** 超音波對骨頭穿透力不佳。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主題",
+            "速記"
+          ],
+          "rows": [
+            [
+              "共同",
+              "肌腱附著點最先；RF 陰性；HLA-B27；急性前葡萄膜炎"
+            ],
+            [
+              "AS",
+              "年輕男性；發炎性下背痛；雙側對稱薦腸關節炎；syndesmophyte、竹竿；Schober"
+            ],
+            [
+              "nr-axSpA",
+              "X 光正常、MRI 骨髓水腫或 HLA-B27＋臨床"
+            ],
+            [
+              "治療",
+              "NSAID → anti-TNF／anti-IL-17（→ JAK）；SSZ、MTX 只對周邊；葡萄膜炎局部類固醇"
+            ],
+            [
+              "PsA",
+              "DIP、香腸指、指甲凹陷、pencil-in-cup；HLA-C*06；CASPAR；MTX、anti-TNF、IL-12/23、IL-17"
+            ],
+            [
+              "ReA",
+              "感染後 1–4 週（Chlamydia、腸胃菌）；不對稱下肢；尿道炎＋結膜炎；環狀龜頭炎、膿漏性角皮症"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

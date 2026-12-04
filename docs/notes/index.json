@@ -593,6 +593,13 @@
         {
           "id": "rheum-vasculitis",
           "name": "Vasculitis：血管炎（大、中、小血管、ANCA 相關與 Behçet）"
+        },
+        {
+          "heading": "關節炎"
+        },
+        {
+          "id": "rheum-spa",
+          "name": "Spondyloarthritis：僵直性脊椎炎、乾癬性關節炎與反應性關節炎"
         }
       ]
     },
