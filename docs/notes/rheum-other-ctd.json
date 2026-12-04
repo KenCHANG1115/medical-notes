@@ -1,0 +1,600 @@
+{
+  "id": "rheum-other-ctd",
+  "title": "Other CTD：乾燥症、全身性硬化症、皮肌炎／多發性肌炎與 MCTD",
+  "title_en": "Other Connective Tissue Diseases: Sjögren's, Systemic Sclerosis, Dermatomyositis/Polymyositis & MCTD",
+  "title_zh": "其他結締組織病：乾燥症、全身性硬化症、皮肌炎／多發性肌炎與混合結締組織病",
+  "specialty": "免疫風濕科",
+  "sources": [
+    "Harrison's 22e - Ch.372 Systemic Sclerosis (p.2859-2876)；Ch.373 Sjögren's Disease (p.2876-2879)；Ch.377 Inflammatory Myopathies (p.2909-2917)",
+    "First Choice 醫學(三) 第4冊 - 丙、其他結締組織病 (講義 p.57-80；考題 p.57-81，21 題)"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "rheum-sle-aps",
+      "name": "SLE & APS：紅斑性狼瘡與抗磷脂症候群"
+    },
+    {
+      "id": "rheum-ra",
+      "name": "Rheumatoid Arthritis：類風濕性關節炎"
+    },
+    {
+      "id": "nmj-muscle",
+      "name": "NMJ & Muscle：重症肌無力、肌肉失養症、肌炎與週期性麻痺"
+    },
+    {
+      "id": "chest-ild-occupational",
+      "name": "Chest (六)：間質性肺病與職業肺病——IPF、過敏性肺炎、塵肺症、石綿與類肉瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 21 題｜最常考：乾燥症的 anti-SSA/SSB、Schirmer、非侵蝕性關節炎、淋巴瘤；全身性硬化症分 limited（anti-centromere、CREST、PAH）與 diffuse（Scl-70、ILD、腎危象）、食道最常侵犯、TGF-β、腎危象用 ACEI；皮肌炎皮疹與癌症、各種肌炎的鑑別；MCTD＝anti-U1 RNP\n1. **每個病都有「招牌器官＋招牌抗體」**，先抓這兩個：\n   - **乾燥症**：淚腺唾液腺（口乾眼乾）＋ **anti-Ro/SSA、anti-La/SSB**\n   - **全身性硬化症**：皮膚變硬＋**雷諾氏**；limited ＝ **anti-centromere**、diffuse ＝ **anti-Scl-70（topoisomerase I）**、**anti-RNA pol III**（腎危象）\n   - **皮肌炎／多發性肌炎**：**近端肌無力**＋皮疹（heliotrope、Gottron）＋ **anti-Jo-1**（ILD）、**anti-TIF1-γ**（癌症）、**anti-MDA5**（快速惡化 ILD）\n   - **MCTD**：SLE＋SSc＋肌炎＋RA 的混合 ＋ **高效價 anti-U1 RNP**\n2. 再看**會致命的器官**：乾燥症 → 淋巴瘤；硬皮症 → ILD、PAH、腎危象；皮肌炎 → 癌症、ILD；MCTD → 肺高壓\n3. 治療依器官：乾燥症多是症狀治療；硬皮症 ILD 用 MMF 或 cyclophosphamide、腎危象用 **ACEI**；肌炎用**類固醇**＋免疫抑制劑"
+        }
+      ]
+    },
+    {
+      "title": "乾燥症（Sjögren's）　★ 7 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **中年女性**（女:男 10–20:1）；原發，或**續發**於其他結締組織病（**最常見是 RA**）；Harrison 22e 已改稱 **Sjögren's disease**\n- 機轉：外分泌腺的**淋巴球浸潤（以 CD4+ T 細胞為主）**＋B 細胞過度活化；HLA-DR3\n- **腺體**：**口乾**、**眼乾**（沙粒感）；**腮腺腫大**（原發者常見）；鼻、氣管乾、萎縮性胃炎\n- **腺體外表現約 1/3**：**關節痛／關節炎最常見（約 60%）、非侵蝕性**；雷諾氏（37%，可早於乾燥）；肺（細支氣管、間質性肺炎）；**腎（間質性腎炎 → 遠端 RTA）約 9%**；肝（PBC）；**小血管炎**（紫斑、冷凝球蛋白血症）；周邊神經病變\n- **淋巴瘤**：**所有自體免疫病中風險最高**；多為**結外、低惡性度、邊緣區 B 細胞淋巴瘤（MALT）**；危險因子：**腮腺持續腫大**、**紫斑**、**低 C4**、**冷凝球蛋白**、單株免疫球蛋白、白血球低下\n- 檢查：**anti-Ro/SSA、anti-La/SSB**、ANA、RF（約 2/3）；**Schirmer test**（淚液分泌，≤ 5 mm/5 分鐘）；ocular staining；**唾液腺切片（focus score ≥ 1）**；排除 **C 肝、HIV**、類肉瘤、IgG4、頭頸放射治療、GVHD\n- 治療：人工淚液、喝水；**pilocarpine 5 mg tid**、**cevimeline 30 mg tid** 促進分泌；關節：**HCQ**、MTX；**RTA → 補 bicarbonate**；**血管炎、系統性侵犯 → 類固醇＋免疫抑制劑（rituximab）**；淋巴瘤依淋巴瘤治療"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "2016 ACR/EULAR 分類（FC 講義；Harrison Fig.373-3）",
+            "分數"
+          ],
+          "rows": [
+            [
+              "唇腺切片 focus score ≥ 1",
+              "3"
+            ],
+            [
+              "**anti-Ro/SSA** 陽性",
+              "3"
+            ],
+            [
+              "Ocular staining score ≥ 5（或 van Bijsterveld ≥ 4）",
+              "1"
+            ],
+            [
+              "**Schirmer ≤ 5 mm/5 分鐘**",
+              "1"
+            ],
+            [
+              "未刺激唾液流量 ≤ 0.1 mL/分鐘",
+              "1"
+            ],
+            [
+              "**≥ 4 分**分類為乾燥症（先排除上述其他病因）",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **「最常見的腺體外表現」FC 講義與 Harrison 不同**\n- FC 講義：腎小管酸中毒（RTA type 1）是腺體外併發症中最常見\n- Harrison Table 373-1：**關節痛／關節炎約 60%** 最常見，雷諾氏 37%、肺 14%、**腎約 9%**（間質性腎病多無症狀）\n- FC 111 年題「大於半數病人有明顯腎臟侵犯」→ 錯（兩本書都同意腎臟侵犯不多）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼乾燥症最容易得淋巴瘤？**\n- 腺體裡長期有 B 細胞被持續刺激、甚至形成生發中心\n- 長期增生的 B 細胞累積基因突變 → 某一株失控 → **邊緣區 B 細胞淋巴瘤**（就在發炎的唾液腺裡）\n- 所以腮腺一直腫、出現紫斑或冷凝球蛋白、C4 變低（B 細胞過度活化的指標）→ 要想到淋巴瘤"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 乾燥症唾液腺浸潤以 **CD4+** 為主（**CD8+ 是 HIV 的乾燥症狀**）；HLA 是 **DR3**（DR5 是 HIV 相關）\n- 乾燥症關節炎**大多非侵蝕性**\n- 30 歲口乾眼乾半年、Schirmer 確認乾眼 → 先**驗 anti-SSA/SSB**，不要直接上類固醇、cyclophosphamide、rituximab\n- 56 歲手指膝關節痛、口乾眼乾、腮腺腫 → 最不會陽性的是 **anticardiolipin**（RF、ANA、anti-SSA/SSB 都可能陽性）\n- 乾燥症最可能出現的腫瘤 → **非何杰金氏淋巴瘤**\n- 檢測淚腺分泌功能最常用 → **Schirmer test**\n- 合併血管炎 → **類固醇＋免疫抑制劑**；淋巴瘤**不是**高劑量類固醇就好；雷諾氏用 **CCB**，不是 NSAID；一般關節炎用 NSAID、HCQ，anti-TNF 不是首選"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 「自體免疫上皮炎」：淋巴球圍繞上皮組織（肺、腎、肝）\n- 偶有 anti-centromere（像 limited SSc）、AMA（肝膽侵犯）、anti-CCP（關節炎）\n- PD-1/PD-L1 免疫檢查點抑制劑可誘發乾燥症\n- 淋巴瘤疑慮可用 FDG-PET/CT 排除\n- 續發性乾燥症：約 10% RA 病人有"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.373 p.2876–2879（Table 373-1～373-3、Fig.373-2～373-3）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 講義 p.57–61"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 考題 p.61–64"
+        }
+      ]
+    },
+    {
+      "title": "全身性硬化症（SSc）　★ 9 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 女性多、30–50 歲；三大病理：**血管病變**、**自體免疫**、**纖維化**（**TGF-β** 是纖維化核心，刺激纖維母細胞製造膠原）\n- **皮膚增厚**是和其他結締組織病最大的分別：從手指遠端往近端\n- **雷諾氏現象**：**最早、最常見**（約 98–99%）；續發性 → 甲褶微血管變粗、扭曲、出血、**脫落（dropout）**；治療：保暖、**dihydropyridine CCB**、**ARB（losartan）**（**ACEI 對雷諾氏無效**）、PDE5 抑制劑、bosentan（減少新的指尖潰瘍）\n- **Limited（lcSSc）**：皮膚只到**手肘、膝蓋以下**與臉；病程慢；**anti-centromere**；**CREST**（皮下**鈣化**、雷諾氏、**食道**運動障礙、**指端硬化**、**微血管擴張**）；晚期 **PAH**；腎危象、嚴重 ILD 少見\n- **Diffuse（dcSSc）**：超過手肘膝蓋、**軀幹**；進展快；**anti-Scl-70（topoisomerase I）→ ILD**；**anti-RNA polymerase III → 腎危象**、廣泛皮膚、關節攣縮、肌腱摩擦音\n- **最常侵犯的內臟：腸胃道（食道）**——下 2/3 平滑肌（上 1/3 骨骼肌保留）→ 逆流、吞嚥困難；胃竇血管擴張（**GAVE、西瓜胃**）\n- **肺**：**ILD 是主要死因之一**（dcSSc 65%）；**PAH** 約 15%、預後很差（占死亡 30%）→ **每年篩檢**\n- **腎危象**：加速型高血壓＋急性腎損傷、**高腎素**；dcSSc、早期（4 年內）、anti-RNA pol III、**類固醇**是危險因子 → **ACEI（短效、逐步調高）**；**避免類固醇（< 10 mg/天）**與腎毒性藥"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h372-8.png",
+          "label": "圖 372-8 指端硬化（sclerodactyly）",
+          "caption": "侷限型 SSc：手指腫脹、變硬，近端指間關節固定屈曲攣縮。",
+          "explain": "手指背面的橫紋消失、皮膚緊繃發亮，手指伸不直——皮膚與肌腱纖維化造成。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h372-9.png",
+          "label": "圖 372-9B 臉部微血管擴張",
+          "caption": "SSc 病人臉上的多處點狀、斑塊狀微血管擴張。",
+          "explain": "CREST 的 **T**（telangiectasia）。Harrison：微血管擴張的數目與微血管病變（包括 PAH）的嚴重度相關。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Limited（lcSSc）",
+            "Diffuse（dcSSc）"
+          ],
+          "rows": [
+            [
+              "皮膚範圍",
+              "手肘、膝蓋以下、臉",
+              "超過肘膝、**軀幹**"
+            ],
+            [
+              "進展",
+              "慢（雷諾氏後數年）",
+              "快（數週到數月）"
+            ],
+            [
+              "抗體",
+              "**anti-centromere**",
+              "**anti-Scl-70**、**anti-RNA pol III**"
+            ],
+            [
+              "主要器官風險",
+              "**PAH**（晚期）、指端潰瘍、鈣化",
+              "**ILD**、**腎危象**、心臟、關節攣縮"
+            ],
+            [
+              "預後",
+              "較好",
+              "較差"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **SSc 相關 ILD：FC 選 cyclophosphamide，Harrison 22e 偏好 MMF**\n- FC 104 年「對硬皮症早期 ILD 效果最佳」→ **cyclophosphamide**（類固醇、HCQ、D-penicillamine 效果都不佳）\n- Harrison：cyclophosphamide 與 **MMF 都能減緩肺功能下降**；cyclophosphamide 副作用較多 → **一般偏好 MMF**；持續惡化 → 加**抗纖維化藥 nintedanib**；tocilizumab 對早期 ILD 也有角色\n- 作答：四個選項中依 FC 選 cyclophosphamide；臨床上第一線常用 MMF"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼腎危象要用 ACEI，而且不能給類固醇？**\n- 腎內弓狀與小葉間動脈內膜增生、阻塞 → 腎血流下降 → **腎素大量分泌** → angiotensin II 讓血管更收縮 → **惡性循環**、加速型高血壓\n- **ACEI 正好切斷這個循環**：ACEI 出現前短期存活 < 10%，之後大幅改善\n- 類固醇會誘發腎危象（機轉未完全清楚）→ 高風險病人只在必要時用、劑量 < 10 mg/天"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 快速進展的 ILD → **diffuse**；關節攣縮、腎危象也多見於 **diffuse**；**皮下鈣化 → limited**（Harrison：最常見於長期 anti-centromere 陽性的 lcSSc）\n- 侷限型的特性 → **ILD 進展較慢**；皮膚進展快、Scl-70 陽性是 diffuse\n- 「原發性雷諾氏症狀較嚴重」→ **錯**；原發的較輕、無組織壞死、ANA 陰性\n- > 50 歲新發雷諾氏 → 想動脈粥狀硬化等續發原因\n- 47 歲口渴、冬天手指變白變紫、手部微血管擴張、吞嚥障礙、ANA centromere、anti-centromere 高 → **CREST**\n- 74 歲多發性骨髓瘤緩解後，冬天手指變白變紫、耳朵皮膚壞死 → 驗 **cryoglobulins**（第一型冷凝球蛋白血症）\n- ANA 型態與 SSc 最相關 → **centromere**\n- 刺激纖維母細胞產生大量膠原 → **TGF-β**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 2013 ACR/EULAR 分類：雙手皮膚增厚超過 MCP **單項 9 分**即可分類；其他：手指腫或指端硬化、指尖潰瘍或凹疤、微血管擴張、甲褶異常、PAH 或 ILD、雷諾氏、SSc 抗體；≥ 9 分\n- 約 10% 為 SSc sine scleroderma（無皮膚硬化）\n- 腎危象約 10% 血壓正常（預後差）；肌腱摩擦音、心包積液、新出現的貧血與血小板低下是前兆；最多 2/3 需透析，30–50% 之後可脫離\n- 腸胃：小腸細菌過度增生（腹脹、腹瀉、吸收不良）→ 輪替抗生素；避免 Nissen 胃底摺疊術\n- PAH：endothelin 受體拮抗劑（bosentan）或 PDE5 抑制劑（sildenafil）開始；riociguat、selexipag、prostacyclin\n- D-penicillamine：隨機試驗無效\n- 選擇性 β 阻斷劑（metoprolol）可誘發血管痙攣"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.372 p.2859–2875（Table 372-1、372-4、372-5；Fig.372-8、372-9）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 講義 p.64–68"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 考題 p.57、68–71"
+        }
+      ]
+    },
+    {
+      "title": "皮肌炎、多發性肌炎與其他發炎性肌病變　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **對稱性近端肌無力**（梳頭、爬樓梯、從椅子站起）；吞嚥困難（**食道上 1/3 骨骼肌**；SSc 是下 2/3 平滑肌）；眼外肌、臉部通常不侵犯\n- **皮肌炎（DM）**：成人與**兒童**都會；皮疹：**heliotrope**（上眼瞼紫紅＋水腫）、**Gottron 丘疹／徵象**（**關節伸側**）、**V 字疹**（前胸）、**披肩疹**（上背）、甲周紅斑、**技工手**；**與癌症相關**（台灣：**鼻咽癌**）；切片：**束周萎縮（perifascicular atrophy）**\n- **多發性肌炎（PM）**：幾乎只在成人；切片：**endomysial、perivascular 浸潤，以 CD8+ T 細胞為主**；Harrison：沒有重疊症候群的「純 PM」其實很少，很多被歸為 PM 的其實是 IMNM 或 IBM\n- **包涵體肌炎（IBM）**：**> 50 歲最常見的肌病變**、**男性多**；CK 可正常；類固醇反應差\n- **免疫媒介壞死性肌病變（IMNM）**：**anti-HMGCR**（**statin** 相關，停 statin 不會好；IVIG 單一治療常有效）、anti-SRP（嚴重、心臟）；可能與癌症相關\n- 抗體：**anti-Jo-1（抗合成酶症候群）**：ILD、關節炎、技工手、雷諾氏；**anti-MDA5**：快速惡化 ILD；**anti-TIF1-γ**、**anti-NXP2**：**癌症**；**anti-Mi-2**：典型 DM、類固醇反應好\n- 檢查：**CK 最敏感**；EMG 肌病變型態；肌肉切片；**找癌症**（DM）\n- 治療：**高劑量類固醇** → 免疫抑制劑（azathioprine、MTX、MMF）→ IVIG → rituximab；ILD 活動期積極治療"
+        },
+        {
+          "type": "figure",
+          "src": "figures/rheum/h377-1.png",
+          "label": "圖 377-1 皮肌炎的皮膚表現",
+          "caption": "A Gottron 徵象與丘疹（手指關節伸側）；B 肘部伸側；C 前胸 V 字疹；D 上背披肩疹；E 甲周紅斑與微血管變化。",
+          "explain": "紅疹都在**關節伸側**和**曬得到的地方**——Gottron 在指關節**上面**；SLE 的手指紅疹則在**關節之間**（FC 稱 inverse Gottron）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "DM",
+            "PM",
+            "IBM",
+            "IMNM"
+          ],
+          "rows": [
+            [
+              "族群",
+              "成人＋**兒童**",
+              "成人",
+              "**> 50 歲、男性**",
+              "成人；statin 使用者"
+            ],
+            [
+              "皮膚",
+              "**heliotrope、Gottron**",
+              "無",
+              "無",
+              "無"
+            ],
+            [
+              "分布",
+              "近端",
+              "近端",
+              "**股四頭肌、手指屈肌**（遠端也有）",
+              "近端、嚴重"
+            ],
+            [
+              "切片",
+              "**束周萎縮**",
+              "**CD8+** 包圍肌纖維",
+              "**鑲邊空泡**",
+              "壞死為主、少發炎"
+            ],
+            [
+              "癌症",
+              "**有關**",
+              "較少",
+              "—",
+              "可能"
+            ],
+            [
+              "治療反應",
+              "好",
+              "多數好",
+              "**差**",
+              "anti-HMGCR → IVIG"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼皮肌炎要找癌症？**\n- 成人皮肌炎的**癌症風險較高**，有時肌炎就是腫瘤的副腫瘤表現（Harrison 未詳述機轉）\n- 特定抗體能幫忙分層：**anti-TIF1-γ** 對成人癌症相關 DM 的特異性約 89%、敏感度約 70%；anti-NXP2、anti-SAE 也與癌症相關（Harrison）\n- 台灣 DM 特別要找**鼻咽癌**；其他常見：卵巢、肺、腸胃、乳房"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「DM 以成人為主、PM 成人幼童都可以」→ **錯**（反過來）\n- 「IBM 主要發生在 > 50 歲、女性為主」→ **錯**（男性為主）\n- 「necrotizing myopathy 與惡性腫瘤較無關」→ **錯**\n- PM 切片：endomysial 與 perivascular 發炎、**CD8+** → **對**\n- 「IBM 好發年輕人」「DM 不會有肌肉以外表現」「PM 有強烈家族遺傳」→ 都**錯**；**DM 可能與癌症相關 → 對**\n- 36 歲微燒、上眼瞼與臉頰紅疹、需側身扶持起床 → **皮肌炎**（臉頰紅疹也可侵犯鼻唇溝，和 SLE 不同）\n- **statin** 會引發類似 PM 的表現 → **對**；> 50 歲最常見是 **IBM**；關節攣縮常見於 **SSc**；皮下鈣化常見於 **DM**（Harrison：anti-NXP2 與鈣化相關）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸",
+          "text": "- Bohan & Peter（1975）：對稱近端無力、肌肉酵素上升、EMG 肌病變、切片發炎；DM 另需典型皮疹\n- 2017 EULAR/ACR：加權計分（無切片 ≥ 7.5、有切片 ≥ 8.7 為 definite）\n- 肌病變與神經病變的鑑別、FC 醫學(四)的肌炎題見〈NMJ & Muscle〉\n- Harrison：DM 無癌症時 5 年存活 70–93%；預後差因子：年紀大、ILD、心臟侵犯、延遲治療"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.377 p.2909–2916（Table 377-1、Fig.377-1）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 講義 p.72–77"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 考題 p.77–79"
+        }
+      ]
+    },
+    {
+      "title": "混合結締組織病（MCTD）與重疊症候群　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **SLE＋SSc＋多發性肌炎＋RA** 的部分表現混合；女性、30–40 歲\n- **高效價 anti-U1 RNP**（speckled ANA）是診斷關鍵\n- 常以**雷諾氏＋手指腫脹（puffy fingers）＋肌痛**表現\n- **最常見死因：肺高壓**、間質性肺病\n- 對類固醇反應比 SSc 好、預後較好\n- anti-RNP 陰性 → 未分化結締組織病（UCTD）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "重疊症候群",
+            "抗體"
+          ],
+          "rows": [
+            [
+              "**MCTD**",
+              "**anti-U1 RNP**"
+            ],
+            [
+              "肌炎＋SSc（雷諾氏）",
+              "anti-PM/Scl"
+            ],
+            [
+              "肌炎＋關節炎＋ILD（抗合成酶症候群）",
+              "anti-Jo-1"
+            ],
+            [
+              "RA＋乾燥症",
+              "anti-SSA、SSB、RF、anti-CCP"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 MCTD 要盯肺高壓？**\n- MCTD 有類似 SSc 的血管表現（雷諾氏、手指腫）；FC：最常見死因是肺高壓\n- Harrison Table 372-4：anti-U1 RNP 與 **PAH** 相關\n- PAH 早期沒症狀 → 定期心臟超音波篩檢"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**：診斷 MCTD 最有用的血清標記 → **anti-U1 RNP**（anti-SSA 是乾燥症、anti-Scl-70 是 diffuse SSc、anti-nucleolar 是 SSc）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.372 Table 372-4 p.2864"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 講義 p.79–80"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "丙、其他 CTD 考題 p.81"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 106 年）：56 歲女性兩側手指與膝關節痛 3 個月，兩眼乾澀、常口渴，最近 2 週右側腮腺突然腫大",
+          "text": "1. **口乾＋眼乾＋腮腺腫** → **乾燥症**\n2. **關節痛**：乾燥症最常見的腺體外表現，多非侵蝕性\n3. **會陽性的**：ANA、RF、anti-SSA/SSB；**anticardiolipin 最不會**\n4. **腮腺持續腫大** → 淋巴瘤危險因子，追蹤\n5. **確診**：Schirmer、唾液流量、唇腺切片、anti-Ro；排除 C 肝、HIV"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 107 年）：47 歲女性 3 年來輕度口渴、冬天手指變白變紫、手掌手背微血管擴張，近半年吞嚥困難；ANA 1:160 centromere、anti-centromere 218",
+          "text": "1. **雷諾氏**＋**微血管擴張**＋**食道運動障礙**\n2. **anti-centromere** → **limited SSc**\n3. **診斷**：**CREST 症候群**\n4. **風險**：晚期 **PAH** → 每年心臟超音波；指端潰瘍\n5. **處置**：保暖、CCB 或 ARB 治療雷諾氏；PPI、少量多餐（逆流）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（FC 110 年）：36 歲女性微燒、上眼瞼與臉頰紅疹，近 2 週早上要側身用雙手撐才能起床；ANA 1:40 speckled、補體正常",
+          "text": "1. **近端肌無力**（起床、梳頭、爬樓梯）\n2. **上眼瞼紫紅疹** → heliotrope\n3. **補體正常、ANA 低效價** → 不像 SLE\n4. **診斷**：**皮肌炎**\n5. **下一步**：CK、肌炎抗體（Jo-1、MDA5、TIF1-γ）、EMG／MRI、切片；**找癌症（鼻咽癌）**、肺部 HRCT"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第4冊 OCR 整理，看不清處已標明；題號為本篇重編。本章開頭的 ANCA 題放在〈血管炎〉篇。"
+        },
+        {
+          "type": "heading",
+          "text": "乾燥症（§乾燥症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：有關乾燥症，下列敘述何者最適當？（A 大於半數以上病人會有明顯臨床症狀之腎臟侵犯 B 唾液腺發炎是以 CD8+ T 淋巴球浸潤為主 C 關節炎大部分是屬於 non-erosive D 跟 HLA-DR5 有關）（FC 111 年）",
+          "text": "**答：(C)。** (A) 明顯腎臟侵犯約 5–10%；(B) 以 CD4+ 為主；(D) 與 HLA-DR3 有關（DR5 是 HIV 相關乾燥症狀）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：針對乾燥症合併腺體外表現的治療，下列何者正確？（A 若併發關節炎通常使用 anti-TNF 治療 B 若併發血管炎可使用類固醇與免疫抑制劑治療 C 若併發淋巴癌使用高劑量類固醇治療即可 D 若併發雷諾氏症要使用 NSAID 治療）（FC 109 年）",
+          "text": "**答：(B)。** 一般關節炎用 NSAID、HCQ；淋巴瘤依淋巴瘤方案（化療＋rituximab）；雷諾氏用血管擴張藥（CCB）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：30 歲女性近半年口乾眼乾越來越嚴重，喝很多水也無法改善；眼科經 Schirmer test 確認乾眼症，轉介風濕免疫科。下列何種處置比較恰當？（A 直接使用高劑量類固醇 B 直接使用 cyclophosphamide C 直接使用 rituximab D 先抽血檢驗 anti-SSA/SSB 抗體）（FC 107 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：56 歲婦女兩側手指關節及膝關節疼痛 3 個月，兩眼乾澀、常口渴喝水，最近 2 星期右側腮腺突然腫大。下列哪一項檢驗最不會出現陽性結果？（A rheumatoid factors B ANA C anti-SS-A/SS-B D anticardiolipin IgG 與 IgM）（FC 106 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：診斷原發性乾燥症時，下列哪些條件的組合可以診斷？（①口乾 ②眼乾 ③Schirmer test (+) ④唾液腺切片異常（> 1 focus） ⑤唾液腺功能檢查異常 ⑥抗 SSA 或 SSB 陽性 ⑦關節疼痛；選項組合 OCR 不清）（A–D 為不同組合）（FC 106 年）",
+          "text": "**答：本題一律給分。** 現行 2016 ACR/EULAR 以唇腺切片（3）、anti-Ro/SSA（3）、ocular staining（1）、Schirmer（1）、唾液流量（1）計分，≥ 4 分；關節痛不是分類條件。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：Sjögren's syndrome 病人最有可能出現哪一種腫瘤？（A thymoma B 肺小細胞癌 C 腎細胞癌 D non-Hodgkin's lymphoma）（FC 104 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：懷疑病人有乾眼症時，下列哪種檢查最常用以檢測淚腺分泌功能低下？（A Rose Bengal score B slit lamp examination C Schirmer's test D lacrimal gland biopsy）（FC 103 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "heading",
+          "text": "全身性硬化症（§全身性硬化症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：以免疫螢光法做 ANA 時，下列哪一種染色類型與全身性硬化症最具相關性？（A centromere pattern B peripheral pattern C cytoplasmic pattern D homogenous pattern）（FC 102 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：有關 diffuse 與 limited cutaneous systemic sclerosis 常見臨床表徵比較，下列敘述何者最適當？（A joint contractures 較常出現在 limited 型 B 快速進展的間質性肺炎較常出現在 diffuse 型 C calcinosis cutis 較常出現在 diffuse 型 D scleroderma renal crisis 較常出現在 limited 型）（FC 113 年）",
+          "text": "**答：(B)。** 關節攣縮與腎危象多在 diffuse 型；皮下鈣化多在長期 anti-centromere 陽性的 limited 型。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：關於 Raynaud's phenomenon 的描述，下列何者錯誤？（A 常表現於硬皮症病人 B 原發性的病人常有較嚴重的症狀 C 年紀 50 歲以上，動脈粥狀硬化是常見原因 D 症狀嚴重可使用 dihydropyridine 鈣離子阻斷劑）（FC 112 年）",
+          "text": "**答：(B)。** 原發性雷諾氏症狀較輕、不造成組織損傷。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：相較於瀰漫型硬皮症，下列何者是侷限型硬皮症的特性？（選項部分 OCR 不清）（A 皮膚硬化進展較快 B 間質性肺病進展比較緩慢 C 關節疼痛較嚴重 D 常常出現 anti-topoisomerase I 抗體陽性）（FC 108 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：47 歲女性近三年輕度口渴、掉髮，冬天手指會變白變紫，手掌手背明顯微血管擴張，近半年吞嚥障礙；ANA 1:160 centromere pattern、C3 108、C4 23.5、anti-Scl-70 85（< 120）、anti-centromere 218（< 120）、anti-SSA 128（< 120）、anti-dsDNA 108（< 120）、anti-Sm/RNP 正常。最可能的診斷？（A polymyositis B CREST syndrome C Sjögren's syndrome D SLE）（FC 107 年）",
+          "text": "**答：(B)。** 雷諾氏、微血管擴張、吞嚥障礙（食道）＋anti-centromere。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：全身性硬化症最常侵犯的內臟是：（A 食道 B 心臟 C 腎臟 D 眼睛）（FC 105 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：下列何種藥物對於硬皮症早期之間質性肺病變效果最佳？（A corticosteroid B hydroxychloroquine C D-penicillamine D cyclophosphamide）（FC 104 年）",
+          "text": "**答：(D)。** Harrison 22e：cyclophosphamide 與 MMF 都有效，MMF 副作用較少、一般偏好（見 📌 框）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：在硬皮症之免疫病變中，下列何種細胞激素可明顯影響組織內 fibroblast 產生大量膠原纖維？（A TNF-α B TGF-β C IL-4 D IFN-α）（FC 104 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：74 歲林先生罹患多發性骨髓瘤二年，化學治療後進入緩解期；今年冬天發現雙手手指會變白後變紫，不久右耳皮膚變黑壞死（本篇無附圖）。下列何種檢查對診斷最有幫助？（A cryoglobulins B prothrombin time C ANA D protein electrophoresis）（FC 102 年）",
+          "text": "**答：(A)。** 骨髓瘤的單株免疫球蛋白可形成第一型冷凝球蛋白，低溫沉澱阻塞微血管。"
+        },
+        {
+          "type": "heading",
+          "text": "發炎性肌病變（§皮肌炎、多發性肌炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：有關 inflammatory myopathies 的鑑別診斷，下列何者正確？（A DM 主要以成人為主，PM 成人跟幼童都可以發生 B IBM 主要發生在 > 50 歲病人，且以女性居多 C PM 肌肉切片以 endomysial 與 perivascular inflammation 表現，且以 CD8+ T cells 浸潤為主 D necrotizing myopathy 與惡性腫瘤較無關）（FC 112 年）",
+          "text": "**答：(C)。** DM 成人兒童都有、PM 幾乎只在成人；IBM 以老年男性為主；壞死性肌病變可能與癌症或 statin 相關。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：有關發炎性肌肉病變的敘述，下列何者正確？（A IBM 好發於年輕人 B DM 通常不會有肌肉之外的表現 C PM 通常有強烈的家族遺傳相關 D DM 有可能與癌症相關）（FC 112 年）",
+          "text": "**答：(D)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：36 歲女性自覺微燒，上眼瞼及臉頰有紅疹；近 2 週早上必須側身以雙手扶持起床；血液常規正常；ANA 1:40 speckled、C3 116、C4 9.8、ESR 31、CRP 1.1。最有可能的診斷？（A dermatomyositis B SLE C eczema D photosensitivity）（FC 110 年）",
+          "text": "**答：(A)。** 近端肌無力＋heliotrope；臉頰紅疹可用是否侵犯鼻唇溝與 SLE 蝶形紅斑區分。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：有關多發性肌炎的敘述，下列何者正確？（C 選項 OCR 推定）（A statin 類藥物會引發類似 polymyositis 的表現 B > 50 歲的發炎性肌肉病變中 polymyositis 最常見 C 關節攣縮常發生於 polymyositis D 皮下鈣化常發生於 polymyositis）（FC 108 年）",
+          "text": "**答：(A)。** (B) 是 IBM；(D) 是 DM。"
+        },
+        {
+          "type": "heading",
+          "text": "MCTD（§混合結締組織病）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：診斷混合結締組織疾病時，最有用的血清學標幟為何？（A anti-SSA B anti-U1 RNP C anti-Scl 70 D anti-nucleolar）（FC 103 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "疾病",
+            "抗體",
+            "招牌表現",
+            "致命／重點",
+            "治療重點"
+          ],
+          "rows": [
+            [
+              "乾燥症",
+              "SSA/Ro、SSB/La；RF",
+              "口乾眼乾、腮腺腫、非侵蝕關節炎、RTA",
+              "**MALT 淋巴瘤**",
+              "人工淚液、pilocarpine；HCQ；系統性 → 類固醇＋rituximab"
+            ],
+            [
+              "lcSSc",
+              "**centromere**",
+              "CREST",
+              "PAH",
+              "CCB／ARB（雷諾氏）"
+            ],
+            [
+              "dcSSc",
+              "**Scl-70**、RNA pol III",
+              "軀幹硬化、攣縮、摩擦音",
+              "**ILD**、**腎危象**",
+              "MMF／CYC（ILD）；**ACEI**（腎危象）；避免類固醇"
+            ],
+            [
+              "DM",
+              "Mi-2、**TIF1-γ**、NXP2、**MDA5**",
+              "heliotrope、Gottron、V／披肩疹",
+              "**癌症**（鼻咽癌）、ILD",
+              "類固醇＋免疫抑制劑"
+            ],
+            [
+              "PM",
+              "Jo-1（抗合成酶）",
+              "近端無力、CD8+",
+              "ILD",
+              "同上"
+            ],
+            [
+              "IBM",
+              "—",
+              "> 50 歲男性、股四頭肌與手指屈肌",
+              "治療反應差",
+              "—"
+            ],
+            [
+              "IMNM",
+              "HMGCR（statin）、SRP",
+              "CK 很高",
+              "可能癌症",
+              "IVIG（HMGCR）"
+            ],
+            [
+              "MCTD",
+              "**U1-RNP**",
+              "雷諾氏、手指腫、肌痛",
+              "**PAH**",
+              "類固醇反應好"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

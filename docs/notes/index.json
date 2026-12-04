@@ -582,6 +582,10 @@
         {
           "id": "rheum-ra",
           "name": "Rheumatoid Arthritis：類風濕性關節炎"
+        },
+        {
+          "id": "rheum-other-ctd",
+          "name": "Other CTD：乾燥症、全身性硬化症、皮肌炎／多發性肌炎與 MCTD"
         }
       ]
     },
