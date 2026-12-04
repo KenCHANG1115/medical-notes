@@ -600,6 +600,10 @@
         {
           "id": "rheum-spa",
           "name": "Spondyloarthritis：僵直性脊椎炎、乾癬性關節炎與反應性關節炎"
+        },
+        {
+          "id": "rheum-arthritis-crystal",
+          "name": "Arthritis：關節炎鑑別、退化性關節炎、痛風、CPPD 與感染性關節炎"
         }
       ]
     },

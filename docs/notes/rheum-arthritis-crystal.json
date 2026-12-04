@@ -1,0 +1,459 @@
+{
+  "id": "rheum-arthritis-crystal",
+  "title": "Arthritis：關節炎鑑別、退化性關節炎、痛風、CPPD 與感染性關節炎",
+  "title_en": "Arthritis: Differential Diagnosis, Osteoarthritis, Gout, CPPD & Infectious Arthritis",
+  "title_zh": "關節炎：鑑別、退化性關節炎、痛風、CPPD 與感染性關節炎",
+  "specialty": "免疫風濕科",
+  "sources": [
+    "Harrison's 22e - Ch.382 Approach to Articular Disorders；Ch.383 Osteoarthritis；Ch.384 Gout and Other Crystal-Associated Arthropathies (p.2956-2963)；Ch.135 Infectious Arthritis；Ch.385 Fibromyalgia；Ch.378 Relapsing Polychondritis",
+    "First Choice 醫學(三) 第4冊 - 己、關節炎 (講義 p.115-119；考題 p.120-125，16 題)；其他 (p.147，2 題)"
+  ],
+  "generated": "2026-12-04",
+  "updated": "2026-12-04",
+  "related": [
+    {
+      "id": "rheum-spa",
+      "name": "Spondyloarthritis：僵直性脊椎炎、乾癬性關節炎與反應性關節炎"
+    },
+    {
+      "id": "rheum-ra",
+      "name": "Rheumatoid Arthritis：類風濕性關節炎"
+    },
+    {
+      "id": "skin-soft-tissue-bone-joint",
+      "name": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 18 題（己章 16＋其他 2）｜最常考：關節液判讀（WBC 分級）、痛風的負雙折射針狀結晶、急性發作不新開降尿酸藥、急性發作時尿酸可正常、allopurinol 與 HLA-B5801、CPPD 的正雙折射菱形結晶與 chondrocalcinosis、OA 的 CRP 正常、纖維肌痛發炎指數正常\n1. **先分發炎性或非發炎性、單關節或多關節**\n2. **急性單關節炎 → 一定抽關節液**：WBC、細胞分類、**偏光顯微鏡找結晶**、**革蘭染色與培養**\n3. 關節液 WBC：**< 2,000 非發炎（OA）**；**2,000–50,000 發炎（RA、SLE、痛風）**；**> 50,000 化膿**（但痛風也可很高 → 要培養）\n4. 結晶：**針狀、強負雙折射 → 痛風**；**菱形或棒狀、弱正雙折射 → CPPD（假性痛風）**\n5. 治療：痛風急性期 **NSAID、colchicine、類固醇**；長期 **降尿酸（目標 < 6，有痛風石 < 5）**；OA 以衛教減重與止痛為主；化膿性關節炎 → 抗生素＋引流"
+        }
+      ]
+    },
+    {
+      "title": "關節炎的鑑別與關節液判讀　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **發炎性單關節**：結晶（痛風、CPPD）、感染（細菌、黴菌、結核）\n- **發炎性寡關節（≤ 4）**：血清陰性（乾癬性、反應性）\n- **發炎性多關節**：RA、SLE、**類肉瘤（慢性多關節）**\n- **非發炎性**：OA、外傷、腫瘤；代謝（肢端肥大、血色素沉積症）\n- 依位置：**DIP**：OA、乾癬性、反應性｜**PIP**：OA、SLE、RA、乾癬性｜**MCP**：RA、假性痛風、**血色素沉積症**｜腕：RA、腕隧道"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "關節液（FC 講義）",
+            "正常",
+            "非發炎性",
+            "發炎性",
+            "化膿性"
+          ],
+          "rows": [
+            [
+              "外觀",
+              "清澈",
+              "清澈到黃",
+              "黃、混濁",
+              "**不透明**"
+            ],
+            [
+              "WBC/mm³",
+              "< 200",
+              "**< 2,000**",
+              "**2,000–50,000**",
+              "**> 50,000**"
+            ],
+            [
+              "PMN",
+              "< 25%",
+              "< 25%",
+              "> 50–75%",
+              "**> 90%**"
+            ],
+            [
+              "葡萄糖",
+              "≈ 血糖",
+              "≈ 血糖",
+              "略低",
+              "**很低**"
+            ],
+            [
+              "黏稠度",
+              "高",
+              "**高**",
+              "下降",
+              "低"
+            ],
+            [
+              "代表",
+              "—",
+              "**OA**",
+              "RA、SLE、痛風",
+              "**感染**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼發炎時關節液變「稀」？**\n- 正常關節液靠**玻尿酸**維持高黏稠度\n- 發炎時白血球釋放酵素分解玻尿酸，加上大量細胞與蛋白 → 黏稠度下降、變混濁\n- 所以「黃色透明、很黏、WBC 幾百」＝非發炎性（OA）；「混濁、很稀、WBC 幾萬」＝發炎或感染"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 80 歲膝痛、關節液黏稠、WBC 100、單核球為主 → **OA**\n- 60 歲女性膝腫 2 週、關節液黃色透明、黏稠度高、WBC 250 → **退化性關節炎**（選項 OCR 部分不清）\n- 鑑別組合：**類肉瘤—慢性多關節炎 → 對**；結核性是慢性單關節、病毒性是急性多關節、化膿性是急性單關節\n- 56 歲高血壓用利尿劑，夜間大腳趾、踝、腳背紅腫劇痛，X 光正常 → 診斷最有幫助是 **關節液檢查**（急性期血清尿酸意義有限）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- 痛風急性發作時，IL-6 等發炎介質可讓血清尿酸下降約 2 mg/dL → 發作當下的尿酸值參考價值有限，要看發作前後的值\n- 關節液培養是排除化膿性關節炎的唯一方法；結晶與感染可以同時存在"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.382 p.2938–2949；Ch.384 p.2959"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 講義 p.115–116"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 考題 p.120、122、125"
+        }
+      ]
+    },
+    {
+      "title": "痛風　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 尿酸鈉（MSU）結晶沉積 → 活化 **NLRP3 發炎體 → IL-1β** → 急性發炎\n- 好發：**中年以上男性**、**停經後女性**（停經後發生率**上升**）；**大腳趾（podagra）**＞踝＞膝；**下肢多於上肢**\n- 危險因子：高尿酸、**利尿劑（thiazide）**、aspirin、cyclosporine、酒精、pyrazinamide、ethambutol\n- **急性發作時血中尿酸可以是正常的**（約 1/3）→ 急性期驗尿酸對診斷幫助不大\n- 診斷：關節液偏光顯微鏡 **針狀、強負雙折射**（平行光軸呈黃色、垂直呈藍）、被白血球吞噬；關節液 WBC 數千到數萬；**超音波比 X 光敏感**（FC 詳解）\n- **急性治療**：**NSAID**（一線）、**colchicine**（抑制微管聚合與嗜中性球趨化）、**類固醇**（口服、肌注、關節內；**腎功能不全或消化性潰瘍不能用 NSAID 時**）；難治 → anakinra、canakinumab；不治療 3–10 天也會自癒\n- **急性發作時不要「新開」降尿酸藥**（FC：尿酸波動會讓發作更嚴重）；已在用的**繼續用**\n- **降尿酸治療**：目標 **< 6 mg/dL**（有痛風石 **< 5**）；通常終身\n  - **Xanthine oxidase 抑制劑**：**allopurinol**（**HLA-B5801 → SJS/TEN 等嚴重皮膚反應**；東南亞、台灣漢人帶原率高 → **用前篩檢**；CKD 起始劑量要低）、**febuxostat**（肝代謝，**中度腎功能不全不需調劑量**、HLA-B5801 可用）\n  - **促尿酸排泄劑**：benzbromarone、**probenecid**（**尿酸結石禁用**——會增加尿中尿酸）\n- 遺傳：**HPRT 缺乏（X 染色體）** → 尿酸製造過多；尿酸主要由**腎臟**排出；**腫瘤溶解**預防用 **allopurinol 或 rasburicase**（不是促排泄劑）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼「發作時才開始」降尿酸藥反而會更痛？**\n- 痛風石與關節內的結晶平時被包住；血中尿酸**突然下降**時，結晶表面開始溶解、脫落 → 剛好觸發新的發炎\n- 所以降尿酸藥剛開始的幾個月發作反而變多 → 開始時要從小劑量並**合併預防性 colchicine 或 NSAID**（臨床常規）\n- 而發作中已經在吃的就不要停：停了尿酸又會波動\n- 選藥看「尿酸怎麼來的」：製造太多、腎功能差、有尿酸結石 → **xanthine oxidase 抑制劑**；排泄太少（每天尿酸排泄 < 600 mg）→ 促排泄劑"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 65 歲用 thiazide 10 年，半夜左踝劇痛紅腫，關節液針狀強負雙折射結晶 → 急性處置最不恰當是 **febuxostat**（colchicine、ibuprofen、prednisolone 都可以）\n- 同一病人 10 年後兩側腎結石（X 光看不到 → 尿酸結石）→ 最不適當 **probenecid**（allopurinol、potassium citrate、sodium bicarbonate 都可）\n- 痛風最適當敘述：**急性發作時尿酸可在正常範圍** → 對；停經後女性發生率**上升**；超音波**比 X 光敏感**；腎功能不全**可以**用類固醇\n- 「急性發作時測尿酸對診斷很有幫助」→ **錯**\n- 「HPRT 基因在 X 染色體，突變會高尿酸」→ **對**；尿酸由**腎臟**排出；利尿劑**減少**尿酸排出；AML 化療預防用 allopurinol 或 rasburicase\n- 「急性期合併 colchicine 與 allopurinol 消炎效果最好」→ **錯**；allopurinol＋HLA-B5801 嚴重皮膚反應 → 對；febuxostat 腎功能不全可用 → 對"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Harrison 補充",
+          "text": "- Allopurinol 輕微皮疹約 2%；嚴重皮膚反應危險因子：CKD、起始劑量過高（CKD 者 > 100 mg/天）、HLA-B5801\n- 痛風石通常被包覆；某些誘因讓結晶脫落 → 急性發作\n- 合併用藥可降尿酸：losartan、fenofibrate、amlodipine（FC 講義）\n- 藥物誘發痛風：利尿劑、aspirin、細胞毒性藥、cyclosporine、酒精、pyrazinamide、ethambutol（FC 引 Harrison 表）"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.384 p.2956–2961"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 講義 p.116–117"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 考題 p.120–124"
+        }
+      ]
+    },
+    {
+      "title": "CPPD（假性痛風）與 apatite　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **CPPD**：老年人（> 60 歲）；結晶沉積在軟骨與軟組織\n- 危險因子：**年紀大**、**原發性副甲狀腺亢進**、**低鎂**、**低磷**、**血色素沉積症**、慢性痛風、半月板切除後\n- 急性關節炎**和痛風很像**（假性痛風）；最常侵犯**膝**、腕、肩\n- X 光：**chondrocalcinosis**（軟骨內線狀鈣化）——**痛風不常見**\n- 關節液：**菱形或棒狀、弱正雙折射**結晶（平行光軸呈藍）\n- 急性治療同痛風（**colchicine、NSAID、類固醇**）；長期多不需治療、處理潛在疾病\n- **Calcium apatite**：關節周圍與滑囊（**肩、三角肌下滑囊**）急性發炎；**慢性腎衰竭合併高磷**者較易；X 光可見關節周圍鈣化；治療亦可用 colchicine、類固醇"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "痛風（MSU）",
+            "CPPD"
+          ],
+          "rows": [
+            [
+              "年齡",
+              "中年男性、停經後女性",
+              "**老年人**"
+            ],
+            [
+              "好發",
+              "**大腳趾**、踝",
+              "**膝**、腕、肩"
+            ],
+            [
+              "結晶形狀",
+              "**針狀**",
+              "**菱形、棒狀**"
+            ],
+            [
+              "雙折射",
+              "**強負**（平行黃）",
+              "**弱正**（平行藍）"
+            ],
+            [
+              "X 光",
+              "痛風石",
+              "**chondrocalcinosis**"
+            ],
+            [
+              "相關疾病",
+              "高尿酸、利尿劑",
+              "**副甲狀腺亢進**、低鎂、血色素沉積症"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- CPPD「較常發生在年輕人」「與原發性副甲狀腺亢進無關」「chondrocalcinosis 在痛風也常見」→ 都**錯**；**常侵犯膝、菱形或棒狀正雙折射結晶 → 對**\n- 「CPPD 急性關節炎常發生在年輕男性」→ **錯**\n- 50 歲婦女突發右肩嚴重疼痛、NSAID 無效、三角肌下滑囊壓痛、尿酸 8.0、RF 30、X 光與 MRI 關節周圍鈣化（本篇無附圖）→ **apatite 晶體關節炎**"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.384 p.2961–2963"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 講義 p.118"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 考題 p.120、124–125"
+        }
+      ]
+    },
+    {
+      "title": "退化性關節炎、感染性關節炎與其他　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **退化性關節炎（OA）**：**非發炎性**；承重關節（膝、髖、脊椎）、**DIP（Heberden 結節）**、PIP（Bouchard 結節）、**第一腕掌關節**\n- X 光：**不對稱關節腔變窄**、**骨刺**、**軟骨下硬化**、**軟骨下囊腫**；**沒有骨侵蝕**\n- **CRP、ESR 通常正常**（上升要找其他問題）\n- 軟骨（第二型膠原）主要被 **MMPs** 破壞；手部與髖關節 OA 與遺傳較相關；華人髖關節 OA 較白人少見\n- 治療：**衛教、減重、運動**、簡單止痛（acetaminophen）、**NSAID 不是每個病人都要先用**\n- **非淋菌性化膿性關節炎**：免疫缺乏或原有關節病（糖尿病、RA、OA、痛風、人工關節）；**單關節**；關節液 WBC > 10 萬、PMN > 90%；**金黃色葡萄球菌最常見**；抗生素＋**引流**\n- **淋菌性關節炎**：**性活躍年輕女性**（月經或懷孕時）；**游走性多關節炎、腱鞘炎、皮疹**；**ceftriaxone**；預後好\n- **Lyme 病**：Borrelia（壁蝨咬後 36–48 小時）；游走性紅斑 → 游走性關節痛 → 數月後復發性單關節炎；doxycycline\n- **纖維肌痛**：慢性廣泛疼痛、疲倦、睡眠障礙、情緒與認知問題；**CRP、ESR 正常**、無發炎或免疫異常\n- **復發性多軟骨炎**：耳、鼻、氣管軟骨發炎；**大多數合併關節炎**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- OA 錯誤敘述：「因關節發炎，CRP 與 ESR 常上升」→ **錯**（OA 通常正常）\n- OA 錯誤敘述（FC 112 年，答案欄 OCR 不清）：「90% 以上 OA 患者必須先使用 NSAID」→ FC 詳解指出 NSAID 不是所有 OA 的第一線\n- 纖維肌痛的 CRP 與 ESR → **都正常**\n- 復發性多軟骨炎：「**大多數合併關節炎**」→ 對；RF 陽性、90% 合併其他自體免疫病、以 anti-TNF 為主 → 錯\n- 實證醫學 PICO：70 歲 OA 問 glucosamine → **I（intervention）＝葡萄糖胺** 正確；P 應是「退化性膝關節炎老人」、C 是一般照護、O 是關節疼痛症狀"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：延伸",
+          "text": "- 藥物引起的肌肉關節病變（FC 引 Harrison 表）：quinolone 與類固醇 → **肌腱斷裂**；類固醇、酒精、放射線、bisphosphonate → **骨壞死**；類固醇、長期 heparin、phenytoin、MTX → 骨質流失；statin、colchicine、類固醇 → 肌病變\n- 化膿性關節炎與骨髓炎的抗生素選擇見〈軟組織、骨與關節感染〉"
+        },
+        {
+          "type": "source",
+          "book": "Harrison's 22e",
+          "pages": "Ch.383 p.2949–2956；Ch.135 p.1055–1061；Ch.385 p.2963；Ch.378 p.2917"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 講義 p.116、118–119；其他 p.147"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(三) 第4冊",
+          "pages": "己、關節炎 考題 p.121–123；其他 p.147"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "以下用本篇的 **FC 原題**示範推理順序（題目在〈考題練習〉，這裡只拆解思考步驟）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 110 年）：56 歲高血壓用利尿劑，晚上突然左大腳趾、足踝、腳背紅腫劇痛；X 光正常、ESR 28、CRP 11.4、WBC 9,650",
+          "text": "1. **急性單關節（大腳趾）**＋**利尿劑** → 痛風最像\n2. **但要排除化膿性關節炎**（發燒、免疫低下、人工關節）\n3. **最有幫助**：**關節液檢查**——偏光顯微鏡（針狀負雙折射）、WBC、革蘭染色與培養\n4. **不要依賴急性期尿酸**（可正常）\n5. **治療**：NSAID、colchicine 或類固醇；發作期間不新開降尿酸藥；之後評估降尿酸（篩 HLA-B5801）、檢討利尿劑"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 113 年）：80 歲男性膝痛，關節液黏稠、WBC 100、單核球為主",
+          "text": "1. **WBC < 2,000、單核球為主、黏稠** → **非發炎性**\n2. **年齡＋承重關節** → **OA**\n3. **X 光**：不對稱關節腔變窄、骨刺、軟骨下硬化與囊腫\n4. **CRP、ESR** 應正常；若上升找其他原因\n5. **處置**：減重、運動、acetaminophen；NSAID 依情況，不是人人都要"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(三)第4冊 OCR 整理，看不清處已標明；題號為本篇重編。Q17–18 原在「其他」章。"
+        },
+        {
+          "type": "heading",
+          "text": "鑑別與關節液（§關節炎的鑑別）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：80 歲男性膝關節疼痛，關節液黏稠、白血球 100/μL、以 mononuclear cell 為主，最可能患有？（A osteoarthritis B reactive arthritis C rheumatoid arthritis D septic arthritis）（FC 113 年）",
+          "text": "**答：(A)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：56 歲高血壓患者已服用利尿劑一段時間；某晚十點多突覺左大腳趾、足踝及腳背紅腫劇痛；左腳 X 光正常、ESR 28、CRP 11.4、WBC 9,650。下列何種檢查對診斷最有幫助？（A septic work-up B joint fluid examination C anticardiolipin antibodies D serum uric acid level）（FC 110 年）",
+          "text": "**答：(B)。** 急性期血清尿酸意義有限，關節液最能鑑別。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：60 歲女性右膝腫脹輕微疼痛 2 週；關節液外表黃色透明、黏稠度甚高、WBC 250/mm³。最適宜的診斷？（選項 OCR 部分不清）（A （OCR 不清） B 退化性關節炎 C 細菌性關節炎 D 乾癬性關節炎）（FC 105 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：下列關於關節炎分類的鑑別診斷，何種組合最正確？（A tuberculous arthritis—急性單關節 B virus-induced arthritis—慢性單關節 C sarcoidosis—慢性多關節 D infectious arthritis—急性多關節）（FC 105 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "heading",
+          "text": "痛風（§痛風）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：65 歲女性服用 trichlormethiazide 4 mg 控制血壓 10 年，某半夜突發左踝劇痛紅腫；關節液有針狀或桿狀強烈負雙折射結晶，部分被白血球吞噬。針對急性關節發炎，下列何種藥物最不恰當？（A colchicine B febuxostat C ibuprofen D prednisolone）（FC 112 年）",
+          "text": "**答：(B)。** Febuxostat 抑制尿酸合成，用於緩解期，不應在急性發作時開始。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：上述病人 10 年後突發右腰劇痛、血尿；超音波兩側腎結石（最大約 2 公分），一般 X 光看不到。有關結石處置，下列何者最不適當？（題幹 OCR 部分不清）（A allopurinol B potassium citrate C probenecid D sodium bicarbonate）（FC 112 年）",
+          "text": "**答：(C)。** Probenecid 促進尿酸排泄，可能增加尿酸結晶形成。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：關於痛風的敘述，下列何者最適當？（A 常發生在中年男性，女性停經後發生率會降低 B 急性痛風關節炎發作時，血中 uric acid 可以在正常範圍內 C X 光常看到明顯關節破壞，超音波較無法看到尿酸結晶 D 痛風合併腎功能不全時不應使用 glucocorticoid 治療急性發作）（FC 111 年）",
+          "text": "**答：(B)。** 停經後發生率上升；超音波比 X 光敏感；類固醇特別適用於腎功能不全者。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：下列關於痛風和急性痛風性關節炎的描述，何者錯誤？（A 急性發作在下肢的機率比上肢高 B 男性機率比女性高 C 高尿酸血症是主要原因，因此急性發作時測血中尿酸對診斷很有幫助 D 關節液 WBC 可從數千至數萬）（FC 108 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：關於造成高尿酸血症的敘述，下列何者正確？（A HPRT 基因位在 X 染色體上，突變時會造成高尿酸血症 B uric acid 由肝臟代謝，肝功能不全會造成高尿酸 C 利尿劑會增加尿酸排出而降低血中尿酸 D AML 化療時可用 benzbromarone 預防高尿酸血症）（FC 108 年）",
+          "text": "**答：(A)。** 尿酸由腎臟排出；利尿劑減少排出；化療預防用 allopurinol 或 rasburicase。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：關於痛風和急性痛風性關節炎的治療，下列敘述何者錯誤？（A 急性痛風性關節炎不治療也可在 3–10 天緩解 B 急性發作時合併 colchicine 和降尿酸藥（如 allopurinol）會有最好的消炎效果 C 帶有 HLA-B*5801 者用 allopurinol 產生嚴重皮膚過敏的機率高很多 D febuxostat 是 xanthine oxidase inhibitor，腎功能不全也可使用）（FC 107 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "heading",
+          "text": "CPPD 與 apatite（§CPPD）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：關於 CPPD disease 的描述，下列何者最適當？（A 常被稱為假性痛風，較常發生在年輕人 B 有含 calcium 的結晶沉澱，但與原發性副甲狀腺亢進沒有關係 C 常侵犯膝關節，偏光顯微鏡可見菱形或棒狀的正偏光結晶 D X 光可能看到 chondrocalcinosis，此現象在痛風也常見）（FC 113 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：關於 CPPD 和 calcium apatite deposition 引起的關節炎，下列敘述何者錯誤？（A CPPD 急性關節炎與急性痛風臨床表現很相似 B CPPD 急性關節炎常發生在年輕男性，因此要用關節液結晶分析鑑別 C apatite 引起的關節與關節附近發炎更容易發生在慢性腎衰竭合併高磷者 D 兩者皆可用 colchicine 和 glucocorticoid 治療）（FC 108 年）",
+          "text": "**答：(B)。**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：50 歲婦女突發性右肩嚴重疼痛，消炎鎮痛劑數天無效；右肩活動困難，subdeltoid bursa 明顯壓痛；尿酸 8.0、RF 30（< 20）；X 光及 MRI 如圖（本篇無附圖）。最可能的疾病？（A 痛風關節炎 B RA C apatite 晶體引發之關節炎 D 冰凍肩）（FC 106 年）",
+          "text": "**答：(C)。**"
+        },
+        {
+          "type": "heading",
+          "text": "OA、感染與其他（§退化性關節炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：下列有關退化性關節炎之敘述，何者錯誤？（答案欄 OCR 為「#」，可能曾更正答案）（A 手部及髖關節 OA 與遺傳基因較有關，膝關節較少 B 關節第二型軟骨主要被 MMPs 破壞 C 華人髖關節 OA 較白種人少見 D 90% 以上 OA 患者必須先行使用 NSAID）（FC 112 年）",
+          "text": "**答：FC 詳解指出 (D) 錯**——NSAID 不是所有 OA 患者的第一線治療。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：關於退化性關節炎的敘述，下列何者錯誤？（A 常見、好發於年紀較大者 B 好發 DIP、髖、膝 C X 光可見關節腔變窄，但通常不會有骨侵蝕 D 因為關節有發炎，病人血中 CRP 和 ESR 常會上升）（FC 109 年）",
+          "text": "**答：(D)。** OA 的 CRP、ESR 通常正常。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：70 歲男性退化性膝關節炎病人詢問使用葡萄糖胺能否改善關節疼痛；以實證醫學 PICO 方法查詢，下列何者最正確？（A patient：老年病人 B intervention：葡萄糖胺 C comparison：玻尿酸 D clinical outcome：膝關節置換減少比例）（FC 111 年）",
+          "text": "**答：(B)。** P 應為退化性膝關節炎老人；C 為一般照護；O 為關節疼痛症狀。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：52 歲女性多處關節疼痛，診斷 fibromyalgia、未合併其他免疫疾病，其典型 CRP 和 ESR？（A 皆上升 B CRP 上升、ESR 正常 C CRP 正常、ESR 上升 D 皆正常）（FC 112 年）",
+          "text": "**答：(D)。** 原題在 FC「其他」章。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：有關復發性多軟骨炎的敘述，下列何者正確？（A 大部分病人類風濕因子陽性 B 大多數病人會合併關節炎 C 約 90% 會合併其他自體免疫疾病 D 治療以 anti-TNF 為主）（FC 107 年）",
+          "text": "**答：(B)。** 原題在 FC「其他」章。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主題",
+            "速記"
+          ],
+          "rows": [
+            [
+              "關節液",
+              "< 2,000 非發炎（OA）；2,000–50,000 發炎；> 50,000 化膿；發炎 → 黏稠度下降"
+            ],
+            [
+              "痛風",
+              "大腳趾；針狀強負雙折射；急性：NSAID、colchicine、類固醇；發作不新開 ULT；目標 < 6（痛風石 < 5）"
+            ],
+            [
+              "ULT",
+              "allopurinol（篩 HLA-B5801）、febuxostat（腎差不調）；促排泄劑尿酸結石禁"
+            ],
+            [
+              "CPPD",
+              "老人、膝；菱形弱正雙折射；chondrocalcinosis；副甲狀腺亢進、低鎂、血色素沉積"
+            ],
+            [
+              "Apatite",
+              "肩、三角肌下滑囊；CKD 高磷"
+            ],
+            [
+              "OA",
+              "DIP、PIP、CMC1、膝髖；不對稱變窄、骨刺、硬化、囊腫；CRP 正常；衛教減重"
+            ],
+            [
+              "化膿性",
+              "金黃色葡萄球菌、單關節、WBC > 10 萬；抗生素＋引流"
+            ],
+            [
+              "淋菌性",
+              "年輕女性、游走多關節、腱鞘炎、皮疹；ceftriaxone"
+            ],
+            [
+              "纖維肌痛",
+              "廣泛疼痛、疲倦、睡眠；CRP、ESR 正常"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
