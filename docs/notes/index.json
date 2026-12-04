@@ -192,6 +192,10 @@
           "name": "Dyslipidemia (高血脂)"
         },
         {
+          "id": "endo-pituitary",
+          "name": "Pituitary：腦垂體低下、腦垂體腫瘤（泌乳素瘤、肢端肥大）與尿崩症"
+        },
+        {
           "id": "thyroid-function-thyrotoxicosis",
           "name": "Thyroid (一)：甲狀腺功能檢驗與甲狀腺毒症"
         },
