@@ -195,7 +195,7 @@
     if (note.generated) html += `<span>${esc(note.generated)}</span>`;
     if (note.video_id) html += `<span><a href="https://www.youtube.com/watch?v=${encodeURIComponent(note.video_id)}" target="_blank" rel="noopener">▶ YouTube 影片</a></span>`;
     html += '</div>';
-    if (note.sections && note.sections[0] && /^讀前說明/.test(note.sections[0].title)) html += legendHtml();
+    if (note.sections && note.sections[0] && /^讀前說明/.test(note.sections[0].title)) html += legendHtml(note);
     html += '</div>';
 
     html += buildToc(note);
@@ -377,8 +377,17 @@
   }
 
   // Shared reading legend for exam-format notes (replaces the per-note 符號說明 callout).
-  function legendHtml() {
-    const rows = [
+  function legendHtml(note) {
+    const rows = (note && /^pe-/.test(note.id)) ? [
+      ['依據', '<b>Bates 13e</b> 為主；OSCE 共筆、課程 checklist 另外標示，和 Bates 不同時以 Bates 為準並註明'],
+      ['\u{1F3AF} OSCE 必做', '考試一定要做、要說出口的動作'],
+      ['\u{1F4A1} 推理', '為什麼這樣做、陽性代表什麼：口試和推理題用'],
+      ['⚠️ 常見錯誤', '考試或操作時最常漏掉、做錯的地方'],
+      ['\u{1F4CC} 資料不一致', 'Bates、共筆、其他指引說法不同的地方'],
+      ['延伸', '細節、準確度數據，預設摺起來'],
+      ['OSCE 考過', '依 OSCE 共筆收錄的考題年份'],
+      ['臨床推理演練', '一步一步示範推理順序；標「自編」的是示範案例'],
+    ] : [
       ['作答依據', '<b>FC ＋ Harrison</b>。FC 詳解多依較舊版指引，國考答案以 FC 為準'],
       ['\u{1F3AF} 必背', '每段先讀這個'],
       ['\u{1F4A1} 推理', '為什麼、機轉、鑑別流程：理解用，不用背字句'],

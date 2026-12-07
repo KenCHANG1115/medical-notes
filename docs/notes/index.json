@@ -726,6 +726,15 @@
   ],
   "physicalExam": [
     {
+      "name": "胸部",
+      "diseases": [
+        {
+          "id": "pe-thorax-lungs",
+          "name": "Thorax & Lungs (胸廓與肺部理學檢查)"
+        }
+      ]
+    },
+    {
       "name": "腹部",
       "diseases": [
         {
