@@ -753,6 +753,15 @@
       ]
     },
     {
+      "name": "周邊血管",
+      "diseases": [
+        {
+          "id": "pe-peripheral-vascular",
+          "name": "Peripheral Vascular (周邊血管理學檢查)"
+        }
+      ]
+    },
+    {
       "name": "腹部",
       "diseases": [
         {
