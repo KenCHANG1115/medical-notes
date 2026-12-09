@@ -726,6 +726,15 @@
   ],
   "physicalExam": [
     {
+      "name": "頭頸",
+      "diseases": [
+        {
+          "id": "pe-head-neck",
+          "name": "Head & Neck (頭頸部、甲狀腺與淋巴結理學檢查)"
+        }
+      ]
+    },
+    {
       "name": "胸部",
       "diseases": [
         {
