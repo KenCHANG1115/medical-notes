@@ -33,6 +33,10 @@
       "name": "Valvular Heart Disease (一)：理學檢查、心雜音與心導管判讀"
     },
     {
+      "id": "pe-cardiovascular",
+      "name": "Cardiovascular (心臟理學檢查)"
+    },
+    {
       "id": "pe-abdomen",
       "name": "Abdomen (腹部理學檢查)"
     }

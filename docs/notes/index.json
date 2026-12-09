@@ -735,6 +735,15 @@
       ]
     },
     {
+      "name": "心血管",
+      "diseases": [
+        {
+          "id": "pe-cardiovascular",
+          "name": "Cardiovascular (心臟理學檢查)"
+        }
+      ]
+    },
+    {
       "name": "腹部",
       "diseases": [
         {
