@@ -769,6 +769,15 @@
           "name": "Abdomen (腹部理學檢查)"
         }
       ]
+    },
+    {
+      "name": "骨骼肌肉",
+      "diseases": [
+        {
+          "id": "pe-msk-upper",
+          "name": "MSK (一) 上肢：肩、肘、腕與手理學檢查"
+        }
+      ]
     }
   ],
   "zhaoAnatomy": []
