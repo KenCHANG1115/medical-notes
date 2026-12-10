@@ -23,6 +23,10 @@
     {
       "id": "pe-peripheral-vascular",
       "name": "Peripheral Vascular (周邊血管理學檢查)"
+    },
+    {
+      "id": "rheum-spa",
+      "name": "Spondyloarthritis：僵直性脊椎炎、乾癬性關節炎與反應性關節炎"
     }
   ],
   "sections": [
@@ -519,7 +523,7 @@
         {
           "type": "collapsible",
           "summary": "演練 5（自編）：25 歲男性晨間下背僵硬超過 30 分鐘、活動後改善",
-          "text": "1. **發炎性背痛**特徵 → 想**僵直性脊椎炎**（< 40 歲男性）\n2. 觸診：**薦髂關節壓痛**（Bates：薦髂關節炎、僵直性脊椎炎）\n3. ROM：**前彎時腰椎前凸不消失**、脊椎屈伸旋轉都受限\n4. Patrick test **臀後痛** → 薦髂關節\n5. 細節見〈免疫風濕〉相關筆記"
+          "text": "1. **發炎性背痛**特徵 → 想**僵直性脊椎炎**（< 40 歲男性）\n2. 觸診：**薦髂關節壓痛**（Bates：薦髂關節炎、僵直性脊椎炎）\n3. ROM：**前彎時腰椎前凸不消失**、脊椎屈伸旋轉都受限\n4. Patrick test **臀後痛** → 薦髂關節\n5. 細節見〈Spondyloarthritis〉筆記"
         },
         {
           "type": "collapsible",
