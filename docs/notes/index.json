@@ -793,6 +793,10 @@
         {
           "id": "pe-neuro-cn",
           "name": "Neuro (一) 意識、認知與腦神經：GCS、昏迷評估與 CN I–XII"
+        },
+        {
+          "id": "pe-neuro-motor-sensory",
+          "name": "Neuro (二) 運動、感覺、反射與協調：UMN vs LMN、DTR、Babinski、小腦與腦膜徵象"
         }
       ]
     }
