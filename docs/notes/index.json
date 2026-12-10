@@ -786,6 +786,15 @@
           "name": "MSK (三) 膝、踝與足：韌帶、半月板、積水與足部理學檢查"
         }
       ]
+    },
+    {
+      "name": "神經",
+      "diseases": [
+        {
+          "id": "pe-neuro-cn",
+          "name": "Neuro (一) 意識、認知與腦神經：GCS、昏迷評估與 CN I–XII"
+        }
+      ]
     }
   ],
   "zhaoAnatomy": []
