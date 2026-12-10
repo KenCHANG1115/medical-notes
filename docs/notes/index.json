@@ -771,6 +771,15 @@
       ]
     },
     {
+      "name": "乳房與腋下",
+      "diseases": [
+        {
+          "id": "pe-breast-axilla",
+          "name": "Breasts & Axillae 乳房與腋下理學檢查：四個姿勢視診、垂直條帶觸診、腫塊描述與腋下淋巴結"
+        }
+      ]
+    },
+    {
       "name": "腹部",
       "diseases": [
         {
