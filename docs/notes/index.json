@@ -726,6 +726,15 @@
   ],
   "physicalExam": [
     {
+      "name": "一般評估與生命徵象",
+      "diseases": [
+        {
+          "id": "pe-general-vitals",
+          "name": "General Survey & Vital Signs 一般外觀、生命徵象與疼痛評估：血壓量測、脈搏、呼吸、體溫"
+        }
+      ]
+    },
+    {
       "name": "頭頸",
       "diseases": [
         {
