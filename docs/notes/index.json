@@ -794,6 +794,10 @@
         {
           "id": "pe-male-gu-anorectal",
           "name": "Male GU & Anorectal 男性生殖器、鼠蹊疝氣與肛門直腸前列腺理學檢查"
+        },
+        {
+          "id": "pe-female-genitalia",
+          "name": "Female Genitalia 女性生殖器與骨盆檢查：外陰、窺陰器、雙合診與直腸陰道檢查"
         }
       ]
     },
