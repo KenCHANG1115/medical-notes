@@ -776,6 +776,10 @@
         {
           "id": "pe-msk-upper",
           "name": "MSK (一) 上肢：肩、肘、腕與手理學檢查"
+        },
+        {
+          "id": "pe-msk-spine-hip",
+          "name": "MSK (二) 脊椎與髖：頸椎、腰背痛與髖關節理學檢查"
         }
       ]
     }
