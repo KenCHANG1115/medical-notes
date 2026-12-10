@@ -789,6 +789,15 @@
       ]
     },
     {
+      "name": "泌尿生殖與肛門直腸",
+      "diseases": [
+        {
+          "id": "pe-male-gu-anorectal",
+          "name": "Male GU & Anorectal 男性生殖器、鼠蹊疝氣與肛門直腸前列腺理學檢查"
+        }
+      ]
+    },
+    {
       "name": "骨骼肌肉",
       "diseases": [
         {
