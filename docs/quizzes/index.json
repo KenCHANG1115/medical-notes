@@ -197,6 +197,17 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "valve-right-prosthetic",
+   "note": "valve-right-prosthetic",
+   "title": "Valvular Heart Disease (四)：右側瓣膜、混合瓣膜病與人工瓣膜",
+   "counts": {
+    "fc": 3,
+    "single": 10,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }
