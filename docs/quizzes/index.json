@@ -219,6 +219,17 @@
     "case": 1,
     "flash": 6
    }
+  },
+  {
+   "id": "pericardial-disease",
+   "note": "pericardial-disease",
+   "title": "Pericardial Disease (心包膜疾病)",
+   "counts": {
+    "fc": 10,
+    "single": 15,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }
