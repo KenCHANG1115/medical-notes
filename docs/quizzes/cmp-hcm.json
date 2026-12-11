@@ -1,0 +1,329 @@
+{
+ "id": "cmp-hcm",
+ "note": "cmp-hcm",
+ "title": "Cardiomyopathy (一)：分類與肥厚型心肌症",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cmp-hcm-fc1",
+   "type": "single",
+   "tag": "HCM",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "關於肥厚型心肌症，何者正確？",
+   "options": [
+    "演變成擴大型心肌症的比率小於 10%",
+    "大部分病人出生時即有左心室肥厚",
+    "若有出口阻塞，藥物原則是擴張血管和降低心率",
+    "運動時血壓增加 30 mmHg 是猝死危險因子"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 5–10% 進展到 EF < 50% 的燒盡期。",
+    "錯。LVH 多在**青春期或成年**才出現，出生時很少有。",
+    "錯。原則是**降心率、降收縮力，不擴血管**（擴血管降後負荷 → 阻塞加重）。",
+    "錯。運動時血壓上升是**正常反應**；上升不足或下降才是危險因子。"
+   ],
+   "explain": "考點：HCM 燒盡期約 5%；治療降心跳降收縮力。"
+  },
+  {
+   "id": "cmp-hcm-fc2",
+   "type": "single",
+   "tag": "HCM",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "22 歲男性打球時暈倒，父親約 50 歲登山時不明原因猝死；有收縮期雜音，超音波左心室壁肥厚且有心室內壓力梯度。何動作會讓雜音更明顯？",
+   "options": [
+    "handgrip",
+    "蹲下",
+    "站起",
+    "抬腳"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。handgrip 增加後負荷 → 雜音變小。",
+    "錯。蹲下增加前後負荷 → 雜音變小。",
+    "**正確**。站起 → 前負荷下降、心室變小、阻塞加重。",
+    "錯。抬腳增加前負荷 → 雜音變小。"
+   ],
+   "explain": "考點：HCM 雜音——Valsalva、站起變大；蹲下、抬腿、handgrip 變小（和 AS 相反）。"
+  },
+  {
+   "id": "cmp-hcm-fc3",
+   "type": "single",
+   "tag": "HCM：治療",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "27 歲男性熬夜後清晨倒地，多次 VT/VF 電擊並裝葉克膜；冠狀動脈正常，心尖與胸骨左緣下方 3/6 收縮期雜音，超音波如附圖。何者錯誤？",
+   "options": [
+    "診斷是 HCM",
+    "惡性心律不整可能復發，應考慮 ICD",
+    "出口阻塞症狀嚴重可考慮酒精消融或手術，無法改善再考慮換心",
+    "除了 β 阻斷劑、CCB，還要增加利尿劑劑量避免心衰竭"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：心跳停止存活 → ICD（次級預防）。",
+    "正確。",
+    "**錯誤（本題答案）**。過度利尿降低前負荷 → 阻塞加劇；容積過多時只能小心用低劑量。"
+   ],
+   "explain": "考點：HCM 避免 digoxin、nitrate、DHP CCB、ACEI／ARB、大量利尿劑。（原題附超音波圖）"
+  },
+  {
+   "id": "cmp-hcm-fc4",
+   "type": "single",
+   "tag": "HCM：治療",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "50 歲男性胸悶、活動喘，無高血壓，有 S4 但沒有明顯雜音；心電圖 LVH 合併 ST-T 變化，超音波嚴重心尖肥厚、收縮功能正常。何種藥物最不適當？",
+   "options": [
+    "digitalis",
+    "β 阻斷劑",
+    "diltiazem",
+    "verapamil"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。digoxin 增加收縮力、對舒張功能無益。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：心尖型 HCM——無阻塞、無雜音、巨大倒置 T 波；仍避免 digoxin。"
+  },
+  {
+   "id": "cmp-hcm-fc5",
+   "type": "single",
+   "tag": "HCM：治療",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "有關肥厚性心肌病變，何者錯誤？",
+   "options": [
+    "一半病人可能有家族史及基因變異",
+    "聽診常出現 S4",
+    "最常見死因為猝死",
+    "出現氣促與胸痛時以利尿劑及硝酸鹽為首選"
+   ],
+   "answer": 3,
+   "why": [
+    "正確（約 40–50% 找到肌節變異）。",
+    "正確。",
+    "正確：年輕人猝死主因之一。",
+    "**錯誤（本題答案）**。首選 **β 阻斷劑**（或 verapamil、diltiazem）；利尿劑與 nitrate 降前負荷 → 阻塞加重。"
+   ],
+   "explain": "考點：有症狀阻塞型 HCM：β 阻斷劑 → verapamil／diltiazem → mavacamten、disopyramide 或 SRT。"
+  },
+  {
+   "id": "cmp-hcm-fc6",
+   "type": "single",
+   "tag": "HCM",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "下列何者不是肥厚型心肌病變心因性猝死的主要預測因子？",
+   "options": [
+    "猝死家族史",
+    "左心室壁 > 30 mm",
+    "年輕病患在運動達最高量過程時血壓上升",
+    "24 小時心電圖有自發性、< 30 秒的 NSVT"
+   ],
+   "answer": 2,
+   "why": [
+    "是主要預測因子。",
+    "是：壁厚 ≥ 30 mm。",
+    "**不是（本題答案）**。運動時血壓上升是正常反應。",
+    "是修飾因子：NSVT。"
+   ],
+   "explain": "考點：HCM 猝死危險因子——≤ 50 歲近親猝死、壁厚 ≥ 30 mm、不明原因暈厥、心尖動脈瘤、EF < 50%；修飾：大範圍 LGE、NSVT。"
+  },
+  {
+   "id": "cmp-hcm-n01",
+   "type": "single",
+   "tag": "HCM",
+   "sec": 2,
+   "source": "自編",
+   "stem": "成人 HCM 的超音波診斷門檻（無其他可解釋原因）？",
+   "options": [
+    "最大壁厚 ≥ 15 mm",
+    "≥ 10 mm",
+    "≥ 12 mm",
+    "≥ 20 mm",
+    "≥ 30 mm"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**；家人或基因陽性 13–14 mm 即可。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。≥ 30 mm 是猝死危險因子。"
+   ],
+   "explain": "考點：HCM 定義——沒有高血壓、AS 等原因的 LVH，成人 ≥ 15 mm。"
+  },
+  {
+   "id": "cmp-hcm-n02",
+   "type": "single",
+   "tag": "HCM：治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "阻塞型 HCM 病人術後急性低血壓，首選？",
+   "options": [
+    "先輸液，再給 phenylephrine",
+    "dobutamine",
+    "nitroglycerin",
+    "furosemide",
+    "digoxin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。phenylephrine 是純血管收縮劑，增加後負荷減少阻塞。",
+    "錯。強心劑增加收縮力 → 阻塞加重。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HCM 低血壓 → 輸液 + phenylephrine，**不給 dobutamine**。"
+  },
+  {
+   "id": "cmp-hcm-n03",
+   "type": "single",
+   "tag": "HCM：治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "HCM 合併心房顫動，CHA₂DS₂-VASc = 0，抗凝決策？",
+   "options": [
+    "仍要抗凝（DOAC）",
+    "不需抗凝",
+    "只用 aspirin",
+    "分數 ≥ 2 才抗凝",
+    "只在持續性 AF 才抗凝"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。HCM 合併 AF **不論分數都抗凝**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HCM、風濕性 MS、曾中風合併 AF → 不論分數抗凝；心跳控制避免 digoxin。"
+  },
+  {
+   "id": "cmp-hcm-n04",
+   "type": "single",
+   "tag": "HCM：治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "中膈縮減治療（SRT）的適應症？",
+   "options": [
+    "最佳藥物下 NYHA III–IV、壓力差 ≥ 50 且有 SAM",
+    "無症狀但壓力差 60",
+    "心尖型 HCM 無阻塞",
+    "只要壁厚 ≥ 30 mm",
+    "燒盡期 EF 35%"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。外科中膈切除或酒精消融；常見併發症完全房室阻斷。",
+    "錯。無症狀不做。",
+    "錯。",
+    "錯。那是 ICD 危險因子。",
+    "錯。改 HFrEF 治療。"
+   ],
+   "explain": "考點：SRT = 藥物無效 + 嚴重症狀 + 壓力差 ≥ 50。"
+  },
+  {
+   "id": "cmp-hcm-n05",
+   "type": "single",
+   "tag": "其他遺傳性心肌症",
+   "sec": 6,
+   "source": "自編",
+   "stem": "左心室肥厚合併短 PR、腎衰竭、手腳灼痛與血管角質瘤，最可能？",
+   "options": [
+    "Fabry 病",
+    "運動員心臟",
+    "高血壓性心臟病",
+    "ARVC",
+    "titin 截斷 DCM"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。GLA、X 性聯；酵素補充或 migalastat。",
+    "錯。",
+    "錯。",
+    "錯。ARVC 是右心室纖維脂肪化、epsilon 波。",
+    "錯。"
+   ],
+   "explain": "考點：儲積病「假性肥厚」常有短 PR——Fabry、PRKAG2、Danon。"
+  },
+  {
+   "id": "cmp-hcm-n06",
+   "type": "single",
+   "tag": "HCM",
+   "sec": 3,
+   "source": "自編",
+   "stem": "區分運動員心臟與 HCM，下列何者支持**運動員心臟**？",
+   "options": [
+    "停訓後肥厚消退、舒張功能正常",
+    "壁厚 18 mm 不對稱",
+    "舒張功能異常",
+    "家族有年輕猝死",
+    "心電圖巨大倒置 T 波"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**；VO₂max > 50、腔室輕度擴大。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：運動員心臟——停訓消退、腔室輕度大、舒張功能正常。"
+  },
+  {
+   "id": "cmp-hcm-f01",
+   "type": "flash",
+   "tag": "HCM",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "讓 HCM 阻塞變嚴重的因素？",
+   "back": "**前負荷↓**（脫水、利尿劑、nitrate、站起、Valsalva）、**後負荷↓**（血管擴張劑）、**收縮力↑**（digoxin、強心劑、心搏過速）。"
+  },
+  {
+   "id": "cmp-hcm-f02",
+   "type": "flash",
+   "tag": "HCM",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "HCM vs AS 雜音的動作變化？",
+   "back": "HCM：**Valsalva、站起 → 變大**；蹲下、抬腿、handgrip → 變小。AS 相反：蹲下變大、站起變小。"
+  },
+  {
+   "id": "cmp-hcm-f03",
+   "type": "flash",
+   "tag": "HCM：治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "HCM 要避免的藥？",
+   "back": "**digoxin、nitrate、DHP CCB、ACEI／ARB、大量利尿劑**、強心劑（dobutamine）。"
+  },
+  {
+   "id": "cmp-hcm-f04",
+   "type": "flash",
+   "tag": "HCM",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "HCM 猝死主要危險因子？",
+   "back": "**≤ 50 歲近親 HCM 猝死**、**壁厚 ≥ 30 mm**、**不明原因暈厥**、**心尖動脈瘤**、**EF < 50%**；修飾：大範圍 LGE、NSVT。只有 ICD 能預防猝死。"
+  },
+  {
+   "id": "cmp-hcm-f05",
+   "type": "flash",
+   "tag": "心肌症的分類與遺傳",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "各型心肌症的致病基因？",
+   "back": "肌節 MYH7、MYBPC3 → HCM｜**titin 截斷 → DCM 最常見**｜橋粒 PKP2 → ARVC｜lamin A/C → 傳導疾病 + DCM。"
+  }
+ ]
+}

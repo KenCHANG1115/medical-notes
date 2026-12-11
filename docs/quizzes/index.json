@@ -131,6 +131,28 @@
     "case": 1,
     "flash": 5
    }
+  },
+  {
+   "id": "cmp-hcm",
+   "note": "cmp-hcm",
+   "title": "Cardiomyopathy (一)：分類與肥厚型心肌症",
+   "counts": {
+    "fc": 6,
+    "single": 12,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "cmp-dcm-myocarditis",
+   "note": "cmp-dcm-myocarditis",
+   "title": "Cardiomyopathy (二)：擴張型心肌症與心肌炎",
+   "counts": {
+    "fc": 1,
+    "single": 9,
+    "case": 1,
+    "flash": 5
+   }
   }
  ]
 }

@@ -1,0 +1,337 @@
+{
+ "id": "cmp-dcm-myocarditis",
+ "note": "cmp-dcm-myocarditis",
+ "title": "Cardiomyopathy (二)：擴張型心肌症與心肌炎",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cmp-dcm-myocarditis-fc1",
+   "type": "single",
+   "tag": "DCM：定義、病因與治療",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "60 歲男性數月來漸進性喘與活動後胸悶，診斷擴張性心肌症合併心衰竭。何者錯誤？",
+   "options": [
+    "可能原因包括感染、毒物、代謝",
+    "超音波可見左心室擴大與收縮功能減弱",
+    "合併 LBBB 時放 CRT 可改善收縮功能",
+    "藥物治療無法讓心臟收縮功能改善"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確：LBBB + 寬 QRS → CRT 可改善收縮功能。",
+    "**錯誤（本題答案）**。照 HFrEF 治療常讓 EF 改善（HFimpEF）；無冠心病的新發者近 1/3 自發恢復。"
+   ],
+   "explain": "考點：DCM 可以變好——GDMT、CRT、處理可逆病因。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n01",
+   "type": "single",
+   "tag": "DCM：定義、病因與治療",
+   "sec": 1,
+   "source": "自編",
+   "stem": "DCM 病人竇性心律、無血栓、無栓塞史，關於抗凝何者正確？",
+   "options": [
+    "不常規抗凝",
+    "一律 warfarin",
+    "一律 DOAC",
+    "EF < 35% 就要抗凝",
+    "一律 aspirin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。只有 AF、左心室血栓、曾栓塞才抗凝。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DCM 不常規抗凝；無症狀 PVC／NSVT 不用抗心律不整藥。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n02",
+   "type": "single",
+   "tag": "毒性心肌症",
+   "sec": 2,
+   "source": "自編",
+   "stem": "關於 anthracycline 與 trastuzumab 心毒性，何者正確？",
+   "options": [
+    "anthracycline 劑量依賴、常不可逆；trastuzumab 非劑量依賴、常可逆",
+    "兩者都劑量依賴、可逆",
+    "trastuzumab 劑量依賴、不可逆",
+    "anthracycline 非劑量依賴、可逆",
+    "兩者合用毒性最低"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。dexrazoxane 可預防 anthracycline 毒性。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。合用毒性最高。"
+   ],
+   "explain": "考點：癌症治療相關心肌病 = LVEF 下降 ≥ 10% 且 < 50%；治療前與中監測 EF。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n03",
+   "type": "single",
+   "tag": "毒性心肌症",
+   "sec": 2,
+   "source": "自編",
+   "stem": "酒精性心肌病的處置，最重要的是？",
+   "options": [
+    "戒酒（3–6 個月可明顯改善）",
+    "只要減少一半飲酒",
+    "心臟移植",
+    "長期強心劑",
+    "只補充 thiamine 即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**；並照 HFrEF 治療。",
+    "錯。持續喝預後很差。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：酒精是慢性 DCM 最常見的毒物（每天 ≥ 60–80 g、≥ 5 年）。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n04",
+   "type": "single",
+   "tag": "周產期、內分泌營養與心搏過速相關心肌症",
+   "sec": 3,
+   "source": "自編",
+   "stem": "產後 2 週婦女新發喘、水腫，LVEF 30%。何者正確？",
+   "options": [
+    "周產期心肌症；LVEF < 35% 應考慮抗凝",
+    "產後即可用 ARNI 與 SGLT2i 且可哺乳",
+    "多數不會恢復",
+    "懷孕中可用 ACEI",
+    "再懷孕沒有風險"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（約 6–8 週）；50–80% 恢復。",
+    "錯。產後可用 enalapril、metoprolol、spironolactone（可哺乳）。",
+    "錯。50–80% 恢復。",
+    "錯。懷孕禁 ACEI、ARB、ARNI、MRA、SGLT2i。",
+    "錯。需諮詢。"
+   ],
+   "explain": "考點：周產期心肌症——懷孕最後 1 個月到產後 5–6 個月，LVEF ≤ 45%。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n05",
+   "type": "single",
+   "tag": "Takotsubo 症候群（壓力性心肌症）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "70 歲女性喪偶後突發胸痛、ST 上升，冠狀動脈攝影無阻塞，左心室心尖膨出、基部收縮。最可能？",
+   "options": [
+    "Takotsubo 症候群",
+    "前壁 STEMI",
+    "心肌炎",
+    "HCM",
+    "主動脈剝離"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。數天到數週恢復，但住院併發症與心梗相近。",
+    "錯。冠狀動脈無阻塞。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Takotsubo——年長女性、壓力後、像心梗、冠狀動脈正常、心尖膨出；LVOT 阻塞時不放 IABP。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n06",
+   "type": "single",
+   "tag": "心肌炎：表現與診斷",
+   "sec": 5,
+   "source": "自編",
+   "stem": "病毒性心肌炎與心梗在心臟 MRI 的 LGE 分布差異？",
+   "options": [
+    "心肌炎在中層或心外膜下；心梗從心內膜下開始",
+    "兩者都在心內膜下",
+    "心肌炎在心內膜下；心梗在心外膜下",
+    "心肌炎沒有 LGE",
+    "心梗沒有 LGE"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：心肌炎 MRI = 水腫（T2）+ 非缺血性 LGE；切片是金標準。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n07",
+   "type": "single",
+   "tag": "特殊類型心肌炎與感染性心肌病",
+   "sec": 7,
+   "source": "自編",
+   "stem": "心衰竭快速惡化合併頻繁 VT，切片顯示多核巨細胞。治療？",
+   "options": [
+    "類固醇加 calcineurin 抑制劑等免疫抑制",
+    "單用類固醇即可",
+    "不需免疫抑制",
+    "只給 NSAID",
+    "抗病毒藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。巨細胞心肌炎單用類固醇很少有效，預後最差之一。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：推定病毒性心肌炎不常規免疫抑制；巨細胞、嗜酸性、類肉瘤要免疫抑制。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-n08",
+   "type": "single",
+   "tag": "特殊類型心肌炎與感染性心肌病",
+   "sec": 7,
+   "source": "自編",
+   "stem": "非缺血性心衰竭合併房室阻斷與 VT，FDG-PET 心肌局部攝取增加。最可能與治療？",
+   "options": [
+    "心臟類肉瘤；類固醇 + methotrexate，常需起搏去顫裝置",
+    "病毒性心肌炎；觀察",
+    "Takotsubo；β 阻斷劑",
+    "Chagas；抗寄生蟲藥",
+    "HCM；β 阻斷劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。Chagas 有流行地區暴露。",
+    "錯。"
+   ],
+   "explain": "考點：傳導阻滯 + 非缺血性心衰竭 → 想類肉瘤、巨細胞、Lyme。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-c01",
+   "type": "case",
+   "tag": "心肌炎：表現與診斷",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：感冒後胸痛",
+   "stem": "32 歲男性兩週前感冒，今天胸痛、喘。心電圖 V2–V5 ST 上升，hs-troponin 明顯上升。血壓 112/70、心跳 104。",
+   "steps": [
+    {
+     "stem": "第一步？",
+     "options": [
+      "緊急冠狀動脈攝影排除心梗",
+      "直接診斷心肌炎，給 NSAID 回家",
+      "先做心臟 MRI 再決定",
+      "心內膜心肌切片",
+      "給高劑量類固醇"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。像心梗的表現要先排除心梗（MINOCA 最多 1/3 是心肌炎）。",
+      "錯。",
+      "錯。不應延誤。",
+      "錯。不是第一步。",
+      "錯。"
+     ],
+     "explain": "心肌炎常像心梗：ST 上升、troponin 上升。"
+    },
+    {
+     "stem": "下一步確認診斷？",
+     "options": [
+      "心臟 MRI",
+      "運動心電圖",
+      "再做一次心導管",
+      "肺功能",
+      "不需檢查"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。水腫 + 中層或心外膜下 LGE。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "切片在心室心律不整、傳導阻滯、嗜酸性球上升、休克時才做。",
+     "reveal": "冠狀動脈攝影正常。超音波 LVEF 55%、無心律不整。"
+    },
+    {
+     "stem": "出院衛教？",
+     "options": [
+      "3–6 個月避免劇烈運動與競賽，回場前再評估",
+      "一週後可恢復競賽",
+      "終生禁止運動",
+      "長期抗凝",
+      "長期類固醇"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。回場前做 MRI 或超音波、Holter、運動測試。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "單純型約 3/4，多自發恢復。",
+     "reveal": "MRI：心肌水腫、側壁心外膜下 LGE → 符合急性心肌炎。"
+    }
+   ]
+  },
+  {
+   "id": "cmp-dcm-myocarditis-f01",
+   "type": "flash",
+   "tag": "DCM：定義、病因與治療",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "DCM 的常見病因？",
+   "back": "特發性、**病毒性心肌炎**、缺血性、高血壓、**酒精**、**anthracycline**、**thiamine 缺乏**、**周產期**、遺傳（titin 截斷）、浸潤性。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-f02",
+   "type": "flash",
+   "tag": "DCM：定義、病因與治療",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "DCM 的治療原則？",
+   "back": "不論病因照 **HFrEF**；LBBB → CRT；**GDMT 3 個月後 LVEF ≤ 35% → ICD**；處理可逆病因；不常規抗凝。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-f03",
+   "type": "flash",
+   "tag": "周產期、內分泌營養與心搏過速相關心肌症",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "心搏過速相關心肌症？",
+   "back": "**心跳控制不良的 AF**、**PVC 占總心跳 10–20% 以上** → 控制心跳或電燒後可恢復。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-f04",
+   "type": "flash",
+   "tag": "Takotsubo 症候群（壓力性心肌症）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Takotsubo 的特徵？",
+   "back": "年長女性、壓力後；像心梗（ST 上升、troponin）；**冠狀動脈無阻塞**；**心尖膨出、基部收縮**；數天到數週恢復。"
+  },
+  {
+   "id": "cmp-dcm-myocarditis-f05",
+   "type": "flash",
+   "tag": "特殊類型心肌炎與感染性心肌病",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "Chagas 心肌病？",
+   "back": "**T. cruzi**（錐蝽），全球最常見的感染性心肌病；RBBB、竇房結與房室結病、**心尖動脈瘤**、血栓。"
+  }
+ ]
+}
