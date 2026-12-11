@@ -153,6 +153,17 @@
     "case": 1,
     "flash": 5
    }
+  },
+  {
+   "id": "cmp-rcm-amyloid",
+   "note": "cmp-rcm-amyloid",
+   "title": "Cardiomyopathy (三)：限制型心肌症與類澱粉沉積",
+   "counts": {
+    "fc": 0,
+    "single": 7,
+    "case": 1,
+    "flash": 5
+   }
   }
  ]
 }
