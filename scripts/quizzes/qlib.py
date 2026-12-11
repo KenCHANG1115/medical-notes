@@ -69,6 +69,59 @@ class Builder:
         self.secs = self.note['sections']
         self.Q = []
         self.parsed = self._parse()
+        self.figs = []
+        for i, s in enumerate(self.secs):
+            def walkf(v):
+                if isinstance(v, dict):
+                    if v.get('type') == 'figure' and v.get('src'):
+                        self.figs.append(dict(src=v['src'], label=v.get('label', ''), caption=v.get('caption', ''), explain=v.get('explain', ''), sec=i))
+                    for x in v.values(): walkf(x)
+                elif isinstance(v, list):
+                    for x in v: walkf(x)
+            walkf(s.get('content'))
+
+    # ── figures ──
+    def fig(self, key):
+        """figure block whose src contains key (must be unique) → dict(src, cap, explain)."""
+        if isinstance(key, dict): return key
+        if isinstance(key, tuple):   # (path, caption) for a question-only image not shown in the note
+            path, cap = key
+            assert os.path.exists(os.path.join(ROOT, path)), f'figure not found: {path}'
+            return {'src': path, 'cap': cap, 'explain': ''}
+        hits = [f for f in self.figs if key in f['src']]
+        if not hits:   # allow figures from other notes / shared paths given in full
+            path = os.path.join(ROOT, key)
+            assert os.path.exists(path), f'figure not found: {key}'
+            return {'src': key, 'cap': '', 'explain': ''}
+        assert len({f['src'] for f in hits}) == 1, f'figure key not unique: {key} → {[f["src"] for f in hits]}'
+        f = hits[0]
+        # the note's caption often names the diagnosis → never show it above a question (看圖 in 詳解 explains it)
+        return {'src': f['src'], 'cap': '', 'explain': f['explain']}
+
+    def _imgs(self, img):
+        if not img: return None
+        keys = img if isinstance(img, list) else [img]   # a tuple is one (path, caption) image
+        return [self.fig(k) for k in keys]
+
+    @staticmethod
+    def _look(figs):
+        """the 【怎麼看】 part of figure explanations (appended to 詳解)."""
+        parts = []
+        for f in figs or []:
+            ex = f.get('explain') or ''
+            m = re.search(r'【怎麼看】(.*?)(?=\n?\*\*【|【考點】|$)', ex, re.S)
+            t = m.group(1) if m else ''
+            if t.startswith('**'): t = t[2:]          # closing ** of the bold 【怎麼看】 marker
+            t = t.strip()
+            if t: parts.append(t)
+        return ('\n**看圖**：' + ' '.join(parts)) if parts else ''
+
+    def _attach(self, q, img, look=True):
+        figs = self._imgs(img)
+        if figs:
+            q['img'] = [{'src': f['src'], 'cap': f.get('cap', '')} for f in figs]
+            if look and 'explain' in q: q['explain'] = (q['explain'] + self._look(figs)).strip()
+        return q
 
     def sec_of(self, name):
         """section index by number or title prefix."""
@@ -115,6 +168,9 @@ class Builder:
             lines.append('STEM: ' + (q['stem'] or q['raw']))
             for i, o in enumerate(q['options'] or []): lines.append(f'  {LETTERS[i]}. {o}')
             lines.append('NOTE: ' + q['text'].replace('\n', ' | '))
+        lines.append('\n=== FIGURES')
+        for f in self.figs:
+            lines.append(f"[sec {f['sec']}] {f['src']} | {f['label']} | {f['caption']}")
         s = '\n'.join(lines)
         if path:
             open(path, 'w', encoding='utf-8').write(s)
@@ -122,10 +178,23 @@ class Builder:
             print(s)
 
     # ── question constructors ──
-    def fc(self, key, why, explain=None, sec=None, tag=None, options=None):
+    @staticmethod
+    def _img_stem(stem):
+        """once the real image is attached, drop the text stand-ins (and the answer hints they carry)."""
+        stem = re.sub(r'[（(]原書附圖[：:][^）)]*[）)]', '如下圖', stem)
+        stem = re.sub(r'如原書附圖(?:[（(][^）)]*[）)])?', '如下圖', stem)
+        stem = re.sub(r'\s*[（(]見 ?§[^）)]*[）)]', '', stem)
+        stem = re.sub(r'[（(]四個選項為心電圖[^）)]*[）)]', '', stem)
+        stem = re.sub(r'[（(]FC 彩圖[^）)]*[）)]', '', stem)
+        return stem
+
+    def fc(self, key, why, explain=None, sec=None, tag=None, options=None, img=None, opt_img=None, look=True, stem=None, answer=None):
         q = self.parsed[key]
+        if stem: q['stem'] = stem
+        if answer is not None: q['answer'] = answer
         if options:   # manual split when the parser failed (original wording kept)
-            q['options'] = options; q['ok'] = q['answer'] is not None
+            q['options'] = options; q['ok'] = q['answer'] is not None and bool(q['stem'])
+        if (img or opt_img) and q['stem']: q['stem'] = self._img_stem(q['stem'])
         assert q['ok'], f'Q{key} not usable'
         assert len(why) == len(q['options']), f'Q{key}: {len(why)} whys vs {len(q["options"])} options'
         s = q['sec'] if sec is None else self.sec_of(sec)
@@ -135,30 +204,44 @@ class Builder:
         self.Q.append({"id": f"{self.note_id}-fc{key}", "type": "single", "tag": tag or self.tag_of(s), "sec": s,
                        "source": f"FC {q['year']} 年", "stem": q['stem'], "options": q['options'], "answer": q['answer'],
                        "why": why, "explain": ex})
+        self._attach(self.Q[-1], img, look)
+        if opt_img:
+            assert len(opt_img) == len(q['options'])
+            self.Q[-1]['optImg'] = [self.fig(k)['src'] for k in opt_img]
 
-    def single(self, qid, sec, stem, opts, ans, why, explain, ref=None, source='自編'):
+    def single(self, qid, sec, stem, opts, ans, why, explain, ref=None, source='自編', img=None, look=True, opt_img=None):
         assert len(opts) == len(why), qid
         s = self.sec_of(sec)
         q = {"id": f"{self.note_id}-{qid}", "type": "single", "tag": self.tag_of(s), "sec": s, "source": source,
              "stem": stem, "options": opts, "answer": ans, "why": why, "explain": explain}
         if ref: q['ref'] = ref
+        self._attach(q, img, look)
+        if opt_img:
+            assert len(opt_img) == len(opts)
+            q['optImg'] = [self.fig(k)['src'] for k in opt_img]
         self.Q.append(q)
 
-    def case(self, qid, sec, title, stem, steps):
+    def case(self, qid, sec, title, stem, steps, img=None):
         s = self.sec_of(sec)
-        self.Q.append({"id": f"{self.note_id}-{qid}", "type": "case", "tag": self.tag_of(s), "sec": s, "source": "自編題組",
-                       "title": title, "stem": stem, "steps": steps})
+        for st in steps:
+            if st.get('img'): self._attach(st, st.pop('img'))
+        q = {"id": f"{self.note_id}-{qid}", "type": "case", "tag": self.tag_of(s), "sec": s, "source": "自編題組",
+             "title": title, "stem": stem, "steps": steps}
+        self._attach(q, img, look=False)
+        self.Q.append(q)
 
-    def flash(self, qid, sec, front, back):
+    def flash(self, qid, sec, front, back, img=None):
         s = self.sec_of(sec)
-        self.Q.append({"id": f"{self.note_id}-{qid}", "type": "flash", "tag": self.tag_of(s), "sec": s, "source": "必背速記",
-                       "front": front, "back": back})
+        q = {"id": f"{self.note_id}-{qid}", "type": "flash", "tag": self.tag_of(s), "sec": s, "source": "必背速記",
+             "front": front, "back": back}
+        self._attach(q, img, look=False)
+        self.Q.append(q)
 
     def unused_fc(self):
         used = {q['id'] for q in self.Q}
         return [k for k, q in self.parsed.items() if q['ok'] and f"{self.note_id}-fc{k}" not in used]
 
-    def save(self, allow_skip=()):
+    def save(self, allow_skip=(), allow_noimg=()):
         ids = [q['id'] for q in self.Q]
         assert len(ids) == len(set(ids)), 'duplicate ids'
         missing = [k for k in self.unused_fc() if k not in allow_skip]
@@ -171,6 +254,11 @@ class Builder:
                 for st in q['steps']:
                     assert 0 <= st['answer'] < len(st['options']) and len(st['why']) == len(st['options']), q['id']
             assert 0 <= q['sec'] < len(self.secs)
+            for im in (q.get('img') or []) + [{'src': x} for x in q.get('optImg', [])] + [im for st in q.get('steps', []) for im in st.get('img', [])]:
+                assert os.path.exists(os.path.join(ROOT, im['src'])), f"{q['id']}: missing image {im['src']}"
+            if q['type'] == 'single' and re.search(r'如圖|附圖|圖[（(]|如下圖|心電圖如|X 光如|影像如|如原書', q['stem']) and not q.get('img') \
+                    and q['id'].rsplit('-', 1)[-1] not in [f'fc{k}' if isinstance(k, int) else k for k in allow_noimg]:
+                raise AssertionError(f"{q['id']}: stem refers to a figure but no img attached")
             def walk(v):
                 if isinstance(v, str): assert v.count('**') % 2 == 0, f"{q['id']}: unbalanced ** in {v[:40]}"
                 elif isinstance(v, list): [walk(x) for x in v]
@@ -196,10 +284,11 @@ class Builder:
               'skipped FC (一律給分/unparsed):', skipped)
 
 
-def STEP(stem, opts, ans, why, explain, reveal=None):
+def STEP(stem, opts, ans, why, explain, reveal=None, img=None):
     assert len(opts) == len(why)
     d = {"stem": stem, "options": opts, "answer": ans, "why": why, "explain": explain}
     if reveal: d['reveal'] = reveal
+    if img: d['img'] = img
     return d
 
 

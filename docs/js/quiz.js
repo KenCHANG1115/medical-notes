@@ -187,7 +187,19 @@
     page().innerHTML = h;
   }
 
-  function optionsHtml(opts, perm, st, why, answer, idPrefix) {
+  function imgHtml(imgs) {
+    if (!imgs || !imgs.length) return '';
+    let h = '<div class="quiz-imgs">';
+    imgs.forEach(im => {
+      const src = esc(im.src);
+      h += `<figure class="quiz-fig"><a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${esc(im.cap || '題目附圖')}" loading="lazy"></a>`;
+      if (im.cap) h += `<figcaption>${esc(im.cap)}</figcaption>`;
+      h += '</figure>';
+    });
+    return h + '<div class="quiz-muted quiz-small">點圖片可開新分頁放大</div></div>';
+  }
+
+  function optionsHtml(opts, perm, st, why, answer, idPrefix, optImg) {
     let h = '<div class="quiz-opts">';
     perm.forEach((orig, k) => {
       let cls = 'quiz-opt';
@@ -197,6 +209,7 @@
         else cls += ' dim';
       } else if (k === st.chosen) cls += ' selected';
       h += `<button class="${cls}" ${st.answered ? 'disabled' : ''} onclick="MNQuiz.pick(${k})"><span class="quiz-letter">${LETTERS[k]}</span><span class="quiz-otext">${md(opts[orig])}`;
+      if (optImg && optImg[orig]) h += `<img class="quiz-optimg" src="${esc(optImg[orig])}" alt="選項 ${LETTERS[k]} 附圖" loading="lazy"><a class="quiz-link quiz-small" href="${esc(optImg[orig])}" target="_blank" rel="noopener" onclick="event.stopPropagation()">🔍 放大</a>`;
       if (st.answered && why) h += `<span class="quiz-why">${md(why[orig])}</span>`;
       h += '</span></button>';
     });
@@ -233,8 +246,8 @@
 
   function singleHtml(it) {
     const q = it.q;
-    let h = `<div class="quiz-stem">${md(q.stem)}</div>`;
-    h += optionsHtml(q.options, it.perm, it, q.why, q.answer, 'q');
+    let h = `<div class="quiz-stem">${md(q.stem)}</div>` + imgHtml(q.img);
+    h += optionsHtml(q.options, it.perm, it, q.why, q.answer, 'q', q.optImg);
     if (it.answered) {
       h += verdictHtml(it, it.perm, q.answer);
       h += feedbackTail(it, q, q.explain, q.ref, true, nextText());
@@ -244,11 +257,11 @@
 
   function caseHtml(it) {
     const q = it.q;
-    let h = `<div class="quiz-case-title">${esc(q.title)}</div><div class="quiz-stem">${md(q.stem)}</div>`;
+    let h = `<div class="quiz-case-title">${esc(q.title)}</div><div class="quiz-stem">${md(q.stem)}</div>` + imgHtml(q.img);
     for (let k = 0; k <= it.step; k++) {
       const sp = q.steps[k], st = it.steps[k];
       if (sp.reveal) h += `<div class="quiz-reveal">📋 ${md(sp.reveal)}</div>`;
-      h += `<div class="quiz-step"><div class="quiz-step-q"><b>第 ${k + 1} 問</b>　${md(sp.stem)}</div>`;
+      h += `<div class="quiz-step"><div class="quiz-step-q"><b>第 ${k + 1} 問</b>　${md(sp.stem)}</div>` + (k === it.step ? imgHtml(sp.img) : '');
       if (k < it.step) {
         // finished step: compact
         const right = LETTERS[st.perm.indexOf(sp.answer)];
@@ -269,7 +282,7 @@
 
   function flashHtml(it) {
     const q = it.q;
-    let h = `<div class="quiz-flash" onclick="MNQuiz.flip()"><div class="quiz-flash-front">${md(q.front)}</div>`;
+    let h = `<div class="quiz-flash" onclick="MNQuiz.flip()"><div class="quiz-flash-front">${md(q.front)}</div>${imgHtml(q.img)}`;
     h += it.flipped ? `<div class="quiz-flash-back">${md(q.back)}</div>` : '<div class="quiz-muted quiz-small">點一下或按空白鍵翻面</div>';
     h += '</div>';
     if (it.flipped && !it.answered) {

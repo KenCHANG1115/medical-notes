@@ -5,6 +5,28 @@
  "version": 1,
  "questions": [
   {
+   "id": "hf-hfref-treatment-fc1",
+   "type": "single",
+   "tag": "治療邏輯與四大支柱",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "有關慢性心衰竭（左心室射出分量 < 35%）的口服藥物治療原則，何者錯誤？",
+   "options": [
+    "Angiotensin-converting enzyme inhibitor 或 angiotensin receptor blocker 屬優先選用藥物",
+    "乙型交感神經阻斷劑（β-blocker，如 carvedilol 或 bisoprolol）如臨床無水腫狀況亦應優先選用",
+    "Aldosterone antagonist（aldactone）即使病人臨床上並無水腫現象亦屬優先選用藥物",
+    "口服硝酸鹽（nitrates）及 hydralazine 血管擴張劑組合，宜優先選用"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確：MRA 降死亡率，不是只為了利尿。",
+    "**錯誤（本題答案）**。nitrate＋hydralazine 用於**非裔或不能用 RAAS 抑制劑**者，不是一線優先。"
+   ],
+   "explain": "考點：HFrEF 降死亡率四大類——ARNI／ACEI／ARB、β 阻斷劑、MRA、SGLT2 抑制劑。"
+  },
+  {
    "id": "hf-hfref-treatment-fc2",
    "type": "single",
    "tag": "利尿劑",

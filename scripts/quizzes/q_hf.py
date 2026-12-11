@@ -36,6 +36,10 @@ B.save()
 # ── Heart Failure (二) HFrEF 治療 ──
 B = Builder('hf-hfref-treatment')
 fc = B.fc
+fc(1, ['正確。', '正確。', '正確：MRA 降死亡率，不是只為了利尿。', '**錯誤（本題答案）**。nitrate＋hydralazine 用於**非裔或不能用 RAAS 抑制劑**者，不是一線優先。'],
+   '考點：HFrEF 降死亡率四大類——ARNI／ACEI／ARB、β 阻斷劑、MRA、SGLT2 抑制劑。',
+   stem='有關慢性心衰竭（左心室射出分量 < 35%）的口服藥物治療原則，何者錯誤？',
+   options=['Angiotensin-converting enzyme inhibitor 或 angiotensin receptor blocker 屬優先選用藥物', '乙型交感神經阻斷劑（β-blocker，如 carvedilol 或 bisoprolol）如臨床無水腫狀況亦應優先選用', 'Aldosterone antagonist（aldactone）即使病人臨床上並無水腫現象亦屬優先選用藥物', '口服硝酸鹽（nitrates）及 hydralazine 血管擴張劑組合，宜優先選用'])
 fc(2, ['錯。carvedilol **降低**死亡。', '錯。ACEI **懷孕禁用**。', '**正確**。loop 利尿劑：低血鉀、低血鈣、高尿酸。', '錯。CCB 不改善存活。'], '考點：furosemide 副作用——低鉀、低鈣、高尿酸。')
 fc(3, ['可改善。', '可改善。', '**無法改善（本題答案）**。β 阻斷劑沒有類別效應。', '可改善（緩釋型）。'], '考點：只有 **carvedilol、bisoprolol、metoprolol succinate** 證實改善存活。')
 fc(4, ['正確。', '正確。', '**錯誤（本題答案）**。肺水腫時**不要新開始** β 阻斷劑，要等鬱血改善、心衰竭穩定再開始。', '正確。'], '考點：急性失代償不新開或加量 β 阻斷劑；原本在吃的盡量不停。')

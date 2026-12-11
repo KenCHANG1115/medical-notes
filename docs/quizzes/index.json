@@ -28,7 +28,7 @@
    "title": "ECG (一)：心電圖判讀基礎",
    "counts": {
     "fc": 6,
-    "single": 12,
+    "single": 14,
     "case": 0,
     "flash": 6
    }
@@ -38,8 +38,8 @@
    "note": "ecg-bradyarrhythmias",
    "title": "ECG (二)：緩脈與傳導阻滯",
    "counts": {
-    "fc": 8,
-    "single": 13,
+    "fc": 9,
+    "single": 14,
     "case": 1,
     "flash": 6
    }
@@ -49,8 +49,8 @@
    "note": "ecg-svt-af",
    "title": "ECG (三)：上心室性心搏過速與心房顫動",
    "counts": {
-    "fc": 12,
-    "single": 17,
+    "fc": 15,
+    "single": 22,
     "case": 1,
     "flash": 6
    }
@@ -61,7 +61,7 @@
    "title": "ECG (四)：心室性心律不整與猝死",
    "counts": {
     "fc": 3,
-    "single": 7,
+    "single": 8,
     "case": 0,
     "flash": 6
    }
@@ -71,8 +71,8 @@
    "note": "ihd-stable",
    "title": "冠心症 (一)：冠狀動脈疾病與穩定型心絞痛",
    "counts": {
-    "fc": 27,
-    "single": 33,
+    "fc": 29,
+    "single": 35,
     "case": 1,
     "flash": 7
    }
@@ -82,8 +82,8 @@
    "note": "ihd-acs-nste",
    "title": "冠心症 (二)：急性冠心症的診斷與 NSTE-ACS",
    "counts": {
-    "fc": 17,
-    "single": 23,
+    "fc": 18,
+    "single": 24,
     "case": 1,
     "flash": 7
    }
@@ -93,8 +93,8 @@
    "note": "ihd-stemi",
    "title": "冠心症 (三)：ST 上升心肌梗塞與併發症",
    "counts": {
-    "fc": 19,
-    "single": 25,
+    "fc": 20,
+    "single": 26,
     "case": 1,
     "flash": 7
    }
@@ -115,8 +115,8 @@
    "note": "hf-hfref-treatment",
    "title": "Heart Failure (二)：HFrEF 的慢性治療",
    "counts": {
-    "fc": 10,
-    "single": 15,
+    "fc": 11,
+    "single": 16,
     "case": 0,
     "flash": 6
    }
@@ -170,8 +170,8 @@
    "note": "valve-exam-murmur",
    "title": "Valvular Heart Disease (一)：理學檢查、心雜音與心導管判讀",
    "counts": {
-    "fc": 18,
-    "single": 23,
+    "fc": 22,
+    "single": 27,
     "case": 0,
     "flash": 6
    }
@@ -181,8 +181,8 @@
    "note": "valve-aortic",
    "title": "Valvular Heart Disease (二)：主動脈瓣狹窄與主動脈瓣逆流",
    "counts": {
-    "fc": 7,
-    "single": 14,
+    "fc": 8,
+    "single": 15,
     "case": 0,
     "flash": 5
    }
@@ -192,8 +192,8 @@
    "note": "valve-mitral-rheumatic",
    "title": "Valvular Heart Disease (三)：風濕熱與二尖瓣疾病",
    "counts": {
-    "fc": 10,
-    "single": 17,
+    "fc": 11,
+    "single": 18,
     "case": 0,
     "flash": 5
    }
@@ -203,8 +203,8 @@
    "note": "valve-right-prosthetic",
    "title": "Valvular Heart Disease (四)：右側瓣膜、混合瓣膜病與人工瓣膜",
    "counts": {
-    "fc": 3,
-    "single": 10,
+    "fc": 4,
+    "single": 11,
     "case": 0,
     "flash": 5
    }
@@ -214,8 +214,8 @@
    "note": "infective-endocarditis",
    "title": "Infective Endocarditis (感染性心內膜炎)",
    "counts": {
-    "fc": 6,
-    "single": 14,
+    "fc": 7,
+    "single": 15,
     "case": 1,
     "flash": 6
    }
@@ -225,8 +225,8 @@
    "note": "pericardial-disease",
    "title": "Pericardial Disease (心包膜疾病)",
    "counts": {
-    "fc": 10,
-    "single": 15,
+    "fc": 11,
+    "single": 16,
     "case": 0,
     "flash": 5
    }
@@ -247,8 +247,8 @@
    "note": "chest-imaging-pft",
    "title": "Chest (二)：影像與肺功能——肺功能判讀、胸部 X 光與影像題",
    "counts": {
-    "fc": 12,
-    "single": 18,
+    "fc": 18,
+    "single": 24,
     "case": 0,
     "flash": 6
    }
@@ -325,7 +325,7 @@
    "title": "Pneumonia (肺炎)",
    "counts": {
     "fc": 21,
-    "single": 26,
+    "single": 27,
     "case": 1,
     "flash": 6
    }
@@ -335,8 +335,8 @@
    "note": "chest-tb-diagnosis",
    "title": "Chest (九)：結核（一）——傳染、診斷、潛伏結核與感染管制",
    "counts": {
-    "fc": 14,
-    "single": 20,
+    "fc": 16,
+    "single": 22,
     "case": 1,
     "flash": 6
    }
@@ -390,8 +390,8 @@
    "note": "critical-bls-acls",
    "title": "Critical Care (二)：BLS 與 ACLS——高品質 CPR、心臟停止流程、心搏過緩與過速、復甦後照護",
    "counts": {
-    "fc": 21,
-    "single": 26,
+    "fc": 23,
+    "single": 28,
     "case": 0,
     "flash": 6
    }

@@ -98,7 +98,7 @@
    "tag": "BLS 與高品質 CPR",
    "sec": 1,
    "source": "FC 104 年",
-   "stem": "你正為一位成年病患急救，心電圖如圖（見 §心臟停止流程 FC 104 年 VF 圖）。下列敘述何者錯誤？",
+   "stem": "你正為一位成年病患急救，心電圖如圖。下列敘述何者錯誤？",
    "options": [
     "按壓胸部時深度建議大於 5 cm",
     "按壓胸部時速度建議每分鐘大於 100 次",
@@ -112,7 +112,13 @@
     "正確（2010 版）；現行每 6 秒。",
     "**錯誤（本題答案）**。ETCO₂ < 10 mmHg 表示 CPR 品質差。"
    ],
-   "explain": "（原題附心電圖，筆記有原圖；這題不需看圖即可作答。）考點：ETCO₂ 突然持續 ≥ 40 → 可能 ROSC；0 → 管子在食道。 FC 詳解：PETCO₂ < 10 mmHg 須注意心肺復甦術品質不佳。"
+   "explain": "考點：ETCO₂ 突然持續 ≥ 40 → 可能 ROSC；0 → 管子在食道。 FC 詳解：PETCO₂ < 10 mmHg 須注意心肺復甦術品質不佳。\n**看圖**：沒有可辨認的 QRS，只有大小不一、雜亂的波動。",
+   "img": [
+    {
+     "src": "figures/critical-bls-acls/fc-104-vf.png",
+     "cap": ""
+    }
+   ]
   },
   {
    "id": "critical-bls-acls-fc6",
@@ -159,6 +165,34 @@
    "explain": "考點：溺水照樣呼叫、求救、CPR。"
   },
   {
+   "id": "critical-bls-acls-fc8",
+   "type": "single",
+   "tag": "心臟停止流程",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "一位成年病患無意識、無呼吸、無脈搏，心電圖如圖。下列何者處置最為適合？",
+   "options": [
+    "雙相電擊 120–200 焦耳",
+    "單相電擊 360 焦耳",
+    "Atropine 0.5 mg 靜脈注射，總劑量不超過 0.04 mg/kg",
+    "CPR"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。PEA 不可電擊。",
+    "錯。PEA 不可電擊。",
+    "錯。這不是有脈搏的心搏過緩，atropine 不是 PEA 的處置。",
+    "**正確**。有電氣活動、沒有脈搏 = PEA → CPR + 儘早 epinephrine，找可逆原因（H 與 T）。"
+   ],
+   "explain": "考點：PEA、asystole → 不電擊，CPR + epinephrine。\n**看圖**：監視器上有規律但很慢的電氣活動（HR 34），可是**摸不到脈搏**。",
+   "img": [
+    {
+     "src": "figures/critical-bls-acls/fc-104-pea.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": "critical-bls-acls-fc9",
    "type": "single",
    "tag": "心臟停止流程",
@@ -186,7 +220,7 @@
    "tag": "心臟停止流程",
    "sec": 2,
    "source": "FC 103 年",
-   "stem": "為一位成年病人急救，心電圖如圖（見 §心臟停止流程 FC 103 年圖）。當考慮是否使用 sodium bicarbonate 治療時，下列適應症何者最不適當？",
+   "stem": "為一位成年病人急救，心電圖如圖。當考慮是否使用 sodium bicarbonate 治療時，下列適應症何者最不適當？",
    "options": [
     "鉀離子濃度 5.5 mEq/L",
     "病人有糖尿病酮酸中毒",
@@ -200,7 +234,13 @@
     "適當：TCA 過量。",
     "**最不適當（本題答案）**。碳酸氫鈉不是常規治療。"
    ],
-   "explain": "（原題附心電圖，筆記有原圖；這題不需看圖即可作答。）考點：洗腎病人 PEA → 可經驗性當高血鉀治療。"
+   "explain": "考點：洗腎病人 PEA → 可經驗性當高血鉀治療。\n**看圖**：寬大、規則起伏的波形，沒有正常 QRS 與 P 波，病人在急救中。",
+   "img": [
+    {
+     "src": "figures/critical-bls-acls/fc-103-arrest.png",
+     "cap": ""
+    }
+   ]
   },
   {
    "id": "critical-bls-acls-fc12",
@@ -296,7 +336,7 @@
    "tag": "有脈搏的心搏過緩與過速",
    "sec": 3,
    "source": "FC 110 年",
-   "stem": "22 歲女性因心悸到急診，意識清楚、體溫 37°C、心跳 160、血壓 110/70、呼吸 24，心電圖如圖（見 §心搏過緩與過速 FC 110 年圖），以下處置何者最不恰當？",
+   "stem": "22 歲女性因心悸到急診，意識清楚、體溫 37°C、心跳 160、血壓 110/70、呼吸 24，心電圖如圖，以下處置何者最不恰當？",
    "options": [
     "胸前電擊 100 J",
     "給與 adenosine 靜脈注射",
@@ -310,7 +350,13 @@
     "恰當：迷走神經刺激。",
     "恰當。"
    ],
-   "explain": "（原題附心電圖，筆記有原圖；這題不需看圖即可作答。）考點：穩定窄規則 → 迷走神經刺激 → adenosine 6 → 12 mg → β 阻斷劑或 CCB。 FC 詳解：此心律為 AVRT 或 AVNRT，血行動力學穩定，電擊整流不該是第一選擇。"
+   "explain": "考點：穩定窄規則 → 迷走神經刺激 → adenosine 6 → 12 mg → β 阻斷劑或 CCB。 FC 詳解：此心律為 AVRT 或 AVNRT，血行動力學穩定，電擊整流不該是第一選擇。\n**看圖**：12 導程：心跳約 160、QRS 窄、R-R 規則、看不到清楚的 P 波。",
+   "img": [
+    {
+     "src": "figures/critical-bls-acls/fc-110-psvt.png",
+     "cap": ""
+    }
+   ]
   },
   {
    "id": "critical-bls-acls-fc17",
@@ -340,7 +386,7 @@
    "tag": "有脈搏的心搏過緩與過速",
    "sec": 3,
    "source": "FC 106 年",
-   "stem": "一位 40 歲病患突發心悸、臉色蒼白、冒冷汗、意識模糊，血壓 70/30 mmHg，其心電圖如圖（見 §心搏過緩與過速 FC 106 年圖），應做何處置較適當？",
+   "stem": "一位 40 歲病患突發心悸、臉色蒼白、冒冷汗、意識模糊，血壓 70/30 mmHg，其心電圖如圖，應做何處置較適當？",
    "options": [
     "施予頸動脈竇按摩",
     "注射 atropine",
@@ -354,7 +400,13 @@
     "**正確**。低血壓 + 意識模糊 → 不穩定 → 同步心臟整流。",
     "錯。"
    ],
-   "explain": "（原題附心電圖，筆記有原圖；這題不需看圖即可作答。）考點：不穩定徵象——急性意識改變、缺血性胸痛、急性心衰竭、低血壓、休克。"
+   "explain": "考點：不穩定徵象——急性意識改變、缺血性胸痛、急性心衰竭、低血壓、休克。\n**看圖**：規則、快速的心搏過速。",
+   "img": [
+    {
+     "src": "figures/critical-bls-acls/fc-106-tachy.png",
+     "cap": ""
+    }
+   ]
   },
   {
    "id": "critical-bls-acls-fc19",
@@ -379,12 +431,40 @@
    "explain": "考點：adenosine 無效 → 12 mg。"
   },
   {
+   "id": "critical-bls-acls-fc20",
+   "type": "single",
+   "tag": "有脈搏的心搏過緩與過速",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "胡小姐 44 歲，無過往心臟病病史，主訴突發性心悸。於急診室病人意識清楚，血壓為 104/60 mmHg，心電圖顯示心律不整，經施打 adenosine 後恢復正常竇性心律，以下何心電圖最可能是胡小姐的心律不整？",
+   "options": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "answer": 1,
+   "why": [
+    "錯。RR 不規則——adenosine 只會短暫讓心室變慢，不能轉回竇性心律。",
+    "**正確**。規則的窄 QRS 心搏過速（PSVT）：迴路經過房室結 → adenosine 可終止。",
+    "錯。寬 QRS 心搏過速（VT 樣），adenosine 不能終止。",
+    "錯。這是正常竇性心律，不是心律不整。"
+   ],
+   "explain": "考點：adenosine 能終止「經過房室結」的迴路（AVNRT、AVRT）；心房撲動、顫動與 VT 不會被轉回。",
+   "optImg": [
+    "figures/critical-bls-acls/fc-105-q-opt-a.png",
+    "figures/critical-bls-acls/fc-105-q-opt-b.png",
+    "figures/critical-bls-acls/fc-105-q-opt-c.png",
+    "figures/critical-bls-acls/fc-105-q-opt-d.png"
+   ]
+  },
+  {
    "id": "critical-bls-acls-fc21",
    "type": "single",
    "tag": "有脈搏的心搏過緩與過速",
    "sec": 3,
    "source": "FC 103 年",
-   "stem": "45 歲女性有心律不整病史，突發性胸悶、心悸合併頭暈，血壓 104/72，心電圖如圖（見 §心搏過緩與過速 FC 103 年 VT 圖），下列敘述何者正確？",
+   "stem": "45 歲女性有心律不整病史，突發性胸悶、心悸合併頭暈，血壓 104/72，心電圖如圖，下列敘述何者正確？",
    "options": [
     "可考慮立即靜脈注射毛地黃",
     "應立即插管，開始進行心肺復甦術",
@@ -398,7 +478,13 @@
     "**正確**。穩定的寬 QRS 心搏過速（FC 詳解判讀為 VT）→ amiodarone。",
     "錯。不可用 β 阻斷劑來猜。"
    ],
-   "explain": "（原題附心電圖：寬 QRS 心搏過速。）考點：穩定單形性 VT → amiodarone 150 mg、10 分鐘；不穩定 → 同步電擊。 FC 詳解：wide QRS tachycardia，stable 可考慮 amiodarone、unstable 考慮電擊；心電圖中段可見 atrial capture，推測為 VT。"
+   "explain": "考點：穩定單形性 VT → amiodarone 150 mg、10 分鐘；不穩定 → 同步電擊。 FC 詳解：wide QRS tachycardia，stable 可考慮 amiodarone、unstable 考慮電擊；心電圖中段可見 atrial capture，推測為 VT。\n**看圖**：寬 QRS、規則的心搏過速；中段可見心房捕獲（atrial capture）→ 支持 **VT**，而不是 SVT 合併傳導異常。",
+   "img": [
+    {
+     "src": "figures/critical-bls-acls/fc-103-vt.png",
+     "cap": ""
+    }
+   ]
   },
   {
    "id": "critical-bls-acls-fc22",

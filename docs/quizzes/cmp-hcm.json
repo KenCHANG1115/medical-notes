@@ -68,7 +68,17 @@
     "正確。",
     "**錯誤（本題答案）**。過度利尿降低前負荷 → 阻塞加劇；容積過多時只能小心用低劑量。"
    ],
-   "explain": "考點：HCM 避免 digoxin、nitrate、DHP CCB、ACEI／ARB、大量利尿劑。（原題附超音波圖）"
+   "explain": "考點：HCM 避免 digoxin、nitrate、DHP CCB、ACEI／ARB、大量利尿劑。\n**看圖**：心電圖 QRS 電壓高、多個導程 **ST 下降與 T 波倒置**（左心室肥厚）；超音波長軸切面**心室中隔明顯增厚**。",
+   "img": [
+    {
+     "src": "figures/cmp-hcm/fc-112-q-ecg.png",
+     "cap": "心電圖"
+    },
+    {
+     "src": "figures/cmp-hcm/fc-112-q-echo.png",
+     "cap": "心臟超音波（原書彩圖）"
+    }
+   ]
   },
   {
    "id": "cmp-hcm-fc4",

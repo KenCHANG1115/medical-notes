@@ -41,4 +41,8 @@ F('f03', 3, 'Duke 確定 IE 的組合？', '**2 主要**｜**1 主要 + 3 次要
 F('f04', 4, '各菌 IE 的抗生素？', 'VGS：penicillin G q4h 或 ceftriaxone 4 週｜腸球菌：ampicillin + gentamicin／ceftriaxone 4–6 週｜MSSA：nafcillin／cefazolin ≥ 6 週｜MRSA：vancomycin／daptomycin｜HACEK：ceftriaxone 4 週。')
 F('f05', 5, 'IE 緊急手術（< 24 小時）？', '瓣膜功能異常 + **肺水腫或休克**｜急性 AR + 二尖瓣提早關閉｜Valsalva 竇膿瘍破入右心｜破入心包膜。')
 F('f06', 7, 'IE 預防處方？', '**amoxicillin 2 g PO，處置前 1 小時**；過敏：cephalexin、azithromycin／clarithromycin、doxycycline；腸胃道、泌尿生殖道處置不需。')
+fc(5, ['**正確**。主要條件：血液培養典型菌（含 HACEK）＋影像證據（贅生物、膿瘍、新的瓣膜逆流）。', '錯。發燒、Janeway lesion、Osler node 都是次要條件。', '錯。Janeway（血管現象）、Osler（免疫現象）是次要條件。', '錯。'],
+   '考點：Duke 主要條件 = 血液培養 + 影像；次要 = 危險因子、發燒、血管現象、免疫現象、不典型微生物證據。',
+   stem='診斷感染性心內膜炎所使用之 Duke criteria 中，下列何者屬於 major criteria？①兩套 blood culture 培養出典型引起感染性心內膜炎的細菌，其中包括 HACEK group 的細菌 ②心臟超音波檢查見到心臟瓣膜上有 oscillating mass ③體溫超過 38°C ④出現 Janeway lesion 或 Osler’s node',
+   options=['僅①②', '僅③④', '僅①②④', '①②③④'], answer=0)
 B.save()

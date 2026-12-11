@@ -167,6 +167,36 @@
    "explain": "考點：**AIVR** = 60–110 的寬 QRS，再灌流的標誌，良性。"
   },
   {
+   "id": "ecg-ventricular-i01",
+   "type": "single",
+   "tag": "PVC、NSVT 與 AIVR",
+   "sec": 2,
+   "source": "自編",
+   "stem": "兩位年輕人都有暈厥與猝死家族史。下圖 A、B 是兩人的右胸導程（V1–V3），分別最可能是？",
+   "options": [
+    "A：ARVC；B：Brugada 症候群",
+    "A：Brugada 症候群；B：ARVC",
+    "A：右束支阻滯；B：前壁 STEMI",
+    "A：WPW；B：急性心包膜炎",
+    "A：高血鉀；B：低血鉀"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。A：右胸導 T 波倒置 + QRS 末端小切跡（**epsilon 波**）；B：V1、V2 **穹頂型（coved）ST 上升**接 T 倒置。",
+    "錯。順序相反。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：兩者都是**右胸導程異常 + 猝死**——ARVC → epsilon 波、V1–V3 T 倒置；Brugada → coved ST 上升（發燒或鈉通道阻斷藥誘發）。\n**看圖**：**A（ARVC）**：右胸導 **T 波倒置**，QRS 末端有小小的切跡——**epsilon 波（箭頭）**，代表右心室延遲激動。**B（Brugada）**：**V1、V2 呈穹頂型（coved）ST 上升**接著 **T 波倒置**。",
+   "img": [
+    {
+     "src": "figures/ecg-ventricular/h260-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": "ecg-ventricular-f01",
    "type": "flash",
    "tag": "定義與型態",
