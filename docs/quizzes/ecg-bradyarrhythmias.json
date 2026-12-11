@@ -1,0 +1,408 @@
+{
+ "id": "ecg-bradyarrhythmias",
+ "note": "ecg-bradyarrhythmias",
+ "title": "ECG (二)：緩脈與傳導阻滯",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ecg-bradyarrhythmias-fc1",
+   "type": "single",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "76 歲男性糖尿病、高血壓、慢性腎功能不全及心房顫動，近兩天頭暈、倦怠、運動後喘，急診心跳不規則、每分鐘約 32 下。何種門診用藥最不可能與症狀相關？",
+   "options": [
+    "β 阻斷劑",
+    "digoxin",
+    "CCB",
+    "α 阻斷劑"
+   ],
+   "answer": 3,
+   "why": [
+    "可能：減慢竇房結與房室結。",
+    "可能：增加迷走張力、減慢房室結。",
+    "可能：non-DHP CCB 減慢房室結。",
+    "**最不可能（本題答案）**。α 阻斷劑擴張血管，不減慢心跳。"
+   ],
+   "explain": "考點：AF 病人心跳過慢 → 想 **β 阻斷劑、digoxin、non-DHP CCB**。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-fc2",
+   "type": "single",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "60 歲男性因心搏過緩合併低血壓轉診，病史疑似中毒或藥物過量。何者最不可能？",
+   "options": [
+    "organophosphates",
+    "carbamates",
+    "clonidine",
+    "antihistamines"
+   ],
+   "answer": 3,
+   "why": [
+    "可能：膽鹼過量 → 緩脈。",
+    "可能：同上（可逆性膽鹼酯酶抑制）。",
+    "可能：中樞 α2 致效 → 緩脈低血壓。",
+    "**最不可能（本題答案）**。抗組織胺有抗膽鹼作用 → **心搏過速**。"
+   ],
+   "explain": "考點：中毒造成緩脈 + 低血壓——有機磷、carbamate、clonidine、β 阻斷劑、CCB、digoxin。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-fc3",
+   "type": "single",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "76 歲獨居老人平常服 digoxin，心情不好吞下半個月份；意識清楚、呼吸 22、心跳 42、血壓 96/60。何項處置最不恰當？",
+   "options": [
+    "抽血測 digoxin 濃度",
+    "給予硝化甘油",
+    "經皮心臟節律器",
+    "靜脈注射 atropine 0.5 mg"
+   ],
+   "answer": 1,
+   "why": [
+    "恰當：確認濃度。",
+    "**最不恰當（本題答案）**。病人已低血壓，硝化甘油會讓血壓更低，對毛地黃中毒無益。",
+    "恰當：症狀性緩脈可經皮節律。",
+    "恰當（📌 AHA 2020 起緩脈 atropine 劑量改為 **1 mg**）。"
+   ],
+   "explain": "考點：毛地黃過量——測濃度、atropine、TCP、**digoxin Fab 抗體**；不給硝化甘油。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-fc4",
+   "type": "single",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "56 歲女性三週前急性心梗接受血栓溶解劑後出院，最近兩天很喘；規則服用 atorvastatin、lisinopril、metoprolol、aspirin。血壓 100/45、心跳 46，雙側肺囉音、頸靜脈怒張、下肢水腫，沒有新雜音；心電圖竇性心搏過緩、近期心梗、沒有新變化。何者正確？",
+   "options": [
+    "緊急置放節律器",
+    "測 free T4",
+    "使用 dobutamine",
+    "使用利尿劑，同時減量或停用 metoprolol"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。緩脈可逆（藥物引起），先處理原因。",
+    "錯。不是優先。",
+    "錯。dobutamine 會增加心肌耗氧與心律不整，不是首選。",
+    "**正確**。心衰竭鬱血 → 利尿劑；心跳 46 → 減量或停 metoprolol。"
+   ],
+   "explain": "考點：心梗後吃 β 阻斷劑出現緩脈 + 心衰竭 → **利尿劑 + 減量或停 β 阻斷劑**。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-fc5",
+   "type": "single",
+   "tag": "竇房結失能（Sinus node dysfunction, sick sinus syndrome）",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "32 歲男性馬拉松選手常覺疲倦；五天前剛比賽、表現正常，身體檢查與 TSH 正常；睡眠檢查沒有呼吸中止，24 小時心電圖睡眠時心跳 42–58、清醒時 66–78。應採取何處置？",
+   "options": [
+    "住院做電生理檢查",
+    "不須治療",
+    "轉介裝節律器",
+    "頸動脈竇按摩"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。沒有症狀相關的緩脈，不需侵入性檢查。",
+    "**正確**。運動員的生理性緩脈（迷走張力高），睡眠心跳 40 多可正常。",
+    "錯。節律器的關鍵是「症狀與緩脈有關」。",
+    "錯。無意義。"
+   ],
+   "explain": "考點：竇房結失能**沒有心跳數字門檻**；運動員無症狀緩脈 → 不治療。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-fc6",
+   "type": "single",
+   "tag": "房室傳導阻滯",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "下列何者最不可能造成房室傳導阻斷？",
+   "options": [
+    "頸動脈竇過敏",
+    "Lyme 病",
+    "心肌梗塞",
+    "貓抓病"
+   ],
+   "answer": 3,
+   "why": [
+    "可能：迷走反射。",
+    "可能：Lyme 心肌炎常造成房室阻斷。",
+    "可能：尤其下壁梗塞。",
+    "**最不可能（本題答案）**。貓抓病（Bartonella）不典型造成房室阻斷。"
+   ],
+   "explain": "考點：房室阻斷原因——退化纖維化、缺血、藥物、頸動脈竇過敏、Lyme、類肉瘤、瓣周膿瘍、高血鉀。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-fc7",
+   "type": "single",
+   "tag": "房室傳導阻滯",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "下列何者比較不會造成房室傳導阻斷？",
+   "options": [
+    "頸動脈竇過敏",
+    "急性下壁心梗",
+    "甲狀腺亢進",
+    "高血鉀"
+   ],
+   "answer": 2,
+   "why": [
+    "會。",
+    "會：多在房室結、多可恢復。",
+    "**較不會（本題答案）**。甲狀腺亢進多造成心搏過速、AF。",
+    "會：高血鉀抑制傳導。"
+   ],
+   "explain": "考點：甲狀腺亢進、貓抓病不是房室阻斷的典型原因。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-fc9",
+   "type": "single",
+   "tag": "房室傳導阻滯",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "85 歲男性有高血壓病史，在家中昏倒被送到急診，心電圖如原書附圖（V1 節律條：P 波規則、有 QRS 漏跳的房室阻滯）。何者正確？",
+   "options": [
+    "為三度房室阻斷",
+    "病因應考慮高血壓用藥引起",
+    "若為急性心梗所致，大多發生在前壁梗塞",
+    "應立即置放永久節律器"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。題目節律條是 P 規則、偶有 QRS 漏跳，不是 P 與 QRS 完全分離。",
+    "**正確**。高血壓藥（β 阻斷劑、non-DHP CCB）是常見可逆原因，要先排除。",
+    "錯。心梗相關的房室阻斷多見於**下壁**。",
+    "錯。先排除可逆原因（藥物）再決定。"
+   ],
+   "explain": "考點：房室阻斷先找**可逆原因**（藥物、高血鉀、急性下壁梗塞、Lyme）。（原題附心電圖）"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-n01",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "自編",
+   "stem": "Vaughan-Williams 分類中，amiodarone 屬於哪一類？",
+   "options": [
+    "第 III 類（鉀通道）",
+    "第 IA 類",
+    "第 IB 類",
+    "第 II 類",
+    "第 IV 類"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（也有其他類作用）；sotalol 同屬 III 類。",
+    "錯。IA：quinidine、procainamide。",
+    "錯。IB：lidocaine。",
+    "錯。II：β 阻斷劑。",
+    "錯。IV：verapamil、diltiazem。"
+   ],
+   "explain": "考點：I 鈉（IA/IB/IC）、II β、III 鉀、IV non-DHP CCB；IA 與 III 延長 QT。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-n02",
+   "type": "single",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "自編",
+   "stem": "症狀性緩脈（血壓 78/40、意識模糊），atropine 無效時下一步？",
+   "options": [
+    "經皮節律（TCP）或 dopamine／epinephrine 點滴",
+    "立即植入永久節律器",
+    "給 adenosine",
+    "給 amiodarone",
+    "觀察即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。之後再安排經靜脈節律。",
+    "錯。急性期先暫時節律並找可逆原因。",
+    "錯。adenosine 用於 SVT，會更慢。",
+    "錯。會更慢。",
+    "錯。不穩定要處理。"
+   ],
+   "explain": "考點：不穩定緩脈 → **atropine → TCP 或 dopamine/epinephrine** → 經靜脈節律。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-n03",
+   "type": "single",
+   "tag": "房室傳導阻滯",
+   "sec": 4,
+   "source": "自編",
+   "stem": "心電圖 PR 間期逐漸延長，直到一個 P 波後沒有 QRS。下列何者正確？",
+   "options": [
+    "二度 Mobitz I，多在房室結、預後好",
+    "二度 Mobitz II，需要節律器",
+    "三度房室阻斷",
+    "一度房室阻滯",
+    "多在 His 束以下"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Wenckebach）；見於下壁梗塞、迷走張力、運動員。",
+    "錯。Mobitz II 是 PR **固定**、突然掉一跳。",
+    "錯。三度是 P 與 QRS 各跳各的。",
+    "錯。一度每個 P 都下傳。",
+    "錯。Mobitz II 才多在 His 以下。"
+   ],
+   "explain": "考點：**Mobitz I** PR 漸長後掉跳、房室結；**Mobitz II** PR 固定突然掉跳、結下 → 節律器。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-n04",
+   "type": "single",
+   "tag": "永久節律器：適應症與種類",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下列何者**不論有無症狀**都是永久節律器的適應症（排除可逆原因後）？",
+   "options": [
+    "二度 Mobitz II 房室阻斷",
+    "運動員睡眠時竇性緩脈 42",
+    "一度房室阻滯 PR 240 ms",
+    "二度 Mobitz I 無症狀",
+    "急性下壁梗塞的暫時性 Mobitz I"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Mobitz II、高度與三度房室阻斷 → 裝。",
+    "錯。生理性。",
+    "錯。",
+    "錯。預後好，無症狀不需。",
+    "錯。多可恢復。"
+   ],
+   "explain": "考點：Mobitz II、高度、三度房室阻斷（非可逆）一定裝；竇房結失能看**症狀相關**。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-n05",
+   "type": "single",
+   "tag": "房室傳導阻滯",
+   "sec": 4,
+   "source": "自編",
+   "stem": "55 歲女性不明原因三度房室阻斷，沒有用藥、電解質正常。應進一步找？",
+   "options": [
+    "心臟類肉瘤或 Lyme 病（心臟 MRI、PET）",
+    "甲狀腺亢進",
+    "貓抓病",
+    "低血鉀",
+    "不需找原因，直接裝節律器即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。≤ 60 歲不明原因房室阻斷 → 找類肉瘤、Lyme。",
+    "錯。不是房室阻斷原因。",
+    "錯。",
+    "錯。",
+    "錯。類肉瘤可能需要 ICD 與免疫治療。"
+   ],
+   "explain": "考點：**≤ 60 歲不明原因房室阻斷 → 類肉瘤、Lyme**。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-c01",
+   "type": "case",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "自編題組",
+   "title": "題組：頭暈、心跳 38",
+   "stem": "78 歲女性 AF 病史，近一週頭暈、虛弱。藥物：bisoprolol、digoxin、diltiazem、warfarin。血壓 92/56、心跳 38 不規則，意識清楚。K 6.1 mmol/L，Cr 2.4（一個月前 1.3）。",
+   "steps": [
+    {
+     "stem": "緩脈最可能的原因？",
+     "options": [
+      "多重房室結抑制藥 + 腎功能惡化造成 digoxin 蓄積 + 高血鉀",
+      "病竇症候群，與藥物無關",
+      "甲狀腺亢進",
+      "warfarin 副作用",
+      "迷走張力過高（運動員型）"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。三種藥都減慢房室結；腎功能變差 → digoxin 蓄積；高血鉀也抑制傳導。",
+      "錯。先找可逆原因。",
+      "錯。甲亢是快。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "緩脈先找可逆原因：藥物、高血鉀、缺血、甲狀腺低下。"
+    },
+    {
+     "stem": "處置何者**不恰當**？",
+     "options": [
+      "再加 amiodarone 控制 AF",
+      "停用 bisoprolol、diltiazem、digoxin",
+      "測 digoxin 濃度，必要時給 Fab 抗體",
+      "處理高血鉀",
+      "準備 atropine 與經皮節律"
+     ],
+     "answer": 0,
+     "why": [
+      "**不恰當（本題答案）**。amiodarone 會更慢，且提高 digoxin 濃度。",
+      "恰當。",
+      "恰當。",
+      "恰當。",
+      "恰當：若變不穩定。"
+     ],
+     "explain": "可逆原因處理好後再評估是否需要節律器。",
+     "reveal": "digoxin 濃度 3.2 ng/mL（偏高）。"
+    }
+   ]
+  },
+  {
+   "id": "ecg-bradyarrhythmias-f01",
+   "type": "flash",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Vaughan-Williams 四類？",
+   "back": "**I 鈉**（IA quinidine、procainamide｜IB lidocaine｜IC flecainide、propafenone）｜**II β 阻斷劑**｜**III 鉀**（amiodarone、sotalol）｜**IV non-DHP CCB**（verapamil、diltiazem）。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-f02",
+   "type": "flash",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "不穩定緩脈的處理順序？",
+   "back": "**atropine**（📌 1 mg）→ 無效 → **經皮節律** 或 **dopamine／epinephrine 點滴** → 經靜脈節律；同時找可逆原因。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-f03",
+   "type": "flash",
+   "tag": "看到緩脈的第一步",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "緩脈的可逆原因？",
+   "back": "**藥物**（β 阻斷劑、non-DHP CCB、digoxin、amiodarone、clonidine）、**高血鉀**、甲狀腺低下、缺血（下壁梗塞）、睡眠呼吸中止、迷走張力。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-f04",
+   "type": "flash",
+   "tag": "房室傳導阻滯",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "二度房室阻斷 Mobitz I vs II？",
+   "back": "I：**PR 漸長後掉一跳**、房室結、預後好。II：**PR 固定、突然掉一跳**、His 以下、QRS 常寬 → **節律器**。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-f05",
+   "type": "flash",
+   "tag": "房室傳導阻滯",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "下壁 vs 前壁梗塞的房室阻斷？",
+   "back": "下壁：在**房室結**、多可恢復。前壁：在**結下**、預後差。"
+  },
+  {
+   "id": "ecg-bradyarrhythmias-f06",
+   "type": "flash",
+   "tag": "永久節律器：適應症與種類",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "永久節律器一定要裝的情況？",
+   "back": "**Mobitz II、高度、三度房室阻斷**（非可逆原因），不論有無症狀；竇房結失能要**症狀與緩脈相關**。"
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "id": "ecg-svt-af",
+ "note": "ecg-svt-af",
+ "title": "ECG (三)：上心室性心搏過速與心房顫動",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ecg-svt-af-fc1",
+   "type": "single",
+   "tag": "窄 QRS 心搏過速",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "年輕男性心悸胸悶至急診，心電圖為規則窄 QRS 心搏過速。何者最不可能？",
+   "options": [
+    "正向 AVRT",
+    "AVNRT",
+    "心房心搏過速",
+    "心室心搏過速"
+   ],
+   "answer": 3,
+   "why": [
+    "可能：正向 AVRT 經房室結下傳 → 窄 QRS。",
+    "可能：最常見的規則 SVT。",
+    "可能。",
+    "**最不可能（本題答案）**。VT 是**寬** QRS。"
+   ],
+   "explain": "考點：窄 QRS（< 120 ms）= 上心室起源。"
+  },
+  {
+   "id": "ecg-svt-af-fc2",
+   "type": "single",
+   "tag": "窄 QRS 心搏過速",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "最常見的規則性陣發性上心室頻脈？",
+   "options": [
+    "心房撲動",
+    "AVNRT",
+    "心房顫動",
+    "多源性心房心搏過速"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。心房撲動較少見。",
+    "**正確**。AVNRT 是最常見的規則性陣發性 SVT。",
+    "錯。AF 不規則。",
+    "錯。MAT 不規則。"
+   ],
+   "explain": "考點：最常見規則 PSVT = **AVNRT**（年輕女性多）。"
+  },
+  {
+   "id": "ecg-svt-af-fc5",
+   "type": "single",
+   "tag": "AVNRT、AVRT 與 WPW 症候群",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "有關 WPW 症候群心電圖，何者錯誤？",
+   "options": [
+    "delta 波、PR 變短、QRS 變寬為典型變化",
+    "完全正常的心電圖可排除此症候群",
+    "陣發性 SVT 發作時可出現類似 VT 的寬 QRS",
+    "最常見的陣發性 SVT 型態為正向 AVRT"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。間歇性預激或**隱藏性副路徑**時心電圖可完全正常。",
+    "正確：逆向 AVRT、預激 AF 是寬 QRS。",
+    "正確。"
+   ],
+   "explain": "考點：WPW = 短 PR、delta 波、寬 QRS；正常心電圖**不能排除**。"
+  },
+  {
+   "id": "ecg-svt-af-fc7",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "75 歲男性心悸，心電圖心房顫動。何者錯誤？",
+   "options": [
+    "心房顫動女性多於男性",
+    "危險因子包括甲亢、高血壓、糖尿病、肥胖",
+    "可能造成心衰竭",
+    "中風風險可用 CHA₂DS₂-VASc 評估"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。AF **男性多於女性**。",
+    "正確。",
+    "正確：心搏過速性心肌病、喪失心房收縮。",
+    "正確。"
+   ],
+   "explain": "考點：AF 危險因子——高血壓、年齡、肥胖、糖尿病、甲亢、心衰竭、瓣膜病、飲酒、OSA；男性較多。"
+  },
+  {
+   "id": "ecg-svt-af-fc8",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "67 歲糖尿病男性前晚 11 點喝兩瓶啤酒後突然心悸，持續到早上 7 點；以前沒發生過。意識清楚、心跳 140、血壓 150/80，心電圖如原書附圖（心房顫動）。何者最恰當？",
+   "options": [
+    "口服 coumadin",
+    "立即胸前電擊 100 J",
+    "靜脈 amiodarone",
+    "靜脈 heparin"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。不是急性處理；且口服 warfarin 起效慢。",
+    "錯。血行動力穩定，不需立即電擊。",
+    "**正確**。發作 < 48 小時、穩定 → 可藥物轉律（amiodarone）。",
+    "錯。< 48 小時不需先抗凝 3 週，heparin 不是本題最恰當。"
+   ],
+   "explain": "考點：AF **< 48 小時**可轉律；> 48 小時或不確定 → 先抗凝 3 週或 TEE。"
+  },
+  {
+   "id": "ecg-svt-af-fc9",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "77 歲女性糖尿病與 MR，突發心悸及呼吸困難需插管，心電圖為 AF 合併快速心室反應。何者不適當？",
+   "options": [
+    "血行動力不穩定時可直接電擊",
+    "血壓穩定時可用 β 阻斷劑或 diltiazem 心率控制",
+    "持續 12 小時以上應考慮抗凝",
+    "可考慮 IC 類 flecainide 或 propafenone"
+   ],
+   "answer": 3,
+   "why": [
+    "適當：不穩定 → 同步電擊。",
+    "適當：穩定時心率控制。",
+    "適當。",
+    "**不適當（本題答案）**。有結構性心臟病（MR）不用 IC 類；且不確定何時開始的 AF 不建議直接轉律。"
+   ],
+   "explain": "考點：**結構性心臟病不用 IC 類**（flecainide、propafenone）。"
+  },
+  {
+   "id": "ecg-svt-af-fc10",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "80 歲男性有高血壓、高血脂、心肌梗塞病史，腎功能正常（CCr 100），心電圖如原書附圖（心房顫動）。為降低缺血性中風風險，何者正確？",
+   "options": [
+    "不需要抗凝",
+    "若選 dabigatran，緊急出血時有反轉劑可用",
+    "若想一天一次可選 apixaban",
+    "出血風險高時可用 aspirin 替代"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。CHA₂DS₂-VASc：年齡 ≥ 75（2）+ 高血壓（1）+ 心梗（1）= 4 分 → 要抗凝。",
+    "**正確**。dabigatran 反轉劑 = **idarucizumab**。",
+    "錯。apixaban 一天**兩次**。",
+    "錯。aspirin **不能取代**抗凝。"
+   ],
+   "explain": "考點：NOAC 反轉劑——dabigatran → idarucizumab；Xa 抑制劑 → andexanet。"
+  },
+  {
+   "id": "ecg-svt-af-fc11",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "78 歲男性 AF 一年以上，高血壓、糖尿病，最近喘與腳水腫，LVEF 29%，無心梗、中風或周邊血管病。CHA₂DS₂-VASc 幾分？",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。C 心衰竭 1 + H 高血壓 1 + A₂ ≥ 75 歲 2 + D 糖尿病 1 = 5。"
+   ],
+   "explain": "考點：CHA₂DS₂-VASc 計分。"
+  },
+  {
+   "id": "ecg-svt-af-fc12",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "65 歲女性胸悶，心電圖心房顫動。何者不是 CHA₂DS₂-VASc 的計分項目？",
+   "options": [
+    "心衰竭",
+    "冠狀動脈心臟病",
+    "年紀 ≥ 65 歲",
+    "深部靜脈血栓"
+   ],
+   "answer": 3,
+   "why": [
+    "是：C。",
+    "是：V（血管疾病：心梗、周邊動脈）。",
+    "是：A（65–74 歲 1 分；≥ 75 歲 2 分）。",
+    "**不是（本題答案）**。DVT 不計分。"
+   ],
+   "explain": "考點：CHA₂DS₂-VASc 不含 DVT。"
+  },
+  {
+   "id": "ecg-svt-af-fc13",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "有關永久性心房顫動，何者錯誤？",
+   "options": [
+    "為最常見的慢性心律不整",
+    "75 歲女性糖尿病應使用抗凝",
+    "25 歲男性風濕性心臟病合併 MS，不必使用抗凝",
+    "可考慮只做心率控制"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確：女性 1 + 年齡 ≥ 75 → 2 + 糖尿病 1 = 4。",
+    "**錯誤（本題答案）**。風濕性 MS 合併 AF **不論分數都要抗凝**（warfarin）。",
+    "正確。"
+   ],
+   "explain": "考點：**HCM、風濕性 MS、曾中風**合併 AF → 不論分數都抗凝；MS 用 warfarin。"
+  },
+  {
+   "id": "ecg-svt-af-fc14",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "85 歲女性同時有糖尿病、AF、消化性潰瘍、腰椎退化性關節炎、肺結核、左下肢 DVT 與黴菌泌尿道感染；warfarin 一再加量仍達不到抗凝效果。何種藥物最可能相關？",
+   "options": [
+    "amiodarone",
+    "cimetidine",
+    "fluconazole",
+    "rifampin"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。amiodarone 抑制代謝 → INR 上升。",
+    "錯。cimetidine 抑制 → INR 上升。",
+    "錯。fluconazole 抑制 CYP2C9 → INR 上升。",
+    "**正確**。rifampin（治肺結核）**誘導 CYP450** → warfarin 代謝加快、INR 降低。"
+   ],
+   "explain": "考點：rifampin、carbamazepine、phenytoin → INR 降低；amiodarone、fluconazole、metronidazole、TMP-SMX → INR 升高。"
+  },
+  {
+   "id": "ecg-svt-af-fc15",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "承上題，該藥物最可能經由何種機轉影響 warfarin？",
+   "options": [
+    "改變胃酸影響吸收",
+    "影響細胞色素 P450",
+    "影響 P-glycoprotein",
+    "改變腎小管排泄"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。rifampin 誘導 CYP2C9 等 P450 酵素。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：rifampin = 強力 CYP450 誘導劑。"
+  },
+  {
+   "id": "ecg-svt-af-n01",
+   "type": "single",
+   "tag": "窄 QRS 心搏過速",
+   "sec": 1,
+   "source": "自編",
+   "stem": "25 歲女性規則窄 QRS 心搏過速 180 次／分，血壓 118/76。改良式 Valsalva 無效，下一步？",
+   "options": [
+    "靜脈 adenosine",
+    "同步電擊",
+    "靜脈 amiodarone",
+    "靜脈 procainamide",
+    "口服 warfarin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可終止 AVNRT、AVRT。",
+    "錯。穩定不需電擊。",
+    "錯。非首選。",
+    "錯。用於預激 AF 或 VT。",
+    "錯。"
+   ],
+   "explain": "考點：穩定的規則窄 QRS → **迷走刺激 → adenosine** → β 阻斷劑或 non-DHP CCB；不穩定 → 同步電擊。"
+  },
+  {
+   "id": "ecg-svt-af-n02",
+   "type": "single",
+   "tag": "AVNRT、AVRT 與 WPW 症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "WPW 病人發生心房顫動，心電圖不規則、寬 QRS、形態一直變，血壓穩定。下列何者正確？",
+   "options": [
+    "給 procainamide 或電擊",
+    "給 adenosine",
+    "給 diltiazem",
+    "給 digoxin",
+    "給 β 阻斷劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。阻斷房室結 → 全部經副路徑下傳 → VF。",
+    "錯。同上。",
+    "錯。同上。",
+    "錯。同上。"
+   ],
+   "explain": "考點：**預激 AF 不可用房室結阻斷藥**（adenosine、β、CCB、digoxin、amiodarone）→ procainamide 或電擊。"
+  },
+  {
+   "id": "ecg-svt-af-n03",
+   "type": "single",
+   "tag": "心房撲動與多源性心房心搏過速",
+   "sec": 4,
+   "source": "自編",
+   "stem": "規則窄 QRS 心搏過速，心跳固定 150 次／分，II、III、aVF 可見鋸齒狀波。最可能？",
+   "options": [
+    "2:1 傳導的心房撲動",
+    "AVNRT",
+    "竇性心搏過速",
+    "MAT",
+    "VT"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。心房約 300、2:1 下傳 → 150。",
+    "錯。不會有鋸齒狀 F 波。",
+    "錯。",
+    "錯。MAT 不規則。",
+    "錯。VT 是寬 QRS。"
+   ],
+   "explain": "考點：**心跳固定 150 → 想 2:1 心房撲動**；電燒三尖瓣峽部成功率高；抗凝同 AF。"
+  },
+  {
+   "id": "ecg-svt-af-n04",
+   "type": "single",
+   "tag": "心房撲動與多源性心房心搏過速",
+   "sec": 4,
+   "source": "自編",
+   "stem": "多源性心房心搏過速（MAT）最常見的背景與處理？",
+   "options": [
+    "嚴重 COPD；治療肺病並矯正低鉀低鎂",
+    "年輕健康人；電擊",
+    "WPW；電燒副路徑",
+    "毛地黃中毒；加 digoxin",
+    "甲狀腺低下；補充甲狀腺素即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。≥ 3 種 P 波形態、不規則。",
+    "錯。MAT 不用電擊。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MAT = 嚴重肺病、低鉀、低鎂；**不用電擊**。"
+  },
+  {
+   "id": "ecg-svt-af-n05",
+   "type": "single",
+   "tag": "心房顫動",
+   "sec": 7,
+   "source": "自編",
+   "stem": "AF 合併 LVEF 25% 的心衰竭病人，心率控制**不宜**選用？",
+   "options": [
+    "Diltiazem",
+    "β 阻斷劑（bisoprolol）",
+    "Digoxin",
+    "Amiodarone（節律控制）",
+    "導管電燒（肺靜脈隔離）"
+   ],
+   "answer": 0,
+   "why": [
+    "**不宜（本題答案）**。EF 低不用 non-DHP CCB（負收縮力）。",
+    "可用。",
+    "可用（後線）。",
+    "可用：心衰竭可用的節律藥。",
+    "可：心衰竭合併 AF 電燒可改善預後。"
+   ],
+   "explain": "考點：**EF 低不用 non-DHP CCB**；IC 類只用於無結構性心臟病。"
+  },
+  {
+   "id": "ecg-svt-af-c01",
+   "type": "case",
+   "tag": "心房顫動",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：心悸、心跳不規則",
+   "stem": "72 歲女性，高血壓、糖尿病，三天前開始心悸。心跳 136 不規則、血壓 132/80、意識清楚。心電圖沒有 P 波、RR 完全不規則、窄 QRS。",
+   "steps": [
+    {
+     "stem": "現在的處置？",
+     "options": [
+      "β 阻斷劑或 diltiazem 心率控制",
+      "立即同步電擊",
+      "立即靜脈 amiodarone 轉律",
+      "給 adenosine",
+      "給 IC 類 flecainide 轉律"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。穩定 → 先心率控制（休息 < 110）。",
+      "錯。穩定。",
+      "錯。已 > 48 小時，未抗凝不可轉律。",
+      "錯。AF 不需要。",
+      "錯。> 48 小時不可直接轉律。"
+     ],
+     "explain": "AF > 48 小時：要轉律須先抗凝 3 週或 TEE 排除血栓。"
+    },
+    {
+     "stem": "CHA₂DS₂-VASc 幾分？是否抗凝？",
+     "options": [
+      "6 分，要抗凝（NOAC 優先）",
+      "4 分，不用抗凝",
+      "4 分，用 aspirin 即可",
+      "2 分，觀察",
+      "6 分，用 aspirin 即可"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。高血壓 1 + 糖尿病 1 + 65–74 歲 1 + 女性 1 + TIA 2 = 6。",
+      "錯。漏算 TIA（2 分）；且女性 ≥ 3 就要抗凝。",
+      "錯。aspirin 不能取代抗凝。",
+      "錯。",
+      "錯。aspirin 不能取代抗凝。"
+     ],
+     "explain": "抗凝門檻（FC）：男 ≥ 2、女 ≥ 3；曾中風或 TIA 不論分數都抗凝。NOAC 優於 warfarin（MS 或機械瓣除外）。",
+     "reveal": "追問病史：去年曾有一次右手無力約 20 分鐘後完全恢復（TIA）。腎功能正常。"
+    }
+   ]
+  },
+  {
+   "id": "ecg-svt-af-f01",
+   "type": "flash",
+   "tag": "窄 QRS 心搏過速",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "窄 QRS 心搏過速的三個問題？",
+   "back": "**規則嗎？看得到 P 波嗎？P 和 QRS 的關係（RP 長短）？** 不規則 → AF、多變傳導撲動、MAT；規則 → 竇性、AVNRT、AVRT、心房心搏過速、撲動。"
+  },
+  {
+   "id": "ecg-svt-af-f02",
+   "type": "flash",
+   "tag": "AVNRT、AVRT 與 WPW 症候群",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "WPW 心電圖與禁忌藥？",
+   "back": "**短 PR、delta 波、寬 QRS**；預激 AF **不可用** adenosine、β、CCB、digoxin、amiodarone → **procainamide 或電擊**；根治 = 電燒。"
+  },
+  {
+   "id": "ecg-svt-af-f03",
+   "type": "flash",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "CHA₂DS₂-VASc 各項？",
+   "back": "C 心衰竭 1、H 高血壓 1、**A₂ ≥ 75 歲 2**、D 糖尿病 1、**S₂ 中風／TIA／栓塞 2**、V 血管疾病 1、A 65–74 歲 1、Sc 女性 1；**DVT 不算**。抗凝門檻男 ≥ 2、女 ≥ 3。"
+  },
+  {
+   "id": "ecg-svt-af-f04",
+   "type": "flash",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "不論分數都要抗凝的 AF？",
+   "back": "**HCM、風濕性 MS、曾中風**；MS 或機械瓣 → **warfarin（INR 2–3）**，不用 NOAC。"
+  },
+  {
+   "id": "ecg-svt-af-f05",
+   "type": "flash",
+   "tag": "心房顫動",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "warfarin 交互作用：INR 上升 vs 下降？",
+   "back": "下降（誘導 CYP450）：**rifampin、carbamazepine、phenytoin**。上升（抑制）：**amiodarone、fluconazole、metronidazole、TMP-SMX**。"
+  },
+  {
+   "id": "ecg-svt-af-f06",
+   "type": "flash",
+   "tag": "心房顫動",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "AF 轉律前的抗凝原則？",
+   "back": "**< 48 小時**可轉律；**> 48 小時或不確定** → 先抗凝 3 週或 TEE 排除左心耳血栓；轉律後至少抗凝 4 週。"
+  }
+ ]
+}

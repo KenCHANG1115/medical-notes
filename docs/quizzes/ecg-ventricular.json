@@ -1,0 +1,224 @@
+{
+ "id": "ecg-ventricular",
+ "note": "ecg-ventricular",
+ "title": "ECG (四)：心室性心律不整與猝死",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ecg-ventricular-fc1",
+   "type": "single",
+   "tag": "定義與型態",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "30 歲男性有法洛四重症並開過刀，早上突然胸悶至急診，十二導程心電圖為 LBBB 型單形性 VT。VT 最可能起源於？",
+   "options": [
+    "右心房",
+    "右心室",
+    "左心房",
+    "左心室"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。VT 起源於心室。",
+    "**正確**。LBBB 型 VT → 右心室起源；法洛四重症術後右心室流出道疤痕折返。",
+    "錯。",
+    "錯。RBBB 型才是左心室起源。"
+   ],
+   "explain": "考點：**LBBB 型 VT → 右心室**；RBBB 型 → 左心室。"
+  },
+  {
+   "id": "ecg-ventricular-fc2",
+   "type": "single",
+   "tag": "多形性 VT、Torsades 與遺傳性心律不整",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "使用何種抗心律不整藥物可能在心電圖上出現 ST 節段上升？",
+   "options": [
+    "class IC",
+    "class II",
+    "class III",
+    "class IV"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。IC 類強力鈉通道阻斷 → 右胸導程 coved 型 ST 上升（類 Brugada）。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Brugada：V1–V2 穹頂 ST 上升，發燒或**鈉通道阻斷藥**誘發。"
+  },
+  {
+   "id": "ecg-ventricular-fc3",
+   "type": "single",
+   "tag": "VF、ICD 與電風暴",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "有關心室性心律不整與心臟猝死，何者錯誤？",
+   "options": [
+    "診斷靠心電圖記錄、植入裝置或電生理檢查",
+    "猝死病人應盡可能取得心律不整時的 12 導程心電圖，研究起源與潛在心臟病",
+    "猝死多見於心肌缺氧性 VF；ICD 迅速終止心室心律不整時，代表病患往後死亡率與心衰竭風險大幅減少",
+    "初始治療以穩定血行動力為目標"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。ICD 只預防猝死；放電代表心律不整風險高，**不代表**之後死亡率與心衰竭風險下降。",
+    "正確。"
+   ],
+   "explain": "考點：**ICD 只預防猝死**，不治療潛在心臟病。"
+  },
+  {
+   "id": "ecg-ventricular-n01",
+   "type": "single",
+   "tag": "寬 QRS 心搏過速",
+   "sec": 3,
+   "source": "自編",
+   "stem": "65 歲男性舊心梗，寬 QRS 心搏過速 170 次／分，血壓 110/70、意識清楚。最適當的處置？",
+   "options": [
+    "當作 VT，給 amiodarone 或 procainamide",
+    "當作 SVT 合併差異傳導，給 verapamil",
+    "給 digoxin",
+    "觀察",
+    "給 adenosine 後若無效再給 diltiazem"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。有結構性心臟病的寬 QRS → 先當 VT（約 80%）；穩定給藥，不穩定電擊。",
+    "錯。VT 給 verapamil 會嚴重低血壓。",
+    "錯。",
+    "錯。",
+    "錯。diltiazem 同樣危險。"
+   ],
+   "explain": "考點：寬 QRS 心搏過速 + 舊心梗 → **先當 VT**；支持 VT：房室分離、融合波、捕獲波、胸前同向性。"
+  },
+  {
+   "id": "ecg-ventricular-n02",
+   "type": "single",
+   "tag": "多形性 VT、Torsades 與遺傳性心律不整",
+   "sec": 5,
+   "source": "自編",
+   "stem": "多形性 VT 發作，心電圖顯示 QT 明顯延長（Torsades de pointes）。首選藥物？",
+   "options": [
+    "靜脈鎂（magnesium sulfate）",
+    "Amiodarone",
+    "Sotalol",
+    "Procainamide",
+    "Adenosine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**；並補鉀、停致 QT 延長藥；緩脈依賴者提高心跳。",
+    "錯。延長 QT。",
+    "錯。延長 QT。",
+    "錯。延長 QT。",
+    "錯。"
+   ],
+   "explain": "考點：Torsades → **靜脈鎂**；QT 正常的多形性 VT → 想急性缺血。"
+  },
+  {
+   "id": "ecg-ventricular-n03",
+   "type": "single",
+   "tag": "持續性單形性 VT",
+   "sec": 4,
+   "source": "自編",
+   "stem": "30 歲女性運動誘發心悸，心臟超音波正常；VT 為 LBBB 型、下壁導程 R 波高。最可能與處置？",
+   "options": [
+    "右心室流出道 VT；預後好，可電燒根治、不需 ICD",
+    "舊心梗疤痕 VT；需 ICD",
+    "ARVC；一定要 ICD",
+    "Brugada 症候群",
+    "Torsades"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（特發性 VT）。",
+    "錯。心臟正常。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：特發性 VT（RVOT、左心室分支型）預後好、電燒根治；結構性 VT → ICD。"
+  },
+  {
+   "id": "ecg-ventricular-n04",
+   "type": "single",
+   "tag": "PVC、NSVT 與 AIVR",
+   "sec": 2,
+   "source": "自編",
+   "stem": "急性心梗再灌流後出現心跳 80、寬 QRS 的規則節律，血壓穩定。最可能與處置？",
+   "options": [
+    "加速性心室自主節律（AIVR），良性、不需治療",
+    "VT，立即電擊",
+    "VF，CPR",
+    "三度房室阻斷，裝節律器",
+    "高血鉀"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。常見於再灌流後。",
+    "錯。心跳 60–110 是 AIVR。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：**AIVR** = 60–110 的寬 QRS，再灌流的標誌，良性。"
+  },
+  {
+   "id": "ecg-ventricular-f01",
+   "type": "flash",
+   "tag": "定義與型態",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "NSVT vs 持續性 VT？",
+   "back": "NSVT：≥ 3 跳、**< 30 秒**自行停止。持續性：**≥ 30 秒**或需要介入。"
+  },
+  {
+   "id": "ecg-ventricular-f02",
+   "type": "flash",
+   "tag": "寬 QRS 心搏過速",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "支持 VT 的心電圖特徵？",
+   "back": "**房室分離、融合波、捕獲波**、QRS 非常寬、胸前導程同向性；**不給 verapamil／diltiazem**。"
+  },
+  {
+   "id": "ecg-ventricular-f03",
+   "type": "flash",
+   "tag": "多形性 VT、Torsades 與遺傳性心律不整",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Brugada 症候群？",
+   "back": "V1–V2 **穹頂（coved）ST 上升 + T 倒置**；發燒或鈉通道阻斷藥（IC 類）誘發；夜間猝死、亞洲男性；有症狀 → ICD。"
+  },
+  {
+   "id": "ecg-ventricular-f04",
+   "type": "flash",
+   "tag": "多形性 VT、Torsades 與遺傳性心律不整",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "先天性長 QT 三型的誘因？",
+   "back": "LQT1 **運動、游泳**；LQT2 **聲音、情緒**；LQT3 **睡眠**；治療 β 阻斷劑（nadolol、propranolol），高風險 ICD。"
+  },
+  {
+   "id": "ecg-ventricular-f05",
+   "type": "flash",
+   "tag": "VF、ICD 與電風暴",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "電風暴的處理？",
+   "back": "24 小時 ≥ 3 次 VT／VF → 鎮靜、**β 阻斷劑（propranolol）**、amiodarone、處理缺血與電解質、電燒。"
+  },
+  {
+   "id": "ecg-ventricular-f06",
+   "type": "flash",
+   "tag": "PVC、NSVT 與 AIVR",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "心梗後的 PVC 要壓嗎？",
+   "back": "**不要用 IC 類壓 PVC**（CAST 試驗死亡增加）；猝死預防靠 **ICD**；β 阻斷劑是唯一增加心梗後存活的抗心律不整藥。"
+  }
+ ]
+}

@@ -10,6 +10,61 @@
     "case": 2,
     "flash": 11
    }
+  },
+  {
+   "id": "hypertension-treatment-aorta",
+   "note": "hypertension-treatment-aorta",
+   "title": "Hypertension (二)：治療、特殊族群、高血壓危象與主動脈疾病",
+   "counts": {
+    "fc": 20,
+    "single": 27,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
+   "id": "ecg-arrhythmias",
+   "note": "ecg-arrhythmias",
+   "title": "ECG (一)：心電圖判讀基礎",
+   "counts": {
+    "fc": 6,
+    "single": 12,
+    "case": 0,
+    "flash": 6
+   }
+  },
+  {
+   "id": "ecg-bradyarrhythmias",
+   "note": "ecg-bradyarrhythmias",
+   "title": "ECG (二)：緩脈與傳導阻滯",
+   "counts": {
+    "fc": 8,
+    "single": 13,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "ecg-svt-af",
+   "note": "ecg-svt-af",
+   "title": "ECG (三)：上心室性心搏過速與心房顫動",
+   "counts": {
+    "fc": 12,
+    "single": 17,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "ecg-ventricular",
+   "note": "ecg-ventricular",
+   "title": "ECG (四)：心室性心律不整與猝死",
+   "counts": {
+    "fc": 3,
+    "single": 7,
+    "case": 0,
+    "flash": 6
+   }
   }
  ]
 }
