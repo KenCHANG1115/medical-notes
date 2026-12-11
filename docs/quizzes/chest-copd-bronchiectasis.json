@@ -1,0 +1,759 @@
+{
+ "id": "chest-copd-bronchiectasis",
+ "note": "chest-copd-bronchiectasis",
+ "title": "Chest (五)：COPD 與支氣管擴張——慢性咳痰與固定的氣流受阻",
+ "version": 1,
+ "questions": [
+  {
+   "id": "chest-copd-bronchiectasis-fc1",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "65 歲男性慢性咳嗽及運動性氣促，抽菸 50 包-年，已戒菸 2 年，最近症狀加劇，下列何者是診斷 COPD 的必要檢查？",
+   "options": [
+    "胸部電腦斷層",
+    "支氣管鏡檢查",
+    "支氣管擴張試驗",
+    "serum alpha-1 antitrypsin level"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。CT 不是診斷必要。",
+    "錯。",
+    "**正確**。支氣管擴張劑後 FEV₁/FVC < 0.70 才能診斷。",
+    "錯。α₁-AT 是找病因（年輕、不抽菸、下肺葉肺氣腫）。"
+   ],
+   "explain": "考點：COPD 診斷 = 症狀 + 暴露 + 擴張劑後 FEV₁/FVC < 0.70。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc2",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "關於 COPD 的影像學表現，下列敘述何者最不恰當？",
+   "options": [
+    "可能導致肺部 X 光片中肺部體積增加",
+    "因肺氣腫可導致肺部血管於 X 光片中相對稀疏的徵象",
+    "可能呈現支氣管擴張，於 X 光片中呈現管狀或環狀影的徵象",
+    "胸部電腦斷層檢查無法診斷支氣管擴張"
+   ],
+   "answer": 3,
+   "why": [
+    "恰當：肺過度充氣。",
+    "恰當。",
+    "恰當。",
+    "**最不恰當（本題答案）**。CT（尤其高解析 CT）正是診斷支氣管擴張的最佳檢查。"
+   ],
+   "explain": "考點：COPD 影像——肺體積增加、肺血管稀疏、可合併支擴。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc3",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "關於 COPD，下列敘述何者最正確？",
+   "options": [
+    "最常見的症狀是咳嗽、痰和喘鳴",
+    "在病程最早期身體診察幾乎正常",
+    "氣道的阻力增加主要在中型氣道",
+    "當 FEV₁ 下降到預期的 50%，PaO₂ 幾乎都偏低"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。典型是咳嗽、咳痰、漸進性喘；喘鳴較像氣喘。",
+    "**正確**。",
+    "錯。主要在**小**氣道。",
+    "錯。低血氧與 FEV₁ 相關性不高。"
+   ],
+   "explain": "考點：COPD 早期理學檢查幾乎正常。 FC 詳解：典型症狀為咳嗽、咳痰及慢性且漸進性的呼吸困難，喘鳴較是氣喘典型；hypoxemia 與 FEV₁ 較無相關性。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc4",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "有關 COPD 之敘述，下列何者錯誤？",
+   "options": [
+    "主要造成因素包括抽菸、空氣污染或基因缺陷所導致",
+    "發炎細胞主要為嗜中性白血球及巨噬細胞，並無 T lymphocytes 或 eosinophils 參與",
+    "臨床症狀及肺功能表現與慢性氣喘有時不易區分",
+    "臨床治療以支氣管擴張劑為主，部分特定病患也可以使用吸入型類固醇"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。CD8⁺ T 細胞是主角之一，嗜酸性球也可參與（嗜酸性球高 → ICS 有效）。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：COPD 發炎細胞——嗜中性球、巨噬細胞、CD8⁺ T 細胞。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc6",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "55 歲男性慢性咳嗽十幾年，最近加劇且有黏稠甚至膿痰，抽菸 35 年每天兩包、一年前戒菸，BMI 31，說話時有哮鳴聲，X 光支氣管壁增厚、兩側肺紋增加。下列那一項肺功能檢查結果與這位病人無關？",
+   "options": [
+    "殘餘容積減少",
+    "FEV₁ 減少",
+    "FEV₁/FVC 降低",
+    "FEF₂₅–₇₅ 降低"
+   ],
+   "answer": 0,
+   "why": [
+    "**與病人無關（本題答案）**。COPD 是空氣滯留，RV **增加**。",
+    "有關。",
+    "有關。",
+    "有關：小氣道阻塞。"
+   ],
+   "explain": "考點：慢性支氣管炎 = 咳嗽有痰每年 ≥ 3 個月、連續 2 年；肺功能 FEV₁↓、FEV₁/FVC↓、FEF₂₅–₇₅↓、RV↑。 FC 詳解：需懷疑 COPD 中的 chronic bronchitis；RV 應增加；PEF 下降代表大氣道狹窄、FEF₂₅–₇₅ 下降代表小氣道狹窄。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc7",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "COPD 患者肺部發炎反應時，IL-8、TNF-α、IL-1β 這些發炎介質的基因活化主要是經由那一個轉錄因子？",
+   "options": [
+    "NF-κB",
+    "AP-1",
+    "JNK",
+    "HIF-1α"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。JNK 是激酶，不是轉錄因子。",
+    "錯。HIF-1α 與缺氧有關。"
+   ],
+   "explain": "考點：吸菸與氧化壓力降低 HDAC2 → 類固醇反應差。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc8",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列有關 COPD 病生理的敘述，何者錯誤？",
+   "options": [
+    "COPD 的炎症反應常會引起全身性的共病",
+    "COPD 患者的肺功能異常是由於慢性炎症所造成的結構性變化，長期使用抗發炎藥物如類固醇，幾乎可以完全恢復",
+    "COPD 也可能發生於非抽菸者",
+    "參與 COPD 發炎反應的發炎介質很多，包括 IL-8、TNF-α、IL-1β"
+   ],
+   "answer": 1,
+   "why": [
+    "正確：全身性共病（心血管、骨鬆、肌肉萎縮、憂鬱）。",
+    "**錯誤（本題答案）**。結構改變無法靠類固醇恢復。",
+    "正確：空污、生物燃料、α₁-AT 缺乏。",
+    "正確。"
+   ],
+   "explain": "考點：COPD 是不可逆的氣流受阻。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc9",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "COPD 病人接受長效型支氣管擴張劑治療 3 個月後症狀仍不穩定，抽血檢查 WBC 9,500/mm³、neutrophil 70%、eosinophil 5%、CRP 1.5 mg/dL，下列治療何者最為恰當？",
+   "options": [
+    "add-on theophylline",
+    "add-on macrolide",
+    "add-on leukotriene modifier",
+    "add-on inhaled corticosteroid"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。效果不如 LABA、窗口窄。",
+    "錯。macrolide 用於嗜酸性球不高、仍頻繁惡化者。",
+    "錯。",
+    "**正確**。嗜酸性球 9500 × 5% = 475 > 300 → 加 ICS。"
+   ],
+   "explain": "考點：嗜酸性球 ≥ 300 支持加 ICS；< 100 加 ICS 效益低。 FC 詳解：eosinophil = 9500 × 5% = 475 > 300，症狀仍不穩定 → 加上 ICS。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc10",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "有關 COPD 病人的治療策略，下列敘述何者錯誤？",
+   "options": [
+    "輕度病人平時治療可僅使用吸入型抗膽鹼藥物，以改善呼吸功能障礙",
+    "頻繁急性發作的病人，可嘗試使用吸入型類固醇",
+    "胸腔復健對 COPD 患者的成效不彰",
+    "肺臟移植為治療選項之一"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。肺復原能改善症狀、活動力與生活品質。",
+    "正確。"
+   ],
+   "explain": "考點：改善存活——戒菸、慢性低血氧者長期氧氣、特定肺氣腫者肺減容手術。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc11",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "下列何者藥物不會有引起急性尿滯留（acute urinary retention）的副作用？",
+   "options": [
+    "α-腎上腺素作用劑",
+    "抗組織胺",
+    "治療鼻塞的感冒藥",
+    "膽鹼作用劑"
+   ],
+   "answer": 3,
+   "why": [
+    "會：膀胱頸收縮。",
+    "會：抗膽鹼作用。",
+    "會：含擬交感與抗組織胺。",
+    "**不會（本題答案）**。膽鹼作用劑促進膀胱收縮。"
+   ],
+   "explain": "考點：COPD 用吸入型抗膽鹼藥（LAMA）要注意攝護腺肥大病人的尿滯留。 FC 詳解：膽鹼作用劑會刺激膀胱收縮。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc12",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "下列關於 theophylline 在慢性阻塞性氣道疾病的治療敘述，何者錯誤？",
+   "options": [
+    "抽菸與喝酒會增加 theophylline 的代謝",
+    "支氣管擴張效果主要來自於抑制呼吸道平滑肌之 phosphodiesterase",
+    "低劑量 theophylline 有抗發炎效果，主要是直接抑制細胞核內 histone deacetylase-2 的活性",
+    "做為附加治療，效果比吸入型長效 β₂ 促效劑差"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：抽菸、喝酒加速代謝。",
+    "正確。",
+    "**錯誤（本題答案）**。低劑量 theophylline 是**活化** HDAC2。",
+    "正確。"
+   ],
+   "explain": "考點：theophylline 窗口窄、交互作用多。 FC 詳解：低劑量 theophylline 是活化 HDAC2（類固醇亦經由 HDAC2 抑制發炎基因）。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc13",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "COPD 患者需長期氧氣治療時，動脈血液氧氣分壓（PaO₂）宜維持在下列何種程度較為合適？",
+   "options": [
+    "50–55 mmHg",
+    "60–65 mmHg",
+    "80–85 mmHg",
+    "90–95 mmHg"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。太低。",
+    "**正確**。約 SaO₂ 90–92%。",
+    "錯。太高，可能加重 CO₂ 滯留。",
+    "錯。"
+   ],
+   "explain": "考點：長期氧氣適應症——休息時 PaO₂ ≤ 55 或 SaO₂ ≤ 88%，每天 ≥ 15 小時。 FC 詳解：約等於 SaO₂ 90–92%。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc14",
+   "type": "single",
+   "tag": "急性惡化",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "病人因 COPD 急性發作至急診求診，下列處置何者缺乏實證支持？",
+   "options": [
+    "靜脈注射茶鹼（theophylline）",
+    "靜脈注射抗生素",
+    "靜脈注射類固醇",
+    "支氣管擴張劑霧化治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**缺乏實證（本題答案）**。",
+    "有實證：痰變膿等適應症時給抗生素。",
+    "有實證：全身性類固醇。",
+    "有實證。"
+   ],
+   "explain": "考點：急性惡化四件套——短效支擴劑 + 全身性類固醇 + 適應時抗生素 + 控制性給氧。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc15",
+   "type": "single",
+   "tag": "急性惡化",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "70 歲男性抽菸近 50 年，長期咳嗽及運動時呼吸困難，近日加劇至急診。意識清楚、血壓穩定，呼吸快速、聽診有呼氣喘鳴聲，X 光無肺炎，痰液不多。室內空氣血氣：pH 7.274、PaCO₂ 78、PaO₂ 40、HCO₃⁻ 36、BE +9。給予氧氣後，下列何種處理最為正確？",
+   "options": [
+    "給予重碳酸鈉輸液來改善酸血症",
+    "迅速給予氣管內插管及使用呼吸器以改善 PaCO₂ 至 40 mmHg",
+    "給予茶鹼（aminophylline）靜脈注射治療",
+    "先給予支氣管擴張劑吸入治療，並考慮使用非侵襲性呼吸器治療"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。呼吸性酸中毒不應給重碳酸鈉。",
+    "錯。意識清楚可先試 NIV；慢性高碳酸者也不需把 PaCO₂ 壓回 40。",
+    "錯。靜脈 theophylline 缺乏實證。",
+    "**正確**。"
+   ],
+   "explain": "考點：HCO₃⁻ 36、BE +9 → 慢性代償上又急性惡化。 FC 詳解：病人意識清楚，可先試著給予非侵襲性呼吸器治療。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc16",
+   "type": "single",
+   "tag": "急性惡化",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "52 歲男性因嚴重 COPD 急性發作、高碳酸與呼吸衰竭插管。即使給予恰當鎮靜，呼吸器仍反覆出現壓力過高警訊；心搏過速，血壓 112/68、心跳 180，右胸呼吸音降低，心電圖規則窄 QRS。下一步優先選擇為何？",
+   "options": [
+    "肺部 X 光",
+    "amiodarone 200 mg 靜脈注射",
+    "鎮靜後電擊",
+    "adenosine 12 mg 靜脈注射"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。壓力警訊 + 心搏過速 + 右側呼吸音降低 → 想氣胸。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：COPD 插管病人肺過度充氣，正壓通氣易造成氣胸；先照胸部 X 光確認。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc17",
+   "type": "single",
+   "tag": "急性惡化",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "75 歲男性 COPD 病人，意識清楚，咳嗽加劇、黃痰增多、發燒、呼吸困難和喘鳴聲。WBC 15,000、N/L 90/8%；室內空氣 PaO₂ 50、PaCO₂ 60、HCO₃⁻ 30、pH 7.22；BP 160/100、HR 120、RR 30、體溫 38°C。下列處置何者最適宜？",
+   "options": [
+    "支氣管擴張劑、抗生素和口服類固醇",
+    "支氣管擴張劑、抗生素、口服類固醇和氧氣",
+    "支氣管擴張劑、抗生素、類固醇、氧氣，並給予非侵襲性正壓呼吸（NIPPV）",
+    "支氣管擴張劑、抗生素、口服類固醇、氧氣和鎮靜劑，立即插管使用侵襲性呼吸器"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。缺氧氣與 NIV。",
+    "錯。pH 7.22 需 NIV。",
+    "**正確**。",
+    "錯。意識清楚不需立即插管，也不該給鎮靜劑。"
+   ],
+   "explain": "考點：高碳酸呼吸性酸中毒、意識清楚 → NIV。 FC 詳解：意識清楚、些微二氧化碳蓄積，可先考慮非侵襲性正壓呼吸。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc18",
+   "type": "single",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "21 歲男性因肺炎住院，痰液培養為流感嗜血桿菌；自 15 歲起曾因肺炎在不同醫院住院多次，一直有慢性鼻竇炎與支氣管擴張。血液常規大致正常。後續下列何項檢查對評估病人的免疫功能缺損最為適當？",
+   "options": [
+    "CD4 與 CD8 淋巴細胞計數",
+    "血中免疫球蛋白 G（serum IgG）",
+    "血中免疫球蛋白 E",
+    "血中第三與第四補體"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。細胞免疫缺乏較常見伺機性感染。",
+    "**正確**。反覆肺炎 + 鼻竇炎 + 支擴 + 嗜血桿菌 → 體液免疫缺乏 → 驗 IgG。",
+    "錯。IgE 用於 ABPA。",
+    "錯。"
+   ],
+   "explain": "考點：支擴找病因——低丙種球蛋白血症、纖毛異常、囊性纖維化、ABPA。 FC 詳解：檢測是否有 hypogammaglobulinemia。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc19",
+   "type": "single",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "下列何者不是廣泛性支氣管擴張症（diffuse bronchiectasis）常見的致病原因？",
+   "options": [
+    "Kartagener's syndrome",
+    "肺隔離症（pulmonary sequestration）",
+    "反覆吸入性肺炎",
+    "免疫球蛋白缺乏症"
+   ],
+   "answer": 1,
+   "why": [
+    "是：纖毛異常。",
+    "**不是（本題答案）**。肺隔離症是局部病灶。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：局部支擴——腫瘤、異物阻塞、肺隔離症。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc20",
+   "type": "single",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "60 歲家庭主婦，過去幾年咳嗽有濃痰、胸悶、走路或上下樓梯會喘，無抽菸史、無免疫疾病，年輕時常因感冒出現發燒、咳嗽、濃痰，胸部 X 光兩側下肺葉有「tram tracks」sign，最可能的診斷為何？",
+   "options": [
+    "ABPA",
+    "bronchial asthma",
+    "pulmonary alveolar proteinosis",
+    "bronchiectasis"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。ABPA 是氣喘病人、中央型支擴。",
+    "錯。",
+    "錯。",
+    "**正確**。慢性膿痰 + 年輕時反覆感染 + 軌道狀陰影。"
+   ],
+   "explain": "考點：支擴確診用高解析 CT。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc21",
+   "type": "single",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "承上題，對於此病人之治療方式，下列敘述何者正確？",
+   "options": [
+    "只要痰液培養出現 NTM，應立刻給予治療避免傳染他人",
+    "即使無急性發作的狀況，病人也應接受抗生素做預防性治療",
+    "支氣管擴張劑霧化治療或化痰劑對於這類病人並無幫助",
+    "若病灶只出現在局部區域，並出現反覆難以控制之感染，可以考慮外科切除"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。痰培養出 NTM 不等於要立刻治療。",
+    "錯。只有反覆急性惡化者用低劑量 macrolide。",
+    "錯。支擴劑與清痰有幫助。",
+    "**正確**。"
+   ],
+   "explain": "考點：局部病灶、反覆難控制的感染 → 手術切除。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc22",
+   "type": "single",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "下列有關 bronchiectasis 的治療敘述，何者錯誤？",
+   "options": [
+    "對反覆感染的病患應長期使用抗生素，以防止呼吸道惡化",
+    "適當使用支氣管擴張劑可以改善症狀",
+    "肺部復健改善呼吸道痰液堆積，扮演重要角色",
+    "aspergilloma 所引起反覆咳血，可以考慮外科切除治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。不是所有反覆感染都要長期抗生素；反覆急性惡化者用低劑量 macrolide。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：支擴治療——清痰、肺復原、支擴劑、急性惡化給抗生素。 FC 詳解：反覆急性惡化者可使用低劑量 macrolide。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc23",
+   "type": "single",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "一位 52 歲女性，主訴咳嗽痰多，胸部 X 光片和 CT 影像如圖（見 §支氣管擴張），最可能的診斷為？",
+   "options": [
+    "囊狀支氣管擴張",
+    "膿胸",
+    "橫膈疝氣",
+    "空洞性肺癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。咳嗽痰多 + 影像多個薄壁囊狀氣腔。",
+    "錯。膿胸是肋膜腔積膿。",
+    "錯。",
+    "錯。空洞性肺癌是厚壁不規則空洞。"
+   ],
+   "explain": "（原題附 X 光與 CT，筆記「支氣管擴張」一節有原圖；咳嗽痰多就能作答。）考點：支擴型態——圓柱狀、曲張狀、囊狀。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-fc24",
+   "type": "single",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "目前要確實診斷支氣管擴張症（bronchiectasis），最佳的檢查項目為？",
+   "options": [
+    "胸部 X 光片",
+    "胸部高解析度電腦斷層",
+    "支氣管造影術",
+    "支氣管鏡檢"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。X 光只能看到軌道狀陰影。",
+    "**正確**。",
+    "錯。舊方法，已被 HRCT 取代。",
+    "錯。"
+   ],
+   "explain": "考點：HRCT——支氣管比伴行動脈粗（印戒）、往周邊不變細。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-n01",
+   "type": "single",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "自編",
+   "stem": "35 歲不抽菸男性，下肺葉為主的泛小葉型肺氣腫，最應檢查？",
+   "options": [
+    "α₁-抗胰蛋白酶",
+    "IgE",
+    "汗液氯離子",
+    "抗核抗體",
+    "IgG"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。α₁-AT 缺乏：年輕、不抽菸、下肺葉泛小葉型。",
+    "錯。",
+    "錯。囊性纖維化。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：吸菸型多為上肺葉小葉中心型肺氣腫。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-n02",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下列何者**能改善 COPD 存活**？",
+   "options": [
+    "戒菸",
+    "規則 LAMA",
+    "ICS",
+    "低劑量 macrolide",
+    "roflumilast"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也包括慢性低血氧者長期氧氣、特定肺氣腫者肺減容手術。",
+    "錯。改善症狀、減少惡化。",
+    "錯。減少惡化。",
+    "錯。減少惡化。",
+    "錯。減少惡化。"
+   ],
+   "explain": "考點：戒菸是唯一能減緩肺功能惡化的介入（Harrison）。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-n03",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "自編",
+   "stem": "COPD 病人室內空氣休息時 PaO₂ 54 mmHg，處置？",
+   "options": [
+    "長期氧氣，每天 ≥ 15 小時",
+    "只在運動時給氧",
+    "不需給氧",
+    "給氧到 PaO₂ > 90",
+    "改口服類固醇"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。PaO₂ ≤ 55 或 SaO₂ ≤ 88%。",
+    "錯。",
+    "錯。",
+    "錯。目標 60–65。",
+    "錯。長期口服類固醇不建議。"
+   ],
+   "explain": "考點：長期氧氣是少數能改善 COPD 存活的治療。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-n04",
+   "type": "single",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "自編",
+   "stem": "roflumilast 最常見的副作用？",
+   "options": [
+    "噁心、腹瀉、體重減輕",
+    "聽力喪失",
+    "尿滯留",
+    "口腔念珠菌",
+    "心搏過速"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。PDE4 抑制劑；用於重度、慢性支氣管炎型、有惡化史。",
+    "錯。azithromycin。",
+    "錯。抗膽鹼。",
+    "錯。ICS。",
+    "錯。β₂ 促效劑或 theophylline。"
+   ],
+   "explain": "考點：azithromycin 減少惡化，但注意聽力與抗藥。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-n05",
+   "type": "single",
+   "tag": "急性惡化",
+   "sec": 3,
+   "source": "自編",
+   "stem": "COPD 急性惡化住院，給氧的目標 SpO₂？",
+   "options": [
+    "88–92%",
+    "94–98%",
+    "> 98%",
+    "80–85%",
+    "不需要設定"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。控制性給氧，避免 CO₂ 上升。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Venturi 面罩可提供精確 FiO₂。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-c01",
+   "type": "case",
+   "tag": "急性惡化",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "COPD 急性惡化",
+   "stem": "72 歲男性，抽菸 50 包-年，COPD。三天來痰變黃、量變多、更喘。意識清楚，RR 28。ABG（室內空氣）：pH 7.28、PaCO₂ 68、PaO₂ 48、HCO₃⁻ 31。",
+   "steps": [
+    {
+     "stem": "酸鹼判讀？",
+     "options": [
+      "慢性呼吸性酸中毒上急性惡化",
+      "單純急性呼吸性酸中毒",
+      "代謝性酸中毒",
+      "代謝性鹼中毒"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。HCO₃⁻ 31 有部分代償，但 pH 7.28 → 急性惡化。",
+      "錯。單純急性 HCO₃⁻ 只會上升約 3（≈ 27）。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "急性：PaCO₂ 每升 10，HCO₃⁻ 升 1；慢性升 3.5。"
+    },
+    {
+     "stem": "除了支擴劑、類固醇、抗生素、控制性給氧，下一步呼吸支持？",
+     "options": [
+      "NIV",
+      "立即插管",
+      "不需要",
+      "給重碳酸鈉"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。意識清楚、高碳酸酸中毒 → NIV。",
+      "錯。NIV 失敗或有禁忌才插管。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "FC 109、103 年同考點。"
+    },
+    {
+     "stem": "出院前血液檢查嗜酸性球 380/µL，過去一年住院 2 次。長期治療最適合加上？",
+     "options": [
+      "ICS（三合一）",
+      "theophylline",
+      "LTRA",
+      "長期口服類固醇"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。頻繁惡化 + 嗜酸性球 ≥ 300。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "仍惡化且嗜酸性球 ≥ 300 → 可考慮 dupilumab。"
+    }
+   ]
+  },
+  {
+   "id": "chest-copd-bronchiectasis-f01",
+   "type": "flash",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "COPD 診斷與嚴重度？",
+   "back": "**擴張劑後 FEV₁/FVC < 0.70** 診斷；**FEV₁ 百分比**分嚴重度。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-f02",
+   "type": "flash",
+   "tag": "COPD",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "COPD 機轉關鍵字？",
+   "back": "嗜中性球、巨噬細胞、**CD8⁺ T**（嗜酸性球也可參與）；**NF-κB**；HDAC2 降低 → 類固醇反應差；肺功能 **RV↑**、FEF₂₅–₇₅↓。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-f03",
+   "type": "flash",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "改善 COPD 存活的三項？",
+   "back": "**戒菸**、**慢性低血氧者長期氧氣**（PaO₂ ≤ 55 或 SaO₂ ≤ 88%，每天 ≥ 15 小時，目標 PaO₂ 60–65）、**特定肺氣腫者肺減容手術**。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-f04",
+   "type": "flash",
+   "tag": "穩定期治療",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "COPD 加藥選擇？",
+   "back": "LAMA／LABA 為主；**頻繁惡化 + 嗜酸性球 ≥ 300 → ICS**；roflumilast（慢性支氣管炎型）；azithromycin；dupilumab。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-f05",
+   "type": "flash",
+   "tag": "急性惡化",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "COPD 急性惡化處置？",
+   "back": "短效支擴劑 + **全身性類固醇** + 適應時抗生素 + **控制性給氧 88–92%**；高碳酸酸中毒、意識清楚 → **NIV**；靜脈 theophylline 缺乏實證。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-f06",
+   "type": "flash",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "支氣管擴張找病因？",
+   "back": "反覆肺炎 + 鼻竇炎 → **IgG**（低丙種球蛋白）；纖毛異常（Kartagener）、囊性纖維化、**ABPA**（IgE）、反覆吸入；確診 **HRCT**。"
+  },
+  {
+   "id": "chest-copd-bronchiectasis-f07",
+   "type": "flash",
+   "tag": "支氣管擴張",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "支擴治療？",
+   "back": "清痰、肺復原、支擴劑；**反覆急性惡化 → 低劑量 macrolide**；局部病灶反覆感染 → **手術**；痰培養出 NTM 不一定要治療。"
+  }
+ ]
+}
