@@ -1,0 +1,402 @@
+{
+ "id": "hf-hfref-treatment",
+ "note": "hf-hfref-treatment",
+ "title": "Heart Failure (二)：HFrEF 的慢性治療",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hf-hfref-treatment-fc2",
+   "type": "single",
+   "tag": "利尿劑",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "關於心衰竭藥物治療，何者正確？",
+   "options": [
+    "避免 carvedilol，可能增加死亡",
+    "ACEI 是孕婦心衰竭首選",
+    "furosemide 可能導致低血鈣或高尿酸",
+    "CCB 可降低心衰竭死亡"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。carvedilol **降低**死亡。",
+    "錯。ACEI **懷孕禁用**。",
+    "**正確**。loop 利尿劑：低血鉀、低血鈣、高尿酸。",
+    "錯。CCB 不改善存活。"
+   ],
+   "explain": "考點：furosemide 副作用——低鉀、低鈣、高尿酸。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc3",
+   "type": "single",
+   "tag": "β 阻斷劑",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "下列何種 β 阻斷劑無法改善 HFrEF 的預後？",
+   "options": [
+    "carvedilol",
+    "bisoprolol",
+    "propranolol",
+    "metoprolol succinate"
+   ],
+   "answer": 2,
+   "why": [
+    "可改善。",
+    "可改善。",
+    "**無法改善（本題答案）**。β 阻斷劑沒有類別效應。",
+    "可改善（緩釋型）。"
+   ],
+   "explain": "考點：只有 **carvedilol、bisoprolol、metoprolol succinate** 證實改善存活。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc4",
+   "type": "single",
+   "tag": "β 阻斷劑",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "40 歲女性雙側下肢水腫、氣促、呼吸困難；雙側肺囉音、S₃ gallop，超音波 LVEF 23%、中度二尖瓣及三尖瓣逆流。何者錯誤？",
+   "options": [
+    "BNP 或 NT-proBNP 可評估嚴重度",
+    "衛教限鹽，一天小於 2–3 克",
+    "β 阻斷劑對預後有幫助，應立即開始使用",
+    "合理藥物治療後仍有症狀、QRS > 120 ms 時應考慮 CRT"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。肺水腫時**不要新開始** β 阻斷劑，要等鬱血改善、心衰竭穩定再開始。",
+    "正確。"
+   ],
+   "explain": "考點：急性失代償不新開或加量 β 阻斷劑；原本在吃的盡量不停。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc5",
+   "type": "single",
+   "tag": "劑量、加藥速度與藥物動力學",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "有關藥物動力或藥效，何者最正確？",
+   "options": [
+    "心衰竭時藥物在心臟或腦部的效用減低",
+    "心衰竭時腸胃道吸收增加",
+    "心衰竭時腎或肝的清除率增加",
+    "老年人即使沒有明顯腎病，腎清除率仍可能下降 35–50%"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。心衰竭時腸胃**吸收減少**。",
+    "錯。清除率**下降**。",
+    "**正確**。老年人腎清除率可能下降 35–50%。"
+   ],
+   "explain": "考點：心衰竭灌流下降 → 吸收減少、清除率下降。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc6",
+   "type": "single",
+   "tag": "其他藥物與要避免的藥",
+   "sec": 7,
+   "source": "FC 111 年",
+   "stem": "下列藥物可改善 HFrEF 的症狀與預後，何者除外？",
+   "options": [
+    "ACEI",
+    "MRA",
+    "第二代 CCB",
+    "ARNI"
+   ],
+   "answer": 2,
+   "why": [
+    "可改善。",
+    "可改善。",
+    "**除外（本題答案）**。amlodipine、felodipine 可安全降壓，但不改善症狀與預後。",
+    "可改善：PARADIGM-HF 優於 enalapril。"
+   ],
+   "explain": "考點：四大支柱 = ARNI／ACEI／ARB + β 阻斷劑 + MRA + SGLT2i。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc7",
+   "type": "single",
+   "tag": "其他藥物與要避免的藥",
+   "sec": 7,
+   "source": "FC 109 年",
+   "stem": "收縮性心衰竭的治療，何者不宜？",
+   "options": [
+    "利尿劑（含 aldosterone 拮抗劑）",
+    "CCB，特別是 verapamil 與 diltiazem",
+    "RAAS 抑制劑",
+    "降心跳藥，包括 β 阻斷劑與 ivabradine"
+   ],
+   "answer": 1,
+   "why": [
+    "適宜。",
+    "**不宜（本題答案）**。non-DHP CCB 負收縮力，**EF < 40% 禁用**。",
+    "適宜。",
+    "適宜：ivabradine 條件——竇性、心跳 ≥ 70、β 已最大劑量、EF ≤ 35%。"
+   ],
+   "explain": "考點：HFrEF 禁用 verapamil、diltiazem。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc8",
+   "type": "single",
+   "tag": "其他藥物與要避免的藥",
+   "sec": 7,
+   "source": "FC 111 年",
+   "stem": "糖尿病與心臟血管疾病，何者最不恰當？",
+   "options": [
+    "糖尿病增加心梗與心衰竭",
+    "有心梗或心衰竭的病人都不可用 metformin",
+    "aspirin 與 statin 可預防糖尿病病人的心血管病",
+    "TZD 可能增加心衰竭"
+   ],
+   "answer": 1,
+   "why": [
+    "恰當。",
+    "**最不恰當（本題答案）**。腎功能正常的心衰竭病人 metformin 是安全的。",
+    "恰當。",
+    "恰當：TZD 增加體液滯留與心衰竭。"
+   ],
+   "explain": "考點：心衰竭要避免 TZD、saxagliptin、alogliptin；metformin 不是一律禁用。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc9",
+   "type": "single",
+   "tag": "其他藥物與要避免的藥",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "對於左心室收縮功能異常的心衰竭，何種治療無法延長壽命？",
+   "options": [
+    "ACEI",
+    "β 阻斷劑",
+    "毛地黃",
+    "血管擴張劑組合"
+   ],
+   "answer": 2,
+   "why": [
+    "可延長。",
+    "可延長。",
+    "**無法延長（本題答案）**。digoxin 減少住院、不降死亡。",
+    "可延長：hydralazine + nitrate（特定族群）。"
+   ],
+   "explain": "考點：利尿劑、毛地黃只改善症狀或減少住院。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc10",
+   "type": "single",
+   "tag": "其他藥物與要避免的藥",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "心衰竭治療中，何種藥物無法增加存活率？",
+   "options": [
+    "ACEI",
+    "digoxin",
+    "β 阻斷劑",
+    "spironolactone"
+   ],
+   "answer": 1,
+   "why": [
+    "可增加。",
+    "**無法增加（本題答案）**。",
+    "可增加。",
+    "可增加（RALES）。"
+   ],
+   "explain": "考點：digoxin 不降死亡。"
+  },
+  {
+   "id": "hf-hfref-treatment-fc12",
+   "type": "single",
+   "tag": "裝置：ICD 與 CRT",
+   "sec": 9,
+   "source": "FC 111 年",
+   "stem": "心衰竭相關猝死的預防，何者錯誤？",
+   "options": [
+    "約一半心衰竭患者的猝死由心室心律不整引起，HFrEF 尤其普遍",
+    "猝死後存活者應考慮 ICD",
+    "不論病因，NYHA I 但 LVEF > 33% 是 ICD 預防性治療的合適候選人",
+    "心梗 3 個月後 LVEF ≤ 30% 且仍有 VT，即使最佳藥物治療也建議 ICD"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確：次級預防。",
+    "**錯誤（本題答案）**。初級預防以 **LVEF ≤ 35%** 篩選；NYHA I 且 LVEF > 35% 不是候選人。",
+    "正確。"
+   ],
+   "explain": "考點：ICD 初級預防——最佳藥物治療約 3 個月後 LVEF ≤ 35%、NYHA II–III；心梗後 ≥ 40 天、LVEF ≤ 30% 即使 NYHA I。"
+  },
+  {
+   "id": "hf-hfref-treatment-n01",
+   "type": "single",
+   "tag": "RAAS 抑制",
+   "sec": 3,
+   "source": "自編",
+   "stem": "病人目前服用 enalapril，要改用 sacubitril-valsartan（ARNI），正確做法？",
+   "options": [
+    "停 ACEI 36 小時後再開始 ARNI",
+    "當天直接併用",
+    "先停 ACEI 2 週",
+    "不需停藥，ARNI 可與 ACEI 併用",
+    "先改 ARB 1 個月再改 ARNI"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。避免血管性水腫。",
+    "錯。併用會增加血管性水腫。",
+    "錯。太久。",
+    "錯。",
+    "錯。不需要。"
+   ],
+   "explain": "考點：ACEI → ARNI 間隔 **36 小時**；曾血管性水腫 → 兩者都禁用。"
+  },
+  {
+   "id": "hf-hfref-treatment-n02",
+   "type": "single",
+   "tag": "MRA 與 SGLT2 抑制劑",
+   "sec": 5,
+   "source": "自編",
+   "stem": "HFrEF 病人要開始 MRA，下列哪種情況**不應**開始？",
+   "options": [
+    "血鉀 5.4 mmol/L",
+    "eGFR 45",
+    "NYHA II",
+    "沒有水腫",
+    "合併糖尿病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確答案**。開始條件鉀 < 5.0、eGFR > 30。",
+    "可開始。",
+    "可開始（RALES、EMPHASIS）。",
+    "可開始：沒有水腫也應用。",
+    "可開始。"
+   ],
+   "explain": "考點：MRA 開始條件 eGFR > 30、K < 5.0；維持不了 < 5.5 → 停；男性女乳 → eplerenone。"
+  },
+  {
+   "id": "hf-hfref-treatment-n03",
+   "type": "single",
+   "tag": "MRA 與 SGLT2 抑制劑",
+   "sec": 5,
+   "source": "自編",
+   "stem": "關於 SGLT2 抑制劑在 HFrEF，何者正確？",
+   "options": [
+    "不論有無糖尿病都減少心衰竭惡化與心血管死亡",
+    "只在糖尿病病人有效",
+    "效益來自降血糖",
+    "會增加心衰竭住院",
+    "EF > 40% 就沒效"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（DAPA-HF、EMPEROR-Reduced）。",
+    "錯。",
+    "錯。效益與降血糖無關。",
+    "錯。",
+    "錯。不論 EF 都有效。"
+   ],
+   "explain": "考點：SGLT2i 是四大支柱之一；副作用泌尿生殖道感染、DKA。"
+  },
+  {
+   "id": "hf-hfref-treatment-n04",
+   "type": "single",
+   "tag": "裝置：ICD 與 CRT",
+   "sec": 9,
+   "source": "自編",
+   "stem": "LVEF 30%、NYHA III、竇性心律、LBBB 且 QRS 160 ms（已最佳藥物治療）。最適合？",
+   "options": [
+    "CRT（或 CRT-D）",
+    "只放 ICD",
+    "ivabradine",
+    "加 digoxin 即可",
+    "心臟移植"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。LVEF ≤ 35% + LBBB + 寬 QRS → CRT 改善症狀、降低死亡；同時符合 ICD → CRT-D。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CRT：LVEF ≤ 35%、竇性、**LBBB 且 QRS ≥ 150**；QRS < 120 無益。"
+  },
+  {
+   "id": "hf-hfref-treatment-n05",
+   "type": "single",
+   "tag": "共病",
+   "sec": 8,
+   "source": "自編",
+   "stem": "HFrEF 病人 ferritin 60 ng/mL、Hb 13 g/dL，處置？",
+   "options": [
+    "靜脈鐵劑",
+    "口服鐵劑",
+    "EPO 類藥物",
+    "不需處理，因為沒有貧血",
+    "輸血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。缺鐵不論有無貧血 → 靜脈鐵劑改善症狀與運動能力。",
+    "錯。口服無效。",
+    "錯。增加血栓。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：缺鐵 = ferritin < 100，或 100–300 且 TSAT < 20%。"
+  },
+  {
+   "id": "hf-hfref-treatment-f01",
+   "type": "flash",
+   "tag": "治療邏輯與四大支柱",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "HFrEF 降低死亡的四大支柱？",
+   "back": "**ARNI（或 ACEI／ARB）＋ β 阻斷劑 ＋ MRA ＋ SGLT2 抑制劑**；另：hydralazine + nitrate（特定族群）、ICD、CRT。"
+  },
+  {
+   "id": "hf-hfref-treatment-f02",
+   "type": "flash",
+   "tag": "β 阻斷劑",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "證實有效的 β 阻斷劑？",
+   "back": "**carvedilol、bisoprolol、metoprolol succinate**；propranolol 不行；低劑量開始慢慢加；急性失代償不新開。"
+  },
+  {
+   "id": "hf-hfref-treatment-f03",
+   "type": "flash",
+   "tag": "其他藥物與要避免的藥",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "HFrEF 要避免的藥？",
+   "back": "**non-DHP CCB**、NSAID、**TZD**、saxagliptin、alogliptin、IC 類抗心律不整藥、dronedarone；DHP CCB 安全但無益。"
+  },
+  {
+   "id": "hf-hfref-treatment-f04",
+   "type": "flash",
+   "tag": "其他藥物與要避免的藥",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "Ivabradine 的使用條件？",
+   "back": "**竇性心律、心跳 ≥ 70、β 阻斷劑已最大劑量、LVEF ≤ 35%**。"
+  },
+  {
+   "id": "hf-hfref-treatment-f05",
+   "type": "flash",
+   "tag": "裝置：ICD 與 CRT",
+   "sec": 9,
+   "source": "必背速記",
+   "front": "ICD 初級預防條件？",
+   "back": "最佳藥物治療約 3 個月後 **LVEF ≤ 35%、NYHA II–III**、預期存活 > 1 年；心梗後 ≥ 40 天、**LVEF ≤ 30% 即使 NYHA I**。"
+  },
+  {
+   "id": "hf-hfref-treatment-f06",
+   "type": "flash",
+   "tag": "手術、晚期心衰竭與長期照護",
+   "sec": 10,
+   "source": "必背速記",
+   "front": "缺血性心肌病的再通策略？",
+   "back": "EF ≤ 35%、解剖合適 → **CABG**（STICH 10 年死亡較少）；**PCI 再通無益**（REVIVED）。"
+  }
+ ]
+}

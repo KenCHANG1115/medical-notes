@@ -1,0 +1,286 @@
+{
+ "id": "hf-hfpef-acute",
+ "note": "hf-hfpef-acute",
+ "title": "Heart Failure (三)：HFpEF、急性失代償與心因性休克",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hf-hfpef-acute-fc1",
+   "type": "single",
+   "tag": "HFpEF 與 HFmrEF 的治療",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "70 歲女性雙下肢水腫、喘、雙側肺囉音、S₃，LVEF 55%，輕度 MR、TR 合併舒張功能不良。何者錯誤？",
+   "options": [
+    "BNP 或 NT-proBNP 可評估嚴重度",
+    "衛教應限鹽",
+    "ACEI 已被證實（可改善預後）而開始使用",
+    "利尿劑改善症狀並控制好血壓是首選做法"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。ACEI 在 HFpEF **沒有證實改善預後**（PEP-CHF）。",
+    "正確：利尿解除鬱血 + 控制血壓是基本做法。"
+   ],
+   "explain": "考點：HFpEF 基本 = 利尿 + 控制血壓 + 限鹽；📌 SGLT2i 減少心血管死亡或住院。"
+  },
+  {
+   "id": "hf-hfpef-acute-fc2",
+   "type": "single",
+   "tag": "急性心因性肺水腫",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "下列何者不是急性心衰竭合併肺水腫的主要用藥？",
+   "options": [
+    "靜脈 dopamine 或 dobutamine",
+    "靜脈 nitroglycerin",
+    "靜脈利尿劑",
+    "優先使用 β 阻斷劑"
+   ],
+   "answer": 3,
+   "why": [
+    "是：低灌流或嚴重左心室功能不良時用強心劑。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。急性期不要新開始 β 阻斷劑；原本在吃的盡量不停。"
+   ],
+   "explain": "考點：急性肺水腫——坐起、給氧、NIPPV、IV furosemide、NTG；低灌流 → 強心劑。"
+  },
+  {
+   "id": "hf-hfpef-acute-n01",
+   "type": "single",
+   "tag": "HFpEF",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列何者**不支持** HFpEF 而應先排除？",
+   "options": [
+    "心室壁很厚但心電圖電壓低、合併雙側腕隧道症候群",
+    "老年女性、高血壓、肥胖",
+    "心房顫動",
+    "E/e′ ≥ 15",
+    "BNP 上升"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確答案**。要先排除**心臟類澱粉**（治療不同）。",
+    "典型 HFpEF 族群。",
+    "常見於 HFpEF。",
+    "充填壓上升證據。",
+    "充填壓上升證據。"
+   ],
+   "explain": "考點：HFpEF 先排除類澱粉、HCM、心包疾病、瓣膜病、肺高壓、高輸出。"
+  },
+  {
+   "id": "hf-hfpef-acute-n02",
+   "type": "single",
+   "tag": "HFpEF 與 HFmrEF 的治療",
+   "sec": 2,
+   "source": "自編",
+   "stem": "哪一類藥物在 HFpEF 被證實減少心血管死亡或心衰竭住院？",
+   "options": [
+    "SGLT2 抑制劑",
+    "β 阻斷劑",
+    "digoxin",
+    "sildenafil",
+    "nitrate"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（DELIVER、EMPEROR-Preserved）。",
+    "錯。只用於心絞痛或 AF 控心跳。",
+    "錯。",
+    "錯。無效。",
+    "錯。無效。"
+   ],
+   "explain": "考點：HFpEF：SGLT2i 是基礎；MRA、ARB 減少住院。"
+  },
+  {
+   "id": "hf-hfpef-acute-n03",
+   "type": "single",
+   "tag": "急性失代償心衰竭",
+   "sec": 3,
+   "source": "自編",
+   "stem": "急性失代償心衰竭，四肢冰冷、肺部囉音、收縮壓 82 mmHg。屬於哪一型、首選？",
+   "options": [
+    "冷 + 濕，收縮壓 < 90 → 強心劑",
+    "溫 + 濕 → 利尿劑 + 血管擴張劑",
+    "冷 + 乾 → 補水",
+    "溫 + 乾 → 調整口服藥",
+    "冷 + 濕 → 先大量利尿"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。心因性休克 → 強心劑，再不夠升壓劑、機械支持；血壓穩定後才利尿。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。低血壓時先穩定灌流。"
+   ],
+   "explain": "考點：溫或冷（灌流）× 乾或濕（鬱血）；冷 + 濕預後最差。"
+  },
+  {
+   "id": "hf-hfpef-acute-n04",
+   "type": "single",
+   "tag": "急性失代償心衰竭",
+   "sec": 4,
+   "source": "自編",
+   "stem": "急性心衰竭利尿過程中肌酸酐由 1.2 升到 1.5，仍有明顯鬱血。處置？",
+   "options": [
+    "繼續利尿與 GDMT，直到等容積",
+    "立即停利尿劑",
+    "停所有 GDMT",
+    "給「腎劑量」dopamine",
+    "改超過濾作首選"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。心腎症候群多與靜脈鬱血有關；殘餘鬱血強烈預測再惡化。",
+    "錯。",
+    "錯。",
+    "錯。無效。",
+    "錯。不作首選。"
+   ],
+   "explain": "考點：**肌酸酐輕度上升不要停利尿與 GDMT**。"
+  },
+  {
+   "id": "hf-hfpef-acute-n05",
+   "type": "single",
+   "tag": "心因性休克",
+   "sec": 6,
+   "source": "自編",
+   "stem": "急性心梗合併心因性休克，唯一證實降低死亡的治療？",
+   "options": [
+    "立即心導管，打通犯人血管",
+    "常規 IABP",
+    "常規 VA-ECMO",
+    "大量輸液",
+    "dopamine 作第一線升壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（SHOCK、CULPRIT-SHOCK：只打通犯人血管）。",
+    "錯。IABP-SHOCK II 無益。",
+    "錯。ECLS-SHOCK 無益。",
+    "錯。",
+    "錯。升壓首選 norepinephrine。"
+   ],
+   "explain": "考點：心梗休克 → 立即再通犯人血管；升壓 norepinephrine。"
+  },
+  {
+   "id": "hf-hfpef-acute-c01",
+   "type": "case",
+   "tag": "急性心因性肺水腫",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：半夜突然喘",
+   "stem": "72 歲女性，高血壓控制不佳，半夜突然嚴重喘、咳粉紅色泡沫痰。血壓 196/108、心跳 118、SpO₂ 82%（室內空氣），兩側肺部濕囉音。",
+   "steps": [
+    {
+     "stem": "第一步處置？",
+     "options": [
+      "讓病人坐起、給氧，不足時用非侵入性正壓通氣",
+      "立即插管",
+      "平躺抬腳",
+      "大量輸液",
+      "先做心臟超音波再處理"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。NIPPV 的 PEEP 降前後負荷、把肺水推出肺泡。",
+      "錯。先試 NIPPV。",
+      "錯。",
+      "錯。",
+      "錯。先穩定。"
+     ],
+     "explain": "目標 SpO₂ ≥ 92%。"
+    },
+    {
+     "stem": "藥物？",
+     "options": [
+      "靜脈 furosemide + nitroglycerin（舌下 → 靜脈）",
+      "新開始 β 阻斷劑",
+      "dobutamine",
+      "大劑量 morphine",
+      "verapamil 降壓"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。高血壓型肺水腫 → 血管擴張劑為主 + 利尿。",
+      "錯。急性期不新開始。",
+      "錯。血壓高、灌流好，不需強心劑。",
+      "錯。登錄研究死亡增加。",
+      "錯。負收縮力。"
+     ],
+     "explain": "furosemide 利尿前就先擴張靜脈；高血壓可用 nitroprusside。"
+    },
+    {
+     "stem": "隔天穩定後，下一步？",
+     "options": [
+      "找誘因並做心臟超音波，住院中開始或調整 GDMT，出院後 7 天內回診",
+      "不需追蹤",
+      "停所有降壓藥",
+      "長期 dobutamine",
+      "只給利尿劑出院"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。長期強心劑增加死亡。",
+      "錯。"
+     ],
+     "explain": "找誘因：沒吃藥、吃太鹹、缺血、AF、感染、肺栓塞；STRONG-HF 出院後快速加藥。",
+     "reveal": "心電圖竇性心搏過速、無 ST 上升；hs-troponin 輕度上升無動態變化。"
+    }
+   ]
+  },
+  {
+   "id": "hf-hfpef-acute-f01",
+   "type": "flash",
+   "tag": "HFpEF",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "HFpEF 的定義與典型病人？",
+   "back": "**LVEF ≥ 50% + 充填壓上升證據**（BNP、E/e′ ≥ 15）；老年女性、高血壓、肥胖、糖尿病、AF。肥胖使 BNP 偏低。"
+  },
+  {
+   "id": "hf-hfpef-acute-f02",
+   "type": "flash",
+   "tag": "急性失代償心衰竭",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "急性心衰竭床邊四型與處理？",
+   "back": "溫乾：調口服藥｜**溫濕（最常見）：利尿 + 血管擴張**｜冷乾：小心補水、強心劑｜**冷濕（最差）**：SBP > 90 擴血管 + 利尿；< 90 強心劑。"
+  },
+  {
+   "id": "hf-hfpef-acute-f03",
+   "type": "flash",
+   "tag": "急性失代償心衰竭",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "急性心衰竭無效或不建議的治療？",
+   "back": "超過濾不作首選、nesiritide、tolvaptan、**「腎劑量」dopamine**；**長期強心劑增加死亡**。"
+  },
+  {
+   "id": "hf-hfpef-acute-f04",
+   "type": "flash",
+   "tag": "心因性休克",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "心因性休克的定義與 SCAI 分級？",
+   "back": "SBP < 90（MAP < 60–65）+ 低灌流（乳酸 > 2）；SCAI A 有風險｜B 開始｜**C 典型**｜D 惡化｜E 瀕死。"
+  },
+  {
+   "id": "hf-hfpef-acute-f05",
+   "type": "flash",
+   "tag": "心因性休克",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "心因性休克的血行動力學？",
+   "back": "左心室衰竭 **PCWP ↑、CI ↓**｜右心室衰竭 RA ↑、PCWP 不高｜急性 MR **大 v 波**｜VSR **血氧 step-up**｜填塞**舒張壓相等**。"
+  }
+ ]
+}

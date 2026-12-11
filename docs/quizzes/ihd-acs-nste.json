@@ -1,0 +1,573 @@
+{
+ "id": "ihd-acs-nste",
+ "note": "ihd-acs-nste",
+ "title": "冠心症 (二)：急性冠心症的診斷與 NSTE-ACS",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ihd-acs-nste-fc1",
+   "type": "single",
+   "tag": "急性冠心症的光譜與病生理",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "有關參與 ACS 的分子機制，何者錯誤？",
+   "options": [
+    "穩定斑塊受發炎細胞分泌的 TNF、MMP 浸潤，因膠原分解而趨於不穩定",
+    "不穩定斑塊崩壞時血小板活化並釋出 thromboxane、serotonin、fibrinogen，造成局部血管收縮",
+    "活化的血小板以 GP IIb/IIIa 受體彼此直接連結",
+    "血小板釋出的 thrombin 將 fibrinogen 轉為 fibrin"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：MMP 分解膠原 → 纖維帽變薄。",
+    "正確。",
+    "**錯誤（本題答案）**。GP IIb/IIIa 受體靠 **fibrinogen** 橋接彼此，不是直接連結。",
+    "正確。"
+   ],
+   "explain": "考點：血小板聚集 = GP IIb/IIIa + fibrinogen 橋接。"
+  },
+  {
+   "id": "ihd-acs-nste-fc3",
+   "type": "single",
+   "tag": "心肌梗塞的定義與五型",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關急性心肌梗塞，何者正確？",
+   "options": [
+    "STEMI 的病灶通常是慢性、無血栓的高度狹窄",
+    "STEMI 若不及時再灌流，所有病人最後都會出現 Q 波",
+    "第一型心梗 troponin 不會升高超過 99th URL",
+    "第五型心梗 troponin 至少一次升高超過 99th URL 的十倍"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。STEMI 是**破裂斑塊 + 急性血栓**完全阻塞；慢性高度狹窄有側支循環，多造成 NSTEMI。",
+    "錯。不是所有人都會出 Q 波。",
+    "錯。troponin 超過 99th URL 正是心肌損傷的診斷標準。",
+    "**正確**。第 5 型（CABG 相關）> 10 倍。"
+   ],
+   "explain": "考點：MI 五型——1 斑塊破裂、2 供需失衡、3 猝死、4a PCI（> 5 倍）、5 CABG（> 10 倍）。"
+  },
+  {
+   "id": "ihd-acs-nste-fc4",
+   "type": "single",
+   "tag": "臨床表現與心電圖",
+   "sec": 3,
+   "source": "FC 101 年",
+   "stem": "關於不穩定型心絞痛的特性，何者錯誤？",
+   "options": [
+    "休息時或輕微運動時發作、程度加劇或新發作",
+    "心電圖 ST 下降、短暫 ST 上升與／或 T 倒置",
+    "發作時合併顯著心肌酵素升高",
+    "斑塊破裂或合併血栓為最常見機轉"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。心肌酵素升高就是 **NSTEMI**；UA 沒有酵素上升。",
+    "正確。"
+   ],
+   "explain": "考點：NSTE-ACS 中 troponin 上升 = NSTEMI、沒上升 = UA。"
+  },
+  {
+   "id": "ihd-acs-nste-fc7",
+   "type": "single",
+   "tag": "風險分層與急診胸痛流程",
+   "sec": 5,
+   "source": "FC 101 年",
+   "stem": "胸痛到急診，初步評估心肌缺氧可能性不高，依臨床路徑處理不包括？",
+   "options": [
+    "以臨床症狀監測是否再發缺氧",
+    "系列追蹤 12 導程心電圖",
+    "無症狀時於發作後 4–6 小時與 12 小時系列追蹤心肌酵素",
+    "病人到急診時立即做壓力測試"
+   ],
+   "answer": 3,
+   "why": [
+    "包括。",
+    "包括。",
+    "包括。",
+    "**不包括（本題答案）**。要先排除急性心梗（系列心電圖與酵素）後才做壓力測試。"
+   ],
+   "explain": "考點：低可能性胸痛 → 系列心電圖 + 系列酵素 + 觀察；不是一到急診就壓力測試。"
+  },
+  {
+   "id": "ihd-acs-nste-fc8",
+   "type": "single",
+   "tag": "急性期抗缺血治療",
+   "sec": 6,
+   "source": "FC 100 年",
+   "stem": "就 ACS 的處置，何者錯誤？",
+   "options": [
+    "低血壓與 24 小時內用過 sildenafil 是 nitrate 的絕對禁忌",
+    "無過高出血風險時合併 aspirin 與 thienopyridine",
+    "morphine 可用來緩解呼吸抑制",
+    "懷疑冠狀動脈痙攣可用 CCB"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：24 小時內 sildenafil（tadalafil 48 小時）。",
+    "正確：DAPT。",
+    "**錯誤（本題答案）**。morphine **會造成**呼吸抑制。",
+    "正確。"
+   ],
+   "explain": "考點：nitrate 禁忌——低血壓、PDE5 抑制劑；morphine 會呼吸抑制並延遲 P2Y12 吸收。"
+  },
+  {
+   "id": "ihd-acs-nste-fc10",
+   "type": "single",
+   "tag": "抗血栓治療",
+   "sec": 7,
+   "source": "FC 112 年",
+   "stem": "有關抗血小板藥物，何者正確？",
+   "options": [
+    "ticagrelor 比 clopidogrel 抑制 ADP 受體半衰期更長、作用更久",
+    "相較 clopidogrel，ticagrelor 與 prasugrel 對 STEMI 的死亡、心梗與中風均有意義下降",
+    "aspirin 抑制 cyclooxygenase，使 arachidonic acid 不能變成 thromboxane A₂",
+    "長期口服 GP IIb/IIIa 拮抗劑可有效降低心梗與死亡"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。ticagrelor **可逆、作用較短**，所以每天兩次。",
+    "錯。中風減少未達顯著。",
+    "**正確**。aspirin 抑制 COX-1，arachidonic acid 無法轉為 TXA₂。",
+    "錯。長期口服 GP IIb/IIIa 拮抗劑沒有效益。"
+   ],
+   "explain": "考點：P2Y12——clopidogrel（前驅藥、CYP2C19）、prasugrel（曾中風禁用）、ticagrelor（可逆、bid）。"
+  },
+  {
+   "id": "ihd-acs-nste-fc12",
+   "type": "single",
+   "tag": "抗血栓治療",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "與 heparin 比較，LMWH 不具有下列何優點？",
+   "options": [
+    "清除率與劑量無關",
+    "皮下注射、半衰期較短",
+    "降低血小板低下風險",
+    "降低骨質疏鬆風險"
+   ],
+   "answer": 1,
+   "why": [
+    "是優點。",
+    "**不是優點（本題答案）**。LMWH 皮下注射的半衰期**較長**。",
+    "是優點：HIT 較少。",
+    "是優點：骨質疏鬆較少。"
+   ],
+   "explain": "考點：LMWH 依體重給、依腎功能調、不需 aPTT 監測、HIT 與骨鬆較少、半衰期較長。"
+  },
+  {
+   "id": "ihd-acs-nste-fc13",
+   "type": "single",
+   "tag": "抗血栓治療",
+   "sec": 7,
+   "source": "FC 106 年",
+   "stem": "下列何種藥物不可用於 NSTEMI 或不穩定型心絞痛？",
+   "options": [
+    "aspirin",
+    "LMWH",
+    "UFH",
+    "rt-PA"
+   ],
+   "answer": 3,
+   "why": [
+    "可用。",
+    "可用。",
+    "可用。",
+    "**不可用（本題答案）**。NSTEMI／UA 用血栓溶解劑無益甚至有害。"
+   ],
+   "explain": "考點：**NSTE-ACS 不用 tPA**。"
+  },
+  {
+   "id": "ihd-acs-nste-fc14",
+   "type": "single",
+   "tag": "抗血栓治療",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "下列何種藥物非例行用於 NSTE-ACS？",
+   "options": [
+    "抗血小板（aspirin、clopidogrel）",
+    "nitrate",
+    "血栓溶解劑",
+    "靜脈 heparin 或 LMWH"
+   ],
+   "answer": 2,
+   "why": [
+    "是例行用藥。",
+    "是例行用藥。",
+    "**非例行（本題答案）**。血栓溶解劑不用於 NSTE-ACS。",
+    "是例行用藥。"
+   ],
+   "explain": "考點：NSTE-ACS = 抗血小板 + 抗凝血 + 抗缺血；不溶栓。"
+  },
+  {
+   "id": "ihd-acs-nste-fc15",
+   "type": "single",
+   "tag": "侵入性 vs 保守策略",
+   "sec": 8,
+   "source": "FC 113 年",
+   "stem": "有關 NSTE-ACS，何者正確？",
+   "options": [
+    "超過一半病人急診心電圖有新 ST 下降，深（> 3 mV）T 倒置也很常見",
+    "troponin 升高但 CK 正常，尚不能診斷 NSTEMI",
+    "機轉為斑塊破裂，所有病人須合併 aspirin、P2Y12 抑制劑、GP IIb/IIIa 抑制劑",
+    "生命徵象穩定、胸痛可用藥控制，但 GRACE > 140 → 24 小時內心導管"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。新 ST 下降約 **1/3**；深 T 倒置門檻是 **0.3 mV**。",
+    "錯。troponin 升高、CK 正常**可以**診斷 NSTEMI。",
+    "錯。GP IIb/IIIa 抑制劑**不常規**使用。",
+    "**正確**。GRACE > 140 → 早期（< 24 小時）心導管。"
+   ],
+   "explain": "考點：NSTE-ACS 侵入性策略時機——極高風險 < 2 小時、高風險（確診 NSTEMI、GRACE > 140）< 24 小時。"
+  },
+  {
+   "id": "ihd-acs-nste-fc16",
+   "type": "single",
+   "tag": "侵入性 vs 保守策略",
+   "sec": 8,
+   "source": "FC 109 年",
+   "stem": "有關 NSTEMI，何者錯誤？",
+   "options": [
+    "指不穩定心絞痛表現、無明顯 ST 上升但心肌酵素升高",
+    "troponin 特異性與敏感度較高、上升時間較早",
+    "心肌受損較 STEMI 少，但所有病人仍應在 12 小時內接受冠狀動脈介入",
+    "藥物包括抗血小板、抗凝血、β 阻斷劑與硝酸甘油"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。依風險決定立即、早期或選擇性；「12 小時」是 STEMI 的再灌流窗口。",
+    "正確。"
+   ],
+   "explain": "考點：NSTEMI 不是所有人 12 小時內 PCI。"
+  },
+  {
+   "id": "ihd-acs-nste-fc17",
+   "type": "single",
+   "tag": "侵入性 vs 保守策略",
+   "sec": 8,
+   "source": "FC 101 年",
+   "stem": "下列何者不是心導管介入治療 ACS 的短程目標？",
+   "options": [
+    "及早再灌流梗塞相關血管、防止梗塞擴大",
+    "預防死亡與其他併發症",
+    "預防冠狀動脈再阻塞",
+    "同時治療非梗塞相關血管的狹窄，避免殘存缺氧"
+   ],
+   "answer": 3,
+   "why": [
+    "是短程目標。",
+    "是短程目標。",
+    "是短程目標。",
+    "**不是（本題答案，依當年觀念）**。📌 現在穩定的 STEMI 多支血管病變建議完全再通（同次或 45 天內）。"
+   ],
+   "explain": "考點：FC 101 年答案依舊觀念；現行 STEMI 多支病變建議完全再通。"
+  },
+  {
+   "id": "ihd-acs-nste-fc18",
+   "type": "single",
+   "tag": "血管痙攣性心絞痛與古柯鹼",
+   "sec": 10,
+   "source": "FC 100 年",
+   "stem": "有關 Prinzmetal's angina，何者錯誤？",
+   "options": [
+    "胸痛多在休息時，但約 1/3 可在運動中發生",
+    "胸痛時常見心電圖 ST 明顯下降",
+    "心導管常無顯著狹窄",
+    "與冠狀動脈痙攣有關，可用 acetylcholine 誘發"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。Prinzmetal 胸痛時是**短暫 ST 上升**。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：血管痙攣性心絞痛——休息或清晨、短暫 ST 上升、心導管常無狹窄、acetylcholine 誘發；CCB + nitrate。"
+  },
+  {
+   "id": "ihd-acs-nste-fc19",
+   "type": "single",
+   "tag": "血管痙攣性心絞痛與古柯鹼",
+   "sec": 10,
+   "source": "FC 108 年",
+   "stem": "古柯鹼造成的 ACS，下列哪一種藥物是禁忌？",
+   "options": [
+    "diazepam",
+    "morphine",
+    "phentolamine",
+    "propranolol"
+   ],
+   "answer": 3,
+   "why": [
+    "可用：降交感。",
+    "可用。",
+    "可用：α 阻斷劑。",
+    "**禁忌（本題答案）**。非選擇性 β 阻斷 → α 收縮失去抵銷 → 痙攣加重。"
+   ],
+   "explain": "考點：古柯鹼 ACS → benzodiazepine、nitrate、phentolamine；**禁 propranolol**。"
+  },
+  {
+   "id": "ihd-acs-nste-n01",
+   "type": "single",
+   "tag": "急性冠心症的光譜與病生理",
+   "sec": 1,
+   "source": "自編",
+   "stem": "有 ACS 症狀、心電圖無 ST 上升、hs-troponin 0 與 1 小時都正常且無動態變化。最可能？",
+   "options": [
+    "可快速排除急性心梗（再評估是否為 UA 或非心因性）",
+    "NSTEMI",
+    "STEMI",
+    "第 2 型心梗",
+    "一定是不穩定型心絞痛"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。hs-cTn 0/1 小時流程可快速排除。",
+    "錯。NSTEMI 需 troponin 上升。",
+    "錯。",
+    "錯。",
+    "錯。仍需臨床判斷。"
+   ],
+   "explain": "考點：hs-cTn 0 與 1 小時都沒有異常上升 → 快速排除 MI。"
+  },
+  {
+   "id": "ihd-acs-nste-n02",
+   "type": "single",
+   "tag": "心肌生物標記",
+   "sec": 4,
+   "source": "自編",
+   "stem": "心梗後第 5 天胸痛再發，下列哪個標記最適合偵測**再梗塞**？",
+   "options": [
+    "CK-MB",
+    "troponin",
+    "myoglobin",
+    "LDH",
+    "BNP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。CK-MB 2–3 天回落，再上升代表再梗塞。",
+    "錯。troponin 持續 7–10 天仍高，不易判斷。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：**CK-MB 回落快 → 偵測再梗塞**。"
+  },
+  {
+   "id": "ihd-acs-nste-n03",
+   "type": "single",
+   "tag": "風險分層與急診胸痛流程",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下列何者**不是** TIMI 分數的項目？",
+   "options": [
+    "LVEF < 40%",
+    "年齡 ≥ 65 歲",
+    "7 天內用過 aspirin",
+    "24 小時內 ≥ 2 次心絞痛",
+    "ST 偏移 > 0.5 mm"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確答案**。",
+    "是。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：TIMI 7 項——年齡 ≥ 65、≥ 3 危險因子、已知狹窄 ≥ 50%、7 天內 aspirin、24 小時 ≥ 2 次心絞痛、ST 偏移 > 0.5 mm、標記上升。"
+  },
+  {
+   "id": "ihd-acs-nste-n04",
+   "type": "single",
+   "tag": "抗血栓治療",
+   "sec": 7,
+   "source": "自編",
+   "stem": "67 歲男性 NSTEMI，曾有缺血性中風病史，下列哪個 P2Y12 抑制劑**禁用**？",
+   "options": [
+    "Prasugrel",
+    "Ticagrelor",
+    "Clopidogrel",
+    "三者皆可",
+    "三者皆禁"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確答案**。曾中風或 TIA 禁用 prasugrel。",
+    "可用。",
+    "可用。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：**prasugrel：曾中風／TIA 禁用**。"
+  },
+  {
+   "id": "ihd-acs-nste-n05",
+   "type": "single",
+   "tag": "侵入性 vs 保守策略",
+   "sec": 8,
+   "source": "自編",
+   "stem": "下列 NSTE-ACS 病人，何者應**立即（< 2 小時）**心導管？",
+   "options": [
+    "藥物無法控制的胸痛合併血行動力不穩",
+    "確診 NSTEMI、穩定、無胸痛",
+    "GRACE 150、目前無症狀",
+    "低風險不穩定型心絞痛",
+    "已出院一週複診"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。早期（< 24 小時）。",
+    "錯。早期（< 24 小時）。",
+    "錯。選擇性。",
+    "錯。"
+   ],
+   "explain": "考點：極高風險（休克、急性心衰竭、致命心律不整、機械性併發症、藥物無效胸痛）→ 立即。"
+  },
+  {
+   "id": "ihd-acs-nste-n06",
+   "type": "single",
+   "tag": "出院與長期治療",
+   "sec": 9,
+   "source": "自編",
+   "stem": "NSTEMI 放支架後合併心房顫動需口服抗凝，抗血栓策略何者正確？",
+   "options": [
+    "三合一越短越好：1–4 週停 aspirin → 口服抗凝 + clopidogrel 到 12 個月 → 之後只用口服抗凝",
+    "三合一持續 12 個月",
+    "只用 aspirin + clopidogrel，不抗凝",
+    "口服抗凝 + ticagrelor + aspirin 終身",
+    "停用所有抗血小板只用抗凝"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。出血太多。",
+    "錯。AF 中風風險仍在。",
+    "錯。",
+    "錯。早期仍需 P2Y12。"
+   ],
+   "explain": "考點：ACS + AF → 三合一盡量短，之後 OAC + clopidogrel，12 個月後 OAC 單用。"
+  },
+  {
+   "id": "ihd-acs-nste-c01",
+   "type": "case",
+   "tag": "侵入性 vs 保守策略",
+   "sec": 8,
+   "source": "自編題組",
+   "title": "題組：休息時胸悶",
+   "stem": "64 歲女性糖尿病，今晨休息時胸悶 30 分鐘，現在仍有輕微不適。血壓 138/80、心跳 88。心電圖 V4–V6 ST 下降 1 mm，無 ST 上升。",
+   "steps": [
+    {
+     "stem": "初步藥物處置何者**不適當**？",
+     "options": [
+      "血栓溶解劑（tPA）",
+      "Aspirin 負荷劑量",
+      "舌下硝化甘油",
+      "抗凝血（LMWH 或 UFH）",
+      "高強度 statin"
+     ],
+     "answer": 0,
+     "why": [
+      "**不適當（本題答案）**。無 ST 上升不溶栓。",
+      "適當。",
+      "適當（無低血壓、無 PDE5i）。",
+      "適當。",
+      "適當：診斷時就給。"
+     ],
+     "explain": "NSTE-ACS：抗血小板 + 抗凝 + 抗缺血 + statin；氧氣只在 SpO₂ < 90%。"
+    },
+    {
+     "stem": "此病人的心導管時機？",
+     "options": [
+      "早期（24 小時內）",
+      "立即（2 小時內）",
+      "不需心導管",
+      "出院後 3 個月",
+      "先做跑步機運動心電圖"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。確診 NSTEMI 且穩定 → 高風險 → 24 小時內。",
+      "錯。無休克、無藥物無效胸痛等極高風險。",
+      "錯。",
+      "錯。",
+      "錯。ACS 急性期禁做運動測試。"
+     ],
+     "explain": "確診 NSTEMI、GRACE > 140、動態 ST-T 變化 → 早期侵入性策略。",
+     "reveal": "給藥後胸痛緩解、血行動力穩定。hs-troponin 0 小時 48 ng/L、1 小時 210 ng/L（明顯上升）。"
+    }
+   ]
+  },
+  {
+   "id": "ihd-acs-nste-f01",
+   "type": "flash",
+   "tag": "急性冠心症的光譜與病生理",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "STEMI vs NSTE-ACS 的血栓？",
+   "back": "STEMI：多為**完全阻塞、紅色血栓**。NSTE-ACS：不完全阻塞、**白色血栓富含血小板**；troponin 上升 = NSTEMI、沒上升 = UA。"
+  },
+  {
+   "id": "ihd-acs-nste-f02",
+   "type": "flash",
+   "tag": "心肌梗塞的定義與五型",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "心肌梗塞五型？",
+   "back": "1 斑塊破裂 + 血栓｜2 供需失衡｜3 猝死｜4a PCI 後 48 小時 > 5 倍｜5 CABG 後 48 小時 > 10 倍。"
+  },
+  {
+   "id": "ihd-acs-nste-f03",
+   "type": "flash",
+   "tag": "心肌生物標記",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "troponin 的時間軸？",
+   "back": "2–6 小時可測得、NSTEMI 約 12–24 小時達峰、**持續 7–10 天**；酵素正常不能排除早期心梗。"
+  },
+  {
+   "id": "ihd-acs-nste-f04",
+   "type": "flash",
+   "tag": "急性期抗缺血治療",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "ACS 用 nitrate 的禁忌？",
+   "back": "**低血壓**、**24 小時內 sildenafil（tadalafil 48 小時）**、右心室梗塞、嚴重 AS；nitrate 只改善症狀不降死亡。"
+  },
+  {
+   "id": "ihd-acs-nste-f05",
+   "type": "flash",
+   "tag": "抗血栓治療",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "三種 P2Y12 抑制劑的特點？",
+   "back": "clopidogrel：前驅藥、CYP2C19、不可逆｜**prasugrel：不可逆、曾中風禁用**｜**ticagrelor：可逆、bid**。DAPT 12 個月。"
+  },
+  {
+   "id": "ihd-acs-nste-f06",
+   "type": "flash",
+   "tag": "血管痙攣性心絞痛與古柯鹼",
+   "sec": 10,
+   "source": "必背速記",
+   "front": "Prinzmetal 心絞痛與古柯鹼 ACS 的治療？",
+   "back": "Prinzmetal：**CCB + nitrate**，β 阻斷劑可能惡化。古柯鹼：benzodiazepine、nitrate、phentolamine，**禁 propranolol**。"
+  },
+  {
+   "id": "ihd-acs-nste-f07",
+   "type": "flash",
+   "tag": "侵入性 vs 保守策略",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "NSTE-ACS 心導管時機？",
+   "back": "**立即 < 2 小時**：休克、急性心衰竭、致命心律不整、機械性併發症、藥物無效胸痛。**早期 < 24 小時**：確診 NSTEMI、GRACE > 140、動態 ST-T。其他選擇性。"
+  }
+ ]
+}

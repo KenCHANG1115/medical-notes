@@ -101,7 +101,7 @@ class Builder:
                 fcx = ''
                 fm = re.search(r'FC 詳解[：:](.*)', b.get('text', ''), re.S)
                 if fm: fcx = fm.group(1).strip()
-                ok = bool(stem and opts and am and '一律給分' not in b.get('text', '') and 'OCR' not in body)
+                ok = bool(stem and opts and len(opts) >= 3 and am and '一律給分' not in b.get('text', '') and 'OCR' not in body)
                 key = num
                 while key in out: key += 1000   # duplicate Q numbers in different headings
                 out[key] = dict(num=num, year=yr, stem=stem, options=opts, answer=(LETTERS.index(am.group(1)) if am else None),
@@ -122,8 +122,10 @@ class Builder:
             print(s)
 
     # ── question constructors ──
-    def fc(self, key, why, explain=None, sec=None, tag=None):
+    def fc(self, key, why, explain=None, sec=None, tag=None, options=None):
         q = self.parsed[key]
+        if options:   # manual split when the parser failed (original wording kept)
+            q['options'] = options; q['ok'] = q['answer'] is not None
         assert q['ok'], f'Q{key} not usable'
         assert len(why) == len(q['options']), f'Q{key}: {len(why)} whys vs {len(q["options"])} options'
         s = q['sec'] if sec is None else self.sec_of(sec)

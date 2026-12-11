@@ -65,6 +65,72 @@
     "case": 0,
     "flash": 6
    }
+  },
+  {
+   "id": "ihd-stable",
+   "note": "ihd-stable",
+   "title": "冠心症 (一)：冠狀動脈疾病與穩定型心絞痛",
+   "counts": {
+    "fc": 25,
+    "single": 31,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "ihd-acs-nste",
+   "note": "ihd-acs-nste",
+   "title": "冠心症 (二)：急性冠心症的診斷與 NSTE-ACS",
+   "counts": {
+    "fc": 14,
+    "single": 20,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "ihd-stemi",
+   "note": "ihd-stemi",
+   "title": "冠心症 (三)：ST 上升心肌梗塞與併發症",
+   "counts": {
+    "fc": 18,
+    "single": 24,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "hf-diagnosis",
+   "note": "hf-diagnosis",
+   "title": "Heart Failure (一)：定義、病生理與診斷",
+   "counts": {
+    "fc": 9,
+    "single": 14,
+    "case": 0,
+    "flash": 6
+   }
+  },
+  {
+   "id": "hf-hfref-treatment",
+   "note": "hf-hfref-treatment",
+   "title": "Heart Failure (二)：HFrEF 的慢性治療",
+   "counts": {
+    "fc": 10,
+    "single": 15,
+    "case": 0,
+    "flash": 6
+   }
+  },
+  {
+   "id": "hf-hfpef-acute",
+   "note": "hf-hfpef-acute",
+   "title": "Heart Failure (三)：HFpEF、急性失代償與心因性休克",
+   "counts": {
+    "fc": 2,
+    "single": 7,
+    "case": 1,
+    "flash": 5
+   }
   }
  ]
 }
