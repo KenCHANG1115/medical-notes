@@ -313,6 +313,72 @@
    "explain": "考點：古柯鹼 ACS → benzodiazepine、nitrate、phentolamine；**禁 propranolol**。"
   },
   {
+   "id": "ihd-acs-nste-fc2",
+   "type": "single",
+   "tag": "急性冠心症的光譜與病生理",
+   "sec": 1,
+   "source": "FC 99 年",
+   "stem": "關於 ACS 的病理機轉，何者錯誤？",
+   "options": [
+    "緩慢進行、高度狹窄的病灶通常會導致 STEMI",
+    "脂質核心大且纖維帽薄的斑塊容易破裂",
+    "ADP 與 collagen 會增強 GP IIb/IIIa 對 fibrinogen 的親和力",
+    "富含血小板凝聚物與纖維蛋白的血栓會使犯人血管阻塞"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。緩慢高度狹窄常有側枝循環，通常導致 NSTEMI。",
+    "正確：易損斑塊。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：STEMI 多為輕中度狹窄的斑塊突然破裂、完全阻塞。"
+  },
+  {
+   "id": "ihd-acs-nste-fc5",
+   "type": "single",
+   "tag": "臨床表現與心電圖",
+   "sec": 3,
+   "source": "FC 99 年",
+   "stem": "60 歲女性胸痛冒冷汗一小時，血壓 120/80，心電圖如原書附圖。何者錯誤？",
+   "options": [
+    "必須合併心肌酵素升高才能診斷 ACS",
+    "應持續心電圖追蹤",
+    "若無禁忌應開始 heparin",
+    "若無禁忌應開始抗血小板藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。ACS 包含不穩定型心絞痛，酵素不一定上升。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "（原題附心電圖；不需看圖即可作答。）考點：ACS = 不穩定型心絞痛 + NSTEMI + STEMI。"
+  },
+  {
+   "id": "ihd-acs-nste-fc9",
+   "type": "single",
+   "tag": "急性期抗缺血治療",
+   "sec": 6,
+   "source": "FC 98 年",
+   "stem": "下列何種藥物不需給早期急性冠心病病人？",
+   "options": [
+    "statin",
+    "抗血小板",
+    "ACEI",
+    "荷爾蒙補充療法"
+   ],
+   "answer": 3,
+   "why": [
+    "需要：高強度 statin。",
+    "需要。",
+    "需要（尤其左心室功能差、糖尿病、高血壓）。",
+    "**不需要（本題答案）**。荷爾蒙補充療法不能預防心血管事件。"
+   ],
+   "explain": "考點：出院長期治療——aspirin + P2Y12、statin、β 阻斷劑、ACEI／ARB。"
+  },
+  {
    "id": "ihd-acs-nste-n01",
    "type": "single",
    "tag": "急性冠心症的光譜與病生理",

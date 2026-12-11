@@ -1,0 +1,675 @@
+{
+ "id": "critical-shock-sepsis-ards",
+ "note": "critical-shock-sepsis-ards",
+ "title": "Critical Care (一)：休克、敗血症與 ARDS——血行動力學分類、敗血症處置、肺保護通氣與脫離呼吸器",
+ "version": 1,
+ "questions": [
+  {
+   "id": "critical-shock-sepsis-ards-fc1",
+   "type": "single",
+   "tag": "休克",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "一位 80 歲獨居老人，多日未外出，經里長發現意識不清、皮膚乾皺、眼眶深陷，血壓 80/55 mmHg。送醫發現頸靜脈低陷，胸部 X 光肺野清晰、心電圖為竇性頻脈、白血球 7000、BUN 45、creatinine 1.4、Na⁺ 155。最有可能的診斷：",
+   "options": [
+    "急性心肌梗塞引起心因性休克",
+    "嚴重性過敏反應",
+    "低血容積性休克",
+    "心包膜填塞引起休克"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。心因性會頸靜脈怒張、肺水腫。",
+    "錯。",
+    "**正確**。脫水徵象 + 頸靜脈塌陷 + 肺野清晰 + BUN 高、高血鈉。",
+    "錯。填塞會頸靜脈怒張。"
+   ],
+   "explain": "考點：低血容性休克——CI↓、PAOP↓、SVR↑。 FC 詳解：脫水徵象、頸靜脈低陷、肺野清晰（心因性與心包填塞常伴頸靜脈怒張），BUN 上升、高血鈉皆支持低血容量。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc2",
+   "type": "single",
+   "tag": "休克",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "有關休克之敘述，下列何者錯誤？",
+   "options": [
+    "休克的機轉肇因於組織血流灌注不足",
+    "持續性嚴重腹瀉會造成大量脫水，但不致於造成休克",
+    "嚴重心肌梗塞會造成心因性休克",
+    "心包膜積水如發生心包膜填塞，亦會造成休克"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。嚴重腹瀉會造成低血容性休克。",
+    "正確。",
+    "正確：阻塞性休克。"
+   ],
+   "explain": "考點：休克的本質是組織灌流不足 → 乳酸上升。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc3",
+   "type": "single",
+   "tag": "休克",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "休克狀態時，下列那一項生理變化對於組織缺氧惡化的影響最小？",
+   "options": [
+    "動脈平均血壓由 70 降為 50 mmHg",
+    "血色素由 15 降為 10 g/dL",
+    "動脈氧氣分壓由 100 降為 70 mmHg",
+    "動脈血氧飽和度由 100% 降為 70%"
+   ],
+   "answer": 2,
+   "why": [
+    "影響大。",
+    "影響大：氧含量幾乎全靠 Hb。",
+    "**影響最小（本題答案）**。落在氧合曲線平坦段，SaO₂ 幾乎不變。",
+    "影響大。"
+   ],
+   "explain": "考點：組織供氧 = 心輸出量 × 動脈血氧含量（≈ 1.34 × Hb × SaO₂）。 FC 詳解：PaO₂ 100 → 70 屬氧合血紅素曲線的平坦區，對血氧飽和度影響小。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc4",
+   "type": "single",
+   "tag": "休克",
+   "sec": 1,
+   "source": "FC 93 年",
+   "stem": "急性心肌梗塞併發心因性休克，其血液動力學變化為何？",
+   "options": [
+    "CI > 2.5，PAWP > 20，血壓 > 100",
+    "CI < 2.5，PAWP > 20，血壓 > 100",
+    "CI < 2.5，PAWP > 20，血壓 < 100",
+    "CI < 1.8，PAWP > 20，血壓 < 90"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。CI < 1.8、PAWP > 20、收縮壓 < 90。"
+   ],
+   "explain": "考點：心因性休克 SVR 代償性上升。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc5",
+   "type": "single",
+   "tag": "休克",
+   "sec": 1,
+   "source": "FC 92 年",
+   "stem": "下列那一種血行動力學資料較符合心因性休克的診斷？",
+   "options": [
+    "CI 增加，SVR 減少，PAOP 減少",
+    "CI 減少，SVR 減少，PAOP 增加",
+    "CI 增加，SVR 增加，PAOP 減少",
+    "CI 減少，SVR 增加，PAOP 增加"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。敗血性休克早期（高動力期）。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：低血容 CI↓ PAOP↓ SVR↑；阻塞性 CI↓ PAOP↑ SVR↑；敗血性 SVR↓。 FC 詳解：(A) 為敗血性休克早期；低血容：CI ↓、PAOP ↓、SVR ↑；阻塞性：CI ↓、PAOP ↑、SVR ↑。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc7",
+   "type": "single",
+   "tag": "休克",
+   "sec": 1,
+   "source": "FC 92 年",
+   "stem": "過敏性休克時，欲改善其血行動力學狀況，其首選之藥物應為：",
+   "options": [
+    "Dopamine",
+    "Dobutamine",
+    "Epinephrine",
+    "Dopexamine"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。α + β 作用。",
+    "錯。"
+   ],
+   "explain": "考點：過敏性休克 → epinephrine 肌肉注射。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc8",
+   "type": "single",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關敗血症的治療，下列敘述何者最不適當？",
+   "options": [
+    "抗生素使用非常重要，選擇合適的抗生素立即給予",
+    "敗血症病人有血液酸化的情況，因此給與碳酸氫鈉維持血液中酸鹼平衡是治療的首要目標",
+    "給與靜脈輸液，維持足夠器官灌流是治療的目標之一",
+    "當血壓太低，給與靜脈輸液後血壓仍低，應考慮給與升壓劑"
+   ],
+   "answer": 1,
+   "why": [
+    "適當：1 小時內給廣效抗生素。",
+    "**最不適當（本題答案）**。碳酸氫鈉只在嚴重酸中毒（pH < 7.15）且影響心血管時才考慮。",
+    "適當。",
+    "適當：norepinephrine 首選。"
+   ],
+   "explain": "考點：乳酸中毒是灌流不足的結果，要矯正的是灌流。 FC 詳解：碳酸氫鈉治標不治本，只有嚴重酸中毒（pH < 7.15）且影響心血管功能時才考慮。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc9",
+   "type": "single",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "下列細胞激素中，何者與敗血病關係較不密切？",
+   "options": [
+    "IL-5",
+    "IL-1",
+    "TNF-α",
+    "IL-6"
+   ],
+   "answer": 0,
+   "why": [
+    "**較不密切（本題答案）**。IL-5 調控嗜酸性球。",
+    "密切。",
+    "密切。",
+    "密切。"
+   ],
+   "explain": "考點：IL-1β、IL-6、TNF-α 與敗血症密切。 FC 詳解：IL-5 主要調控嗜酸性球，與過敏、氣喘關係較大。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc10",
+   "type": "single",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "FC 101 年",
+   "stem": "發生敗血性休克的前六小時內，下列何者不屬於一般急救時所設定必須儘量達成的目標？",
+   "options": [
+    "MAP > 65 mmHg",
+    "CVP 介於 8–12",
+    "中心靜脈血氧分壓 > 60 mmHg",
+    "尿液量 > 0.5 mL/kg/hr"
+   ],
+   "answer": 2,
+   "why": [
+    "是目標。",
+    "是目標（舊 EGDT）。",
+    "**不是（本題答案）**。目標是中心靜脈血氧**飽和度** ≥ 70%，不是分壓。",
+    "是目標。"
+   ],
+   "explain": "考點：現行處置——1 小時內抗生素、3 小時內 30 mL/kg 晶體液、MAP 65。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc11",
+   "type": "single",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "FC 100 年",
+   "stem": "下列有關嚴重敗血症與敗血性休克的敘述，何者錯誤？",
+   "options": [
+    "敗血性休克時周邊血管阻抗明顯下降，周邊血流分布異常",
+    "發生率逐年下降，但死亡率卻逐年攀升",
+    "是因為病原菌感染引起的全身性發炎反應所致",
+    "Activated protein C 為經臨床證實可改善存活的藥物"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。實際上發生率上升、死亡率下降。",
+    "正確。",
+    "當年的敘述；現行敗血症處置（Harrison 22e）已不包含此藥。"
+   ],
+   "explain": "考點：Sepsis-3 = 感染引起宿主反應失調 → 威脅生命的器官功能障礙。 FC 詳解：發生率上升或維持高位，死亡率則下降。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc12",
+   "type": "single",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "急性呼吸窘迫症（ARDS）與心因性肺水腫最大的不同在於：",
+   "options": [
+    "ARDS 時，肺動脈 wedge pressure 通常 > 18 mmHg",
+    "ARDS 肺部浸潤較少見於肺部周圍",
+    "ARDS 時，肺部血管的通透性增加",
+    "ARDS 出現缺氧的原因，主要導因於肺泡氣體擴散障礙"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。ARDS 的 PAWP 通常 < 18。",
+    "錯。ARDS 浸潤較均勻。",
+    "**正確**。",
+    "錯。兩者都有。"
+   ],
+   "explain": "考點：ARDS 是非心因性（通透性）肺水腫。 FC 詳解：ARDS wedge pressure 通常 < 18、浸潤均勻、通透性增加；(D) 兩者皆有。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc13",
+   "type": "single",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "50 歲男性，體重 60 公斤，燒燙傷合併 ARDS 接受呼吸器治療，三天後 pH 7.50、PaCO₂ 22、PaO₂ 78。呼吸器設定 FiO₂ 0.5、呼吸次數 14、潮氣容積 660 mL、PEEP 10、peak inspiratory flow 60 L/min。應調整那個參數最為妥當？",
+   "options": [
+    "增加 FiO₂",
+    "增加 PEEP",
+    "減少潮氣容積",
+    "增加吸氣最大流量"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。PaO₂ 78 已足夠。",
+    "錯。",
+    "**正確**。60 kg × 6–8 mL/kg = 360–480 mL；目前 660 mL 太大，造成過度換氣（PaCO₂ 22）。",
+    "錯。"
+   ],
+   "explain": "考點：肺保護通氣——6 mL/kg 理想體重、Pplat ≤ 30。 FC 詳解：目標 6–8 mL/kg = 360–480 mL。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc14",
+   "type": "single",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "下列何者不是以 low tidal volume、high PEEP 改善 ARDS 的目的？",
+   "options": [
+    "減少 barotrauma",
+    "減少氧氣毒性",
+    "減少死亡率",
+    "減少呼吸器引發的感染"
+   ],
+   "answer": 3,
+   "why": [
+    "是目的。",
+    "是目的：PEEP 改善氧合 → 可降低 FiO₂。",
+    "是目的：low TV 是唯一證實降低死亡率的策略。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：容許高碳酸血症（pH 7.2–7.25 可接受）。 FC 詳解：high PEEP 改善氧合 → 可降低 FiO₂、減少氧氣毒性；low tidal volume 是唯一可改善 ARDS 死亡率的策略。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc15",
+   "type": "single",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "下列何者不是造成急性呼吸窘迫症的原因？",
+   "options": [
+    "溺水",
+    "吸入胃內容物",
+    "有機磷中毒",
+    "吸入性傷害"
+   ],
+   "answer": 2,
+   "why": [
+    "是原因（直接）。",
+    "是原因（直接）。",
+    "**不是（本題答案）**。",
+    "是原因（直接）。"
+   ],
+   "explain": "考點：間接原因——敗血症（最常見）、創傷燒傷、胰臟炎、大量輸血。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc16",
+   "type": "single",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "70 歲男性因肺炎住進加護病房，插管、給氧及呼吸器輔助後，FiO₂ 60% 下 PaO₂ 60、PaCO₂ 32、pH 7.38，胸部 X 光兩側肺炎浸潤明顯，下列何者最正確？",
+   "options": [
+    "病況尚未演變成 ARDS",
+    "呼吸器初始設定建議給予 12 mL/kg predicted body weight",
+    "經給予廣效性抗生素，大部分病人在 7 天內改善並脫離呼吸器",
+    "死亡率約在 26–44% 間，且大多非因肺部原因而死亡"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。P/F = 60 / 0.6 = 100 → 已是 ARDS（≤ 100 = 重度）。",
+    "錯。6 mL/kg。",
+    "錯。",
+    "**正確**。多數死於敗血症與多重器官衰竭。"
+   ],
+   "explain": "考點：Berlin——P/F 輕 200–300、中 100–200、重 ≤ 100。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc17",
+   "type": "single",
+   "tag": "呼吸器基本",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "使用成人呼吸器 volume-cycled 通氣模式時，降低吸氣流量之設定而維持其他設定，會產生下列何種現象？",
+   "options": [
+    "延長吸氣時間",
+    "增加潮氣容積",
+    "增加尖峰吸氣壓",
+    "增加呼吸次數"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。容積控制潮氣容積不變。",
+    "錯。尖峰壓下降。",
+    "錯。呼吸次數是設定的。"
+   ],
+   "explain": "考點：COPD 要延長吐氣時間 → 提高吸氣流量、縮短吸氣時間。 FC 詳解：(B) volume-cycled 潮氣容積不變；(C) 降低吸氣流量 → PIP 下降；(D) 呼吸次數是人為設定的。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-fc18",
+   "type": "single",
+   "tag": "呼吸器基本",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "快速淺短呼吸指數（rapid shallow breathing index）為何時，病患成功脫離呼吸器之機會較高？",
+   "options": [
+    "< 105",
+    "< 140",
+    "< 210",
+    "< 250"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RSBI = 呼吸速率 ÷ 潮氣容積（L）；SBT 30–120 分鐘。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-n01",
+   "type": "single",
+   "tag": "休克",
+   "sec": 1,
+   "source": "自編",
+   "stem": "心因性休克要維持血壓，**現行**首選升壓劑？（改寫自 FC 92 年，當年答案為 dopamine）",
+   "options": [
+    "norepinephrine",
+    "dopamine",
+    "dobutamine 單用",
+    "phenylephrine",
+    "epinephrine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。敗血性與心因性休克首選皆為 norepinephrine。",
+    "錯。心律不整較多，Harrison：心因性休克次族群死亡率反而較高。",
+    "錯。dobutamine 是強心劑，血壓低時單用會更低。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：dopamine 現在主要用於心搏過緩；dobutamine 是心因性休克第一線強心劑。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-n02",
+   "type": "single",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "自編",
+   "stem": "Sepsis-3 的 qSOFA，下列何者**不是**其中一項？",
+   "options": [
+    "體溫 > 38°C",
+    "意識改變",
+    "呼吸 ≥ 22",
+    "收縮壓 ≤ 100",
+    "以上皆是"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確答案**。體溫是舊 SIRS 的項目。",
+    "是。",
+    "是。",
+    "是。",
+    "錯。"
+   ],
+   "explain": "考點：qSOFA ≥ 2 用於篩檢高風險者（不用抽血）；敗血症定義 = SOFA 上升 ≥ 2。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-n03",
+   "type": "single",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "自編",
+   "stem": "敗血性休克的定義？",
+   "options": [
+    "足夠輸液後仍需升壓劑維持 MAP ≥ 65，且 lactate > 2 mmol/L",
+    "SIRS ≥ 2 項 + 感染",
+    "收縮壓 < 90 即可",
+    "lactate > 4 即可",
+    "需插管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。舊敗血症定義。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Sepsis-3（2016）。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-n04",
+   "type": "single",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "自編",
+   "stem": "敗血症的輸液選擇，何者正確？",
+   "options": [
+    "平衡晶體液（如 Lactated Ringer's）優於生理食鹽水",
+    "HES 優先",
+    "gelatin 優先",
+    "只用白蛋白",
+    "先不給輸液，直接升壓劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。生理食鹽水高氯。",
+    "錯。不用 HES。",
+    "錯。不用 gelatin。",
+    "錯。",
+    "錯。3 小時內開始 30 mL/kg。"
+   ],
+   "explain": "考點：補足輸液與升壓劑後仍灌流不足 → dobutamine；Hb < 7 才輸血。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-n05",
+   "type": "single",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "自編",
+   "stem": "男性身高 170 cm，ARDS 的起始潮氣容積約為（FC 公式）？",
+   "options": [
+    "380 mL",
+    "600 mL",
+    "700 mL",
+    "250 mL",
+    "900 mL"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。理想體重 (170 − 80) × 0.7 = 63 kg × 6 ≈ 380 mL。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：FC 理想體重——男 (身高 − 80) × 0.7、女 (身高 − 70) × 0.6。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-n06",
+   "type": "single",
+   "tag": "呼吸器基本",
+   "sec": 4,
+   "source": "自編",
+   "stem": "呼吸器病人 Ppeak 突然上升，但 Pplat 正常。最可能原因？",
+   "options": [
+    "痰液阻塞管路",
+    "氣胸",
+    "ARDS 惡化",
+    "肺水腫",
+    "腹壓上升"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。氣道阻力問題。",
+    "錯。Ppeak 與 Pplat 都高。",
+    "錯。都高。",
+    "錯。都高。",
+    "錯。都高。"
+   ],
+   "explain": "考點：Ppeak = 氣道阻力 + 彈力；Pplat = 彈力。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-n07",
+   "type": "single",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "自編",
+   "stem": "ARDS 病人 P/F 120，已用肺保護通氣。下一步最有證據降低死亡率的措施？",
+   "options": [
+    "俯臥每天 > 16 小時",
+    "增加潮氣容積到 10 mL/kg",
+    "常規高劑量類固醇",
+    "大量輸液",
+    "吸入一氧化氮"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。P/F < 150 → 俯臥（28 天死亡 32.8% → 16.0%）。",
+    "錯。",
+    "錯。",
+    "錯。保守輸液。",
+    "錯。"
+   ],
+   "explain": "考點：P/F < 80 或無法做肺保護通氣 → 考慮 VV-ECMO。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-c01",
+   "type": "case",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "自編題組",
+   "title": "發燒、低血壓的老人",
+   "stem": "78 歲女性，發燒、意識變差、尿液混濁。BP 78/40、HR 120、RR 26、lactate 4.5。",
+   "steps": [
+    {
+     "stem": "第一小時內最重要的處置？",
+     "options": [
+      "抽血液培養後立即給廣效抗生素 + 開始 30 mL/kg 晶體液",
+      "先等尿液培養結果",
+      "先給碳酸氫鈉矯正酸中毒",
+      "先給 hydrocortisone"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。輸液與升壓劑能穩定就不需要。"
+     ],
+     "explain": "抗生素前先培養，但不要因此延誤。"
+    },
+    {
+     "stem": "輸液 2 L 後 MAP 仍 58。下一步？",
+     "options": [
+      "norepinephrine",
+      "dopamine",
+      "dobutamine",
+      "再輸 4 L 生理食鹽水"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。心律不整較多。",
+      "錯。補足輸液與升壓劑後仍灌流不足才用。",
+      "錯。"
+     ],
+     "explain": "二線：vasopressin 或 epinephrine。"
+    },
+    {
+     "stem": "目標 MAP？",
+     "options": [
+      "65 mmHg",
+      "85 mmHg",
+      "100 mmHg",
+      "50 mmHg"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "敗血性休克 = 需升壓劑維持 MAP ≥ 65 + lactate > 2。"
+    }
+   ]
+  },
+  {
+   "id": "critical-shock-sepsis-ards-f01",
+   "type": "flash",
+   "tag": "休克",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "四種休克的血行動力學？",
+   "back": "**低血容**：CI↓ PAOP↓ SVR↑。**心因性**：CI↓（< 1.8）PAOP↑（> 18–20）SVR↑。**阻塞性**：CI↓ PAOP↑ SVR↑。**分布性（敗血）**：SVR↓、早期 CI↑。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-f02",
+   "type": "flash",
+   "tag": "休克",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "升壓劑選擇？",
+   "back": "敗血性、心因性 → **norepinephrine**；過敏性 → **epinephrine**；dobutamine = 強心劑；dopamine 現在主要用於心搏過緩。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-f03",
+   "type": "flash",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Sepsis-3？",
+   "back": "敗血症：感染 + **SOFA ↑ ≥ 2**；qSOFA（意識、RR ≥ 22、SBP ≤ 100）篩檢；**敗血性休克**：升壓劑維持 MAP ≥ 65 + lactate > 2。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-f04",
+   "type": "flash",
+   "tag": "敗血症與敗血性休克",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "敗血症第一小時？",
+   "back": "培養 → **1 小時內廣效抗生素**；**30 mL/kg 晶體液**（平衡液優於生理食鹽水）；MAP 65；norepinephrine；碳酸氫鈉只在 pH < 7.15 且影響心血管。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-f05",
+   "type": "flash",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Berlin ARDS 定義？",
+   "back": "**1 週內**、**兩側浸潤**、**非心衰竭**；PEEP ≥ 5 下 P/F：輕 200–300、中 100–200、重 ≤ 100。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-f06",
+   "type": "flash",
+   "tag": "ARDS",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "ARDS 呼吸器策略？",
+   "back": "**TV 6 mL/kg 理想體重 + Pplat ≤ 30**（唯一證實降低死亡率）；容許高碳酸；中重度較高 PEEP；**P/F < 150 → 俯臥**；P/F < 80 → VV-ECMO。"
+  },
+  {
+   "id": "critical-shock-sepsis-ards-f07",
+   "type": "flash",
+   "tag": "呼吸器基本",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "脫離呼吸器指標？",
+   "back": "**RSBI < 105**；最大吸氣壓 < −30；肺活量 > 10 mL/kg；FiO₂ ≤ 0.5；SBT 30–120 分鐘。"
+  }
+ ]
+}

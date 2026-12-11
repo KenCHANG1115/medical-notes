@@ -1,0 +1,499 @@
+{
+ "id": "chest-lung-cancer-tx",
+ "note": "chest-lung-cancer-tx",
+ "title": "Chest (十二)：胸腔腫瘤（二）——肺癌分期與治療：手術、標靶、免疫與小細胞癌",
+ "version": 1,
+ "questions": [
+  {
+   "id": "chest-lung-cancer-tx-fc1",
+   "type": "single",
+   "tag": "分期與手術",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "沒有遠端轉移的非小細胞肺癌，治癒性切除（curative resection）的禁忌症是：",
+   "options": [
+    "上腔靜脈症候群",
+    "同側肺門淋巴結轉移",
+    "穩定性心絞痛",
+    "肺功能檢查 FEV₁ 大於 1 公升"
+   ],
+   "answer": 0,
+   "why": [
+    "**是禁忌（本題答案）**。侵犯上腔靜脈。",
+    "不是：對側（N3）才是。",
+    "不是：3 個月內心肌梗塞才是禁忌（Harrison）。",
+    "不是：FEV₁ **小於** 1 L 才是。"
+   ],
+   "explain": "考點：開刀禁忌——侵犯上腔靜脈、隆突、主動脈；N3；惡性胸水；FEV₁ < 1 L 或 < 40%、DLCO < 40%。 FC 詳解：(B) 對側才是；(D) 小於 1 公升才是。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc3",
+   "type": "single",
+   "tag": "分期與手術",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "關於早期非小細胞肺癌的治療，下列何者錯誤？",
+   "options": [
+    "在 IA 期，肺葉切除術比楔狀切除術有比較低的局部復發率",
+    "若有共病、肺功能差的患者，可以考慮楔狀切除或肺節切除",
+    "第一期非小細胞肺癌病人的五年存活率約 60–80%",
+    "第 IA 期病人術後輔助化學治療有存活上的好處"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。IA 期術後化療沒有好處。"
+   ],
+   "explain": "考點：術後輔助化療——II–III 期有好處；IB 只對部分（≥ 4 cm）。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc4",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "一位 40 歲亞裔女性病人，沒有抽菸史，最近被診斷有非小細胞肺癌第四期。下列何種基因檢測對她的治療選擇最重要？",
+   "options": [
+    "K-ras 突變",
+    "EGFR 突變",
+    "VEGF receptor 突變",
+    "BRAF 突變"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。K-ras 與吸菸相關。",
+    "**正確**。",
+    "錯。VEGF 不是驅動突變。",
+    "錯。BRAF 少見、較多見於吸菸者。"
+   ],
+   "explain": "考點：EGFR 突變較多——女性、腺癌、亞洲人、不吸菸。 FC 詳解：EGFR 突變常見於女性、亞洲人、無吸菸史、肺腺癌，對 EGFR TKI 非常敏感；K-ras 與吸菸相關；VEGF 不是驅動突變；BRAF V600E 少見且較多見於吸菸者。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc5",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "關於第四期肺癌的治療，下列何者錯誤？",
+   "options": [
+    "第四期非小細胞肺癌有 EGFR 突變的治療是 erlotinib、afatinib 等標靶治療",
+    "第四期非小細胞肺癌有 ALK 基因重置的治療是標靶治療，例如 crizotinib",
+    "免疫檢查站抑制劑對第四期非小細胞肺癌的治療毫無幫助",
+    "第四期小細胞肺癌的治療主要是化學治療"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。免疫檢查點抑制劑對第四期 NSCLC 有效。",
+    "正確。"
+   ],
+   "explain": "考點：晚期非鱗狀 NSCLC 驗驅動基因 + PD-L1。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc6",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "48 歲女性無抽菸史，爬樓梯會喘，右側有胸水，引流胸水細胞檢驗為 adenocarcinoma，CT 右下肺 3 cm 腫瘤併兩側肺葉密密麻麻的轉移，MRI 腦部無轉移，經支氣管切片證實肺腺癌，其他器官功能正常，PS 1。下列那項處置最適當？",
+   "options": [
+    "右下肺葉切除併縱膈腔淋巴腺廓清",
+    "單獨給與肋膜沾黏術",
+    "右下肺腫瘤立體定位放射手術",
+    "用肺癌檢體，進行 EGFR mutation 及 ALK rearrangements 檢測"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。惡性胸水 + 兩肺轉移 = 第四期，不開刀。",
+    "錯。不只做沾黏。",
+    "錯。",
+    "**正確**。驗 EGFR、ALK 決定標靶。"
+   ],
+   "explain": "考點：第四期腺癌先驗驅動基因。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc7",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "關於肺腺癌基因突變及標靶治療，下列敘述何者正確？",
+   "options": [
+    "在東亞肺腺癌，EGFR 突變率約 10–20%",
+    "有 EGFR 突變的第四期肺腺癌，可用 EGFR tyrosine kinase inhibitor 治癒",
+    "ALK translocation 的肺腺癌病人年紀中位數，較整體肺腺癌患者的年紀中位數年輕",
+    "ALK translocation 之肺腺癌，經標靶治療產生抗藥性後，約 50–60% 產生 exon 20 T790M 突變"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。東亞約 50–70%。",
+    "錯。不能治癒，平均無惡化存活約 1 年。",
+    "**正確**。",
+    "錯。T790M 是 EGFR TKI 抗藥後產生。"
+   ],
+   "explain": "考點：ALK 重組病人較年輕。 FC 詳解：(A) 東亞肺腺癌約 50–70%；(B) 平均無惡化存活約 1 年；(D) EGFR mutation 抗藥後才會產生 T790M。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc8",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "一位 40 歲亞裔女性，沒有抽過菸，最近被診斷為非小細胞肺癌第四期，腫瘤有 EGFR 基因突變（exon 19 deletion），下列何種治療最為合適？",
+   "options": [
+    "EGFR 抑制劑",
+    "EGFR 抑制劑＋化學治療",
+    "血管增生抑制抗體",
+    "EGFR 抑制劑＋血管增生抑制抗體"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯（FC 答案為單用）。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：EGFR 突變第四期 → EGFR 抑制劑（FC 104 年有同一題）。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc9",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "關於肺癌病人，下列何者有比較高的 EGFR 基因變異？①女性 ②腺癌 ③抽菸 ④亞洲人種 ⑤小細胞癌",
+   "options": [
+    "①②③",
+    "③④⑤",
+    "①②④",
+    "①②⑤"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。③抽菸較少。",
+    "錯。",
+    "**正確**。",
+    "錯。⑤小細胞較少。"
+   ],
+   "explain": "考點：EGFR 突變——女性、腺癌、亞洲人、不吸菸。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc10",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "以標靶藥物（酪胺酸激酶抑制劑）治療非小細胞肺癌，治療效果最主要的決定因素為何？",
+   "options": [
+    "細胞分類－肺腺癌",
+    "性別－女性",
+    "抽菸史－不抽菸者",
+    "表皮成長因子受體特定基因變異"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。是表徵，不是決定因素。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：療效決定因素是 EGFR 特定基因變異。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc11",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "一位 53 歲家庭主婦，未曾抽菸，最近被發現有肺癌，且有肋膜侵犯及積水，無法開刀清除乾淨。其腫瘤細胞有 EGFR 激活突變。此時最適當的治療為？",
+   "options": [
+    "gefitinib",
+    "bevacizumab",
+    "sunitinib",
+    "trastuzumab"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。EGFR TKI。",
+    "錯。抗 VEGF 抗體。",
+    "錯。多激酶抑制劑（腎癌）。",
+    "錯。HER2（乳癌）。"
+   ],
+   "explain": "考點：EGFR TKI——gefitinib、erlotinib、afatinib。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc13",
+   "type": "single",
+   "tag": "小細胞癌與緩和放療",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "60 歲男性，咳嗽 6 週、喘、虛弱、胃口差、體重減輕，輕微頭疼及隱隱右側腹痛。16 歲起每天抽兩包菸。惡病質，右臂及右頸無明顯腫脹，沒有胸前靜脈鼓起。X 光右上肺葉大腫瘤，經皮穿刺證實小細胞肺癌，CT 上腔靜脈輕微壓迫、右縱膈腔淋巴結明顯腫大及肝轉移。最適當治療？",
+   "options": [
+    "緊急胸部放射治療",
+    "化學治療",
+    "支架撐開上腔靜脈，接著化學治療",
+    "胸部放射治療，接著化學治療"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。輕微壓迫、無症狀，不需緊急放療。",
+    "**正確**。廣泛期（肝轉移）小細胞癌 → 化療。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：小細胞癌對化療非常敏感（第一線反應率可達 80%），但很快復發。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-fc14",
+   "type": "single",
+   "tag": "小細胞癌與緩和放療",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "下列何種肺癌之合併症，不適用胸腔放射線治療來緩解症狀？",
+   "options": [
+    "上腔靜脈阻塞症候群",
+    "大的氣道受到壓迫",
+    "胸壁受侵犯引起疼痛",
+    "大量肋膜積液"
+   ],
+   "answer": 3,
+   "why": [
+    "適用。",
+    "適用。",
+    "適用。",
+    "**不適用（本題答案）**。大量積液 → 引流、肋膜沾黏或留置導管。"
+   ],
+   "explain": "考點：緩和性胸部放療——上腔靜脈阻塞、大氣道壓迫、胸壁疼痛、骨痛、咳血。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-n01",
+   "type": "single",
+   "tag": "分期與手術",
+   "sec": 1,
+   "source": "自編",
+   "stem": "70 歲、肺功能差、不能開刀的 IA 期 NSCLC（2 cm 周邊）。首選治療？",
+   "options": [
+    "立體定位放射治療（SBRT）",
+    "只追蹤",
+    "全身化療",
+    "EGFR TKI",
+    "全腦放療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。3–5 次、局部控制 > 90%（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：不能或不願開刀的 I–II 期（≤ 5 cm）→ SBRT。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-n02",
+   "type": "single",
+   "tag": "分期與手術",
+   "sec": 1,
+   "source": "自編",
+   "stem": "無法切除的 III 期 NSCLC 標準治療？",
+   "options": [
+    "同步化放療，之後 durvalumab 鞏固",
+    "只用化療",
+    "只用 EGFR TKI",
+    "只做 SBRT",
+    "安寧緩和"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Stage I、II 與部分 IIIA 能開就開乾淨。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-n03",
+   "type": "single",
+   "tag": "小細胞癌與緩和放療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "局限期小細胞肺癌的標準治療？",
+   "options": [
+    "cisplatin + etoposide 合併同步胸部放療",
+    "手術切除",
+    "只用胸部放療",
+    "EGFR TKI",
+    "免疫治療單用"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。完全緩解 → 可考慮預防性全腦放療（PCI）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：廣泛期 → 含鉑 + etoposide + PD-L1 抑制劑（Harrison）。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-n04",
+   "type": "single",
+   "tag": "小細胞癌與緩和放療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "小細胞肺癌，下列何者**仍屬局限期**（Harrison）？",
+   "options": [
+    "上腔靜脈阻塞",
+    "惡性肋膜積水",
+    "心包填塞",
+    "兩側肺實質侵犯",
+    "肝轉移"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。對側鎖骨上淋巴結、喉返神經侵犯也可屬局限期。",
+    "錯。廣泛期。",
+    "錯。廣泛期。",
+    "錯。廣泛期。",
+    "錯。廣泛期。"
+   ],
+   "explain": "考點：局限期 = 可涵蓋在一個放射範圍內。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-n05",
+   "type": "single",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "自編",
+   "stem": "EGFR TKI 治療後惡化，再切片最可能出現的抗藥突變？",
+   "options": [
+    "T790M",
+    "ALK 重組",
+    "K-ras",
+    "BRAF V600E",
+    "HER2 擴增"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：EGFR TKI 不能治癒第四期。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-c01",
+   "type": "case",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "自編題組",
+   "title": "不吸菸的咳嗽女性",
+   "stem": "45 歲女性，不吸菸，咳嗽、喘。CT 左上肺 4 cm 腫塊 + 左側大量肋膜積水 + 兩肺多顆結節。胸水細胞學：腺癌。",
+   "steps": [
+    {
+     "stem": "分期？",
+     "options": [
+      "第四期（惡性胸水、對側肺轉移）",
+      "IIA",
+      "IIIA",
+      "IB"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "惡性胸水 = M1a。"
+    },
+    {
+     "stem": "下一步最重要？",
+     "options": [
+      "驗 EGFR、ALK 等驅動基因 + PD-L1",
+      "左上肺葉切除",
+      "肋膜沾黏後追蹤",
+      "肺部 SBRT"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "FC 108 年同考點。"
+    },
+    {
+     "stem": "EGFR exon 19 deletion。治療？",
+     "options": [
+      "EGFR TKI",
+      "只用化療",
+      "bevacizumab 單用",
+      "trastuzumab"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "抗藥後常見 T790M。"
+    }
+   ]
+  },
+  {
+   "id": "chest-lung-cancer-tx-f01",
+   "type": "flash",
+   "tag": "分期與手術",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "NSCLC 開刀禁忌？",
+   "back": "侵犯**上腔靜脈**、隆突、對側主支氣管、主動脈、食道；**N3**；多站 N2；**惡性胸水**；**FEV₁ < 1 L 或 < 40%、DLCO < 40%**；3 個月內心肌梗塞。咳血不影響。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-f02",
+   "type": "flash",
+   "tag": "分期與手術",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "早期 NSCLC 治療？",
+   "back": "**肺葉切除**（比楔狀切除局部復發少）；術後化療 **II–III 期**有好處、IA 沒有；不能開 → **SBRT**；無法切除 III 期 → 同步化放療 + durvalumab。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-f03",
+   "type": "flash",
+   "tag": "晚期 NSCLC",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "EGFR 突變重點？",
+   "back": "女性、腺癌、亞洲人、不吸菸；療效決定因素 = **基因變異本身**；EGFR TKI 不能治癒；抗藥 → **T790M**。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-f04",
+   "type": "flash",
+   "tag": "小細胞癌與緩和放療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "小細胞肺癌治療？",
+   "back": "**局限期**：cisplatin + etoposide + 同步胸部放療 ± PCI。**廣泛期**：含鉑 + etoposide + PD-L1 抑制劑。"
+  },
+  {
+   "id": "chest-lung-cancer-tx-f05",
+   "type": "flash",
+   "tag": "小細胞癌與緩和放療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "緩和性胸部放療適應症？",
+   "back": "**上腔靜脈阻塞、大氣道壓迫、胸壁疼痛**、骨痛、咳血；**大量肋膜積液不適用** → 引流、沾黏、留置導管。"
+  }
+ ]
+}

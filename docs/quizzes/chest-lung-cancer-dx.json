@@ -1,0 +1,512 @@
+{
+ "id": "chest-lung-cancer-dx",
+ "note": "chest-lung-cancer-dx",
+ "title": "Chest (十一)：胸腔腫瘤（一）——肺結節、組織型、腫瘤旁症候群、診斷分期與縱膈腔腫瘤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "chest-lung-cancer-dx-fc1",
+   "type": "single",
+   "tag": "流行病學與組織型",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "關於原發性肺癌的敘述，何者錯誤？",
+   "options": [
+    "鱗狀上皮癌是目前最常見的組織型態",
+    "腺癌會有腺泡、乳突、魚鱗（lepidic）、固態等型態",
+    "跟吸菸相關性高的是鱗狀上皮癌、小細胞癌",
+    "表皮生長因子受體突變常出現於腺癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。目前最常見的是**腺癌**。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：腺癌——不吸菸者、女性、周邊；鱗癌與小細胞癌——吸菸、中央。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc2",
+   "type": "single",
+   "tag": "流行病學與組織型",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "下列那一種肺癌組織型，為我國最常見者？",
+   "options": [
+    "adenocarcinoma",
+    "squamous cell carcinoma",
+    "large cell carcinoma",
+    "small cell carcinoma"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：台灣肺癌不吸菸者已略多於 50%。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc3",
+   "type": "single",
+   "tag": "流行病學與組織型",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "在相同期別下，下列那一種亞型的肺腺癌經手術完全切除後，病人的預後最佳？",
+   "options": [
+    "micropapillary pattern",
+    "solid pattern",
+    "acinar pattern",
+    "lepidic pattern"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。最差之一。",
+    "錯。最差之一。",
+    "錯。中等。",
+    "**正確**。lepidic 接近原位癌，完整切除 5 年存活率接近 100%。"
+   ],
+   "explain": "考點：腺癌亞型預後——lepidic > acinar、papillary > micropapillary、solid。 FC 詳解：lepidic 沿肺泡壁生長、與原位癌相關，完整切除 5 年存活率接近 100%；acinar 中等；micropapillary 與 solid 最差。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc4",
+   "type": "single",
+   "tag": "流行病學與組織型",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "下列那個標誌無法區分小細胞肺癌與非小細胞肺癌？",
+   "options": [
+    "CD56",
+    "neural cell adhesion molecule（NCAM）",
+    "chromogranin",
+    "thyroid transcription factor-1（TTF-1）"
+   ],
+   "answer": 3,
+   "why": [
+    "可區分：神經內分泌標誌。",
+    "可區分（= CD56）。",
+    "可區分。",
+    "**無法區分（本題答案）**。TTF-1 在小細胞癌與腺癌都可陽性。"
+   ],
+   "explain": "考點：TTF-1、napsin-A → 腺癌；p40、p63 → 鱗癌；CD56、synaptophysin、chromogranin → 小細胞。 FC 詳解：CD56、NCAM、chromogranin 為神經內分泌標誌，可幫助區分 SCLC；TTF-1 在 SCLC 和肺腺癌中都可能表達。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc5",
+   "type": "single",
+   "tag": "流行病學與組織型",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列關於惡性間皮細胞癌（malignant mesothelioma）的敘述，何者錯誤？",
+   "options": [
+    "與石綿的暴露有明顯的因果關係",
+    "抽菸不會增加罹患惡性間皮細胞癌的風險",
+    "在組織免疫染色上，CEA 與 TTF-1 染色常呈現陽性反應",
+    "在臺灣，拆船業與水泥業工作者是屬於高風險群"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確：與吸菸無關。",
+    "**錯誤（本題答案）**。CEA、TTF-1 陽性的是腺癌，間皮瘤陰性。",
+    "正確。"
+   ],
+   "explain": "考點：間皮瘤——石綿、潛伏 30–40 年。 FC 詳解：肺腺癌的免疫染色才是 CEA 與 TTF-1 常陽性。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc6",
+   "type": "single",
+   "tag": "篩檢與肺結節",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "在胸部電腦斷層，若發現肺結節具有下列那一個特徵時，最可能是良性的？",
+   "options": [
+    "8 mm 大小的毛玻璃狀結節",
+    "12 mm 大小的結節出現中央型粗鈣化",
+    "8 mm 大小的部分實質結節",
+    "12 mm 大小的實質結節"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。毛玻璃要懷疑腺癌前驅病灶。",
+    "**正確**。中央型粗鈣化常見於癒合的肉芽腫。",
+    "錯。部分實質結節惡性機率較高。",
+    "錯。"
+   ],
+   "explain": "考點：良性鈣化——中央緻密、同心圓、爆米花（錯構瘤）、瀰漫。 FC 詳解：中央或均勻散布等鈣化，常見於癒合後的感染性病變。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc7",
+   "type": "single",
+   "tag": "篩檢與肺結節",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "胸部電腦斷層發現毛玻璃狀病灶（GGO），有關其臨床意義的敘述，下列何者錯誤？",
+   "options": [
+    "有可能是早期 adenocarcinoma",
+    "有可能是 atypical adenomatous hyperplasia",
+    "如果是 solid GGO，很可能是慢性發炎，定期追蹤即可",
+    "有可能是肺腺癌的前身，應積極正確診斷"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。實質部分越多越可能惡性。",
+    "正確。"
+   ],
+   "explain": "考點：GGO——AAH（< 5 mm）、AIS、MIA；持續存在或變大要懷疑腺癌。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc8",
+   "type": "single",
+   "tag": "篩檢與肺結節",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "王先生 56 歲，抽菸 30 年、每天至少一包。最近健康檢查發現右肺上葉有一 1.2 公分結節，去年胸部電腦斷層正常，其他器官功能都很好。下一步的處置何者最不適當？",
+   "options": [
+    "安排正子攝影－電腦斷層以鑑別是否惡性腫瘤",
+    "安排支氣管鏡檢查，組織切片",
+    "肺結核機率高，先投予抗結核藥物治療 3 個月，再追蹤",
+    "若無法取得組織切片或無法確定，應考慮外科取樣及切除"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。吸菸者新出現結節要積極診斷，不可先投抗結核藥觀察。",
+    "適當。"
+   ],
+   "explain": "考點：無法確定 → 外科楔狀切除兼診斷。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc9",
+   "type": "single",
+   "tag": "臨床表現與腫瘤旁症候群",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "一位 72 歲男性病人手部有 clubbing of fingers 的症狀，手部 X 光檢查發現有 hypertrophic osteoarthropathy，此病人的這些臨床特徵與下列何種疾病最有關係？",
+   "options": [
+    "diabetes mellitus",
+    "hemochromatosis",
+    "acromegaly",
+    "bronchogenic carcinoma"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：肥大性肺骨關節病多為腺癌；杵狀指約 30%（多為 NSCLC）。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc10",
+   "type": "single",
+   "tag": "臨床表現與腫瘤旁症候群",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "62 歲男性患者，因近三個月有慢性咳嗽而前來就診，肺部聽診時發現有單頻喘鳴聲（monophonic wheeze），最有可能的診斷為何？",
+   "options": [
+    "心衰竭",
+    "肺癌",
+    "肺纖維化症",
+    "肺炎"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。單頻喘鳴 = 局部氣道阻塞（中央型腫瘤）。",
+    "錯。Velcro crackles。",
+    "錯。"
+   ],
+   "explain": "考點：中央型腫瘤——咳嗽、咳血、單頻喘鳴、阻塞性肺炎。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc11",
+   "type": "single",
+   "tag": "診斷與分期工具",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "關於肺癌診斷及分期，下列何者正確？",
+   "options": [
+    "正子電腦斷層造影（PET-CT）之偽陽性低，如果發現對側淋巴腺有顯影，就表示 N3，病人不宜手術切除腫瘤",
+    "肺臟核磁共振是肺癌的首選影像檢查",
+    "在急診胸部 X 光片中，發現右側胸腔全白，應馬上安排胸部電腦斷層",
+    "肺癌期別檢驗時，若病人有莫名疼痛或 alkaline phosphatase 不明原因升高，可以安排全身骨骼掃描檢查"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。PET 有偽陽性，要用 EBUS 或縱膈腔鏡切片確認。",
+    "錯。首選 CT。",
+    "錯。先做超音波。",
+    "**正確**。"
+   ],
+   "explain": "考點：所有 NSCLC 都做 PET-CT；腦部 MRI 用於分期。 FC 詳解：(A) 可能有偽陽性，建議用支氣管內超音波採檢確認；(B) CT；(C) 先進行超音波檢查。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc12",
+   "type": "single",
+   "tag": "縱膈腔腫瘤",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "下列何者為成人常見的前縱膈腔腫瘤？",
+   "options": [
+    "食道腫瘤",
+    "神經性腫瘤",
+    "胸腺瘤",
+    "支氣管囊腫"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。後縱膈腔。",
+    "錯。後縱膈腔。",
+    "**正確**。",
+    "錯。中縱膈腔。"
+   ],
+   "explain": "考點：前縱膈腔——胸腺瘤、畸胎瘤、淋巴瘤、甲狀腺腫。 FC 詳解：(B) 位於後縱膈腔。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc13",
+   "type": "single",
+   "tag": "縱膈腔腫瘤",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "下列關於縱膈腔腫塊的敘述，何者錯誤？",
+   "options": [
+    "畸胎瘤常出現在前縱膈腔",
+    "淋巴瘤常出現在前、中縱膈腔",
+    "支氣管囊腫、心包膜囊腫常出現在中縱膈腔",
+    "Morgagni's 橫膈疝氣常出現在後縱膈腔"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Morgagni 在前方（胸骨旁）；Bochdalek 在後外側。"
+   ],
+   "explain": "考點：後縱膈腔 = 神經源性腫瘤。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-fc14",
+   "type": "single",
+   "tag": "縱膈腔腫瘤",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "下列關於胸腺惡性腫瘤（malignant thymoma）的敘述，何者錯誤？",
+   "options": [
+    "最常見於前縱膈腔，好發於中年者，男女約各半",
+    "約有 1/3 合併重症肌無力",
+    "有心包膜或肋膜侵犯時，治療以手術切除合併化學治療為主",
+    "重症肌無力患者實施胸腺切除手術，會比單獨內科治療有較高的症狀緩解率"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。III、IV 期手術角色有限，以化療、放療為主。",
+    "正確。"
+   ],
+   "explain": "考點：胸腺瘤旁症候群——重症肌無力、純紅血球再生不良、低丙球蛋白血症。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-n01",
+   "type": "single",
+   "tag": "篩檢與肺結節",
+   "sec": 2,
+   "source": "自編",
+   "stem": "台灣公費 LDCT 篩檢（重度吸菸）的條件？",
+   "options": [
+    "50–74 歲、≥ 20 包-年、仍吸或戒菸未滿 15 年，每 2 年 1 次",
+    "40 歲以上所有吸菸者，每年",
+    "≥ 30 包-年才符合",
+    "只限有家族史者",
+    "每 5 年 1 次"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（國健署，FC）。",
+    "錯。",
+    "錯。",
+    "錯。家族史另一族群。",
+    "錯。"
+   ],
+   "explain": "考點：家族史——男 45–74、女 40–74 歲。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-n02",
+   "type": "single",
+   "tag": "臨床表現與腫瘤旁症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "肺癌病人血鈣 14 mg/dL、PTH 低。最可能的組織型與機轉？",
+   "options": [
+    "鱗癌，PTHrP",
+    "小細胞癌，ADH",
+    "腺癌，骨轉移為主",
+    "小細胞癌，ACTH",
+    "大細胞癌，PTH"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "口訣：死龜（Squa）愛搞怪（高鈣），愛爬到肺尖造成肩痛。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-n03",
+   "type": "single",
+   "tag": "臨床表現與腫瘤旁症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下列腫瘤旁症候群，何者**不是**小細胞癌典型的？",
+   "options": [
+    "肥大性肺骨關節病",
+    "SIADH",
+    "異位 ACTH",
+    "Lambert-Eaton"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確答案**。多為腺癌。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "口訣：記好腺癌、鱗癌，其他都猜小細胞。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-n04",
+   "type": "single",
+   "tag": "臨床表現與腫瘤旁症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "肺尖腫瘤 + 肩痛延尺側放射 + 眼皮下垂、瞳孔縮小。侵犯的結構？",
+   "options": [
+    "C8–T2 神經根與交感神經鏈",
+    "喉返神經",
+    "膈神經",
+    "上腔靜脈",
+    "食道"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Pancoast 症候群）。",
+    "錯。聲音沙啞。",
+    "錯。橫膈上升。",
+    "錯。上腔靜脈症候群。",
+    "錯。吞嚥困難。"
+   ],
+   "explain": "考點：Pancoast 多為鱗癌。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-n05",
+   "type": "single",
+   "tag": "診斷與分期工具",
+   "sec": 4,
+   "source": "自編",
+   "stem": "肺癌病人要接受肺葉切除，FEV₁ 至少多少才能承受（Harrison）？",
+   "options": [
+    "> 1.5 L",
+    "> 0.5 L",
+    "> 3 L",
+    "> 4 L",
+    "沒有限制"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。全肺切除需 > 2 L 或 > 80% 預測值。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：FC——FEV₁ < 1 L 或 < 40%、DLCO < 40% 不宜手術。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-n06",
+   "type": "single",
+   "tag": "縱膈腔腫瘤",
+   "sec": 5,
+   "source": "自編",
+   "stem": "年輕男性前縱膈腔腫瘤，血中 AFP、β-hCG 上升。最可能？",
+   "options": [
+    "生殖細胞瘤",
+    "胸腺瘤",
+    "神經源性腫瘤",
+    "支氣管囊腫",
+    "甲狀腺腫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。後縱膈。",
+    "錯。中縱膈。",
+    "錯。"
+   ],
+   "explain": "考點：畸胎瘤含脂肪、軟組織、鈣化。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-f01",
+   "type": "flash",
+   "tag": "流行病學與組織型",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "肺癌組織型與吸菸、位置？",
+   "back": "**腺癌**：最常見、不吸菸者、女性、周邊。**鱗癌、小細胞癌**：吸菸、中央；最常出現空洞的是鱗癌。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-f02",
+   "type": "flash",
+   "tag": "流行病學與組織型",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "肺癌免疫染色？",
+   "back": "**TTF-1、napsin-A** → 腺癌；**p40、p63** → 鱗癌；**CD56、synaptophysin、chromogranin** → 小細胞；TTF-1 無法區分小細胞與腺癌；間皮瘤 CEA、TTF-1 陰性。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-f03",
+   "type": "flash",
+   "tag": "篩檢與肺結節",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "良性 vs 可疑惡性結節？",
+   "back": "**良性**：2 年不長、中央緻密、同心圓、爆米花、瀰漫鈣化。**可疑**：大、無鈣化或不對稱、長大、PET 陽性、實質部分多。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-f04",
+   "type": "flash",
+   "tag": "臨床表現與腫瘤旁症候群",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "肺癌腫瘤旁症候群？",
+   "back": "**鱗癌**：PTHrP 高血鈣。**小細胞**：SIADH、異位 ACTH、Lambert-Eaton。**腺癌**：肥大性肺骨關節病。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-f05",
+   "type": "flash",
+   "tag": "診斷與分期工具",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "分期工具？",
+   "back": "CT（首選）、**PET-CT**（有偽陽性 → **EBUS／縱膈腔鏡**確認）、腦部 MRI、骨痛或 ALP 高 → 骨骼掃描；一側全白 → 先超音波。"
+  },
+  {
+   "id": "chest-lung-cancer-dx-f06",
+   "type": "flash",
+   "tag": "縱膈腔腫瘤",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "縱膈腔腫瘤分區？",
+   "back": "**前**：胸腺瘤、畸胎瘤、淋巴瘤、甲狀腺腫、Morgagni 疝氣。**中**：支氣管囊腫、心包膜囊腫、淋巴結。**後**：神經源性、Bochdalek。"
+  }
+ ]
+}

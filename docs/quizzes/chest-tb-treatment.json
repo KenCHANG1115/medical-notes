@@ -1,0 +1,557 @@
+{
+ "id": "chest-tb-treatment",
+ "note": "chest-tb-treatment",
+ "title": "Chest (十)：結核（二）——治療、藥物副作用、抗藥結核與 NTM",
+ "version": 1,
+ "questions": [
+  {
+   "id": "chest-tb-treatment-fc1",
+   "type": "single",
+   "tag": "標準治療與監測",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列關於結核病治療之敘述，何者正確？",
+   "options": [
+    "採用一週二到三次的高劑量療法，可以縮短療程，減少抗藥性",
+    "曾接受過抗結核藥物治療，且服藥不規律者，發生抗藥性的機率高",
+    "一旦罹患多重抗藥性，仍可使用標準藥物合併治療，於六個月內完治",
+    "臺灣因為過去抗生素濫用，產生許多超級抗藥結核病（XDR-TB），每年約占新結核病個案的 1%，成為嚴重的公衛問題"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。間歇療法增加失敗、復發與抗藥，不能縮短療程。",
+    "**正確**。",
+    "錯。MDR 需二線藥，療程較長。",
+    "錯。台灣 XDR 很少。"
+   ],
+   "explain": "考點：曾治療、服藥不規則 → 驗痰、藥敏 + 快速分子檢測（katG、inhA、rpoB）。"
+  },
+  {
+   "id": "chest-tb-treatment-fc2",
+   "type": "single",
+   "tag": "標準治療與監測",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列那一種抗結核菌用藥不適合使用於孕婦？",
+   "options": [
+    "isoniazid",
+    "streptomycin",
+    "rifampin",
+    "ethambutol"
+   ],
+   "answer": 1,
+   "why": [
+    "可用。",
+    "**不適合（本題答案）**。胎兒第八對腦神經毒性。",
+    "可用。",
+    "可用。"
+   ],
+   "explain": "考點：Harrison——孕婦首選 INH + RIF + EMB 9 個月。"
+  },
+  {
+   "id": "chest-tb-treatment-fc3",
+   "type": "single",
+   "tag": "標準治療與監測",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "為了避免藥物不良反應，結核病人在開始抗結核藥物治療後，宜定期做下列之血液檢查，除了：",
+   "options": [
+    "ALT（GPT）",
+    "bilirubin",
+    "creatine kinase（CK）",
+    "紅白血球計數"
+   ],
+   "answer": 2,
+   "why": [
+    "要監測：肝毒性。",
+    "要監測。",
+    "**不需要（本題答案）**。",
+    "要監測：RIF 可致溶血、血小板低下。"
+   ],
+   "explain": "考點：治療前驗 B、C 肝、HIV；第 2、4、8 週驗 CBC、肝功能、尿酸、腎功能。 FC 詳解：INH、RIF、PZA 可能引起藥物性肝炎 → 監測肝功能；RIF 可能導致溶血性貧血、血小板減少、白血球低下 → 監測 CBC；抗結核藥通常不會導致 CK 上升。"
+  },
+  {
+   "id": "chest-tb-treatment-fc4",
+   "type": "single",
+   "tag": "標準治療與監測",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "40 歲男性 HIV 感染 8 年，從未接受抗反轉錄病毒治療，CD4 70 cells/μL，病毒量 53,000 copies/mL，因感染肺結核開始接受抗結核藥物治療。後續想接受 HIV 治療，何時開始 ART 最合適？",
+   "options": [
+    "立即同步治療",
+    "抗結核藥物治療 2–4 週後",
+    "抗結核藥物治療 3–4 月後",
+    "抗結核藥物治療結束後"
+   ],
+   "answer": 1,
+   "why": [
+    "錯（FC）。",
+    "**正確（FC 答案）**。FC：CD4 > 50 → 抗結核 2–4 週後開始 ART。",
+    "錯。",
+    "錯。延遲 ART 增加死亡。"
+   ],
+   "explain": "FC 詳解：CD4 < 50 需 2 週內；結核性腦膜炎延到 8 週（避免嚴重 IRIS）。現行（Harrison 22e）：原則上 **2 週內**開始 ART。"
+  },
+  {
+   "id": "chest-tb-treatment-fc5",
+   "type": "single",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "罹患開放性肺結核的 35 歲女性，接受 INH、RIF、EMB、PZA 治療；治療前無 B、C 型肝炎，AST 20（正常 13–39）、ALT 14（正常 7–52）。治療 1 個月時精神明顯改善、食慾良好，但 AST 48、ALT 71。下列何者最適當？",
+   "options": [
+    "繼續維持目前治療處方，並密切追蹤肝功能",
+    "停止所有抗結核藥物，等待肝功能恢復後重新治療",
+    "停止 INH、RIF、PZA，並加入 streptomycin 及 moxifloxacin",
+    "先停止最容易傷害肝臟的藥物 pyrazinamide，並密切追蹤肝功能"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。無症狀且 < 3 倍上限 → 繼續治療、密切追蹤。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：停藥標準——無症狀 ≥ 5 倍上限，或 ≥ 3 倍上限 + 症狀，或明顯黃疸。 FC 詳解：無症狀且 < 3 倍上限通常不需停藥；停藥標準為無症狀 ≥ 5 倍上限、或 ≥ 3 倍上限合併症狀、或明顯黃疸。"
+  },
+  {
+   "id": "chest-tb-treatment-fc6",
+   "type": "single",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "60 歲何女士有高血壓 10 年，服用 losartan 與 hydrochlorothiazide。2 個月前因肺結核開始服四合一抗結核藥物，一週前開始發燒及手部多發性小關節腫痛，ANA 1:1,280 陽性，anti-histone antibody 陽性，anti-dsDNA 陰性。下列處置何者最適當？",
+   "options": [
+    "停掉 losartan",
+    "停掉 isoniazid",
+    "停掉 hydrochlorothiazide",
+    "原有用藥都不停，加上 prednisolone 0.5 mg/kg/day"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。INH 引起的藥物性狼瘡（anti-histone 陽性、anti-dsDNA 陰性）。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：藥物性狼瘡——INH、hydralazine、procainamide。 FC 詳解：典型的藥物誘發性紅斑狼瘡，最可能的原因是 isoniazid。"
+  },
+  {
+   "id": "chest-tb-treatment-fc7",
+   "type": "single",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "28 歲的開放性肺結核女性，接受 INH、RIF、EMB、PZA 治療，3 個星期後發生嚴重痛風。最有可能導致痛風的藥物？",
+   "options": [
+    "isoniazid",
+    "rifampin",
+    "ethambutol",
+    "pyrazinamide"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。PZA → 尿酸上升。"
+   ],
+   "explain": "口訣：INH — Neuropathy；RIF — Red-orange urine；EMB — Eye；PZA — UA。"
+  },
+  {
+   "id": "chest-tb-treatment-fc8",
+   "type": "single",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "65 歲男性糖尿病患，最近剛在門診治療肺結核，追蹤抽血 total bilirubin 3 mg/dL（正常 0.2–1.2）、direct bilirubin 0.3 mg/dL（正常 0–0.4）。下列敘述何者最不適當？",
+   "options": [
+    "可能與肺結核藥物引發溶血有關",
+    "病患此時驗尿將發現 urine bilirubin 呈陽性反應",
+    "病患此時驗尿將發現 urine urobilinogen 呈陽性反應",
+    "病患此時驗血中的 HbA1c 會有假性偏低的可能"
+   ],
+   "answer": 1,
+   "why": [
+    "適當：RIF 可引起溶血。",
+    "**最不適當（本題答案）**。間接膽紅素上升（溶血）→ 尿 bilirubin **陰性**。",
+    "適當：urobilinogen 陽性。",
+    "適當：溶血 → 紅血球壽命短 → HbA1c 假性偏低。"
+   ],
+   "explain": "考點：直接膽紅素 → 尿 bilirubin 陽性；間接膽紅素 → 尿 urobilinogen 陽性。 FC 詳解：direct 為主 → 膽汁淤積 → 尿 bilirubin 陽性；indirect 為主 → 溶血 → 尿 urobilinogen 陽性。"
+  },
+  {
+   "id": "chest-tb-treatment-fc9",
+   "type": "single",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "50 歲女性肺結核病患，已服第一線 4 種抗結核藥物一個月，食慾較差、稍微倦怠，小便更深黃，bilirubin T/D 15/8 mg/dL，AST 68、ALT 70 U/L。最不可能是那一種藥物引起？",
+   "options": [
+    "isoniazid",
+    "rifampin",
+    "ethambutol",
+    "pyrazinamide"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。EMB 不傷肝。",
+    "可能：三者合用時 PZA 增加肝毒性。"
+   ],
+   "explain": "考點：肝毒性——INH、RIF、PZA。"
+  },
+  {
+   "id": "chest-tb-treatment-fc10",
+   "type": "single",
+   "tag": "抗藥結核",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "70 歲男性因咳嗽數個月被診斷為肺結核，分子檢測發現痰液結核菌中的 rpoB 基因有突變。此病人應該合理的被認為對下列何種藥物具有抗藥性？",
+   "options": [
+    "isoniazid",
+    "rifampin",
+    "ethambutol",
+    "pyrazinamide"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。katG、inhA。",
+    "**正確**。",
+    "錯。embB。",
+    "錯。pncA。"
+   ],
+   "explain": "考點：GeneXpert 可在數小時內偵測 rpoB 突變（RR-TB → 處理同 MDR）。 FC 詳解：INH — katG、inhA；RIF — rpoB；EMB — embB；PZA — pncA。"
+  },
+  {
+   "id": "chest-tb-treatment-fc11",
+   "type": "single",
+   "tag": "抗藥結核",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "下列何種菌株的藥物敏感性試驗結果，符合多重抗藥性結核病的定義？",
+   "options": [
+    "isoniazid 及 streptomycin 抗藥，但 rifampin 及 ethambutol 敏感",
+    "isoniazid、ethambutol、streptomycin 抗藥，但 rifampin 敏感",
+    "isoniazid 及 rifampin 抗藥，但 ethambutol 及 streptomycin 敏感",
+    "rifampin、ethambutol 及 streptomycin 抗藥，但 isoniazid 敏感"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。至少 INH + RIF 都抗藥。",
+    "錯。INH 敏感 → 不是 MDR（是 RR-TB）。"
+   ],
+   "explain": "考點：現行 pre-XDR = MDR／RR + FQ 抗藥；XDR = pre-XDR + bedaquiline 或 linezolid 抗藥。"
+  },
+  {
+   "id": "chest-tb-treatment-fc12",
+   "type": "single",
+   "tag": "肺外結核的療程與類固醇",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "下列關於肺外結核治療的敘述，何者錯誤？",
+   "options": [
+    "淋巴腺結核是最常見的肺外結核",
+    "脊椎結核（Pott's disease）所併發的脊髓病變多數能隨著藥物治療而逐漸恢復",
+    "結核性心包膜炎的治療除了抗結核標準治療外，類固醇治療未被確認可改善病情",
+    "結核性腦膜炎治療為標準抗結核治療 6 個月"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確（FC）。",
+    "不選（FC 選項）。FC 詳解提到台灣指引認為加類固醇療效很好；本題答案是 D。",
+    "**錯誤（本題答案）**。結核性腦膜炎要 **12 個月** + 類固醇。"
+   ],
+   "explain": "考點：一般肺外結核 6–9 個月；腦膜炎 12 個月；骨 9 個月。 FC 詳解：(D) 12 個月；(C) 台灣結核指引認為 6 個月短程化療輔以類固醇（prednisolone 60 mg/d，第二個月 30 mg/d，第三個月繼續減量，共 3 個月）療效很好。"
+  },
+  {
+   "id": "chest-tb-treatment-fc13",
+   "type": "single",
+   "tag": "非結核分枝桿菌（NTM）",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "關於非結核分枝桿菌，下列敘述何者最適當？",
+   "options": [
+    "非結核分枝桿菌的肺部感染，幾乎都發生於人類免疫缺陷病毒感染的病人",
+    "非結核分枝桿菌中的 M. gordonae 表現與結核菌相似，容易造成肺部的感染",
+    "M. avium complex 是慢速生長菌；此菌引起的肺部感染，治療時間通常需要達 18 個月",
+    "M. abscessus 是快速生長菌；此菌引起的肺部感染，藥物治療時間與一般肺炎相同，約需 2 個星期"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。常見於結構性肺病的免疫正常者。",
+    "錯。M. gordonae 多是汙染菌。",
+    "**正確**。",
+    "錯。M. abscessus 最難治，療程數月到一年以上。"
+   ],
+   "explain": "考點：MAC 培養陰轉後 12 個月、總共常 ≥ 18 個月。 FC 詳解：NTM 也常見於結構性肺病的免疫正常者；M. gordonae 是低致病性環境菌、多為汙染菌；M. abscessus 對多數抗生素耐藥，療程數月至一年以上，可能需手術。"
+  },
+  {
+   "id": "chest-tb-treatment-fc14",
+   "type": "single",
+   "tag": "非結核分枝桿菌（NTM）",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "關於非結核分枝桿菌的治療，下列敘述何者最不適當？",
+   "options": [
+    "一旦確認為非結核分枝桿菌的感染，就必須立刻治療，避免疾病惡化",
+    "通常治療非結核分枝桿菌肺部感染，都必須同時多種藥物治療",
+    "Mycobacterium avium complex 通常治療藥物包括 macrolide（如 clarithromycin）、ethambutol 及 rifamycin",
+    "Mycobacterium kansasii 通常以 isoniazid、rifampin 及 ethambutol 治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。不是培養到 NTM 就一定要治療。",
+    "適當。",
+    "適當。",
+    "適當：M. kansasii 像結核。"
+   ],
+   "explain": "考點：NTM 診斷——症狀 + 影像 + 3 套痰中 2 套培養陽性（或 1 套 BAL）。 FC 詳解：並非所有 NTM 病患皆需治療，可等待感染進展時再介入。"
+  },
+  {
+   "id": "chest-tb-treatment-fc15",
+   "type": "single",
+   "tag": "非結核分枝桿菌（NTM）",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "53 歲男性，在海邊漁釣場釣魚時被魚刺刺及右手掌，之後數週傷口逐漸惡化形成 2 公分中央有慢性潰瘍之圓形肉芽腫，帶有分泌物。切片有肉芽腫、Langhans' giant cells 且有多量嗜酸性桿菌，檢體在分枝桿菌培養只在 30°C 長出菌。最可能致病菌？",
+   "options": [
+    "M. abscessus",
+    "M. kansasii",
+    "M. marinum",
+    "M. ulcerans"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。魚刺傷手 + 肉芽腫 + 30°C 才長。",
+    "錯。"
+   ],
+   "explain": "考點：M. marinum = 魚缸、海水接觸的皮膚感染。"
+  },
+  {
+   "id": "chest-tb-treatment-n01",
+   "type": "single",
+   "tag": "標準治療與監測",
+   "sec": 1,
+   "source": "自編",
+   "stem": "新診斷肺結核的標準處方？",
+   "options": [
+    "2HRZE / 4HR",
+    "6HRZE",
+    "2HR / 4HRZE",
+    "9H",
+    "4R"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。確認一線藥都有效後可停 EMB。",
+    "錯。",
+    "錯。",
+    "錯。LTBI。",
+    "錯。LTBI。"
+   ],
+   "explain": "考點：每日服藥；開洞 + 2 個月培養仍陽性 → 延長到 ≥ 9 個月。"
+  },
+  {
+   "id": "chest-tb-treatment-n02",
+   "type": "single",
+   "tag": "標準治療與監測",
+   "sec": 1,
+   "source": "自編",
+   "stem": "洗腎病人的抗結核藥物調整？",
+   "options": [
+    "INH、RIF 不調整；EMB、PZA 正常劑量每週 3 次",
+    "全部減半",
+    "全部不調整",
+    "停用 RIF",
+    "只用 INH"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（INH 加 B6）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CCr < 30 到透析的調整。"
+  },
+  {
+   "id": "chest-tb-treatment-n03",
+   "type": "single",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "自編",
+   "stem": "抗結核治療中出現視力模糊、紅綠色辨識變差。最可能？",
+   "options": [
+    "ethambutol 視神經炎 → 停用",
+    "rifampin",
+    "isoniazid",
+    "pyrazinamide",
+    "正常現象不需處理"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Harrison：EMB 視神經炎 → 永久停用。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RIF 自體免疫性血小板低下也要永久停用。"
+  },
+  {
+   "id": "chest-tb-treatment-n04",
+   "type": "single",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "自編",
+   "stem": "吃 INH 的病人要補充哪種維生素預防周邊神經病變？",
+   "options": [
+    "B6（pyridoxine）",
+    "B12",
+    "B1",
+    "維生素 D",
+    "葉酸"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "口訣：INH — Neuropathy。"
+  },
+  {
+   "id": "chest-tb-treatment-n05",
+   "type": "single",
+   "tag": "抗藥結核",
+   "sec": 3,
+   "source": "自編",
+   "stem": "現行 WHO 定義的 XDR-TB？",
+   "options": [
+    "pre-XDR + bedaquiline 或 linezolid 抗藥",
+    "MDR + 任一 FQ 抗藥",
+    "INH + RIF 抗藥",
+    "對所有藥抗藥",
+    "MDR + 任一二線針劑抗藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison 22e，WHO 2021 起）。",
+    "錯。這是 pre-XDR。",
+    "錯。這是 MDR。",
+    "錯。",
+    "錯。舊定義的一部分。"
+   ],
+   "explain": "考點：MDR／RR 治療 BPaLM 6 個月（≥ 14 歲）。"
+  },
+  {
+   "id": "chest-tb-treatment-c01",
+   "type": "case",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "自編題組",
+   "title": "抗結核治療中的肝功能異常",
+   "stem": "45 歲女性肺結核，接受 HRZE。治療前肝功能正常。",
+   "steps": [
+    {
+     "stem": "第 3 週 ALT 110（上限 40），無症狀。處置？",
+     "options": [
+      "繼續治療，密切追蹤",
+      "停止所有藥物",
+      "只停 EMB",
+      "加 prednisolone"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。< 3 倍上限、無症狀。",
+      "錯。",
+      "錯。EMB 不傷肝。",
+      "錯。"
+     ],
+     "explain": "FC 111 年同考點。"
+    },
+    {
+     "stem": "第 5 週 ALT 260，噁心、食慾差。處置？",
+     "options": [
+      "停止 INH、RIF、PZA，等肝功能恢復",
+      "繼續治療",
+      "只停 EMB",
+      "加量 INH"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。≥ 3 倍上限 + 症狀 → 停藥。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "停藥後依序重新加回藥物。"
+    }
+   ]
+  },
+  {
+   "id": "chest-tb-treatment-f01",
+   "type": "flash",
+   "tag": "標準治療與監測",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "標準處方與監測？",
+   "back": "**2HRZE / 4HR**、每日服藥；治療前驗 B、C 肝、HIV；第 2、4、8 週驗 CBC、肝功能、尿酸、腎功能；痰在 2、5 個月與完治各兩套。"
+  },
+  {
+   "id": "chest-tb-treatment-f02",
+   "type": "flash",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "抗結核藥副作用口訣？",
+   "back": "**I**NH — **N**europathy（加 B6）、肝炎、藥物性狼瘡；**R**IF — **R**ed-orange urine、溶血、血小板低下、肝炎；**E**MB — **E**ye；**PZA** — **UA**、肝炎。"
+  },
+  {
+   "id": "chest-tb-treatment-f03",
+   "type": "flash",
+   "tag": "藥物副作用",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "肝功能異常何時停藥？",
+   "back": "**無症狀 ≥ 5 倍上限**，或 **≥ 3 倍上限 + 症狀**，或明顯黃疸；< 3 倍無症狀 → 繼續、追蹤。"
+  },
+  {
+   "id": "chest-tb-treatment-f04",
+   "type": "flash",
+   "tag": "抗藥結核",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "抗藥基因與定義？",
+   "back": "INH — katG、inhA；**RIF — rpoB**；EMB — embB；PZA — pncA。**MDR** = INH + RIF；**pre-XDR** = + FQ；**XDR** = + bedaquiline 或 linezolid。"
+  },
+  {
+   "id": "chest-tb-treatment-f05",
+   "type": "flash",
+   "tag": "肺外結核的療程與類固醇",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "肺外結核療程？",
+   "back": "一般 6–9 個月；**腦膜炎 12 個月 + 類固醇**；骨 9 個月；心包膜炎 6–9 個月 + 類固醇。"
+  },
+  {
+   "id": "chest-tb-treatment-f06",
+   "type": "flash",
+   "tag": "非結核分枝桿菌（NTM）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "NTM 治療？",
+   "back": "不一定要治療；**MAC**：macrolide + EMB + rifamycin，陰轉後 12 個月；**kansasii**：INH + RIF + EMB；**abscessus** 最難治；**marinum**：魚刺、30°C。"
+  }
+ ]
+}

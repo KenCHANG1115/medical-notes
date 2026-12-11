@@ -401,6 +401,28 @@
    "explain": "考點：**Dressler 症候群**（心梗後數週）→ 高劑量 aspirin；不給類固醇。"
   },
   {
+   "id": "ihd-stemi-fc9",
+   "type": "single",
+   "tag": "右心室梗塞",
+   "sec": 7,
+   "source": "FC 99 年",
+   "stem": "承前題（60 歲女性 ACS），3 小時後血壓 86/50、胸痛加劇，追蹤心電圖如原書附圖（II、III、aVF ST 上升）。何者正確？",
+   "options": [
+    "靜脈 nitroglycerin 緩解胸痛",
+    "應做右胸前導程心電圖",
+    "必須等心肌酵素再決定治療",
+    "阻塞血管最可能是 LAD"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。右心室梗塞要避免 nitroglycerin（靠前負荷）。",
+    "**正確**。下壁梗塞 + 低血壓 → 做右胸導程（V4R）看右心室梗塞。",
+    "錯。STEMI 不必等酵素。",
+    "錯。下壁 → RCA（或 LCX）。"
+   ],
+   "explain": "（原題附心電圖：II、III、aVF ST 上升。）考點：右心室梗塞——低血壓、頸靜脈怒張、肺部乾淨 → 輸液、避免 nitrate 與利尿劑、緊急 PCI。"
+  },
+  {
    "id": "ihd-stemi-n01",
    "type": "single",
    "tag": "再灌流",

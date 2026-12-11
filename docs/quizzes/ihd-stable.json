@@ -555,6 +555,50 @@
    "explain": "考點：穩定型 CAD 的 PCI 改善症狀不改善存活；左主幹、多支含近端 LAD、糖尿病多支 → CABG。"
   },
   {
+   "id": "ihd-stable-fc29",
+   "type": "single",
+   "tag": "預防事件的藥物",
+   "sec": 8,
+   "source": "FC 99 年",
+   "stem": "有關冠心症的抗血小板藥物，何者錯誤？",
+   "options": [
+    "aspirin 可有效改善預後",
+    "clopidogrel 可提供類似 aspirin 的療效",
+    "合併 aspirin 和 clopidogrel 治療慢性穩定冠心病較單一治療更有效",
+    "PPI 可減少 aspirin 或 clopidogrel 導致的腸胃出血"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。慢性穩定冠心病單一抗血小板即可；DAPT 用於心梗急性期或放支架後數個月。",
+    "正確。"
+   ],
+   "explain": "考點：aspirin 不能耐受 → clopidogrel。"
+  },
+  {
+   "id": "ihd-stable-fc31",
+   "type": "single",
+   "tag": "血管再通",
+   "sec": 9,
+   "source": "FC 98 年",
+   "stem": "52 歲男性糖尿病、高血壓、血脂異常，心導管顯示左主幹約 60% 狹窄。最適當的治療？",
+   "options": [
+    "加強藥物",
+    "氣球擴張",
+    "氣球擴張合併裸金屬支架",
+    "冠狀動脈繞道手術"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。左主幹明顯狹窄要血管再通。",
+    "錯。",
+    "錯。",
+    "**正確**。左主幹病變 + 糖尿病 → CABG。"
+   ],
+   "explain": "考點：CABG 優先——左主幹、三條血管病變（尤其糖尿病、左心室功能差）。"
+  },
+  {
    "id": "ihd-stable-n01",
    "type": "single",
    "tag": "病生理與動脈粥狀硬化",

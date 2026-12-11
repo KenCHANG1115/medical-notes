@@ -16,7 +16,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 NOTES = os.path.join(ROOT, 'notes')
 QUIZ = os.path.join(ROOT, 'quizzes')
 
-FC_RE = re.compile(r'^Q(\d+)[：:](.*)（FC\s*(\d{3})\s*年[^）]*）\s*$', re.S)
+FC_RE = re.compile(r'^Q(\d+)[：:](.*)（FC\s*(\d{2,3})\s*年[^）]*）\s*$', re.S)
 ANS_RE = re.compile(r'答[：:]\s*\(?([A-E])\)?')
 LETTERS = 'ABCDE'
 
