@@ -285,6 +285,61 @@
     "case": 1,
     "flash": 7
    }
+  },
+  {
+   "id": "chest-ild-occupational",
+   "note": "chest-ild-occupational",
+   "title": "Chest (六)：間質性肺病與職業肺病——IPF、過敏性肺炎、塵肺症、石綿與類肉瘤",
+   "counts": {
+    "fc": 17,
+    "single": 22,
+    "case": 0,
+    "flash": 6
+   }
+  },
+  {
+   "id": "chest-pleural",
+   "note": "chest-pleural",
+   "title": "Chest (七)：肋膜疾病——肋膜積水（Light's criteria）、膿胸、結核性積水與氣胸",
+   "counts": {
+    "fc": 13,
+    "single": 17,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "thrombosis-vte",
+   "note": "thrombosis-vte",
+   "title": "Thrombosis (血栓：易栓症、靜脈血栓與抗凝治療)",
+   "counts": {
+    "fc": 10,
+    "single": 16,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "pneumonia",
+   "note": "pneumonia",
+   "title": "Pneumonia (肺炎)",
+   "counts": {
+    "fc": 21,
+    "single": 26,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "chest-tb-diagnosis",
+   "note": "chest-tb-diagnosis",
+   "title": "Chest (九)：結核（一）——傳染、診斷、潛伏結核與感染管制",
+   "counts": {
+    "fc": 14,
+    "single": 20,
+    "case": 1,
+    "flash": 6
+   }
   }
  ]
 }

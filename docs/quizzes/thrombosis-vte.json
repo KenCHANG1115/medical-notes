@@ -1,0 +1,488 @@
+{
+ "id": "thrombosis-vte",
+ "note": "thrombosis-vte",
+ "title": "Thrombosis (血栓：易栓症、靜脈血栓與抗凝治療)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "thrombosis-vte-fc1",
+   "type": "single",
+   "tag": "易栓症",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "一位 30 歲臺灣人左手發生深層靜脈血栓（deep vein thrombosis, DVT），詢問其家族史，他的哥哥在 35 歲時死於肺栓塞。下列何者最不可能是這位病人 DVT 發生的原因？",
+   "options": [
+    "protein C deficiency",
+    "protein S deficiency",
+    "antithrombin III deficiency",
+    "factor V Leiden mutation"
+   ],
+   "answer": 3,
+   "why": [
+    "可能：台灣較常見。",
+    "可能：台灣最常見（S > C > AT）。",
+    "可能。",
+    "**最不可能（本題答案）**。Factor V Leiden 在西方常見，台灣罕見。"
+   ],
+   "explain": "考點：年輕、家族史、少見部位（上肢無導管）→ 考慮查易栓症。"
+  },
+  {
+   "id": "thrombosis-vte-fc3",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "一位 45 歲女教師，主訴半年內逐漸發生運動時氣促、倦怠、胸悶以及昏厥的症狀。身體診察發現頸靜脈壓力上升，可摸到右心室搏動，且在右側聽到 S4 的心音，胸部 X 光發現肺動脈膨大，下列敘述何者最適當？",
+   "options": [
+    "應檢測 protein C、protein S、antithrombin III 等是否異常",
+    "心電圖通常可以發現心軸向左偏轉及左心室肥大",
+    "可以用心臟超音波測量二尖瓣逆流的流速來估計肺動脈的壓力",
+    "病患肺血管主要的表徵為血管內皮增生、發炎反應增加，以及血管擴張"
+   ],
+   "answer": 0,
+   "why": [
+    "**最適當（本題答案）**。慢性肺栓塞造成肺高壓，要找易栓原因。",
+    "錯。肺高壓是**右**心室肥大、電軸右偏。",
+    "錯。用**三尖瓣**逆流流速估計肺動脈壓。",
+    "錯。肺高壓是血管**收縮**與重塑。"
+   ],
+   "explain": "考點：CTEPH——急性 PE 後約 2%；肺動脈內膜血栓切除術可治癒。 FC 詳解：肺栓塞使肺動脈阻力上升導致肺高壓，症狀包括呼吸喘、胸痛、心搏過速、暈厥；檢查常見右心室肥大、肺動脈膨大 → 要找易栓原因。"
+  },
+  {
+   "id": "thrombosis-vte-fc4",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "下列有關 deep vein thrombosis（DVT）的敘述，何者錯誤？",
+   "options": [
+    "懷疑有 DVT，應該儘快確定診斷，儘早開始使用抗凝血劑治療",
+    "DVT 的病人 D-dimer 檢查多為陽性",
+    "compression ultrasound with Doppler 的檢查可作為診斷依據",
+    "一般較常發生在上肢靜脈"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：D-dimer 敏感但不特異。",
+    "正確：靜脈壓不扁 = DVT。",
+    "**錯誤（本題答案）**。下肢約為上肢的 10 倍。"
+   ],
+   "explain": "考點：上肢 DVT 多因中心靜脈導管、PICC、心律調節器。"
+  },
+  {
+   "id": "thrombosis-vte-fc5",
+   "type": "single",
+   "tag": "抗凝療程",
+   "sec": 6,
+   "source": "FC 102 年",
+   "stem": "一位 52 歲急性肺炎患者住院治療，臥床 7 天後發生右下肢 proximal deep vein thrombosis，給予 heparin 併 warfarin 治療後略有改善。該患者出院後口服抗凝血劑 warfarin 至少應給多長？",
+   "options": [
+    "4 週",
+    "3 個月",
+    "6 個月",
+    "12 個月"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。有暫時、可逆誘因（住院臥床、感染）→ 3 個月。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：無誘因或持續危險因子 → 3 個月後評估，出血風險不高就延長。"
+  },
+  {
+   "id": "thrombosis-vte-fc6",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "60 歲女性，近日有呼吸困難及胸痛，身體診察發現右腳單隻腳水腫，最有可能的診斷為何？",
+   "options": [
+    "心衰竭",
+    "肺栓塞",
+    "氣胸",
+    "慢性阻塞性肺病"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。心衰竭是雙腳水腫。",
+    "**正確**。單腳水腫 → DVT → 肺栓塞。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PE 最常見是不明原因呼吸喘。 FC 詳解：雙腳水腫 → 心衰竭；單腳水腫 → DVT → 肺栓塞。"
+  },
+  {
+   "id": "thrombosis-vte-fc7",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "下列有關急性肺栓塞的敘述，何者正確？",
+   "options": [
+    "胸痛為 Wells' clinical prediction rule 臨床診斷準則項目",
+    "plasma D-dimer test 對急性肺栓塞的診斷有極高敏感度與專一性",
+    "經靜脈或皮下注射的抗凝劑，如低分子量肝素，應持續使用 5 天以上，並維持 INR 在 2.0–3.0 之間至少連續 2 天",
+    "嚴重肺栓塞病人最常見的死因為右心室衰竭所導致的心因性休克"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。胸痛不是 Wells 的項目。",
+    "錯。高敏感、低特異。",
+    "錯。LMWH 不須監測 INR（重疊 warfarin 時是要 INR 達標）。",
+    "**正確**。"
+   ],
+   "explain": "考點：嚴重肺栓塞 P2 變大聲、右心室衰竭。 FC 詳解：(A) 不是項目；(B) 高敏感度、低專一性；(C) LMWH 不須監測 INR。"
+  },
+  {
+   "id": "thrombosis-vte-fc8",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "有關肺栓塞的藥物治療，下列何者正確？",
+   "options": [
+    "常見症狀與表徵包括胸痛、心搏過速、頸靜脈怒張，臨床檢查 P2 會變得較小聲",
+    "這些病患很容易再發，針劑與口服抗凝劑至少需 3 年療程",
+    "大量肺栓塞使用靜脈注射溶血劑後，萬一治療過程中肺部電腦斷層仍有血塊，可經導管就近注射溶血劑，為求有效 tPA 建議給與 100 mg，與周邊給藥劑量相同",
+    "臨床試驗發現，一些新型口服抗凝血藥物（rivaroxaban、dabigatran、apixaban）效果不亞於 warfarin，但出血較少"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。P2 會變**大聲**。",
+    "錯。有誘因 3 個月；無誘因評估後延長。",
+    "錯。導管局部給藥可降至 20–25 mg。",
+    "**正確**。"
+   ],
+   "explain": "考點：大塊 PE（低血壓）→ tPA 100 mg／2 小時。 FC 詳解：(A) P2 會較大聲。（FC 講義：導管局部給藥劑量可降至 20–25 mg。）"
+  },
+  {
+   "id": "thrombosis-vte-fc9",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "65 歲女性，有肥胖、腦中風、高血壓病史。4 週前因大腿骨折接受手術，目前在家臥床休養，傷口癒合良好。清晨突然噁心、胸悶、喘不過氣，到院時意識清楚，呼吸 27、心跳 120、血壓 88/43、血氧 86%，心電圖 V1 至 V4 新的 T wave inversion 及 S1-Q3-T3 pattern，最可能之診斷為何？",
+   "options": [
+    "主動脈剝離",
+    "急性腦中風",
+    "肺栓塞",
+    "大葉性肺炎"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。術後臥床 + 突然喘、低血壓、低血氧 + V1–V4 T 倒置 + S1Q3T3。",
+    "錯。"
+   ],
+   "explain": "考點：題目最愛「癌症或術後臥床病人突然喘」。"
+  },
+  {
+   "id": "thrombosis-vte-fc10",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "56 歲女性由紐約返回臺北的飛機途中發生暈厥，下機後呼吸不順至急診。血壓 120/70、心跳 126、呼吸 28、體溫 37.2°C，呼吸音及心音正常，四肢無腫脹。給予 40% 氧氣 5 分鐘後，pH 7.48、PaO₂ 70、PaCO₂ 28、SaO₂ 92%，此時應安排下列那一項檢查最適當？",
+   "options": [
+    "心臟超音波",
+    "靜脈杜卜勒超音波",
+    "注射顯影劑的螺旋快速胸部電腦斷層",
+    "主動脈血管攝影"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。超音波不能用來診斷 PE。",
+    "錯。四肢無腫脹。",
+    "**正確**。長途飛行 + 暈厥 + 心搏過速 + 低血氧 → CTPA。",
+    "錯。"
+   ],
+   "explain": "考點：CTPA 是目前診斷主流。"
+  },
+  {
+   "id": "thrombosis-vte-fc12",
+   "type": "single",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "下列有關肺栓塞的診斷敘述，何者錯誤？",
+   "options": [
+    "氣促、胸痛、咳血等症狀不具特異性",
+    "診斷主要靠肺血管攝影",
+    "血清中 D-dimer 的檢測具有高敏感度、低特異性",
+    "使用核醫通氣-灌注肺掃描，會出現「通氣-灌注不吻合」的影像"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。肺血管攝影是黃金標準但侵襲性、現在少做；主流是 CTPA。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：D-dimer 只用於低臨床機率時排除。"
+  },
+  {
+   "id": "thrombosis-vte-n01",
+   "type": "single",
+   "tag": "抗磷脂抗體症候群（APS）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "抗磷脂抗體症候群合併第一次靜脈血栓，長期抗凝首選？",
+   "options": [
+    "warfarin（INR 2–3）終生",
+    "rivaroxaban",
+    "apixaban",
+    "只用 aspirin",
+    "3 個月 LMWH 後停藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。APS 不用 DOAC。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：APS 懷孕改 LMWH + 低劑量 aspirin。"
+  },
+  {
+   "id": "thrombosis-vte-n02",
+   "type": "single",
+   "tag": "抗磷脂抗體症候群（APS）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下列何者是 lupus anticoagulant 的特徵？",
+   "options": [
+    "aPTT 延長、混合試驗不矯正，但病人是血栓",
+    "病人容易出血",
+    "PT 延長、混合試驗可矯正",
+    "只要一次陽性就可診斷 APS",
+    "只見於 SLE"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。矛盾現象。",
+    "錯。",
+    "錯。",
+    "錯。要相隔 12 週兩次陽性。",
+    "錯。可原發。"
+   ],
+   "explain": "考點：三種抗體——lupus anticoagulant、anticardiolipin、anti-β2GPI。"
+  },
+  {
+   "id": "thrombosis-vte-n03",
+   "type": "single",
+   "tag": "抗凝血藥",
+   "sec": 5,
+   "source": "自編",
+   "stem": "開始 warfarin 時為何要與注射型抗凝劑重疊 ≥ 5 天？",
+   "options": [
+    "protein C 先下降 → 短暫高凝",
+    "warfarin 會讓 antithrombin 下降",
+    "避免 HIT",
+    "減少出血",
+    "為了加速 INR 上升"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。初期 protein C 先掉。",
+    "錯。heparin 讓 antithrombin 下降。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：重疊 ≥ 5 天且 INR 2–3 達標才停注射型。"
+  },
+  {
+   "id": "thrombosis-vte-n04",
+   "type": "single",
+   "tag": "抗凝血藥",
+   "sec": 5,
+   "source": "自編",
+   "stem": "HIT 的處置何者**錯誤**？",
+   "options": [
+    "改用 LMWH",
+    "停用所有 heparin",
+    "改用 argatroban",
+    "可用 fondaparinux",
+    "不可單用 warfarin 起始"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。LMWH 會交叉反應。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：等血小板回升後才重疊 warfarin。"
+  },
+  {
+   "id": "thrombosis-vte-n05",
+   "type": "single",
+   "tag": "抗凝療程",
+   "sec": 6,
+   "source": "自編",
+   "stem": "胰臟癌病人發生近端 DVT，下列何者最適當？",
+   "options": [
+    "LMWH，持續到沒有癌症",
+    "warfarin 3 個月",
+    "只用 aspirin",
+    "rivaroxaban 3 個月後停藥",
+    "不需抗凝"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。腸胃道癌出血風險高，避免 DOAC。",
+    "錯。",
+    "錯。",
+    "錯。持續到沒有癌症。",
+    "錯。"
+   ],
+   "explain": "考點：癌症 → LMWH 或 DOAC（腸胃道癌避免 DOAC）；懷孕 → LMWH。"
+  },
+  {
+   "id": "thrombosis-vte-n06",
+   "type": "single",
+   "tag": "易栓症",
+   "sec": 2,
+   "source": "自編",
+   "stem": "懷疑遺傳性易栓症，下列何時檢查 protein C、S **最可靠**？",
+   "options": [
+    "停用 warfarin 後、非急性期",
+    "急性血栓當下",
+    "正在用 warfarin 時",
+    "正在用 heparin 時",
+    "任何時候都可靠"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。急性血栓會消耗。",
+    "錯。warfarin 讓 protein C、S 下降。",
+    "錯。heparin 讓 antithrombin 下降。",
+    "錯。"
+   ],
+   "explain": "考點：Harrison——遺傳性易栓症篩檢只在結果會改變處置時做。"
+  },
+  {
+   "id": "thrombosis-vte-c01",
+   "type": "case",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "術後喘",
+   "stem": "68 歲女性，髖關節置換術後第 5 天突然喘、胸痛。HR 118、BP 128/76、SpO₂ 89%。",
+   "steps": [
+    {
+     "stem": "Wells 分數高。下一步最適當？",
+     "options": [
+      "CT 肺動脈攝影",
+      "先驗 D-dimer，正常就排除",
+      "心臟超音波確診",
+      "胸部 X 光確診"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。高機率直接影像。",
+      "錯。D-dimer 只在低機率時用來排除（術後本來就會升高）。",
+      "錯。不能用來診斷。",
+      "錯。X 光常正常。"
+     ],
+     "explain": "D-dimer 敏感但不特異。"
+    },
+    {
+     "stem": "CTPA 證實雙側肺栓塞，血壓穩定。治療？",
+     "options": [
+      "抗凝治療",
+      "立即 tPA",
+      "下腔靜脈過濾器",
+      "只給氧"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。大塊 PE（低血壓）才溶栓。",
+      "錯。抗凝禁忌時才考慮。",
+      "錯。"
+     ],
+     "explain": "依血壓與右心室功能分大塊、次大塊、低風險。"
+    },
+    {
+     "stem": "抗凝療程？",
+     "options": [
+      "至少 3 個月",
+      "終生",
+      "4 週",
+      "只住院期間"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。有暫時可逆誘因（手術）。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "FC 102 年同考點。"
+    }
+   ]
+  },
+  {
+   "id": "thrombosis-vte-f01",
+   "type": "flash",
+   "tag": "入口",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Virchow 三要素？",
+   "back": "**血流滯留、高凝狀態、血管內皮受傷**；靜脈血栓 → 抗凝劑；動脈血栓 → 抗血小板。"
+  },
+  {
+   "id": "thrombosis-vte-f02",
+   "type": "flash",
+   "tag": "易栓症",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "台灣 vs 西方易栓症？",
+   "back": "西方：**Factor V Leiden**、prothrombin G20210A。台灣：**protein S > protein C > antithrombin** 缺乏。"
+  },
+  {
+   "id": "thrombosis-vte-f03",
+   "type": "flash",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PE 診斷流程？",
+   "back": "**Wells** → 低機率驗 **D-dimer**（正常可排除）→ 高機率或 D-dimer 高 → **CTPA**（或壓迫超音波找 DVT）。"
+  },
+  {
+   "id": "thrombosis-vte-f04",
+   "type": "flash",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PE 的心電圖與 X 光？",
+   "back": "心電圖：竇性心搏過速、**V1–V4 T 倒置**、**S1Q3T3**、右束支阻斷。X 光：**常正常**；Hampton's hump。"
+  },
+  {
+   "id": "thrombosis-vte-f05",
+   "type": "flash",
+   "tag": "DVT 與肺栓塞的診斷、慢性血栓栓塞性肺高壓",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PE 治療？",
+   "back": "大塊（低血壓）→ **tPA 100 mg／2 小時**；其他 → 抗凝；DOAC 不亞於 warfarin、出血較少；LMWH 不需監測 INR。"
+  },
+  {
+   "id": "thrombosis-vte-f06",
+   "type": "flash",
+   "tag": "抗凝療程",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "抗凝療程？",
+   "back": "暫時誘因 → **3 個月**；無誘因／持續危險因子 → **延長**；癌症 → LMWH 或 DOAC 到沒有癌症；**APS → 終生 warfarin**；懷孕 → LMWH。"
+  }
+ ]
+}

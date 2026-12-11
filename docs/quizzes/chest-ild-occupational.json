@@ -1,0 +1,554 @@
+{
+ "id": "chest-ild-occupational",
+ "note": "chest-ild-occupational",
+ "title": "Chest (六)：間質性肺病與職業肺病——IPF、過敏性肺炎、塵肺症、石綿與類肉瘤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "chest-ild-occupational-fc1",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "下列何者不是診斷 usual interstitial pneumonia 在胸部電腦斷層的典型特徵？",
+   "options": [
+    "subpleural reticulation",
+    "traction bronchiectasis",
+    "honeycombing appearance",
+    "micronodules"
+   ],
+   "answer": 3,
+   "why": [
+    "是典型特徵。",
+    "是典型特徵。",
+    "是典型特徵。",
+    "**不是（本題答案）**。微小結節見於粟粒結核、塵肺症、過敏性肺炎。"
+   ],
+   "explain": "考點：UIP 的 HRCT——下肺、肋膜下網狀、牽拉性支擴、蜂巢。 FC 詳解：微小結節較常見於粟粒結核、塵肺症、過敏性肺炎。"
+  },
+  {
+   "id": "chest-ild-occupational-fc2",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "有關 interstitial lung disease（ILD）的治療，下列何者最為適當？",
+   "options": [
+    "對於 IPF 病人，免疫抑制治療可以減少死亡率",
+    "cryptogenic organizing pneumonia 使用類固醇可以改善臨床症狀",
+    "anti-fibrotic therapy（pirfenidone and nintedanib）對於 IPF 病人死亡率沒有改善",
+    "connective tissue disease-associated ILDs 病人不可以併用免疫抑制劑及抗纖維化治療"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。IPF 用類固醇與免疫抑制劑反而增加死亡。",
+    "**正確**。COP 類固醇效果極好。",
+    "錯。抗纖維化減緩肺功能下降。",
+    "錯。特定 CTD-ILD（如硬皮症）可併用。"
+   ],
+   "explain": "考點：IPF → 抗纖維化（nintedanib、pirfenidone）；prednisone + azathioprine + NAC 增加死亡與住院。 FC 詳解：針對 IPF，anti-fibrotic therapy 可減緩肺功能下降、降低死亡率，類固醇及免疫抑制劑會增加死亡率；特定 CTD-ILD（如 SSc-ILD）併用免疫抑制劑與抗纖維化可減緩肺功能下降。"
+  },
+  {
+   "id": "chest-ild-occupational-fc3",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "下列何種檢查，最能正確診斷特發性肺纖維化症（IPF）？",
+   "options": [
+    "胸部 X 光片",
+    "電腦斷層攝影",
+    "動脈血液氣體分析",
+    "肺功能檢查"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。HRCT + 多專科討論，不一定要外科切片。",
+    "錯。",
+    "錯。肺功能看嚴重度。"
+   ],
+   "explain": "考點：IPF 診斷最有用的是 HRCT。"
+  },
+  {
+   "id": "chest-ild-occupational-fc4",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "下列有關原發性肺纖維化（IPF）之敘述，何者錯誤？",
+   "options": [
+    "是自發性間質性肺炎中最常見的一種疾病",
+    "在病理變化上是屬於非特異性間質性肺炎（NSIP）",
+    "在胸部電腦斷層影像上常呈現蜂窩狀",
+    "對類固醇的治療反應不佳"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。IPF 的病理是 **UIP**。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：IPF = UIP；NSIP 毛玻璃越多越可能對類固醇有反應。 FC 詳解：病理學變化是尋常性間質性肺炎（UIP）。"
+  },
+  {
+   "id": "chest-ild-occupational-fc5",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "有關間質性肺疾主要病理生理學的變化，下列敘述何者錯誤？",
+   "options": [
+    "明顯氣道阻塞現象",
+    "全肺活量（TLC）正常或減少",
+    "一氧化碳擴散量（DLCO）降低",
+    "動脈血氧分壓容易下降"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。ILD 是侷限型，沒有明顯阻塞。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：ILD 生理——侷限、DLCO 降低、PaO₂ 容易下降。"
+  },
+  {
+   "id": "chest-ild-occupational-fc6",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "75 歲男性多年運動時呼吸困難，無發燒，兩手杵狀指，兩側下肺野可聽到細囉音（fine crackles），最可能的診斷為？",
+   "options": [
+    "肺纖維化症",
+    "肺水腫",
+    "肺炎",
+    "肺癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。杵狀指 + 兩下肺 Velcro crackles + 多年運動性喘。",
+    "錯。肺水腫是急性、無杵狀指。",
+    "錯。無發燒、慢性。",
+    "錯。"
+   ],
+   "explain": "考點：IPF 杵狀指約 40–75%。"
+  },
+  {
+   "id": "chest-ild-occupational-fc7",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "一位 67 歲退休農夫近 5 年逐漸運動時呼吸困難，HRCT 診斷間質性肺纖維化。下列敘述何者錯誤？",
+   "options": [
+    "自體免疫性或類肉瘤所引起的病變機率較小",
+    "肺功能異常包括 FVC、FEV₁ 降低，FEV₁/FVC 接近正常，而 TLC 降低",
+    "運動肺功能的變化可作為預後的預測",
+    "DLCO 通常會降低，但 DLCO/VA 是正常"
+   ],
+   "answer": 3,
+   "why": [
+    "正確：老年、慢性、HRCT 纖維化較像 IPF。",
+    "正確：侷限型。",
+    "正確：六分鐘行走可預測預後。",
+    "**錯誤（本題答案）**。DLCO 與 DLCO/VA **都**降低。"
+   ],
+   "explain": "考點：DLCO 在肺容積下降之前就降低。 FC 詳解：自體免疫以毛玻璃（NSIP pattern）表現、類肉瘤以縱膈淋巴結及肺部小點表現，此病患較可能是 IPF；六分鐘行走距離可預測預後；DLCO 與 DLCO/VA 兩者皆會降低。"
+  },
+  {
+   "id": "chest-ild-occupational-fc8",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "70 歲男性進行性呼吸困難、咳嗽但痰不多，胸部 X 光兩側下肺葉浸潤，HRCT 主要為 basilar and subpleural reticular opacities、traction bronchiectasis and honeycombing，最可能的診斷為？",
+   "options": [
+    "usual interstitial pneumonia（UIP）",
+    "NSIP",
+    "cryptogenic organizing pneumonia",
+    "aspiration pneumonia"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。NSIP 以毛玻璃為主、蜂巢少。",
+    "錯。COP 是遊走性實變。",
+    "錯。"
+   ],
+   "explain": "考點：UIP 型態 HRCT = 下肺肋膜下網狀 + 牽拉性支擴 + 蜂巢。"
+  },
+  {
+   "id": "chest-ild-occupational-fc9",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關煤礦工人塵肺症（CWP）與矽肺症（silicosis）臨床表現的比較，煤礦工人塵肺症之特徵，下列敘述何者正確？",
+   "options": [
+    "罹患肺癌之風險較高",
+    "易併有硬皮症",
+    "易有肺門淋巴結鈣化現象",
+    "罹患肺結核或黴菌感染之風險較低"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。矽肺症肺癌風險較高。",
+    "錯。矽肺症易合併自體免疫疾病。",
+    "錯。肺門淋巴結鈣化（蛋殼狀）是矽肺症。",
+    "**正確**。"
+   ],
+   "explain": "考點：矽肺症易合併結核、肺癌、RA。"
+  },
+  {
+   "id": "chest-ild-occupational-fc10",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "下列關於矽肺症（silicosis）的敘述，何者錯誤？",
+   "options": [
+    "主要是因吸入 free silica（SiO₂）造成",
+    "持續暴露於高濃度矽粉塵數年後，產生急性、亞急性矽肺症，只要離開污染源，疾病即不再惡化",
+    "胸腔影像呈現上肺野小結節陰影、肺門淋巴腺腫大、鈣化或進行性大量纖維化",
+    "容易合併肺結核、肺癌或自體免疫疾病如類風濕性關節炎"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。急性與亞急性矽肺症離開污染源仍可能惡化，進展為 PMF 甚至呼吸衰竭。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：矽肺症病人要篩檢結核。 FC 詳解：急性與亞急性矽肺症即使離開污染源，疾病仍可能持續惡化，並可能進展為進行性大量纖維化，甚至呼吸衰竭。"
+  },
+  {
+   "id": "chest-ild-occupational-fc11",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "一位 45 歲男性清潔工，過去健康，因呼吸急促、胸悶住院，chest X-ray 兩側肺野有零散毛玻璃病灶；兩週前去廢棄工廠打掃並清除雜物，一週前開始咳嗽、發燒、胸悶，BAL 檢查發現 lymphocytosis，最可能的診斷為？",
+   "options": [
+    "ABPA",
+    "eosinophilic pneumonia",
+    "tuberculosis",
+    "hypersensitivity pneumonitis"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。ABPA 是氣喘病人、黏液栓。",
+    "錯。BAL 會是嗜酸性球增加。",
+    "錯。",
+    "**正確**。暴露後發燒、咳、喘 + 毛玻璃 + BAL 淋巴球增多。"
+   ],
+   "explain": "考點：有機抗原 → 過敏性肺炎（農夫肺、鳥類）。 FC 詳解：ABPA 以氣喘表現、CT 可見 mucus plug；eosinophilic pneumonia 的灌洗液嗜酸性球增加；結核 X 光可見新舊雜陳或開洞。"
+  },
+  {
+   "id": "chest-ild-occupational-fc12",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "承上題，此病人最佳的治療藥物為何？",
+   "options": [
+    "廣效型抗生素",
+    "抗黴菌藥物",
+    "類固醇",
+    "抗病毒藥物"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。避開抗原 + 類固醇。",
+    "錯。"
+   ],
+   "explain": "考點：過敏性肺炎最重要的是避開抗原。"
+  },
+  {
+   "id": "chest-ild-occupational-fc13",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "有關石綿肺症（asbestosis）的敘述，下列何者錯誤？",
+   "options": [
+    "主要是暴露於石綿生產過程所造成，常見用於防火或電流絕緣的材料中",
+    "肺部容易出現瀰漫性纖維化病灶",
+    "可能合併出現肺癌或間皮細胞瘤",
+    "肺功能出現阻塞性功能障礙及氣體擴散量下降，為病人呼吸急促的主因"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：下肺線狀纖維化。",
+    "正確。",
+    "**錯誤（本題答案）**。石綿肺是**侷限型**。"
+   ],
+   "explain": "考點：肋膜斑塊只代表暴露，不代表石綿肺。 FC 詳解：侷限性功能障礙。"
+  },
+  {
+   "id": "chest-ild-occupational-fc14",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "關於間皮瘤（mesothelioma）的敘述，下列何者正確？",
+   "options": [
+    "peritoneal mesothelioma 比 pleural mesothelioma 較常見",
+    "pleural fluid 或 ascites 之 cytology 通常就足以診斷",
+    "預後良好，中位存活期為 3 年",
+    "大部分的間皮瘤為惡性"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。肋膜多於腹膜。",
+    "錯。細胞學常不夠，需要切片。",
+    "錯。預後差。",
+    "**正確**。"
+   ],
+   "explain": "考點：間皮瘤——石綿、潛伏 30–40 年。"
+  },
+  {
+   "id": "chest-ild-occupational-fc15",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "45 歲女性因間皮瘤接受化學治療。在藥物輸注 10 分鐘後，開始有皮疹、嘴唇腫脹、呼吸困難及血壓下降，下列處置何者最為優先？",
+   "options": [
+    "因為血壓下降懷疑敗血症休克，應給與大量輸液及抗生素",
+    "因為呼吸困難，應立即給與插管使用呼吸器",
+    "因為皮疹應給與類固醇",
+    "因為發生在藥物使用後，應立即給與腎上腺素（epinephrine）及其他輔助藥物，如抗組織胺、類固醇"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。輸注 10 分鐘內發生，是過敏性休克。",
+    "錯。先給 epinephrine。",
+    "錯。類固醇不是第一線。",
+    "**正確**。"
+   ],
+   "explain": "考點：過敏性休克 → 立即 epinephrine 肌肉注射。"
+  },
+  {
+   "id": "chest-ild-occupational-fc16",
+   "type": "single",
+   "tag": "類肉瘤、嗜酸性肺炎與結締組織疾病相關 ILD",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "關於 sarcoidosis 疾病的描述，下列何者最適當？",
+   "options": [
+    "主要致病機轉為 B 細胞的活化和自體免疫抗體的產生，再經 ADCC 造成組織破壞",
+    "大於 95% 的病人會有皮膚的侵犯，約 43% 病人會有肺部侵犯",
+    "典型的淋巴結病理切片檢查之特徵為出現 non-caseating granuloma",
+    "大於 90% 的病人會有 hypercalcemia 和／或 hypercalciuria，常會有腎絲球侵犯而造成血中 ACE 濃度上升"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。主要是 **T 細胞（CD4⁺）與巨噬細胞**活化。",
+    "錯。最常侵犯肺（約 90%），皮膚約 25%。",
+    "**正確**。",
+    "錯。高血鈣約 10–20%、高尿鈣 30–50%。"
+   ],
+   "explain": "考點：類肉瘤影像——兩側肺門與縱膈淋巴結腫大。 FC 詳解：主要機轉為 T 細胞（特別是 CD4⁺）與巨噬細胞活化；最常侵犯肺（約 90%），皮膚約 25%；約 10–20% 有高血鈣、30–50% 有高尿鈣。"
+  },
+  {
+   "id": "chest-ild-occupational-fc17",
+   "type": "single",
+   "tag": "類肉瘤、嗜酸性肺炎與結締組織疾病相關 ILD",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "63 歲女性，3 週前因下背劇痛接受 NSAID 止痛，最近一週咳嗽、發燒、呼吸急促，胸部 X 光兩側肺野浸潤疑似肺炎，無心臟擴大或肋膜積水，WBC 14,200、neutrophil 70%、eosinophil 25%、CRP 0.9 mg/dL。下列何種檢查對確定診斷最有幫助？",
+   "options": [
+    "胸部電腦斷層",
+    "blood ANCA",
+    "serum anti-IgE",
+    "bronchoalveolar lavage"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。BAL 嗜酸性球 > 25% 可確診。"
+   ],
+   "explain": "考點：血中嗜酸性球 > 10% 懷疑嗜酸性肺炎；藥物（NSAID）、寄生蟲 → 停藥 ± 類固醇。 FC 詳解：血中 eosinophil > 10% 可考慮嗜酸性肺炎；BAL 嗜酸性球 > 25% 可確診，在 NSAID 相關藥物誘發性嗜酸性肺炎中特別重要。"
+  },
+  {
+   "id": "chest-ild-occupational-n01",
+   "type": "single",
+   "tag": "類肉瘤、嗜酸性肺炎與結締組織疾病相關 ILD",
+   "sec": 3,
+   "source": "自編",
+   "stem": "發燒、結節性紅斑、踝關節痛、兩側肺門淋巴結腫大。下列何者正確？",
+   "options": [
+    "Löfgren 症候群，預後極好、常自行緩解",
+    "需立即開始高劑量類固醇",
+    "應懷疑淋巴瘤，立刻化療",
+    "多為結核，應開始抗結核藥",
+    "預後很差"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。危及器官才用類固醇。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：類肉瘤 = 非乾酪性肉芽腫；最常侵犯肺。"
+  },
+  {
+   "id": "chest-ild-occupational-n02",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "自編",
+   "stem": "退休石綿工人，胸部 CT 只有兩側**肋膜斑塊**，肺實質正常。下列何者正確？",
+   "options": [
+    "代表曾經暴露，不等於石綿肺",
+    "已可診斷石綿肺",
+    "已可診斷間皮瘤",
+    "需立即手術",
+    "肺功能必定為阻塞型"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。石綿肺是下肺線狀纖維化。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：石綿 → 石綿肺、肺癌、間皮瘤。"
+  },
+  {
+   "id": "chest-ild-occupational-n03",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "自編",
+   "stem": "IPF 病人 DLCO 與肺容積的變化，何者正確？",
+   "options": [
+    "DLCO 在肺容積下降之前就降低",
+    "肺容積先下降，DLCO 最後才降",
+    "DLCO 上升",
+    "FEV₁/FVC 明顯下降",
+    "RV 上升"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。FEV₁/FVC 正常或上升。",
+    "錯。"
+   ],
+   "explain": "考點：ILD 侷限型 + DLCO 低。"
+  },
+  {
+   "id": "chest-ild-occupational-n04",
+   "type": "single",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下列何者屬於**有機抗原**造成的肺病？",
+   "options": [
+    "農夫肺",
+    "矽肺症",
+    "石綿肺",
+    "煤礦工人塵肺症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（過敏性肺炎）。",
+    "錯。無機粉塵。",
+    "錯。無機粉塵。",
+    "錯。無機粉塵。"
+   ],
+   "explain": "考點：無機粉塵 → 塵肺症；有機抗原 → 過敏性肺炎。"
+  },
+  {
+   "id": "chest-ild-occupational-n05",
+   "type": "single",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列 ILD 何者對**類固醇反應最好**？",
+   "options": [
+    "隱原性機化性肺炎（COP）",
+    "IPF",
+    "石綿肺",
+    "矽肺症",
+    "PMF"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。類固醇反而有害。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：NSIP 毛玻璃越多越可能對類固醇有反應。"
+  },
+  {
+   "id": "chest-ild-occupational-f01",
+   "type": "flash",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "ILD 的生理變化？",
+   "back": "**侷限型**（TLC 正常或減少）、**DLCO 降低**（DLCO/VA 也降）、**PaO₂ 容易下降**；沒有明顯氣道阻塞。"
+  },
+  {
+   "id": "chest-ild-occupational-f02",
+   "type": "flash",
+   "tag": "特發性間質性肺炎",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "IPF 重點？",
+   "back": "50–70 歲男性、吸菸；兩下肺 **Velcro crackles**、**杵狀指**；病理 **UIP**；HRCT 下肺肋膜下網狀 + 牽拉性支擴 + **蜂巢**；治療 **nintedanib、pirfenidone**（類固醇 + 免疫抑制有害）。"
+  },
+  {
+   "id": "chest-ild-occupational-f03",
+   "type": "flash",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "矽肺症 vs 煤礦工人塵肺症？",
+   "back": "**矽肺症**：上肺結節、肺門淋巴結**鈣化**、PMF；易合併**結核**、肺癌、RA；離開汙染源仍可能惡化。**煤礦**：結核、黴菌感染較少。"
+  },
+  {
+   "id": "chest-ild-occupational-f04",
+   "type": "flash",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "石綿相關疾病？",
+   "back": "**石綿肺**（下肺線狀纖維化、侷限型）、**肋膜斑塊**（只代表暴露）、**肺癌**、**間皮瘤**（潛伏 30–40 年、多為惡性、需切片、預後差）。"
+  },
+  {
+   "id": "chest-ild-occupational-f05",
+   "type": "flash",
+   "tag": "環境與職業",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "過敏性肺炎？",
+   "back": "有機抗原（農夫肺、鳥類）；暴露後發燒、咳、喘；毛玻璃；**BAL 淋巴球增多**；**避開抗原 + 類固醇**。"
+  },
+  {
+   "id": "chest-ild-occupational-f06",
+   "type": "flash",
+   "tag": "類肉瘤、嗜酸性肺炎與結締組織疾病相關 ILD",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "類肉瘤與嗜酸性肺炎？",
+   "back": "**類肉瘤**：CD4⁺ T、非乾酪性肉芽腫、肺門淋巴結腫大、高血鈣 10–20%。**嗜酸性肺炎**：血中嗜酸性球 > 10% 懷疑、**BAL > 25% 確診**；NSAID 等藥物。"
+  }
+ ]
+}
