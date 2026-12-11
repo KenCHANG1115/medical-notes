@@ -208,6 +208,17 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "infective-endocarditis",
+   "note": "infective-endocarditis",
+   "title": "Infective Endocarditis (感染性心內膜炎)",
+   "counts": {
+    "fc": 6,
+    "single": 14,
+    "case": 1,
+    "flash": 6
+   }
   }
  ]
 }
