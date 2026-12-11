@@ -175,6 +175,17 @@
     "case": 0,
     "flash": 6
    }
+  },
+  {
+   "id": "valve-aortic",
+   "note": "valve-aortic",
+   "title": "Valvular Heart Disease (二)：主動脈瓣狹窄與主動脈瓣逆流",
+   "counts": {
+    "fc": 7,
+    "single": 14,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }
