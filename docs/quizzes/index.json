@@ -186,6 +186,17 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "valve-mitral-rheumatic",
+   "note": "valve-mitral-rheumatic",
+   "title": "Valvular Heart Disease (三)：風濕熱與二尖瓣疾病",
+   "counts": {
+    "fc": 10,
+    "single": 17,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }

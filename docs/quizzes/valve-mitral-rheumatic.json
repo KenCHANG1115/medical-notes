@@ -1,0 +1,441 @@
+{
+ "id": "valve-mitral-rheumatic",
+ "note": "valve-mitral-rheumatic",
+ "title": "Valvular Heart Disease (三)：風濕熱與二尖瓣疾病",
+ "version": 1,
+ "questions": [
+  {
+   "id": "valve-mitral-rheumatic-fc1",
+   "type": "single",
+   "tag": "二尖瓣狹窄：病因與病生理",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "有關瓣膜性心臟病，何者正確？",
+   "options": [
+    "二尖瓣狹窄最常見原因是風濕性慢性發炎，常見於四、五十歲女性，臺灣近年病例數減少",
+    "Marfan 是 AR 原因之一，聽診有舒張期雜音且 S2 變大聲",
+    "主動脈瓣或二尖瓣急性中度以上逆流合併心衰竭時，不應使用血管擴張劑，應及早開刀",
+    "單純 AS 或單純 MS 的心導管都顯示 LVEDP 升高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。AR 的 A2 常變小，不是變大聲。",
+    "錯。急性逆流合併心衰竭應**適當用血管擴張劑降後負荷**再手術。",
+    "錯。單純 MS 的左心室被保護，**LVEDP 正常**。"
+   ],
+   "explain": "考點：MS 最常見原因風濕熱、四五十歲女性。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc2",
+   "type": "single",
+   "tag": "二尖瓣狹窄：病因與病生理",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "造成二尖瓣狹窄最常見的原因？",
+   "options": [
+    "先天性",
+    "嚴重二尖瓣環鈣化",
+    "SLE、RA",
+    "風濕熱"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。老人才較常見。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：MS 最常見原因 = 風濕熱。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc3",
+   "type": "single",
+   "tag": "二尖瓣狹窄",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "有關風濕性心臟病合併僧帽瓣狹窄，何者錯誤？",
+   "options": [
+    "正常二尖瓣口 4–6 cm²，< 1 cm² 為重度",
+    "常合併心房顫動",
+    "常合併續發性肺高壓",
+    "聽診常發現高音的舒張早期雜音"
+   ],
+   "answer": 3,
+   "why": [
+    "依 FC 答案為正確敘述（2014 後指引：嚴重 ≤ 1.5 cm²、極嚴重 ≤ 1.0 cm²）。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。MS 是**低音的舒張中晚期隆隆聲**；高音舒張早期是 AR。"
+   ],
+   "explain": "考點：MS 聽診——S1 增強、OS、舒張期低音隆隆聲。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc4",
+   "type": "single",
+   "tag": "二尖瓣狹窄",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "有關單獨二尖瓣狹窄，何者正確？",
+   "options": [
+    "大多數病患狹窄愈嚴重，S1 越小",
+    "opening snap 若聽得見是在收縮期",
+    "心內膜炎機率與合併 MR 者相同",
+    "除運動時呼吸困難外，有時會出現咳血、肺栓塞或肺炎等"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。MS 的 S1 **增強**。",
+    "錯。OS 在**舒張期**（S2 後 0.05–0.12 秒）。",
+    "錯。單獨 MS 心內膜炎機率比合併 MR 低。",
+    "**正確**。咳血、肺栓塞、肺炎、聲音沙啞。"
+   ],
+   "explain": "考點：MS 症狀與聽診。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc5",
+   "type": "single",
+   "tag": "二尖瓣狹窄",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "二尖瓣狹窄最常見的心律不整？",
+   "options": [
+    "心房早期收縮",
+    "心室早期收縮",
+    "心房顫動",
+    "心房撲動"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。AF → 栓塞風險高。",
+    "錯。"
+   ],
+   "explain": "考點：MS 合併 AF → 抗凝用 warfarin（不用 DOAC）。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc7",
+   "type": "single",
+   "tag": "二尖瓣狹窄：治療與懷孕",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "懷孕期間內科疾病的處理，何者最適當？",
+   "options": [
+    "子癲前症絕對禁用 aspirin",
+    "懷孕中後期高血壓以 ARB 為第一線",
+    "瓣膜性心臟病中以 MS 的心因性死亡可能性最高",
+    "妊娠糖尿病以 DPP-4 抑制劑最被建議"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。aspirin 可**預防**子癲前症。",
+    "錯。ARB 懷孕禁用。",
+    "**正確**。",
+    "錯。妊娠糖尿病用胰島素。"
+   ],
+   "explain": "考點：懷孕時 MS 最危險 → β 阻斷劑、利尿劑；必要時懷孕中 PMBC。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc8",
+   "type": "single",
+   "tag": "二尖瓣逆流",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "64 歲女性有糖尿病和瓣膜性心臟病，拔牙一週後高燒、運動氣促、尿少；血壓 114/80、心跳 128、呼吸 26，心尖有明顯收縮期雜音。哪個瓣膜最可能被感染？",
+   "options": [
+    "主動脈瓣",
+    "肺動脈瓣",
+    "二尖瓣",
+    "三尖瓣"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。AR 是舒張期雜音。",
+    "錯。",
+    "**正確**。心尖收縮期雜音 = MR → 二尖瓣心內膜炎。",
+    "錯。TR 在胸骨左下緣、吸氣變大。"
+   ],
+   "explain": "考點：拔牙後高燒 + 新雜音 → IE。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc9",
+   "type": "single",
+   "tag": "二尖瓣逆流",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "決定慢性重度二尖瓣逆流病人是否手術，最優先考量的因素？",
+   "options": [
+    "左心室收縮功能",
+    "左心室收縮末期直徑",
+    "是否有症狀",
+    "是否適合修補"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。重要但不是最優先。",
+    "錯。",
+    "**正確**。有症狀 → 不論 EF 都開刀。",
+    "錯。"
+   ],
+   "explain": "考點：慢性原發性嚴重 MR——有症狀就開；無症狀 LVEF ≤ 60% 或 LVESD ≥ 40 mm 也開。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc10",
+   "type": "single",
+   "tag": "二尖瓣脫垂（MVP）",
+   "sec": 8,
+   "source": "FC 106 年",
+   "stem": "有關二尖瓣脫垂，何者錯誤？",
+   "options": [
+    "病理為黏液性變性",
+    "好發於 Marfan 症候群",
+    "好發於 15–30 歲男性",
+    "大部分無症狀，無須特別治療"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。MVP **女性較多**。",
+    "正確。"
+   ],
+   "explain": "考點：MVP = 黏液性變性、女性、Marfan。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-fc11",
+   "type": "single",
+   "tag": "二尖瓣脫垂（MVP）",
+   "sec": 8,
+   "source": "FC 106 年",
+   "stem": "25 歲女性一週來胸悶、與活動無關；胸骨左下緣有收縮中期喀噠聲及第二度收縮晚期雜音。確認診斷的最佳工具？",
+   "options": [
+    "12 導程心電圖",
+    "胸部 X 光",
+    "電腦斷層",
+    "心臟超音波"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：收縮中期喀噠聲 + 收縮晚期雜音 → MVP，確診靠超音波。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-n01",
+   "type": "single",
+   "tag": "急性風濕熱與風濕性心臟病",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列何者是急性風濕熱 Jones 準則的**主要**條件？",
+   "options": [
+    "Sydenham 舞蹈症",
+    "發燒",
+    "關節痛",
+    "ESR 上升",
+    "PR 延長"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。主要：心臟炎、遊走性多關節炎、舞蹈症、皮下結節、環狀紅斑。",
+    "錯。次要。",
+    "錯。次要。",
+    "錯。次要。",
+    "錯。次要。"
+   ],
+   "explain": "考點：GAS 感染證據 + 2 主要，或 1 主要 + 2 次要。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-n02",
+   "type": "single",
+   "tag": "急性風濕熱與風濕性心臟病",
+   "sec": 1,
+   "source": "自編",
+   "stem": "風濕熱留下瓣膜病的病人，次級預防？",
+   "options": [
+    "benzathine penicillin G 每 3–4 週肌注，至少 10 年或到 40 歲",
+    "只在拔牙前給 amoxicillin",
+    "每天 aspirin",
+    "不需預防",
+    "一次 penicillin 即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是 IE 預防的概念，不是風濕熱次級預防。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：風濕性 MS 需要的是風濕熱次級預防。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-n03",
+   "type": "single",
+   "tag": "二尖瓣狹窄",
+   "sec": 3,
+   "source": "自編",
+   "stem": "關於 MS 聽診的嚴重度判斷，何者正確？",
+   "options": [
+    "S2（A2）–opening snap 間隔越短越嚴重",
+    "間隔越長越嚴重",
+    "雜音越大聲一定越嚴重",
+    "S1 越小越嚴重",
+    "OS 在收縮期"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。左心房壓越高，二尖瓣越早打開。",
+    "錯。（FC 104 年陷阱）",
+    "錯。心輸出很低時雜音可能變小。",
+    "錯。S1 增強。",
+    "錯。"
+   ],
+   "explain": "考點：A2–OS 間隔短 + 舒張期雜音長 → 嚴重。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-n04",
+   "type": "single",
+   "tag": "二尖瓣狹窄：治療與懷孕",
+   "sec": 4,
+   "source": "自編",
+   "stem": "有症狀的嚴重 MS（瓣口 1.1 cm²），瓣膜柔軟、無左心房血栓、MR 輕度。首選？",
+   "options": [
+    "經皮氣球二尖瓣交連切開（PMBC）",
+    "二尖瓣置換",
+    "TEER（MitraClip）",
+    "只用利尿劑",
+    "DOAC 抗凝即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。形態不適合才手術。",
+    "錯。用於 MR。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PMBC 條件——有症狀嚴重 MS、形態適合、無血栓、MR ≤ 輕度。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-n05",
+   "type": "single",
+   "tag": "二尖瓣狹窄：治療與懷孕",
+   "sec": 4,
+   "source": "自編",
+   "stem": "MS 合併心房顫動，抗凝選擇？",
+   "options": [
+    "warfarin",
+    "DOAC",
+    "aspirin",
+    "看 CHA₂DS₂-VASc 再決定",
+    "不需抗凝"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。中重度風濕性 MS 合併 AF 用 warfarin，不用 DOAC。",
+    "錯。",
+    "錯。",
+    "錯。不論分數都抗凝。",
+    "錯。"
+   ],
+   "explain": "考點：MS 抗凝適應症——AF、曾栓塞、左心房血栓。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-n06",
+   "type": "single",
+   "tag": "二尖瓣逆流：病因與病生理",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下壁心梗後第 4 天突然肺水腫、休克，新出現心尖收縮早期短促雜音。最可能？",
+   "options": [
+    "後內側乳突肌斷裂造成急性 MR",
+    "前外側乳突肌斷裂",
+    "心室中膈破裂",
+    "MVP",
+    "風濕性 MR"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。後內側乳突肌單一血液供應，下壁梗塞易斷裂。",
+    "錯。前外側有雙重供應較少見。",
+    "錯。VSR 是胸骨左緣全收縮期、血氧 step-up。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急性 MR → 左心房小來不及代償 → 肺水腫、休克；雜音短輕。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-n07",
+   "type": "single",
+   "tag": "二尖瓣逆流",
+   "sec": 7,
+   "source": "自編",
+   "stem": "DCM 造成的續發性嚴重 MR，仍有症狀。處置順序？",
+   "options": [
+    "先最佳化 GDMT 與 CRT，仍嚴重有症狀 → TEER",
+    "立即二尖瓣置換",
+    "立即 PMBC",
+    "只觀察",
+    "先做修補再用藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（COAPT）。",
+    "錯。",
+    "錯。PMBC 用於 MS。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：原發性 MR 修補優於置換；續發性 MR 先治心室。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-f01",
+   "type": "flash",
+   "tag": "急性風濕熱與風濕性心臟病",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Jones 準則？",
+   "back": "GAS 感染證據 + **2 主要**或 **1 主要 + 2 次要**。主要：心臟炎、遊走性多關節炎、舞蹈症、皮下結節、環狀紅斑。次要：發燒、關節痛、ESR／CRP、PR 延長。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-f02",
+   "type": "flash",
+   "tag": "二尖瓣狹窄：病因與病生理",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "MS 的病生理？",
+   "back": "左心房壓 ↑ → 肺靜脈高壓 → 肺高壓 → 右心衰竭；**LVEDP 正常**；**心跳快 → 舒張期短 → 惡化**（運動、AF、懷孕、發燒）。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-f03",
+   "type": "flash",
+   "tag": "二尖瓣狹窄",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "MS 聽診？",
+   "back": "**S1 增強**、**opening snap**（A2–OS 越短越嚴重）、**舒張中晚期低音隆隆聲**（心尖、左側臥、鐘面）+ 前收縮期加強（AF 時消失）。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-f04",
+   "type": "flash",
+   "tag": "二尖瓣逆流",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "慢性原發性嚴重 MR 手術適應症？",
+   "back": "**有症狀（不論 EF）**；無症狀 **LVEF ≤ 60% 或 LVESD ≥ 40 mm**；修補優於置換。"
+  },
+  {
+   "id": "valve-mitral-rheumatic-f05",
+   "type": "flash",
+   "tag": "二尖瓣脫垂（MVP）",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "MVP 重點？",
+   "back": "黏液性變性、**女性**、Marfan；**收縮中期喀噠聲 + 收縮晚期雜音**（站起或 Valsalva 提早變長）；確診超音波；多數不需治療。"
+  }
+ ]
+}
