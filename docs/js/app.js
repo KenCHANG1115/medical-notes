@@ -22,6 +22,13 @@
       if (resp.ok) notesIndex = await resp.json();
       else notesIndex = { specialties: [] };
     } catch { notesIndex = { specialties: [] }; }
+    if (window.MNQuiz) {
+      await window.MNQuiz.init({
+        sb: () => supabaseClient, user: () => userName, promptUserName, esc, renderInline,
+        notesIndex: () => notesIndex, loadNote: (id, jumpTo) => window.loadNote(id, jumpTo),
+        setRoute: h => { lastRoute = h; },
+      });
+    }
     buildSidebar();
     buildWelcome();
     setupRouting();
@@ -75,7 +82,9 @@
 
   function buildSidebar() {
     const nav = document.getElementById('navContent');
-    let html = '';
+    let html = window.MNQuiz
+      ? '<div class="nav-tools"><a class="nav-tool" onclick="location.hash=\'quiz\'">📝 讀後小測驗</a><a class="nav-tool" onclick="location.hash=\'wrongbook\'">❌ 錯題本</a></div>'
+      : '';
     for (const cat of CATEGORIES) {
       const groups = notesIndex[cat.key] || [];
       html += `<div class="nav-category">${cat.title}</div>`;
@@ -121,12 +130,22 @@
     wrap.innerHTML = html;
   }
 
+  // lastRoute = the hash this page is already showing (or loading); hashchange for it is ignored,
+  // so a hash we set ourselves doesn't trigger a second load.
+  let lastRoute = '';
+  function route(hash) {
+    if (window.MNQuiz && (hash === 'quiz' || hash === 'wrongbook' || hash.startsWith('quiz/'))) {
+      lastRoute = hash;
+      window.MNQuiz.route(hash);
+    } else loadNote(hash);
+  }
+
   function setupRouting() {
-    const hash = window.location.hash.slice(1);
-    if (hash) loadNote(hash);
+    const hash = decodeURIComponent(window.location.hash.slice(1));
+    if (hash) route(hash);
     window.addEventListener('hashchange', () => {
-      const id = window.location.hash.slice(1);
-      if (id) loadNote(id);
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      if (id && id !== lastRoute) route(id);
     });
   }
 
@@ -153,8 +172,11 @@
   };
 
   // ── Note Loading & Rendering ──
-  window.loadNote = async function(noteId) {
-    window.location.hash = noteId;
+  // jumpTo: optional element id (e.g. 'sec-3') to scroll to after rendering — used by the quiz 「回到筆記」 link.
+  window.loadNote = async function(noteId, jumpTo) {
+    lastRoute = noteId;
+    if (decodeURIComponent(window.location.hash.slice(1)) !== noteId) window.location.hash = noteId;
+    if (window.MNQuiz) window.MNQuiz.hide();
     document.getElementById('welcomePage').style.display = 'none';
     const notePage = document.getElementById('notePage');
     notePage.style.display = 'block';
@@ -184,6 +206,11 @@
 
     document.getElementById('sidebar').classList.remove('open');
     window.scrollTo(0, 0);
+    if (jumpTo) {
+      window.tocJump(jumpTo);
+      const el = document.getElementById(jumpTo);
+      if (el) { el.classList.add('jump-flash'); setTimeout(() => el.classList.remove('jump-flash'), 1800); }
+    }
   };
 
   function renderNote(note) {
@@ -196,6 +223,7 @@
     if (note.video_id) html += `<span><a href="https://www.youtube.com/watch?v=${encodeURIComponent(note.video_id)}" target="_blank" rel="noopener">▶ YouTube 影片</a></span>`;
     html += '</div>';
     if (note.sections && note.sections[0] && /^讀前說明/.test(note.sections[0].title)) html += legendHtml(note);
+    if (window.MNQuiz) html += window.MNQuiz.noteButton(note.id);
     html += '</div>';
 
     html += buildToc(note);

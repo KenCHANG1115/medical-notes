@@ -1,0 +1,15 @@
+{
+ "quizzes": [
+  {
+   "id": "hypertension",
+   "note": "hypertension",
+   "title": "Hypertension (一)：定義、量測、評估與次發性高血壓",
+   "counts": {
+    "fc": 18,
+    "single": 30,
+    "case": 2,
+    "flash": 11
+   }
+  }
+ ]
+}
