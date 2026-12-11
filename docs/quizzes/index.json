@@ -164,6 +164,17 @@
     "case": 1,
     "flash": 5
    }
+  },
+  {
+   "id": "valve-exam-murmur",
+   "note": "valve-exam-murmur",
+   "title": "Valvular Heart Disease (一)：理學檢查、心雜音與心導管判讀",
+   "counts": {
+    "fc": 18,
+    "single": 23,
+    "case": 0,
+    "flash": 6
+   }
   }
  ]
 }
