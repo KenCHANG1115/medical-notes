@@ -395,6 +395,50 @@
     "case": 0,
     "flash": 6
    }
+  },
+  {
+   "id": "diabetes-mellitus",
+   "note": "diabetes-mellitus",
+   "title": "Diabetes (一)：診斷、分類與致病機轉",
+   "counts": {
+    "fc": 26,
+    "single": 32,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "dm-treatment",
+   "note": "dm-treatment",
+   "title": "Diabetes (二)：治療——藥物、胰島素與住院血糖",
+   "counts": {
+    "fc": 14,
+    "single": 23,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "dm-complications",
+   "note": "dm-complications",
+   "title": "Diabetes (三)：急慢性併發症與低血糖",
+   "counts": {
+    "fc": 21,
+    "single": 28,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "dyslipidemia",
+   "note": "dyslipidemia",
+   "title": "Dyslipidemia (高血脂)",
+   "counts": {
+    "fc": 16,
+    "single": 24,
+    "case": 1,
+    "flash": 7
+   }
   }
  ]
 }

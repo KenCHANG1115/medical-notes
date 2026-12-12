@@ -1,0 +1,669 @@
+{
+ "id": "dm-treatment",
+ "note": "dm-treatment",
+ "title": "Diabetes (二)：治療——藥物、胰島素與住院血糖",
+ "version": 1,
+ "questions": [
+  {
+   "id": "dm-treatment-fc1",
+   "type": "single",
+   "tag": "治療目標與全面照護",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "下列敘述何者錯誤？",
+   "options": [
+    "第一型糖尿病人以全靜脈營養治療時，除輸液中加胰島素外，應同時給與長效胰島素",
+    "使用類固醇之糖尿病人，若空腹血糖超過 200 以上控制不佳時，常需給與胰島素",
+    "脂質營養不良性之糖尿病人，可使用重組人類瘦素治療",
+    "80 歲以上之糖尿病病人，其血糖控制目標為 HbA1c < 6.5%"
+   ],
+   "answer": 3,
+   "why": [
+    "正確：TPN 期間仍需基礎胰島素。",
+    "正確。",
+    "正確：重組瘦素。",
+    "**錯誤（本題答案）**。80 歲以上目標**放寬**（FC：7.5–8.5%），避免低血糖。"
+   ],
+   "explain": "考點：老人嚴格控糖的好處要很多年才出現，低血糖卻立即造成傷害。"
+  },
+  {
+   "id": "dm-treatment-fc2",
+   "type": "single",
+   "tag": "治療目標與全面照護",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "66 歲男性高血壓，30 年抽菸，年輕時有氣喘病史，最近發現有糖尿病，醫師建議加入「全民健康保險糖尿病共同照護網」。下列糖尿病照護的管理流程，哪一項錯誤？",
+   "options": [
+    "每三個月檢查糖化血色素",
+    "每年檢查眼底視網膜病變",
+    "每年周邊動脈硬化檢查",
+    "需要時安排足底神經學檢查"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：每 3 個月 HbA1c。",
+    "正確：每年眼底。",
+    "**錯誤（本題答案，FC 答案）**。",
+    "正確。"
+   ],
+   "explain": "考點：共同照護——每 3 個月 HbA1c；每年眼底、足部檢查；控制血壓、血脂、戒菸。FC 未附詳解。"
+  },
+  {
+   "id": "dm-treatment-fc3",
+   "type": "single",
+   "tag": "治療目標與全面照護",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "下列關於第二型糖尿病治療之敘述，何者錯誤？",
+   "options": [
+    "一般以 HbA1c 小於 7% 為目標",
+    "口服降血糖藥物以磺醯尿素類製劑為第一線用藥",
+    "DPP-4 抑制劑之功能是提高餐後血中 GLP-1 之濃度",
+    "α-glucosidase 抑制劑主要用於降低餐後血糖"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。第一線是 **metformin**。",
+    "正確：抑制 GLP-1 分解。",
+    "正確。"
+   ],
+   "explain": "考點：metformin 第一線；有心腎共病優先 SGLT2i 或 GLP-1RA。"
+  },
+  {
+   "id": "dm-treatment-fc4",
+   "type": "single",
+   "tag": "治療目標與全面照護",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "62 歲女性糖尿病十年，最近一個月以 ACE 抑制劑控制高血壓於 130/80，兩週前血液肌酸酐 1.0，最近 2 週血壓升至 170/100，少尿、水腫、端坐呼吸、食慾不振、嘔吐，BUN 60、肌酸酐 3.5、尿蛋白 4+。何者最正確？",
+   "options": [
+    "立即停用 ACE 抑制劑",
+    "立即做腎臟切片",
+    "立即做 renal arteriography",
+    "立即以 pulse methylprednisolone 治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。開始 ACE 抑制劑後肌酸酐急升、腎功能惡化 → 先停藥。",
+    "錯。先處理可逆原因。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ACEI 後腎功能急速惡化 → 先停藥（creatinine 急升、血壓反而上升）。"
+  },
+  {
+   "id": "dm-treatment-fc5",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "下列敘述何者錯誤？",
+   "options": [
+    "pioglitazone 會增加鬱血性心臟衰竭的風險",
+    "DPP-4 抑制劑會提升胰島素分泌、減少升糖素分泌，單獨使用易引起低血糖",
+    "SGLT2 抑制劑比起其它降血糖藥物，有較明顯減輕體重的功效",
+    "metformin 可以減少肝臟糖質新生"
+   ],
+   "answer": 1,
+   "why": [
+    "正確：水分滯留。",
+    "**錯誤（本題答案）**。DPP-4 抑制劑依血糖刺激分泌，**單用不易低血糖**。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：最易低血糖 = sulfonylurea、meglitinide（與胰島素）。"
+  },
+  {
+   "id": "dm-treatment-fc6",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "70 歲男性糖尿病，長期服用 glimepiride、metformin、acarbose、pioglitazone。接受血管攝影 4 天後意識不清。pH 6.8、PCO2 39.3、HCO3 6.2、BUN 86、creatinine 6.8、Na 135、K 6.0、Cl 90、glucose 131、lactic acid 26.6 mmol/L、ketone 陰性。所服用的藥物中，何者與此急性病變最相關？",
+   "options": [
+    "glimepiride",
+    "metformin",
+    "acarbose",
+    "pioglitazone"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。SU 會低血糖，本題血糖 131。",
+    "**正確**。顯影劑後腎衰竭 + metformin → **乳酸中毒**（lactate 26.6、酮體陰性、高陰離子間隙）。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：metformin 乳酸中毒的誘因——腎功能差、顯影劑、缺氧、休克。"
+  },
+  {
+   "id": "dm-treatment-fc7",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "下列口服降血糖藥，何種最可能引起維生素 B12 缺乏？",
+   "options": [
+    "biguanides",
+    "acarbose",
+    "thiazolidinediones",
+    "sulfonylureas"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。metformin（雙胍類）長期使用 → 維生素 B12 缺乏。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：長期用 metformin 要注意 B12（神經病變、貧血）。"
+  },
+  {
+   "id": "dm-treatment-fc8",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "70 歲女性近 2 週嘔吐、腹痛漸增而至急診；糖尿病 10 多年，一個月前腎功能正常，用 metformin 1.5 g、losartan 50 mg、simvastatin 20 mg。Na 139、K 4.9、Cl 103、glucose 216、Ca 8、Cr 6.5、pH 7.0、HCO3 4.0、PCO2 14，尿液無異常。最可能的診斷？",
+   "options": [
+    "diabetic ketoacidosis",
+    "rhabdomyolysis",
+    "lactic acidosis",
+    "type 4 renal tubular acidosis"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。血糖 216 不高、無酮體證據。",
+    "錯。",
+    "**正確**。用 metformin + 急性腎衰竭 + 嚴重高陰離子間隙代謝性酸中毒 → 乳酸中毒。",
+    "錯。RTA 是正常陰離子間隙。"
+   ],
+   "explain": "考點：陰離子間隙 = 139 − 103 − 4 = 32 → 高陰離子間隙；用 metformin 又酸中毒一定要想到乳酸中毒。"
+  },
+  {
+   "id": "dm-treatment-fc9",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "下列何種降血糖藥物，最容易發生低血糖的副作用？",
+   "options": [
+    "DPP-4 抑制劑",
+    "SGLT2 抑制劑",
+    "meglitinide",
+    "GLP-1 受體促進劑"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。meglitinide 刺激胰島素分泌。",
+    "錯。"
+   ],
+   "explain": "考點：促胰島素分泌劑（SU、meglitinide）低血糖風險高；DPP-4i、SGLT2i、GLP-1RA 單用不易低血糖。"
+  },
+  {
+   "id": "dm-treatment-fc10",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "有關糖尿病口服藥物的敘述，何者錯誤？",
+   "options": [
+    "Metformin 單獨使用不太會引起低血糖，其最嚴重的副作用為乳酸血症",
+    "Thiazolidinediones 及 DPP-4 inhibitors 可能會引起心臟衰竭",
+    "Dapagliflozin 及 empagliflozin 屬於胰島素增敏劑",
+    "Acarbose 的作用機轉為抑制腸道的碳水化合物消化與吸收"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確：TZD；saxagliptin 研究顯示可能增加心衰竭住院。",
+    "**錯誤（本題答案）**。dapagliflozin、empagliflozin 是 **SGLT2 抑制劑**。",
+    "正確。"
+   ],
+   "explain": "考點：胰島素增敏劑 = metformin、TZD。"
+  },
+  {
+   "id": "dm-treatment-fc11",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "下列哪一種口服降血糖藥可能引起乳酸血症？",
+   "options": [
+    "metformin",
+    "sitagliptin",
+    "pioglitazone",
+    "acarbose"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：metformin 最嚴重副作用 = 乳酸中毒。"
+  },
+  {
+   "id": "dm-treatment-fc12",
+   "type": "single",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "下列口服降血糖藥物中，不會引起體重增加的是哪一種？",
+   "options": [
+    "glyburide",
+    "metformin",
+    "pioglitazone",
+    "repaglinide"
+   ],
+   "answer": 1,
+   "why": [
+    "會變胖：SU。",
+    "**不會（本題答案）**。metformin 體重中性或略降。",
+    "會變胖：TZD。",
+    "會變胖：meglitinide。"
+   ],
+   "explain": "考點：會變胖——SU、meglitinide、TZD、胰島素；減重——SGLT2i、GLP-1RA。"
+  },
+  {
+   "id": "dm-treatment-fc13",
+   "type": "single",
+   "tag": "胰島素",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "有關 basal-bolus 胰島素注射法的敘述，何者最適當？",
+   "options": [
+    "三餐注射短效或速效的胰島素，並每日給與一次長效型的胰島素注射",
+    "三餐給與預混型的胰島素，並於睡前給與一次長效型的胰島素注射",
+    "每天給與一次超長效的胰島素注射",
+    "每天給與四次速效型的胰島素注射"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。每日一次長效（basal）＋三餐前短效或速效（bolus）。",
+    "錯。",
+    "錯。只有基礎。",
+    "錯。沒有基礎。"
+   ],
+   "explain": "考點：basal-bolus 最接近生理分泌。"
+  },
+  {
+   "id": "dm-treatment-fc14",
+   "type": "single",
+   "tag": "胰島素",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "有關胰島素製劑與使用的敘述，何者正確？",
+   "options": [
+    "中長效型胰島素製劑包含 detemir、glargine 及 lispro",
+    "短效型胰島素注射提供基礎胰島素的需求",
+    "預混型胰島素含有魚精蛋白可加速胰島素的吸收與作用",
+    "第 1 型糖尿病病人需仰賴胰島素的注射來控制血糖並預防酮酸血症的發生"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。lispro 是**速效**。",
+    "錯。基礎需求由**長效**提供。",
+    "錯。魚精蛋白**延緩**吸收。",
+    "**正確**。"
+   ],
+   "explain": "考點：長效 = glargine、detemir、degludec；速效 = lispro、aspart、glulisine。"
+  },
+  {
+   "id": "dm-treatment-n01",
+   "type": "single",
+   "tag": "生活型態",
+   "sec": 2,
+   "source": "自編",
+   "stem": "第一型糖尿病人準備運動，測得血糖 280 mg/dL、尿酮陽性。最適當的建議？",
+   "options": [
+    "延後運動",
+    "照常運動，運動會降血糖",
+    "先吃碳水化合物再運動",
+    "加打速效胰島素後立即運動",
+    "改做阻力運動即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血糖 > 250 且有酮體 → 延後運動。",
+    "錯。胰島素不足時運動會讓血糖與酮體更高。",
+    "錯。血糖 < 90 才需先吃碳水。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：第一型運動——監測血糖；> 250 合併酮體延後；< 90 先吃碳水；運動前後減少胰島素。"
+  },
+  {
+   "id": "dm-treatment-n02",
+   "type": "single",
+   "tag": "生活型態",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下列何者是劇烈運動的相對禁忌？",
+   "options": [
+    "未治療的增殖性視網膜病變",
+    "第二型糖尿病合併肥胖",
+    "輕度周邊神經病變",
+    "HbA1c 8%",
+    "使用 metformin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血壓急升 → 玻璃體出血、視網膜剝離。",
+    "錯。正需要運動。",
+    "錯。要注意足部，但不是劇烈運動禁忌。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：運動建議——每週 150 分鐘中等強度有氧，分散至少 3 天。"
+  },
+  {
+   "id": "dm-treatment-n03",
+   "type": "single",
+   "tag": "血糖監測",
+   "sec": 3,
+   "source": "自編",
+   "stem": "洗腎病人 HbA1c 5.8%，但自我監測血糖常在 200 以上。最適當的處置？",
+   "options": [
+    "HbA1c 在洗腎、EPO 治療時不準，改用果糖胺或糖化白蛋白評估",
+    "相信 HbA1c，血糖控制良好",
+    "改測 OGTT",
+    "加驗 C-peptide 即可",
+    "增加 HbA1c 檢查頻率為每月一次"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。尿毒症、洗腎、EPO、網狀紅血球增加會讓 HbA1c 偏差。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HbA1c 不準——貧血、血紅素病變、輸血、尿毒症與洗腎、EPO → 改用果糖胺或糖化白蛋白（2–4 週）。"
+  },
+  {
+   "id": "dm-treatment-i01",
+   "type": "single",
+   "tag": "血糖監測",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖 D 是各種胰島素的作用曲線。哪一類最適合當作 basal-bolus 中的「基礎（basal）」？",
+   "options": [
+    "幾乎沒有高峰、可平穩維持一整天的長效胰島素（glargine、degludec）",
+    "最快到達高峰的速效胰島素",
+    "短效 regular insulin",
+    "NPH",
+    "預混型胰島素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。沒有峰 → 模仿空腹的基礎分泌、夜間低血糖較少。",
+    "錯。速效快進快出，當餐前（bolus）。",
+    "錯。",
+    "錯。NPH 4–10 小時有峰 → 夜間低血糖較多。",
+    "錯。"
+   ],
+   "explain": "考點：沒有峰的長效當基礎，快進快出的速效當餐前；CGM 目標範圍（70–180）時間 > 70%、< 70 的時間 < 4%。\n**看圖**：**C**：一條 CGM 報告的長條，**綠色 70–180 mg/dL 的時間（TIR）要 > 70%**；黃色 > 180 要 < 25%、橘色 > 250 要 < 5%；紅色 **< 70 要 < 4%、< 54 要 < 1%**。**D**：橫軸時間、縱軸血中胰島素濃度——**速效**（藍）最快到峰、3–5 小時消失；**短效 regular**（綠）峰較晚；**NPH**（黑虛線）4–10 小時有峰；**glargine**（粉紅）、**degludec**（深綠）幾乎**沒有峰、平平的維持一整天以上**。",
+   "img": [
+    {
+     "src": "figures/dm-treatment/h416-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "dm-treatment-n04",
+   "type": "single",
+   "tag": "第二型糖尿病的用藥流程",
+   "sec": 5,
+   "source": "自編",
+   "stem": "60 歲第二型糖尿病人，HbA1c 7.4%，已用 metformin，兩年前心肌梗塞並有 HFrEF。下一步加哪一類最適當？",
+   "options": [
+    "SGLT2 抑制劑",
+    "Sulfonylurea",
+    "Pioglitazone",
+    "Saxagliptin",
+    "Acarbose"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。有心衰竭 → SGLT2i（控糖兼減少心衰竭住院）。",
+    "錯。低血糖、變胖，沒有心血管好處。",
+    "錯。增加心衰竭風險。",
+    "錯。可能增加心衰竭住院。",
+    "錯。"
+   ],
+   "explain": "考點：先問有沒有 ASCVD、心衰竭、CKD——有就不論 HbA1c 優先 SGLT2i 或 GLP-1RA。"
+  },
+  {
+   "id": "dm-treatment-n05",
+   "type": "single",
+   "tag": "第二型糖尿病的用藥流程",
+   "sec": 5,
+   "source": "自編",
+   "stem": "新診斷第二型糖尿病，口渴多尿、體重減輕，HbA1c 11.5%、血糖 350 mg/dL，無酮酸中毒。何者最適當？",
+   "options": [
+    "考慮直接開始胰島素，快速解除糖毒性",
+    "只用 metformin 單一藥物",
+    "先飲食控制 3 個月再評估",
+    "只用 DPP-4 抑制劑",
+    "先做 OGTT 確診"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。有症狀或 HbA1c > 10%、血糖 ≥ 300 → 考慮胰島素；糖毒性解除後可能停掉胰島素。",
+    "錯。單一口服藥難以達標。",
+    "錯。",
+    "錯。",
+    "錯。已確診。"
+   ],
+   "explain": "考點：嚴重高血糖起始治療——胰島素；輕度（FPG 126–199）單一口服藥通常有效。"
+  },
+  {
+   "id": "dm-treatment-n06",
+   "type": "single",
+   "tag": "住院病人的血糖管理",
+   "sec": 7,
+   "source": "自編",
+   "stem": "ICU 插管病人的血糖目標？",
+   "options": [
+    "140–180 mg/dL",
+    "80–110 mg/dL",
+    "70–100 mg/dL",
+    "< 250 mg/dL",
+    "200–250 mg/dL"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。NICE-SUGAR：壓到 81–108 死亡率較高、嚴重低血糖較多。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：重症 140–180；住院血糖不要壓太低。"
+  },
+  {
+   "id": "dm-treatment-n07",
+   "type": "single",
+   "tag": "住院病人的血糖管理",
+   "sec": 7,
+   "source": "自編",
+   "stem": "DKA 恢復後要把 IV 胰島素點滴改成皮下注射，何者正確？",
+   "options": [
+    "停點滴前 2–4 小時先打長效胰島素",
+    "停掉點滴後等血糖升高再打",
+    "只用 sliding scale 速效即可",
+    "改用口服 SGLT2 抑制劑",
+    "停點滴同時開始口服 sulfonylurea"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。避免胰島素空窗 → 再發 DKA。",
+    "錯。",
+    "錯。只用 sliding scale 不夠。",
+    "錯。SGLT2i 住院應停（正常血糖 DKA）。",
+    "錯。"
+   ],
+   "explain": "考點：非 ICU 住院胰島素 = 基礎 + 餐前 + 校正；口服藥入院就停。"
+  },
+  {
+   "id": "dm-treatment-n08",
+   "type": "single",
+   "tag": "特殊族群：懷孕、老人",
+   "sec": 8,
+   "source": "自編",
+   "stem": "已有糖尿病的女性計畫懷孕，用藥何者需要調整？",
+   "options": [
+    "停 statin，ACEI／ARB 換成 labetalol 或 methyldopa",
+    "繼續 ACEI 保護腎臟",
+    "停胰島素改口服藥",
+    "HbA1c 目標放寬到 8%",
+    "不需調整"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。ACEI／ARB 致畸胎。",
+    "錯。懷孕以胰島素為主。",
+    "錯。孕前 HbA1c 目標 < 6.5%；受孕時控制差畸形風險增加 4–10 倍。",
+    "錯。"
+   ],
+   "explain": "考點：懷孕——胰島素首選（RI、lispro、aspart、NPH、detemir）；血糖目標更嚴格。"
+  },
+  {
+   "id": "dm-treatment-c01",
+   "type": "case",
+   "tag": "住院病人的血糖管理",
+   "sec": 7,
+   "source": "自編題組",
+   "title": "題組：住院血糖",
+   "stem": "68 歲第二型糖尿病女性（體重 55 kg），平常用 metformin、glimepiride、empagliflozin，HbA1c 8.2%。因肺炎住院，食慾差，預計做胸部 CT 顯影。",
+   "steps": [
+    {
+     "stem": "入院時口服降血糖藥怎麼處理？",
+     "options": [
+      "全部停用，改胰島素",
+      "全部照常",
+      "只停 metformin",
+      "只停 empagliflozin",
+      "把 glimepiride 加倍"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "入院就停：禁食時 SU → 低血糖；SGLT2i → 正常血糖 DKA；顯影或不穩定 → metformin 乳酸中毒；穩定後、出院前再恢復。"
+    },
+    {
+     "stem": "胰島素處方怎麼開？",
+     "options": [
+      "長效基礎 + 餐前速效 + 校正劑量",
+      "只用 sliding scale（血糖高才打）",
+      "只打長效、不監測",
+      "IV 胰島素點滴到出院",
+      "不需胰島素"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。只用 sliding scale 不夠。",
+      "錯。",
+      "錯。非 ICU、病情穩定不需要。",
+      "錯。"
+     ],
+     "explain": "非 ICU 目標 140–180；校正量依體型：瘦（胰島素敏感）每高於目標 50 mg/dL 打 1 單位。"
+    },
+    {
+     "stem": "住院第 4 天開始吃不下、腎功能變差，最需要提防？",
+     "options": [
+      "低血糖，預先減少胰島素",
+      "高血糖，胰島素加倍",
+      "DKA",
+      "乳酸中毒",
+      "高血鉀"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。metformin 已停。",
+      "錯。"
+     ],
+     "explain": "胰島素需求下降的時機：腎功能變差、類固醇減量、營養中斷（禁食、管灌、TPN）。"
+    }
+   ]
+  },
+  {
+   "id": "dm-treatment-f01",
+   "type": "flash",
+   "tag": "治療目標與全面照護",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "HbA1c 目標？",
+   "back": "一般 **< 7%**；**80 歲以上放寬（FC 7.5–8.5%）**，避免低血糖；懷孕更嚴格（< 6.0–6.5%）。"
+  },
+  {
+   "id": "dm-treatment-f02",
+   "type": "flash",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "易低血糖、會變胖的口服藥？",
+   "back": "**SU、meglitinide**（刺激胰島素分泌）；TZD 也會變胖但不低血糖。不易低血糖：metformin、DPP-4i、SGLT2i、GLP-1RA、acarbose。"
+  },
+  {
+   "id": "dm-treatment-f03",
+   "type": "flash",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Metformin 重點？",
+   "back": "減少肝臟糖質新生；**第一線**；單用不易低血糖、不變胖；**乳酸中毒**（腎差、顯影、缺氧）；長期 **B12 缺乏**。"
+  },
+  {
+   "id": "dm-treatment-f04",
+   "type": "flash",
+   "tag": "非胰島素藥物",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "各藥特殊副作用？",
+   "back": "TZD → **心衰竭、水腫**；SGLT2i → 泌尿生殖道感染、**正常血糖 DKA**、減重；saxagliptin → 心衰竭住院；acarbose → 脹氣，降**餐後**血糖。"
+  },
+  {
+   "id": "dm-treatment-f05",
+   "type": "flash",
+   "tag": "第二型糖尿病的用藥流程",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "心腎共病怎麼選藥？",
+   "back": "**ASCVD → GLP-1RA 或 SGLT2i**；**心衰竭 → SGLT2i**；**CKD → SGLT2i（eGFR ≥ 20）或 GLP-1RA**；減重 → GLP-1RA、tirzepatide。"
+  },
+  {
+   "id": "dm-treatment-f06",
+   "type": "flash",
+   "tag": "胰島素",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "胰島素分類？",
+   "back": "速效 **lispro、aspart、glulisine**；短效 RI；中效 **NPH**（有峰）；長效 **glargine、detemir、degludec**（無峰）；protamine 延緩吸收。"
+  },
+  {
+   "id": "dm-treatment-f07",
+   "type": "flash",
+   "tag": "住院病人的血糖管理",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "住院血糖目標？",
+   "back": "重症 **140–180**；非重症 140–180（ADA 2026：100–180）；手術前後 80–180；**不要壓太低（NICE-SUGAR）**。"
+  }
+ ]
+}
