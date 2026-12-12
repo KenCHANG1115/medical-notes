@@ -1,0 +1,659 @@
+{
+ "id": "hepatitis-acute-viral",
+ "note": "hepatitis-acute-viral",
+ "title": "Viral Hepatitis (一)：急性病毒性肝炎與血清學判讀",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hepatitis-acute-viral-fc1",
+   "type": "single",
+   "tag": "各病毒重點",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "關於 B 肝病毒的基因型，何者錯誤？",
+   "options": [
+    "至少 8 個亞型與 10 種基因型 A–J",
+    "臨床病程嚴重度與病毒亞型有關",
+    "基因型 B 比 C、D 肝硬化與肝癌風險較低",
+    "基因型 A 較易 HBsAg 或 HBeAg 消失"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。臨床病程與**亞型無關**；**基因型**才有影響。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：基因型 C 比 B 更易肝硬化與肝癌；基因型 A 較易 HBeAg、HBsAg 消失。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc2",
+   "type": "single",
+   "tag": "各病毒重點",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "下列有關 E 型肝炎之敘述，何者錯誤？",
+   "options": [
+    "E 型肝炎病毒主要是經口糞途徑傳染，潛伏期約 24 週",
+    "感染急性 E 型肝炎患者，大多數預後良好，極少數患者感染後可能併發猛爆性肝衰竭（fulminant hepatic failure）",
+    "E 型肝炎病毒 IgM 抗體（IgM anti-HEV）為診斷急性 E 型肝炎的血清標記",
+    "感染急性 E 型肝炎之患者會完全痊癒，只有少數免疫功能嚴重受損之患者會演變成慢性 E 型肝炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。潛伏期 14–60 天（平均約 40 天），不是 24 週。",
+    "正確。",
+    "正確。",
+    "正確：免疫低下者可慢性化。"
+   ],
+   "explain": "考點：E 肝孕婦猛爆性肝炎比例高（10–20%）。 FC 詳解：平均 26–42 天）——不是 24 週\n- 孕婦感染 E 肝猛爆性比例高（**10–20%**）"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc3",
+   "type": "single",
+   "tag": "各病毒重點",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "有關 B 型肝炎病毒的敘述，下列何者錯誤？",
+   "options": [
+    "帶原者周邊血液中，數量最多的是 22 nm 大小的病毒顆粒，外觀為球形或長絲狀",
+    "42 nm 大小的病毒顆粒，為雙外殼結構，分別為表面（surface）及核心（core）蛋白，數量僅有 22 nm 病毒顆粒的 1/100 到 1/1,000",
+    "病毒的核衣殼（nucleocapsid）大小為 27 nm，具有表面抗原（HBsAg），病毒 DNA 和 DNA 聚合酶",
+    "B 型肝炎病毒的 e 抗原（HBeAg），包含部分核前（precore）區蛋白及導引至內質網的訊號區"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：22 nm HBsAg 顆粒，沒有 DNA。",
+    "正確。",
+    "**錯誤（本題答案）**。27 nm 核衣殼表面是 **HBcAg**，不是 HBsAg。",
+    "正確：precore 突變就做不出 HBeAg。"
+   ],
+   "explain": "考點：42 nm 完整病毒 = Dane 顆粒。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc4",
+   "type": "single",
+   "tag": "各病毒重點",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "有關 B 型肝炎病毒的變異（variants），下列何者錯誤？",
+   "options": [
+    "核前區 G1896A 變異與 e 抗原陰性有關，較不會出現在基因型 A 的 B 型肝炎病毒",
+    "表面抗原 145 氨基酸 glycine 變異成 arginine 的 B 型肝炎病毒，會出現在表面抗體（anti-HBs）陽性的個案中",
+    "Core-promoter 的變異，可以導致病毒複製增加及快速進展肝硬化",
+    "B 型肝炎聚合酶 YMDD 區的變異，與自然演化有關"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：逃脫突變（打過疫苗仍感染）。",
+    "正確。",
+    "**錯誤（本題答案）**。YMDD 變異與 **lamivudine 抗藥性**有關。"
+   ],
+   "explain": "考點：precore 變異 → HBeAg 陰性但病毒活躍。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc5",
+   "type": "single",
+   "tag": "臨床表現、檢驗與鑑別診斷",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "45 歲女性病患來門診時，主訴疲倦（malaise），鞏膜泛黃（icteric sclera），急診檢驗資料顯示血清 albumin level：3.6 g/dL（reference value > 3.5），total bilirubin level：5.6 mg/dL（reference value < 1.0），direct bilirubin level：2.4 mg/dL（reference value < 0.3），ALT level 1,240 U/L（reference value < 40），AST level 1,380 U/L（reference value < 40），ALP level 89 U/L（reference value < 100），PT INR 1.6（reference value 0.9~1.1）。以下何項訊息對病情診斷沒有幫助？",
+   "options": [
+    "藥物史（drug history）",
+    "抽菸史（smoking history）",
+    "過去肝炎病史（previous hepatitis history）",
+    "接觸危險行為史（exposure to risk behavior history）"
+   ],
+   "answer": 1,
+   "why": [
+    "有幫助。",
+    "**沒有幫助（本題答案）**。",
+    "有幫助。",
+    "有幫助：注射、性。"
+   ],
+   "explain": "考點：ALT ≥ 1000 → 病毒性肝炎、藥物（acetaminophen）、缺血性肝炎、總膽管結石剛阻塞；INR 1.6 → 合成功能受損，注意猛爆性。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc1005",
+   "type": "single",
+   "tag": "臨床表現、檢驗與鑑別診斷",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "45 歲女性病患來門診時，主訴疲倦（malaise），鞏膜泛黃（icteric sclera），急診檢驗資料顯示血清 albumin level：3.6 g/dL（reference value > 3.5），total bilirubin level：5.6 mg/dL（reference value < 1.0），direct bilirubin level：2.4 mg/dL（reference value < 0.3），ALT level 1,240 U/L（reference value < 40），AST level 1,380 U/L（reference value < 40），ALP level 89 U/L（reference value < 100），PT INR 1.6（reference value 0.9~1.1）。進一步進行檢測，以下那些檢測與臆斷方向是不合理的？",
+   "options": [
+    "急性 B 型肝炎是可能診斷之一，建議檢測 HBsAg 與 IgG anti-HBc",
+    "臺灣為 B 型肝炎盛行國家，慢性 B 型肝炎急性發作相當常見，需列入鑑別診斷，未來 PT INR 恢復正常之後，肝穿刺檢查可幫助判斷",
+    "急性 C 型肝炎為可能診斷之一，建議檢測 anti-HCV，若呈現陽性反應，可進一步檢測 HCV RNA",
+    "患者 ALP 數值在正常範圍之內，因急性膽道阻塞而引起肝炎的機會並不大"
+   ],
+   "answer": 0,
+   "why": [
+    "**不合理（本題答案）**。急性 B 肝要驗 **IgM** anti-HBc。",
+    "合理。",
+    "合理。",
+    "合理：ALP 正常 → 急性膽道阻塞可能性低。"
+   ],
+   "explain": "考點：急性肝炎第一步 = HBsAg、IgM anti-HAV、IgM anti-HBc、anti-HCV（± HCV RNA）。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc6",
+   "type": "single",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "B 肝感染後的血清學反應，何者錯誤？",
+   "options": [
+    "最早出現的是 HBsAg，多在感染後 8–12 週",
+    "HBsAg 比轉胺酶上升與症狀早 2–6 週",
+    "isolated anti-HBc 可見於急性感染或隱匿性 B 肝",
+    "急性感染時 IgM anti-HBc 在 HBsAg 出現 4 週後才測得到"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確：空窗期或隱匿性。",
+    "**錯誤（本題答案）**。IgM anti-HBc 在 HBsAg 出現後 **1–2 週**就測得到。"
+   ],
+   "explain": "考點：HBsAg → IgM anti-HBc → HBsAg 消失 → 空窗期（只有 anti-HBc）→ anti-HBs。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc7",
+   "type": "single",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "32 歲女性全身搔癢、膚色變黑；總／直接膽紅素 3.8/2.9、ALT 235、ALP 312，超音波無特殊。下列何者對診斷沒有幫助？",
+   "options": [
+    "HBsAg",
+    "anti-HAV IgG",
+    "抗粒線體抗體",
+    "ANA"
+   ],
+   "answer": 1,
+   "why": [
+    "有幫助。",
+    "**沒有幫助（本題答案）**。IgG 只代表曾經感染或打過疫苗；急性 A 肝看 IgM。",
+    "有幫助：原發性膽汁性膽管炎。",
+    "有幫助：自體免疫性肝炎。"
+   ],
+   "explain": "考點：膽汁滯留型肝炎鑑別——病毒、PBC、AIH、藥物。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc8",
+   "type": "single",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "有關解讀下表個案之 B 型肝炎血清標誌，何者敘述錯誤？",
+   "options": [
+    "個案 1 可以是 e 抗原（HBeAg）陰性慢性 B 型肝炎或是急性 B 型肝炎感染的後期",
+    "個案 2 仍然屬於慢性 B 型肝炎帶原",
+    "個案 3 屬於過往的 B 型肝炎感染，目前不可能偵測到病毒存在",
+    "個案 4 可以是 B 型肝炎疫苗注射後或是假陽性"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：HBeAg 陰性慢性 B 肝或急性後期。",
+    "正確：異亞型 anti-HBs，仍是帶原。",
+    "**錯誤（本題答案）**。只有 anti-HBc 也可能是低量帶原或急性後期 → 可能測得到病毒。",
+    "正確：疫苗。"
+   ],
+   "explain": "考點：isolated anti-HBc——過去感染（最常見）、空窗期、隱匿性 B 肝、偽陽性。",
+   "img": [
+    {
+     "src": "figures/hepatitis/fc-109-q-hbv-table.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-acute-viral-fc9",
+   "type": "single",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "下列解讀 B 型肝炎血清標誌之敘述，何者錯誤？",
+   "options": [
+    "IgM anti-HBc 可以用來分辨急性或慢性 B 型肝炎",
+    "rheumatoid factor（RF）high titer 時，IgM anti-HBc 有假陽性的可能",
+    "慢性 B 型肝炎急性發作（acute reactivation of chronic hepatitis B）時，IgM anti-HBc 可以出現陽性反應",
+    "antinuclear antibody（ANA）high titer 時，IgM anti-HBc 有假陽性的可能"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確：所以不一定能靠 IgM anti-HBc 分辨。",
+    "**錯誤（本題答案）**。偽陽性來自 **RF**，不是 ANA。"
+   ],
+   "explain": "考點：IgM anti-HBc 陽性 = 急性感染或慢性急性發作。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc10",
+   "type": "single",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "42 歲女性 HBsAg 陽性、anti-HBs 也陽性，最合理的判斷？",
+   "options": [
+    "此病人仍為 B 型肝炎帶原者",
+    "此病人非 B 型肝炎帶原者，因為已有陽性之 anti-HBs",
+    "實驗檢驗錯誤，HBsAg 與 anti-HBs 不可能均為陽性",
+    "宜加作 anti-HBc antibody（anti-HBc），才可作判定"
+   ],
+   "answer": 0,
+   "why": [
+    "**最合理（本題答案）**。異亞型、沒有中和力的 anti-HBs，仍是帶原者。",
+    "錯。",
+    "錯。5–10% 慢性 B 肝可同時陽性。",
+    "錯。"
+   ],
+   "explain": "考點：不代表即將清除 HBsAg。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc11",
+   "type": "single",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "40 歲男性，因全身倦怠而就醫，其抽血結果為 AST：315 IU/L（正常 10~42）；ALT：398 IU/L（正常 10~40），anti-HAV IgM(+)，HBsAg(+)，anti-HBc IgG(+)，anti-HBc IgM(-)，anti-HBe Ag(+)，anti-HCV(-)，則可能診斷為：",
+   "options": [
+    "慢性 A 型肝炎",
+    "B 型肝炎帶原合併急性 A 型肝炎",
+    "B 型肝炎帶原合併急性 C 型肝炎",
+    "急性 A 型肝炎合併急性 B 型肝炎"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。A 肝不會慢性化。",
+    "**正確**。HBsAg+、IgG anti-HBc+、IgM anti-HBc− = 慢性 B 肝；IgM anti-HAV+ = 急性 A 肝。",
+    "錯。anti-HCV 陰性。",
+    "錯。IgM anti-HBc 陰性。"
+   ],
+   "explain": "考點：慢性 B 肝（與 C 肝）病人建議打 A 肝疫苗。"
+  },
+  {
+   "id": "hepatitis-acute-viral-fc13",
+   "type": "single",
+   "tag": "治療與預防",
+   "sec": 7,
+   "source": "FC 113 年",
+   "stem": "下列何種族群最不需要加強篩檢 B 型肝炎？",
+   "options": [
+    "懷孕婦女",
+    "女女性行為者",
+    "C 型肝炎感染者",
+    "接受免疫抑制劑治療者"
+   ],
+   "answer": 1,
+   "why": [
+    "需要：預防垂直感染。",
+    "**最不需要（本題答案）**。",
+    "需要：共同感染。",
+    "需要：再活化風險。"
+   ],
+   "explain": "考點：篩檢對象——孕婦、高流行地區出生、MSM、注射藥癮、HIV 或 HCV、免疫抑制或化療前、家人帶原、洗腎。"
+  },
+  {
+   "id": "hepatitis-acute-viral-n01",
+   "type": "single",
+   "tag": "五種肝炎病毒總覽",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列肝炎病毒中，哪一個是 DNA 病毒？",
+   "options": [
+    "B 型",
+    "A 型",
+    "C 型",
+    "D 型",
+    "E 型"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：糞口傳染 A、E 不會慢性化；B、C、D 經血液、性、垂直；D 肝需要 B 肝（外殼是 HBsAg）。"
+  },
+  {
+   "id": "hepatitis-acute-viral-n02",
+   "type": "single",
+   "tag": "致病機轉、病理與肝外表現",
+   "sec": 3,
+   "source": "自編",
+   "stem": "慢性 B 肝病人出現蛋白尿，腎切片最可能？",
+   "options": [
+    "膜性腎病（MGN）",
+    "微小病變",
+    "IgA 腎病",
+    "局部節段腎絲球硬化",
+    "急性間質性腎炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也可 MPGN。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：B 肝肝外表現——血清病樣、結節性多動脈炎、MGN、MPGN；C 肝——混合型冷凝球蛋白血症、MPGN。"
+  },
+  {
+   "id": "hepatitis-acute-viral-i01",
+   "type": "single",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖為急性 B 肝的血清標記變化。在 HBsAg 消失、anti-HBs 尚未出現的「空窗期」，要靠哪一個標記才能診斷急性感染？",
+   "options": [
+    "IgM anti-HBc",
+    "HBeAg",
+    "HBsAg",
+    "Anti-HBs",
+    "IgG anti-HAV"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。已消失。",
+    "錯。已消失。",
+    "錯。尚未出現。",
+    "錯。"
+   ],
+   "explain": "考點：HBsAg 最早（比 ALT 早 2–6 週）→ IgM anti-HBc 在 HBsAg 出現後 1–2 週。\n**看圖**：（橫軸：暴露後週數）\n- **HBsAg（紅）最先出現**，約第 4 週起，高峰 12–16 週，**約 24 週前消失**\n- **IgM anti-HBc（虛線）緊跟在 HBsAg 後面**（1–2 週），**IgG anti-HBc** 持續終身\n- **HBeAg 很早出現、短暫**，之後轉成 **anti-HBe**\n- **ALT 上升與黃疸**在 HBsAg 出現後才來\n- **anti-HBs（綠）最晚**，HBsAg 消失後數週才出現——中間的空檔就是**空窗期**",
+   "img": [
+    {
+     "src": "figures/hepatitis/h350-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-acute-viral-i02",
+   "type": "single",
+   "tag": "治療與預防",
+   "sec": 7,
+   "source": "自編",
+   "stem": "下圖為某病人感染 C 型肝炎後的檢驗變化：anti-HCV 與 HCV RNA 持續陽性超過 10 年、ALT 起伏。這代表？",
+   "options": [
+    "慢性 C 肝：anti-HCV 不是保護性抗體",
+    "已痊癒，anti-HCV 有保護力",
+    "急性 C 肝會自行清除",
+    "偽陽性",
+    "A 肝合併感染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。多數（約 85%）慢性化。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急性 C 肝 Harrison——及早給 8–12 週 DAA。\n**看圖**：**HCV RNA（藍）最先出現**——比 ALT 上升與 anti-HCV（綠）都早；之後 **anti-HCV 與 HCV RNA 持續陽性**，**ALT 呈波動起伏**（有時正常、有時上升）。",
+   "img": [
+    {
+     "src": "figures/hepatitis/h350-7.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-acute-viral-n03",
+   "type": "single",
+   "tag": "預後、猛爆性肝炎與慢性化",
+   "sec": 6,
+   "source": "自編",
+   "stem": "猛爆性肝炎病人的檢驗演變，何者最符合「肝臟壞死殆盡」？",
+   "options": [
+    "轉胺酶下降但膽紅素上升、INR 延長",
+    "轉胺酶與膽紅素都下降",
+    "ALP 明顯上升",
+    "白蛋白上升",
+    "INR 縮短"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肝性腦病變 + 凝血異常、肝臟變小 → 轉肝臟移植中心；風險：E 肝孕婦、B + D 同時感染、高齡。"
+  },
+  {
+   "id": "hepatitis-acute-viral-n04",
+   "type": "single",
+   "tag": "預後、猛爆性肝炎與慢性化",
+   "sec": 6,
+   "source": "自編",
+   "stem": "35 歲健康成人急性 B 肝，黃疸、ALT 1500，INR 1.2、意識清楚。最適當處置？",
+   "options": [
+    "支持療法、追蹤，不需抗病毒藥",
+    "立即 entecavir",
+    "干擾素",
+    "HBIG",
+    "肝臟移植評估"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。抗病毒藥不能縮短病程。",
+    "錯。只用於重症或猛爆性。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：慢性化與感染年齡有關——新生兒約 90%、成人約 1–5%。"
+  },
+  {
+   "id": "hepatitis-acute-viral-n05",
+   "type": "single",
+   "tag": "治療與預防",
+   "sec": 7,
+   "source": "自編",
+   "stem": "HBsAg 陽性的孕婦，HBV DNA 3,000,000 IU/mL。何者正確？",
+   "options": [
+    "懷孕第 28–32 週起 tenofovir；新生兒出生 24 小時內 HBIG＋第一劑疫苗",
+    "只給新生兒疫苗即可",
+    "剖腹產就能預防",
+    "禁止哺乳",
+    "產後才開始抗病毒藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HBV DNA > 200,000 IU/mL → 孕期抗病毒藥。"
+  },
+  {
+   "id": "hepatitis-acute-viral-n06",
+   "type": "single",
+   "tag": "治療與預防",
+   "sec": 7,
+   "source": "自編",
+   "stem": "（現行版，改寫自 FC 107 年題組）HBsAg 陰性、anti-HCV 新近轉陽，一個月前曾接受不安全注射，HCV RNA 陽性。依 Harrison，治療原則？",
+   "options": [
+    "及早給 8–12 週 DAA 完整療程",
+    "先觀察 3–4 個月再決定",
+    "長效干擾素合併 ribavirin",
+    "不需治療，必定自行痊癒",
+    "給 HBIG"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不再等待自行清除。",
+    "錯。干擾素時代的做法。",
+    "錯。",
+    "錯。有黃疸者較易清除，但多數慢性化。",
+    "錯。"
+   ],
+   "explain": "考點：anti-HCV 不是保護性抗體。"
+  },
+  {
+   "id": "hepatitis-acute-viral-n07",
+   "type": "single",
+   "tag": "治療與預防",
+   "sec": 7,
+   "source": "自編",
+   "stem": "（現行版，改寫自 FC 103 年）沒有 A 肝抗體的成人兩週後要去 A 肝流行區。依 Harrison，最適當預防？",
+   "options": [
+    "A 肝疫苗（出國前預防以疫苗為主）",
+    "只注意飲食衛生",
+    "只給免疫球蛋白",
+    "回國後再打",
+    "不需預防"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。暴露後與出國前預防都以疫苗取代免疫球蛋白。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：A 肝疫苗不活化、滿 12 個月、2 劑間隔 6 個月；6–11 個月嬰兒出國可打 1 劑（不算常規劑次）。"
+  },
+  {
+   "id": "hepatitis-acute-viral-c01",
+   "type": "case",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：急性肝炎血清學",
+   "stem": "28 歲男性一週前開始倦怠、噁心、茶色尿，ALT 1,850、總膽紅素 6.2、INR 1.1。三個月前有多重性伴侶。",
+   "steps": [
+    {
+     "stem": "第一步要驗？",
+     "options": [
+      "HBsAg、IgM anti-HAV、IgM anti-HBc、anti-HCV",
+      "只驗 HBsAg",
+      "IgG anti-HAV",
+      "HBV DNA 定量即可",
+      "肝切片"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "急性肝炎的第一步血清學組合。"
+    },
+    {
+     "stem": "結果：HBsAg+、IgM anti-HBc+、IgM anti-HAV−、anti-HCV−。診斷？",
+     "options": [
+      "急性 B 型肝炎",
+      "慢性 B 肝帶原",
+      "急性 A 肝",
+      "過去感染",
+      "疫苗反應"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。慢性急性發作也可 IgM 陽性，但本例近期有危險行為、無既往史。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "IgM anti-HBc 陽性 → 急性感染（或慢性急性發作）。"
+    },
+    {
+     "stem": "伴侶應如何處置？",
+     "options": [
+      "驗 HBsAg／anti-HBs；未接種者給 HBIG＋疫苗",
+      "不需處理",
+      "只給抗生素",
+      "給 A 肝疫苗",
+      "給 entecavir 預防"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "暴露後未接種者 → HBIG＋疫苗。"
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-acute-viral-f01",
+   "type": "flash",
+   "tag": "五種肝炎病毒總覽",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "五種肝炎病毒傳染途徑與慢性化？",
+   "back": "**A、E 糞口**（E 肝僅免疫低下會慢性）；**B、C、D 血液、性、垂直**；只有 **B 是 DNA**；D 需要 B。"
+  },
+  {
+   "id": "hepatitis-acute-viral-f02",
+   "type": "flash",
+   "tag": "各病毒重點",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "B 肝病毒顆粒？",
+   "back": "**42 nm Dane 顆粒**（完整）；**22 nm HBsAg 顆粒血中最多**（無 DNA）；27 nm 核衣殼 = **HBcAg**。"
+  },
+  {
+   "id": "hepatitis-acute-viral-f03",
+   "type": "flash",
+   "tag": "各病毒重點",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "B 肝變異？",
+   "back": "**precore → HBeAg 陰性**但病毒活躍；**YMDD → lamivudine 抗藥**；表面抗原 145 → 逃脫突變。"
+  },
+  {
+   "id": "hepatitis-acute-viral-f04",
+   "type": "flash",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "B 肝血清學順序？",
+   "back": "**HBsAg → IgM anti-HBc（1–2 週後）**→ HBsAg 消失 → **空窗期（只有 anti-HBc）** → anti-HBs。"
+  },
+  {
+   "id": "hepatitis-acute-viral-f05",
+   "type": "flash",
+   "tag": "血清學判讀（考題重點）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "特殊組合判讀？",
+   "back": "HBsAg + anti-HBs → **仍是帶原**；只有 anti-HBc → 過去、空窗、隱匿性、偽陽性；只有 anti-HBs → 疫苗；IgM anti-HBc 偽陽性來自 **RF**。"
+  },
+  {
+   "id": "hepatitis-acute-viral-f06",
+   "type": "flash",
+   "tag": "預後、猛爆性肝炎與慢性化",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "急性 B 肝要不要抗病毒？",
+   "back": "**不需要**（不能縮短病程）；只有**重症或猛爆性**才用 entecavir、tenofovir。"
+  },
+  {
+   "id": "hepatitis-acute-viral-f07",
+   "type": "flash",
+   "tag": "治療與預防",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "B 肝母嬰傳染預防？",
+   "back": "新生兒**24 小時內 HBIG＋疫苗**；母親 **HBV DNA > 200,000 IU/mL → 28–32 週起 tenofovir**。"
+  }
+ ]
+}

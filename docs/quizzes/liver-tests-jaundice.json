@@ -1,0 +1,765 @@
+{
+ "id": "liver-tests-jaundice",
+ "note": "liver-tests-jaundice",
+ "title": "Liver Function Tests & Jaundice (肝功能異常與黃疸)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "liver-tests-jaundice-fc1",
+   "type": "single",
+   "tag": "肝功能檢查怎麼看",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "AST、ALT 上升代表肝細胞破壞，上升幅度與 AST／ALT 比值可幫助鑑別。下列肝臟發炎性疾病何者較不會出現肝指數大幅升高（aminotransferase > 1,000 IU/L）？",
+   "options": [
+    "自體免疫性肝炎",
+    "缺血性肝炎",
+    "脂肪性肝炎",
+    "藥物性肝炎"
+   ],
+   "answer": 2,
+   "why": [
+    "會大幅上升。",
+    "會：休克肝。",
+    "**較不會（本題答案）**。脂肪肝、酒精性很少 > 1000。",
+    "會：如 acetaminophen。"
+   ],
+   "explain": "考點：ALT > 1000——病毒、缺血、藥物或毒物，以及總膽管結石剛卡住。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc2",
+   "type": "single",
+   "tag": "肝功能檢查怎麼看",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "現今肝炎組織學評分最常用肝炎組織學活動指數（histologic activity index）。下列何者不屬於其評分系統？",
+   "options": [
+    "門脈周邊壞死",
+    "漿細胞浸潤",
+    "肝小葉區壞死",
+    "門脈發炎"
+   ],
+   "answer": 1,
+   "why": [
+    "屬於。",
+    "**不屬於（本題答案）**。漿細胞浸潤是自體免疫性肝炎的特徵。",
+    "屬於。",
+    "屬於。"
+   ],
+   "explain": "考點：HAI——門脈周邊壞死、小葉內壞死、門脈區發炎（發炎活性）＋纖維化（分期）。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc3",
+   "type": "single",
+   "tag": "異常肝指數的判讀流程",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "林小姐因疲累、噁心、右上腹不適求診，鞏膜泛黃；ALT 592、AST 204、總／直接膽紅素 4.2／3.5、ALP 62、GGT 54。下列檢查何者最不適合？",
+   "options": [
+    "HBsAg",
+    "anti-nuclear antibody",
+    "pANCA",
+    "anti-HAV IgM"
+   ],
+   "answer": 2,
+   "why": [
+    "適合：病毒。",
+    "適合：自體免疫。",
+    "**最不適合（本題答案）**。pANCA 是 PSC（膽汁鬱積）的檢驗。",
+    "適合：急性 A 肝。"
+   ],
+   "explain": "考點：ALT 592、ALP 正常 → 肝細胞型 → 疑急性肝炎。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc4",
+   "type": "single",
+   "tag": "異常肝指數的判讀流程",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "28 歲女性倦怠、茶色尿、黃疸，無腹部壓痛；ALT 1,890、AST 1,568、ALP 108（正常 < 100）、總／直接膽紅素 7.5／4.3。何者最不可能導致此肝異常？",
+   "options": [
+    "急性 A 型肝炎",
+    "急性 B 型肝炎",
+    "原發性膽汁性肝硬化",
+    "藥物引起之肝炎"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。PBC 是膽汁鬱積型（ALP 為主）。",
+    "可能。"
+   ],
+   "explain": "考點：ALT 1,890、ALP 只稍高 → 急性肝細胞型。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc5",
+   "type": "single",
+   "tag": "異常肝指數的判讀流程",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "35 歲男性二週來疲倦、茶色尿、皮膚變黃，一個月前到中國大陸旅行。為了診斷是否為急性 A 型肝炎，應做哪項檢驗？",
+   "options": [
+    "anti-HAV IgM",
+    "anti-HAV IgG",
+    "anti-HAV IgA",
+    "anti-HAV IgE"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。代表過去感染或疫苗。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急性肝炎血清學——IgM anti-HAV、HBsAg、IgM anti-HBc、anti-HCV。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc6",
+   "type": "single",
+   "tag": "膽紅素代謝與膽酸",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "有關膽酸（bile acid）的敘述，何者錯誤？",
+   "options": [
+    "無法經食物攝取獲得",
+    "由肝臟合成",
+    "絕大部分在空腸再吸收",
+    "PBC 患者因膽酸分泌問題可能產生脂肪瀉，甚至導致鈣和維生素 D 吸收不良"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：肝臟由膽固醇合成。",
+    "正確。",
+    "**錯誤（本題答案）**。在**迴腸**再吸收（腸肝循環）。",
+    "正確。"
+   ],
+   "explain": "考點：膽酸幫助脂肪與脂溶性維生素吸收。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc7",
+   "type": "single",
+   "tag": "膽紅素代謝與膽酸",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "關於黃疸，何者錯誤？",
+   "options": [
+    "膽紅素主要是血紅素分解的代謝物",
+    "未結合型膽紅素經肝細胞作用變成結合型，再經膽管排出",
+    "膽紅素半衰期約 4 小時，但與白蛋白結合的膽紅素半衰期約 3 天",
+    "血清正常膽紅素小於 1 mg/dL，直接型約占 30%"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：約 70–90% 來自衰老紅血球。",
+    "正確。",
+    "**錯誤（本題答案）**。delta 膽紅素半衰期跟 albumin 一樣 **18–20 天**。",
+    "正確。"
+   ],
+   "explain": "考點：所以恢復期黃疸退得慢、尿膽紅素先消失。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc9",
+   "type": "single",
+   "tag": "非結合型高膽紅素血症",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "30 歲男性黃疸就醫，總膽紅素 6、直接膽紅素 1.5、尿液膽紅素（+）。何者錯誤？",
+   "options": [
+    "病史應著重藥物史及溶血性疾病",
+    "身體診察可能發現脾臟腫大",
+    "無效造血或 Gilbert 症候群也可能是病因",
+    "尿液中測到的膽紅素是 unconjugated bilirubin"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：溶血 → 脾腫大。",
+    "正確。",
+    "**錯誤（本題答案）**。非結合型與 albumin 結合、不會從腎臟濾出 → **尿中的一定是結合型**。"
+   ],
+   "explain": "考點：直接型 1.5／總 6 = 25%（> 15%），尿膽紅素陽性 → 需同時考慮肝膽疾病。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc10",
+   "type": "single",
+   "tag": "非結合型高膽紅素血症",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "40 歲男性健檢發現膽紅素（總／直接）3.0／0.4 mg/dL，何者最不可能是原因？",
+   "options": [
+    "G6PD 缺乏",
+    "服用 rifampin",
+    "Gilbert 症候群",
+    "Rotor 症候群"
+   ],
+   "answer": 3,
+   "why": [
+    "可能：溶血。",
+    "可能：攝入減少。",
+    "可能。",
+    "**最不可能（本題答案）**。Rotor 是結合型。"
+   ],
+   "explain": "考點：非結合型三類——產生太多、攝入減少、結合不足。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc11",
+   "type": "single",
+   "tag": "結合型遺傳性",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "曉華健檢發現膽紅素（總／直接）3.6／2.5 mg/dL，但 ALP、GGT、AST、ALT 皆正常。最可能的疾病？",
+   "options": [
+    "Crigler-Najjar 症候群",
+    "Gilbert 症候群",
+    "Dubin-Johnson 症候群",
+    "G6PD 缺乏"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。非結合型。",
+    "錯。非結合型。",
+    "**正確**。結合型為主、其他肝指數正常 → MRP2 排泄缺陷。",
+    "錯。溶血 → 非結合型。"
+   ],
+   "explain": "考點：Dubin-Johnson 肝臟黑色；Rotor 肝臟外觀正常；兩者都不用治療。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc12",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "35 歲男性無慢性病、有飲酒習慣，主訴疲倦與尿色變深。下列處置何者最不適當？",
+   "options": [
+    "檢驗總與直接膽紅素",
+    "檢驗尿中 urobilinogen",
+    "視診鞏膜與舌下黏膜是否變黃",
+    "檢驗 creatinine 是否上升"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。腎功能不是首要。"
+   ],
+   "explain": "考點：起手式——總膽紅素與直接型、ALT、AST、ALP、PT、albumin＋藥物史。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc13",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "53 歲女性食慾不振、茶色尿 10 天，無發燒、無腹部壓痛但有黃疸；膽紅素（總／直接）8.2／5.8、ALT 148、WBC 5,600。下列檢查何者對診斷沒有幫助？",
+   "options": [
+    "reticulocyte count",
+    "alkaline phosphatase",
+    "HBsAg",
+    "腹部超音波"
+   ],
+   "answer": 0,
+   "why": [
+    "**沒有幫助（本題答案）**。直接型為主 → 不是溶血。",
+    "有幫助。",
+    "有幫助。",
+    "有幫助：看膽管。"
+   ],
+   "explain": "考點：直接型比例 > 15% → 不是單純溶血。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc14",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "病人小便像濃茶，皮膚及鞏膜泛黃，尿液 bilirubin（3+）。下列何者最不具診斷效益？",
+   "options": [
+    "腹部超音波",
+    "抽血驗總膽紅素及直接膽紅素",
+    "抽血驗 amylase 和 lipase",
+    "抽血驗 ALP 及 GGT"
+   ],
+   "answer": 2,
+   "why": [
+    "有效益。",
+    "有效益。",
+    "**最不具效益（本題答案）**。",
+    "有效益。"
+   ],
+   "explain": "考點：尿膽紅素陽性 = 結合型 → 肝膽疾病。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc15",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "阻塞性黃疸常見的病因不包括下列何者？",
+   "options": [
+    "膽道結石",
+    "壺腹部癌",
+    "胰臟頭部腫瘤",
+    "急性 A 型肝炎"
+   ],
+   "answer": 3,
+   "why": [
+    "常見。",
+    "常見。",
+    "常見。",
+    "**不包括（本題答案）**。急性 A 肝是肝細胞性。"
+   ],
+   "explain": "考點：總膽管結石最常見；PSC、慢性胰臟炎狹窄也可。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc16",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "陳小姐意識不清及黃疸送急診；總膽紅素 7.2、直接 4、AST 478、ALT 356、ALP 102、INR 3.1、albumin 3.6。何者錯誤？",
+   "options": [
+    "可能是 hepatocellular jaundice",
+    "腹部超音波膽管應無異常",
+    "病因可能包括病毒、自體免疫、毒物、代謝疾病",
+    "最可能病因為急性膽管炎"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。意識改變＋INR 延長 → 急性肝衰竭（肝細胞性）。"
+   ],
+   "explain": "考點：肝細胞性——轉胺酶 > 500、ALP 正常或 < 3 倍。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc17",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "病人茶色尿，兩天前開始間歇性右上腹痛，皮膚及鞏膜輕微泛黃；AST 450（< 37）、ALT 400（< 41）、ALP 400（< 104）、總膽紅素 5.4。最可能的診斷？",
+   "options": [
+    "總膽管結石",
+    "右側肝內膽管結石",
+    "胰臟頭部癌",
+    "急性肝炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。疼痛＋間歇＋ALP 高；剛阻塞時轉胺酶可短暫很高。",
+    "錯。",
+    "錯。胰頭癌多無痛、進行性。",
+    "錯。"
+   ],
+   "explain": "考點：膽汁鬱積 → 第一步超音波看膽管。"
+  },
+  {
+   "id": "liver-tests-jaundice-fc18",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "30 歲男性食慾變差、倦怠，無腹痛；AST 650、ALT 600、總膽紅素 3.0、ALP 450、GGT 350、PT 11 秒（對照 11.1）；腹部超音波無異常。何者正確？",
+   "options": [
+    "若 HBsAg(+)，應為 B 型肝炎急性發作",
+    "若 anti-HCV(+)，應為 C 型肝炎",
+    "很可能為藥物性肝炎",
+    "很可能為膽管阻塞導致肝炎"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。可能只是帶原。",
+    "錯。anti-HCV 陽性不代表現在感染。",
+    "**正確**。混合型、無腹痛、膽管沒擴張、PT 正常 → 藥物。",
+    "錯。超音波無異常。"
+   ],
+   "explain": "考點：藥物史是最重要的病史。"
+  },
+  {
+   "id": "liver-tests-jaundice-n01",
+   "type": "single",
+   "tag": "肝功能檢查怎麼看",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列何者最能反映「急性」肝臟合成功能？",
+   "options": [
+    "PT／INR",
+    "Albumin",
+    "ALT",
+    "ALP",
+    "GGT"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。凝血因子半衰期短（factor VII 6 小時）。",
+    "錯。半衰期 18–20 天。",
+    "錯。損傷。",
+    "錯。膽汁鬱積。",
+    "錯。"
+   ],
+   "explain": "考點：PT 延長，打維生素 K 會矯正 → 阻塞性黃疸；不會矯正 → 肝細胞嚴重受損。"
+  },
+  {
+   "id": "liver-tests-jaundice-n02",
+   "type": "single",
+   "tag": "肝功能檢查怎麼看",
+   "sec": 1,
+   "source": "自編",
+   "stem": "25 歲男性馬拉松隔天抽血：AST 180、ALT 45，其他正常。最可能？",
+   "options": [
+    "肌肉來源（AST 也在骨骼肌）",
+    "酒精性肝病",
+    "急性病毒性肝炎",
+    "膽道阻塞",
+    "Wilson 病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。ALT 才是肝臟專一。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：AST／ALT > 2 → 酒精（AST 很少 > 300）；肌肉損傷 AST 高、ALT 相對正常。"
+  },
+  {
+   "id": "liver-tests-jaundice-n03",
+   "type": "single",
+   "tag": "異常肝指數的判讀流程",
+   "sec": 2,
+   "source": "自編",
+   "stem": "35 歲女性 ALT 持續上升 8 個月，B、C 肝陰性。依 Harrison 流程應驗？",
+   "options": [
+    "鐵飽和度與 ferritin、ceruloplasmin、α1-antitrypsin、ANA／ASMA、超音波",
+    "只驗 pANCA",
+    "直接肝切片",
+    "驗 amylase",
+    "觀察不需檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。都陰性再排除乳糜瀉、肝外原因，最後考慮切片。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：< 40 歲肝指數異常都要驗 ceruloplasmin（Wilson）。"
+  },
+  {
+   "id": "liver-tests-jaundice-i01",
+   "type": "single",
+   "tag": "膽紅素代謝與膽酸",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖為肝細胞的膽紅素運輸。膽紅素代謝的速率限制步驟是？",
+   "options": [
+    "MRP2 排泄到膽小管",
+    "UGT1A1 結合",
+    "OATP1B1／1B3 攝入",
+    "與 albumin 結合運輸",
+    "heme oxygenase"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。所以各種肝病都會讓**結合型**上升。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Dubin-Johnson = MRP2 缺陷；Rotor = OATP1B1／1B3 缺陷；Gilbert、Crigler-Najjar = UGT1A1。\n**看圖**：左邊是**血竇（Sinusoid）**：與 albumin 結合的非結合型膽紅素（**ALB:UCB**）通過內皮窗孔，經**推測的轉運蛋白（BT）**進入肝細胞 → 與 **GST** 結合（GST:UCB）→ **UGT1A1** 接上葡萄糖醛酸成為**單葡萄糖醛酸（BMG）、雙葡萄糖醛酸（BDG）** → 右邊的 **MRP2** 把它們打進**膽小管**。另有一部分經 **MRP3** 送回血竇，再由 **OATP1B1／1B3** 收回肝細胞。",
+   "img": [
+    {
+     "src": "figures/liver/h349-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "liver-tests-jaundice-n04",
+   "type": "single",
+   "tag": "非結合型高膽紅素血症",
+   "sec": 4,
+   "source": "自編",
+   "stem": "22 歲男性考試週後眼白發黃，總／直接膽紅素 2.8／0.3，其他肝指數、CBC、網狀紅血球都正常。處置？",
+   "options": [
+    "Gilbert 症候群，良性、不需治療或進一步檢查",
+    "MRCP",
+    "肝切片",
+    "phenobarbital",
+    "換肝評估"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。禁食、壓力、感染、喝酒、疲勞時上升。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Gilbert——UGT1A1 活性 10–35%；用 irinotecan 要小心。"
+  },
+  {
+   "id": "liver-tests-jaundice-n05",
+   "type": "single",
+   "tag": "非結合型高膽紅素血症",
+   "sec": 4,
+   "source": "自編",
+   "stem": "Crigler-Najjar 第 1 型與第 2 型的區分？",
+   "options": [
+    "第 2 型 phenobarbital 有效（降 > 25%），第 1 型無效",
+    "第 1 型 phenobarbital 有效",
+    "第 1 型是結合型",
+    "第 2 型一定新生兒死亡",
+    "兩者都不需治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。可活到成人。",
+    "錯。第 1 型需光照治療、換肝。"
+   ],
+   "explain": "考點：第 1 型 UGT1A1 完全沒有、膽紅素 > 20、核黃疸。"
+  },
+  {
+   "id": "liver-tests-jaundice-n06",
+   "type": "single",
+   "tag": "非結合型高膽紅素血症",
+   "sec": 4,
+   "source": "自編",
+   "stem": "單純溶血造成的黃疸，膽紅素通常？",
+   "options": [
+    "很少 > 4–5 mg/dL",
+    "常 > 20 mg/dL",
+    "以結合型為主",
+    "伴尿膽紅素陽性",
+    "伴 ALP 明顯上升"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。骨髓最多只能增產約 8 倍；更高要想合併肝或腎功能異常。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：長期溶血 → 膽色素結石。"
+  },
+  {
+   "id": "liver-tests-jaundice-i02",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "自編",
+   "stem": "黃疸病人 ALP 上升為主，超音波見膽管擴張。依下圖流程，下一步？",
+   "options": [
+    "CT／MRCP／ERCP",
+    "驗 AMA",
+    "肝切片",
+    "病毒血清學",
+    "Ceruloplasmin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。肝外阻塞 → 影像找原因，ERCP 可同時取石、放支架。",
+    "錯。膽管沒擴張（肝內膽汁鬱積）才驗。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膽汁鬱積第一步 = 超音波看膽管。\n**看圖**：最上方：**病史（重點是藥物）、理學、膽紅素分型、ALT、AST、ALP、PT、albumin**。\n**左路：單獨膽紅素上升** → **間接型（直接 < 15%）**：藥物（rifampin、probenecid）、Gilbert、Crigler-Najjar、溶血、無效造血｜**直接型（> 15%）**：Dubin-Johnson、Rotor\n**中路：肝細胞型** → ① 病毒血清（**IgM anti-HAV、HBsAg 與 IgM anti-HBc、HCV RNA**）② **acetaminophen 濃度** ③ **ceruloplasmin（< 40 歲）** ④ **ANA、SMA、SPEP** → 陰性再驗 CMV、EBV、D 肝、E 肝 → 再陰性肝切片\n**右路：膽汁鬱積型** → **超音波**：**膽管擴張＝肝外** → CT／MRCP／ERCP｜**沒擴張＝肝內** → AMA、肝炎血清、查藥物 → AMA 陽性切片；陰性 MRCP 或切片",
+   "img": [
+    {
+     "src": "figures/liver/h52-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "liver-tests-jaundice-n07",
+   "type": "single",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下列何者屬於「肝內」膽汁鬱積？",
+   "options": [
+    "敗血症、全靜脈營養、口服避孕藥",
+    "總膽管結石",
+    "胰臟頭部癌",
+    "壺腹癌",
+    "膽管癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。肝外阻塞。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肝內——藥物、PBC、敗血症、術後、全靜脈營養、懷孕膽汁鬱積。"
+  },
+  {
+   "id": "liver-tests-jaundice-n08",
+   "type": "single",
+   "tag": "其他會造成肝指數異常的疾病",
+   "sec": 7,
+   "source": "自編",
+   "stem": "50 歲女性單獨 ALP 上升，GGT 正常，有心悸、體重減輕。最可能？",
+   "options": [
+    "甲狀腺亢進",
+    "PBC",
+    "總膽管結石",
+    "藥物性肝炎",
+    "Dubin-Johnson"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。膽汁鬱積時 ALP、GGT 會一起高。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ALP 生理性上升——青少年、懷孕後期、> 60 歲。"
+  },
+  {
+   "id": "liver-tests-jaundice-c01",
+   "type": "case",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：黃疸的鑑別",
+   "stem": "62 歲男性兩週來無痛性黃疸、皮膚癢、灰白便，體重減輕 5 公斤。總／直接膽紅素 12／9.5，ALP 680，AST／ALT 110／130。",
+   "steps": [
+    {
+     "stem": "型態？",
+     "options": [
+      "膽汁鬱積型",
+      "肝細胞型",
+      "單獨非結合型",
+      "溶血",
+      "Gilbert"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。ALP 不成比例地高。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "膽紅素兩型都會高 → 不能用來分型。"
+    },
+    {
+     "stem": "第一步影像？",
+     "options": [
+      "腹部超音波看膽管",
+      "肝切片",
+      "驗 AMA",
+      "胸部 X 光",
+      "骨掃描"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。膽管沒擴張才驗。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "擴張 = 肝外阻塞。"
+    },
+    {
+     "stem": "超音波總膽管與肝內膽管都擴張。最需懷疑？",
+     "options": [
+      "胰臟頭部癌或壺腹癌",
+      "急性 A 肝",
+      "Gilbert",
+      "PBC",
+      "缺血性肝炎"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。無痛、進行性、體重減輕。",
+      "錯。",
+      "錯。",
+      "錯。肝內膽汁鬱積。",
+      "錯。"
+     ],
+     "explain": "接著 CT、MRCP；ERCP 可放支架。"
+    }
+   ]
+  },
+  {
+   "id": "liver-tests-jaundice-f01",
+   "type": "flash",
+   "tag": "肝功能檢查怎麼看",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "ALT > 1000 的原因？",
+   "back": "**病毒、缺血（休克肝）、藥物或毒物（acetaminophen）**、**總膽管結石剛卡住**；脂肪肝、酒精很少。"
+  },
+  {
+   "id": "liver-tests-jaundice-f02",
+   "type": "flash",
+   "tag": "肝功能檢查怎麼看",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "真正測肝「功能」的？",
+   "back": "**albumin（半衰期 18–20 天，慢性）**、**PT／INR（急性最好）**。"
+  },
+  {
+   "id": "liver-tests-jaundice-f03",
+   "type": "flash",
+   "tag": "異常肝指數的判讀流程",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "異常肝指數第一步？",
+   "back": "**分型態**：肝細胞型（ALT/AST 為主）vs 膽汁鬱積型（ALP/GGT 為主）vs 單獨膽紅素。"
+  },
+  {
+   "id": "liver-tests-jaundice-f04",
+   "type": "flash",
+   "tag": "膽紅素代謝與膽酸",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "膽紅素代謝四步？",
+   "back": "攝入（OATP）→ GST 結合 → **UGT1A1 結合** → **MRP2 排泄（速率限制）**；**尿中膽紅素一定是結合型**。"
+  },
+  {
+   "id": "liver-tests-jaundice-f05",
+   "type": "flash",
+   "tag": "非結合型高膽紅素血症",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Gilbert？",
+   "back": "3–8%、男多、UGT1A1 10–35%；**膽紅素 < 3–4、其他全正常、無溶血**；禁食壓力加重；良性；小心 irinotecan。"
+  },
+  {
+   "id": "liver-tests-jaundice-f06",
+   "type": "flash",
+   "tag": "結合型遺傳性",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Dubin-Johnson vs Rotor？",
+   "back": "都結合型、良性、隱性；**DJ：MRP2、肝臟黑色、OC 加重、coproporphyrin I ≥ 80%**；**Rotor：OATP1B1/1B3、肝外觀正常**。"
+  },
+  {
+   "id": "liver-tests-jaundice-f07",
+   "type": "flash",
+   "tag": "黃疸的鑑別與檢查流程",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "膽汁鬱積流程？",
+   "back": "**超音波**：擴張 → 肝外 → CT、**MRCP**、**ERCP（金標準）**；沒擴張 → 肝內 → **AMA**、藥物、切片。"
+  }
+ ]
+}

@@ -516,6 +516,50 @@
     "case": 1,
     "flash": 7
    }
+  },
+  {
+   "id": "hepatitis-acute-viral",
+   "note": "hepatitis-acute-viral",
+   "title": "Viral Hepatitis (一)：急性病毒性肝炎與血清學判讀",
+   "counts": {
+    "fc": 13,
+    "single": 22,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "hepatitis-chronic-b-d",
+   "note": "hepatitis-chronic-b-d",
+   "title": "Viral Hepatitis (二)：慢性 B 型肝炎與 D 型肝炎",
+   "counts": {
+    "fc": 7,
+    "single": 14,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih",
+   "note": "hepatitis-c-alcohol-masld-aih",
+   "title": "Viral Hepatitis (三)：C 型肝炎、藥物性、酒精性、脂肪肝與自體免疫性肝炎",
+   "counts": {
+    "fc": 18,
+    "single": 25,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "liver-tests-jaundice",
+   "note": "liver-tests-jaundice",
+   "title": "Liver Function Tests & Jaundice (肝功能異常與黃疸)",
+   "counts": {
+    "fc": 17,
+    "single": 27,
+    "case": 1,
+    "flash": 7
+   }
   }
  ]
 }

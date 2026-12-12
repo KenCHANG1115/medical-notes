@@ -1,0 +1,467 @@
+{
+ "id": "hepatitis-chronic-b-d",
+ "note": "hepatitis-chronic-b-d",
+ "title": "Viral Hepatitis (二)：慢性 B 型肝炎與 D 型肝炎",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hepatitis-chronic-b-d-fc1",
+   "type": "single",
+   "tag": "慢性 B 肝自然病程（考題重點）",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "44 歲女性，體檢發現 B 型肝炎帶原後有定期追蹤，目前 AST 及 ALT 正常，HBeAg 陰性，anti-HBe 陽性。她的媽媽與哥哥也是 B 肝帶原，家族中一位阿姨得到肝細胞癌。下列敘述何者正確？",
+   "options": [
+    "患者體內已無 B 型肝炎病毒",
+    "患者目前處於 B 型肝炎自然病程中之「免疫耐受期（immune tolerance phase）」",
+    "患者感染 B 型肝炎途徑最有可能是垂直感染",
+    "患者無需每半年接受腹部超音波檢查"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。HBeAg 陰性仍可能有病毒（不活動期或 HBeAg 陰性慢性肝炎）。",
+    "錯。免疫耐受期是 HBeAg 陽性、年輕、病毒量很高。",
+    "**正確**。家族群聚、母親帶原 → 垂直感染。",
+    "錯。肝癌家族史 → 每 6 個月超音波＋AFP。"
+   ],
+   "explain": "考點：感染年齡決定結局——出生時感染約 90% 慢性。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-fc2",
+   "type": "single",
+   "tag": "抗病毒藥物",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "關於慢性 B 肝治療，何者錯誤？",
+   "options": [
+    "效力 entecavir > telbivudine > tenofovir > 長效干擾素",
+    "干擾素優點是固定療程、無抗藥性，失代償肝硬化也可用",
+    "使用 tenofovir disoproxil 要監控腎功能",
+    "肝硬化且 HBV DNA ≥ 2,000 IU/mL 應給抗病毒藥"
+   ],
+   "answer": 1,
+   "why": [
+    "正確（Harrison Fig. 352-1）。",
+    "**錯誤（本題答案）**。**失代償肝硬化是干擾素的絕對禁忌**。",
+    "正確：TDF 腎小管傷害、低磷 → 有腎或骨病改 TAF。",
+    "正確：肝硬化測得到 HBV DNA 就要治療。"
+   ],
+   "explain": "考點：干擾素——固定療程、無抗藥性，但副作用多。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-fc3",
+   "type": "single",
+   "tag": "抗病毒藥物",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "38 歲男性倦怠、茶色尿，ALT 836、AST 578、膽紅素 3.8/2.5，HBsAg 陰性、HBeAg 陽性、HBV DNA 3,850,000 copies/mL，未曾用藥。何者不宜使用？",
+   "options": [
+    "lamivudine",
+    "telbivudine",
+    "entecavir",
+    "長效干擾素"
+   ],
+   "answer": 3,
+   "why": [
+    "可用（現已不建議，抗藥性高）。",
+    "可用（同上）。",
+    "可用：首選。",
+    "**不宜（本題答案）**。黃疸、明顯肝炎發作 → 干擾素可能誘發失代償。"
+   ],
+   "explain": "考點：現在首選 entecavir 或 tenofovir。題目「HBsAg 陰性」與 HBeAg、HBV DNA 陽性不一致，為原題如此。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-fc4",
+   "type": "single",
+   "tag": "抗病毒藥物",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "目前治療 B 型肝炎的藥物不包括？",
+   "options": [
+    "貝樂克 entecavir",
+    "喜必福 telbivudine",
+    "干安能 lamivudine",
+    "雷巴威林 ribavirin"
+   ],
+   "answer": 3,
+   "why": [
+    "是 B 肝藥。",
+    "是 B 肝藥（已撤市）。",
+    "是 B 肝藥。",
+    "**不是（本題答案）**。ribavirin 是 C 肝（＋干擾素）的藥。"
+   ],
+   "explain": "考點：貝樂克 = entecavir；干安能 = lamivudine；惠立妥 = TDF。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-fc5",
+   "type": "single",
+   "tag": "什麼時候要治療",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "下列何者不是慢性 B 肝是否需要抗病毒治療的依據？",
+   "options": [
+    "B 肝病毒 RNA 濃度",
+    "肝纖維化嚴重度",
+    "ALT 高低",
+    "是否因其他疾病需接受化療"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。B 肝是 DNA 病毒，評估 **HBV DNA**。",
+    "是依據。",
+    "是依據。",
+    "是依據：化療前要預防性用藥。"
+   ],
+   "explain": "考點：治療依據——HBeAg、HBV DNA、ALT、纖維化、有無肝硬化。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-fc6",
+   "type": "single",
+   "tag": "什麼時候要治療",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "關於慢性 B 肝，何者錯誤？",
+   "options": [
+    "病毒量與肝癌風險成正比，因此高病毒量者都應積極抗病毒治療",
+    "可有肝外表現，較常見的是關節痛與關節炎",
+    "纖維化 HAI 分 0–6、METAVIR 0–4",
+    "纖維化可用血中纖維化標記與肝臟彈性非侵入評估"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。要配合 ALT、纖維化、年齡；免疫耐受期 Harrison 不建議治療。",
+    "正確。",
+    "正確。",
+    "正確：FIB-4、Fibroscan。"
+   ],
+   "explain": "考點：目前藥物無法根除，要長期服藥 → 不能只看病毒量。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-fc7",
+   "type": "single",
+   "tag": "慢性 D 型肝炎",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "關於 HDV，何者錯誤？",
+   "options": [
+    "HDV 可以與 HBV 急性共同感染（coinfection），或是重覆感染（superinfection）於 HBV 帶原者",
+    "重覆感染 HDV，對原本慢性 HBV 帶原者有不好的影響，可能促使肝臟疾病快速惡化或造成猛爆性肝衰竭",
+    "HDV 與 HBV 急性共同感染之後演變成慢性 D 型肝炎的機會較低",
+    "interferon（或 pegylated interferon）是目前唯一被證實有效治療 HDV 的藥物，根治率極高（> 80%）且不容易復發"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：重複感染幾乎必然慢性、加速惡化、可猛爆。",
+    "正確。",
+    "**錯誤（本題答案）**。干擾素療程一年以上、**效果不佳**、常復發。"
+   ],
+   "explain": "考點：B 肝口服藥對 D 肝無效；診斷 anti-HDV、HDV RNA。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-n01",
+   "type": "single",
+   "tag": "慢性肝炎總論",
+   "sec": 1,
+   "source": "自編",
+   "stem": "「分級（grade）」與「分期（stage）」分別代表？",
+   "options": [
+    "分級 = 發炎活性；分期 = 纖維化程度",
+    "分級 = 纖維化；分期 = 發炎",
+    "兩者都代表病毒量",
+    "分級 = ALT；分期 = AST",
+    "分期 = 肝癌大小"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HAI（Ishak）、METAVIR（F0–F4）；慢性肝炎 = 發炎壞死持續 ≥ 6 個月。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-n02",
+   "type": "single",
+   "tag": "慢性 B 肝自然病程（考題重點）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "22 歲 HBsAg 陽性，HBeAg 陽性、HBV DNA 10⁸ IU/mL、ALT 正常，無纖維化。屬於哪一期、怎麼處置？",
+   "options": [
+    "免疫耐受期，追蹤不治療",
+    "HBeAg 陽性活動期，立即治療",
+    "不活動帶原",
+    "HBeAg 陰性慢性肝炎",
+    "已痊癒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。ALT 正常。",
+    "錯。HBeAg 陰性、病毒量低。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：> 40 歲、家族肝癌、纖維化為灰色地帶。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-n03",
+   "type": "single",
+   "tag": "什麼時候要治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "48 歲 HBeAg 陰性慢性 B 肝，HBV DNA 15,000 IU/mL、ALT 為正常上限 3 倍，無肝硬化。依 Harrison（AASLD 2018）？",
+   "options": [
+    "治療（HBV DNA > 2,000 且 ALT > 2 倍）",
+    "追蹤即可",
+    "需 HBV DNA > 20,000 才治療",
+    "只做肝癌篩檢",
+    "干擾素禁忌所以不治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。這是 HBeAg 陽性的門檻。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HBeAg 陽性 → DNA > 20,000 + ALT > 2 倍；肝硬化 → 測得到就治療。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-i01",
+   "type": "single",
+   "tag": "抗病毒藥物",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖比較各 B 肝抗病毒藥降低 HBV DNA 的強度。下列何者正確？",
+   "options": [
+    "Entecavir 降幅最大；entecavir、tenofovir 強效且抗藥性低，是首選",
+    "長效干擾素降幅最大",
+    "Lamivudine 抗藥性最低",
+    "Telbivudine 降幅高，所以是首選",
+    "Adefovir 降幅最大"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。較弱。",
+    "錯。YMDD 抗藥性高。",
+    "錯。抗藥性高、已撤市。",
+    "錯。最弱。"
+   ],
+   "explain": "考點：TDF 追蹤腎功能與骨質；TAF 對腎、骨較安全。\n**看圖**：柱子越長＝壓低 HBV DNA 越多：**adefovir −3.5**＜**長效干擾素 −4.5**＜**lamivudine −5.5**＜**TDF −6.2**＜**telbivudine −6.4**＜**entecavir −6.9**。",
+   "img": [
+    {
+     "src": "figures/hepatitis/h352-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-chronic-b-d-n04",
+   "type": "single",
+   "tag": "停藥、追蹤與肝癌篩檢",
+   "sec": 5,
+   "source": "自編",
+   "stem": "HBeAg 陰性慢性 B 肝吃 entecavir 已 3 年，HBV DNA 測不到。依 Harrison，何時可停？",
+   "options": [
+    "吃到 HBsAg 消失",
+    "現在就可以停",
+    "HBeAg 轉換後 12 個月",
+    "吃滿 48 週",
+    "肝硬化病人也可隨時停"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。這是 HBeAg 陽性者的停藥條件。",
+    "錯。干擾素療程。",
+    "錯。肝硬化不停藥。"
+   ],
+   "explain": "考點：停藥後要密切追蹤（復發、急性發作）。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-n05",
+   "type": "single",
+   "tag": "特殊族群",
+   "sec": 6,
+   "source": "自編",
+   "stem": "淋巴瘤病人準備用 rituximab 化療，HBsAg 陰性、anti-HBc 陽性。依 Harrison？",
+   "options": [
+    "預防性抗病毒藥（entecavir 或 tenofovir）",
+    "不需處理",
+    "打 B 肝疫苗即可",
+    "給 HBIG",
+    "只在 ALT 上升時才處理"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。rituximab（抗 CD20）再活化風險高。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：化療前驗 HBsAg、anti-HBc；HBsAg 陽性 → 預防用藥到停藥後 6–12 個月。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-n06",
+   "type": "single",
+   "tag": "特殊族群",
+   "sec": 6,
+   "source": "自編",
+   "stem": "HIV 合併 B 肝的病人，抗 HIV 藥物應選？",
+   "options": [
+    "含 tenofovir 的組合",
+    "不含 B 肝活性的藥",
+    "只用 lamivudine",
+    "先治 B 肝再治 HIV",
+    "干擾素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。單用易抗藥。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：懷孕 HBV DNA > 200,000 → 28–32 週起 TDF。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-c01",
+   "type": "case",
+   "tag": "什麼時候要治療",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：慢性 B 肝追蹤",
+   "stem": "55 歲男性 B 肝帶原，HBeAg 陰性、anti-HBe 陽性，ALT 正常，HBV DNA 800 IU/mL；超音波見肝表面粗糙、脾腫大，彈性檢查符合肝硬化。",
+   "steps": [
+    {
+     "stem": "是否需要抗病毒治療？",
+     "options": [
+      "需要：肝硬化只要測得到 HBV DNA 就治療",
+      "不需要：ALT 正常",
+      "不需要：DNA < 2,000",
+      "只有 HBeAg 陽性才治療",
+      "等 ALT 上升再說"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "失代償肝硬化 → 不論病毒量都治療。"
+    },
+    {
+     "stem": "藥物選擇？",
+     "options": [
+      "Entecavir 或 tenofovir",
+      "長效干擾素",
+      "Lamivudine",
+      "Ribavirin",
+      "Telbivudine"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。肝硬化不建議、失代償禁忌。",
+      "錯。抗藥性高。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "強效、抗藥性低。"
+    },
+    {
+     "stem": "長期追蹤？",
+     "options": [
+      "不停藥；每 6 個月超音波（± AFP）",
+      "DNA 測不到就停藥",
+      "每 5 年超音波",
+      "只追蹤 ALT",
+      "不需肝癌篩檢"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。肝硬化不停藥。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "肝癌篩檢對象：肝硬化、亞洲男 > 40、女 > 50、家族史、非洲出生。"
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-chronic-b-d-f01",
+   "type": "flash",
+   "tag": "慢性 B 肝自然病程（考題重點）",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "慢性 B 肝四期？",
+   "back": "**免疫耐受**（HBeAg+、DNA 很高、ALT 正常）→ **HBeAg+ 活動** → **不活動帶原**（HBeAg−、DNA 低、ALT 正常）→ **HBeAg− 慢性肝炎**（precore、DNA ≥ 2,000、ALT↑）。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-f02",
+   "type": "flash",
+   "tag": "抗病毒藥物",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "B 肝藥物？",
+   "back": "首選 **entecavir、tenofovir（TDF/TAF）**；lamivudine、telbivudine 抗藥性高；**干擾素失代償禁忌**；ribavirin 不是 B 肝藥。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-f03",
+   "type": "flash",
+   "tag": "什麼時候要治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "何時治療（Harrison）？",
+   "back": "**HBeAg+：DNA > 20,000 + ALT > 2 倍**；**HBeAg−：DNA > 2,000 + ALT > 2 倍**；**肝硬化：測得到就治**。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-f04",
+   "type": "flash",
+   "tag": "停藥、追蹤與肝癌篩檢",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "停藥？",
+   "back": "HBeAg+：血清轉換後**鞏固 12 個月**；HBeAg−：**到 HBsAg 消失**；**肝硬化不停**。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-f05",
+   "type": "flash",
+   "tag": "停藥、追蹤與肝癌篩檢",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "肝癌篩檢對象？",
+   "back": "每 6 個月超音波 ± AFP：**肝硬化、亞洲男 > 40、女 > 50、肝癌家族史**、非洲出生。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-f06",
+   "type": "flash",
+   "tag": "特殊族群",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "化療前 B 肝？",
+   "back": "驗 **HBsAg、anti-HBc**；HBsAg+ → 預防用藥；**HBsAg−/anti-HBc+ + rituximab → 預防用藥**。"
+  },
+  {
+   "id": "hepatitis-chronic-b-d-f07",
+   "type": "flash",
+   "tag": "慢性 D 型肝炎",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "D 型肝炎？",
+   "back": "**重複感染 → 多慢性、加速肝硬化**；同時感染慢性化低；治療長效干擾素（**效果不佳**）；B 肝口服藥無效。"
+  }
+ ]
+}

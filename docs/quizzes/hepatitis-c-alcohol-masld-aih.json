@@ -1,0 +1,715 @@
+{
+ "id": "hepatitis-c-alcohol-masld-aih",
+ "note": "hepatitis-c-alcohol-masld-aih",
+ "title": "Viral Hepatitis (三)：C 型肝炎、藥物性、酒精性、脂肪肝與自體免疫性肝炎",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc1",
+   "type": "single",
+   "tag": "慢性 C 型肝炎",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "關於 C 型肝炎的自然病史，何者錯誤？",
+   "options": [
+    "慢性 C 肝 20–30 年後約 20–25% 發展成肝硬化",
+    "肝硬化患者每年 1–4% 罹患肝細胞癌",
+    "慢性 C 肝是西方國家換肝最主要的適應症之一",
+    "女性、酗酒、30 歲以上感染是慢性 C 肝快速進展的因素"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確：DAA 之前。",
+    "**錯誤（本題答案）**。加速進展的是**男性**、**感染時 > 40 歲**、喝酒。"
+   ],
+   "explain": "考點：其他加速因子——HIV 或 B 肝合併感染、肥胖、糖尿病、脂肪肝。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc2",
+   "type": "single",
+   "tag": "慢性 C 型肝炎",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "45 歲男性有慢性 C 肝病史，尿中泡沫多、水腫、體重增加 5 公斤；24 小時尿蛋白 5 g，白蛋白 2.4 g/dL，補體下降。何者錯誤？",
+   "options": [
+    "蛋白尿已達腎病症候群標準",
+    "血中常出現冷凝蛋白",
+    "較易出現腎動脈栓塞",
+    "腎臟穿刺最可能是 MPGN"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：尿蛋白 > 3.5 g/天、低白蛋白、水腫。",
+    "正確。",
+    "**錯誤（本題答案）**。",
+    "正確：冷凝球蛋白 → 第一型 MPGN、補體下降。"
+   ],
+   "explain": "考點：C 肝肝外表現——混合型冷凝球蛋白血症、MPGN、遲發性皮膚紫質症、扁平苔癬、B 細胞淋巴瘤。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc3",
+   "type": "single",
+   "tag": "慢性 C 型肝炎",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "C 型肝炎病人有高達 30% 伴隨腎臟病變，下列何種變化最少見？",
+   "options": [
+    "冷凝球蛋白腎絲球腎炎",
+    "膜性腎病變",
+    "急性間質性腎炎",
+    "第一型膜增生性腎絲球腎炎"
+   ],
+   "answer": 2,
+   "why": [
+    "常見。",
+    "可見。",
+    "**最少見（本題答案）**。",
+    "常見。"
+   ],
+   "explain": "考點：C 肝腎病以 MPGN、冷凝球蛋白、膜性腎病為主。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc4",
+   "type": "single",
+   "tag": "慢性 C 型肝炎",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "68 歲李女士 30 年前因輸血感染 C 肝；AST 100、ALT 126，HCV genotype 1，超音波無肝硬化，有肝癌家族史。何者錯誤？",
+   "options": [
+    "應定期接受肝癌篩檢，包括腹部超音波與胎兒蛋白",
+    "應接受抗病毒藥物治療",
+    "目前 C 肝治療主要為長效干擾素合併 ribavirin",
+    "若能清除 C 肝病毒，可減少肝硬化、肝癌風險"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確：HCV RNA 陽性就治療。",
+    "**錯誤（本題答案）**。現在是口服 **DAA**。",
+    "正確：SVR12 幾乎等於根治。"
+   ],
+   "explain": "考點：DAA 泛基因型、8–12 週、治癒率 > 95%。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc6",
+   "type": "single",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "懷疑藥物性肝損傷的病人，ALT 56、AST 72、ALP 795（正常 < 100）、總膽紅素 1.8。何種藥最可能？",
+   "options": [
+    "methotrexate",
+    "isoniazid",
+    "methyltestosterone",
+    "acetaminophen"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。造成纖維化（脂肪肝型）。",
+    "錯。肝細胞型。",
+    "**最可能（本題答案）**。ALP 為主 → 膽汁鬱積型 → 同化類固醇。",
+    "錯。肝細胞型（壞死）。"
+   ],
+   "explain": "考點：R 值 = ALT 倍數 ÷ ALP 倍數；> 5 肝細胞型、< 2 膽汁鬱積型。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc7",
+   "type": "single",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "普拿疼（acetaminophen）中毒的病人在第三天出現皮膚變黃、深茶色尿，最可能是何種毒性？",
+   "options": [
+    "肝毒性",
+    "心毒性",
+    "神經毒性",
+    "腎毒性"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。第 3–5 天肝損傷最嚴重。",
+    "錯。",
+    "錯。",
+    "錯。可合併，但黃疸、茶色尿是肝。"
+   ],
+   "explain": "考點：4–12 小時噁心嘔吐 → 24–48 小時肝損傷出現 → 第 3–5 天最嚴重。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc8",
+   "type": "single",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "引起猛爆性肝炎常見的原因，不包括下列何者？",
+   "options": [
+    "藥物",
+    "A 型肝炎",
+    "B 型肝炎",
+    "熬夜"
+   ],
+   "answer": 3,
+   "why": [
+    "常見。",
+    "常見。",
+    "常見。",
+    "**不包括（本題答案）**。"
+   ],
+   "explain": "考點：猛爆性肝炎常見原因——藥物（acetaminophen）、A、B 肝等病毒。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc9",
+   "type": "single",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "張先生吞了一大把 acetaminophen 後噁心、嘔吐、倦怠；ALT 894、AST 720、總／直接膽紅素 2.2/1.8、ALP 42、GGT 50。關於此藥物引起的傷害，何者最不正確？",
+   "options": [
+    "是與劑量有關的肝傷害",
+    "血中藥物濃度與肝傷害嚴重度相關",
+    "如未發生肝衰竭，日後還是會演變成慢性肝病",
+    "可能引起腎衰竭"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：直接毒性、可預測。",
+    "正確：nomogram。",
+    "**最不正確（本題答案）**。存活者幾乎不會有慢性肝病。",
+    "正確。"
+   ],
+   "explain": "考點：CYP2E1 → NAPQI，glutathione 耗盡 → 小葉中心壞死。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc10",
+   "type": "single",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "22 歲女性 6 小時前吞食數量不明的 acetaminophen，嘔吐但生命徵象穩定、神智清楚，血中濃度 380 μg/mL。何者錯誤？",
+   "options": [
+    "肝功能正常表示不會造成肝傷害",
+    "應考慮立即使用 N-acetylcysteine",
+    "宜住院觀察 2–5 天",
+    "長期飲酒史是 acetaminophen 肝傷害的危險因子"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。肝損傷 24–48 小時後才出現。",
+    "正確：依濃度給 NAC（8 小時內最有效）。",
+    "正確。",
+    "正確：CYP2E1 被誘導、glutathione 少。"
+   ],
+   "explain": "考點：剛來時肝功能正常不代表不會受傷。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc11",
+   "type": "single",
+   "tag": "酒精性肝病",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "45 歲男性 BMI 23，每週喝五次、每次兩罐啤酒（500 mL、5%）長達 15 年；AST/ALT 85/52、HBsAg 陰性、anti-HCV 陽性，超音波中度脂肪肝。何者較不適當？",
+   "options": [
+    "可能已有酒精性脂肪肝",
+    "酒精性脂肪肝的發生與肥胖及胰島素阻抗密切相關",
+    "戒酒是改善肝功能最重要的方法之一，此階段高劑量類固醇沒有幫助",
+    "可能同時有 C 肝，須評估 HCV RNA 並治療"
+   ],
+   "answer": 1,
+   "why": [
+    "適當。",
+    "**較不適當（本題答案）**。酒精性脂肪肝主因是酒精本身。",
+    "適當。",
+    "適當：anti-HCV 陽性要驗 HCV RNA。"
+   ],
+   "explain": "考點：嚴重酒精性肝炎（Maddrey ≥ 32 或 MELD > 20）才用類固醇。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc12",
+   "type": "single",
+   "tag": "酒精性肝病",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "45 歲秦先生被家屬勸來就醫，家屬提供的數據都支持他有酒精性肝傷害，除了？",
+   "options": [
+    "ALT < AST",
+    "γ-GT 偏高",
+    "超音波脂肪肝",
+    "ALT > 2,000"
+   ],
+   "answer": 3,
+   "why": [
+    "支持。",
+    "支持。",
+    "支持。",
+    "**不支持（本題答案）**。酒精性 AST 很少 > 300；ALT > 2000 想病毒、藥物、缺血。"
+   ],
+   "explain": "考點：AST/ALT > 1（常 > 1.5–2）、GGT 上升、MCV 大。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc13",
+   "type": "single",
+   "tag": "酒精性肝病",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "有關酒精性肝病，何者錯誤？",
+   "options": [
+    "同量的酒，女性耐受力較差、易致肝傷害",
+    "飲酒後易臉紅、心悸者代表酒精代謝能力較強",
+    "易感性與酒精代謝及基因多型性有關",
+    "酒精性肝硬化比病毒性肝硬化易產生蜘蛛痣"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。臉紅、心悸 = ALDH2 缺乏、乙醛堆積。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：ADH → 乙醛 → ALDH → 醋酸。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc14",
+   "type": "single",
+   "tag": "酒精性肝病",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "有關酒精問題，何者正確？",
+   "options": [
+    "酒精性肝病 ALT 通常高於 AST",
+    "酗酒者 CBC 常顯示小球性紅血球",
+    "CAGE 問卷篩檢酒精問題的實用價值不高",
+    "女性飲酒超過建議量會增加乳癌風險"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。AST > ALT。",
+    "錯。巨球性。",
+    "錯。CAGE 可用來篩檢。",
+    "**正確**。"
+   ],
+   "explain": "考點：一杯標準酒約 14 g 酒精；女性較低量就會發病。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc15",
+   "type": "single",
+   "tag": "代謝功能障礙相關脂肪肝（MASLD）",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "下列何者不會引起脂肪肝？",
+   "options": [
+    "肥胖",
+    "糖尿病",
+    "高血脂",
+    "胃食道逆流"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**不會（本題答案）**。"
+   ],
+   "explain": "考點：其他——酒精、藥物（amiodarone、類固醇、tamoxifen）、快速減重、全靜脈營養。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc16",
+   "type": "single",
+   "tag": "自體免疫性肝炎與 PBC 鑑別",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "有關自體免疫性肝炎的病理機轉，何者錯誤？",
+   "options": [
+    "肝細胞壞死發炎、常合併纖維化，可導致肝硬化甚至肝衰竭",
+    "肝臟內調節性 T 細胞活性上升",
+    "CTLA-4 與 TNFA*2 的基因多形性和發生有關",
+    "血清常出現 ANA、anti-LKM 等自體抗體"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。調節性 T 細胞功能**下降** → 失去免疫耐受。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：與 HLA-DR3、DR4 有關。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc17",
+   "type": "single",
+   "tag": "自體免疫性肝炎與 PBC 鑑別",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "30 歲女性疲倦、關節痛、肝指數異常，無搔癢、無藥物濫用；AST/ALT 380/410、HBsAg 陰性、anti-HCV 陰性、ANA 陽性。何者正確？",
+   "options": [
+    "anti-LKM 也可能陽性",
+    "併發肝細胞癌的機會比病毒性肝炎相關肝硬化高",
+    "抗平滑肌抗體應呈陰性",
+    "肝穿刺常見慢性非化膿性破壞性膽管炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。第 2 型 AIH 是 anti-LKM1。",
+    "錯。AIH 肝硬化肝癌機會比病毒性低。",
+    "錯。第 1 型常 ASMA 陽性。",
+    "錯。那是 PBC 的病理。"
+   ],
+   "explain": "考點：AIH 切片——界面肝炎、漿細胞浸潤、玫瑰花環。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc18",
+   "type": "single",
+   "tag": "自體免疫性肝炎與 PBC 鑑別",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "根據 International Autoimmune Hepatitis Group 評分，有關自體免疫性肝炎的診斷與治療，何者錯誤？",
+   "options": [
+    "診斷前需先排除病毒性肝炎等常見肝病",
+    "對免疫抑制療法的反應是評分項目之一",
+    "ANA 是最重要常見的免疫學指標",
+    "發生與 HLA-A2 和 DRO 有關"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。與 **HLA-DR3、DR4** 有關。"
+   ],
+   "explain": "考點：治療——prednisone ＋ azathioprine，約 80% 有反應；停藥後至少一半復發。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-fc19",
+   "type": "single",
+   "tag": "自體免疫性肝炎與 PBC 鑑別",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "有關原發性膽汁性肝硬化（PBC），何者錯誤？",
+   "options": [
+    "多數病人抗粒線體抗體陽性",
+    "可發生 xanthelasma 與 xanthomata",
+    "以 ursodeoxycholic acid 治療可治癒此疾病",
+    "血清免疫球蛋白上升主要為 IgM"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。UDCA 改善病程但**不能治癒**。",
+    "正確。"
+   ],
+   "explain": "考點：PBC——中年女性、搔癢、ALP 上升、AMA、IgM 上升。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-n01",
+   "type": "single",
+   "tag": "慢性 C 型肝炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（現行版，改寫自 FC 106 年）目前慢性 C 型肝炎的標準治療？",
+   "options": [
+    "口服直接作用抗病毒藥（DAA），8–12 週",
+    "長效干擾素＋ribavirin",
+    "干擾素單獨使用",
+    "Ribavirin 單獨使用",
+    "Entecavir"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。sofosbuvir＋velpatasvir 12 週；glecaprevir＋pibrentasvir 8 週。",
+    "錯。舊標準（FC 106 年答案）。",
+    "錯。",
+    "錯。",
+    "錯。B 肝藥。"
+   ],
+   "explain": "考點：治癒定義 SVR12。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-n02",
+   "type": "single",
+   "tag": "慢性 C 型肝炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "C 肝病人準備開始 DAA，治療前一定要驗？",
+   "options": [
+    "HBsAg、anti-HBc",
+    "anti-HAV IgG",
+    "AFP",
+    "ANA",
+    "HLA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。DAA 可能讓 B 肝再活化。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：也驗 HIV、纖維化程度；治療前已肝硬化 → 治癒後仍每 6 個月肝癌篩檢。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-n03",
+   "type": "single",
+   "tag": "慢性 C 型肝炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "DAA 使用注意，何者正確？",
+   "options": [
+    "Sofosbuvir 合併 amiodarone 可能嚴重心搏過緩",
+    "失代償肝硬化首選蛋白酶抑制劑（-previr）",
+    "ALT 正常不需治療",
+    "要先確認基因型才能選藥（所有 DAA 都非泛基因型）",
+    "SVR12 後仍需終身服藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。禁用。",
+    "錯。HCV RNA 陽性就治療。",
+    "錯。現多為泛基因型。",
+    "錯。"
+   ],
+   "explain": "考點：急性 C 肝不再等待自發清除。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-i01",
+   "type": "single",
+   "tag": "酒精性肝病",
+   "sec": 4,
+   "source": "自編",
+   "stem": "酒精性肝炎病人 Maddrey discriminant function 48，無類固醇禁忌。依下圖流程，開始 prednisolone 40 mg/天，第 7 天 Lille score 0.62。下一步？",
+   "options": [
+    "停 prednisolone，評估早期肝移植（不適合則支持療法）",
+    "繼續 prednisolone 到 28 天",
+    "加倍類固醇劑量",
+    "改用 ursodeoxycholic acid",
+    "經頸靜脈肝切片"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Lille ≥ 0.45 = 無效。",
+    "錯。Lille < 0.45 才繼續。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：嚴重 = Maddrey ≥ 32 或 MELD > 20；治療核心仍是戒酒與營養。\n**看圖**：臨床診斷酒精性肝炎後，有干擾因素（缺血、藥物、自體免疫）→ **經頸靜脈肝切片**。依嚴重度分兩路：**中度（MDF < 32 或 MELD ≤ 20）→ 戒酒、營養支持**｜**重度（MDF ≥ 32 或 MELD > 20）→ 口服 prednisolone 40 mg/天**（不能吃用靜脈 methylprednisolone 32 mg）。**7 天後看 Lille 分數**：< 0.45 繼續到 28 天；≥ 0.45 停藥。無效或有類固醇禁忌 → **早期換肝**或支持、緩和照護。",
+   "img": [
+    {
+     "src": "figures/hepatitis/h353-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-i02",
+   "type": "single",
+   "tag": "代謝功能障礙相關脂肪肝（MASLD）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "基層診所的 MASLD 病人 FIB-4 為 1.9。依下圖流程，下一步？",
+   "options": [
+    "肝臟彈性檢查（VTE），> 12 kPa 為高風險",
+    "直接肝切片",
+    "FIB-4 < 1.3 所以 2–3 年後再評估",
+    "不需評估纖維化",
+    "立即開始 resmetirom"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。< 8 低、8–12 中、> 12 高風險。",
+    "錯。",
+    "錯。1.9 ≥ 1.3。",
+    "錯。預後最重要的是纖維化程度。",
+    "錯。"
+   ],
+   "explain": "考點：MASLD 主要死因是心血管疾病；所有病人都要降心血管風險、控制代謝共病。\n**看圖**：基層先算 **FIB-4**：**< 1.3 → 定期重算**（有糖尿病或 ≥ 2 個代謝危險因子每 1–2 年，否則每 2–3 年）｜**≥ 1.3 → 第二層評估**：**肝臟彈性（VCTE）< 8 kPa 低風險、8–12 中間、> 12 高風險**（或 ELF）｜**FIB-4 > 2.67 或 ALT、AST 持續上升 → 轉介腸胃肝膽科**。切片：F0–1 每 2–3 年重評、**F2–3 考慮藥物**、F4 照肝硬化處理。所有病人都要降低心血管風險、治療代謝共病、評估喝酒量、生活型態與減重。",
+   "img": [
+    {
+     "src": "figures/hepatitis/h354-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-n04",
+   "type": "single",
+   "tag": "代謝功能障礙相關脂肪肝（MASLD）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "MASLD 病人要改善脂肪肝炎與纖維化，減重目標？",
+   "options": [
+    "> 10%",
+    "1–2%",
+    "3–5% 就足以改善纖維化",
+    "不需減重",
+    "只需改吃保健食品"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。3–5% 改善脂肪肝。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：藥物——pioglitazone、維生素 E、GLP-1 促效劑；resmetirom 用於 F2–F3。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-n05",
+   "type": "single",
+   "tag": "自體免疫性肝炎與 PBC 鑑別",
+   "sec": 6,
+   "source": "自編",
+   "stem": "55 歲女性搔癢、ALP 明顯上升、AMA 陽性、IgM 上升，眼瞼有黃色瘤。最可能與治療？",
+   "options": [
+    "PBC；ursodeoxycholic acid",
+    "自體免疫性肝炎；prednisone",
+    "原發性硬化性膽管炎；手術",
+    "藥物性肝損傷；停藥即可",
+    "C 肝；DAA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。轉胺酶為主、IgG 上升、ANA。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PBC 切片——慢性非化膿性破壞性膽管炎。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-c01",
+   "type": "case",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：acetaminophen 過量",
+   "stem": "19 歲女性與家人吵架後吞下一把 acetaminophen，4 小時後到急診。意識清楚，噁心嘔吐，AST、ALT 正常。",
+   "steps": [
+    {
+     "stem": "現在要做？",
+     "options": [
+      "驗服藥後 4 小時血中濃度，依 nomogram 決定",
+      "肝功能正常，可以回家",
+      "立即肝切片",
+      "等 24 小時看肝指數",
+      "只給止吐藥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。肝損傷 24–48 小時後才出現。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "血中濃度與肝損傷程度相關。"
+    },
+    {
+     "stem": "濃度在治療線以上。解毒劑與時機？",
+     "options": [
+      "N-acetylcysteine，8 小時內最有效",
+      "Naloxone",
+      "Flumazenil",
+      "活性碳即可，不需解毒劑",
+      "Vitamin K"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。24–36 小時仍有部分效果。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "補充 glutathione 解 NAPQI。"
+    },
+    {
+     "stem": "第 3 天出現黃疸、INR 3.5、意識變差。最需要？",
+     "options": [
+      "轉肝臟移植中心評估",
+      "出院門診追蹤",
+      "開始類固醇",
+      "給 ursodeoxycholic acid",
+      "安排 ERCP"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。猛爆性肝衰竭。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "存活者不會演變成慢性肝病。"
+    }
+   ]
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-f01",
+   "type": "flash",
+   "tag": "慢性 C 型肝炎",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "慢性 C 肝自然病程？",
+   "back": "急性約 **85% 慢性化**；20 年約 **20–25% 肝硬化**；肝硬化後**每年 1–4% 肝癌**；加速：**男性、> 40 歲感染、喝酒**。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-f02",
+   "type": "flash",
+   "tag": "慢性 C 型肝炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "C 肝治療？",
+   "back": "**HCV RNA 陽性就治療**；**DAA** 泛基因型 8–12 週、> 95% 治癒；治療前驗 **HBsAg、anti-HBc**。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-f03",
+   "type": "flash",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "藥物性肝損傷型態？",
+   "back": "**R > 5 肝細胞型**（isoniazid、acetaminophen）；**R < 2 膽汁鬱積型**（**同化類固醇**、口服避孕藥、amox-clav）。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-f04",
+   "type": "flash",
+   "tag": "藥物性肝損傷與 acetaminophen 中毒",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Acetaminophen 中毒？",
+   "back": "NAPQI 耗盡 glutathione → **小葉中心壞死**；**第 3–5 天最嚴重**；**NAC 8 小時內**；酗酒、禁食風險高；不會慢性化。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-f05",
+   "type": "flash",
+   "tag": "酒精性肝病",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "酒精性肝病檢驗？",
+   "back": "**AST/ALT > 1**、**AST 很少 > 300**、GGT ↑、**MCV ↑**；嚴重酒精性肝炎 **Maddrey ≥ 32 → prednisolone**，Lille ≥ 0.45 停。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-f06",
+   "type": "flash",
+   "tag": "代謝功能障礙相關脂肪肝（MASLD）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "MASLD？",
+   "back": "脂肪肝 + 心血管代謝危險因子；**FIB-4 < 1.3** 基層追蹤、≥ 1.3 → 彈性檢查；減重 > 10% 改善纖維化；**死因多為心血管**。"
+  },
+  {
+   "id": "hepatitis-c-alcohol-masld-aih-f07",
+   "type": "flash",
+   "tag": "自體免疫性肝炎與 PBC 鑑別",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "AIH vs PBC？",
+   "back": "**AIH**：ANA、ASMA（第 2 型 anti-LKM1）、**IgG ↑**、界面肝炎 → 類固醇 + azathioprine。**PBC**：**AMA**、**IgM ↑**、ALP ↑ → UDCA（不能治癒）。"
+  }
+ ]
+}
