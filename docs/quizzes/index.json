@@ -560,6 +560,50 @@
     "case": 1,
     "flash": 7
    }
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices",
+   "note": "cirrhosis-portal-htn-varices",
+   "title": "Cirrhosis (一)：總論、門脈高壓與靜脈曲張",
+   "counts": {
+    "fc": 13,
+    "single": 20,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "cirrhosis-ascites-he-transplant",
+   "note": "cirrhosis-ascites-he-transplant",
+   "title": "Cirrhosis (二)：腹水、SBP、肝腎症候群、肝性腦病變與肝移植",
+   "counts": {
+    "fc": 19,
+    "single": 27,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "liver-tumors-hcc",
+   "note": "liver-tumors-hcc",
+   "title": "Liver Tumors & HCC (肝腫瘤與肝癌)",
+   "counts": {
+    "fc": 17,
+    "single": 24,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "biliary-liver-abscess",
+   "note": "biliary-liver-abscess",
+   "title": "Biliary Disease & Liver Abscess (膽道疾病與肝膿瘍)",
+   "counts": {
+    "fc": 12,
+    "single": 19,
+    "case": 1,
+    "flash": 6
+   }
   }
  ]
 }

@@ -1,0 +1,608 @@
+{
+ "id": "cirrhosis-portal-htn-varices",
+ "note": "cirrhosis-portal-htn-varices",
+ "title": "Cirrhosis (一)：總論、門脈高壓與靜脈曲張",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cirrhosis-portal-htn-varices-fc1",
+   "type": "single",
+   "tag": "肝硬化總論",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "下列何種情況並不是肝硬化常見的併發症？",
+   "options": [
+    "肝性腦病變",
+    "腹水",
+    "肝臟局部結節性增生",
+    "食道靜脈曲張"
+   ],
+   "answer": 2,
+   "why": [
+    "是併發症。",
+    "是併發症。",
+    "**不是（本題答案）**。FNH 是良性肝腫瘤。",
+    "是併發症。"
+   ],
+   "explain": "考點：併發症——門脈高壓、SBP、肝腎症候群、肝性腦病變、肝肺症候群、肝癌。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc2",
+   "type": "single",
+   "tag": "肝硬化總論",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "肝硬化病人身體診察常發現的表徵，何者錯誤？",
+   "options": [
+    "胸前蜘蛛痣",
+    "紅掌",
+    "男性女乳症",
+    "下肢靜脈曲張"
+   ],
+   "answer": 3,
+   "why": [
+    "常見。",
+    "常見。",
+    "常見。",
+    "**錯誤（本題答案）**。肝硬化的是食道、胃靜脈曲張。"
+   ],
+   "explain": "考點：其他——睪丸萎縮、體毛減少、腮腺腫大、脾腫大、Dupuytren 攣縮（酒精）。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc3",
+   "type": "single",
+   "tag": "肝硬化總論",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "62 歲的楊先生，罹患 B 型肝炎已十多年，每年到醫院追蹤檢查。這次醫師為他開立電腦斷層掃描，發現有異常如圖示。則楊先生最有可能罹患：",
+   "options": [
+    "肝硬化（liver cirrhosis）",
+    "脂肪肝（fatty liver）",
+    "猛爆性肝炎（fulminant hepatitis）",
+    "肝血色沉著（hemochromatosis）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。食道周圍蚯蚓狀顯影血管 = 食道靜脈曲張 → 肝硬化合併門脈高壓。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肝硬化影像——肝臟縮小、表面結節、脾腫大、腹水、側枝循環。",
+   "img": [
+    {
+     "src": "figures/liver/fc-111-q-ct-varices.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc5",
+   "type": "single",
+   "tag": "嚴重度評估",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "50 歲慢性 B 肝患者超音波發現 2 公分肝腫瘤，懷疑肝細胞癌。下列哪項檢驗不代表已有肝硬化？",
+   "options": [
+    "血小板 70,000",
+    "albumin 2.8",
+    "INR > 2.2",
+    "AST 100"
+   ],
+   "answer": 3,
+   "why": [
+    "代表：脾功能亢進。",
+    "代表：合成功能。",
+    "代表：合成功能。",
+    "**不代表（本題答案）**。AST、ALT 代表急性損傷程度。"
+   ],
+   "explain": "考點：血小板低常最早出現。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc6",
+   "type": "single",
+   "tag": "嚴重度評估",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "Child-Pugh score 的 5 個項目是？",
+   "options": [
+    "albumin、bilirubin、PT、ascites、encephalopathy",
+    "albumin、bilirubin、ALT、ascites、encephalopathy",
+    "albumin、bilirubin、ALT、PT、ascites",
+    "albumin、bilirubin、PT、ALT、encephalopathy"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有 ALT。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：A 5–6、B 7–9、C 10–15；MELD = 膽紅素、INR、肌酸酐（＋鈉）。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc7",
+   "type": "single",
+   "tag": "代謝性病因",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "19 歲女性，過去健康、無喝酒或病毒性肝炎史，一個月來下肢水腫、肝功能異常；超音波肝硬化。albumin 3.2、AST 51、ALT 43、總膽紅素 1.11、ALP 274、ceruloplasmin 11.1（正常 20–60）。最可能的診斷？",
+   "options": [
+    "hemochromatosis",
+    "amyloidosis",
+    "primary biliary cirrhosis",
+    "Wilson's disease"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。看鐵飽和度、ferritin。",
+    "錯。",
+    "錯。PBC 是中年女性、ALP 上升、AMA。",
+    "**正確**。年輕＋肝硬化＋ceruloplasmin 低。"
+   ],
+   "explain": "考點：Wilson——ATP7B、體染色體隱性；以肝病表現者幾乎都 < 30 歲。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc8",
+   "type": "single",
+   "tag": "代謝性病因",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "有關肝臟疾病的遺傳學與基因檢測，何者錯誤？",
+   "options": [
+    "乙醛脫氫酶突變造成乙醛堆積而臉潮紅，最常見在 ALDH2 基因",
+    "自體免疫性肝炎與 HLA-B1、B8、DR3、DR4 相關",
+    "遺傳性血色素沉著症以 HFE 基因 C282Y 與 H63D 突變最常見",
+    "Wilson 病最常見突變點在 ATP7B 基因，且只有一種突變會發生"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確：C282Y 最常見。",
+    "**錯誤（本題答案）**。ATP7B 有 > 650 種致病變異。"
+   ],
+   "explain": "考點：Wilson 診斷——ceruloplasmin 低、24 小時尿銅 > 100 μg、K-F 環。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc9",
+   "type": "single",
+   "tag": "門脈高壓",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "肝硬化導致門脈高壓，下列何者與門脈高壓的相關性較低？",
+   "options": [
+    "肝性腦病變",
+    "食道靜脈曲張",
+    "脾腫大併脾功能亢進",
+    "腹水"
+   ],
+   "answer": 0,
+   "why": [
+    "**相關性較低（本題答案）**。主要是肝臟代謝不了＋門體分流。",
+    "相關。",
+    "相關。",
+    "相關。"
+   ],
+   "explain": "考點：門脈高壓三大後果——靜脈曲張出血、腹水、脾腫大與脾功能亢進。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc10",
+   "type": "single",
+   "tag": "門脈高壓",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "一名酗酒男性因腹脹和食慾不佳來求診。超音波檢查發現病人有肝硬化，電腦斷層檢查呈現如圖，箭號所指之異常最可能是下列何種疾病所造成？",
+   "options": [
+    "portal hypertension",
+    "lymphadenopathy",
+    "hepatocellular carcinoma",
+    "intra-abdominal bleeding"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。圖一：食道周圍顯影血管（靜脈曲張）；圖二：門靜脈擴張。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HVPG > 5 mmHg 為門脈高壓；≥ 10 顯著門脈高壓；> 12 靜脈曲張可能出血。",
+   "img": [
+    {
+     "src": "figures/liver/fc-109-q-ct-portal.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc12",
+   "type": "single",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "67 歲 B 肝肝硬化男性吐血，內視鏡見食道靜脈瘤正在出血。何者錯誤？",
+   "options": [
+    "可以內視鏡結紮止血",
+    "靜脈注射 terlipressin 及 octreotide 有幫助",
+    "急性期可使用 nonselective β-blockers 改善急性出血",
+    "內視鏡要注意有無胃靜脈瘤及出血跡象"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：EVL。",
+    "正確：血管收縮劑。",
+    "**錯誤（本題答案）**。急性期血壓可能偏低；NSBB 是穩定後長期預防用。",
+    "正確。"
+   ],
+   "explain": "考點：預防性抗生素（ceftriaxone）也要給。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc13",
+   "type": "single",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "58 歲酒精性肝硬化、曾有靜脈瘤出血，因吐血就醫，血壓 90/50、心跳 148、意識不清並躁動。初步處置何者為宜？① 建立中心靜脈導管或兩條周邊靜脈導管以利大量輸液 ② 給 propranolol 降低門脈壓 ③ 安排大腸鏡 ④ 氣管插管以避免吸入性肺炎",
+   "options": [
+    "①②③",
+    "①②④",
+    "②③",
+    "①④"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。急性期不給 NSBB；要做的是**胃鏡**不是大腸鏡。"
+   ],
+   "explain": "考點：先穩定——保護呼吸道、兩條大管徑靜脈、輸液。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc14",
+   "type": "single",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "關於肝硬化導致的食道靜脈曲張，何者正確？",
+   "options": [
+    "非選擇性 β 阻斷劑如 propranolol 或 nadolol 可以降低第一次出血的機率",
+    "內視鏡結紮預防第一次出血的效果並不好",
+    "內視鏡結紮因可降低門脈壓，所以可用來治療出血",
+    "出血病人最好輸血將血紅素維持在 10 g/dL 以上"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。效果與 NSBB 相當。",
+    "錯。結紮破壞血管，但**不能降低門脈壓**。",
+    "錯。限制性輸血，Hb 目標 7–9。"
+   ],
+   "explain": "考點：carvedilol 漸成首選。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-fc15",
+   "type": "single",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "60 歲男性突然大量吐血、休克，輸液後改善；發病前未喝酒、未嘔吐、未用 NSAID、無特殊壓力，是 B 肝慢性感染者。最可能的病灶？",
+   "options": [
+    "食道靜脈曲張破裂出血",
+    "胃癌出血",
+    "出血性胃炎",
+    "十二指腸第二部分出血"
+   ],
+   "answer": 0,
+   "why": [
+    "**最可能**。慢性 B 肝 → 肝硬化 → 靜脈曲張。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：每次出血死亡率 20–30%。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-n01",
+   "type": "single",
+   "tag": "肝硬化總論",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列何者「不」符合失代償肝硬化？",
+   "options": [
+    "只有血小板低、脾腫大",
+    "出現腹水",
+    "肝性腦病變",
+    "靜脈曲張出血",
+    "以上皆是失代償"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確（不符合）**。代償期也會有。",
+    "錯。是失代償。",
+    "錯。是失代償。",
+    "錯。出血本身就是失代償。",
+    "錯。"
+   ],
+   "explain": "考點：失代償後中位存活 < 2 年，應評估換肝。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-i01",
+   "type": "single",
+   "tag": "肝硬化總論",
+   "sec": 1,
+   "source": "自編",
+   "stem": "肝硬化病人的手掌如下圖。這個徵象是？",
+   "options": [
+    "手掌紅斑",
+    "黃疸",
+    "Dupuytren 攣縮",
+    "杵狀指",
+    "蜘蛛痣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：其他——蜘蛛痣、男性女乳、睪丸萎縮。\n**看圖**：酒精性肝硬化病人：**手掌周邊（大小魚際、指尖）發紅，中央較蒼白**。",
+   "img": [
+    {
+     "src": "figures/liver/h355-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-n02",
+   "type": "single",
+   "tag": "嚴重度評估",
+   "sec": 2,
+   "source": "自編",
+   "stem": "MELD 分數包含？",
+   "options": [
+    "膽紅素、INR、肌酸酐（＋鈉）",
+    "膽紅素、albumin、腹水",
+    "ALT、AST、INR",
+    "血氨、膽紅素、INR",
+    "腹水、肝性腦病變、albumin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。MELD 3.0 再加 albumin。",
+    "錯。Child-Pugh 的項目。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MELD 預測短期死亡、決定換肝優先順序。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-n03",
+   "type": "single",
+   "tag": "代謝性病因",
+   "sec": 3,
+   "source": "自編",
+   "stem": "45 歲男性糖尿病、心衰竭、關節痛、皮膚灰暗，肝硬化。運鐵蛋白飽和度 68%、ferritin 2,000。下一步與治療？",
+   "options": [
+    "HFE 基因檢測；放血",
+    "ceruloplasmin；D-penicillamine",
+    "AMA；UDCA",
+    "肝切片；類固醇",
+    "鋅"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。Wilson。",
+    "錯。PBC。",
+    "錯。",
+    "錯。Wilson。"
+   ],
+   "explain": "考點：遺傳性血色素沉著症——體染色體隱性；肝硬化者肝癌約 30%。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-n04",
+   "type": "single",
+   "tag": "門脈高壓",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下列何者屬於「肝後」門脈高壓？",
+   "options": [
+    "Budd-Chiari 症候群",
+    "門靜脈血栓",
+    "血吸蟲",
+    "肝硬化",
+    "脾靜脈血栓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也包括縮窄性心包炎、嚴重右心衰。",
+    "錯。肝前。",
+    "錯。肝內竇前。",
+    "錯。竇狀隙。",
+    "錯。肝前。"
+   ],
+   "explain": "考點：肝內佔 > 95%。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-i02",
+   "type": "single",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "自編",
+   "stem": "代償期（Child A）肝硬化病人在 EVL＋藥物治療下仍反覆靜脈曲張出血，出血控制後。依下圖，下一步？",
+   "options": [
+    "TIPS，再考慮換肝評估",
+    "只追蹤",
+    "停 NSBB",
+    "氣球填塞長期使用",
+    "只輸血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Child B/C → 先換肝評估。",
+    "錯。",
+    "錯。",
+    "錯。只能作為過渡。",
+    "錯。"
+   ],
+   "explain": "考點：次級預防 = 反覆 EVL 直到消失＋NSBB。\n**看圖**：反覆急性出血 → **內視鏡治療＋藥物** → 控制出血後依肝功能分兩路：**代償期（Child A）→ TIPS → 考慮轉換肝評估**｜**失代償（Child B、C）→ 換肝評估 → 內視鏡或 β 阻斷劑 → 考慮 TIPS → 換肝**。",
+   "img": [
+    {
+     "src": "figures/liver/h355-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-n05",
+   "type": "single",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "自編",
+   "stem": "肝硬化病人診斷時篩檢胃鏡，何種情況可不篩？",
+   "options": [
+    "血小板正常且肝臟彈性 < 20 kPa",
+    "有腹水",
+    "Child C",
+    "血小板 80,000",
+    "肝臟彈性 35 kPa"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：出血危險——Child-Pugh／MELD 高、曲張大、紅色徵象。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-c01",
+   "type": "case",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：急性靜脈曲張出血",
+   "stem": "55 歲 B 肝肝硬化男性大量吐血兩次，血壓 88/50、心跳 125，意識清楚。Hb 6.5。",
+   "steps": [
+    {
+     "stem": "輸血策略？",
+     "options": [
+      "Hb < 7 才輸，目標 7–9 g/dL",
+      "輸到 Hb > 10",
+      "不輸血",
+      "只給白蛋白",
+      "輸新鮮冷凍血漿到 INR 正常再說"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。輸太多反而增加門脈壓與再出血。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "限制性輸血。"
+    },
+    {
+     "stem": "胃鏡前要給的藥？",
+     "options": [
+      "Octreotide（或 terlipressin）＋預防性 ceftriaxone",
+      "Propranolol",
+      "Lactulose 即可",
+      "只給 PPI",
+      "類固醇"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。急性期不給。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "抗生素減少感染、再出血與死亡。"
+    },
+    {
+     "stem": "胃鏡見食道靜脈曲張出血，處置與後續？",
+     "options": [
+      "EVL 止血；穩定後加 NSBB、反覆 EVL",
+      "立即 TIPS",
+      "只觀察",
+      "開刀",
+      "氣球填塞 1 週"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。止不住才 TIPS。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "24 小時內胃鏡＋結紮。"
+    }
+   ]
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-f01",
+   "type": "flash",
+   "tag": "肝硬化總論",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "失代償？",
+   "back": "**腹水、肝性腦病變、靜脈曲張出血**（出血本身就是）；中位存活 < 2 年 → 評估換肝。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-f02",
+   "type": "flash",
+   "tag": "嚴重度評估",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Child-Pugh？",
+   "back": "**膽紅素、albumin、PT、腹水、腦病變**；A 5–6、B 7–9、C 10–15；**沒有 ALT、AST、血氨**。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-f03",
+   "type": "flash",
+   "tag": "代謝性病因",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Wilson vs 血色素沉著症？",
+   "back": "Wilson：**ATP7B、ceruloplasmin 低、尿銅、K-F 環**、< 30 歲 → 螯合劑、鋅。HH：**HFE C282Y、飽和度 > 45%、ferritin** → **放血**。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-f04",
+   "type": "flash",
+   "tag": "門脈高壓",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "HVPG 門檻？",
+   "back": "**> 5 門脈高壓**；**≥ 10 顯著（CSPH）**；**> 12 靜脈曲張可能出血**。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-f05",
+   "type": "flash",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "初級預防？",
+   "back": "**NSBB（propranolol、nadolol、carvedilol）或 EVL**，效果相當；EVL 不降門脈壓。"
+  },
+  {
+   "id": "cirrhosis-portal-htn-varices-f06",
+   "type": "flash",
+   "tag": "胃食道靜脈曲張",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "急性靜脈曲張出血？",
+   "back": "呼吸道、兩條大管 → **Hb 7–9** → **octreotide/terlipressin＋ceftriaxone** → **24 小時內 EVL** → 止不住：氣球過渡 → **TIPS**；**急性期不給 NSBB**。"
+  }
+ ]
+}

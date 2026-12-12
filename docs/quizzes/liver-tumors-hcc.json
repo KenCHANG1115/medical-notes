@@ -1,0 +1,705 @@
+{
+ "id": "liver-tumors-hcc",
+ "note": "liver-tumors-hcc",
+ "title": "Liver Tumors & HCC (肝腫瘤與肝癌)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "liver-tumors-hcc-fc1",
+   "type": "single",
+   "tag": "良性肝腫瘤",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "有關肝內血管瘤的影像發現，下列何者為最典型之影像特徵？",
+   "options": [
+    "靜脈注射 CT 呈現早期顯影劑流失（early wash-out）",
+    "靜脈注射 CT 呈現周邊結節狀顯影、中央顯影劑流入（peripheral nodular enhancement with central fill-in）",
+    "MRI T1 出現高訊號",
+    "MRI T2 出現低訊號"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。早期洗出是 HCC。",
+    "**正確**。向心性填滿（centripetal fill-in）。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：血管瘤是最常見的良性肝腫瘤；不會惡化、不需追蹤。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc2",
+   "type": "single",
+   "tag": "良性肝腫瘤",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "45 歲的林女士到醫院做健康檢查，超音波掃描時意外發現肝臟右葉有一個約 4 cm 之腫瘤。Dynamic CT 影像如圖。林女士最可能的診斷為何？",
+   "options": [
+    "肝細胞癌",
+    "海綿狀血管瘤",
+    "多房性包蟲囊腫",
+    "膽管癌"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。HCC 是動脈期增強＋洗出。",
+    "**正確**。周邊結節狀顯影、逐漸向中心填滿。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：一般人超音波即可診斷血管瘤；肝硬化或癌症病人要做顯影影像。\n**看圖**：左上：**未顯影**，右葉後方一塊低密度腫瘤｜右上：**動脈期**，腫瘤**周邊出現一顆顆結節狀的亮點**｜下：**較晚期**，亮的部分**由周邊往中心擴大**。",
+   "img": [
+    {
+     "src": "figures/liver/fc-ct-hemangioma.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "liver-tumors-hcc-fc3",
+   "type": "single",
+   "tag": "良性肝腫瘤",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "下圖為肝臟之超音波掃描圖，箭號所指處最不可能的病灶為：",
+   "options": [
+    "肝膿瘍",
+    "原發性肝細胞癌",
+    "單純性囊腫",
+    "轉移癌"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。單純囊腫應邊界清楚、均勻、全黑（無回音）。",
+    "可能。"
+   ],
+   "explain": "考點：邊界不規則、內部有回音的低回音病灶 → 想膿瘍、HCC、轉移。\n**看圖**：箭頭指的是一個**邊界不清、內部回音不均的低回音病灶**。",
+   "img": [
+    {
+     "src": "figures/liver/fc-us-liver.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "liver-tumors-hcc-fc4",
+   "type": "single",
+   "tag": "肝細胞癌",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "下列何種情況不是肝細胞癌的高危險群？",
+   "options": [
+    "B 型肝炎帶原者",
+    "慢性 C 型肝炎",
+    "肝鈣化點（calcified spot of liver）",
+    "酒精性肝硬化"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。",
+    "是。"
+   ],
+   "explain": "考點：最主要危險因子是任何原因的肝硬化。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc5",
+   "type": "single",
+   "tag": "肝細胞癌",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "已知肝細胞癌（hepatocellular carcinoma, HCC）有不同的 etiologic factors，且這些 factors 在不同地區和國家促成肝癌發生的重要性也不盡相同。以下有關「地區或國家：該地區或國家最重要的 etiologic factor of HCC」的組合中，何者正確？",
+   "options": [
+    "Europe & US：Hepatitis B chronic infection and Wilson's disease",
+    "China：Hepatitis C chronic infection and nonalcoholic steatohepatitis",
+    "Africa：Aflatoxin B1 and hepatitis B chronic infection",
+    "Taiwan：Ethanol chronic consumption and primary biliary cirrhosis"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。歐美以 C 肝、酒精、NASH 為主。",
+    "錯。中國以 B 肝為主。",
+    "**正確**。",
+    "錯。台灣以 B 肝為主。"
+   ],
+   "explain": "考點：B 肝約占全球 HCC 50%；黃麴毒素 B1 → TP53 R249S 突變。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc6",
+   "type": "single",
+   "tag": "肝細胞癌",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "小型肝癌最常見的症狀為何？",
+   "options": [
+    "通常沒有症狀",
+    "腹水",
+    "黃疸",
+    "吐血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：有症狀時多已晚期，中位存活 < 1 年。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc7",
+   "type": "single",
+   "tag": "肝細胞癌",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "中年 B 型肝炎病人突然右上腹疼痛、冒冷汗、血壓降低且血紅素降低，最可能的診斷？",
+   "options": [
+    "肝癌破裂",
+    "胰臟發炎",
+    "胃食道逆流",
+    "胃潰瘍"
+   ],
+   "answer": 0,
+   "why": [
+    "**最可能**。肝癌破裂出血。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：B 肝 → 肝硬化 → HCC。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc8",
+   "type": "single",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "HCC 若影像有典型特徵可不必切片即符合診斷。下列何者即使沒有病理切片也符合 HCC 診斷條件？",
+   "options": [
+    "脂肪肝背景，3 公分腫瘤，CT 動脈相增強、靜脈相洗出",
+    "肝硬化但無 B、C 肝，5 公分腫瘤，CT 動脈相增強、靜脈相洗出",
+    "B 肝帶原無肝硬化，2 公分腫瘤，動脈相及靜脈相都增強",
+    "慢性 C 肝併肝硬化，4 公分腫瘤，動脈相無增強、靜脈相低密度"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。非肝硬化背景不適用影像診斷。",
+    "**正確**。肝硬化＋> 1 cm＋動脈期增強、靜脈期洗出。",
+    "錯。無肝硬化，且兩相都增強不符合。",
+    "錯。動脈期沒增強。"
+   ],
+   "explain": "考點：LI-RADS 5 特異度 95–100%；沒有肝硬化或影像不典型 → 切片。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc9",
+   "type": "single",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "有關 HCC 的臨床評估及診治，何者錯誤？",
+   "options": [
+    "理學應注意 jaundice、ascites、spider angioma、palmar erythema 等慢性肝病徵象",
+    "AFP 是常用腫瘤標記，但並非所有 HCC 患者都會升高",
+    "超音波、三相 CT、gadolinium MRI 皆可用來協助診斷",
+    "正子攝影（FDG-PET）已被證實是診斷 HCC 最敏感的影像檢查"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：約 1/3 小型肝癌 AFP 正常。",
+    "正確。",
+    "**錯誤（本題答案）**。PET 對早期 HCC 表現差；最敏感的是動態 CT／MRI。"
+   ],
+   "explain": "考點：AFP ≥ 400 高度懷疑但不能診斷。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc10",
+   "type": "single",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "35 歲男子常規檢查發現 B 型肝炎，肝功能正常、AFP 正常。對這病人的建議何者錯誤？",
+   "options": [
+    "每 6 個月門診追蹤",
+    "每 6 個月抽血驗 AFP",
+    "每 6 個月腹部電腦斷層",
+    "每 6 個月肝功能檢查"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。篩檢用**超音波**，不用 CT。",
+    "正確。"
+   ],
+   "explain": "考點：慢性 B 肝篩檢——亞洲人 > 40 歲、非洲人 > 20 歲、HCC 家族史。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc11",
+   "type": "single",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "有關小型肝癌患者抽血檢驗，何者正確？",
+   "options": [
+    "AFP 一定大於 320 ng/mL",
+    "約 1/3 患者 AFP 正常",
+    "AST、ALT 一定正常",
+    "AFP 一定正常"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：不能單獨用 AFP 篩檢。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc12",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "有關肝細胞癌，下列敘述何者正確？",
+   "options": [
+    "射頻消融術（RFA）並不是一種根除性治療",
+    "經動脈化學栓塞（TACE）的療效與開刀差不多",
+    "肝門靜脈主幹侵犯對開刀或 TACE 效果都不佳，因此建議做肝臟移植",
+    "治療除了腫瘤外，也要考慮肝臟本身的情況（如肝硬化、病毒性肝炎）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。RFA 是根治性。",
+    "錯。TACE 是姑息性。",
+    "錯。門靜脈主幹侵犯不能換肝。",
+    "**正確**。> 80% 同時有 HCC 與肝硬化。"
+   ],
+   "explain": "考點：治療要同時看腫瘤、ECOG、Child-Pugh。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc13",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "早期（TNM stage 1 或 BCLC 0 或 A）且沒有肝失代償的 HCC，哪一種治療較好？",
+   "options": [
+    "標靶治療",
+    "化學治療",
+    "開刀或無線射頻燒灼術",
+    "經動脈栓塞化學治療（TACE）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。早期以根治為目標。",
+    "錯。中期。"
+   ],
+   "explain": "考點：BCLC A——切除、換肝、電燒。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc15",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "TNM Stage I、3 cm 的早期 HCC，下列何者不是具治癒性可能（curative-intent）的治療？",
+   "options": [
+    "Surgical resection",
+    "Radiofrequency ablation",
+    "Sorafenib",
+    "Orthotopic liver transplantation"
+   ],
+   "answer": 2,
+   "why": [
+    "是根治性。",
+    "是根治性。",
+    "**不是（本題答案）**。",
+    "是根治性。"
+   ],
+   "explain": "考點：TACE、化療也不是根治。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc16",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "60 歲黃先生經腹部 CT、血管攝影及肝臟切片確診為肝癌，下列敘述何者錯誤？",
+   "options": [
+    "手術切除對小於 5 公分的單發性肝癌是根除性治療",
+    "電燒對小於 3 公分的單發性肝癌成效良好",
+    "對於多發性肝癌，栓塞治療（TAE）只會增加病患死亡率，不宜考慮",
+    "術後追蹤應包括腹部超音波及 AFP"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。多發性（中期）首選 TACE，可延長存活。",
+    "正確。"
+   ],
+   "explain": "考點：TACE 中位存活 20–30 個月（未治療約 16 個月）。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc17",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "61 歲慢性 B 肝男性，右葉兩顆 HCC（4 cm、3.5 cm），左葉一顆 1.5 cm，主門靜脈暢通，Child-Pugh A。在臺灣最適當的初步治療？",
+   "options": [
+    "肝腫瘤切除術",
+    "標靶藥物治療",
+    "肝移植手術",
+    "經肝動脈栓塞治療術"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。不符 Milan。",
+    "**正確**。多顆、分散左右葉、最大 > 3 cm → BCLC B → TACE。"
+   ],
+   "explain": "考點：TACE 禁忌——門靜脈血流受阻、肝衰竭、腫瘤 > 10 cm。"
+  },
+  {
+   "id": "liver-tumors-hcc-fc18",
+   "type": "single",
+   "tag": "轉移性肝癌",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "60 歲病人體重明顯減輕、右上腹悶脹、食慾尚可；右鎖骨中線肝臟長度 18 公分、無腹水；超音波肝內多顆大小不一的低回音結節。albumin 3.6、總膽紅素 0.9、AST 35、ALT 32、AFP 8（< 20）、CEA 521（< 5）、CA 19-9 45（< 37）。最可能的診斷？",
+   "options": [
+    "肝細胞癌",
+    "膽管細胞癌",
+    "轉移性肝癌",
+    "肝臟局部結節增生"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。AFP 正常、無肝硬化背景。",
+    "錯。",
+    "**正確**。多顆＋AFP 正常＋CEA 很高。",
+    "錯。"
+   ],
+   "explain": "考點：CEA 高要回頭找原發腫瘤。"
+  },
+  {
+   "id": "liver-tumors-hcc-n01",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "（現行版，改寫自 FC 108 年）B 肝男性，8 cm HCC 併門靜脈主幹腫瘤栓塞與肺轉移，Child A、ECOG 1，無自體免疫病、未曾換肝。依 Harrison 第一線？",
+   "options": [
+    "Atezolizumab＋bevacizumab",
+    "Sorafenib",
+    "肝臟移植",
+    "手術切除",
+    "TACE"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。或 durvalumab＋tremelimumab。",
+    "錯。不能用免疫治療時才選（或 lenvatinib）。",
+    "錯。",
+    "錯。",
+    "錯。門靜脈血流受阻是禁忌。"
+   ],
+   "explain": "考點：第二線——regorafenib、cabozantinib、ramucirumab（AFP ≥ 400）。"
+  },
+  {
+   "id": "liver-tumors-hcc-n02",
+   "type": "single",
+   "tag": "良性肝腫瘤",
+   "sec": 1,
+   "source": "自編",
+   "stem": "28 歲女性長期口服避孕藥，發現 6 cm 肝腺瘤。處置？",
+   "options": [
+    "停避孕藥並切除",
+    "只追蹤",
+    "繼續避孕藥",
+    "不需處理，會自行消失",
+    "肝移植"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。> 5 cm 出血、癌化風險高。",
+    "錯。< 5 cm 才追蹤。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：出血 → 先栓塞再切除；男性、β-catenin 突變 → 切除。"
+  },
+  {
+   "id": "liver-tumors-hcc-n03",
+   "type": "single",
+   "tag": "良性肝腫瘤",
+   "sec": 1,
+   "source": "自編",
+   "stem": "40 歲女性 MRI 見肝腫瘤動脈期均勻增強＋中央疤痕。處置？",
+   "options": [
+    "FNH，不需治療",
+    "切除",
+    "TACE",
+    "切片",
+    "停避孕藥並每 3 個月追蹤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不會惡化、不會出血。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：FNH——40–50 歲女性、動脈畸形造成的多株增生。"
+  },
+  {
+   "id": "liver-tumors-hcc-n04",
+   "type": "single",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "自編",
+   "stem": "肝硬化病人超音波篩檢發現 0.8 cm 結節。下一步？",
+   "options": [
+    "3–6 個月再追超音波",
+    "立即切片",
+    "立即 TACE",
+    "不需追蹤",
+    "電燒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：> 1 cm 或 AFP ≥ 20 或上升 → 四相 CT 或動態 MRI。"
+  },
+  {
+   "id": "liver-tumors-hcc-i01",
+   "type": "single",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖 EASL 流程，肝硬化病人超音波見 1.8 cm 結節，四相 CT 呈動脈期增強＋門靜脈期洗出。下一步？",
+   "options": [
+    "直接診斷 HCC，不需切片",
+    "一定要切片",
+    "3 個月後再追超音波",
+    "驗 PET",
+    "只驗 AFP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有肝硬化或影像不典型才切片。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：切片敏感度 1–2 cm 時 < 50%，陰性不能排除。\n**看圖**：超音波看到結節 → **< 1 cm：3–6 個月再追**（穩定 → 回到常規篩檢；長大或改變 → 做 CT／MRI）｜**> 1 cm、AFP ≥ 20 或上升 → 四相 CT 或多相 MRI** → **一種檢查出現 HCC 典型特徵（LI-RADS 5）→ 直接診斷 HCC**｜**LI-RADS 4 → 換另一種影像 → 仍不確定就切片**｜LI-RADS 3 → 回去追蹤。",
+   "img": [
+    {
+     "src": "figures/liver/h87-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "liver-tumors-hcc-i02",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "依下圖 BCLC，Child A、ECOG 0，單顆 2.5 cm HCC，無門脈高壓、膽紅素正常。最適合？",
+   "options": [
+    "切除（或電燒）",
+    "TACE",
+    "全身治療",
+    "支持療法",
+    "放射治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。BCLC A 根治性治療。",
+    "錯。中期。",
+    "錯。晚期。",
+    "錯。末期。",
+    "錯。"
+   ],
+   "explain": "考點：BCLC D（Child C 或 ECOG > 2）→ 支持療法。\n**看圖**：上排五期：**0（單顆 ≤ 2 cm）｜A（單顆或 ≤ 3 顆 ≤ 3 cm）｜B（多顆）｜C（門靜脈侵犯、N1、M1、ECOG 1–2）｜D（Child C、ECOG > 2）**。中間分層：**0 → 電燒或切除**｜**A：單顆且適合手術 → 切除；不適合 → 看能否換肝 → 能 → 換肝，不能 → 電燒**；2–3 顆 ≤ 3 cm 也走換肝或電燒｜**B → 能 TACE 就 TACE（± 全身治療）**，不能 → 全身治療｜**C → 全身治療**｜**D → 支持療法**。最下排預期存活：換肝 10 年、切除或電燒 > 6 年｜TACE 26–30 個月｜全身治療第一線 16–19 個月｜D 期 3–6 個月。",
+   "img": [
+    {
+     "src": "figures/liver/h87-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "liver-tumors-hcc-n05",
+   "type": "single",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "何者是 HCC 換肝的最佳候選？",
+   "options": [
+    "Child C、單顆 4 cm、無血管侵犯",
+    "門靜脈主幹腫瘤栓塞",
+    "肺轉移",
+    "單顆 9 cm",
+    "仍在喝酒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。符合 Milan，同時治好腫瘤與肝硬化。",
+    "錯。",
+    "錯。",
+    "錯。超過 Milan。",
+    "錯。絕對禁忌。"
+   ],
+   "explain": "考點：換肝中位存活 10 年、5 年復發僅 10–15%。"
+  },
+  {
+   "id": "liver-tumors-hcc-c01",
+   "type": "case",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：HCC 篩檢到治療",
+   "stem": "52 歲男性慢性 B 肝，代償期肝硬化（Child A），規則追蹤。",
+   "steps": [
+    {
+     "stem": "篩檢方式？",
+     "options": [
+      "每 6 個月腹部超音波 ± AFP",
+      "每 6 個月 CT",
+      "每年 PET",
+      "只驗 AFP",
+      "不需篩檢"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "超音波敏感度約 65%、特異度 > 90%。"
+    },
+    {
+     "stem": "發現 3 顆腫瘤：4.5、3.5、2 cm，門靜脈通暢，ECOG 0。BCLC 分期與治療？",
+     "options": [
+      "B 中期 → TACE",
+      "A 早期 → 切除",
+      "C 晚期 → 全身治療",
+      "D → 支持療法",
+      "0 → 電燒"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。超過 A 的條件。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "TACE 是姑息性。"
+    },
+    {
+     "stem": "TACE 後發燒、腹痛。最可能？",
+     "options": [
+      "栓塞後症候群",
+      "肝膿瘍一定",
+      "HCC 破裂",
+      "急性胰臟炎",
+      "過敏"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。約 50% 發生。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "追蹤：腹部影像＋AFP。"
+    }
+   ]
+  },
+  {
+   "id": "liver-tumors-hcc-f01",
+   "type": "flash",
+   "tag": "良性肝腫瘤",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "良性肝腫瘤影像？",
+   "back": "**血管瘤：周邊結節狀顯影、向心填滿**；**FNH：動脈期均勻增強＋中央疤痕**；**單純囊腫：邊界清楚、全黑**。"
+  },
+  {
+   "id": "liver-tumors-hcc-f02",
+   "type": "flash",
+   "tag": "良性肝腫瘤",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "肝腺瘤？",
+   "back": "年輕女性、**口服避孕藥**、同化類固醇；**> 5 cm、男性、β-catenin → 切除**；出血 → 先栓塞。"
+  },
+  {
+   "id": "liver-tumors-hcc-f03",
+   "type": "flash",
+   "tag": "肝細胞癌",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "HCC 地區病因？",
+   "back": "**亞洲、非洲：B 肝**；**非洲：黃麴毒素 B1＋B 肝**；**歐美：C 肝、酒精、MASH**。"
+  },
+  {
+   "id": "liver-tumors-hcc-f04",
+   "type": "flash",
+   "tag": "肝細胞癌的篩檢與診斷",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "HCC 影像診斷？",
+   "back": "**肝硬化**＋**> 1 cm**＋**動脈期增強＋洗出** → 不需切片；篩檢用**超音波 ± AFP**（約 1/3 AFP 正常）。"
+  },
+  {
+   "id": "liver-tumors-hcc-f05",
+   "type": "flash",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "BCLC？",
+   "back": "**0/A → 切除、換肝、電燒（根治）**；**B → TACE**；**C → 全身治療（atezolizumab＋bevacizumab）**；**D → 支持**。"
+  },
+  {
+   "id": "liver-tumors-hcc-f06",
+   "type": "flash",
+   "tag": "肝細胞癌的分期與治療（BCLC）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Milan 準則？",
+   "back": "**單顆 ≤ 5 cm 或 ≤ 3 顆都 ≤ 3 cm**，無血管侵犯與肝外轉移。"
+  },
+  {
+   "id": "liver-tumors-hcc-f07",
+   "type": "flash",
+   "tag": "轉移性肝癌",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "轉移性肝癌線索？",
+   "back": "**多顆大小不一**、**AFP 正常**、**CEA／CA 19-9 上升**、肝功能可正常。"
+  }
+ ]
+}

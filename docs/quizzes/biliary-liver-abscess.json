@@ -1,0 +1,592 @@
+{
+ "id": "biliary-liver-abscess",
+ "note": "biliary-liver-abscess",
+ "title": "Biliary Disease & Liver Abscess (膽道疾病與肝膿瘍)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "biliary-liver-abscess-fc1",
+   "type": "single",
+   "tag": "膽結石",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "下列那一位病人的膽囊結石需治療，而且以使用口服膽鹽溶石劑（ursodeoxycholic acid, UDCA）來治療較合適？",
+   "options": [
+    "28 歲婦女，有單顆 1.0 公分大小的膽結石在膽囊內；未曾有過症狀",
+    "72 歲男人，已有數次右上腹疼痛，合併噁心嘔吐，胸部 X 光顯示右上腹膽囊部位有鈣化點；超音波顯示有 3 個膽結石，各為 0.5 公分大小",
+    "60 歲婦女，右上腹疼痛已 12 小時，併有噁心嘔吐，體溫 38℃，超音波顯示有 3 顆膽結石，直徑為 1~2 公分，膽囊壁厚，而膽囊周圍有液體滯留",
+    "70 歲婦女，已有數次劇烈上腹痛，每次持續 1~2 小時，常於大餐之後發生，於 2 個月前才發作 1 次急性心肌梗塞。腹部 X 光看不到異常處，超音波顯示有 1 顆直徑大小 0.4 公分的膽結石"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。無症狀 → 觀察。",
+    "錯。有症狀、鈣化 → 手術。",
+    "錯。急性膽囊炎 → 內科治療＋手術。",
+    "**正確**。有症狀但近期心肌梗塞、小顆 → UDCA 保守。"
+   ],
+   "explain": "考點：UDCA 只適合不能或不想開刀、放射線可透過、< 5–10 mm、膽囊功能正常。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc2",
+   "type": "single",
+   "tag": "膽結石",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "阻塞性黃疸患者被診斷為 Mirizzi's syndrome，造成膽汁排泄阻塞的原發原因為何？",
+   "options": [
+    "總膽管結石",
+    "胰臟腫瘤",
+    "膽囊管（cystic duct）結石",
+    "總膽管血塊"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。膽囊管或膽囊頸結石從外面壓迫總肝管。",
+    "錯。"
+   ],
+   "explain": "考點：術前要診斷出來，避免傷到總膽管。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc3",
+   "type": "single",
+   "tag": "急性膽囊炎",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "關於急性膽囊炎，何者錯誤？",
+   "options": [
+    "必定同時伴隨膽囊結石",
+    "及早進行膽囊切除對大多數患者是最佳治療方式",
+    "Murphy 徵象常為陽性",
+    "可能同時合併有總膽管結石"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。5–14% 是無結石性膽囊炎。",
+    "正確：早期腹腔鏡膽囊切除（48–72 小時內）。",
+    "正確。",
+    "正確：膽紅素 > 5 → 想合併總膽管結石。"
+   ],
+   "explain": "考點：無結石性——重症、長期禁食或全靜脈營養、外傷、燒燙傷、大手術後。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc4",
+   "type": "single",
+   "tag": "總膽管結石與急性膽管炎",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "關於 Charcot's triad，下列何者不是條件之一？",
+   "options": [
+    "右上腹部可以觸及脹大的膽囊",
+    "右上腹部或上腹部疼痛",
+    "發冷發熱",
+    "黃疸"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。摸到脹大壓痛 → 急性膽囊炎；不痛的大膽囊＋黃疸 → Courvoisier。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：再加意識混亂、休克 = 化膿性膽管炎（Reynolds 五聯徵），要緊急引流。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc5",
+   "type": "single",
+   "tag": "總膽管結石與急性膽管炎",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "60 歲女性因急性腹痛、發燒至急診處，血液檢查結果為 bilirubin（total/direct）：3.5/2.0 mg/dL，AST：100 U/L，ALT：75 U/L，腹部電腦斷層結果如圖，最可能的診斷為：",
+   "options": [
+    "急性肝炎",
+    "急性盲腸炎",
+    "急性膽管炎",
+    "急性腸胃炎"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。遠端總膽管結石造成阻塞＋感染。",
+    "錯。"
+   ],
+   "explain": "考點：治療 = 抗生素＋緊急引流（ERCP 首選，失敗 → PTCD）。\n**看圖**：箭頭指向胰頭附近的**遠端總膽管**，裡面有結石。",
+   "img": [
+    {
+     "src": "figures/biliary/fc-cholangitis-ct.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "biliary-liver-abscess-fc6",
+   "type": "single",
+   "tag": "膽道影像：氣膽",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "下圖為肝臟超音波掃描，最可能的診斷為：",
+   "options": [
+    "肝臟之蛔蟲疾病（hepatic ascariasis）",
+    "原發性肝細胞癌（hepatocellular carcinoma）",
+    "氣膽（pneumobilia）",
+    "肝內膽管結石（intrahepatic bile duct stones）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。肝內膽管線狀高回音，後方彗星尾或不乾淨的聲影。",
+    "錯。結石是乾淨的聲影。"
+   ],
+   "explain": "考點：原因——ERCP、括約肌切開、PTCD、膽腸瘻管、產氣菌感染。\n**看圖**：肝內沿著膽管分布的**線狀高回音**。",
+   "img": [
+    {
+     "src": "figures/biliary/fc-pneumobilia.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "biliary-liver-abscess-fc7",
+   "type": "single",
+   "tag": "膽管癌與膽囊癌",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "關於膽管癌，何者錯誤？",
+   "options": [
+    "依部位可分為肝內、肝門及遠端 3 類",
+    "手術切除是唯一的根治性治療",
+    "肝結石症是其危險因子",
+    "原發性硬化性膽管炎並不會增加膽管癌之風險"
+   ],
+   "answer": 3,
+   "why": [
+    "正確：肝內、肝門（最多）、遠端。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。PSC 終生 5–10% 得膽管癌。"
+   ],
+   "explain": "考點：亞洲最常見危險因子是肝吸蟲。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc8",
+   "type": "single",
+   "tag": "肝膿瘍",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "一位 50 歲糖尿病人主訴右上腹痛、發燒 5 天來醫院求診，電腦斷層圖示如附圖，下列敘述何者錯誤？",
+   "options": [
+    "應做血液細菌培養",
+    "安排肝病灶抽吸",
+    "有肝腫瘤可能",
+    "Escherichia coli 是最常見的感染細菌"
+   ],
+   "answer": 3,
+   "why": [
+    "正確：血液培養 1/3–1/2 陽性。",
+    "正確。",
+    "正確：要考慮腫瘤。",
+    "**錯誤（本題答案）**。亞洲糖尿病人最常見 **K. pneumoniae**。"
+   ],
+   "explain": "考點：克雷伯肝膿瘍——肝膿瘍＋菌血症＋眼、肺轉移性感染（要問視力）。\n**看圖**：左（橫切面）與右（冠狀面）：肝左葉有**低密度、不均勻的多房性病灶**。",
+   "img": [
+    {
+     "src": "figures/biliary/fc-abscess-ct.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "biliary-liver-abscess-fc9",
+   "type": "single",
+   "tag": "肝膿瘍",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "在臺灣引起肝膿瘍最常見的細菌為何？",
+   "options": [
+    "H. pylori",
+    "E. coli",
+    "S. aureus",
+    "K. pneumoniae"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：糖尿病是典型宿主。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc10",
+   "type": "single",
+   "tag": "肝膿瘍",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "在臺灣未有肝膽疾病之病人，如罹患原發性肝膿瘍，最可能的致病菌是？",
+   "options": [
+    "S. aureus",
+    "A 族鏈球菌",
+    "E. coli",
+    "Klebsiella pneumoniae"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。血行散播的單一菌。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：膽道來源 → 腸道 G(−) 桿菌、腸球菌。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc11",
+   "type": "single",
+   "tag": "肝膿瘍",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "64 歲男性有糖尿病和高血壓，五天來發燒、寒顫、右上腹痛，無解尿困難；超音波右肝 4.5 公分異質性病灶，肝內膽道無擴大；需氧和厭氧血液培養瓶皆長革蘭氏陰性桿菌。最可能的病原菌？",
+   "options": [
+    "Pseudomonas aeruginosa",
+    "Bacteroides fragilis",
+    "Enterobacter cloacae",
+    "Klebsiella pneumoniae"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。厭氧、腹內混合菌。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：治療 = 經皮引流＋抗生素。"
+  },
+  {
+   "id": "biliary-liver-abscess-fc12",
+   "type": "single",
+   "tag": "肝膿瘍",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "35 歲男性從泰國旅遊回來一個月後出現腹瀉、右上腹疼痛和發燒，其糞便檢查（圖一）、腹部電腦斷層（圖二）如下，下列何項藥物是最適當的治療？",
+   "options": [
+    "ciprofloxacin",
+    "teicoplanin",
+    "vancomycin",
+    "metronidazole"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。阿米巴肝膿瘍；之後要接腸腔殺蟲藥（paromomycin 或 iodoquinol）。"
+   ],
+   "explain": "考點：不需常規抽吸；血清學 > 90% 陽性。\n**看圖**：圖一：糞便中的**阿米巴滋養體**｜圖二：肝右葉**大片低密度膿瘍**。",
+   "img": [
+    {
+     "src": "figures/biliary/fc-amebic.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "biliary-liver-abscess-n01",
+   "type": "single",
+   "tag": "膽結石",
+   "sec": 1,
+   "source": "自編",
+   "stem": "膽囊結石病人何者「不需要」膽囊切除？",
+   "options": [
+    "無症狀、單顆 1 cm（年輕）",
+    "反覆膽絞痛",
+    "曾有膽源性胰臟炎",
+    "曾有急性膽囊炎",
+    "結石 > 3 cm（可考慮）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。60–80% 一直無症狀，不做預防性切除。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腹腔鏡膽囊切除是標準。"
+  },
+  {
+   "id": "biliary-liver-abscess-i01",
+   "type": "single",
+   "tag": "膽結石",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖 A 為膽囊超音波（gb = 膽囊），箭頭處為高回音、後方伴隨聲影（shadow）。這代表？",
+   "options": [
+    "膽結石",
+    "膽泥",
+    "膽囊息肉",
+    "氣膽",
+    "膽囊癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。結石有聲影、隨姿勢移動。",
+    "錯。膽泥沒有聲影。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：超音波是膽結石首選檢查。\n**看圖**：**A 超音波**：擴張的膽囊（gb）裡一顆大結石（箭頭），後方有**聲影（shadow）**｜**B ERCP 正常**：總肝管（chd）、總膽管（cbd）、胰管（pd），箭頭是壺腹｜**C 總膽管結石**：膽管擴張，裡面多顆**不顯影的充盈缺損**｜**D 硬化性膽管炎**：總膽管**節段狹窄**。",
+   "img": [
+    {
+     "src": "figures/biliary/h357-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "biliary-liver-abscess-n02",
+   "type": "single",
+   "tag": "急性膽囊炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "加護病房敗血症病人全靜脈營養 2 週，發燒、右上腹痛；超音波膽囊壁增厚、無結石。最可能與處置？",
+   "options": [
+    "無結石性膽囊炎，早期診斷、早期介入（太虛弱 → PTGBD）",
+    "急性肝炎，支持療法",
+    "只要觀察",
+    "膽絞痛，止痛即可",
+    "UDCA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。併發症比結石性高。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膽囊不動、缺血。"
+  },
+  {
+   "id": "biliary-liver-abscess-n03",
+   "type": "single",
+   "tag": "急性膽囊炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "75 歲糖尿病男性急性膽囊炎，X 光見膽囊壁有氣體。處置？",
+   "options": [
+    "緊急手術＋抗生素（氣腫性膽囊炎）",
+    "口服抗生素門診",
+    "UDCA",
+    "觀察",
+    "ERCP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。梭菌、E. coli。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：蓄膿也要緊急手術。"
+  },
+  {
+   "id": "biliary-liver-abscess-n04",
+   "type": "single",
+   "tag": "總膽管結石與急性膽管炎",
+   "sec": 3,
+   "source": "自編",
+   "stem": "急性膽管炎病人意識混亂、血壓 80/50。最重要處置？",
+   "options": [
+    "抗生素＋緊急 ERCP 引流（失敗 → PTCD）",
+    "只給抗生素",
+    "延後 6 週膽囊切除",
+    "口服 UDCA",
+    "只輸液觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。化膿性膽管炎不引流死亡率接近 100%。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MRCP 診斷總膽管結石與 ERCP 同樣準。"
+  },
+  {
+   "id": "biliary-liver-abscess-n05",
+   "type": "single",
+   "tag": "膽管癌與膽囊癌",
+   "sec": 5,
+   "source": "自編",
+   "stem": "68 歲男性無痛性黃疸、體重減輕，CT 見肝門部膽管狹窄。最可能？",
+   "options": [
+    "肝門型膽管癌（Klatskin 腫瘤）",
+    "總膽管結石",
+    "急性膽囊炎",
+    "Mirizzi 症候群",
+    "A 型肝炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。肝門型最多（50–60%）、90% 無痛性黃疸。",
+    "錯。多有疼痛。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：要先排除 IgG4 膽管病變；手術切除是唯一根治。"
+  },
+  {
+   "id": "biliary-liver-abscess-n06",
+   "type": "single",
+   "tag": "膽管癌與膽囊癌",
+   "sec": 5,
+   "source": "自編",
+   "stem": "膽囊癌的敘述何者正確？",
+   "options": [
+    "膽結石是最大危險因子，女性較多",
+    "男性比女性多",
+    "早期多以黃疸表現",
+    "≥ 3 mm 息肉都要切除",
+    "多數能根治手術"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。女：男約 3：1。",
+    "錯。",
+    "錯。有黃疸多已晚期。",
+    "錯。≥ 10 mm 才有癌變風險。",
+    "錯。只有約 20%。"
+   ],
+   "explain": "考點：早期常是膽囊切除時意外發現。"
+  },
+  {
+   "id": "biliary-liver-abscess-c01",
+   "type": "case",
+   "tag": "肝膿瘍",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：肝膿瘍",
+   "stem": "62 歲糖尿病男性發燒、寒顫 5 天，右上腹悶痛。CT 右葉 6 cm 多房性低密度病灶，無膽道擴張。",
+   "steps": [
+    {
+     "stem": "最可能致病菌？",
+     "options": [
+      "Klebsiella pneumoniae",
+      "E. coli",
+      "S. aureus",
+      "Entamoeba histolytica",
+      "B. fragilis"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。無旅遊史。",
+      "錯。"
+     ],
+     "explain": "台灣、糖尿病。"
+    },
+    {
+     "stem": "處置？",
+     "options": [
+      "血液培養＋經皮引流＋抗生素（ceftriaxone＋metronidazole）",
+      "只給口服抗生素",
+      "立即肝切除",
+      "Metronidazole 單用",
+      "觀察"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。4–7 天無反應或特殊情況才手術。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "要考慮腫瘤。"
+    },
+    {
+     "stem": "住院第 3 天病人說右眼視力模糊。最需注意？",
+     "options": [
+      "內因性眼內炎（轉移性感染）",
+      "糖尿病視網膜病變一定",
+      "藥物副作用",
+      "白內障",
+      "偏頭痛"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "肝膿瘍＋菌血症＋眼、肺轉移性感染。"
+    }
+   ]
+  },
+  {
+   "id": "biliary-liver-abscess-f01",
+   "type": "flash",
+   "tag": "膽結石",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "UDCA 溶石條件？",
+   "back": "**不能或不想開刀**、**放射線可透過、< 5–10 mm、膽囊功能正常**；色素結石無效、復發 30–50%。"
+  },
+  {
+   "id": "biliary-liver-abscess-f02",
+   "type": "flash",
+   "tag": "急性膽囊炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "急性膽囊炎？",
+   "back": "右上腹痛 > 4–5 小時、**Murphy**；超音波壁厚、積液；**48–72 小時內腹腔鏡切除**；太虛弱 → **PTGBD**。"
+  },
+  {
+   "id": "biliary-liver-abscess-f03",
+   "type": "flash",
+   "tag": "總膽管結石與急性膽管炎",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Charcot 三聯徵？",
+   "back": "**右上腹痛＋發燒寒顫＋黃疸**；加**意識混亂、休克** → 化膿性 → **緊急 ERCP 引流**。"
+  },
+  {
+   "id": "biliary-liver-abscess-f04",
+   "type": "flash",
+   "tag": "總膽管結石與急性膽管炎",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Courvoisier？",
+   "back": "**黃疸＋摸到不痛的大膽囊 → 惡性（胰頭癌）**。"
+  },
+  {
+   "id": "biliary-liver-abscess-f05",
+   "type": "flash",
+   "tag": "膽道影像：氣膽",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "氣膽 vs 結石超音波？",
+   "back": "**氣膽**：線狀高回音＋**彗星尾、不乾淨聲影**；**結石**：高回音＋**乾淨聲影**；膽泥無聲影。"
+  },
+  {
+   "id": "biliary-liver-abscess-f06",
+   "type": "flash",
+   "tag": "肝膿瘍",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "細菌性 vs 阿米巴肝膿瘍？",
+   "back": "**細菌性**：台灣 **K. pneumoniae**、糖尿病 → 引流＋抗生素。**阿米巴**：旅遊、男性 → **metronidazole＋腸腔藥**，不需常規抽吸。"
+  }
+ ]
+}
