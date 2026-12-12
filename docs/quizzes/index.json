@@ -604,6 +604,50 @@
     "case": 1,
     "flash": 6
    }
+  },
+  {
+   "id": "pancreas-diseases",
+   "note": "pancreas-diseases",
+   "title": "Pancreatic Disease (胰臟疾病：急慢性胰臟炎與胰臟癌)",
+   "counts": {
+    "fc": 18,
+    "single": 25,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "esophagus-peptic-ulcer",
+   "note": "esophagus-peptic-ulcer",
+   "title": "Esophagus & Peptic Ulcer (食道疾病與消化性潰瘍)",
+   "counts": {
+    "fc": 15,
+    "single": 22,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "hpylori-gastric-diseases",
+   "note": "hpylori-gastric-diseases",
+   "title": "H. pylori & Gastric Diseases (H. pylori 與胃疾病)",
+   "counts": {
+    "fc": 24,
+    "single": 30,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "gi-bleeding",
+   "note": "gi-bleeding",
+   "title": "GI Bleeding (腸胃道出血)",
+   "counts": {
+    "fc": 9,
+    "single": 15,
+    "case": 1,
+    "flash": 5
+   }
   }
  ]
 }

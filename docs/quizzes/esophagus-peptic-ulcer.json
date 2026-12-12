@@ -1,0 +1,661 @@
+{
+ "id": "esophagus-peptic-ulcer",
+ "note": "esophagus-peptic-ulcer",
+ "title": "Esophagus & Peptic Ulcer (食道疾病與消化性潰瘍)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "esophagus-peptic-ulcer-fc1",
+   "type": "single",
+   "tag": "吞嚥困難與食道疾病",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "有關上腸胃道鋇劑檢查，何者最不恰當？",
+   "options": [
+    "主動脈弓會在食道右側形成壓跡",
+    "左主支氣管會在食道左側形成壓跡",
+    "胃食道交界可在食道穿過橫膈膜的位置辨認",
+    "吞嚥會引發食道蠕動波，推動食糜往下排空"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不恰當（本題答案）**。主動脈弓在食道**左側**形成壓跡。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：主動脈弓、左主支氣管都在食道左側。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc2",
+   "type": "single",
+   "tag": "吞嚥困難與食道疾病",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "病人吞嚥困難已一年，常伴隨中段胸骨後有東西卡住的感覺；僅限固態食物，喝流質沒問題，但並非每餐都出現，時好時壞；體重未減輕，身體診察正常。何者正確？",
+   "options": [
+    "很可能是 achalasia",
+    "致病機轉可能在於食道蠕動異常",
+    "鋇劑攝影對診斷很有效益",
+    "此等病人雖非食道癌，治療仍以手術為主"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。achalasia 固體液體都卡。",
+    "錯。只有固體 → 機械性。",
+    "**正確**。鋇劑可分辨狹窄或蠕動異常。",
+    "錯。"
+   ],
+   "explain": "考點：間歇性固體嗆食 → Schatzki 環 → 擴張。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc3",
+   "type": "single",
+   "tag": "胃食道逆流與 Barrett 食道",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "40 歲女性胸口燒灼感，正中胸骨下微痛，平躺睡覺時不適加劇，甚至咳嗽。最可能的診斷？",
+   "options": [
+    "下壁心肌梗塞",
+    "慢性支氣管炎",
+    "胃食道逆流疾病",
+    "鬱血性心衰竭"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。火燒心、平躺加重，可有咳嗽。",
+    "錯。"
+   ],
+   "explain": "考點：胸痛一定先想到心臟。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc4",
+   "type": "single",
+   "tag": "胃食道逆流與 Barrett 食道",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "哪些藥物可能加重逆流性食道炎？① 降血脂藥（statin） ② 高血壓用藥（CCB） ③ 氣喘用藥（theophylline） ④ 抗組織胺",
+   "options": [
+    "①②③",
+    "僅②③",
+    "③④",
+    "①②④"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。statin 不會。",
+    "**正確**。CCB、theophylline 降低 LES 壓力。",
+    "錯。抗組織胺不是。",
+    "錯。"
+   ],
+   "explain": "考點：其他——硝酸鹽、anticholinergic、β 促效劑、diazepam、鴉片類、sildenafil。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc5",
+   "type": "single",
+   "tag": "胃食道逆流與 Barrett 食道",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "50 歲民眾健檢，BMI 33，胃鏡發現糜爛性食道炎 LA grade A；無火燒心、無胃酸逆流、吞嚥正常。何者最正確？",
+   "options": [
+    "應立即服用 PPI 至少 4 個月",
+    "未來應每年胃鏡一次",
+    "應進一步檢查食道 pH 值",
+    "應建議減重，並少喝酒、咖啡及茶，少吃油脂及酸性食物"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**最正確**。無症狀 → 先改生活型態，減重最有用。"
+   ],
+   "explain": "考點：典型症狀 → 直接試 PPI；警訊或治療無效 → 胃鏡。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc6",
+   "type": "single",
+   "tag": "胃酸生理",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "關於胃酸的分泌，何者錯誤？",
+   "options": [
+    "壁細胞膜上分泌胃酸的主要幫浦為 H⁺/K⁺-ATPase",
+    "壁細胞靠離子濃度差異分泌，因此粒線體數目很少",
+    "壁細胞分泌受 gastrin、乙醯膽鹼、組織胺受體調控",
+    "壁細胞尖端膜型態在休息或受刺激時會改變"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。很耗能 → 粒線體非常多。",
+    "正確。",
+    "正確：管泡融合成分泌小管。"
+   ],
+   "explain": "考點：最後共同路徑 = H⁺/K⁺-ATPase。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc7",
+   "type": "single",
+   "tag": "胃酸生理",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "下列何種因子的分泌可減少胃酸產生？",
+   "options": [
+    "acetylcholine",
+    "somatostatin",
+    "gastrin",
+    "histamine"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。刺激。",
+    "**正確**。",
+    "錯。刺激。",
+    "錯。刺激。"
+   ],
+   "explain": "考點：前列腺素也抑制胃酸。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc8",
+   "type": "single",
+   "tag": "制酸與保護黏膜的藥物",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "病人因胃潰瘍需要藥物治療，何者錯誤？",
+   "options": [
+    "制酸劑透過酸鹼中和提高胃部酸鹼值",
+    "H2 阻斷劑透過抑制 chief cell 上的 histamine receptor 阻斷胃酸",
+    "PPI 以共價鍵不可逆結合 H⁺/K⁺-ATPase",
+    "病人使用 PPI 停藥後可能產生反彈性胃酸過度分泌"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。H2 受體在**壁細胞**。",
+    "正確。",
+    "正確：1–2 週慢慢減量。"
+   ],
+   "explain": "考點：PPI 飯前吃（幫浦要活化）。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc9",
+   "type": "single",
+   "tag": "制酸與保護黏膜的藥物",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "有關消化性潰瘍治療藥物，何者錯誤？",
+   "options": [
+    "制酸劑宜與 H2 阻斷劑併用以增加療效",
+    "長期服用 H2 阻斷劑可能有陽痿、男性女乳",
+    "長期服用 PPI 可能增加骨質疏鬆與髖骨骨折",
+    "制酸劑會抑制 tetracycline 吸收"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。不必併用。",
+    "正確：cimetidine 抗雄性素。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：鋁 → 便秘、低磷；鎂 → 腹瀉（腎衰竭禁用）。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc10",
+   "type": "single",
+   "tag": "制酸與保護黏膜的藥物",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "PPI 可能抑制肝臟 cytochrome P450，使下列何種藥物代謝受影響？",
+   "options": [
+    "cholestyramine",
+    "captopril",
+    "penicillin",
+    "warfarin"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：早期 PPI（omeprazole、lansoprazole）影響較大；pantoprazole、rabeprazole 影響小。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc11",
+   "type": "single",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "十二指腸潰瘍在癒合過程中會造成十二指腸球部變形，此變形符合？",
+   "options": [
+    "幸運草（三葉草）變形",
+    "雙壁徵象",
+    "足球徵象",
+    "倒 V 徵象"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。潰瘍疤痕造成球部多腔結構。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DU > 95% 在球部、幾乎不會是惡性。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc12",
+   "type": "single",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "一位 70 歲女性有消化性潰瘍病史，最近剛服用某種藥物後，因解黑便三天至急診，胃鏡檢查結果如圖。此位患者最不可能服用下列何項藥物？",
+   "options": [
+    "acetaminophen",
+    "clopidogrel",
+    "celecoxib",
+    "meloxicam"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不可能（本題答案）**。acetaminophen 不傷胃黏膜。",
+    "可能。",
+    "可能：COX-2 抑制劑也可能。",
+    "可能。"
+   ],
+   "explain": "考點：不能停藥 → 只有 PPI 能在繼續用藥下癒合。",
+   "img": [
+    {
+     "src": "figures/gi/fc-103-q-nsaid-ulcer-color.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc13",
+   "type": "single",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "75 歲男性，最近食慾變差，腹脹、上腹痛且有反胃、嘔吐的情形，其腹部 X 光如下，最為適當的診斷為何？",
+   "options": [
+    "消化道穿孔",
+    "胃出口阻塞",
+    "大腸腫瘤",
+    "糞便阻塞"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。要看到 free air。",
+    "**正確**。胃內大氣液面、缺乏小腸大腸氣。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：胃出口阻塞——早飽、嘔吐未消化食物、振水音。\n**看圖**：左上腹**胃內明顯氣液面**，小腸與大腸氣體很少。",
+   "img": [
+    {
+     "src": "figures/gi/fc-goo-xray.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc14",
+   "type": "single",
+   "tag": "食道癌",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "一位 78 歲男性，平時抽菸每日兩包已有五十年、每日睡前喜歡喝烈酒才能入睡。最近因吞嚥困難來到診間求診，胃鏡檢查及切片診斷為食道鱗狀上皮細胞癌。下列敘述何者錯誤？",
+   "options": [
+    "喝酒與抽菸為食道鱗狀上皮細胞癌發生之危險因子",
+    "病人同時也是口咽癌的高危險群",
+    "釐清病人吞嚥困難的種類（固體、液體）和先後發展時序有助於吞嚥困難的鑑別診斷",
+    "食道鱗狀上皮細胞癌產生之高鈣血症不會出現在沒有骨骼轉移的病人"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。可分泌 PTHrP → 沒有骨轉移也會高血鈣。"
+   ],
+   "explain": "考點：鱗狀細胞癌在中上段；菸、酒、熱飲。 FC 詳解：食道 SCC 可因 paraneoplastic syndrome 分泌 PTHrP 導致高鈣血症，因此即使沒有骨轉移，病人仍可能出現高鈣血症。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-fc15",
+   "type": "single",
+   "tag": "食道癌",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "全球的食道癌常見的組織學型態是 squamous cell carcinoma；但在北美地區，adenocarcinoma 已逐漸成為主要的食道癌類型。下列有關與食道 adenocarcinoma 相關的危險或致病因子中，何者的相關性最低？",
+   "options": [
+    "obesity",
+    "chronic gastroesophageal reflux",
+    "cigarette smoking",
+    "Helicobacter pylori"
+   ],
+   "answer": 3,
+   "why": [
+    "相關。",
+    "相關。",
+    "相關。",
+    "**相關性最低（本題答案）**。"
+   ],
+   "explain": "考點：腺癌在下段、胃食道交界；Barrett → 腺癌。 FC 詳解：H. pylori 與胃癌和 MALT 淋巴瘤有密切關係，但目前認為 H. pylori 反而可能減少 GERD 和 Barrett's esophagus 發生，間接降低食道腺癌風險。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-i01",
+   "type": "single",
+   "tag": "吞嚥困難與食道疾病",
+   "sec": 1,
+   "source": "自編",
+   "stem": "45 歲女性固體與液體都吞不下、未消化食物逆流。鋇劑攝影如下圖。最可能與下一步？",
+   "options": [
+    "Achalasia；一定要胃鏡排除腫瘤，食道壓力檢查確認",
+    "食道癌；直接手術",
+    "Schatzki 環；擴張即可",
+    "GERD；PPI",
+    "硬皮症；類固醇"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。鳥嘴狀＋食道擴張。",
+    "錯。",
+    "錯。只有固體卡。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：治療——氣球擴張、Heller 肌切開、POEM；鱗狀細胞癌風險 17 倍。\n**看圖**：食道擴張、鋇劑排空慢、胃食道交界處**逐漸變尖（鳥嘴）**，有**氣液面**；左圖是晚期的**乙狀結腸樣變形**。",
+   "img": [
+    {
+     "src": "figures/gi/h334-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "esophagus-peptic-ulcer-n01",
+   "type": "single",
+   "tag": "吞嚥困難與食道疾病",
+   "sec": 1,
+   "source": "自編",
+   "stem": "22 歲男性有過敏體質，反覆食物卡住。胃鏡見多環、縱向溝、白色滲出。確診與治療？",
+   "options": [
+    "切片 ≥ 15 嗜酸性球／HPF；PPI、排除飲食、吞服局部類固醇",
+    "鋇劑看鳥嘴；POEM",
+    "胃鏡切片看 Barrett；燒灼",
+    "食道壓力；肉毒桿菌",
+    "不需處理"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。嗜酸性球性食道炎。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Plummer-Vinson = 上段食道蹼＋缺鐵性貧血。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-i02",
+   "type": "single",
+   "tag": "胃食道逆流與 Barrett 食道",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖為 GERD 的內視鏡光譜，其中一張為遠端食道鱗狀上皮被鮭魚色黏膜取代。這種變化主要會增加什麼風險？",
+   "options": [
+    "食道腺癌",
+    "食道鱗狀細胞癌",
+    "胃癌",
+    "食道靜脈曲張",
+    "Achalasia"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Barrett 食道（腸化生）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：有高度異生 → 內視鏡黏膜燒灼。\n**看圖**：**A 糜爛性食道炎**：胃食道交界處的糜爛｜**B 消化性狹窄**｜**C Barrett 食道**：鮭魚色的柱狀上皮往上延伸｜**D 腺癌**：長在 Barrett 上的隆起腫瘤。",
+   "img": [
+    {
+     "src": "figures/gi/h334-9.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "esophagus-peptic-ulcer-n02",
+   "type": "single",
+   "tag": "胃食道逆流與 Barrett 食道",
+   "sec": 2,
+   "source": "自編",
+   "stem": "定量酸逆流最好的檢查？",
+   "options": [
+    "24 小時 pH 監測（pH < 4 占 > 6% 時間）",
+    "胃鏡",
+    "鋇劑攝影",
+    "食道壓力檢查",
+    "尿素呼氣試驗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只有約 1/3 看到糜爛。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：藥效 P-CAB > PPI > H2 阻斷劑。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-n03",
+   "type": "single",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "自編",
+   "stem": "胃潰瘍與十二指腸潰瘍的處理差別？",
+   "options": [
+    "胃潰瘍要切片，8–12 週胃鏡確認癒合",
+    "十二指腸潰瘍一定要切片",
+    "胃潰瘍不需追蹤",
+    "兩者都不需切片",
+    "十二指腸潰瘍常是惡性"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可能是癌。",
+    "錯。幾乎不會是惡性。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DU 飯後 90 分鐘–3 小時痛、半夜痛醒。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-n04",
+   "type": "single",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "自編",
+   "stem": "多發、十二指腸第二段以後的難治潰瘍＋腹瀉＋高血鈣。最可能與檢查？",
+   "options": [
+    "Zollinger-Ellison（MEN1）；停 PPI 至少 7 天後驗空腹 gastrin",
+    "H. pylori；尿素呼氣",
+    "NSAID 潰瘍；停藥",
+    "克隆氏症；大腸鏡",
+    "胃癌；切片"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 25% 合併 MEN1。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：gastrin > 10 倍高度懷疑＋胃酸 pH < 3。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-n05",
+   "type": "single",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "自編",
+   "stem": "長期服用 aspirin＋COX-2 抑制劑的病人？",
+   "options": [
+    "腸胃保護消失，仍需 PPI",
+    "不需 PPI",
+    "改用 misoprostol 給孕婦",
+    "停用所有藥物",
+    "加 H2 阻斷劑即足夠"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。孕婦禁用 misoprostol。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：心血管——coxib、diclofenac 高；naproxen 低。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-c01",
+   "type": "case",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：消化性潰瘍併發症",
+   "stem": "62 歲男性長期服用 ibuprofen 治關節痛，突然上腹劇痛 3 小時，腹部板狀僵硬、反彈痛。",
+   "steps": [
+    {
+     "stem": "最可能？",
+     "options": [
+      "潰瘍穿孔",
+      "胃出口阻塞",
+      "急性胰臟炎一定",
+      "GERD",
+      "膽絞痛"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。突然劇痛、板狀腹。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "出血最常見、穿孔次之、阻塞最少。"
+    },
+    {
+     "stem": "X 光要找？",
+     "options": [
+      "橫膈下 free air",
+      "鳥嘴狀",
+      "大氣液面在胃",
+      "鈣化",
+      "咖啡豆徵象"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。胃出口阻塞。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "DU 往後穿胰臟 → 痛放射到背。"
+    },
+    {
+     "stem": "術後長期預防？",
+     "options": [
+      "停 NSAID（不能停則 PPI）、驗並根除 H. pylori",
+      "繼續 ibuprofen 不加藥",
+      "只吃制酸劑",
+      "改高劑量 aspirin",
+      "不需追蹤"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "兩大原因：H. pylori、NSAID。"
+    }
+   ]
+  },
+  {
+   "id": "esophagus-peptic-ulcer-f01",
+   "type": "flash",
+   "tag": "吞嚥困難與食道疾病",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "吞嚥困難分辨？",
+   "back": "**只有固體 → 機械性**（狹窄、環、腫瘤）；**固體液體都卡 → 蠕動異常**（achalasia）；進行性＋體重減輕 → 癌。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-f02",
+   "type": "flash",
+   "tag": "吞嚥困難與食道疾病",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Achalasia？",
+   "back": "LES 不放鬆＋無蠕動；**鳥嘴狀**；**食道壓力最敏感**；**胃鏡排除偽 achalasia**；擴張、Heller、POEM。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-f03",
+   "type": "flash",
+   "tag": "胃食道逆流與 Barrett 食道",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Barrett 食道？",
+   "back": "遠端鱗狀上皮被**腸化生**取代 → **腺癌**；肥胖白人男性；高度異生 → 燒灼。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-f04",
+   "type": "flash",
+   "tag": "胃酸生理",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "胃酸調控？",
+   "back": "刺激：**ACh、gastrin、histamine**；抑制：**somatostatin**、PGE；共同路徑 **H⁺/K⁺-ATPase**。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-f05",
+   "type": "flash",
+   "tag": "制酸與保護黏膜的藥物",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "PPI 注意？",
+   "back": "**飯前吃**、不可逆；停藥反彈；早期 PPI 抑制 CYP450（**warfarin**）；長期：C. diff、肺炎、低鎂、B12、骨折。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-f06",
+   "type": "flash",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "消化性潰瘍併發症？",
+   "back": "**出血（最常見）> 穿孔（free air）> 胃出口阻塞（最少）**；GU 要切片追蹤。"
+  },
+  {
+   "id": "esophagus-peptic-ulcer-f07",
+   "type": "flash",
+   "tag": "消化性潰瘍、NSAID 與 Zollinger-Ellison",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "Zollinger-Ellison？",
+   "back": "多發、異位潰瘍＋腹瀉；**25% MEN1**；**停 PPI ≥ 7 天驗 gastrin**。"
+  }
+ ]
+}

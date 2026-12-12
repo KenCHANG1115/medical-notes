@@ -1,0 +1,835 @@
+{
+ "id": "hpylori-gastric-diseases",
+ "note": "hpylori-gastric-diseases",
+ "title": "H. pylori & Gastric Diseases (H. pylori 與胃疾病)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hpylori-gastric-diseases-fc1",
+   "type": "single",
+   "tag": "H. pylori 的致病機轉與相關疾病",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "幽門螺旋桿菌感染不會造成下列何者？",
+   "options": [
+    "消化性潰瘍",
+    "胃食道逆流性疾病",
+    "胃腺癌",
+    "胃黏膜相關淋巴組織淋巴癌"
+   ],
+   "answer": 1,
+   "why": [
+    "會。",
+    "**不會（本題答案）**。低胃酸可能保護 GERD。",
+    "會。",
+    "會。"
+   ],
+   "explain": "考點：只有 GERD 是 OR < 1。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc2",
+   "type": "single",
+   "tag": "H. pylori 的致病機轉與相關疾病",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "關於 H. pylori 的特性，何者正確？",
+   "options": [
+    "造成 10–15% 感染者產生慢性胃炎，少數發生潰瘍或胃癌",
+    "分泌 catalase 產生 NH₃ 中和胃酸",
+    "不同 strain 帶有不同毒性因子，如 cag-PAI 編碼 CagA，造成較強黏膜發炎",
+    "造成 antrum-predominant 胃炎者胃萎縮及胃癌風險較大；corpus-predominant 者十二指腸潰瘍風險較大"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。幾乎所有感染者都有組織學胃炎，約 10–15% 發病。",
+    "錯。是 urease。",
+    "**正確**。",
+    "錯。講反：胃竇為主 → DU；胃體為主 → 胃潰瘍、胃癌。"
+   ],
+   "explain": "考點：VacA（空泡毒素）、BabA（黏附）。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc4",
+   "type": "single",
+   "tag": "H. pylori 的致病機轉與相關疾病",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "幽門螺旋桿菌感染不會增加下列何項疾病的風險？",
+   "options": [
+    "reflux esophagitis",
+    "non-cardiac gastric cancer",
+    "gastric MALT lymphoma",
+    "gastric ulcer"
+   ],
+   "answer": 0,
+   "why": [
+    "**不會（本題答案）**。",
+    "會。",
+    "會。",
+    "會。"
+   ],
+   "explain": "考點：MALT 淋巴瘤先除菌。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc5",
+   "type": "single",
+   "tag": "H. pylori 的診斷",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "39 歲女性十二指腸潰瘍及 H. pylori 感染，第一線殺菌後評估是否成功，何種檢查最簡便正確？",
+   "options": [
+    "C¹³-urea breath test",
+    "血清抗體",
+    "胃鏡切片組織學",
+    "尿液抗體"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不能用來追蹤。",
+    "錯。要胃鏡、侵入性。",
+    "錯。"
+   ],
+   "explain": "考點：除菌結束至少 4 週後再驗；PPI 停 2 週。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc7",
+   "type": "single",
+   "tag": "H. pylori 的治療",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "在 clarithromycin 抗藥比例小於 15% 之地區，下列除菌療法何者目前不推薦？",
+   "options": [
+    "七日 clarithromycin 三合一",
+    "十四日 clarithromycin 三合一",
+    "十至十四日 concomitant",
+    "十至十四日 bismuth 四合一"
+   ],
+   "answer": 0,
+   "why": [
+    "**不推薦（本題答案）**。第一線療程要 14 天。",
+    "推薦。",
+    "推薦。",
+    "推薦。"
+   ],
+   "explain": "考點：bismuth 四合一 = PPI＋bismuth＋tetracycline＋metronidazole。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc8",
+   "type": "single",
+   "tag": "H. pylori 的治療",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "關於 H. pylori 的藥物治療，何者正確？",
+   "options": [
+    "若潰瘍已經由 PPI 治療痊癒，就無需治療 H. pylori",
+    "早期胃癌病灶切除後仍需治療 H. pylori，會降低異時性胃癌復發",
+    "除菌期間 PPI 是否給與並不影響效果",
+    "除菌後慣例要在 7 天內執行 urea breath test"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。復發從約 60% 降到 < 10–20%。",
+    "**正確**。",
+    "錯。PPI 提高胃內 pH，幫助除菌。",
+    "錯。要等至少 4 週。"
+   ],
+   "explain": "考點：一等親胃癌也合理除菌。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc9",
+   "type": "single",
+   "tag": "H. pylori 的治療",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "有關 H. pylori 第一線三合一療法的組合，何者正確？① amoxicillin ② bismuth ③ clarithromycin ④ PPI ⑤ metronidazole",
+   "options": [
+    "①②④",
+    "①③⑤",
+    "①③④",
+    "②③④"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。PPI＋clarithromycin＋amoxicillin。",
+    "錯。"
+   ],
+   "explain": "考點：clarithromycin 抗藥高的地區 → bismuth 四合一或 concomitant。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc10",
+   "type": "single",
+   "tag": "H. pylori 的治療",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "30 歲男性空腹上腹痛，胃鏡十二指腸球部 A2 潰瘍，rapid urease test 陽性。下列何項藥物不適合？",
+   "options": [
+    "bismuth subsalicylate",
+    "metronidazole",
+    "clarithromycin",
+    "cefixime"
+   ],
+   "answer": 3,
+   "why": [
+    "適合。",
+    "適合。",
+    "適合。",
+    "**不適合（本題答案）**。"
+   ],
+   "explain": "考點：amoxicillin、tetracycline 很少抗藥；clarithromycin、levofloxacin 用過就避免。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc11",
+   "type": "single",
+   "tag": "慢性胃炎",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "關於慢性胃炎，何者正確？",
+   "options": [
+    "可分為 type A：body-predominant 及 type B：antral-predominant",
+    "body-predominant 主要導因 H. pylori，antral-predominant 主要導因自體免疫",
+    "autoimmune gastritis 依循 multifocal atrophic gastritis、gastric atrophy、metaplasia，最後導致胃腺癌",
+    "antral-predominant 與 pernicious anemia 有關，血中有抗壁細胞及內在因子抗體"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。講反。",
+    "錯。多灶性萎縮是 H. pylori 路徑。",
+    "錯。惡性貧血是胃體型（自體免疫）。"
+   ],
+   "explain": "考點：A 型胃竇保留 → gastrin 高 → ECL 增生、胃類癌。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc12",
+   "type": "single",
+   "tag": "胃癌、胃淋巴瘤",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "70 歲女性因食慾變差、上腹不適、體重減輕，接受胃鏡檢查，結果如圖，下列敘述何者正確？",
+   "options": [
+    "此疾病發生率增加中",
+    "去除 H. pylori 可治癒",
+    "O 型血罹病機會較高",
+    "腸化生為此病之前驅病灶"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。發生率下降中。",
+    "錯。除菌不能治癒胃癌。",
+    "錯。A 型較高。",
+    "**正確**。"
+   ],
+   "explain": "考點：Lauren——腸型（H. pylori）vs 瀰漫型（CDH1、印戒細胞）。",
+   "img": [
+    {
+     "src": "figures/gi/fc-105-q-gastric-ca-color.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc13",
+   "type": "single",
+   "tag": "胃癌、胃淋巴瘤",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "有關原發性胃淋巴瘤，何者正確？",
+   "options": [
+    "胃鏡下與胃腺癌可清楚辨別，不需切片",
+    "絕大多數為 T 細胞淋巴瘤",
+    "若為 MALT 淋巴瘤，應考慮使用抗生素清除 H. pylori",
+    "若為 high-grade、large-cell，均應進行胃腫瘤及次全胃切除再考慮化療"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。一定要切片。",
+    "錯。幾乎都是 B 細胞。",
+    "**正確**。",
+    "錯。手術沒有角色；DLBCL → R-CHOP。"
+   ],
+   "explain": "考點：t(11;18) 較不易對除菌反應。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc14",
+   "type": "single",
+   "tag": "胃切除後併發症",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "35 歲患者有胃部分切除病史，進食後腹痛、腹瀉，約 2 小時後頭暈、盜汗。最可能的診斷？",
+   "options": [
+    "afferent loop syndrome",
+    "adhesion ileus",
+    "dumping syndrome",
+    "postvagotomy diarrhea"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：晚期 dumping（餐後 90 分–3 小時）= 胰島素過度分泌 → 低血糖。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc15",
+   "type": "single",
+   "tag": "胃切除後併發症",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "有關 dumping syndrome，何者為最常見的原因？",
+   "options": [
+    "細菌過度滋生",
+    "攝食過多碳水化合物",
+    "膽汁排出受阻",
+    "切斷迷走神經導致蠕動異常"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：少量多餐、避免單糖、餐中不喝水。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc16",
+   "type": "single",
+   "tag": "胃切除後併發症",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "48 歲男性 5 個月來餐後腹痛、腹脹及嘔吐；5 年前胃穿孔行 subtotal gastric resection＋Billroth II。BMI 19、albumin 3.1、Hb 9.6、MCV 106。最可能的診斷？",
+   "options": [
+    "IBS",
+    "bile reflux gastropathy",
+    "afferent loop syndrome",
+    "Zollinger-Ellison syndrome"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。巨球性貧血＋吸收不良 → 輸入環細菌增生（B12）。",
+    "錯。"
+   ],
+   "explain": "考點：部分阻塞型——餐後劇痛脹氣，吐出膽汁後緩解。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc17",
+   "type": "single",
+   "tag": "胃切除後併發症",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "有關胃腸疾病與飲食調整，何者錯誤？",
+   "options": [
+    "gastroparesis 最好用 liquid meals",
+    "dumping syndrome 須限制脂肪量",
+    "IBS 可考慮高纖飲食",
+    "short bowel syndrome 可進食 MCT"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。要限制的是單糖。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：胃切除後要補 B12、鐵、鈣與維生素 D。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc18",
+   "type": "single",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "FC 112 年",
+   "stem": "下列何者不是營養不良高危險群之特徵？",
+   "options": [
+    "敗血症、高燒不退",
+    "老年人",
+    "長期酗酒",
+    "好喝汽水可樂"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：營養不良高危險群——敗血症、老人、酗酒。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc19",
+   "type": "single",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "關於胃息肉症，何者錯誤？",
+   "options": [
+    "相關疾病包括 Peutz-Jeghers、Gardner、家族性大腸息肉症",
+    "息肉越大惡性機率越小",
+    "家族性大腸息肉症有很大的惡性機率",
+    "以增生性息肉最常見"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。越大惡性機會越大。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：≥ 1 cm 算大型。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc20",
+   "type": "single",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "22 歲男性因胃腸息肉接受檢查，嘴唇有許多黑色色素沉著。最可能的診斷？",
+   "options": [
+    "Osler-Weber-Rendu",
+    "Peutz-Jeghers",
+    "FAP",
+    "Turcot"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。微血管擴張、反覆出血。",
+    "**正確**。嘴唇黑色素沉著＋錯構瘤息肉。",
+    "錯。",
+    "錯。大腸息肉＋腦瘤。"
+   ],
+   "explain": "考點：Peutz-Jeghers 體染色體顯性、胰臟癌風險也上升。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc21",
+   "type": "single",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "有關 GIST，何者正確？① 所有消化道均可能出現，最常出現於胃部 ② 屬於平滑肌瘤的一種，與 H. pylori 無關 ③ 惡性 GIST 不會侵犯淋巴結及周邊組織 ④ 大多數與 c-kit mutation 有關，imatinib 是治療選擇",
+   "options": [
+    "①③",
+    "②④",
+    "①④",
+    "②③"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：GIST 來自 Cajal 間質細胞，不是平滑肌瘤；惡性 GIST 會轉移。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc22",
+   "type": "single",
+   "tag": "胃癌、胃淋巴瘤",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "胃的惡性腫瘤中，腺癌約占 85%。其餘 15% 非腺癌的胃的惡性腫瘤中，下列敘述何者正確？",
+   "options": [
+    "胃的淋巴瘤中，T-cell origin 遠多於 B-cell origin",
+    "局限於胃部的 MALT lymphoma 第一線治療為清除 Helicobacter pylori 的抗生素治療",
+    "局限於胃部的 leiomyosarcoma 治療首選是化學治療合併放射治療",
+    "胃的 GIST 若轉移至肝臟，應考慮組合式化學治療"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。B 細胞為主。",
+    "**正確**。",
+    "錯。手術首選。",
+    "錯。TKI（imatinib）。"
+   ],
+   "explain": "考點：胃腺癌約占 85%。 FC 詳解：胃淋巴瘤主要為 B-cell origin；根除 H. pylori 可作為局部且低期數 MALT lymphoma 的第一線治療；leiomyosarcoma 首選手術；GIST 標準治療為 TKI，傳統化療幾乎無效。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc23",
+   "type": "single",
+   "tag": "胃癌、胃淋巴瘤",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "下列有關胃腺癌的敘述何者錯誤？",
+   "options": [
+    "胃腺癌病理下可分成兩種類型：腸道型及瀰漫型",
+    "瀰漫型胃腺癌好發族群較年輕，其腫瘤之黏附能力消失，且容易造成胃壁之浸潤和增厚，稱為皮革胃（linitis plastica）",
+    "腸道型胃腺癌常以潰瘍來表現，可能和胃幽門螺旋桿菌感染相關",
+    "帶有 signet ring cell 的瀰漫型胃腺癌若轉移至子宮，稱為 Krukenberg's tumor"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Krukenberg 腫瘤是轉移到**卵巢**。"
+   ],
+   "explain": "考點：其他轉移——Virchow 淋巴結、Sister Mary Joseph 結節、Blumer shelf。 FC 詳解：Krukenberg tumor 指的是胃癌轉移到卵巢，而非子宮。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc24",
+   "type": "single",
+   "tag": "胃癌、胃淋巴瘤",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "胃腺癌的治療需考慮腫瘤的病理組織表現及分期。下列有關胃腺癌治療的敘述，何者最恰當？",
+   "options": [
+    "局部的胃腺癌進行根治性手術切除後，單獨追加輔助性放射治療可增加存活率",
+    "胃腺癌癌細胞對放射治療甚為敏感，針對局部胃腺癌施以放射治療合併化學治療已可達到與根治性手術相當的治癒率",
+    "具有高度表現 HER-2/neu 之胃癌發生轉移復發時，化學治療合併 anti-HER2 的 trastuzumab 相較於單獨化學治療可顯著延長存活時間",
+    "組合式化學治療是轉移／復發胃腺癌藥物治療的主流，化學治療合併 bevacizumab 相較於單獨化學治療可顯著延長存活時間"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。術後輔助不是單獨放療。",
+    "錯。不能取代手術。",
+    "**最恰當**。",
+    "錯。bevacizumab 未能延長整體存活。"
+   ],
+   "explain": "考點：局部晚期 → 圍手術期化療（FLOT）；MSI-H → 免疫治療。 FC 詳解：術後輔助標準為化學放射合併治療，而非單獨放療；化學放射治療無法單獨取代手術；bevacizumab 在胃癌大型臨床試驗中未能顯著延長整體存活。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc25",
+   "type": "single",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "FC 99 年",
+   "stem": "關於腸胃道基質瘤（GIST）的敘述，下列何者錯誤？",
+   "options": [
+    "屬於腸胃道間葉腫瘤（GIMT）之一",
+    "腸胃道基質瘤多數好發於胃部（60–70%）",
+    "可同時表現 CD117（c-Kit）及 CD34",
+    "STI 571（Gleevec）是主要治療方式"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：胃約 60%。",
+    "正確。",
+    "**錯誤（本題答案）**。首選是手術切除；imatinib 用於無法切除、轉移或高風險術後。"
+   ],
+   "explain": "考點：c-KIT（多數）或 PDGFRA 突變。 FC 詳解：STI-571 即 imatinib；GIST 的首選治療為手術切除，imatinib 主要用於無法切除、局部復發、轉移性或高風險 GIST 的術後輔助治療。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-fc26",
+   "type": "single",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "FC 112 年",
+   "stem": "下列有關小腸腫瘤之敘述，何者錯誤？",
+   "options": [
+    "小腸最常見的良性腫瘤為平滑肌瘤（leiomyoma）或 adenoma",
+    "大部分 Peutz-Jeghers 症候群的息肉易惡性病變",
+    "小腸淋巴瘤好發於迴腸",
+    "小腸最常見的肉瘤為平滑肌肉瘤（leiomyosarcoma）"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。Peutz-Jeghers 息肉是錯構瘤，惡性風險低。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：但 Peutz-Jeghers 整體癌症風險上升。 FC 詳解：Peutz-Jeghers syndrome 息肉屬於 hamartomatous polyp，惡性風險低。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-i01",
+   "type": "single",
+   "tag": "H. pylori 的致病機轉與相關疾病",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖 H. pylori 與上消化道疾病的關係，哪一個疾病的勝算比 < 1（負相關）？",
+   "options": [
+    "逆流性食道炎",
+    "十二指腸潰瘍",
+    "胃 B 細胞淋巴瘤",
+    "非賁門胃腺癌",
+    "胃潰瘍"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。OR 0.2–0.6。",
+    "錯。OR 3–6。",
+    "錯。OR 6–50。",
+    "錯。OR 3–8。",
+    "錯。"
+   ],
+   "explain": "考點：胃竇為主 → 胃酸多 → DU。\n**看圖**：H. pylori → 組織發炎 → 依次發生不同變化：**胃酸過多 → 十二指腸潰瘍（OR 3–6）**｜**抗原刺激 → B 細胞淋巴瘤（6–50）**｜**萎縮性胃炎 → 非賁門胃腺癌（3–8）**｜**逆流性食道炎及後遺症：OR 0.2–0.6（< 1，負相關）**，叉號表示被抑制。",
+   "img": [
+    {
+     "src": "figures/gi/h168-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hpylori-gastric-diseases-i02",
+   "type": "single",
+   "tag": "H. pylori 的診斷",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖流程，第一線除菌後該怎麼確認？",
+   "options": [
+    "等至少 1 個月（停抗生素、bismuth、PPI）→ 尿素呼氣或糞便抗原",
+    "血清抗體",
+    "停藥隔天胃鏡",
+    "不需確認",
+    "7 天後尿素呼氣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。下降太慢、分不出現在或過去。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：仍陽性 → 第二線；再陽性 → 胃鏡培養依藥敏。\n**看圖**：有適應症 → 檢測｜陰性 → 不是 H. pylori 造成｜**陽性 → 第一線治療 → 等至少 1 個月（期間不用抗生素、bismuth、PPI）→ 尿素呼氣或糞便抗原**｜**陰性 → 成功**｜**陽性 → 第二線**，再驗｜**仍陽性 → 第三線：胃鏡培養，依藥敏治療**｜再失敗 → 轉介專科，重新評估要不要治療。",
+   "img": [
+    {
+     "src": "figures/gi/h168-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hpylori-gastric-diseases-n01",
+   "type": "single",
+   "tag": "H. pylori 的診斷",
+   "sec": 2,
+   "source": "自編",
+   "stem": "55 歲男性新發上腹不適、體重減輕 5 kg。下一步？",
+   "options": [
+    "直接胃鏡",
+    "Test-and-treat",
+    "只給 PPI",
+    "驗血清 H. pylori 抗體",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。老人或有警訊。",
+    "錯。年輕、無警訊才用。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：胃潰瘍除菌後仍要胃鏡確認癒合。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-n02",
+   "type": "single",
+   "tag": "慢性胃炎",
+   "sec": 4,
+   "source": "自編",
+   "stem": "自體免疫性胃炎的特徵？",
+   "options": [
+    "胃體為主、抗壁細胞／內在因子抗體、惡性貧血、gastrin 高",
+    "胃竇為主、H. pylori",
+    "gastrin 低",
+    "胃酸過多",
+    "十二指腸潰瘍"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。B 型。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：合併甲狀腺病、白斑、Addison；惡性貧血注射 B12。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-i03",
+   "type": "single",
+   "tag": "胃切除後併發症",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下圖為兩種胃切除重建方式。輸入環症候群、缺鐵、骨病變主要見於？",
+   "options": [
+    "Billroth II",
+    "Billroth I",
+    "兩者相同",
+    "只有 Roux-en-Y",
+    "只有全胃切除"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。殘胃接空腸，形成輸入環。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：殘胃癌（> 15 年）。\n**看圖**：上：切除胃竇（虛線）｜**左下 Billroth I**：殘胃直接接十二指腸｜**右下 Billroth II**：殘胃接空腸，十二指腸殘端關閉，形成**輸入環**（膽汁、胰液從這裡來）與輸出環。",
+   "img": [
+    {
+     "src": "figures/gi/h335-15.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hpylori-gastric-diseases-n03",
+   "type": "single",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "自編",
+   "stem": "胃鏡見胃黏膜完整的平滑隆起，切片切不到。切除後證實為 c-KIT 陽性 GIST、高風險。術後？",
+   "options": [
+    "Imatinib 3 年",
+    "不需治療",
+    "化放療",
+    "H. pylori 除菌",
+    "R-CHOP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：風險看大小、有絲分裂數、位置。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-c01",
+   "type": "case",
+   "tag": "H. pylori 的治療",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：H. pylori 除菌",
+   "stem": "42 歲男性十二指腸潰瘍，快速尿素酶試驗陽性。台灣 clarithromycin 抗藥 < 15%。",
+   "steps": [
+    {
+     "stem": "第一線療程？",
+     "options": [
+      "PPI＋clarithromycin＋amoxicillin 14 天（或 bismuth 四合一）",
+      "7 天三合一",
+      "只給 PPI 8 週",
+      "Cefixime＋PPI",
+      "不需除菌，潰瘍好了就好"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。已不推薦。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "除菌讓復發從約 60% 降到 < 10–20%。"
+    },
+    {
+     "stem": "何時、用什麼確認？",
+     "options": [
+      "除菌結束至少 4 週後，尿素呼氣試驗（PPI 先停 2 週）",
+      "1 週後血清抗體",
+      "馬上糞便抗原",
+      "不需確認",
+      "胃鏡一定要培養"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "否則偽陰性。"
+    },
+    {
+     "stem": "仍陽性，第二線？",
+     "options": [
+      "沒用過的組合，如 levofloxacin 三合一或 bismuth 四合一",
+      "再用同一個 clarithromycin 三合一",
+      "放棄",
+      "加倍 PPI 單用",
+      "手術"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。clarithromycin 用過就避免。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "第三線 → 胃鏡培養依藥敏。"
+    }
+   ]
+  },
+  {
+   "id": "hpylori-gastric-diseases-f01",
+   "type": "flash",
+   "tag": "H. pylori 的致病機轉與相關疾病",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "H. pylori 胃炎分布？",
+   "back": "**胃竇為主 → DU**（gastrin↑、胃酸↑）；**胃體／全胃 → 胃潰瘍、胃腺癌**（萎縮、胃酸↓）；**不造成 GERD**。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-f02",
+   "type": "flash",
+   "tag": "H. pylori 的診斷",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "除菌後確認？",
+   "back": "**≥ 4 週後尿素呼氣（或糞便抗原）**；PPI 停 2 週；**血清抗體不能追蹤**。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-f03",
+   "type": "flash",
+   "tag": "H. pylori 的治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "除菌療程？",
+   "back": "三合一 **PPI＋clarithromycin＋amoxicillin 14 天**（7 天不推薦）；抗藥高 → **bismuth 四合一**；二線 levofloxacin。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-f04",
+   "type": "flash",
+   "tag": "胃癌、胃淋巴瘤",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "胃淋巴瘤？",
+   "back": "**B 細胞**（DLBCL、MALT）；**MALT → 先除菌**；t(11;18) 反應差；手術沒角色。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-f05",
+   "type": "flash",
+   "tag": "胃切除後併發症",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "Dumping？",
+   "back": "**早期 15–30 分**：絞痛、腹瀉、心悸；**晚期 90 分–3 小時**：低血糖；**避免單糖、少量多餐**（不是限脂肪）。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-f06",
+   "type": "flash",
+   "tag": "胃切除後併發症",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "輸入環症候群？",
+   "back": "Billroth II；**細菌增生型**：B12 缺乏（巨球性）、脂肪瀉；**阻塞型**：餐後劇痛，吐膽汁後緩解。"
+  },
+  {
+   "id": "hpylori-gastric-diseases-f07",
+   "type": "flash",
+   "tag": "胃息肉、GIST 與營養不良",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "GIST？",
+   "back": "Cajal 間質細胞、**c-KIT／PDGFRA**；胃最常見；**切除**，高風險或轉移 → **imatinib**。"
+  }
+ ]
+}
