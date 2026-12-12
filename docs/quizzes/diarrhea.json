@@ -1,0 +1,575 @@
+{
+ "id": "diarrhea",
+ "note": "diarrhea",
+ "title": "Diarrhea (腹瀉)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "diarrhea-fc1",
+   "type": "single",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "有關胃腸道吸收，何者正確？",
+   "options": [
+    "鐵與鈣的吸收主要在上端小腸",
+    "膽酸的吸收主要在大腸",
+    "維生素 A、D、E、K 為水溶性維生素",
+    "分泌型腹瀉在禁食 24 小時後腹瀉會減輕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。膽酸在迴腸。",
+    "錯。A、D、E、K 是脂溶性。",
+    "錯。分泌性腹瀉禁食後不會好。"
+   ],
+   "explain": "考點：滲透性 → 禁食會好、糞便滲透壓差 > 50。"
+  },
+  {
+   "id": "diarrhea-fc2",
+   "type": "single",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "有關腹瀉，何者錯誤？",
+   "options": [
+    "滲透性腹瀉禁食後會改善",
+    "分泌性腹瀉禁食後不會改善",
+    "脂肪瀉指糞便脂肪超過正常量 1 天 7 克",
+    "超過 4 個月為慢性腹瀉"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確：> 7 g/天。",
+    "**錯誤（本題答案）**。慢性腹瀉的門檻是週（Harrison > 4 週），不是月。"
+   ],
+   "explain": "考點：急性 < 2 週、持續性 2–4 週、慢性 > 4 週。"
+  },
+  {
+   "id": "diarrhea-fc3",
+   "type": "single",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "有關乳糖不耐症，何者錯誤？",
+   "options": [
+    "臨床可出現腹脹、腹瀉、腹痛、脹氣、放屁",
+    "亞洲人 90% 左右有此困擾，白種人不到 25%",
+    "腹瀉屬分泌性，停用乳糖製品可改善",
+    "補充乳糖酵素可改善，含活乳酸菌之優酪乳因可產生乳糖酵素，病人可接受"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。乳糖不耐是**滲透性**腹瀉。",
+    "正確。"
+   ],
+   "explain": "考點：糞便 pH 低。"
+  },
+  {
+   "id": "diarrhea-fc4",
+   "type": "single",
+   "tag": "急性感染性腹瀉",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "哪種微生物致病所需菌量最大？",
+   "options": [
+    "Shigella",
+    "Entamoeba histolytica",
+    "Giardia lamblia",
+    "Vibrio cholerae"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。10–100 隻。",
+    "錯。",
+    "錯。",
+    "**正確**。需 10⁵–10⁸ 隻。"
+   ],
+   "explain": "考點：Shigella、EHEC、Giardia、Entamoeba 10–100 隻即可致病。"
+  },
+  {
+   "id": "diarrhea-fc5",
+   "type": "single",
+   "tag": "急性感染性腹瀉",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "腹瀉 3 天，水狀、每天至少 10 次，偶有腹痛，發燒 38.6°C，acetaminophen 後稍退又燒，無噁心嘔吐，怕腹瀉不敢進食喝水。何者錯誤？",
+   "options": [
+    "可能是感染性腹瀉，應趕快檢查病因",
+    "大便應送檢，含 pus cells、parasites ova，甚至細菌及病毒培養",
+    "除補水外，應立即給強力止瀉藥以遏止腹瀉",
+    "若有 pus cells，病原未確定前試用抗生素（quinolone 或 metronidazole）合宜"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。發燒的感染性腹瀉不給強力止瀉藥。",
+    "正確。"
+   ],
+   "explain": "考點：要做糞便檢查——發燒 ≥ 38.5°C、血便、> 48 小時未改善等。"
+  },
+  {
+   "id": "diarrhea-fc6",
+   "type": "single",
+   "tag": "食物中毒",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "小學生吃營養午餐後 1–6 小時出現噁心、嘔吐、腹瀉，除 Staphylococcus aureus 外，亦最可能是？",
+   "options": [
+    "Bacillus cereus",
+    "Campylobacter jejuni",
+    "Salmonella",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。1–6 小時 = 預先形成的毒素。",
+    "錯。> 16 小時。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：8–16 小時 → C. perfringens、B. cereus 腹瀉型。"
+  },
+  {
+   "id": "diarrhea-fc7",
+   "type": "single",
+   "tag": "旅行者腹瀉與寄生蟲",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "30 歲健康男性出國，有關旅行者腹瀉，何者錯誤？",
+   "options": [
+    "應該使用抗生素預防",
+    "細菌感染是最常見致病原因",
+    "治療以補充液體最重要",
+    "大部分會自己好"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。抗生素預防只留給高風險旅客。",
+    "正確：ETEC 最常見。",
+    "正確。",
+    "正確：1–5 天自癒。"
+   ],
+   "explain": "考點：高風險——免疫低下、IBD、血色素沉著症、胃酸缺乏。"
+  },
+  {
+   "id": "diarrhea-fc8",
+   "type": "single",
+   "tag": "旅行者腹瀉與寄生蟲",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "國際旅遊者最常見的疾病是？",
+   "options": [
+    "旅遊者腹瀉",
+    "性傳染病",
+    "寄生蟲",
+    "瘧疾"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。發生率 20–50%。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：亞洲要想到 C. jejuni。"
+  },
+  {
+   "id": "diarrhea-fc9",
+   "type": "single",
+   "tag": "旅行者腹瀉與寄生蟲",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "杜先生 26 歲，俄羅斯遊學 1 個月返國後，持續 6 週上腹絞痛、打嗝、過度排氣及水瀉，無發燒，體重減輕 5 公斤。最可能的病原是？",
+   "options": [
+    "ETEC",
+    "Giardia lamblia",
+    "Salmonella enteritidis",
+    "Shigella sonnei"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。多 1–5 天自癒。",
+    "**正確**。持續數週、脹氣、不發燒、體重減輕。",
+    "錯。會發燒。",
+    "錯。會發燒。"
+   ],
+   "explain": "考點：Giardia → metronidazole。"
+  },
+  {
+   "id": "diarrhea-fc11",
+   "type": "single",
+   "tag": "C. difficile 與偽膜性大腸炎",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "偽膜性大腸炎的致病菌是？",
+   "options": [
+    "Clostridium difficile",
+    "Campylobacter jejuni",
+    "E. coli O157:H7",
+    "Cryptosporidium"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：高風險抗生素——clindamycin、ampicillin、cephalosporin、fluoroquinolone。"
+  },
+  {
+   "id": "diarrhea-fc12",
+   "type": "single",
+   "tag": "C. difficile 與偽膜性大腸炎",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "一位 75 歲男性肺炎患者，住院治療當中出現發燒、腹瀉不止，且糞便檢查有白血球及紅血球，接受大腸鏡檢查結果如下圖，造成腹瀉的原因最可能為下列何者？",
+   "options": [
+    "Vibrio cholerae",
+    "Clostridium difficile",
+    "hemorrhagic E. coli",
+    "Salmonella"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。住院、抗生素、腹瀉＋黃白色偽膜斑塊。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：先停原本的抗生素。",
+   "img": [
+    {
+     "src": "figures/gi/fc-104-q-pmc-color.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "diarrhea-fc13",
+   "type": "single",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "一位 56 歲女性有隱隱的腹部不適、間歇性拉肚子和潮熱（flush）約 5 年，被診斷為腸躁症和停經過渡期症候群，症狀逐漸變嚴重，水瀉一天三次。腹部電腦斷層發現多處肝轉移及腸繫膜淋巴結腫大，和一個 3 cm 的腫瘤在迴盲腸，血清 CEA 正常，24 小時尿的 5-hydroxyindoleacetic acid（5-HIAA）增加。下列何種治療可以緩解她腹瀉的症狀？",
+   "options": [
+    "用含 5-fluorouracil、leucovorin、oxaliplatin（FOLFOX）的化學治療",
+    "用 loperamide",
+    "切除迴盲腸的腫瘤",
+    "用長效型 octreotide"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。長效 octreotide 是控制類癌症候群的第一線。"
+   ],
+   "explain": "考點：24 小時尿 5-HIAA 上升 → 類癌。 FC 詳解：典型表現高度懷疑為類癌（carcinoid tumor），長效型 octreotide（somatostatin analogue）是控制 carcinoid syndrome 的第一線藥物。"
+  },
+  {
+   "id": "diarrhea-fc14",
+   "type": "single",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "FC 102 年",
+   "stem": "與消化道類癌（carcinoid tumor）引起之類癌症候群（carcinoid syndrome）無關之症狀為下列何者？",
+   "options": [
+    "顏面潮紅",
+    "糙皮病（pellagra）",
+    "氣喘樣症狀",
+    "便秘"
+   ],
+   "answer": 3,
+   "why": [
+    "有關。",
+    "有關：長期血清素代謝 → 糙皮病。",
+    "有關。",
+    "**無關（本題答案）**。類癌症候群是水瀉。"
+   ],
+   "explain": "考點：典型——水瀉、潮紅、氣喘樣症狀。 FC 詳解：carcinoid syndrome 典型表現為水瀉、氣喘樣症狀（wheezing）、潮紅，長期高血清素代謝可導致糙皮病。"
+  },
+  {
+   "id": "diarrhea-n01",
+   "type": "single",
+   "tag": "C. difficile 與偽膜性大腸炎",
+   "sec": 5,
+   "source": "自編",
+   "stem": "（現行版，改寫自 FC 105 年）加護病房病人用廣效抗生素後腹痛、水便每日 ≥ 5 次，糞便 NAAT 陽性。依 Harrison 第一線？",
+   "options": [
+    "口服 fidaxomicin 或口服 vancomycin",
+    "口服 metronidazole",
+    "靜脈 vancomycin",
+    "Loperamide",
+    "再加一個廣效抗生素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只在兩者都無法取得時使用。",
+    "錯。IV vancomycin 無效。",
+    "錯。要避免。",
+    "錯。先停原本的抗生素。"
+   ],
+   "explain": "考點：猛爆型——vancomycin PO/NG＋IV metronidazole，並找外科。"
+  },
+  {
+   "id": "diarrhea-n02",
+   "type": "single",
+   "tag": "C. difficile 與偽膜性大腸炎",
+   "sec": 5,
+   "source": "自編",
+   "stem": "照顧 C. difficile 病人後，手部清潔應？",
+   "options": [
+    "肥皂和水洗手",
+    "酒精乾洗手即可",
+    "不需清潔",
+    "只戴手套",
+    "用抗生素藥膏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。酒精殺不了芽孢。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：毒素 EIA 敏感度不足，陰性不能排除。"
+  },
+  {
+   "id": "diarrhea-i01",
+   "type": "single",
+   "tag": "C. difficile 與偽膜性大腸炎",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖為偽膜性大腸炎的大體標本。偽膜的外觀是？",
+   "options": [
+    "融合的黃白色斑塊",
+    "鵝卵石狀",
+    "鮭魚色黏膜",
+    "黑色色素",
+    "多發腺瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。克隆氏症。",
+    "錯。Barrett。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：住院＋抗生素＋腹瀉 = C. difficile。",
+   "img": [
+    {
+     "src": "figures/gi/h139-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "diarrhea-i02",
+   "type": "single",
+   "tag": "急性感染性腹瀉",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖急性腹瀉流程，中度腹瀉、無發燒、無血便的病人？",
+   "options": [
+    "補水，可用止瀉藥（loperamide）",
+    "一定要糞便培養",
+    "一定要抗生素",
+    "大腸鏡",
+    "禁食 1 週"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。嚴重或有警訊才送。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：EHEC O157:H7 不給抗生素也不用止瀉藥（HUS）。",
+   "img": [
+    {
+     "src": "figures/gi/h49-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "diarrhea-n03",
+   "type": "single",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "自編",
+   "stem": "病人腹瀉，禁食 48 小時後仍大量水瀉、不痛，糞便沒有滲透壓差。屬於？",
+   "options": [
+    "分泌性",
+    "滲透性",
+    "脂肪瀉",
+    "發炎性",
+    "乳糖不耐"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。滲透性。"
+   ],
+   "explain": "考點：發炎性——腹痛、發燒、血便、糞便白血球或 calprotectin。"
+  },
+  {
+   "id": "diarrhea-i03",
+   "type": "single",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖慢性腹瀉流程，慢性腹瀉合併血便，下一步？",
+   "options": [
+    "大腸鏡",
+    "小腸與胰臟檢查",
+    "直接診斷 IBS",
+    "只做篩檢不需內視鏡",
+    "乳糖限制即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。脂肪瀉才走這路。",
+    "錯。排便後腹痛緩解才想 IBS。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：都不是再做篩檢。",
+   "img": [
+    {
+     "src": "figures/gi/h49-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "diarrhea-c01",
+   "type": "case",
+   "tag": "食物中毒",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：食物中毒",
+   "stem": "學校午餐後 3 小時，多名學童噁心、劇烈嘔吐，少數腹瀉，無發燒。午餐為炒飯。",
+   "steps": [
+    {
+     "stem": "最可能致病原？",
+     "options": [
+      "Bacillus cereus（預先形成的毒素）",
+      "Salmonella",
+      "C. jejuni",
+      "V. cholerae",
+      "EHEC"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。也要想 S. aureus。",
+      "錯。> 16 小時。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "1–6 小時：S. aureus、B. cereus。"
+    },
+    {
+     "stem": "治療？",
+     "options": [
+      "補水、支持療法",
+      "抗生素",
+      "大腸鏡",
+      "手術",
+      "類固醇"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "補水是一切的中心。"
+    },
+    {
+     "stem": "另一名學童 3 天後才腹瀉、血便、腹痛，培養 EHEC O157:H7。處置？",
+     "options": [
+      "補水；不給抗生素、不用止瀉藥，注意 HUS",
+      "立即 ciprofloxacin",
+      "Loperamide",
+      "大腸切除",
+      "不需追蹤"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "Shigella、EHEC 10–100 隻即可致病。"
+    }
+   ]
+  },
+  {
+   "id": "diarrhea-f01",
+   "type": "flash",
+   "tag": "腸道吸收與腹瀉分類",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "腹瀉分類？",
+   "back": "**滲透性**：禁食會好、滲透壓差 > 50；**分泌性**：禁食不會好；**脂肪瀉** > 7 g/天；**發炎性**：發燒血便。"
+  },
+  {
+   "id": "diarrhea-f02",
+   "type": "flash",
+   "tag": "急性感染性腹瀉",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "急性腹瀉止瀉藥？",
+   "back": "**loperamide 只用於無發燒、無血便**；**EHEC 不給抗生素也不用止瀉藥**（HUS）。"
+  },
+  {
+   "id": "diarrhea-f03",
+   "type": "flash",
+   "tag": "食物中毒",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "食物中毒潛伏期？",
+   "back": "**1–6 h：S. aureus、B. cereus**；8–16 h：C. perfringens；> 16 h：Salmonella、Campylobacter、Shigella、ETEC。"
+  },
+  {
+   "id": "diarrhea-f04",
+   "type": "flash",
+   "tag": "旅行者腹瀉與寄生蟲",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "旅行者腹瀉？",
+   "back": "最常見旅遊疾病；**ETEC**；1–5 天自癒；**不常規預防用抗生素**；Giardia → 數週、不燒、metronidazole。"
+  },
+  {
+   "id": "diarrhea-f05",
+   "type": "flash",
+   "tag": "C. difficile 與偽膜性大腸炎",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "C. difficile？",
+   "back": "住院＋抗生素＋腹瀉；**停原抗生素**；**fidaxomicin 或口服 vancomycin**；IV vancomycin 無效；**肥皂洗手**。"
+  }
+ ]
+}

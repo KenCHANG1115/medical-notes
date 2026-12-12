@@ -1,0 +1,615 @@
+{
+ "id": "ibd-ibs",
+ "note": "ibd-ibs",
+ "title": "IBD & IBS (發炎性腸道疾病與腸躁症)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ibd-ibs-fc1",
+   "type": "single",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "陳小姐 40 歲，主訴右下腹部絞痛、腹瀉、噁心、體重減輕、發燒、大便帶黏液，反覆發作已 3 個月。右下腹摸到一腫塊，膝關節疼痛且有紅色結節，大腸鏡發現升結腸有鵝卵石（cobble stone）病變。何者錯誤？",
+   "options": [
+    "病因可能與腸道菌叢及免疫力失調有關",
+    "可影響所有腸胃道，病灶常跳躍狀，嚴重時導致瘻管、膿瘍及狹窄",
+    "病理特徵是非乾酪性壞死肉芽腫",
+    "當使用 5-ASA、類固醇或免疫抑制劑治療無效時，下一步選擇為手術治療"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。傳統藥物無效 → 先考慮生物製劑，不是直接手術。"
+   ],
+   "explain": "考點：Crohn——cobblestone、非乾酪性肉芽腫、瘻管、狹窄、右下腹腫塊。"
+  },
+  {
+   "id": "ibd-ibs-fc2",
+   "type": "single",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "有關 UC 與 Crohn's disease 的描述，何者正確？",
+   "options": [
+    "UC 較容易有 skip lesion",
+    "Crohn 比較不容易有全身性症狀",
+    "Crohn 比較容易併發腸道狹窄",
+    "UC 比較不會有黏液血便"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。Crohn 才跳躍式。",
+    "錯。Crohn 較易全身症狀。",
+    "**正確**。",
+    "錯。UC 侵犯直腸，較易黏液血便。"
+   ],
+   "explain": "考點：UC 從直腸開始連續、只侵犯黏膜。"
+  },
+  {
+   "id": "ibd-ibs-fc3",
+   "type": "single",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "關於 UC 及 Crohn's disease 的比較，何者正確？",
+   "options": [
+    "內視鏡下 UC 常有 rectal sparing，Crohn 較罕見",
+    "內視鏡下 UC 常有 cobblestoning，Crohn 較罕見",
+    "放射線檢查下 UC 不會呈現 segmental colitis，Crohn 常會",
+    "理學檢查 UC 常見 significant perineal disease，Crohn 罕有"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。講反：Crohn 常不侵犯直腸。",
+    "錯。講反。",
+    "**正確**（相對最對）。",
+    "錯。講反：肛門周圍病灶是 Crohn。"
+   ],
+   "explain": "考點：UC 特徵——crypt abscess、偽息肉、中毒性巨結腸。"
+  },
+  {
+   "id": "ibd-ibs-fc4",
+   "type": "single",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "36 歲男性，半年來斷續下腹痛、腹瀉、噁心、嘔吐、發燒及體重減輕。WBC 11,000、Hb 10.8、CRP 3.24。大腸鏡發現迴腸有狹窄及硬化。最可能的診斷？",
+   "options": [
+    "克隆氏症",
+    "大腸癌",
+    "潰瘍性腸炎",
+    "阿米巴腸炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。迴腸狹窄＋慢性發炎＋體重減輕。",
+    "錯。",
+    "錯。UC 只侵犯大腸。",
+    "錯。"
+   ],
+   "explain": "考點：Crohn 最常見在末端迴腸。"
+  },
+  {
+   "id": "ibd-ibs-fc5",
+   "type": "single",
+   "tag": "IBD 流行病學與危險因子",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "有關 UC 及 Crohn's disease 之敘述，何者正確？",
+   "options": [
+    "抽菸可增加 CD 的發生",
+    "口服避孕藥會增加 UC 的發生",
+    "appendectomy 可預防 CD 的發生",
+    "不論 UC 或 CD，亞洲人的發生率高於美國人"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。增加的是 Crohn。",
+    "錯。闌尾切除保護 UC。",
+    "錯。亞洲仍低於歐美。"
+   ],
+   "explain": "考點：抽菸增加 Crohn、降低 UC。"
+  },
+  {
+   "id": "ibd-ibs-fc6",
+   "type": "single",
+   "tag": "IBD 流行病學與危險因子",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "關於 IBD 的敘述，何者正確？①發病高峰期在 20 至 40 歲 ②其發生率在亞洲已開發國家有上升趨勢 ③出生第一年有使用抗生素的嬰兒，未來發生 IBD 的風險比較高 ④有接受過闌尾切除手術，可以顯著降低發生 UC 與 Crohn's disease 的風險",
+   "options": [
+    "僅①②",
+    "僅①②③",
+    "僅②④",
+    "①②③④"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。④ 闌尾切除只保護 UC。"
+   ],
+   "explain": "考點：最強危險因子是一等親有 IBD。"
+  },
+  {
+   "id": "ibd-ibs-fc7",
+   "type": "single",
+   "tag": "IBD 治療",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "關於 IBD 的治療，何者正確？①類固醇在 remission induction 與 maintenance therapy 都扮演很重要角色 ②生物製劑可以降低使用類固醇的機會 ③生物製劑可以增進瘻管（fistula）癒合，降低需手術或引流的機會 ④5-ASA 藥物為 UC 重要的維持治療藥物",
+   "options": [
+    "僅①②③",
+    "僅②③④",
+    "僅②④",
+    "①②③④"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。① 類固醇不能維持。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：生物製劑用前驗 TB 與 HBV。"
+  },
+  {
+   "id": "ibd-ibs-fc8",
+   "type": "single",
+   "tag": "IBD 治療",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "關於 IBD 的藥物治療，何者正確？",
+   "options": [
+    "sulfasalazine 可分解為 sulfapyridine（anti-inflammatory effect）及 5-ASA（antibacterial effect）",
+    "急性症狀控制後，glucocorticoids 在 maintenance therapy 中為首選",
+    "anti-TNF 可結合血液中 TNF-alpha，為中重度 UC 的重要治療；在慢性 B 型肝炎患者並沒有 reactivation 風險",
+    "急性發作時，bowel rest 加上 TPN 也具有 inducing remission of active Crohn's disease 的效果，其效果甚至與 glucocorticoids 相當"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。講反：5-ASA 才是抗發炎成分。",
+    "錯。類固醇不用於維持。",
+    "錯。anti-TNF 有 HBV 再活化風險。",
+    "**正確**。"
+   ],
+   "explain": "考點：bowel rest＋TPN 對 UC 無效。"
+  },
+  {
+   "id": "ibd-ibs-fc9",
+   "type": "single",
+   "tag": "腸躁症（IBS）",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "關於腸躁症的敘述，何者錯誤？",
+   "options": [
+    "糞便檢查常見糞便潛血反應，也可見到糞便中白血球過多",
+    "可依症狀分為便秘型、腹瀉型及混合型",
+    "治療第一步是同理及支持病人，建議飲食上避免會發酵的寡糖類及豆類食物",
+    "糞便體積增加劑、止瀉劑、瀉劑、抗腸痙攣藥物、血清素促進劑或拮抗劑、抗憂鬱劑、選擇性血清素回收抑制劑等藥物及益生菌可以用來治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。IBS 沒有發炎或出血。",
+    "正確。",
+    "正確：低 FODMAP。",
+    "正確。"
+   ],
+   "explain": "考點：calprotectin 正常；潛血與白血球陰性。"
+  },
+  {
+   "id": "ibd-ibs-fc10",
+   "type": "single",
+   "tag": "腸躁症（IBS）",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "20 歲林小姐最近三個月早晨上班前間斷性下腹部絞痛，排便次數變多，糞便形態從正常轉成常便秘，有時又腹瀉，排便完腹部絞痛就減輕。何者錯誤？",
+   "options": [
+    "各個年齡層都可能發作，女性較男性為多",
+    "糞便的 calprotectin 為其診斷性生物標記",
+    "常伴有脹氣、消化不良、噁心、嘔吐感等症狀",
+    "病理機轉仍不清楚，可能與腸道蠕動異常、腸道過度敏感、心理因素、腸道菌叢改變或腸道感染有關"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。calprotectin 用來鑑別 IBD，IBS 通常正常。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：Rome IV——過去 3 個月平均每週至少 1 天腹痛，合併 ≥ 2 項。"
+  },
+  {
+   "id": "ibd-ibs-fc11",
+   "type": "single",
+   "tag": "腸躁症（IBS）",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "關於大腸激躁症的敘述，何者正確？",
+   "options": [
+    "主要為腸道壁的異常所致，與中樞神經較無關連性",
+    "急性感染性腸炎後發生的 IBS 以男生多於女生",
+    "患者以 45 歲以上者居多",
+    "嚴重 IBS 以女性居多，約占 80%"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。與腦腸互動密切。",
+    "錯。女性多。",
+    "錯。多數 45 歲前就有症狀。",
+    "**正確**。"
+   ],
+   "explain": "考點：女性是男性 2–3 倍。"
+  },
+  {
+   "id": "ibd-ibs-fc12",
+   "type": "single",
+   "tag": "腸躁症（IBS）",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "關於大腸激躁症的敘述，何者正確？",
+   "options": [
+    "嚴重 IBS 與腸道生理的相關性較強，與精神方面的異常關聯性較小",
+    "盛行率男性為女性的 2–3 倍",
+    "某些抗生素如 rifaximin 對於部分 IBS 病患會有效",
+    "抗憂鬱藥物對於 IBS 是無幫助的"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。與心理社會因素相關較強。",
+    "錯。女性較多。",
+    "**正確**。",
+    "錯。三環抗憂鬱劑有效。"
+   ],
+   "explain": "考點：第一步是同理與衛教。"
+  },
+  {
+   "id": "ibd-ibs-fc13",
+   "type": "single",
+   "tag": "腸躁症（IBS）",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "45 歲女性主管，過去一年經常肚子脹痛，平均每週 2 次，有時突然發作，趕快解大便後症狀緩解。大便有時 2–3 天才解一次，偶爾腹瀉，外觀與過去差不多，無血便，食慾尚可，體重未減輕，這一年工作壓力較大。何者錯誤？",
+   "options": [
+    "可能罹患 IBS",
+    "她的症狀很可能是因肛門直腸區域之結構異常所造成",
+    "病情可能與壓力有關",
+    "由於腹痛表現加上大便排泄與腹痛之關聯，表現較不似大腸癌"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。典型 IBS，沒有結構異常。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：警訊——老年才發病、血便、體重減輕、夜間腹瀉、貧血。"
+  },
+  {
+   "id": "ibd-ibs-fc14",
+   "type": "single",
+   "tag": "小腸吸收",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "若因腫瘤而切除十二指腸段，下列何者之吸收過程較不會受到影響？",
+   "options": [
+    "鈣",
+    "維他命 B12",
+    "葉酸",
+    "鐵"
+   ],
+   "answer": 1,
+   "why": [
+    "會受影響。",
+    "**較不受影響（本題答案）**。B12 在迴腸末端吸收。",
+    "會受影響。",
+    "會受影響。"
+   ],
+   "explain": "考點：Crohn 迴腸病變常缺 B12、膽酸流失。"
+  },
+  {
+   "id": "ibd-ibs-i01",
+   "type": "single",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖為大腸切除標本：瀰漫性、不分節的黏膜病灶、大片潰瘍，腸壁沒有增厚、沒有 cobblestone。最可能？",
+   "options": [
+    "潰瘍性結腸炎",
+    "Crohn's disease",
+    "大腸癌",
+    "偽膜性大腸炎",
+    "缺血性大腸炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。全層、跳躍、cobblestone。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：UC 與 PSC 相關。",
+   "img": [
+    {
+     "src": "figures/gi/h337-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "ibd-ibs-i02",
+   "type": "single",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖大腸標本可見腸壁增厚、狹窄、線狀潰瘍圍出一島一島的黏膜。最可能？",
+   "options": [
+    "Crohn's disease",
+    "潰瘍性結腸炎",
+    "偽膜性大腸炎",
+    "憩室炎",
+    "IBS"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。cobblestone。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Crohn 常不侵犯直腸。",
+   "img": [
+    {
+     "src": "figures/gi/h337-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "ibd-ibs-n01",
+   "type": "single",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列 IBD 腸外表現，何者與腸道活性「無關」？",
+   "options": [
+    "僵直性脊椎炎",
+    "周邊關節炎",
+    "結節性紅斑",
+    "鞏膜外層炎",
+    "以上都平行"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也包括薦腸關節炎、壞疽性膿皮症、葡萄膜炎。",
+    "錯。平行。",
+    "錯。平行。",
+    "錯。平行。",
+    "錯。"
+   ],
+   "explain": "考點：腸外表現。"
+  },
+  {
+   "id": "ibd-ibs-n02",
+   "type": "single",
+   "tag": "IBD 治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "Crohn 病人準備開始 anti-TNF，用前要驗？",
+   "options": [
+    "TB 與 HBV",
+    "HLA-B27",
+    "ANA",
+    "CEA",
+    "不需檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：anti-TNF 禁用於多發性硬化症、NYHA III/IV 心衰竭。"
+  },
+  {
+   "id": "ibd-ibs-n03",
+   "type": "single",
+   "tag": "IBD 治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "要開 azathioprine 前，應注意？",
+   "options": [
+    "TPMT 缺乏（白血球低下）",
+    "G6PD",
+    "HLA-B*5801",
+    "腎功能就好",
+    "不需注意"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也注意胰臟炎、淋巴瘤。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：常與生物製劑併用。"
+  },
+  {
+   "id": "ibd-ibs-i03",
+   "type": "single",
+   "tag": "IBD 治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖 IBD 藥物金字塔，何者正確？",
+   "options": [
+    "類固醇只用於誘導緩解",
+    "類固醇是維持治療首選",
+    "5-ASA 不用於 UC 維持",
+    "生物製劑會增加類固醇使用",
+    "UC 一定要用抗生素維持"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。pouchitis 例外。"
+   ],
+   "explain": "考點：Crohn 瘻管型以膿瘍引流與抗生素為底，再用生物製劑。",
+   "img": [
+    {
+     "src": "figures/gi/h337-12.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "ibd-ibs-n04",
+   "type": "single",
+   "tag": "腸躁症（IBS）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "65 歲男性新發腹痛、腹瀉、夜間會痛醒解便，體重減輕 4 kg。最適當？",
+   "options": [
+    "有警訊，需大腸鏡等檢查，不能直接診斷 IBS",
+    "直接診斷 IBS",
+    "低 FODMAP 飲食即可",
+    "只給 loperamide",
+    "心理諮商"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：IBS 症狀至少 6 個月前開始。"
+  },
+  {
+   "id": "ibd-ibs-c01",
+   "type": "case",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "自編題組",
+   "title": "題組：UC",
+   "stem": "28 歲女性血便、裡急後重、黏液便 2 個月，不抽菸。大腸鏡見從直腸往近端連續的發炎。",
+   "steps": [
+    {
+     "stem": "最可能？",
+     "options": [
+      "潰瘍性結腸炎",
+      "Crohn's disease",
+      "IBS",
+      "C. difficile",
+      "大腸癌"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "UC 只侵犯黏膜。"
+    },
+    {
+     "stem": "輕中度的誘導與維持？",
+     "options": [
+      "5-ASA（口服加灌腸）誘導與維持",
+      "類固醇長期維持",
+      "抗生素",
+      "TPN",
+      "立即手術"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。UC 無效。",
+      "錯。"
+     ],
+     "explain": "類固醇只用於誘導緩解。"
+    },
+    {
+     "stem": "後來發燒、腹脹，X 光橫結腸 8 cm。最擔心？",
+     "options": [
+      "中毒性巨結腸",
+      "IBS 惡化",
+      "PSC",
+      "小腸阻塞",
+      "憩室炎"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。> 6 cm。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "UC 併發症。"
+    }
+   ]
+  },
+  {
+   "id": "ibd-ibs-f01",
+   "type": "flash",
+   "tag": "UC 與 Crohn's disease 比較",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "UC vs Crohn？",
+   "back": "**UC**：直腸起、連續、黏膜、血便、crypt abscess、巨結腸、PSC。**Crohn**：末端迴腸、跳躍、全層、**cobblestone、肉芽腫、瘻管、狹窄**。"
+  },
+  {
+   "id": "ibd-ibs-f02",
+   "type": "flash",
+   "tag": "IBD 流行病學與危險因子",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "IBD 環境因子？",
+   "back": "**抽菸：增加 Crohn、降低 UC**；**闌尾切除保護 UC**；避孕藥增加 Crohn；20–40 歲高峰。"
+  },
+  {
+   "id": "ibd-ibs-f03",
+   "type": "flash",
+   "tag": "IBD 治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "IBD 藥物？",
+   "back": "**5-ASA**：UC 誘導＋維持；**類固醇只誘導**；azathioprine（TPMT）；**生物製劑前驗 TB、HBV**。"
+  },
+  {
+   "id": "ibd-ibs-f04",
+   "type": "flash",
+   "tag": "腸躁症（IBS）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "IBS？",
+   "back": "功能性、**無發炎出血、calprotectin 正常**；Rome IV；女性多；**低 FODMAP**、三環抗憂鬱劑、rifaximin。"
+  },
+  {
+   "id": "ibd-ibs-f05",
+   "type": "flash",
+   "tag": "小腸吸收",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "小腸吸收部位？",
+   "back": "**鐵、鈣、葉酸：十二指腸／上端**；**B12、膽酸：迴腸末端**。"
+  }
+ ]
+}

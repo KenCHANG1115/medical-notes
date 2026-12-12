@@ -1,0 +1,745 @@
+{
+ "id": "colorectal-cancer",
+ "note": "colorectal-cancer",
+ "title": "Colorectal Cancer (大腸直腸癌)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "colorectal-cancer-fc1",
+   "type": "single",
+   "tag": "危險因子與息肉",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "下列與大腸直腸癌發生相關的危險因子中，何者最不恰當？",
+   "options": [
+    "飲食中的動物性脂肪",
+    "inflammatory bowel disease",
+    "Lynch's syndrome",
+    "enterococcus bacteremia"
+   ],
+   "answer": 3,
+   "why": [
+    "相關。",
+    "相關。",
+    "相關。",
+    "**最不恰當（本題答案）**。與 CRC 相關的菌血症是 S. bovis（S. gallolyticus）。"
+   ],
+   "explain": "考點：危險因子——動物性脂肪、紅肉、肥胖、糖尿病、抽菸、喝酒、IBD、遺傳症候群。"
+  },
+  {
+   "id": "colorectal-cancer-fc2",
+   "type": "single",
+   "tag": "危險因子與息肉",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "關於大腸直腸癌，何者錯誤？",
+   "options": [
+    "腺瘤樣息肉屬於癌前病變，而增生性息肉則較不會有惡性的變化",
+    "息肉有分扁平狀、鋸齒狀及突起狀，突起狀息肉較具侵襲性",
+    "familial adenomatous polyposis 產生大腸癌的風險較 Peutz-Jeghers syndrome 的風險為高",
+    "Lynch's syndrome 導致的大腸癌與遺傳有關，也會增加發生子宮內膜癌或是卵巢癌的風險"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。sessile、serrated 息肉比有蒂息肉更具風險。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：癌變風險看大小與組織型；絨毛狀約為管狀的 3 倍。"
+  },
+  {
+   "id": "colorectal-cancer-fc3",
+   "type": "single",
+   "tag": "危險因子與息肉",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "有關大腸癌的敘述，何者正確？",
+   "options": [
+    "糞便潛血反應檢查敏感度較大腸鏡差，故不適合做大腸癌篩檢",
+    "左側大腸癌較右側大腸癌容易有貧血的表現",
+    "常規服用 aspirin 可減少腺瘤和腺癌的發生",
+    "第三期的大腸癌患者手術後不必接受化學治療"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。FIT 仍是推薦的篩檢工具。",
+    "錯。貧血是右側表現。",
+    "**正確**。aspirin、NSAID 是最有效的化學預防。",
+    "錯。第三期要輔助化療。"
+   ],
+   "explain": "考點：高纖飲食未被證實能預防 CRC。"
+  },
+  {
+   "id": "colorectal-cancer-fc4",
+   "type": "single",
+   "tag": "遺傳性大腸癌症候群",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "有關 HNPCC（Lynch's syndrome）常見的臨床病理及基因分子變異，何者錯誤？",
+   "options": [
+    "HNPCC 大腸直腸癌患者診斷的中位年齡，較其他一般民眾大腸直腸癌診斷的中位年齡來得較年長",
+    "患者的家屬也好發卵巢癌、子宮內膜癌或其他的腸胃道癌症",
+    "與 germline mutations of hMSH2 或 hMLH1 相關",
+    "hMSH2 或 hMLH1 之基因變異將導致細胞內 DNA mismatch repair 機制的缺損"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。Lynch 較年輕（40–45 歲）。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：MLH1、MSH2、MSH6、PMS2；mismatch repair 缺陷。"
+  },
+  {
+   "id": "colorectal-cancer-fc5",
+   "type": "single",
+   "tag": "遺傳性大腸癌症候群",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "40 歲女性大腸鏡發現升結腸腫瘤，無其他息肉或發炎性病變，病理為分化不好的腺癌。媽媽 48 歲死於子宮內膜癌，43 歲姊姊 2 年前診斷早期結腸癌。右半結腸切除為 T3N1M0。最有可能是哪一種家族性癌症症候群？",
+   "options": [
+    "BRCA2 突變",
+    "HNPCC",
+    "FAP",
+    "Li-Fraumeni 症候群"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。年輕、右側、沒有多發息肉、家族有子宮內膜癌。",
+    "錯。FAP 有數百至數千顆腺瘤。",
+    "錯。"
+   ],
+   "explain": "考點：所有 CRC 都應做 MMR 或 MSI 檢測。"
+  },
+  {
+   "id": "colorectal-cancer-fc6",
+   "type": "single",
+   "tag": "遺傳性大腸癌症候群",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "35 歲男性診斷結腸癌，母親 20 歲診斷子宮內膜癌、48 歲診斷結腸癌，外祖父 55 歲死於結腸癌，38 歲姊姊第一期直腸癌，沒有發現息肉。哪種突變最可能相關？",
+   "options": [
+    "germ-line 的 hMSH2 gene 突變或低表現",
+    "ATM gene 的 loss of heterozygosity",
+    "p53 的單邊等位 germ-line 基因突變",
+    "體細胞的 nucleotide excision repair gene 突變"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。HNPCC，MMR 基因生殖細胞突變。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Lynch 合併子宮內膜癌、卵巢癌、胃癌、泌尿道癌。"
+  },
+  {
+   "id": "colorectal-cancer-fc7",
+   "type": "single",
+   "tag": "篩檢",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "關於大腸直腸癌篩檢之敘述，何者正確？",
+   "options": [
+    "糞便潛血檢查陽性代表已罹患大腸癌",
+    "肛門指診是大腸癌篩檢的好方法",
+    "糞便潛血檢查陽性者應該進一步接受大腸鏡進行確診",
+    "下消化道攝影與大腸鏡同為大腸癌篩檢的好方法"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。陽性不等於有癌。",
+    "錯。",
+    "**正確**。",
+    "錯。下消化道攝影不是好的篩檢方法。"
+   ],
+   "explain": "考點：FIT 陽性 → 大腸鏡，不重驗、不觀察。"
+  },
+  {
+   "id": "colorectal-cancer-fc8",
+   "type": "single",
+   "tag": "篩檢",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "關於大腸直腸癌篩檢之敘述，何者正確？",
+   "options": [
+    "一旦診斷發炎性腸道疾病，就要每 1 至 3 年施行一次大腸鏡",
+    "一般危險性族群，每 1 至 2 年以免疫法糞便潛血檢查篩檢是一個篩檢的好方式",
+    "一旦診斷有腺瘤性息肉並切除後，應每年追蹤大腸鏡",
+    "有一等親大腸癌家族史者，應從 50 歲開始每 5 年做一次大腸鏡"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。IBD 約 8 年後才開始。",
+    "**正確**。",
+    "錯。間隔看數目、大小、組織，通常 3–5 年以上。",
+    "錯。家族史從 40 歲開始。"
+   ],
+   "explain": "考點：一般風險每 2 年 FIT。"
+  },
+  {
+   "id": "colorectal-cancer-fc9",
+   "type": "single",
+   "tag": "篩檢",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "50 歲男性，近日無使用藥物，接受定量免疫法糞便潛血檢驗呈陽性。何者建議正確？①檢驗前三天內曾進食富含動物血色素食物可能造成偽陽性，建議重新檢驗 ②若無排便異常，可觀察並建議 2 年後再檢驗 ③檢驗前一天流鼻血可能因此而陽性，建議重新檢驗 ④若半年前曾自費做相同檢查為陰性，仍須接受大腸鏡或大腸攝影檢查",
+   "options": [
+    "①②③④",
+    "僅①③④",
+    "僅①②",
+    "僅④"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。FIT 不受食物與上消化道血液影響；陽性就要做確診檢查。"
+   ],
+   "explain": "考點：上一次陰性也一樣，只看這次陽性。"
+  },
+  {
+   "id": "colorectal-cancer-fc10",
+   "type": "single",
+   "tag": "篩檢",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "有關大腸癌各項篩檢方式的敘述，何者正確？",
+   "options": [
+    "大便潛血反應的特異性約可達 80–90%",
+    "少於 10% 的大腸直腸癌可藉由肛門指診摸到",
+    "乙狀結腸鏡檢查可發現超過 90% 的大腸直腸癌",
+    "大腸鏡檢查對發現小息肉的敏感度可達 95% 以上"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確（以 FC 公布答案為準）**。",
+    "錯。乙狀結腸鏡約 60–70%。",
+    "錯。大腸鏡只對 > 10 mm 息肉才約 95%。"
+   ],
+   "explain": "FC 詳解的數字與答案矛盾，Harrison 也沒有這個數字；以公布答案為準。"
+  },
+  {
+   "id": "colorectal-cancer-fc11",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "關於大腸直腸癌的敘述，何者正確？",
+   "options": [
+    "起源於右側結腸的腫瘤預後比左側結腸的好",
+    "肺部是大腸癌最容易轉移的內臟器官",
+    "血清 CEA 是用來篩檢大腸癌的指標",
+    "大多數大腸癌的切除後復發會於四年內發生，因此五年存活可當作治癒的指標"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。左側預後較好。",
+    "錯。最常轉移到肝。",
+    "錯。CEA 用於追蹤。",
+    "**正確**。"
+   ],
+   "explain": "考點：多數復發在 5 年內。"
+  },
+  {
+   "id": "colorectal-cancer-fc12",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "關於大腸直腸癌之描述何者正確？",
+   "options": [
+    "治療後如有復發，多半集中在前四年，因此五年存活率極具參考價值",
+    "T3N0M0 屬於第三期",
+    "T1N1M0 屬於第二期",
+    "肺部是大腸直腸癌最容易轉移的內臟器官"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。T3N0M0 是第二期。",
+    "錯。T1N1M0 是第三期（淋巴結陽性）。",
+    "錯。最常轉移到肝。"
+   ],
+   "explain": "考點：至少檢視 12 顆淋巴結。"
+  },
+  {
+   "id": "colorectal-cancer-fc13",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "關於大腸癌的症狀，何者正確？",
+   "options": [
+    "右側大腸癌以排便異常為主，左側大腸癌因容易出血故以貧血為主",
+    "大腸癌因為曝露在腸道，容易因糞便摩擦而出血，因此即便是第一期癌症也很容易有症狀",
+    "近年來大腸癌的發生，右側大腸癌個案顯著多於左側大腸與直腸癌個案",
+    "大腸癌所造成的貧血為小球性貧血"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。左右講反。",
+    "錯。早期通常無症狀。",
+    "錯。",
+    "**正確**。慢性失血 → 缺鐵 → 小球性。"
+   ],
+   "explain": "考點：成人不明原因缺鐵性貧血要檢查全大腸。"
+  },
+  {
+   "id": "colorectal-cancer-fc14",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "有關大腸直腸癌的敘述，何者錯誤？",
+   "options": [
+    "危險因子包括年紀 50 歲以上、一等親有 CRC 之家族史、曾患 IBD 十年以上、有進行性腺瘤、肥胖、糖尿病、飲食習慣多脂肪、多紅肉、少蔬果及少纖維質等",
+    "90% 的 CRC 出現在脾曲以下，可用乙狀結腸鏡檢查發現",
+    "右側大腸之 CRC，常出現貧血",
+    "左側大腸之 CRC，會出現排便習慣改變或血便"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。脾曲以下約 60–70%，不是 90%。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：左側 apple-core。"
+  },
+  {
+   "id": "colorectal-cancer-fc15",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "FC 99 年",
+   "stem": "73 歲男性腹瀉 2 個月、體重減少 10 公斤，超音波多個肝腫瘤，大腸鏡發現上行結腸腺癌，B、C 型肝炎標記陰性，AFP 正常，CEA 1,160 ng/mL，腹部 CT 如圖。最適合之 Dukes 分期？",
+   "options": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。Dukes B：穿透腸壁、無淋巴結。",
+    "錯。Dukes C：區域淋巴結侵犯。",
+    "**正確**。Dukes D：遠端轉移（多處肝轉移）。",
+    "錯。"
+   ],
+   "explain": "考點：Dukes A/B/C/D ≈ 第一／二／三／四期。",
+   "img": [
+    {
+     "src": "figures/gi/fc-crc-liver-mets.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "colorectal-cancer-fc16",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "FC 98 年",
+   "stem": "70 歲男性腹痛 3 天、解便困難，有噁心感，最近 3 個月解便較不順，無開刀史。整個腹部脹大，腸音加快，肛門檢查無異常，潛血 1+。KUB 小腸與大腸皆脹大，降結腸段後無腸氣。最有可能？",
+   "options": [
+    "大腸癌",
+    "糞便阻塞",
+    "大腸炎",
+    "憩室炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。排便習慣改變後進行性阻塞，加上潛血陽性。",
+    "錯。糞便阻塞在直腸可摸到。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：大腸阻塞最常見原因是腫瘤。"
+  },
+  {
+   "id": "colorectal-cancer-fc17",
+   "type": "single",
+   "tag": "治療",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "第二或第三期直腸癌最主要的治療仍是手術切除。下列降低局部復發的方式，何者最不恰當？",
+   "options": [
+    "手術採 total mesorectal excision",
+    "術前或術後針對骨盆進行放射治療",
+    "5-FU 化學治療合併放射治療",
+    "對抗 EGFR 的 cetuximab 藥物治療合併放射治療"
+   ],
+   "answer": 3,
+   "why": [
+    "恰當。",
+    "恰當。",
+    "恰當。",
+    "**最不恰當（本題答案）**。cetuximab 用於 RAS 野生型的轉移性 CRC。"
+   ],
+   "explain": "考點：直腸癌第二、三期 → 術前 CCRT、TME。"
+  },
+  {
+   "id": "colorectal-cancer-fc18",
+   "type": "single",
+   "tag": "治療",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "關於大腸直腸癌治療之敘述，何者正確？",
+   "options": [
+    "第二期或第三期的直腸癌，可以在術前施行 CCRT 減少復發機會並促進治癒率",
+    "肛門癌的危險因子與大腸直腸癌相類似",
+    "K-ras 基因突變者，對於標靶藥物 cetuximab 會有比較好的反應",
+    "儘管手術完整切除腫瘤，縫合處復發為術後最常見的復發部位，因此大腸鏡是最重要的追蹤檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。肛門癌與 HPV 相關。",
+    "錯。KRAS 突變無效。",
+    "錯。吻合處復發不常見。"
+   ],
+   "explain": "考點：分期要做骨盆 MRI。"
+  },
+  {
+   "id": "colorectal-cancer-fc19",
+   "type": "single",
+   "tag": "治療",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "65 歲男性升結腸腺癌，多處肝轉移無法切除，T3N2M1，K-ras G12D 突變。術後除化學治療外，會建議加何種標靶治療以期待肝轉移變為可切除？",
+   "options": [
+    "EGFR 抑制劑",
+    "血管增生抑制劑",
+    "EGFR 抑制劑＋血管增生抑制劑",
+    "兩者皆不使用，因二者都沒效"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。KRAS 突變使 EGFR 抑制劑無效。",
+    "**正確**。bevacizumab。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：抗 EGFR 只用於 RAS/RAF 野生型，且主要在左側。"
+  },
+  {
+   "id": "colorectal-cancer-fc20",
+   "type": "single",
+   "tag": "治療",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "60 歲男性升結腸腺癌，無遠端轉移，右半結腸切除發現穿透至結腸周圍脂肪，淋巴結 18 顆中有 5 顆侵犯，T3N2M0。術後建議？",
+   "options": [
+    "觀察",
+    "含 oxaliplatin/fluorouracil/leucovorin 的輔助化療",
+    "含 irinotecan/fluorouracil/leucovorin 的輔助化療",
+    "fluorouracil/leucovorin 輔助化療"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。第三期首選含 oxaliplatin（FOLFOX、CAPEOX）。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：3–6 個月。"
+  },
+  {
+   "id": "colorectal-cancer-fc21",
+   "type": "single",
+   "tag": "治療",
+   "sec": 5,
+   "source": "FC 99 年",
+   "stem": "53 歲男性降結腸有 2×1 公分腺癌，單一肝轉移（3×3 公分，segment 7），無局部侵犯、腹膜及淋巴結轉移。何者最適當？",
+   "options": [
+    "手術切除大腸病灶，再合併術後化療",
+    "同步化學與放射治療",
+    "手術切除大腸腫瘤與肝轉移病灶，再合併術後化療",
+    "手術切除大腸腫瘤，再合併經導管動脈化學栓塞肝腫瘤"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。單一可切除的肝轉移，切除可能治癒。",
+    "錯。"
+   ],
+   "explain": "考點：可切除的肝轉移 → 切除原發與轉移灶，加化療。"
+  },
+  {
+   "id": "colorectal-cancer-i01",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖為降結腸的影像。這個環狀狹窄病灶最可能是？",
+   "options": [
+    "環狀腺癌（apple-core 病灶）",
+    "憩室",
+    "痔瘡",
+    "正常蠕動",
+    "息肉切除後疤痕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：左側 → 排便習慣改變、絞痛、阻塞。",
+   "img": [
+    {
+     "src": "figures/gi/h86-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "colorectal-cancer-i02",
+   "type": "single",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "自編",
+   "stem": "依下圖分期，T3N0M0 屬於？",
+   "options": [
+    "第二期",
+    "第一期",
+    "第三期",
+    "第四期",
+    "原位癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。T3–4 N0。",
+    "錯。T1–2 N0。",
+    "錯。淋巴結陽性。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：第四期五年存活 < 5%。",
+   "img": [
+    {
+     "src": "figures/gi/h86-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "colorectal-cancer-n01",
+   "type": "single",
+   "tag": "遺傳性大腸癌症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "25 歲男性大腸鏡見數百顆腺瘤，APC 突變。處置？",
+   "options": [
+    "預防性大腸切除",
+    "每 10 年大腸鏡",
+    "只吃 aspirin",
+    "不需處理",
+    "只切最大顆"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不治療幾乎 100% 變癌。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Gardner = FAP＋骨瘤、纖維瘤、表皮囊腫、desmoid；Turcot = FAP＋腦瘤。"
+  },
+  {
+   "id": "colorectal-cancer-n02",
+   "type": "single",
+   "tag": "遺傳性大腸癌症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "皮膚黏膜色素沉著＋錯構瘤性息肉。最可能？",
+   "options": [
+    "Peutz-Jeghers 症候群",
+    "FAP",
+    "Lynch",
+    "Gardner",
+    "Turcot"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Peutz-Jeghers = 錯構瘤、皮膚黏膜色素沉著。"
+  },
+  {
+   "id": "colorectal-cancer-n03",
+   "type": "single",
+   "tag": "危險因子與息肉",
+   "sec": 1,
+   "source": "自編",
+   "stem": "S. bovis（S. gallolyticus）菌血症的病人，還要安排？",
+   "options": [
+    "大腸鏡",
+    "只需追蹤血液培養",
+    "腦部 MRI",
+    "骨髓檢查",
+    "不需其他檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。要找大腸腫瘤。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Enterococcus 不是。"
+  },
+  {
+   "id": "colorectal-cancer-n04",
+   "type": "single",
+   "tag": "治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "大腸癌術後追蹤，CEA 的用途？",
+   "options": [
+    "術後追蹤復發",
+    "一般族群篩檢",
+    "確診",
+    "決定 KRAS",
+    "無用途"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不是篩檢工具。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：追蹤——理學、CEA、CT、大腸鏡（術後 1 年，之後約每 3 年）。"
+  },
+  {
+   "id": "colorectal-cancer-c01",
+   "type": "case",
+   "tag": "篩檢",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：FIT 陽性",
+   "stem": "55 歲男性，國健署篩檢 FIT 陽性，無症狀。兩年前 FIT 陰性。",
+   "steps": [
+    {
+     "stem": "下一步？",
+     "options": [
+      "大腸鏡",
+      "一週後重驗 FIT",
+      "觀察 2 年",
+      "驗 CEA",
+      "肛門指診即可"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "FIT 陽性 → 大腸鏡，不重驗。"
+    },
+    {
+     "stem": "大腸鏡見乙狀結腸腺癌，術後 T3N1M0。分期與處置？",
+     "options": [
+      "第三期；含 oxaliplatin 輔助化療",
+      "第二期；觀察",
+      "第一期；不需化療",
+      "第四期；安寧",
+      "第三期；只用 cetuximab"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "FOLFOX、CAPEOX 3–6 個月。"
+    },
+    {
+     "stem": "他的弟弟 45 歲，應？",
+     "options": [
+      "一等親有 CRC：40 歲起每 5 年大腸鏡，應立即做",
+      "50 歲再開始",
+      "只做 FIT",
+      "不需篩檢",
+      "只驗 CEA"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "一等親有 CRC → 40 歲起。"
+    }
+   ]
+  },
+  {
+   "id": "colorectal-cancer-f01",
+   "type": "flash",
+   "tag": "危險因子與息肉",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "CRC 危險因子與預防？",
+   "back": "腺瘤（絨毛狀風險高、sessile／serrated）；**S. bovis 菌血症**；**aspirin** 化學預防；高纖未證實。"
+  },
+  {
+   "id": "colorectal-cancer-f02",
+   "type": "flash",
+   "tag": "遺傳性大腸癌症候群",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "遺傳性 CRC？",
+   "back": "**Lynch**：MMR、年輕、右側、子宮內膜癌；**FAP**：APC、上千腺瘤、預防切除；Gardner、Turcot；**PJ 錯構瘤**。"
+  },
+  {
+   "id": "colorectal-cancer-f03",
+   "type": "flash",
+   "tag": "篩檢",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "CRC 篩檢？",
+   "back": "一般每 2 年 FIT；**FIT 陽性 → 大腸鏡**；**一等親 40 歲起每 5 年**；IBD 8 年後。"
+  },
+  {
+   "id": "colorectal-cancer-f04",
+   "type": "flash",
+   "tag": "症狀、分期與轉移",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "右 vs 左側 CRC？",
+   "back": "**右：缺鐵性貧血**；**左：阻塞、apple-core**；直腸：血便、裡急後重；**最常轉移肝**；CEA 追蹤。"
+  },
+  {
+   "id": "colorectal-cancer-f05",
+   "type": "flash",
+   "tag": "治療",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "CRC 治療？",
+   "back": "第三期 **FOLFOX／CAPEOX**；直腸 II–III **術前 CCRT＋TME**；**KRAS 突變 → 抗 EGFR 無效，用 bevacizumab**；可切除肝轉移 → 切。"
+  }
+ ]
+}

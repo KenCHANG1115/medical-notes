@@ -648,6 +648,50 @@
     "case": 1,
     "flash": 5
    }
+  },
+  {
+   "id": "diarrhea",
+   "note": "diarrhea",
+   "title": "Diarrhea (腹瀉)",
+   "counts": {
+    "fc": 13,
+    "single": 19,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "ibd-ibs",
+   "note": "ibd-ibs",
+   "title": "IBD & IBS (發炎性腸道疾病與腸躁症)",
+   "counts": {
+    "fc": 14,
+    "single": 21,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "bowel-obstruction-appendicitis",
+   "note": "bowel-obstruction-appendicitis",
+   "title": "Bowel Obstruction, Appendicitis & Anorectal Disease (腸阻塞、闌尾炎與肛門直腸疾病)",
+   "counts": {
+    "fc": 10,
+    "single": 17,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "colorectal-cancer",
+   "note": "colorectal-cancer",
+   "title": "Colorectal Cancer (大腸直腸癌)",
+   "counts": {
+    "fc": 21,
+    "single": 27,
+    "case": 1,
+    "flash": 5
+   }
   }
  ]
 }
