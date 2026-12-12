@@ -439,6 +439,50 @@
     "case": 1,
     "flash": 7
    }
+  },
+  {
+   "id": "endo-pituitary",
+   "note": "endo-pituitary",
+   "title": "Pituitary：腦垂體低下、腦垂體腫瘤（泌乳素瘤、肢端肥大）與尿崩症",
+   "counts": {
+    "fc": 15,
+    "single": 24,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis",
+   "note": "thyroid-function-thyrotoxicosis",
+   "title": "Thyroid (一)：甲狀腺功能檢驗與甲狀腺毒症",
+   "counts": {
+    "fc": 18,
+    "single": 26,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "hypothyroidism",
+   "note": "hypothyroidism",
+   "title": "Thyroid (二)：甲狀腺低下",
+   "counts": {
+    "fc": 6,
+    "single": 14,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "thyroid-nodules-cancer",
+   "note": "thyroid-nodules-cancer",
+   "title": "Thyroid (三)：甲狀腺結節與甲狀腺癌",
+   "counts": {
+    "fc": 14,
+    "single": 19,
+    "case": 1,
+    "flash": 7
+   }
   }
  ]
 }

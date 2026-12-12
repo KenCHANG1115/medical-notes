@@ -1,0 +1,739 @@
+{
+ "id": "thyroid-function-thyrotoxicosis",
+ "note": "thyroid-function-thyrotoxicosis",
+ "title": "Thyroid (一)：甲狀腺功能檢驗與甲狀腺毒症",
+ "version": 1,
+ "questions": [
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc1",
+   "type": "single",
+   "tag": "甲狀腺生理與回饋迴路",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "有關甲狀腺之敘述，何者錯誤？",
+   "options": [
+    "甲狀腺主要分泌 T3 及 T4",
+    "TSH 由腦下垂體分泌，與 T3、T4 之間有回饋控制",
+    "在碘攝取缺乏之地區，人體內 T3 比 T4 多，但是 T4 對身體組織的作用活性比 T3 強",
+    "當 T3 及 T4 上升則 TSH 下降，反之上升"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：以 T4 為主。",
+    "正確。",
+    "**錯誤（本題答案）**。**T3 才是活性荷爾蒙**（活性約 T4 的 3 倍以上）。",
+    "正確：負回饋。"
+   ],
+   "explain": "考點：約 80% 的 T3 由周邊 T4 → T3 轉換；TSH 是原發性甲狀腺疾病最好的篩檢指標。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc2",
+   "type": "single",
+   "tag": "甲狀腺生理與回饋迴路",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "有關甲狀腺荷爾蒙對代謝及發育的敘述，何者錯誤？",
+   "options": [
+    "幼年期缺少會造成智力不足、身材矮小且終身不可逆的呆小症",
+    "甲狀腺荷爾蒙可以降低細胞對氧氣的消耗，並降低脂肪和碳水化合物的代謝",
+    "過度分泌會造成消瘦，甚至心臟衰竭",
+    "缺乏會造成怕冷、體重增加、黏液性水腫、遲鈍"
+   ],
+   "answer": 1,
+   "why": [
+    "正確：呆小症不可逆。",
+    "**錯誤（本題答案）**。甲狀腺素**增加**耗氧量與脂肪、醣類代謝。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：甲狀腺素 = 提高代謝率。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc3",
+   "type": "single",
+   "tag": "檢驗判讀",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "哪一項是診斷 sick euthyroid syndrome 最關鍵的指標？",
+   "options": [
+    "T3",
+    "T4",
+    "reverse T3",
+    "甲狀腺超音波"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。低 T3 最常見，但不是最關鍵的鑑別。",
+    "錯。",
+    "**正確**。重症時 T4 → T3 轉換下降，轉成 reverse T3 增加。",
+    "錯。"
+   ],
+   "explain": "考點：sick euthyroid——重症時不要常規驗、不補甲狀腺素。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc4",
+   "type": "single",
+   "tag": "檢驗判讀",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關甲狀腺功能檢查之敘述，何者最不適當？",
+   "options": [
+    "自體免疫甲狀腺疾病可藉由甲狀腺球蛋白抗體及甲狀腺過氧化酶抗體得知",
+    "出現甲狀腺抗體時，比較容易發生甲狀腺機能異常",
+    "所有甲狀腺毒症病患血清甲狀腺球蛋白都會上升，但服用甲狀腺素造成的偽亢進是例外",
+    "單獨測量 TSH 可以鑑別診斷因腦下垂體疾病造成的甲狀腺機能異常"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當：抗體陽性日後較易功能異常。",
+    "適當：吃太多甲狀腺素 Tg 反而低。",
+    "**最不適當（本題答案）**。腦下垂體疾病時 TSH **不可靠**，要同時看 free T4。"
+   ],
+   "explain": "考點：中樞性甲低 = free T4 低但 TSH 正常或低。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc5",
+   "type": "single",
+   "tag": "甲狀腺毒症的鑑別",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "下列何者最不可能造成甲狀腺功能亢進？",
+   "options": [
+    "Graves' disease",
+    "橋本氏甲狀腺炎",
+    "服用過量含碘物質",
+    "甲狀腺癌"
+   ],
+   "answer": 3,
+   "why": [
+    "可能：最常見。",
+    "可能：早期破壞可暫時亢進。",
+    "可能：Jod-Basedow 現象。",
+    "**最不可能（本題答案）**。甲狀腺癌很少造成亢進。"
+   ],
+   "explain": "考點：製造太多（Graves、毒性結節）vs 破壞漏出（甲狀腺炎）。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc6",
+   "type": "single",
+   "tag": "Graves 病",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "20 歲女性 3 個月來心悸、怕熱、手抖、體重減輕、雙眼突出、紅腫及瀰漫性甲狀腺腫。最可能？",
+   "options": [
+    "甲狀腺癌",
+    "甲狀腺功能過低",
+    "Graves' disease",
+    "亞急性甲狀腺炎"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。甲亢症狀 + 突眼 + 瀰漫性甲狀腺腫。",
+    "錯。會痛、ESR 高、通常沒有突眼。"
+   ],
+   "explain": "考點：突眼、複視是 Graves 特有；眼瞼退縮任何甲狀腺毒症都會有。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc7",
+   "type": "single",
+   "tag": "Graves 病",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "有關 Graves' disease 的敘述，何者最不適當？",
+   "options": [
+    "常見於女性，男性發病率只有女性的十分之一，發病年齡通常介於 20 至 50 歲之間",
+    "老年人症狀可能不明顯，只有疲倦及體重減輕，稱為淡漠型",
+    "可能高達約 80% 會出現甲狀腺過氧化酶抗體",
+    "常合併眼病變，可造成眼瞼內縮、凸眼、複視，甲狀腺功能高低與眼病變的臨床症狀成正相關"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當：淡漠型甲狀腺毒症。",
+    "適當。",
+    "**最不適當（本題答案）**。眼病變與甲狀腺功能高低**不一定相關**。"
+   ],
+   "explain": "考點：抽菸是眼病變的主要危險因子。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc8",
+   "type": "single",
+   "tag": "Graves 病",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "關於非自主性的體重流失，下列何者錯誤？",
+   "options": [
+    "在 6 至 12 個月內，體重下降超過 4.5 公斤",
+    "在 6 至 12 個月內，體重下降大於原先體重的 5%",
+    "甲狀腺功能亢進時，食慾減退是體重下降的主因",
+    "慢性阻塞性肺病是其中一個原因"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。甲亢是代謝上升，食慾大多**增加**，越吃越瘦。",
+    "正確。"
+   ],
+   "explain": "考點：非自主性體重減輕 = 6–12 個月內下降 > 5%（或 > 4.5 公斤）。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc9",
+   "type": "single",
+   "tag": "Graves 病",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "下列何者不是典型之甲狀腺功能亢進的症狀？",
+   "options": [
+    "女性月經量減少及週期不規則",
+    "體重增加",
+    "心悸或心律不整",
+    "怕熱"
+   ],
+   "answer": 1,
+   "why": [
+    "是：月經變少。",
+    "**不是（本題答案）**。約 5% 會變胖，但不是典型表現。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：典型——心悸、怕熱、手抖、體重減輕但食慾增加。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc10",
+   "type": "single",
+   "tag": "Graves 病的治療",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "25 歲女性有心悸、手抖、怕熱、體重減輕，正服用抗甲狀腺藥物，最近出現發燒、喉嚨痛。何處置應最優先？",
+   "options": [
+    "立即給與抗生素",
+    "檢查白血球及分類",
+    "給與 Lugol's solution",
+    "給與 lithium"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。先確認有沒有白血球缺乏。",
+    "**最優先（本題答案）**。先停藥、驗 CBC 與分類。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：確認白血球缺乏 → methimazole、PTU 都不能再用。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc11",
+   "type": "single",
+   "tag": "Graves 病的治療",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "下列何者不是常用於治療甲狀腺功能亢進的方式？",
+   "options": [
+    "口服抗甲狀腺藥物",
+    "手術切除甲狀腺",
+    "立體定位放射線治療",
+    "放射性碘治療"
+   ],
+   "answer": 2,
+   "why": [
+    "常用。",
+    "常用。",
+    "**不是（本題答案）**。",
+    "常用。"
+   ],
+   "explain": "考點：三種治療——抗甲狀腺藥、放射碘、手術；台灣偏好藥物。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc12",
+   "type": "single",
+   "tag": "其他原因",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "因甲狀腺功能亢進造成心律不整的患者，應儘量避免使用何種藥物，以避免亢進惡化？",
+   "options": [
+    "digoxin",
+    "amiodarone",
+    "propranolol",
+    "diltiazem"
+   ],
+   "answer": 1,
+   "why": [
+    "可用：控制心跳。",
+    "**避免（本題答案）**。amiodarone 含大量碘（39%）。",
+    "可用：首選症狀控制。",
+    "可用。"
+   ],
+   "explain": "考點：Jod-Basedow——有潛在自主功能者給碘後反而亢進。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc13",
+   "type": "single",
+   "tag": "其他原因",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "28 歲婦女產下健康男嬰 2 個月後，因體重增加、倦怠、怕冷、便秘就診，仍在哺乳。產前體檢正常，產後感覺力不從心；頸部腫大、皮膚略微乾燥，血壓 150/100 mmHg（產前 120/80），脈搏 60/min，Na 132、K 3.5、Ca 2.3 mM。哪項檢查最具診斷價值？",
+   "options": [
+    "ACTH、cortisol",
+    "血糖",
+    "free T4、hsTSH",
+    "憂鬱量表"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**最具診斷價值（本題答案）**。產後倦怠、怕冷、便秘、甲狀腺腫 → 產後甲狀腺炎低下期。",
+    "錯。先排除器質性原因。"
+   ],
+   "explain": "考點：產後甲狀腺炎——不痛、TPO 陽性；亢進 → 低下 → 恢復。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc14",
+   "type": "single",
+   "tag": "其他原因",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "18 歲女性，左頸部腫痛且皮膚變紅，伴隨發燒。下列何診斷最常見？",
+   "options": [
+    "亞急性甲狀腺炎",
+    "先天梨狀竇瘻管",
+    "先天甲狀腺舌管囊腫",
+    "甲狀腺未分化癌"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**最常見（本題答案）**。急性化膿性甲狀腺炎多在左側。",
+    "錯。中線。",
+    "錯。"
+   ],
+   "explain": "考點：左頸紅腫熱痛發燒 → 梨狀竇瘻管。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc15",
+   "type": "single",
+   "tag": "其他原因",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "68 歲女性有狹心症史數年，一年前右側甲狀腺發現 2.5 cm 結節，當時心律正常，free T4 1.6、T3 120、TSH 0.15。I-131 掃描右側結節為熱結節，左側影像減低。最近體重 58→53 公斤、心悸氣喘、下肢水腫、心房顫動，free T4 2.3、T3 220、TSH < 0.2，結節大小不變。最好的治療？",
+   "options": [
+    "持續追蹤結節大小",
+    "超音波及功能追蹤",
+    "右葉結節手術切除",
+    "甲狀腺 I-131 放射治療"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**最好（本題答案）**。毒性腺瘤（熱結節）造成明顯亢進與心房顫動 → I-131。"
+   ],
+   "explain": "考點：毒性結節——老人、T3 升得比 T4 多、心房顫動；放射碘通常首選。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc16",
+   "type": "single",
+   "tag": "其他原因",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "24 歲女性兩側甲狀腺腫大，超音波兩葉皆低回音，細胞學以淋巴球為主，無亢進或低下症狀。下列何者錯誤？",
+   "options": [
+    "可以使用甲狀腺素治療",
+    "不可吃含碘的食物",
+    "若出現心律不整，最好使用 amiodarone",
+    "生產後甲狀腺腫可能變大"
+   ],
+   "answer": 2,
+   "why": [
+    "FC 未判為錯。",
+    "FC 未判為錯。",
+    "**錯誤（本題答案）**。amiodarone 含大量碘，甲狀腺疾病避免。",
+    "正確：懷孕時免疫被抑制，產後反而發作。"
+   ],
+   "explain": "考點：淋巴球性（橋本氏）甲狀腺炎；產後常惡化。 FC 詳解：懷孕時免疫被抑制，產後反而發作。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc17",
+   "type": "single",
+   "tag": "特殊族群",
+   "sec": 7,
+   "source": "FC 113 年",
+   "stem": "關於懷孕期甲狀腺功能變化，何者最不適當？",
+   "options": [
+    "懷孕期因雌激素刺激 TBG 製造，導致血中 total T3、total T4 上升",
+    "第一孕程中後段，因高濃度 hCG 刺激甲狀腺，造成 free T3、free T4 上升",
+    "對甲狀腺功能亢進患者，第一孕程使用 methimazole 可能與胚胎疾病相關",
+    "懷孕期以甲狀腺素治療低下，目標是維持 TSH 在正常範圍，常需比懷孕前使用更低的劑量"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確：hCG 刺激 TSH 受體。",
+    "正確：所以第一孕期用 PTU。",
+    "**最不適當（本題答案）**。懷孕時需求**增加**，常需**加量**。"
+   ],
+   "explain": "考點：第一孕期 PTU → 之後改回 MMI。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-fc18",
+   "type": "single",
+   "tag": "特殊族群",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "50 歲女性因手腕骨折諮詢。過去服用避孕藥 20 年，有肥胖及甲狀腺機能亢進病史，育有二子、皆餵母乳六個月。何者會增加骨質疏鬆的風險？",
+   "options": [
+    "口服避孕藥",
+    "肥胖",
+    "甲狀腺機能亢進",
+    "餵母乳"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。甲狀腺亢進增加骨質疏鬆風險。",
+    "錯。"
+   ],
+   "explain": "考點：亞臨床亢進——TSH 持續 < 0.1 且 ≥ 65 歲、心臟病或骨鬆 → 治療。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-n01",
+   "type": "single",
+   "tag": "檢驗判讀",
+   "sec": 2,
+   "source": "自編",
+   "stem": "服用口服避孕藥的女性，total T4 偏高、free T4 與 TSH 正常。最可能？",
+   "options": [
+    "雌激素使 TBG 增加，甲狀腺功能正常",
+    "Graves 病",
+    "中樞性甲亢",
+    "亞臨床甲亢",
+    "甲狀腺素阻抗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。TSH 正常。",
+    "錯。"
+   ],
+   "explain": "考點：雌激素、懷孕 → TBG ↑ → total T4 ↑，free T4 正常。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-n02",
+   "type": "single",
+   "tag": "檢驗判讀",
+   "sec": 2,
+   "source": "自編",
+   "stem": "年輕護理師心悸、體重減輕，TSH 被抑制、free T4 高，放射碘攝取很低，血清 Tg 很低。最可能？",
+   "options": [
+    "自行服用甲狀腺素（factitia）",
+    "Graves 病",
+    "亞急性甲狀腺炎",
+    "毒性多結節",
+    "TSH 腺瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。外來荷爾蒙 → 攝取低、Tg 低。",
+    "錯。攝取高。",
+    "錯。攝取低但 Tg 高（破壞漏出）。",
+    "錯。攝取高。",
+    "錯。TSH 不被抑制。"
+   ],
+   "explain": "考點：甲狀腺毒症時 Tg 上升，例外是吃太多甲狀腺素。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-n03",
+   "type": "single",
+   "tag": "甲狀腺毒症的鑑別",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下列何者用抗甲狀腺藥物（methimazole）**無效**？",
+   "options": [
+    "亞急性甲狀腺炎的甲狀腺毒症期",
+    "Graves 病",
+    "毒性多結節甲狀腺腫",
+    "毒性腺瘤",
+    "Amiodarone 第 1 型"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。破壞漏出，不是製造太多。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：破壞漏出（亞急性、無痛性、產後甲狀腺炎、amiodarone 第 2 型）→ 攝取很低、抗甲狀腺藥無效。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-i01",
+   "type": "single",
+   "tag": "Graves 病",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖三種表現（A 側面眼部、B 雙側小腿、C 手指）最可能共同指向？",
+   "options": [
+    "Graves 病",
+    "毒性多結節甲狀腺腫",
+    "亞急性甲狀腺炎",
+    "橋本氏甲狀腺炎",
+    "甲狀腺素過量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。眼病變、脛前黏液水腫、甲狀腺杵狀指都是 Graves 特有。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：皮膚病變 < 5%、杵狀指 < 1%，幾乎都合併中重度眼病變。\n**看圖**：**A**：側面可見**眼瞼退縮、眼周水腫、結膜充血、眼球突出**。**B**：兩側小腿前外側隆起、粉紅至紫色、**橘皮樣**的硬塊（**脛前黏液水腫**）。**C**：手指末端杵狀變化（**甲狀腺杵狀指，acropachy**）。",
+   "img": [
+    {
+     "src": "figures/thyroid-function-thyrotoxicosis/h396-1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-n04",
+   "type": "single",
+   "tag": "Graves 病的治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "Graves 病人懷孕 8 週，甲狀腺功能仍亢進。抗甲狀腺藥物選擇？",
+   "options": [
+    "PTU，第一孕期後改回 methimazole",
+    "Methimazole",
+    "放射碘",
+    "立即手術",
+    "停藥觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。第一孕期 MMI 可能與胚胎病變相關。",
+    "錯。懷孕、哺乳禁忌。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PTU 只用於第一孕期、甲狀腺風暴、MMI 輕微過敏；其餘都用 MMI。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-n05",
+   "type": "single",
+   "tag": "Graves 病的治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "開始 methimazole 後 4–6 週追蹤，最適合用哪一項調藥？",
+   "options": [
+    "free T4",
+    "TSH",
+    "TRAb",
+    "Tg",
+    "甲狀腺超音波"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。TSH 會被壓抑數個月。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：開始前驗 CBC 與肝功能。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-i02",
+   "type": "single",
+   "tag": "其他原因",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下圖為某甲狀腺疾病的病程（ESR、free T4、TSH 隨時間變化）。病人在第 2 週頸部疼痛、心悸，最適當的處置？",
+   "options": [
+    "NSAID 或類固醇止痛，β 阻斷劑控制症狀",
+    "Methimazole",
+    "放射碘",
+    "甲狀腺全切除",
+    "立即開始 levothyroxine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。破壞漏出，抗甲狀腺藥無效。",
+    "錯。攝取很低。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：亞急性甲狀腺炎——痛、ESR 高、攝取低；毒症期 → 低下期 → 恢復。\n**看圖**：三條線：**ESR**（綠虛線）、**free T4**（藍點線）、**TSH**（藍實線）。**0–6 週甲狀腺毒症期**：濾泡破壞，已存的荷爾蒙漏出 → free T4 高、TSH 被抑制、ESR 很高；**6–13 週低下期**：存貨耗盡 → free T4 低、TSH 上升；**之後恢復期**：濾泡修復，全部回到正常。",
+   "img": [
+    {
+     "src": "figures/thyroid-function-thyrotoxicosis/h396-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-n06",
+   "type": "single",
+   "tag": "甲狀腺風暴",
+   "sec": 8,
+   "source": "自編",
+   "stem": "甲狀腺風暴的藥物順序，何者正確？",
+   "options": [
+    "PTU → 1 小時後才給碘 → propranolol → hydrocortisone",
+    "先給碘 → 再給 PTU",
+    "只給 propranolol",
+    "先做放射碘",
+    "Levothyroxine → hydrocortisone"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。先給碘會變成製造原料。",
+    "錯。",
+    "錯。放射碘本身是誘因。",
+    "錯。"
+   ],
+   "explain": "考點：甲狀腺毒症 + 全身失代償（發燒、譫妄、嘔吐腹瀉、黃疸）；誘因：感染、手術、DKA、放射碘、自行停藥。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-c01",
+   "type": "case",
+   "tag": "Graves 病",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：甲狀腺毒症的鑑別",
+   "stem": "32 歲女性，3 個月心悸、手抖、怕熱、體重減輕 5 公斤但食慾增加。甲狀腺瀰漫性腫大、無壓痛，有眼瞼退縮與輕度突眼。TSH < 0.01、free T4 3.8 ng/dL。",
+   "steps": [
+    {
+     "stem": "最能確診病因的檢查？",
+     "options": [
+      "TRAb（TSH 受體抗體）",
+      "Anti-TPO",
+      "reverse T3",
+      "細針抽吸",
+      "ESR"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。最多 80% 陽性但不專一。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "TSI 刺激 TSH 受體 → 瀰漫性腫大、製造過多。"
+    },
+    {
+     "stem": "開始 methimazole 前要驗？",
+     "options": [
+      "CBC 與肝功能",
+      "尿液常規",
+      "腦部 MRI",
+      "骨密度",
+      "血脂"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "並給 β 阻斷劑控制症狀。"
+    },
+    {
+     "stem": "治療 2 個月後發燒 39°C、喉嚨痛。處置？",
+     "options": [
+      "先停藥、驗 CBC 與分類",
+      "加量 methimazole",
+      "改 PTU 繼續",
+      "給 Lugol's solution",
+      "只給退燒藥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。白血球缺乏 → 兩種都不能再用。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "確認白血球缺乏 → 考慮放射碘或手術。"
+    }
+   ]
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-f01",
+   "type": "flash",
+   "tag": "甲狀腺生理與回饋迴路",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "T4 vs T3？",
+   "back": "分泌以 **T4** 為主；**T3 是活性荷爾蒙**；約 80% T3 由周邊轉換；PTU 抑制周邊轉換。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-f02",
+   "type": "flash",
+   "tag": "檢驗判讀",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "檢驗判讀？",
+   "back": "**先看 TSH**（正常幾乎排除原發性）→ 再看 free T4；腦垂體疾病 TSH 不可靠；sick euthyroid → 低 T3、**reverse T3 ↑**。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-f03",
+   "type": "flash",
+   "tag": "甲狀腺毒症的鑑別",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "製造太多 vs 破壞漏出？",
+   "back": "製造：Graves、毒性結節 → 攝取**高**、抗甲狀腺藥有效。漏出：亞急性、無痛、產後 → 攝取**很低**、藥無效；factitia → **Tg 低**。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-f04",
+   "type": "flash",
+   "tag": "Graves 病",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Graves 特有表現？",
+   "back": "**突眼、眼外肌腫大、複視**、脛前黏液水腫、杵狀指；眼瞼退縮任何甲毒都有；**抽菸**加重眼病變。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-f05",
+   "type": "flash",
+   "tag": "Graves 病的治療",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "MMI vs PTU？",
+   "back": "MMI 幾乎都首選；**PTU：第一孕期、甲狀腺風暴、MMI 輕微過敏**；發燒喉嚨痛 → 停藥驗 CBC。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-f06",
+   "type": "flash",
+   "tag": "其他原因",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "甲狀腺炎三型？",
+   "back": "**亞急性**：痛、ESR 高 → NSAID／類固醇；**產後**：不痛、TPO 陽性；**急性化膿性**：左頸 → 梨狀竇瘻管。"
+  },
+  {
+   "id": "thyroid-function-thyrotoxicosis-f07",
+   "type": "flash",
+   "tag": "甲狀腺風暴",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "甲狀腺風暴順序？",
+   "back": "**PTU → 1 小時後碘 → propranolol → hydrocortisone**；先給碘會變原料。"
+  }
+ ]
+}

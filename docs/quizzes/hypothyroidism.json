@@ -1,0 +1,469 @@
+{
+ "id": "hypothyroidism",
+ "note": "hypothyroidism",
+ "title": "Thyroid (二)：甲狀腺低下",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hypothyroidism-fc1",
+   "type": "single",
+   "tag": "總覽與病因",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "若懷疑病人有橋本氏症造成甲狀腺功能低下，檢查下列何種抗體最能佐證？",
+   "options": [
+    "anti-dsDNA antibody",
+    "anti-IgG4 antibody",
+    "anti-TSH receptor antibody",
+    "anti-thyroglobulin antibody、anti-thyroid peroxidase antibody"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。SLE。",
+    "錯。IgG4 相關疾病。",
+    "錯。TRAb 是 Graves 的標記。",
+    "**正確**。anti-Tg、anti-TPO。"
+   ],
+   "explain": "考點：碘充足地區甲狀腺低下最常見原因是橋本氏甲狀腺炎。"
+  },
+  {
+   "id": "hypothyroidism-fc2",
+   "type": "single",
+   "tag": "臨床表現",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "下列何者不是典型之甲狀腺功能低下的症狀？",
+   "options": [
+    "全身呈現黏液性腫",
+    "休息靜態下之心跳過慢",
+    "體重急速下降",
+    "怕冷"
+   ],
+   "answer": 2,
+   "why": [
+    "是：黏液水腫。",
+    "是：心搏過緩。",
+    "**不是（本題答案）**。低下時體重**增加但不多**（水分）。",
+    "是。"
+   ],
+   "explain": "考點：甲狀腺素決定代謝速率；不足 → 怕冷、心跳慢、反射放鬆延遲、CK ↑、膽固醇 ↑。"
+  },
+  {
+   "id": "hypothyroidism-fc3",
+   "type": "single",
+   "tag": "診斷流程",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "42 歲有白斑的女性，主訴半年來疲倦、怕冷、變胖、抽筋。free T4 0.4 ng/dL（0.6–1.75）、TSH 25 μIU/mL（0.1–4.5）。有關病因的鑑別診斷，何者最不需要？",
+   "options": [
+    "甲狀腺觸診和詢問甲狀腺疾病家族史",
+    "甲狀腺超音波檢查",
+    "抽血測量 anti-TPO",
+    "腦下垂體核磁共振檢查"
+   ],
+   "answer": 3,
+   "why": [
+    "需要。",
+    "需要。",
+    "需要：找病因。",
+    "**最不需要（本題答案）**。TSH ↑、free T4 ↓ = 原發性，不需腦下垂體 MRI。"
+   ],
+   "explain": "考點：白斑等自體免疫病常合併橋本氏；也不需要驗 T3（約 25% 正常）。"
+  },
+  {
+   "id": "hypothyroidism-fc4",
+   "type": "single",
+   "tag": "診斷流程",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "48 歲女性因倦怠、膚色變黑來診，食慾不振，3 個月減輕 4 公斤。年輕時曾患甲狀腺亢進接受 ¹³¹I 治療，現已低下、規則服用甲狀腺素。Na 125、K 5.0、Ca 2.7 mmol/L、Hb 10.5、WBC 8,000。下一步最有診斷價值的檢查？",
+   "options": [
+    "free T4、hsTSH",
+    "anti-dsDNA、ANA",
+    "ACTH、cortisol",
+    "PET"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。已規則服藥，症狀指向腎上腺。",
+    "錯。",
+    "**最有診斷價值（本題答案）**。膚色變黑、食慾差、低血鈉高血鉀、貧血 → Addison。",
+    "錯。"
+   ],
+   "explain": "考點：自體免疫甲狀腺疾病合併 Addison；吃甲狀腺素的人出現上述表現 → 驗 ACTH、cortisol。"
+  },
+  {
+   "id": "hypothyroidism-fc5",
+   "type": "single",
+   "tag": "特殊族群",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "30 歲女性懷孕三個月，甲狀腺輕微腫大、堅實。free T4 0.6 ng/dL（0.8–1.8）、T3 120 ng/dL（80–180）、TSH 20 μIU/mL（0.1–2.0）。甲狀腺功能如何？",
+   "options": [
+    "正常",
+    "亢進",
+    "次發性低下",
+    "原發性低下"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。TSH 高不是次發性。",
+    "**正確**。free T4 低、TSH 高 = 原發性低下。"
+   ],
+   "explain": "考點：T3 可正常；孕期 TSH 目標在孕期參考值下半部。"
+  },
+  {
+   "id": "hypothyroidism-fc6",
+   "type": "single",
+   "tag": "黏液水腫昏迷",
+   "sec": 7,
+   "source": "FC 110 年",
+   "stem": "下列何者不是體溫偏低（hypothermia）的危險因子？",
+   "options": [
+    "甲狀腺功能低下",
+    "30 至 50 歲之間的成年人",
+    "休克",
+    "營養不良"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：黏液水腫昏迷——老人為主，誘因鎮靜劑、肺炎、寒冷、停藥。"
+  },
+  {
+   "id": "hypothyroidism-n01",
+   "type": "single",
+   "tag": "總覽與病因",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列哪種藥物最可能造成甲狀腺低下？",
+   "options": [
+    "鋰鹽",
+    "Propranolol",
+    "Metformin",
+    "Atorvastatin",
+    "Omeprazole"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：amiodarone、鋰鹽、免疫檢查點抑制劑、TKI、IFN-α、碘顯影劑。"
+  },
+  {
+   "id": "hypothyroidism-i01",
+   "type": "single",
+   "tag": "臨床表現",
+   "sec": 2,
+   "source": "自編",
+   "stem": "50 歲女性倦怠、怕冷、便秘，臉部外觀如下圖。下列何者最符合這種水腫的特性？",
+   "options": [
+    "非凹陷性，因真皮醣胺聚醣增加吸住水分",
+    "凹陷性，因低白蛋白",
+    "凹陷性，因心衰竭",
+    "血管性水腫，因緩激肽",
+    "淋巴水腫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。黏液水腫。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：臉部浮腫、眼瞼水腫、脛前非凹陷性水腫；皮膚蒼白偏黃（胡蘿蔔素堆積）。\n**看圖**：整張臉**浮腫**、眼瞼腫脹、皮膚增厚粗糙、表情遲鈍。",
+   "img": [
+    {
+     "src": "figures/hypothyroidism/h395-1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hypothyroidism-n02",
+   "type": "single",
+   "tag": "臨床表現",
+   "sec": 2,
+   "source": "自編",
+   "stem": "甲狀腺低下病人最可能出現的實驗室異常？",
+   "options": [
+    "CK 上升、膽固醇上升",
+    "CK 下降、膽固醇下降",
+    "高血鈣",
+    "高血糖",
+    "白血球增多"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。肝臟 LDL 受體減少 → 膽固醇上升；肌肉受影響 → CK 上升。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：也可有貧血、三酸甘油酯上升。"
+  },
+  {
+   "id": "hypothyroidism-n03",
+   "type": "single",
+   "tag": "診斷流程",
+   "sec": 3,
+   "source": "自編",
+   "stem": "腦垂體瘤術後病人倦怠，TSH 1.2（正常）、free T4 0.5（低）。如何解讀？",
+   "options": [
+    "中樞性甲狀腺低下，追蹤 free T4 調藥",
+    "正常，不需處理",
+    "原發性甲狀腺低下",
+    "亞臨床甲亢",
+    "甲狀腺素阻抗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。中樞性時 TSH 可低、正常或略高。",
+    "錯。",
+    "錯。TSH 應升高。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：中樞性甲低用 free T4 判斷與調藥。"
+  },
+  {
+   "id": "hypothyroidism-n04",
+   "type": "single",
+   "tag": "Levothyroxine 治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "75 歲冠心病女性新診斷明顯甲狀腺低下，levothyroxine 怎麼開始？",
+   "options": [
+    "12.5–25 μg/d 起始，慢慢加量",
+    "1.6 μg/kg/d 直接足量",
+    "100 μg/d 起始",
+    "先給 T3",
+    "不需治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。可能誘發心絞痛。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：< 60 歲無心臟病 50–100 μg 起始；每次調整後 6–8 週驗 TSH。"
+  },
+  {
+   "id": "hypothyroidism-n05",
+   "type": "single",
+   "tag": "Levothyroxine 治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "規則服用 levothyroxine 的病人 TSH 一直降不下來，最先要想的是？",
+   "options": [
+    "服藥順從性與服用方式（空腹、和鐵劑鈣片分開）",
+    "甲狀腺癌",
+    "中樞性甲低",
+    "TSH 腺瘤",
+    "劑量太高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。TSH 高、free T4 正常偏高 → 想順從性。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：早餐前 30 分鐘空腹服用。"
+  },
+  {
+   "id": "hypothyroidism-n06",
+   "type": "single",
+   "tag": "亞臨床甲狀腺低下",
+   "sec": 5,
+   "source": "自編",
+   "stem": "TSH 8、free T4 正常，3 個月後複驗仍相同。下列何者最需要開始治療？",
+   "options": [
+    "正在計畫懷孕",
+    "70 歲無症狀",
+    "TPO 陰性、無症狀的 40 歲男性",
+    "剛從急性病康復一週",
+    "正在服用鈣片"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。懷孕或想懷孕要治療。",
+    "錯。",
+    "錯。每年追蹤即可。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：亞臨床低下要治療——懷孕或想懷孕、TSH > 10；TPO 陽性每年約 4% 進展。"
+  },
+  {
+   "id": "hypothyroidism-n07",
+   "type": "single",
+   "tag": "特殊族群",
+   "sec": 6,
+   "source": "自編",
+   "stem": "已在吃 levothyroxine 的女性驗孕陽性，最適當？",
+   "options": [
+    "立刻加量（每週 7 顆改 9 顆），前半孕期每 4 週驗 TSH",
+    "減量避免胎兒亢進",
+    "停藥",
+    "等第二孕期再調",
+    "改 PTU"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。需求增加。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：懷孕時需求增加；先天性低下靠新生兒篩檢，延遲治療造成永久神經損傷。"
+  },
+  {
+   "id": "hypothyroidism-c01",
+   "type": "case",
+   "tag": "黏液水腫昏迷",
+   "sec": 7,
+   "source": "自編題組",
+   "title": "題組：黏液水腫昏迷",
+   "stem": "80 歲女性，長期甲狀腺低下但自行停藥數月，冬天肺炎後意識變差。體溫 34°C、心跳 48、血壓 90/60，Na 124、血糖 60、ABG PaCO2 65。",
+   "steps": [
+    {
+     "stem": "最可能診斷？",
+     "options": [
+      "黏液水腫昏迷",
+      "甲狀腺風暴",
+      "腦中風",
+      "敗血性休克（與甲狀腺無關）",
+      "DKA"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "意識下降、低體溫、換氣不足、低血糖、低血鈉。"
+    },
+    {
+     "stem": "甲狀腺素怎麼給？",
+     "options": [
+      "IV levothyroxine 負荷劑量（± T3）",
+      "口服 levothyroxine 25 μg",
+      "先不給，等意識恢復",
+      "PTU",
+      "碘劑"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "同時呼吸支持、處理誘因（肺炎）。"
+    },
+    {
+     "stem": "同時還要給？",
+     "options": [
+      "Hydrocortisone",
+      "Propranolol",
+      "Furosemide",
+      "鎮靜劑",
+      "大量低張輸液"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。鎮靜劑本身是誘因。",
+      "錯。避免低張輸液（加重水滯留、低血鈉）。"
+     ],
+     "explain": "老人、鎮靜劑、寒冷、肺炎、停藥都是誘因。"
+    }
+   ]
+  },
+  {
+   "id": "hypothyroidism-f01",
+   "type": "flash",
+   "tag": "總覽與病因",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "甲狀腺低下病因？",
+   "back": "碘充足地區 **橋本氏**（anti-TPO、anti-Tg）→ 醫源性（放射碘、手術）；藥物 amiodarone、鋰鹽、免疫檢查點抑制劑。"
+  },
+  {
+   "id": "hypothyroidism-f02",
+   "type": "flash",
+   "tag": "臨床表現",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "典型表現？",
+   "back": "怕冷、便秘、**非凹陷性水腫**、心搏過緩、**反射放鬆延遲**、腕隧道；**CK ↑、膽固醇 ↑**；體重增加但不多。"
+  },
+  {
+   "id": "hypothyroidism-f03",
+   "type": "flash",
+   "tag": "診斷流程",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "診斷流程？",
+   "back": "**TSH ↑ + free T4 ↓ = 原發性** → anti-TPO；不需 T3、不需腦垂體 MRI；中樞性看 free T4。"
+  },
+  {
+   "id": "hypothyroidism-f04",
+   "type": "flash",
+   "tag": "Levothyroxine 治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Levothyroxine？",
+   "back": "足量約 **1.6 μg/kg/d**；**老人、冠心病 12.5–25 μg 起始**；早餐前空腹、和鐵鈣分開；**6–8 週**驗 TSH。"
+  },
+  {
+   "id": "hypothyroidism-f05",
+   "type": "flash",
+   "tag": "亞臨床甲狀腺低下",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "亞臨床低下何時治療？",
+   "back": "持續 3 個月確認；**懷孕或想懷孕、TSH > 10** → 治療；TPO 陽性每年約 4% 進展。"
+  },
+  {
+   "id": "hypothyroidism-f06",
+   "type": "flash",
+   "tag": "特殊族群",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "懷孕與甲狀腺素？",
+   "back": "一確認懷孕**立刻加量**（7 → 9 顆／週）；前半孕期每 4 週驗；free T4 低 + TSH 高 = 原發性。"
+  },
+  {
+   "id": "hypothyroidism-f07",
+   "type": "flash",
+   "tag": "黏液水腫昏迷",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "黏液水腫昏迷治療？",
+   "back": "**IV levothyroxine** ± T3 + **hydrocortisone** + 呼吸支持 + 處理誘因。"
+  }
+ ]
+}
