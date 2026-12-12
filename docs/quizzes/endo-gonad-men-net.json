@@ -1,0 +1,617 @@
+{
+ "id": "endo-gonad-men-net",
+ "note": "endo-gonad-men-net",
+ "title": "Gonad & Others：性腺低下、更年期與多毛症、MEN 與神經內分泌腫瘤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "endo-gonad-men-net-fc1",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "老年男性血中之雄性激素濃度較高時，下列疾病或狀況何者最不可能發生？",
+   "options": [
+    "性慾較高",
+    "罹患冠狀動脈疾病機率較低",
+    "罹患糖尿病機率較高",
+    "死亡率較低"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。較高睪固酮與較低胰島素阻抗、較低糖尿病風險相關。",
+    "可能。"
+   ],
+   "explain": "考點：低睪固酮與性慾下降、肌肉減少、內臟脂肪、胰島素阻抗、第二型糖尿病、冠心病、死亡率增加相關。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc2",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "一位 20 歲男性，體檢時發現聲音細、無鬍子、無陰毛、陰莖短、睪丸皆在陰囊中但小而軟，其下一步最適當的處置為何？",
+   "options": [
+    "安排睪丸超音波",
+    "注射男性荷爾蒙治療",
+    "安排腦下垂體與下視丘核磁共振檢查",
+    "抽血測量 FSH、LH、testosterone"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。先分原發或次發。",
+    "錯。未確立診斷前不治療。",
+    "錯。抽血顯示低促性腺才需要。",
+    "**最適當（本題答案）**。FSH、LH 高 → 原發；低或不高 → 次發。"
+   ],
+   "explain": "考點：原發性 → 驗染色體（Klinefelter）；次發性 → prolactin、鐵蛋白、其他腦垂體激素、腦垂體 MRI。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc3",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "24 歲男性兩手張開長度較身高多兩吋，陰莖短小、無陰毛、嗅覺不佳。下列何者是此病人的檢查結果？",
+   "options": [
+    "睪丸小而軟",
+    "性染色體 47,XXY",
+    "身材矮小、三角臉",
+    "重度肥胖、智障"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Kallmann：睪丸小而軟、類閹人體型、嗅覺不佳。",
+    "錯。Klinefelter（小而硬的睪丸）。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Kallmann——GnRH 神經元無法從嗅板遷移到下視丘 → 嗅覺喪失 + 性腺低下。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc4",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "50 歲男性業務經理，倦怠、性慾減少、陽痿；已婚育有一子 20 歲，症狀 5 年來每況愈下，工作與夫妻關係良好。FSH 2 mIU/mL、LH 1 mIU/mL、testosterone 0.4 ng/mL 皆低，睪固酮注射後症狀改善。下列何者最恰當？",
+   "options": [
+    "此為男性更年期，可以睪固酮症狀治療",
+    "睪丸應小而硬",
+    "應測定血中 prolactin",
+    "應以超音波測量陰莖血流"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。要先找低促性腺的原因。",
+    "錯。小而硬是 Klinefelter（高促性腺）。",
+    "**最恰當（本題答案）**。低促性腺 → 驗 prolactin 找高泌乳素、腦垂體腫瘤。",
+    "錯。"
+   ],
+   "explain": "考點：曾有生育能力、近年才變差 → 後天次發性（鞍區腫瘤、高泌乳素、慢性病、藥物）。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc5",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "32 歲女性長期無月經，最近打籃球肋骨骨折，T-score −2.8。20 歲時因原發性無月經住院，發現嗅覺不佳且子宮很小，曾服口服避孕藥 2 年後自行停藥。LH < 0.8 IU/L、estradiol < 20 pg/mL。骨鬆治療何者最恰當？",
+   "options": [
+    "bisphosphonate",
+    "estrogen",
+    "calcium + Vit D",
+    "human recombinant PTH"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**最恰當（本題答案）**。Kallmann → 雌激素缺乏 → 補雌激素治本。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：同題也在〈鈣與骨骼〉；性腺低下是骨鬆的次發原因。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc7",
+   "type": "single",
+   "tag": "女性",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "下列有關女性更年期停經的敘述，何者最不適當？",
+   "options": [
+    "女性 35 歲後卵巢功能及生育能力開始下降",
+    "更年期症狀包括潮紅及夜間盜汗",
+    "停經後 FSH 及 estradiol 會持續偏低",
+    "停經後補充雌激素可改善症狀，但可能增加子宮內膜癌或靜脈血栓症風險"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。停經後 E2 下降、**FSH 明顯上升**（失去負回饋）。",
+    "適當。"
+   ],
+   "explain": "考點：單用雌激素 → 子宮內膜癌（有子宮要加黃體素）；雌激素 + 黃體素 > 5 年 → 乳癌增加。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc8",
+   "type": "single",
+   "tag": "女性",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "下列何種藥物不會造成多毛症（hirsutism）？",
+   "options": [
+    "androgens",
+    "minoxidil",
+    "phenytoin",
+    "methimazole"
+   ],
+   "answer": 3,
+   "why": [
+    "會：雄性素依賴。",
+    "會：非雄性素依賴的毛髮增生。",
+    "會：同上。",
+    "**不會（本題答案）**。"
+   ],
+   "explain": "考點：多毛症常見原因——PCOS、特發性、非典型 21-OH 缺乏。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc9",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "25 歲女性無病史，因神智不清送急診，血糖 35 mg/dL，靜脈葡萄糖後恢復；隔天清晨又低血糖 45 mg/dL，同時發現高血鈣 13 mg/dL。她最不可能有的病灶？",
+   "options": [
+    "胰島素瘤",
+    "副甲狀腺瘤",
+    "甲狀腺髓質癌",
+    "泌乳激素瘤"
+   ],
+   "answer": 2,
+   "why": [
+    "可能：低血糖。",
+    "可能：高血鈣。",
+    "**最不可能（本題答案）**。甲狀腺髓質癌屬 MEN 2。",
+    "可能：MEN 1 腦垂體腺瘤以泌乳素瘤最多。"
+   ],
+   "explain": "考點：MEN 1 = 3P（副甲狀腺、胰臟、腦垂體）。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc10",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "關於 Zollinger-Ellison syndrome，下列何者正確？",
+   "options": [
+    "成因為 β cell 腫瘤不正常分泌 gastrin，造成難治性潰瘍",
+    "在 peptic ulcer disease 病患中佔 0.1–1%，由 gastrinoma 造成，與 MEN 1 相關",
+    "臨床以 peptic ulcer 及 erosive esophagitis 為主，下消化道腹瀉相當罕見",
+    "gastrinoma 罕有惡性，遠處轉移相當少見"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。gastrin 來自 G 細胞。",
+    "**正確**。約 20% 合併 MEN 1。",
+    "錯。腹瀉常見。",
+    "錯。常為惡性、會轉移。"
+   ],
+   "explain": "考點：多發、難治、不尋常位置的潰瘍 + 腹瀉 → gastrinoma；高劑量 PPI。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc11",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "有關 neuroendocrine tumors（NETs）的診治，以下何者錯誤？",
+   "options": [
+    "組織病理經常使用 chromogranin A 免疫染色協助診斷",
+    "分級依 Ki-67 及 mitotic count 分為 Grade 1、2、3",
+    "MEN 1 是體染色體顯性遺傳，為 VHL 基因的缺陷",
+    "控制腸胃道 NET 導致的 carcinoid syndrome 可用 somatostatin analogues"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。MEN 1 是 *MEN1* 基因（menin）。",
+    "正確。"
+   ],
+   "explain": "考點：類癌症候群（serotonin）：潮紅、腹瀉、心悸。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc12",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "對於神經內分泌瘤的敘述，下列何者最正確？",
+   "options": [
+    "為良性腫瘤",
+    "只發生在腸胃道與胰臟",
+    "注射體抑素類似物為最有效的治療方式",
+    "可能合併腦下垂體腫瘤或副甲狀腺瘤"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。全身內分泌腺、肺、腸胃道都可。",
+    "錯。第一線是手術切除。",
+    "**正確**。MEN 1。"
+   ],
+   "explain": "考點：NET 分級看 Ki-67 與核分裂數。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc13",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "50 歲女性有甲狀腺結節併高血壓，後來發現是甲狀腺髓質癌併嗜鉻細胞瘤。她及她的小孩要作何種致癌基因檢查？",
+   "options": [
+    "RAS",
+    "TRK",
+    "ERK",
+    "RET"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。髓質癌 + 嗜鉻細胞瘤 → MEN 2 → RET。"
+   ],
+   "explain": "考點：髓質癌病人與家屬都要驗 RET。"
+  },
+  {
+   "id": "endo-gonad-men-net-fc14",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "關於多發性內分泌腫瘤（MEN）之敘述，下列何者錯誤？",
+   "options": [
+    "MEN 1 包含腦下腺、副甲狀腺及胰島素瘤",
+    "MEN 2A 與 MEN 2B 之共同特徵是甲狀腺髓質癌及副甲狀腺瘤",
+    "MEN 2A 與 MEN 2B 都是 RET 致癌基因突變所致",
+    "對於 MEN 2，在嬰幼兒期作全甲狀腺切除，大多有助於減少甲狀腺髓質癌之死亡"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。2A 與 2B 共同點是**髓質癌 + 嗜鉻細胞瘤**；2B 通常沒有副甲狀腺腫瘤。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：帶 RET 突變者幼兒期預防性全甲狀腺切除可降低死亡。"
+  },
+  {
+   "id": "endo-gonad-men-net-n01",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "自編",
+   "stem": "19 歲男性身高高、長腿、男性女乳，睪丸 2 mL 而硬。FSH、LH 高、testosterone 低。下一步？",
+   "options": [
+    "染色體檢查",
+    "腦垂體 MRI",
+    "驗 prolactin",
+    "嗅覺測試",
+    "脈衝式 GnRH"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。原發性 → 想 Klinefelter（47,XXY）。",
+    "錯。次發性才需要。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Klinefelter——小而硬的睪丸、無精、長腿、男性女乳。"
+  },
+  {
+   "id": "endo-gonad-men-net-n02",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "自編",
+   "stem": "次發性性腺低下的男性想生育，治療選擇？",
+   "options": [
+    "脈衝式 GnRH 或 hCG／重組 LH + FSH",
+    "睪固酮",
+    "雌激素",
+    "Spironolactone",
+    "Finasteride"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只補第二性徵與性功能，不能生育。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：只要第二性徵與性功能 → 睪固酮。"
+  },
+  {
+   "id": "endo-gonad-men-net-n03",
+   "type": "single",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列何者是睪固酮治療的禁忌？",
+   "options": [
+    "血球比容 ≥ 50%",
+    "第二型糖尿病",
+    "骨質疏鬆",
+    "性慾下降",
+    "肌肉量減少"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。治療中 Hct > 54% 要停。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：禁忌——前列腺癌、乳癌、未評估的前列腺結節、PSA 不明升高、嚴重未治療 OSA、控制不良心衰竭。"
+  },
+  {
+   "id": "endo-gonad-men-net-n04",
+   "type": "single",
+   "tag": "女性",
+   "sec": 2,
+   "source": "自編",
+   "stem": "28 歲女性月經不規則、多毛、青春痘。下列何者符合 PCOS（NIH 準則）的診斷要求？",
+   "options": [
+    "排卵少或不排卵 + 雄性素過多，並排除 CAH、雄性素腫瘤、高泌乳素",
+    "一定要有卵巢多囊外觀",
+    "一定要肥胖",
+    "只要月經不規則即可",
+    "只要有青春痘即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：快速進展、男性化、腹部腫塊 → 想腫瘤，驗 testosterone、DHEAS。"
+  },
+  {
+   "id": "endo-gonad-men-net-n05",
+   "type": "single",
+   "tag": "女性",
+   "sec": 2,
+   "source": "自編",
+   "stem": "55 歲女性有子宮，熱潮紅嚴重影響睡眠，想用荷爾蒙治療。何者正確？",
+   "options": [
+    "雌激素要合併黃體素，用最低有效劑量",
+    "單用雌激素即可",
+    "荷爾蒙治療不增加血栓",
+    "應長期使用預防心血管疾病",
+    "熱潮紅不是適應症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。單用雌激素 → 子宮內膜癌。",
+    "錯。",
+    "錯。增加靜脈血栓、肺栓塞、中風。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：荷爾蒙治療確定改善熱潮紅、泌尿生殖症狀、骨密度。"
+  },
+  {
+   "id": "endo-gonad-men-net-n06",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "自編",
+   "stem": "病人有甲狀腺髓質癌、嗜鉻細胞瘤、唇舌黏膜神經瘤、類馬凡體型。最可能？",
+   "options": [
+    "MEN 2B",
+    "MEN 2A",
+    "MEN 1",
+    "APS-1",
+    "von Hippel-Lindau"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。MMMP。",
+    "錯。2A 沒有黏膜神經瘤，約 20% 有副甲狀腺。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MEN 2A = 2M + 1P；MEN 2B 通常沒有副甲狀腺腫瘤；「有 M 要想 2」。"
+  },
+  {
+   "id": "endo-gonad-men-net-n07",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "自編",
+   "stem": "甲狀腺髓質癌病人準備手術，術前最需要先排除？",
+   "options": [
+    "嗜鉻細胞瘤",
+    "泌乳素瘤",
+    "胰島素瘤",
+    "副甲狀腺癌",
+    "Cushing"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。MEN 2A 約 50% 合併嗜鉻細胞瘤；否則麻醉時高血壓危象。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：髓質癌 → 驗 RET、篩 MEN 2 的嗜鉻細胞瘤與副甲狀腺腫瘤。"
+  },
+  {
+   "id": "endo-gonad-men-net-n08",
+   "type": "single",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "自編",
+   "stem": "少女有慢性黏膜皮膚念珠菌感染、副甲狀腺低下、Addison 病。最可能？",
+   "options": [
+    "APS-1（AIRE）",
+    "APS-2",
+    "MEN 1",
+    "IPEX",
+    "POEMS"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。成人女性，Addison + 甲狀腺病 + 第 1 型糖尿病。",
+    "錯。",
+    "錯。FOXP3。",
+    "錯。"
+   ],
+   "explain": "考點：自體免疫多腺體症候群 FC 參考即可。"
+  },
+  {
+   "id": "endo-gonad-men-net-c01",
+   "type": "case",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：MEN 1",
+   "stem": "35 歲男性反覆難治性十二指腸潰瘍與腹瀉，健檢發現血鈣 11.5 mg/dL、PTH 高。父親曾因腎結石開過副甲狀腺。",
+   "steps": [
+    {
+     "stem": "最可能的症候群？",
+     "options": [
+      "MEN 1",
+      "MEN 2A",
+      "MEN 2B",
+      "APS-2",
+      "Cushing 病"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。副甲狀腺（最常見）+ gastrinoma。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "MEN 1 = 3P：副甲狀腺 ~90%、胰臟／十二指腸 NET、腦垂體。"
+    },
+    {
+     "stem": "潰瘍與腹瀉的原因？",
+     "options": [
+      "Gastrinoma（Zollinger-Ellison）",
+      "胰島素瘤",
+      "VIPoma 以外的類癌",
+      "甲狀腺髓質癌",
+      "NSAID"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。低血糖。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "FC：MEN 1 的胰臟 NET 以 gastrinoma 最多；常惡性、會轉移。"
+    },
+    {
+     "stem": "還要篩檢哪個部位的腫瘤？",
+     "options": [
+      "腦垂體（泌乳素瘤最多）",
+      "甲狀腺髓質癌",
+      "腎上腺髓質（嗜鉻細胞瘤）",
+      "黏膜神經瘤",
+      "卵巢"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。MEN 2。",
+      "錯。MEN 2。",
+      "錯。MEN 2B。",
+      "錯。"
+     ],
+     "explain": "MEN1 基因（menin，腫瘤抑制基因），體染色體顯性 → 家人篩檢。"
+    }
+   ]
+  },
+  {
+   "id": "endo-gonad-men-net-f01",
+   "type": "flash",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "原發 vs 次發男性性腺低下？",
+   "back": "原發：**FSH、LH 高** → Klinefelter（**小而硬**、47,XXY）。次發：**FSH、LH 低或不高** → Kallmann（**嗅覺喪失、小而軟**）、高泌乳素、鞍區腫瘤 → 驗 PRL、鐵蛋白、MRI。"
+  },
+  {
+   "id": "endo-gonad-men-net-f02",
+   "type": "flash",
+   "tag": "性腺低下",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "睪固酮禁忌？",
+   "back": "**前列腺癌、乳癌**、前列腺結節、PSA 不明升高、**Hct ≥ 50%**、嚴重 OSA、控制不良心衰竭、近期 MI／中風。"
+  },
+  {
+   "id": "endo-gonad-men-net-f03",
+   "type": "flash",
+   "tag": "女性",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "停經的荷爾蒙變化？",
+   "back": "**E2 ↓、FSH ↑（比 LH 更明顯）**；荷爾蒙治療：有子宮加黃體素、最低有效劑量。"
+  },
+  {
+   "id": "endo-gonad-men-net-f04",
+   "type": "flash",
+   "tag": "女性",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "多毛症 vs 毛髮增生？",
+   "back": "多毛（雄性素依賴）：PCOS、特發性、非典型 CAH、腫瘤、雄性素、danazol；**phenytoin、minoxidil、cyclosporine → hypertrichosis**。"
+  },
+  {
+   "id": "endo-gonad-men-net-f05",
+   "type": "flash",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "MEN 1？",
+   "back": "**menin**、AD；**3P**：副甲狀腺（~90%）、胰臟 NET（**gastrinoma** 最多）、腦垂體（**泌乳素瘤**最多）。"
+  },
+  {
+   "id": "endo-gonad-men-net-f06",
+   "type": "flash",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "MEN 2A vs 2B？",
+   "back": "**RET**；共同 = **髓質癌 + 嗜鉻細胞瘤**；2A 加副甲狀腺；2B 加**黏膜神經瘤、類馬凡**（無副甲狀腺）；幼兒預防性甲狀腺切除。"
+  },
+  {
+   "id": "endo-gonad-men-net-f07",
+   "type": "flash",
+   "tag": "MEN、多腺體症候群與神經內分泌腫瘤",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Zollinger-Ellison 與 NET？",
+   "back": "Gastrinoma（**G 細胞**）→ 難治潰瘍 + **腹瀉**；常惡性；NET 標記 **chromogranin A**、分級 Ki-67；類癌症候群用體抑素類似物。"
+  }
+ ]
+}

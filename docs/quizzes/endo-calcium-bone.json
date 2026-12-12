@@ -1,0 +1,629 @@
+{
+ "id": "endo-calcium-bone",
+ "note": "endo-calcium-bone",
+ "title": "Calcium & Bone：副甲狀腺、高低血鈣、維生素 D 與骨質疏鬆",
+ "version": 1,
+ "questions": [
+  {
+   "id": "endo-calcium-bone-fc1",
+   "type": "single",
+   "tag": "鈣磷調控與維生素 D",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "維生素 D 可調控鈣質吸收及肌肉力度的強弱，抽血檢驗何種項目可以測知體內維生素 D 含量不足？",
+   "options": [
+    "25(OH)D",
+    "1,25(OH)₂D",
+    "副甲狀腺素（PTH）",
+    "血中游離鈣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。25(OH)D 是儲存形式。",
+    "錯。受 PTH、腎功能影響；缺乏初期 PTH 上升反而讓它維持正常。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：懷疑肉芽腫（類肉瘤、結核）造成的高血鈣才驗 1,25(OH)₂D。"
+  },
+  {
+   "id": "endo-calcium-bone-fc2",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "下列有關原發性副甲狀腺高能症（primary hyperparathyroidism）的敘述，何者錯誤？",
+   "options": [
+    "副甲狀腺瘤造成之副甲狀腺高能症，此時副甲狀腺之腫瘤多半是單一腺瘤（isolated adenoma）",
+    "副甲狀腺瘤可能是多發性內分泌腫瘤（multiple endocrine neoplasia）的一種臨床表現",
+    "常表現高血鈣、高血磷及低血氯",
+    "血鈣濃度高於 14 mg/dL（3.5 mmol/L）時，病理學報告經常是副甲狀腺癌"
+   ],
+   "answer": 2,
+   "why": [
+    "正確：約 80% 單一腺瘤。",
+    "正確：MEN 1、MEN 2A。",
+    "**錯誤（本題答案）**。原發性副甲狀腺亢進是**高血鈣、低血磷**。",
+    "正確（FC）：> 14 mg/dL 常是癌。"
+   ],
+   "explain": "考點：PTH 讓腎臟回收鈣、排磷。"
+  },
+  {
+   "id": "endo-calcium-bone-fc3",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "實體腫瘤（solid tumor）引起之高血鈣症，最常因腫瘤分泌下列何者？",
+   "options": [
+    "副甲狀腺素",
+    "噬骨細胞活化因子（OAF）",
+    "副甲狀腺素相關胜肽（PTHrP）",
+    "1,25(OH)₂D"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。PTHrP（體液性；鱗狀細胞癌、腎、膀胱）。",
+    "錯。淋巴瘤、肉芽腫。"
+   ],
+   "explain": "考點：PTH 低的高血鈣——惡性腫瘤（PTHrP、溶骨）、維生素 D 過多、肉芽腫、thiazide、乳鹼症候群。"
+  },
+  {
+   "id": "endo-calcium-bone-fc4",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "47 歲男性最近一個月胃口不佳、比較累且噁心。BUN 35 mg/dL、creatinine 1.6 mg/dL、Na 145、K 3.2、Cl 92 mmol/L、free Ca 3.00 mmol/L。詢問病史時，下列何者對鑑別診斷較無幫助？",
+   "options": [
+    "有無使用 vitamin D",
+    "有無嚼檳榔（含石灰佐料）習慣",
+    "是否長期使用制酸劑",
+    "有無使用環狀利尿劑"
+   ],
+   "answer": 3,
+   "why": [
+    "有幫助：維生素 D 過多。",
+    "有幫助：乳鹼症候群（檳榔石灰）。",
+    "有幫助：乳鹼症候群。",
+    "**較無幫助（本題答案）**。loop 利尿劑會**降低**血鈣。"
+   ],
+   "explain": "考點：free Ca 3.00 mmol/L 明顯過高；thiazide 才會減少尿鈣、升高血鈣。"
+  },
+  {
+   "id": "endo-calcium-bone-fc5",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "34 歲男性，於健康檢查時發現高血鈣，低血磷，進一步測定 intact parathyroid hormone（iPTH）發現過高，為 750 pg/mL，但超音波檢查並沒有發現副甲狀腺腺瘤，這時進一步做何種檢查最恰當？",
+   "options": [
+    "副甲狀腺 Tc99m-sestamibi scan + SPECT（single photon emission computed tomography）",
+    "I-131 thyroid uptake and scan",
+    "頸部 MRI（magnetic resonance imaging）",
+    "頸部 CT（computed tomography）"
+   ],
+   "answer": 0,
+   "why": [
+    "**最恰當（本題答案）**。超音波看不到時，sestamibi + SPECT 定位。",
+    "錯。甲狀腺掃描。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：定位——頸部超音波、sestamibi + SPECT、4D CT；術中 PTH 快速下降 > 50% 表示切對了。"
+  },
+  {
+   "id": "endo-calcium-bone-fc6",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "下列何者是原發性副甲狀腺功能亢進的患者最可能出現的電解質變化？",
+   "options": [
+    "高血鈣、低血磷",
+    "低血鈣、高血磷",
+    "低血鈣、低血磷",
+    "高血鈣、高血磷"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。偽副甲狀腺低下（低鈣、高磷）。",
+    "錯。維生素 D 缺乏。",
+    "錯。"
+   ],
+   "explain": "考點：多數無症狀（健檢發現），長期侵犯骨頭與腎臟（結石）。"
+  },
+  {
+   "id": "endo-calcium-bone-fc7",
+   "type": "single",
+   "tag": "低血鈣與副甲狀腺低下",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "35 歲女性，健檢發現血鈣偏低（2.05 mmol/L，參考值 2.2~2.5），血清肌酸酐（creatinine, 0.6 mg/dL）、鈉（139 mEq/L）及鉀（3.8 mEq/L）則在正常範圍。對於此病患之低血鈣（hypocalcemia）應優先安排下列評估，但何者最不適當？",
+   "options": [
+    "測血中白蛋白（albumin）及磷（phosphorus）濃度",
+    "測血中副甲狀腺素（PTH）濃度",
+    "測血中 1,25(OH)₂D 濃度",
+    "測血中鎂（magnesium）濃度"
+   ],
+   "answer": 2,
+   "why": [
+    "適當：校正鈣。",
+    "適當。",
+    "**最不適當（本題答案）**。懷疑維生素 D 缺乏要驗 **25(OH)D**。",
+    "適當：低鎂抑制 PTH 分泌、造成 PTH 抗性。"
+   ],
+   "explain": "考點：低血鈣初步評估 = 白蛋白、磷、PTH、鎂。"
+  },
+  {
+   "id": "endo-calcium-bone-fc8",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "關於骨鬆性骨折的敘述，下列何者最不適當？",
+   "options": [
+    "影像發現脊椎壓迫性骨折，大部分沒有症狀",
+    "第一次脊椎壓迫性骨折一年內，再發生其他節脊椎骨折的風險達 20%",
+    "抗骨質再吸收劑的目的在於急性疼痛的緩解，但無法預防脊椎骨折的再發",
+    "若出現發燒、體重減輕或發生在胸椎第四節以上的骨折，要懷疑不是單純老化引發"
+   ],
+   "answer": 2,
+   "why": [
+    "適當：大多無症狀。",
+    "適當（FC）：一年內約 20%。",
+    "**最不適當（本題答案）**。抗骨吸收藥是用來**預防骨折**，不是止痛。",
+    "適當：T4 以上或發燒、體重減輕 → 想腫瘤、感染。"
+   ],
+   "explain": "考點：calcitonin 效果弱，主要用於急性脊椎骨折止痛。"
+  },
+  {
+   "id": "endo-calcium-bone-fc9",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "60 歲女性屬骨鬆高危險群，接受 DEXA 骨密度篩檢，報告有 T 值與 Z 值，下列何者為骨質疏鬆症的診斷標準？",
+   "options": [
+    "T 值 = −1.0",
+    "T 值 ≤ −2.5",
+    "Z 值 = −1.0",
+    "Z 值 ≤ −2.5"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。Z-score 偏低 → 找次發原因。"
+   ],
+   "explain": "考點：T ≥ −1 正常、−1 ~ −2.5 骨質減少、≤ −2.5 骨鬆；骨鬆 + 骨折 = 嚴重骨鬆。"
+  },
+  {
+   "id": "endo-calcium-bone-fc10",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "32 歲女性長期無月經，最近打籃球肋骨骨折，T-score −2.8。20 歲時因原發性無月經住院，發現嗅覺不佳且子宮很小，曾服口服避孕藥 2 年後因頭痛自行停藥。LH < 0.8 IU/L、estradiol < 20 pg/mL。骨鬆治療何者最恰當？",
+   "options": [
+    "bisphosphonate",
+    "estrogen",
+    "calcium + Vit D",
+    "human recombinant PTH"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**最恰當（本題答案）**。Kallmann（嗅覺不佳 + 低促性腺性腺低下）→ 雌激素缺乏 → 補雌激素治本。",
+    "錯。基本，但不夠。",
+    "錯。"
+   ],
+   "explain": "考點：性腺低下（早發停經、無月經、Kallmann、高泌乳素）是骨鬆的次發原因。"
+  },
+  {
+   "id": "endo-calcium-bone-fc11",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "下列哪一疾病比較不會併發骨質疏鬆症？",
+   "options": [
+    "hyperthyroidism",
+    "Cushing's syndrome",
+    "hypogonadism",
+    "hyperaldosteronism"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**比較不會（本題答案）**。"
+   ],
+   "explain": "考點：副甲狀腺低下與高醛固酮症不在次發原因中。"
+  },
+  {
+   "id": "endo-calcium-bone-fc12",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "78 歲張先生有 COPD，過去一年發作頻繁，每天需 prednisolone 約 10 mg 控制。一週前跌倒左髖骨折，接受人工關節置換，右髖骨密度 T 值 −2.2。下列何者正確？",
+   "options": [
+    "男性產生骨鬆的機率與女性相當",
+    "目前骨密度測量的標準是超音波測腳跟",
+    "雙磷酸鹽類中 alendronate 被證實對類固醇引起的骨鬆有效",
+    "吸入性類固醇不會增加骨鬆風險"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。標準是 DXA。",
+    "**正確**。雙磷酸鹽也核准用於類固醇引起的骨鬆。",
+    "錯。"
+   ],
+   "explain": "考點：已有髖骨脆弱性骨折 + 長期類固醇 → 即使 T 值 −2.2 仍需治療。"
+  },
+  {
+   "id": "endo-calcium-bone-fc13",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "下列疾病何者不是造成骨質疏鬆症的次發性病因？",
+   "options": [
+    "甲狀腺功能亢進",
+    "第 1 型糖尿病",
+    "副甲狀腺功能不足",
+    "早發性更年期"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是：第 1 型與第 2 型糖尿病都會。",
+    "**不是（本題答案）**。",
+    "是。"
+   ],
+   "explain": "考點：類固醇是最常見的藥物原因（> 5 mg prednisone > 3 個月）。"
+  },
+  {
+   "id": "endo-calcium-bone-i01",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "自編",
+   "stem": "高血鈣 11.8 mg/dL 的病人，PTH 65 pg/mL（在正常範圍內）。參考下圖（PTH 與血鈣的關係），如何解讀？",
+   "options": [
+    "PTH 不被壓低 → 副甲狀腺亢進",
+    "PTH 正常 → 排除副甲狀腺疾病",
+    "惡性腫瘤高血鈣",
+    "副甲狀腺低下",
+    "維生素 D 中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。高血鈣時 PTH 應被壓低；「正常」就是不適當。",
+    "錯。",
+    "錯。惡性腫瘤時 PTH 被壓低（圖中黑三角）。",
+    "錯。",
+    "錯。PTH 會被壓低。"
+   ],
+   "explain": "考點：先抽 PTH——高或不被壓低 → 副甲狀腺；被壓低 → 其他原因。",
+   "img": [
+    {
+     "src": "figures/endo/h422-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "endo-calcium-bone-n01",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "自編",
+   "stem": "住院肺鱗狀細胞癌病人，意識混亂、多尿，血鈣 14.5 mg/dL。第一步治療？",
+   "options": [
+    "大量生理食鹽水",
+    "立即 furosemide",
+    "只給 calcitonin",
+    "口服雙磷酸鹽",
+    "限水"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。病人多尿、嘔吐而脫水。",
+    "錯。補足水分後才加。",
+    "錯。數小時起效但 24–48 小時快速耐受。",
+    "錯。靜脈 pamidronate、zoledronate 或 denosumab，1–2 天起效。",
+    "錯。"
+   ],
+   "explain": "考點：肉芽腫或維生素 D 中毒 → 類固醇。"
+  },
+  {
+   "id": "endo-calcium-bone-n02",
+   "type": "single",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "自編",
+   "stem": "無症狀輕度高血鈣，PTH 輕度上升，24 小時尿鈣很低，父親也有高血鈣。最適當？",
+   "options": [
+    "想到家族性低尿鈣高血鈣（FHH），不要開刀",
+    "立即副甲狀腺切除",
+    "Sestamibi 定位後開刀",
+    "給雙磷酸鹽",
+    "驗 PTHrP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：原發性副甲狀腺亢進約 10% 有遺傳；鋰鹽也會讓 PTH 升高。"
+  },
+  {
+   "id": "endo-calcium-bone-n03",
+   "type": "single",
+   "tag": "低血鈣與副甲狀腺低下",
+   "sec": 3,
+   "source": "自編",
+   "stem": "血鈣低、磷高、PTH 高，病人矮胖圓臉、第四掌骨短。最可能？",
+   "options": [
+    "偽副甲狀腺低下",
+    "副甲狀腺低下",
+    "偽偽副甲狀腺低下",
+    "維生素 D 缺乏",
+    "原發性副甲狀腺亢進"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。腎臟骨頭對 PTH 抗性 + AHO 外表。",
+    "錯。PTH 低。",
+    "錯。鈣磷 PTH 都正常。",
+    "錯。磷偏低或正常。",
+    "錯。"
+   ],
+   "explain": "考點：甲狀腺／副甲狀腺手術後是副甲狀腺低下最常見原因。"
+  },
+  {
+   "id": "endo-calcium-bone-n04",
+   "type": "single",
+   "tag": "低血鈣與副甲狀腺低下",
+   "sec": 3,
+   "source": "自編",
+   "stem": "甲狀腺全切除術後第一天，病人口周麻刺，量血壓時手腕痙攣。處置？",
+   "options": [
+    "IV calcium gluconate，之後口服鈣 + calcitriol",
+    "只觀察",
+    "口服維生素 D3（cholecalciferol）即可",
+    "給 furosemide",
+    "給 calcitonin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。有症狀 → IV；副甲狀腺低下需活性維生素 D。",
+    "錯。",
+    "錯。副甲狀腺低下無法活化。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Trousseau 徵象（袖帶加壓 → 腕痙攣）、Chvostek 徵象（敲顏面神經 → 嘴角抽動）；低鎂要先補鎂。"
+  },
+  {
+   "id": "endo-calcium-bone-i02",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖為一位 60 歲女性的骨密度：和年輕人峰值比是 −2.5，和同年齡比是 −1。如何解讀？",
+   "options": [
+    "T-score −2.5 → 骨質疏鬆；Z-score 不低，次發原因的可能性較小",
+    "Z-score −1 → 正常，不需治療",
+    "T-score −2.5 → 骨質減少",
+    "要用 Z-score 診斷骨鬆",
+    "需改用腳跟超音波確認"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。診斷用 T-score。",
+    "錯。≤ −2.5 是骨鬆。",
+    "錯。Z-score 偏低是用來找次發原因。",
+    "錯。超音波不是診斷標準。"
+   ],
+   "explain": "考點：Z-score 偏低 → 驗血鈣、尿鈣、肝腎、PTH、TSH、25(OH)D、男性睪固酮。",
+   "img": [
+    {
+     "src": "figures/endo/h423-6.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "endo-calcium-bone-n05",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "自編",
+   "stem": "服用 alendronate 的正確方式？",
+   "options": [
+    "早上空腹、整杯水吞服，之後坐直 30 分鐘",
+    "睡前和鈣片一起吃",
+    "飯後吃",
+    "可以躺著吃",
+    "和牛奶一起吃"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：zoledronic acid 每年一次靜脈。"
+  },
+  {
+   "id": "endo-calcium-bone-n06",
+   "type": "single",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "自編",
+   "stem": "Denosumab 的重要注意事項？",
+   "options": [
+    "停藥會反彈骨流失，要接雙磷酸鹽",
+    "每天口服",
+    "不能用於停經後骨鬆",
+    "會增加乳癌",
+    "與 teriparatide 是同一類"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。每 6 個月皮下。",
+    "錯。",
+    "錯。",
+    "錯。anti-RANKL，抗骨吸收。"
+   ],
+   "explain": "考點：促骨生成 = teriparatide、abaloparatide、romosozumab；不要與雙磷酸鹽同時用。"
+  },
+  {
+   "id": "endo-calcium-bone-c01",
+   "type": "case",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "自編題組",
+   "title": "題組：高血鈣的鑑別",
+   "stem": "58 歲停經女性健檢發現血鈣 11.2 mg/dL（白蛋白 4.0），無症狀；兩年前也曾輕度偏高。腎臟超音波有一顆結石。",
+   "steps": [
+    {
+     "stem": "下一步？",
+     "options": [
+      "驗 PTH",
+      "全身骨掃描找轉移",
+      "驗 PTHrP",
+      "驗 1,25(OH)₂D",
+      "腎上腺 CT"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。PTH 被壓低才需要。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "門診、無症狀、慢性 → 想副甲狀腺亢進。"
+    },
+    {
+     "stem": "PTH 120 pg/mL、磷偏低。最可能？",
+     "options": [
+      "原發性副甲狀腺亢進",
+      "惡性腫瘤高血鈣",
+      "次發性副甲狀腺亢進",
+      "維生素 D 中毒",
+      "肉芽腫疾病"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。PTH 被壓低。",
+      "錯。血鈣低或正常。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "約 80% 單一腺瘤。"
+    },
+    {
+     "stem": "超音波找不到腺瘤，準備手術。定位？",
+     "options": [
+      "⁹⁹ᵐTc-sestamibi 掃描 + SPECT",
+      "I-131 甲狀腺掃描",
+      "MIBG",
+      "腦部 MRI",
+      "不需定位"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。嗜鉻細胞瘤。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "術中 PTH 快速下降 > 50% 表示切對了。"
+    }
+   ]
+  },
+  {
+   "id": "endo-calcium-bone-f01",
+   "type": "flash",
+   "tag": "鈣磷調控與維生素 D",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "PTH 的作用？",
+   "back": "骨頭溶蝕、**腎臟回收鈣、排磷**、活化維生素 D → **血鈣升、血磷降**；低劑量脈衝（teriparatide）反而促進成骨。"
+  },
+  {
+   "id": "endo-calcium-bone-f02",
+   "type": "flash",
+   "tag": "鈣磷調控與維生素 D",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "驗哪個維生素 D？",
+   "back": "評估是否不足 → **25(OH)D**；懷疑肉芽腫高血鈣 → 1,25(OH)₂D。"
+  },
+  {
+   "id": "endo-calcium-bone-f03",
+   "type": "flash",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "高血鈣鑑別？",
+   "back": "先抽 **PTH**：高或不被壓低 → **副甲狀腺亢進**（門診、慢性）；被壓低 → **惡性**（PTHrP、溶骨）、維生素 D、肉芽腫、thiazide、乳鹼。"
+  },
+  {
+   "id": "endo-calcium-bone-f04",
+   "type": "flash",
+   "tag": "高血鈣與副甲狀腺亢進",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "高血鈣急性治療？",
+   "back": "**大量生理食鹽水** → 補足後 furosemide；calcitonin（快但耐受）；**雙磷酸鹽或 denosumab**（持久）；肉芽腫 → 類固醇。"
+  },
+  {
+   "id": "endo-calcium-bone-f05",
+   "type": "flash",
+   "tag": "低血鈣與副甲狀腺低下",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "低血鈣評估？",
+   "back": "**白蛋白、磷、PTH、鎂**（+ 25(OH)D）；低鎂要先補；偽副甲狀腺低下 = 低鈣、高磷、**PTH 高**。"
+  },
+  {
+   "id": "endo-calcium-bone-f06",
+   "type": "flash",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "骨密度判讀？",
+   "back": "DXA；**T ≤ −2.5 骨鬆**、−1 ~ −2.5 骨質減少；**Z 偏低 → 找次發原因**。"
+  },
+  {
+   "id": "endo-calcium-bone-f07",
+   "type": "flash",
+   "tag": "骨質疏鬆症",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "骨鬆藥物？",
+   "back": "抗骨吸收：**雙磷酸鹽**（空腹、整杯水、坐 30 分鐘）、**denosumab**（停藥反彈）、raloxifene、雌激素；促骨生成：teriparatide、romosozumab。"
+  }
+ ]
+}

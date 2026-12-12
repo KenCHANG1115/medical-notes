@@ -483,6 +483,39 @@
     "case": 1,
     "flash": 7
    }
+  },
+  {
+   "id": "endo-adrenal",
+   "note": "endo-adrenal",
+   "title": "Adrenal：庫欣氏症候群、腎上腺功能不足、原發性醛固酮症、嗜鉻細胞瘤與偶見瘤",
+   "counts": {
+    "fc": 18,
+    "single": 26,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "endo-calcium-bone",
+   "note": "endo-calcium-bone",
+   "title": "Calcium & Bone：副甲狀腺、高低血鈣、維生素 D 與骨質疏鬆",
+   "counts": {
+    "fc": 13,
+    "single": 21,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
+   "id": "endo-gonad-men-net",
+   "note": "endo-gonad-men-net",
+   "title": "Gonad & Others：性腺低下、更年期與多毛症、MEN 與神經內分泌腫瘤",
+   "counts": {
+    "fc": 13,
+    "single": 21,
+    "case": 1,
+    "flash": 7
+   }
   }
  ]
 }

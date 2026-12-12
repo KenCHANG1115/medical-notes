@@ -1,0 +1,739 @@
+{
+ "id": "endo-adrenal",
+ "note": "endo-adrenal",
+ "title": "Adrenal：庫欣氏症候群、腎上腺功能不足、原發性醛固酮症、嗜鉻細胞瘤與偶見瘤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "endo-adrenal-fc1",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "下列有關庫欣氏症候群之臨床徵象描述，何者錯誤？",
+   "options": [
+    "中心性肥胖及水牛肩（buffalo hump）",
+    "遠端肌肉無力（distal myopathy），造成爬樓梯之困難",
+    "容易感染及血中白血球數明顯增加",
+    "增加肺栓塞及深部靜脈栓塞之風險"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。Cushing 造成的是**近端**肌無力（proximal myopathy）。",
+    "正確。",
+    "正確：血栓風險增加。"
+   ],
+   "explain": "考點：較具特異性——皮膚變薄易瘀青、寬紫紋、近端肌無力。"
+  },
+  {
+   "id": "endo-adrenal-fc2",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "27 歲男性一年來體重上升，身體診察有月亮臉、水牛肩、中心型肥胖、皮膚易瘀青，腹部和雙腿近端有紫色條紋，接下來進行何項檢查最合適？",
+   "options": [
+    "抽血檢查早上 8 點和下午 4 點的 cortisol 和 ACTH",
+    "high dose dexamethasone suppression test",
+    "腎上腺電腦斷層",
+    "腦下垂體核磁共振"
+   ],
+   "answer": 0,
+   "why": [
+    "**最合適（本題答案）**。先確認皮質醇過多（日夜節律消失），同時驗 ACTH 初步分來源。",
+    "錯。確診後才用來找來源。",
+    "錯。先生化再影像。",
+    "錯。"
+   ],
+   "explain": "考點：篩檢——24 小時尿 cortisol、1 mg 隔夜 DST、半夜唾液 cortisol（本題選項未列出）。"
+  },
+  {
+   "id": "endo-adrenal-fc3",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "74 歲婦女下肢無力、容易瘀青、下肢水腫約 3 個月。有退化性關節炎及骨鬆，服用 alendronate 70 mg/週、calcium citrate 及維生素 D，未服用中藥。有庫欣氏症體態、四肢肌肉萎縮無力；ACTH < 10 pg/mL、cortisol < 1 μg/dL、電解質正常。下一步最佳檢查？",
+   "options": [
+    "dexamethasone suppression test",
+    "24 小時尿 free cortisol",
+    "腦部核磁共振",
+    "腎上腺電腦斷層"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**最佳（本題答案）**。Cushing 體態但 ACTH 與 cortisol 都低 → 想外源性類固醇。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Cushing 最常見原因是外源性（醫源性）類固醇。"
+  },
+  {
+   "id": "endo-adrenal-fc4",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "50 歲男性未服任何藥物和保健食品，體重上升，有月亮臉、水牛肩、中心型肥胖、皮膚薄、易瘀青，下列處置何者最不適當？",
+   "options": [
+    "隨機測量血中 ACTH 和 cortisol",
+    "抽血測量上午 8 點與下午 4 點的 ACTH 和 cortisol",
+    "測量 24 小時尿 free cortisol",
+    "做 1 mg dexamethasone suppression test"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。隨機測量看不出日夜節律。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：1 mg 隔夜 DST——隔天 8 點 cortisol > 1.8 μg/dL 為異常。"
+  },
+  {
+   "id": "endo-adrenal-fc5",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "40 歲女性月亮臉、長青春痘、有水牛肩。早上 8 點 ACTH < 5.0 pg/mL、cortisol 22.6 μg/dL；下午 4 點 ACTH < 5.0 pg/mL、cortisol 24.6 μg/dL；晚上 11 點口服 1 mg dexamethasone，隔天早上 8 點 cortisol 20.0 μg/dL。下列何者正確？（C、D 選項 OCR 不完整）",
+   "options": [
+    "進一步可做腎上腺電腦斷層攝影",
+    "此病人之診斷為 Cushing's disease",
+    "手術後不用服用 cortisone acetate",
+    "這病人顯然長期在使用 dexamethasone"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。日夜節律消失 + 1 mg DST 無法抑制 → Cushing 症候群；ACTH 低 → 腎上腺來源 → 腎上腺 CT。",
+    "錯。Cushing's disease 是腦垂體來源，ACTH 不會低。",
+    "錯。術後對側腎上腺被抑制，需補類固醇。",
+    "錯。"
+   ],
+   "explain": "考點：ACTH 低（< 5–10）→ 腎上腺 CT；正常或高 → 腦垂體 MRI、高劑量 DST、IPSS。"
+  },
+  {
+   "id": "endo-adrenal-fc6",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "臨床上最常見的庫欣氏症候群原因是？",
+   "options": [
+    "腎上腺皮質腫瘤",
+    "腦下垂體腫瘤",
+    "類固醇過量使用",
+    "胸腺腫瘤"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。內生性最多。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：內生性——ACTH 依賴（腦垂體腺瘤最多、異位 ACTH）vs 非依賴（腎上腺）。"
+  },
+  {
+   "id": "endo-adrenal-fc7",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "診斷庫欣氏症下列何者最可靠？",
+   "options": [
+    "早上 8 時 cortisol 血濃度",
+    "隔夜 1 mg dexamethasone 抑制試驗",
+    "半夜 cortisol 血濃度",
+    "低劑量 dexamethasone 抑制試驗"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**最可靠（FC 答案）**。"
+   ],
+   "explain": "考點：Harrison 以多項篩檢一致確立診斷，需要時再做低劑量 DST（0.5 mg q6h × 2 天）確認。"
+  },
+  {
+   "id": "endo-adrenal-fc8",
+   "type": "single",
+   "tag": "腎上腺功能不足與類固醇使用",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "糖皮素（glucocorticoids）最不可能出現下列何種副作用？",
+   "options": [
+    "抑制生長",
+    "抑制腎上腺",
+    "高血鈣",
+    "胰島素抗性"
+   ],
+   "answer": 2,
+   "why": [
+    "會。",
+    "會：抑制 HPA 軸。",
+    "**最不可能（本題答案）**。類固醇減少腸道鈣吸收、增加尿鈣，不會高血鈣。",
+    "會。"
+   ],
+   "explain": "考點：類固醇副作用——骨鬆、肌病變、感染、白內障、高血糖。"
+  },
+  {
+   "id": "endo-adrenal-fc9",
+   "type": "single",
+   "tag": "腎上腺功能不足與類固醇使用",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "67 歲女性服用含類固醇中藥多年治療背痛，有 Cushing 外觀，經勸告已停藥 1 個月；現因泌尿道感染引發低血壓休克、意識不清。除抗生素、輸液、升壓藥外，應立刻給予何種處置？",
+   "options": [
+    "立即抽血送驗 cortisol，不必等報告即可注射糖皮質素",
+    "立即抽血送驗 cortisol，須等報告確認腎上腺不足才給糖皮質素",
+    "抽上午 8 點與下午 4 點 cortisol 後立即注射糖皮質素",
+    "立刻進行 ACTH 刺激測驗，完畢後立即注射糖皮質素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。先抽血，不等報告就給類固醇。",
+    "錯。等報告會延誤。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腎上腺危象——生理食鹽水約 1 L/h + hydrocortisone 100 mg IV → 200 mg/24 h。"
+  },
+  {
+   "id": "endo-adrenal-fc10",
+   "type": "single",
+   "tag": "腎上腺功能不足與類固醇使用",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "一位 63 歲女性被家人送入急診，主訴為 4 天前開始漸進性全身無力與胃口不佳。病人為一類風濕性關節炎（rheumatoid arthritis）患者，長期於門診拿藥控制。1 週前出國旅遊，因忘記帶藥而沒繼續吃。身體診查發現病人意識尚清楚，無局部神經學症狀，血壓為 70/30 mmHg，呼吸速率為 12/min，體溫為 36.2℃，心電圖為竇性心搏過慢（sinus bradycardia），心跳為 53/min，無明顯缺血性變化（ischemic change），糞便無潛血反應。依以上的臨床表現，下列何者最有可能？",
+   "options": [
+    "敗血性休克（septic shock）",
+    "急性腎上腺分泌不足（acute adrenal insufficiency）",
+    "神經性休克（neurogenic shock）",
+    "急性胃炎（acute gastritis）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**最可能（本題答案）**。RA 長期用類固醇、突然停藥 → 腎上腺不足。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：次發性腎上腺不足最常見原因 = 長期外源性類固醇突然停藥。"
+  },
+  {
+   "id": "endo-adrenal-fc11",
+   "type": "single",
+   "tag": "原發性醛固酮症（高醛固酮症）",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "35 歲女性體檢發現血壓偏高，近 2 個月頭痛、全身無力和倦怠。BP 160/100 mmHg，其餘無特殊；creatinine 1.1 mg/dL、Na 137、K 2.6 mmol/L、代謝性鹼中毒；renin 0.04 ng/mL/hr（參考 1–5）、plasma aldosterone 39.2 ng/dL（參考 5–30）、ACTH 12 pg/mL（參考 10–65）。最可能的診斷？",
+   "options": [
+    "腎動脈狹窄",
+    "甲狀腺亢進",
+    "原發性皮質醛酮症",
+    "庫欣氏症候群"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。renin 應升高。",
+    "錯。",
+    "**正確**。高血壓 + 低血鉀 + 代謝性鹼中毒、renin 被壓低、aldosterone 高。",
+    "錯。"
+   ],
+   "explain": "考點：ARR = 39.2 ÷ 0.04 ≫ 30。"
+  },
+  {
+   "id": "endo-adrenal-fc12",
+   "type": "single",
+   "tag": "原發性醛固酮症（高醛固酮症）",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "26 歲患者外觀正常，BMI 20 kg/m²，無不適；健檢發現高血壓、低血鉀、心跳正常。為探討次發性高血壓，宜安排何種檢查？",
+   "options": [
+    "抽血檢驗 aldosterone 和 plasma renin activity",
+    "抽血檢驗 ACTH 和 cortisol",
+    "24 小時尿 VMA 和 catecholamines",
+    "抽血檢驗 fT4 和 TSH"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：年輕、高血壓 + 低血鉀 → 篩原發性醛固酮症（ARR）。"
+  },
+  {
+   "id": "endo-adrenal-fc13",
+   "type": "single",
+   "tag": "原發性醛固酮症（高醛固酮症）",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "24 歲女性有難控制的高血壓，從二年前診斷之後就不斷增加使用的藥物與劑量，目前使用藥品包括 labetalol 1,000 mg bid，lisinopril 40 mg qd，clonidine 0.1 mg bid，amlodipine 5 mg qd。身體診查：血壓 168/100 mmHg，心跳每分鐘 84 次，沒有呼吸窘迫，心臟檢查沒有心雜音或心摩擦音。周邊動脈脈搏對稱且正常，四肢沒有水腫，沒有多毛，無脂肪異常分布或生殖器異常。實驗室檢查：鉀 2.8 mEq/dL，空腹血糖值 114 mg/dL，若依上述情況，最可能的診斷是：",
+   "options": [
+    "嗜鉻細胞瘤（pheochromocytoma）",
+    "庫欣氏症（Cushing's syndrome）",
+    "先天性腎上腺增生（congenital adrenal hyperplasia）",
+    "康氏症（Conn's syndrome）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。會有雄性素過多、性徵異常。",
+    "錯。同上。",
+    "**最可能（本題答案）**。早發難治性高血壓 + 低血鉀 → 高醛固酮症。"
+   ],
+   "explain": "考點：誰要篩——難治性高血壓、低血鉀、< 40 歲發病、腎上腺偶見瘤。"
+  },
+  {
+   "id": "endo-adrenal-fc14",
+   "type": "single",
+   "tag": "原發性醛固酮症（高醛固酮症）",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "下列何者不是腎臟製造的荷爾蒙？",
+   "options": [
+    "腎素（renin）",
+    "皮質醛固酮（aldosterone）",
+    "紅血球生成素（erythropoietin）",
+    "活性維生素 D3（calcitriol）"
+   ],
+   "answer": 1,
+   "why": [
+    "是腎臟製造。",
+    "**不是（本題答案）**。aldosterone 由腎上腺皮質分泌。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：原發性醛固酮症 renin 被壓低；次發性 renin 先高。"
+  },
+  {
+   "id": "endo-adrenal-fc15",
+   "type": "single",
+   "tag": "嗜鉻細胞瘤與副神經節瘤（PPGL）",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "嗜鉻細胞瘤源自交感或副交感神經系統，雖只佔高血壓病患 0.1%，但未及時診斷對心腦血管是重大威脅。下列有關診斷及表現何者錯誤？",
+   "options": [
+    "嗜鉻細胞瘤可能的臨床表現包括：頭痛、焦慮及恐慌發作、多尿、姿勢性低血壓及血糖上升",
+    "正確診斷嗜鉻細胞瘤應該基於：病患之生化檢查顯示兒茶酚胺（catecholamine）過量以及影像學檢查腫瘤之定位，兩者同樣重要",
+    "傳統上提及嗜鉻細胞瘤的 \"Rule of ten\" 包括：10% 為單側腎上腺腫瘤（unilateral）、10% 為惡性嗜鉻細胞瘤（malignant pheochromocytoma），以及 10% 為腎上腺外之腫瘤（extraadrenal）",
+    "影像診斷學上，在施打顯影劑之後，電腦斷層（CT）及磁振造影（MRI）在診斷嗜鉻細胞瘤之敏感度是類似的"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Rule of tens 是 10% **雙側**。",
+    "正確。"
+   ],
+   "explain": "考點：約 10% 雙側、10% 腎上腺外、10% 轉移（惡性）。"
+  },
+  {
+   "id": "endo-adrenal-fc16",
+   "type": "single",
+   "tag": "嗜鉻細胞瘤與副神經節瘤（PPGL）",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "52 歲女性半年來間歇性心悸、冒冷汗、頭痛、血壓突然升高到約 180/100 mmHg，下列何種內分泌疾病最需列入診斷考量？",
+   "options": [
+    "嗜鉻細胞瘤",
+    "甲狀腺功能亢進",
+    "庫欣氏症",
+    "原發性醛固酮過高症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。頭痛、心悸、多汗 + 陣發性高血壓。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：先驗血漿 metanephrine（最敏感）。"
+  },
+  {
+   "id": "endo-adrenal-fc17",
+   "type": "single",
+   "tag": "嗜鉻細胞瘤與副神經節瘤（PPGL）",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "42 歲女性陣發性高血壓、頭痛和流汗；24 小時尿 VMA 高，但腎上腺電腦斷層看不到腫瘤。下一步最適宜？",
+   "options": [
+    "¹³¹I-metaiodobenzylguanidine（MIBG）核子醫學掃描",
+    "胸部電腦斷層",
+    "胸部核磁共振",
+    "⁹⁹ᵐTc-sestamibi 核子醫學掃描"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。腎上腺看不到 → 想腎上腺外 → MIBG 全身掃描。",
+    "錯。",
+    "錯。",
+    "錯。副甲狀腺定位用。"
+   ],
+   "explain": "考點：生化陽性才做影像；CT 或 MRI → 看不到再 MIBG（或 PET）。"
+  },
+  {
+   "id": "endo-adrenal-fc18",
+   "type": "single",
+   "tag": "腎上腺偶見瘤與先天性腎上腺增生",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "有關先天性腎上腺增生（CAH）之敘述，下列何者最不可能？",
+   "options": [
+    "最常見的是 CYP21A2 基因突變",
+    "血中 17-OH progesterone 增加",
+    "cortisol 分泌增加",
+    "ACTH 分泌增加"
+   ],
+   "answer": 2,
+   "why": [
+    "可能：90–95% 是 21-hydroxylase 缺乏。",
+    "可能：前驅物堆積。",
+    "**最不可能（本題答案）**。cortisol 做不出來。",
+    "可能：失去負回饋。"
+   ],
+   "explain": "考點：ACTH ↑ → 腎上腺增生、轉向雄性素 → 女嬰男性化；嚴重者失鹽。"
+  },
+  {
+   "id": "endo-adrenal-i01",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖四處皮膚表現（A 腹部、B 紋路近照、C 前臂、D 手背）最可能的共同病因？",
+   "options": [
+    "皮質醇過多（D 的色素沉著提示 ACTH 很高，如異位 ACTH）",
+    "甲狀腺亢進",
+    "Addison 病",
+    "肢端肥大症",
+    "嗜鉻細胞瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。寬紫紋、皮膚薄脆易瘀青是較具特異性的 Cushing 表現。",
+    "錯。",
+    "錯。會色素沉著，但沒有紫紋、皮膚變薄。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：異位 ACTH（小細胞肺癌）發展快，常以低血鉀、代謝性鹼中毒、色素沉著表現。",
+   "img": [
+    {
+     "src": "figures/endo/h398-9.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "endo-adrenal-n01",
+   "type": "single",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "Cushing 症候群確診後 ACTH 18 pg/mL，高劑量 dexamethasone 可抑制 cortisol > 50%。下一步？",
+   "options": [
+    "腦垂體 MRI",
+    "腎上腺 CT",
+    "胸部 CT 找小細胞肺癌",
+    "MIBG 掃描",
+    "直接雙側腎上腺切除"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。ACTH 依賴、可被抑制 → 腦垂體腺瘤（Cushing's disease）。",
+    "錯。ACTH 低才看腎上腺。",
+    "錯。異位 ACTH 不能被抑制。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：影像不明確 → IPSS（岩下竇採血）。"
+  },
+  {
+   "id": "endo-adrenal-i02",
+   "type": "single",
+   "tag": "腎上腺功能不足與類固醇使用",
+   "sec": 2,
+   "source": "自編",
+   "stem": "45 歲男性倦怠、體重減輕、姿勢性低血壓，皮膚表現如下圖。Na 128、K 5.9。最可能？",
+   "options": [
+    "原發性腎上腺不足（Addison 病）",
+    "次發性腎上腺不足",
+    "Cushing 症候群",
+    "原發性醛固酮症",
+    "甲狀腺低下"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。手掌紋、乳頭、口腔黏膜色素沉著（ACTH 高）+ 高血鉀（醛固酮也沒了）。",
+    "錯。ACTH 不高，不會色素沉著、通常不高血鉀。",
+    "錯。",
+    "錯。低血鉀。",
+    "錯。"
+   ],
+   "explain": "考點：診斷用 cosyntropin 250 μg，30–60 分鐘 cortisol < 18 μg/dL；ACTH 高 → 原發。",
+   "img": [
+    {
+     "src": "figures/endo/h398-15.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "endo-adrenal-n02",
+   "type": "single",
+   "tag": "腎上腺功能不足與類固醇使用",
+   "sec": 2,
+   "source": "自編",
+   "stem": "Addison 病人的長期治療，何者正確？",
+   "options": [
+    "Hydrocortisone 分 2–3 次（早上給一半以上）＋fludrocortisone；生病發燒時劑量加倍",
+    "只需 fludrocortisone",
+    "依 ACTH 數值調整劑量",
+    "每天睡前一次 dexamethasone",
+    "症狀改善後即可停藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。ACTH、尿 cortisol 不可靠，看臨床症狀。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：嚴重時立刻打 hydrocortisone 100 mg。"
+  },
+  {
+   "id": "endo-adrenal-n03",
+   "type": "single",
+   "tag": "原發性醛固酮症（高醛固酮症）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "篩檢原發性醛固酮症（ARR）前，下列哪個降壓藥影響最小、可繼續使用？",
+   "options": [
+    "Verapamil",
+    "Spironolactone",
+    "β 阻斷劑",
+    "ACEI",
+    "Thiazide 利尿劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也可用 hydralazine、α1 阻斷劑。",
+    "錯。要停 4–6 週。",
+    "錯。偽陽性。",
+    "錯。偽陰性。",
+    "錯。偽陰性。"
+   ],
+   "explain": "考點：篩檢前先矯正血鉀。"
+  },
+  {
+   "id": "endo-adrenal-n04",
+   "type": "single",
+   "tag": "原發性醛固酮症（高醛固酮症）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "原發性醛固酮症確認後，CT 見左腎上腺 1.5 cm 結節，病人希望開刀根治。下一步？",
+   "options": [
+    "腎上腺靜脈採血（AVS）確認分側",
+    "直接左腎上腺切除",
+    "開始 spironolactone，不需再檢查",
+    "MIBG",
+    "腎上腺切片"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。想開刀才做 AVS。",
+    "錯。CT 結節不一定是分泌來源。",
+    "錯。病人想手術。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：單側腺瘤 → 腹腔鏡切除；雙側增生 → MR 拮抗劑。"
+  },
+  {
+   "id": "endo-adrenal-n05",
+   "type": "single",
+   "tag": "嗜鉻細胞瘤與副神經節瘤（PPGL）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "嗜鉻細胞瘤術前血壓控制，何者正確？",
+   "options": [
+    "先 α 阻斷（phenoxybenzamine）＋大量鹽與水分，之後才加 β 阻斷",
+    "先 β 阻斷",
+    "只用 β 阻斷",
+    "限鹽限水",
+    "不需術前準備"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。β 不能當第一線。",
+    "錯。",
+    "錯。血管內容積不足，要補。",
+    "錯。"
+   ],
+   "explain": "考點：術前血壓控制到 < 160/90。"
+  },
+  {
+   "id": "endo-adrenal-n06",
+   "type": "single",
+   "tag": "腎上腺偶見瘤與先天性腎上腺增生",
+   "sec": 5,
+   "source": "自編",
+   "stem": "腎上腺偶見瘤 2.5 cm，未打顯影劑 CT 8 HU。下一步最重要？",
+   "options": [
+    "功能評估：metanephrine、1 mg DST（有高血壓或低血鉀加 ARR）",
+    "直接切片",
+    "直接手術",
+    "不需任何檢查",
+    "PET"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。< 10 HU 影像上良性，但仍要排除功能性。",
+    "錯。切片原則上不做，且一定先排除嗜鉻細胞瘤。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：功能正常且 < 10 HU → 良性、不需追蹤；> 4 cm 且 > 20 HU → 惡性風險約 50%。"
+  },
+  {
+   "id": "endo-adrenal-c01",
+   "type": "case",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "自編題組",
+   "title": "題組：Cushing 症候群的步驟",
+   "stem": "38 歲女性一年內體重增加 12 公斤，月亮臉、水牛肩、腹部寬紫紋、爬樓梯困難，新發糖尿病與高血壓。未使用任何類固醇藥物或中藥。",
+   "steps": [
+    {
+     "stem": "第一步？",
+     "options": [
+      "確認皮質醇過多：24 小時尿 cortisol、1 mg 隔夜 DST、半夜唾液 cortisol",
+      "腦垂體 MRI",
+      "腎上腺 CT",
+      "高劑量 DST",
+      "IPSS"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "先排除外源性類固醇 → 篩檢／確診 → 才找來源。"
+    },
+    {
+     "stem": "確定皮質醇過多後，ACTH < 5 pg/mL。下一步？",
+     "options": [
+      "腎上腺 CT",
+      "腦垂體 MRI",
+      "IPSS",
+      "胸部 CT",
+      "CRH 試驗"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。ACTH 非依賴 → 腎上腺來源。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "ACTH 正常或高 → 腦垂體 MRI、高劑量 DST、IPSS。"
+    },
+    {
+     "stem": "CT 見右腎上腺 3 cm 腺瘤，切除後要注意？",
+     "options": [
+      "對側腎上腺被抑制 → 補類固醇",
+      "不需補充",
+      "立即補 fludrocortisone 終身",
+      "開始 spironolactone",
+      "高血鉀"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "無法手術 → metyrapone、ketoconazole（肝毒性、男性女乳）。"
+    }
+   ]
+  },
+  {
+   "id": "endo-adrenal-f01",
+   "type": "flash",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Cushing 篩檢與找來源？",
+   "back": "篩檢：**24 小時尿 cortisol、1 mg 隔夜 DST（> 1.8）、半夜唾液 cortisol**；**ACTH 低 → 腎上腺 CT；正常或高 → 腦垂體 MRI、高劑量 DST、IPSS**。"
+  },
+  {
+   "id": "endo-adrenal-f02",
+   "type": "flash",
+   "tag": "庫欣氏症候群（Cushing's syndrome）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Cushing 較特異的表現？",
+   "back": "**皮膚薄易瘀青、寬紫紋、近端肌無力**；易感染、白血球增加、血栓；異位 ACTH → 低血鉀、鹼中毒、色素沉著。"
+  },
+  {
+   "id": "endo-adrenal-f03",
+   "type": "flash",
+   "tag": "腎上腺功能不足與類固醇使用",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "原發 vs 次發腎上腺不足？",
+   "back": "原發（Addison）：**高血鉀、色素沉著**、ACTH 高；次發：**長期類固醇突然停藥**最常見、ACTH 不高。"
+  },
+  {
+   "id": "endo-adrenal-f04",
+   "type": "flash",
+   "tag": "腎上腺功能不足與類固醇使用",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "腎上腺危象處置？",
+   "back": "**先抽血、不等報告** → NS 約 1 L/h + **hydrocortisone 100 mg IV** → 200 mg/24 h。"
+  },
+  {
+   "id": "endo-adrenal-f05",
+   "type": "flash",
+   "tag": "原發性醛固酮症（高醛固酮症）",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "原發性醛固酮症篩檢？",
+   "back": "**ARR > 30**；停 spironolactone 4–6 週；β 阻斷偽陽性；verapamil、hydralazine、α1 阻斷影響最小；分側用 **AVS**。"
+  },
+  {
+   "id": "endo-adrenal-f06",
+   "type": "flash",
+   "tag": "嗜鉻細胞瘤與副神經節瘤（PPGL）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "嗜鉻細胞瘤？",
+   "back": "頭痛、心悸、多汗；**血漿 metanephrine**；Rule of tens（雙側、腎上腺外、惡性）；看不到 → **MIBG**；術前 **先 α 後 β**。"
+  },
+  {
+   "id": "endo-adrenal-f07",
+   "type": "flash",
+   "tag": "腎上腺偶見瘤與先天性腎上腺增生",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "CAH（21-OH 缺乏）？",
+   "back": "cortisol ↓ → **ACTH ↑** → **17-OHP 堆積** → 雄性素 ↑（女嬰男性化）；嚴重失鹽。"
+  }
+ ]
+}
