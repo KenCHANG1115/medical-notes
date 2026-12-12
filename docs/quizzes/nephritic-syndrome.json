@@ -1,0 +1,575 @@
+{
+ "id": "nephritic-syndrome",
+ "note": "nephritic-syndrome",
+ "title": "Nephritic Syndrome (腎炎症候群)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "nephritic-syndrome-fc1",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "30 歲女性尿液分析發現血尿，下列何項檢查結果支持是腎絲球性血尿？",
+   "options": [
+    "尿沉渣看見顆粒性圓柱體",
+    "24 小時蛋白尿 > 2.5 克",
+    "尿沉渣發現變形性紅血球",
+    "紅血球數目 > 50 顆／高倍視野"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。變形紅血球代表腎絲球來源。",
+    "錯。數量不能分辨來源。"
+   ],
+   "explain": "考點：腎絲球性血尿——變形紅血球、紅血球圓柱。"
+  },
+  {
+   "id": "nephritic-syndrome-fc2",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "40 歲女性無痛性巨觀性血尿，哪一項檢查最能判別血尿的來源是腎絲球病變？",
+   "options": [
+    "血清肌酸酐",
+    "血清 C3",
+    "尿液紅血球的形態",
+    "靜脈內泌尿攝影"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。判別血尿來源最好看尿液紅血球形態。",
+    "錯。"
+   ],
+   "explain": "考點：結石或下尿路出血可見上皮細胞。"
+  },
+  {
+   "id": "nephritic-syndrome-fc3",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 2,
+   "source": "FC 100 年",
+   "stem": "下列哪一個患者的腎絲球病變，與其他三者比較，血清補體通常不會下降？",
+   "options": [
+    "47 歲男性 C 型肝炎十年，水腫、蛋白尿、血尿",
+    "55 歲男性拔牙後心內膜炎，蛋白尿、血尿",
+    "25 歲女性每次上呼吸道感染後就出現肉眼血尿",
+    "34 歲女性多發性關節炎、臉頰紅斑，蛋白尿、血尿"
+   ],
+   "answer": 2,
+   "why": [
+    "會下降：C 肝 → MPGN。",
+    "會下降：心內膜炎相關腎炎。",
+    "**補體正常（本題答案）**。IgA 腎病。",
+    "會下降：狼瘡。"
+   ],
+   "explain": "考點：補體正常——IgA 腎病、HSP、ANCA 血管炎、anti-GBM。"
+  },
+  {
+   "id": "nephritic-syndrome-fc4",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 2,
+   "source": "FC 97 年",
+   "stem": "27 歲男性兩天前發燒咳嗽，燒退後小便顏色變深，無排尿灼熱。每高倍視野 50–70 紅血球、3–5 白血球、無上皮細胞，鏡檢如圖。體溫 37.5°C、血壓 135/90，兩側腰部輕微壓痛，足踝稍水腫。最適合的診斷？",
+   "options": [
+    "急性腎盂腎炎",
+    "藥物引起的腎間質炎",
+    "急性腎絲球腎炎",
+    "腎結石併發輸尿管阻塞"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。腎盂腎炎是膿尿加細菌。",
+    "錯。間質性腎炎是白血球圓柱。",
+    "**正確**。紅血球圓柱 = 腎絲球腎炎；上呼吸道感染後 2–3 天 → 想 IgA 腎病。",
+    "錯。"
+   ],
+   "explain": "考點：紅血球圓柱。",
+   "img": [
+    {
+     "src": "figures/nephritic-syndrome/fc-rbc-cast.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "nephritic-syndrome-fc5",
+   "type": "single",
+   "tag": "低補體的腎炎",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "30 歲女性 2 個月內肌酸酐從 1.0 升至 3.0，ANCA 陰性，C3 降低、C4 正常。切片為新月型腎絲球腎炎，電顯有 subepithelial electron-dense 沉積，GBM 厚度正常。診斷？",
+   "options": [
+    "membranous nephropathy",
+    "MPGN type II",
+    "lupus nephritis",
+    "poststreptococcal glomerulonephritis"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。GBM 厚度正常。",
+    "錯。",
+    "錯。狼瘡 C3、C4 同降。",
+    "**正確**。C3 降、C4 正常、subepithelial humps。"
+   ],
+   "explain": "考點：PSGN。"
+  },
+  {
+   "id": "nephritic-syndrome-fc6",
+   "type": "single",
+   "tag": "低補體的腎炎",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "40 歲男性 C 型肝炎帶原，最近一個月蛋白尿 2.5 g/天、脛前與足踝水腫，血壓 152/92，C3 與 C4 偏低。腎臟切片最可能？",
+   "options": [
+    "membranous nephropathy",
+    "MPGN",
+    "FSGS",
+    "HSP"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。C 肝 → MPGN，tram-track。",
+    "錯。",
+    "錯。補體正常。"
+   ],
+   "explain": "考點：MPGN——C3、C4 都可下降。"
+  },
+  {
+   "id": "nephritic-syndrome-fc7",
+   "type": "single",
+   "tag": "狼瘡腎炎",
+   "sec": 4,
+   "source": "FC 101 年",
+   "stem": "37 歲女性水腫，一個月來間歇微燒，一週前足踝水腫、尿量減少。38.2°C、血壓 164/96，左頸兩顆淋巴結，下肢輕度水腫。尿蛋白 300 mg/dL、RBC 35–45、WBC 10–15、RBC casts 2–4；Hb 10.6、WBC 4,600、血小板 120,000；BUN 35、Cr 1.8。最適當的處置？",
+   "options": [
+    "檢查血清 ANA、C3，並安排腎臟切片",
+    "胃鏡",
+    "輸血",
+    "尿液培養並給抗生素兩週"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。年輕女性、發燒、淋巴結、血球減少、紅血球圓柱 → 狼瘡腎炎。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：驗 ANA、anti-dsDNA、C3、C4，再切片分期。"
+  },
+  {
+   "id": "nephritic-syndrome-fc8",
+   "type": "single",
+   "tag": "狼瘡腎炎",
+   "sec": 4,
+   "source": "FC 97 年",
+   "stem": "35 歲女性水腫，三週來微燒、最近一週足踝水腫、頭痛、腰痠痛。38°C、血壓 164/96，左頸兩顆淋巴結。尿蛋白 300 mg/dL、RBC 35–45、WBC 15–20、RBC casts 2–4；Hb 10.0、WBC 4,500、血小板 120,000；BUN 35、Cr 1.6。先作哪個處置最適當？",
+   "options": [
+    "amlodipine 一個月後再追蹤",
+    "檢查血清補體濃度，並限制鹽分攝取",
+    "心臟超音波並給利尿劑",
+    "胸部 X 光並給抗生素兩週"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。驗補體＋限鹽。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：同時限鹽控制水腫與血壓。"
+  },
+  {
+   "id": "nephritic-syndrome-fc9",
+   "type": "single",
+   "tag": "IgA 腎病變與 IgA 血管炎（HSP）",
+   "sec": 5,
+   "source": "FC 100 年",
+   "stem": "有關 Henoch-Schönlein purpura，何者最不正確？",
+   "options": [
+    "致病機轉與免疫複合體的沈積有關",
+    "腎臟切片可見 IgA 沈積",
+    "血清中補體濃度下降",
+    "血小板數目正常"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。HSP 補體正常。",
+    "正確。"
+   ],
+   "explain": "考點：HSP = IgA 血管炎。"
+  },
+  {
+   "id": "nephritic-syndrome-fc10",
+   "type": "single",
+   "tag": "IgA 腎病變與 IgA 血管炎（HSP）",
+   "sec": 5,
+   "source": "FC 99 年",
+   "stem": "有關 IgA 腎病變，何者最不正確？",
+   "options": [
+    "在成人中是僅次於微小變化疾病的原發性腎絲球病變",
+    "常在上呼吸道感染後出現肉眼血尿",
+    "每日尿蛋白超過 1 克預後較差",
+    "是否出現肉眼血尿和預後無關"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。IgA 腎病是成人最常見的原發性腎絲球疾病。",
+    "正確。",
+    "正確。",
+    "正確：肉眼血尿與預後無關。"
+   ],
+   "explain": "考點：預後差——蛋白尿 > 1 g/天、高血壓、腎功能差。"
+  },
+  {
+   "id": "nephritic-syndrome-fc11",
+   "type": "single",
+   "tag": "RPGN 與肺腎症候群",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "55 歲女性無腎臟病史，一週來尿量漸減、體重增加。血壓 180/110，下肢凹陷性水腫。Hb 10、WBC 10,500、白蛋白 2.5、BUN 35、Cr 3.0；尿蛋白 3+、RBC 20–25、紅血球圓柱。接受切片後最適當的治療？",
+   "options": [
+    "廣效抗生素",
+    "免疫抑制劑",
+    "緊急血液透析",
+    "補充白蛋白"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。RPGN、新月體 → 高劑量類固醇加免疫抑制劑。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RPGN 數週內腎功能急速惡化。"
+  },
+  {
+   "id": "nephritic-syndrome-fc12",
+   "type": "single",
+   "tag": "RPGN 與肺腎症候群",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "32 歲男性平常 60 kg、血壓 120/80、Cr 1.0。3 週前開始水腫、少尿與咳血。現在 65 kg、血壓 140/100、Hb 8.0、Cr 2.0，RBC 20–30、RBC cast、蛋白 trace，胸部 X 光雙側肺泡浸潤。最不可能的診斷？",
+   "options": [
+    "快速進行性腎絲球腎炎",
+    "Goodpasture 氏症候群",
+    "急性腎小管壞死",
+    "紅斑性狼瘡腎炎"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。ATN 是 muddy brown cast，不會有紅血球圓柱或咳血。",
+    "可能。"
+   ],
+   "explain": "考點：肺腎症候群——Goodpasture、狼瘡、ANCA 血管炎。"
+  },
+  {
+   "id": "nephritic-syndrome-fc13",
+   "type": "single",
+   "tag": "RPGN 與肺腎症候群",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "Autoinflammatory diseases 包括某些反覆發燒的發炎性免疫疾病，下列何者不屬於此類？",
+   "options": [
+    "TRAPS",
+    "familial Mediterranean fever",
+    "granulomatosis with polyangiitis",
+    "NOMID"
+   ],
+   "answer": 2,
+   "why": [
+    "屬於。",
+    "屬於。",
+    "**不屬於（本題答案）**。GPA 是 ANCA 相關 pauci-immune 血管炎。",
+    "屬於。"
+   ],
+   "explain": "考點：自體發炎——FMF、TRAPS、NOMID。"
+  },
+  {
+   "id": "nephritic-syndrome-i01",
+   "type": "single",
+   "tag": "低補體的腎炎",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖為 PSGN 腎絲球示意圖。左上方的 hump（駝峰狀沉積）位於？",
+   "options": [
+    "上皮下（subepithelial）",
+    "內皮下（subendothelial）",
+    "腎小管間質",
+    "Bowman 囊外",
+    "血管腔內"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。MPGN 以內皮下為主。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PSGN 電顯 subepithelial humps，C3 下降、C4 正常。\n**看圖**：一條腎絲球微血管的橫切面（紫色線 = GBM；米色 = 內皮；粉紅 = 足細胞；淺綠 = mesangial 細胞）：\n- **Hump**（左上深紫）：GBM 外側的**上皮下大型沉積物** → PSGN 的招牌 EM 發現\n- **Subendothelial deposits**、**Mesangial deposits**（藍色）：碰得到血液 → 引發發炎\n- **Poly**：管腔內的**嗜中性球** → 「**exudative**」增生性 GN",
+   "img": [
+    {
+     "src": "figures/nephritic-syndrome/gs1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "nephritic-syndrome-i02",
+   "type": "single",
+   "tag": "RPGN 與肺腎症候群",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下圖腎絲球 Bowman's space 內增生的細胞壓迫微血管叢，此構造與處置為？",
+   "options": [
+    "新月體 → 儘速高劑量類固醇加免疫抑制劑",
+    "硬化 → 觀察",
+    "類澱粉 → 化療",
+    "結晶 → 水化",
+    "血栓 → 抗凝"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RPGN。\n**看圖**：整顆腎絲球（外圈 = Bowman's capsule），左上方 Bowman's space 被大量增生細胞（淺綠）填滿 → **新月體（crescent）**，把旁邊的微血管叢擠扁；右上微血管內還有發炎細胞（紫）。",
+   "img": [
+    {
+     "src": "figures/nephritic-syndrome/gs7.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "nephritic-syndrome-i03",
+   "type": "single",
+   "tag": "RPGN 與肺腎症候群",
+   "sec": 6,
+   "source": "自編",
+   "stem": "依下圖 RPGN 分類，下列何者屬於「低 C3」類？",
+   "options": [
+    "SLE",
+    "Goodpasture",
+    "Micropolyangiitis",
+    "Antiproteinase 3",
+    "Renal-limited anti-GBM"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。anti-GBM。",
+    "錯。ANCA。",
+    "錯。ANCA。",
+    "錯。"
+   ],
+   "explain": "考點：補體下降——PSGN、MPGN、狼瘡、心內膜炎、冷凝球蛋白。\n**看圖**：RPGN 是**臨床診斷**，靠三個血清檢查分成三類：\n- **ANCA (+)**：anti-PR3（→ 肉芽腫性 = GPA；或 MPA）、anti-MPO\n- **Anti-GBM (+)**：腎臟侷限型，或合併肺出血 = **Goodpasture**\n- **低 C3（免疫複合體）**：**感染後、SBE、HBV/HCV、SLE、梅毒、血吸蟲、腫瘤、冷凝球蛋白**",
+   "img": [
+    {
+     "src": "figures/nephritic-syndrome/h319-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "nephritic-syndrome-n01",
+   "type": "single",
+   "tag": "以血尿為主的基底膜疾病",
+   "sec": 7,
+   "source": "自編",
+   "stem": "20 歲男性反覆血尿，合併感音性聽損與眼部病變。最可能？",
+   "options": [
+    "Alport 症候群（第 IV 型膠原）",
+    "Thin basement membrane",
+    "IgA 腎病",
+    "PSGN",
+    "狼瘡腎炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。家族性良性血尿，不合併聽損。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：以血尿為主的基底膜疾病。"
+  },
+  {
+   "id": "nephritic-syndrome-n02",
+   "type": "single",
+   "tag": "低補體的腎炎",
+   "sec": 3,
+   "source": "自編",
+   "stem": "MPGN type II（dense deposit）與哪個自體抗體有關？",
+   "options": [
+    "C3 nephritic factor",
+    "Anti-GBM",
+    "ANCA",
+    "Anti-PLA2R",
+    "Anti-dsDNA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。C3 下降比 C4 明顯。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MPGN——C 肝、心內膜炎、冷凝球蛋白。"
+  },
+  {
+   "id": "nephritic-syndrome-n03",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "自編",
+   "stem": "腎炎症候群與腎病症候群最主要的差別？",
+   "options": [
+    "腎炎看發炎血尿；腎病看大量蛋白尿",
+    "腎炎一定沒有蛋白尿",
+    "腎病一定有紅血球圓柱",
+    "兩者無差別",
+    "腎炎蛋白尿一定 > 3.5 g/天"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。蛋白尿通常 < 3.5 g/天。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腎炎症候群——血尿、高血壓、水腫、腎功能下降。"
+  },
+  {
+   "id": "nephritic-syndrome-c01",
+   "type": "case",
+   "tag": "IgA 腎病變與 IgA 血管炎（HSP）",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：上呼吸道感染後血尿",
+   "stem": "22 歲男性感冒第 2 天出現可樂色尿，血壓 130/80。尿沉渣變形紅血球。",
+   "steps": [
+    {
+     "stem": "最可能診斷？",
+     "options": [
+      "IgA 腎病",
+      "PSGN",
+      "狼瘡腎炎",
+      "腎結石",
+      "ATN"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。上呼吸道感染後「同時」出現血尿。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "年輕人 URI 2–3 天內血尿 → IgA 腎病。"
+    },
+    {
+     "stem": "補體預期？",
+     "options": [
+      "正常",
+      "C3 降、C4 正常",
+      "C3、C4 都降",
+      "只有 C4 降",
+      "無法預測"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。PSGN。",
+      "錯。狼瘡、MPGN。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "IgA、HSP、ANCA、anti-GBM 補體正常。"
+    },
+    {
+     "stem": "哪一項代表預後較差？",
+     "options": [
+      "蛋白尿 > 1 g/天",
+      "曾出現肉眼血尿",
+      "年輕",
+      "男性",
+      "感冒誘發"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。也包括高血壓、腎功能差。",
+      "錯。肉眼血尿與預後無關。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "IgA 腎病預後因子。"
+    }
+   ]
+  },
+  {
+   "id": "nephritic-syndrome-f01",
+   "type": "flash",
+   "tag": "診斷工具箱",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "補體下降 vs 正常的腎炎？",
+   "back": "**下降**：PSGN、MPGN、狼瘡、心內膜炎、冷凝球蛋白、shunt。**正常**：IgA、HSP、ANCA、anti-GBM。"
+  },
+  {
+   "id": "nephritic-syndrome-f02",
+   "type": "flash",
+   "tag": "低補體的腎炎",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "PSGN vs MPGN？",
+   "back": "**PSGN**：C3↓ C4 正常、subepithelial humps。**MPGN**：C 肝、tram-track、內皮下；type II = C3 nephritic factor。"
+  },
+  {
+   "id": "nephritic-syndrome-f03",
+   "type": "flash",
+   "tag": "狼瘡腎炎",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "狼瘡腎炎？",
+   "back": "年輕女性＋血球減少＋紅血球圓柱；**C3、C4 都降**；full-house；ANA、dsDNA → 切片。"
+  },
+  {
+   "id": "nephritic-syndrome-f04",
+   "type": "flash",
+   "tag": "IgA 腎病變與 IgA 血管炎（HSP）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "IgA 腎病？",
+   "back": "成人最常見原發腎絲球病；**URI 同時血尿**；補體正常；**蛋白尿 > 1 g 預後差**，肉眼血尿無關。"
+  },
+  {
+   "id": "nephritic-syndrome-f05",
+   "type": "flash",
+   "tag": "RPGN 與肺腎症候群",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "RPGN？",
+   "back": "數週惡化＋**新月體**；三類：**ANCA、anti-GBM、低 C3**；高劑量類固醇＋免疫抑制劑。"
+  }
+ ]
+}

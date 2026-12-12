@@ -1,0 +1,732 @@
+{
+ "id": "aki-intrinsic",
+ "note": "aki-intrinsic",
+ "title": "Acute Kidney Injury (二)：腎因性 AKI 各論",
+ "version": 1,
+ "questions": [
+  {
+   "id": "aki-intrinsic-fc1",
+   "type": "single",
+   "tag": "顯影劑腎病變（contrast-induced AKI）",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "下列有關顯影劑引起之急性腎損傷的敘述，何者正確？",
+   "options": [
+    "一旦發生，有 2–7% 病人需要接受透析治療",
+    "以生理鹽水預防，只須於施打顯影劑後馬上給與，持續至少 12 小時，即有效果",
+    "以 sodium bicarbonate 預防，只須於施打顯影劑前 1 小時施打即有效果",
+    "以 N-acetylcysteine 預防，臨床上常使用但並未證實有一致的療效，目前並不例行推薦"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。2–7% 是發生率，需透析約 0.5%。",
+    "錯。造影前與後都要給。",
+    "錯。要在注射前、中、後持續給。",
+    "**正確**。NAC 不例行推薦。"
+   ],
+   "explain": "考點：預防——檢查前後等張生理鹽水或 bicarbonate、停 NSAID、等滲或低滲顯影劑。"
+  },
+  {
+   "id": "aki-intrinsic-fc2",
+   "type": "single",
+   "tag": "顯影劑腎病變（contrast-induced AKI）",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "一位 50 歲男性因懷疑腎結石接受 intravenous urography (IVU) 檢查，第 3 天發現 BUN 由 30 升至 70 mg/dL，creatinine 由 1.5 升至 4.5 mg/dL。下列敘述何者正確？",
+   "options": [
+    "顯影劑可經過 reactive oxygen species 之機轉，直接傷害腎絲球",
+    "血中 creatinine 通常在 10–14 天達高峰，於 2–3 週後開始恢復",
+    "顯影劑之種類、劑量與腎損傷之嚴重程度無關",
+    "病人若有 multiple myeloma 或既有的腎臟疾病，較容易發生此併發症"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。傷害腎小管，不是腎絲球。",
+    "錯。3–5 天高峰、7–10 天恢復。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：危險因子——CKD（尤其糖尿病腎病變）、糖尿病、脫水、心衰竭、多發性骨髓瘤。"
+  },
+  {
+   "id": "aki-intrinsic-fc3",
+   "type": "single",
+   "tag": "顯影劑腎病變（contrast-induced AKI）",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "下列有關預防顯影劑腎病變的敘述，何者正確？",
+   "options": [
+    "通常血清肌酸酐於注射顯影劑後 24–48 小時開始上升，有高於 1% 病人需接受透析治療",
+    "以生理鹽水預防，可於施打顯影劑後開始給與，持續 6–24 小時",
+    "統合分析顯示 N-acetylcysteine 預防效果佳且副作用低，建議常規使用",
+    "其致病機轉包括腎臟 outer medulla 缺氧、腎小管細胞自由基傷害及暫時性腎小管阻塞等因素"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。需透析約 0.5%。",
+    "錯。施打前就要開始給。",
+    "錯。NAC 效果有限。",
+    "**正確**。"
+   ],
+   "explain": "考點：外髓質缺氧、自由基傷害、暫時性小管阻塞。"
+  },
+  {
+   "id": "aki-intrinsic-fc4",
+   "type": "single",
+   "tag": "顯影劑腎病變（contrast-induced AKI）",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "一位 55 歲病人因腫瘤而安排須注射顯影劑的電腦斷層攝影，下列敘述何者錯誤？",
+   "options": [
+    "顯影劑腎病變產生的原因包括腎小管阻塞或腎血行動力學改變",
+    "顯影劑腎病變很少出現尿液 FeNa < 1%",
+    "糖尿病是產生顯影劑腎病變的危險因子之一",
+    "高危險病人一定要做含顯影劑之檢查時，可先適度補充液體"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。顯影劑 AKI 早期可出現 FeNa < 1%。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：顯影劑、橫紋肌溶解、早期敗血症 FeNa 可 < 1%。"
+  },
+  {
+   "id": "aki-intrinsic-fc5",
+   "type": "single",
+   "tag": "顯影劑腎病變（contrast-induced AKI）",
+   "sec": 3,
+   "source": "FC 101 年",
+   "stem": "下列何者不是顯影劑引致急性腎衰竭的危險因子？",
+   "options": [
+    "脫水",
+    "糖尿病腎病變",
+    "高劑量顯影劑",
+    "肥胖症"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。肥胖不是危險因子。"
+   ],
+   "explain": "考點：高劑量或高滲透壓顯影劑也是危險因子。"
+  },
+  {
+   "id": "aki-intrinsic-fc6",
+   "type": "single",
+   "tag": "色素性 AKI 與其他內源性腎毒素（橫紋肌溶解、溶血、TLS、骨髓瘤）",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "一位 20 歲運動員參加馬拉松比賽約 2 小時後因昏倒與痙攣送醫，意識昏迷，心跳 120，血壓 98/52，體溫 40.8°C。AST 110、ALT 123、肌酸酐 2.2 mg/dL、鈉 143、鉀 4.7、鈣 2.4 mmol/L、葡萄糖 75 mg/dL。過去健康，比賽當天氣溫 37°C。最可能的診斷為何？",
+   "options": [
+    "heat cramps",
+    "heat exhaustion",
+    "heat stroke",
+    "heat syncope"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。熱衰竭沒有明顯器官損傷。",
+    "**正確**。核心體溫 > 40°C＋中樞神經異常＋器官損傷。",
+    "錯。"
+   ],
+   "explain": "考點：中暑。"
+  },
+  {
+   "id": "aki-intrinsic-fc7",
+   "type": "single",
+   "tag": "色素性 AKI 與其他內源性腎毒素（橫紋肌溶解、溶血、TLS、骨髓瘤）",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "承上題（20 歲馬拉松選手，體溫 40.8°C、意識昏迷、痙攣），上述病人的處置何者最不適宜？",
+   "options": [
+    "使用 acetaminophen 降低體溫",
+    "置入氣管內管",
+    "補充生理食鹽水",
+    "必要時使用 lorazepam"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適宜（本題答案）**。中暑對退燒藥無效，要物理降溫。",
+    "適宜。",
+    "適宜。",
+    "適宜。"
+   ],
+   "explain": "考點：中暑處置。"
+  },
+  {
+   "id": "aki-intrinsic-fc8",
+   "type": "single",
+   "tag": "色素性 AKI 與其他內源性腎毒素（橫紋肌溶解、溶血、TLS、骨髓瘤）",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "承上題（馬拉松中暑病人），兩天後病人兩腿痠痛、腫脹，有茶色尿，但尿量沒有明顯變少；肌肉有壓痛。CK 42,700 U/L、肌酸酐 2.8 mg/dL、鉀 5.0、鈣 2.07 mmol/L；尿潛血 4+，但鏡檢沒有紅血球。下列處置何者最適當？",
+   "options": [
+    "維持每小時尿量 200–300 mL",
+    "酸化尿液",
+    "每天補充 2,500 mL 生理食鹽水",
+    "開始透析治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。橫紋肌溶解：大量輸液維持尿量 200–300 mL/h。",
+    "錯。要鹼化。",
+    "錯。量不夠。",
+    "錯。尿量還在可先不透析。"
+   ],
+   "explain": "考點：CK > 5,000、潛血陽性但鏡檢沒有紅血球；無症狀低血鈣不要補鈣。"
+  },
+  {
+   "id": "aki-intrinsic-fc9",
+   "type": "single",
+   "tag": "急性間質性腎炎（AIN）",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "下列有關急性間質性腎炎的敘述，何者錯誤？",
+   "options": [
+    "發燒、紅疹及嗜伊紅性白血球增加只發生在少數因藥物過敏所致的病人",
+    "尿液檢驗可見膿尿、白血球圓柱體及顯微鏡下血尿",
+    "若病史夠清楚，通常不需要腎臟切片即可診斷",
+    "類固醇治療可加速腎功能恢復，並改善長期腎臟存活"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。未證實改善長期腎臟存活。"
+   ],
+   "explain": "考點：停藥後仍惡化 → 考慮早期（7–14 天內）短程類固醇。"
+  },
+  {
+   "id": "aki-intrinsic-fc10",
+   "type": "single",
+   "tag": "急性間質性腎炎（AIN）",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "下列何項不是急性間質性腎炎的常見臨床表現？",
+   "options": [
+    "尿液分析僅輕度蛋白尿（< 1.0 g/24 h）和血尿",
+    "血清肌酸酐上升合併 FeNa > 1.0",
+    "使用 PPI 後發生腎病症候群程度的蛋白尿",
+    "腎衰竭發展耗時數日至數週，符合原發性免疫反應動力學"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。AIN 很少有腎病症候群程度的蛋白尿。",
+    "是。"
+   ],
+   "explain": "考點：例外——NSAID 合併 minimal change。"
+  },
+  {
+   "id": "aki-intrinsic-fc11",
+   "type": "single",
+   "tag": "急性間質性腎炎（AIN）",
+   "sec": 5,
+   "source": "FC 91 年",
+   "stem": "28 歲男性，一週前因發燒、咳嗽、喉嚨痛服用 ampicillin 250 mg 及 acetaminophen 500 mg 一天四次；三天後尿液減少，發燒持續。BUN 75、肌酸酐 5.0 mg/dL；尿 pH 6.0、蛋白 30 mg/dL、RBC 3–5/HPF、WBC 20–25/HPF、上皮細胞 10–15/HPF。最可能的診斷？",
+   "options": [
+    "急性間質性腎炎",
+    "急性腎盂腎炎",
+    "RPGN",
+    "鏈球菌感染後腎絲球腎炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。服藥數天後、白血球多、蛋白尿輕。",
+    "錯。沒有泌尿道感染症狀。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：藥物佔約 75%，β-lactam 最典型。"
+  },
+  {
+   "id": "aki-intrinsic-fc12",
+   "type": "single",
+   "tag": "急性間質性腎炎（AIN）",
+   "sec": 5,
+   "source": "FC 91 年",
+   "stem": "承上題（28 歲男性服用 ampicillin 後發生急性間質性腎炎），對此病人最適當的處置是？",
+   "options": [
+    "增加抗生素劑量治療尿道感染",
+    "靜脈注射 methylprednisolone 1 克",
+    "停止病人原先使用的藥物",
+    "給予其他 NSAID 減少發炎及退燒"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。停用致病藥物。",
+    "錯。NSAID 也會造成 AIN。"
+   ],
+   "explain": "考點：病史清楚時通常不需切片。"
+  },
+  {
+   "id": "aki-intrinsic-fc13",
+   "type": "single",
+   "tag": "慢性間質性腎病變",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "33 歲女性，近半年反覆頭暈、容易疲勞。肌酸酐 2.3 mg/dL、血紅素 7 g/dL（8 個月前分別為 1.4 mg/dL、9 g/dL），白蛋白 3.8、血鈣 2.3 mmol/L、尿酸 8.0、血糖 98；尿比重 1.012、蛋白尿 980 mg/24 h、紅血球 0–2/HPF；超音波右腎 8.7 cm、左腎 8.9 cm；腎臟切片如下圖。最可能的診斷？",
+   "options": [
+    "myeloma cast nephropathy",
+    "allergic interstitial nephritis",
+    "chronic uric acid nephropathy",
+    "aristolochic acid nephropathy"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。年輕女性、貧血不成比例、蛋白尿 < 1 g、雙腎縮小、間質纖維化細胞少。"
+   ],
+   "explain": "考點：馬兜鈴酸腎病變。\n**看圖**：兩顆腎絲球（左下、右下）結構大致保留；周圍的腎小管稀疏、萎縮，**中間被粉紅色的纖維組織撐開**，浸潤的發炎細胞不多。",
+   "img": [
+    {
+     "src": "figures/aki-intrinsic/fc-aan.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "aki-intrinsic-fc14",
+   "type": "single",
+   "tag": "慢性間質性腎病變",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "下列何項不是馬兜鈴酸腎病變的臨床特徵？",
+   "options": [
+    "marked protein-energy malnutrition",
+    "rapid progression to renal failure",
+    "upper urinary tract urothelial cancer",
+    "disproportionate anemia"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。蛋白尿輕度，沒有明顯蛋白-能量營養不良。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：上泌尿道尿路上皮癌風險增加。"
+  },
+  {
+   "id": "aki-intrinsic-fc15",
+   "type": "single",
+   "tag": "慢性間質性腎病變",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "一位年輕女性服用含中草藥之減肥藥後腎功能受損，所服中草藥含馬兜鈴酸，下列敘述何者錯誤？",
+   "options": [
+    "腎功能變壞的速率較膜性腎病變為快",
+    "病理切片顯示腎間質纖維化但細胞浸潤不多",
+    "貧血較其他腎病輕微",
+    "此病人得到泌尿道惡性腫瘤之機會增加"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。貧血不成比例地嚴重。",
+    "正確。"
+   ],
+   "explain": "考點：治療——停用、ACEI／ARB、EPO 與鐵劑。"
+  },
+  {
+   "id": "aki-intrinsic-fc16",
+   "type": "single",
+   "tag": "慢性間質性腎病變",
+   "sec": 6,
+   "source": "FC 100 年",
+   "stem": "服用中草藥產生腎衰竭病人的腎臟切片明顯可見腎小管及間質纖維化但較少細胞浸潤，中草藥內含的哪一項物質最有可能引發此疾病？",
+   "options": [
+    "鈣",
+    "鎂",
+    "arachidonic acid",
+    "aristolochic acid"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：Balkan 腎病變也與馬兜鈴酸有關。"
+  },
+  {
+   "id": "aki-intrinsic-fc17",
+   "type": "single",
+   "tag": "慢性間質性腎病變",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "下列何種慢性腎小管間質性病變，其致病機轉尚未被證實與 DNA 損傷有關？",
+   "options": [
+    "Mesoamerican nephropathy",
+    "karyomegalic interstitial nephritis",
+    "Chinese herbal nephropathy",
+    "Balkan endemic nephropathy"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。中美洲甘蔗工人，反覆熱暴露、脫水，不是 DNA 損傷。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：慢性間質性腎病。"
+  },
+  {
+   "id": "aki-intrinsic-fc18",
+   "type": "single",
+   "tag": "腎絲球與血管疾病（膽固醇栓塞、TMA）",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "下列何種疾病所造成的急性腎損傷，其血液檢驗結果最少發生 eosinophilia？",
+   "options": [
+    "microscopic polyangiitis",
+    "atheroembolic disease",
+    "NSAID-induced interstitial nephritis",
+    "polyarteritis nodosa"
+   ],
+   "answer": 0,
+   "why": [
+    "**最少（本題答案）**。",
+    "常見。",
+    "常見。",
+    "常見。"
+   ],
+   "explain": "考點：嗜酸性球增多——AIN、膽固醇栓塞、PAN、EGPA。"
+  },
+  {
+   "id": "aki-intrinsic-fc19",
+   "type": "single",
+   "tag": "腎絲球與血管疾病（膽固醇栓塞、TMA）",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "75 歲男性，抽菸 10 年以上，以 calcium channel blocker 治療高血壓 10 年。因胸痛接受顯影劑冠狀動脈攝影，檢查前肌酸酐 1.0 mg/dL，發現嚴重冠狀動脈硬化；3 天後肌酸酐 1.1，7 天後發生加速型高血壓及少尿而住院。高血壓視網膜病變、心臟擴大、下肢脈搏正常，但有皮膚網狀青斑（livedo reticularis），嗜伊紅性白血球增加、補體下降、肌酸酐 3.0 mg/dL，尿液紅血球 6–10/HPF、蛋白 1+。最可能的診斷？",
+   "options": [
+    "contrast nephropathy",
+    "atheroembolic renal disease",
+    "renal artery stenosis",
+    "renal vein thrombosis"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。導管後 3 天腎功能仍正常，時間不符。",
+    "**正確**。livedo、嗜酸性球、低補體、數天到數週。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膽固醇栓塞。"
+  },
+  {
+   "id": "aki-intrinsic-fc20",
+   "type": "single",
+   "tag": "腎絲球與血管疾病（膽固醇栓塞、TMA）",
+   "sec": 7,
+   "source": "FC 98 年",
+   "stem": "70 歲男性，有糖尿病、高血壓、高血脂及長年抽菸。4 週前經 femoral artery 接受 PTCA。目前尿量減少、全身倦怠、輕微發燒。血壓 180/100 mmHg，下肢有網狀青斑及水腫，creatinine 由 4 週前的 1.2 上升到 5.7 mg/dL。最可能的診斷？",
+   "options": [
+    "contrast nephropathy",
+    "systemic vasculitis",
+    "atheroembolic renal disease",
+    "acute interstitial nephritis"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。4 週後才發生不像。",
+    "錯。血管炎皮膚是 palpable purpura。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：主動脈導管後數天到數週亞急性惡化。"
+  },
+  {
+   "id": "aki-intrinsic-i01",
+   "type": "single",
+   "tag": "總覽：用尿沉渣定位",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖腎因性 AKI 的解剖分類，acyclovir、methotrexate 造成 AKI 屬於？",
+   "options": [
+    "小管內阻塞（結晶）",
+    "小血管",
+    "大血管",
+    "間質過敏",
+    "腎前性"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：外髓質最容易缺血（S3 段近端小管）。\n**看圖**：用**解剖位置**整理腎因性 AKI（四個黃框對應腎臟四個部位）：\n- **小血管**（左上）：GN、血管炎、TTP/HUS、DIC、膽固醇栓塞、惡性高血壓、**calcineurin inhibitor**、敗血症\n- **大血管**（中下）：腎動脈栓塞/剝離/血管炎、**腎靜脈血栓**、腹腔間隔症候群\n- **腎小管**（右上）：毒性 ATN（內源：橫紋肌溶解、溶血；外源：顯影劑、cisplatin、gentamicin）、缺血性 ATN、敗血症\n- **小管內阻塞**：骨髓瘤蛋白、尿酸（TLS）、細胞碎片、**acyclovir、methotrexate**\n- **間質**（右下）：過敏（**PCN、PPI、NSAID、rifampin**）、感染（嚴重腎盂腎炎、**Legionella**）、浸潤（淋巴瘤、白血病）、發炎（Sjögren、TINU）",
+   "img": [
+    {
+     "src": "figures/acute-kidney-injury/h321-3.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "aki-intrinsic-i02",
+   "type": "single",
+   "tag": "ATN",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖缺血性 AKI 病生理，GFR 下降的機轉不包括？",
+   "options": [
+    "出球小動脈擴張使腎絲球內壓上升",
+    "持續的入球前血管收縮",
+    "濾液回漏（backleak）",
+    "脫落細胞阻塞小管",
+    "白血球-內皮黏附"
+   ],
+   "answer": 0,
+   "why": [
+    "**不包括（本題答案）**。",
+    "包括。",
+    "包括。",
+    "包括。",
+    "包括。"
+   ],
+   "explain": "考點：微血管與小管事件互相加重。\n**看圖**：中間 **↓O₂** 同時打擊兩邊：\n- **左 微血管**：血管收縮↑（endothelin、adenosine、Ang II、TXA2、交感）、血管擴張↓（NO、PGE₂ 不足）、內皮與平滑肌結構損傷、**白血球-內皮黏附 → 阻塞與發炎**\n- **右 小管**：細胞骨架崩解、粒線體損傷、**失去極性**（Na-K ATPase 跑錯邊）、凋亡與壞死、細胞脫落 → **小管阻塞**、濾液**回漏 (backleak)**\n- 小管損傷釋放**發炎與血管活性介質**（下方箭頭）→ 回頭加重微血管損傷 → **惡性循環**",
+   "img": [
+    {
+     "src": "figures/acute-kidney-injury/h321-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "aki-intrinsic-n01",
+   "type": "single",
+   "tag": "ATN",
+   "sec": 2,
+   "source": "自編",
+   "stem": "使用 aminoglycoside 第 6 天出現非少尿型 AKI，最可能伴隨的電解質異常？",
+   "options": [
+    "低血鎂",
+    "高血鎂",
+    "高血鈉",
+    "高血鈣",
+    "低血磷"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：amphotericin B——低鎂、低鉀、多尿。"
+  },
+  {
+   "id": "aki-intrinsic-n02",
+   "type": "single",
+   "tag": "ATN",
+   "sec": 2,
+   "source": "自編",
+   "stem": "ATN 恢復期最需要注意？",
+   "options": [
+    "多尿造成脫水、低鉀、低鎂",
+    "高血鉀",
+    "少尿",
+    "高血鈉",
+    "高血壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：起始期 → 維持期 → 恢復期多尿。"
+  },
+  {
+   "id": "aki-intrinsic-n03",
+   "type": "single",
+   "tag": "腎絲球與血管疾病（膽固醇栓塞、TMA）",
+   "sec": 7,
+   "source": "自編",
+   "stem": "下列血管性 AKI 與治療配對何者正確？",
+   "options": [
+    "硬皮症腎危象 → ACEI",
+    "TTP → 補體阻斷劑",
+    "非典型 HUS → 血漿置換為唯一治療",
+    "膽固醇栓塞 → 抗凝",
+    "硬皮症腎危象 → 類固醇"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。TTP → 血漿置換。",
+    "錯。→ 補體阻斷劑。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：血管性 AKI 尿沉渣可以很乾淨。"
+  },
+  {
+   "id": "aki-intrinsic-n04",
+   "type": "single",
+   "tag": "ATN",
+   "sec": 2,
+   "source": "自編",
+   "stem": "乙二醇中毒的 AKI 特徵？",
+   "options": [
+    "高 AG＋滲透壓間隙＋草酸鈣結晶",
+    "低 AG",
+    "尿液紅血球圓柱",
+    "大量蛋白尿",
+    "嗜酸性球尿"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：acyclovir、methotrexate 也是小管內結晶阻塞。"
+  },
+  {
+   "id": "aki-intrinsic-c01",
+   "type": "case",
+   "tag": "急性間質性腎炎（AIN）",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：PPI 後 AKI",
+   "stem": "68 歲女性服用 omeprazole 3 週後 Cr 從 0.9 升到 2.6，無發燒、無紅疹。尿液：無菌膿尿、白血球圓柱、蛋白 0.5 g/天。",
+   "steps": [
+    {
+     "stem": "最可能？",
+     "options": [
+      "急性間質性腎炎",
+      "ATN",
+      "GN",
+      "腎前性",
+      "腎後性"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "沒有發燒紅疹不能排除 AIN。"
+    },
+    {
+     "stem": "首要處置？",
+     "options": [
+      "停用 PPI",
+      "加大 PPI",
+      "立即透析",
+      "高劑量抗生素",
+      "限水"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "停用致病藥物。"
+    },
+    {
+     "stem": "停藥 1 週後仍惡化？",
+     "options": [
+      "可考慮早期短程類固醇",
+      "一定要終身類固醇",
+      "不需處理",
+      "換 NSAID",
+      "加 ACEI"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。未證實改善長期腎臟存活。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "7–14 天內。"
+    }
+   ]
+  },
+  {
+   "id": "aki-intrinsic-f01",
+   "type": "flash",
+   "tag": "總覽：用尿沉渣定位",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "尿沉渣定位？",
+   "back": "顆粒圓柱 → 小管；**白血球圓柱 → 間質**；紅血球圓柱 → 腎絲球；乾淨 → 血管；潛血 (+) 無紅血球 → 肌紅素／血紅素。"
+  },
+  {
+   "id": "aki-intrinsic-f02",
+   "type": "flash",
+   "tag": "顯影劑腎病變（contrast-induced AKI）",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "顯影劑 AKI？",
+   "back": "48–72 h 內上升、3–5 天高峰；危險：**CKD、DM、脫水、HF、骨髓瘤**；**前後都輸等張液**；NAC 不推薦；**肥胖不是**。"
+  },
+  {
+   "id": "aki-intrinsic-f03",
+   "type": "flash",
+   "tag": "色素性 AKI 與其他內源性腎毒素（橫紋肌溶解、溶血、TLS、骨髓瘤）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "橫紋肌溶解？",
+   "back": "CK > 5,000、潛血 (+) 無 RBC；**大量輸液、尿量 200–300 mL/h、鹼化**；無症狀低鈣不補。"
+  },
+  {
+   "id": "aki-intrinsic-f04",
+   "type": "flash",
+   "tag": "急性間質性腎炎（AIN）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "AIN？",
+   "back": "藥物 75%（β-lactam、PPI、NSAID）；**發燒紅疹嗜酸只少數**；白血球圓柱、蛋白尿 < 1 g；**停藥**。"
+  },
+  {
+   "id": "aki-intrinsic-f05",
+   "type": "flash",
+   "tag": "慢性間質性腎病變",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "馬兜鈴酸腎病變？",
+   "back": "女性中草藥；**快速惡化、貧血不成比例**、**上泌尿道尿路上皮癌**；間質纖維化細胞少；雙腎縮小。"
+  },
+  {
+   "id": "aki-intrinsic-f06",
+   "type": "flash",
+   "tag": "腎絲球與血管疾病（膽固醇栓塞、TMA）",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "膽固醇栓塞？",
+   "back": "導管後**數天到數週**；livedo、藍趾、**嗜酸性球、低補體**；MPA 最少嗜酸。"
+  }
+ ]
+}

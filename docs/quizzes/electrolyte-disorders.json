@@ -1,0 +1,657 @@
+{
+ "id": "electrolyte-disorders",
+ "note": "electrolyte-disorders",
+ "title": "Electrolyte Disorders (一)：鈉與水",
+ "version": 1,
+ "questions": [
+  {
+   "id": "electrolyte-disorders-fc2",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "下列哪一項是調控 arginine vasopressin（AVP）增加分泌最重要的機制？",
+   "options": [
+    "下視丘的 osmoreceptors 感受血液滲透壓的增加",
+    "心臟的壓力感受器感受血液容積或血壓的下降",
+    "噁心或嘔吐刺激延髓的催吐中樞",
+    "血管升壓素（angiotensin）增加"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。低血容是次要但更強的刺激。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ADH 分泌最重要的調控是下視丘滲透壓感受器。"
+  },
+  {
+   "id": "electrolyte-disorders-fc3",
+   "type": "single",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "40 歲女病人因意識障礙送醫，身體診察無明顯水腫，血鈉 115 mmol/L，血中蛋白質、血糖、三酸甘油脂皆在正常範圍內，未施打 mannitol。下列敘述何者錯誤？",
+   "options": [
+    "血滲透壓其數值應較正常低",
+    "尿中滲透壓為 250 mOsm/kg H₂O，限水對此病人的治療無益",
+    "可考慮使用高張溶液，如 3% 食鹽水",
+    "不宜在 24 小時內將血鈉矯正至 135 mmol/L"
+   ],
+   "answer": 1,
+   "why": [
+    "正確：排除假性低血鈉。",
+    "**錯誤（本題答案）**。尿滲透壓 > 100 代表 ADH 作用中，限水是第一線。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：慢性低血鈉矯正不可過快。"
+  },
+  {
+   "id": "electrolyte-disorders-fc4",
+   "type": "single",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "低血鈉的鑑別診斷，下列哪一項最不適當？",
+   "options": [
+    "甲狀腺功能低下可能造成等容積型低血鈉症",
+    "低容積會使血液中的加壓素增加",
+    "心衰竭造成的高容積型低血鈉症，其尿液中的鈉濃度通常大於 20 mM",
+    "燒傷可能造成尿液中鈉濃度低於 20 mM 的低容積型低血鈉"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**最不適當（本題答案）**。心衰竭 RAAS 保鈉，尿鈉 < 20。",
+    "正確：腎外流失。"
+   ],
+   "explain": "考點：高血容——心衰竭、肝硬化、腎病症候群。"
+  },
+  {
+   "id": "electrolyte-disorders-fc5",
+   "type": "single",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "56 歲男性有腎病症候群病史，最近 2 天嘔吐因此沒有吃利尿劑。中度全身水腫，pH 7.48、PaCO₂ 47、HCO₃⁻ 34、血液 osmolality 255、BUN 30、Cr 1.5、Na 120；尿液 Na 30、Cl 8 mmol/L。下列敘述何者錯誤？",
+   "options": [
+    "細胞外液量增加",
+    "細胞內液量增加",
+    "有效血液容量增加",
+    "有效血液容量減少"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。腎病症候群有效血容量減少。",
+    "正確。"
+   ],
+   "explain": "考點：高血容型低血鈉，有效血容量下降。"
+  },
+  {
+   "id": "electrolyte-disorders-fc6",
+   "type": "single",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "下列有關低血鈉症的描述，何者正確？",
+   "options": [
+    "如果血漿滲透壓偏低，應考慮是否有高血糖",
+    "心臟衰竭可能造成細胞外體液增加及低血鈉",
+    "低血鈉及細胞外體液減少的病人，若尿液鈉離子濃度低於 10 mmol/L，代表有 Na⁺ wasting nephropathy",
+    "SIADH 病人通常血漿滲透壓正常，但細胞外體液減少"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。高血糖是滲透壓偏高。",
+    "**正確**。",
+    "錯。鹽流失腎病尿鈉 > 20。",
+    "錯。SIADH 血漿滲透壓偏低。"
+   ],
+   "explain": "考點：先看血漿滲透壓。"
+  },
+  {
+   "id": "electrolyte-disorders-fc7",
+   "type": "single",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "下列何種引起低血鈉的情況，最適合以注射 0.9% 生理食鹽水來治療？",
+   "options": [
+    "高血糖",
+    "甲狀腺機能低下",
+    "皮質醛酮素缺乏",
+    "SIADH"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。醛固酮缺乏屬低血容 → 0.9% NS。",
+    "錯。限水。"
+   ],
+   "explain": "考點：低血容 → 0.9% NS。"
+  },
+  {
+   "id": "electrolyte-disorders-fc8",
+   "type": "single",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "88 歲男性有攝護腺肥大病史，半年來體能衰退、身體虛弱；3 個月前近乎昏厥，心跳約 58，Na⁺ 124，心臟超音波與 24 小時心電圖正常。一個月前全身無力加重且嚴重便秘，無呼吸困難，無腹水或四肢水腫。Na⁺ 104、Cr 1.0、BUN 15.3、K⁺ 5.4、Ca 2.07 mmol/L、albumin 4.7、血糖 113。下列敘述何者錯誤？",
+   "options": [
+    "血清滲透壓 248、尿滲透壓 369，屬於低滲透壓低血鈉",
+    "無水腫、為正常容積，因此病因不會是心衰竭或肝腎病變",
+    "cortisol 23.3 μg/dL、ACTH 13.9 pg/mL，因此病因不是 cortisol 缺乏",
+    "hsTSH 66.7 mIU/mL，因此病因為甲狀腺亢進"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。TSH 很高 → 甲狀腺低下。"
+   ],
+   "explain": "考點：正常容積——SIADH、甲狀腺低下、腎上腺不足。"
+  },
+  {
+   "id": "electrolyte-disorders-fc9",
+   "type": "single",
+   "tag": "SIADH",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "下列何種疾病不適合使用 AVP 拮抗劑（vaptans）？",
+   "options": [
+    "SIADH",
+    "高體液低鈉血症",
+    "小細胞肺癌合併之低鈉血症",
+    "尿崩症"
+   ],
+   "answer": 3,
+   "why": [
+    "適合。",
+    "適合。",
+    "適合。",
+    "**不適合（本題答案）**。會讓多尿更嚴重。"
+   ],
+   "explain": "考點：vaptan。"
+  },
+  {
+   "id": "electrolyte-disorders-fc10",
+   "type": "single",
+   "tag": "SIADH",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "抗利尿激素不適當分泌症候群（SIADH）會造成下列何種電解質異常？",
+   "options": [
+    "高鈉血症",
+    "低鈉血症",
+    "高鉀血症",
+    "低鉀血症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SIADH。"
+  },
+  {
+   "id": "electrolyte-disorders-fc11",
+   "type": "single",
+   "tag": "SIADH",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "63 歲男性肺癌接受化學治療三天後，因意識不清送急診。食慾不好，有噁心但無嘔吐；體溫 36.8°C、血壓 124/75、脈搏 78；除對時空有錯亂及嗜睡外，神經學檢查無異常，下肢無水腫。尿素氮 18、尿酸 2.5、血糖 108 mg/dL；Na⁺ 118、K⁺ 3.5、Cl⁻ 79、free calcium 2.4 mmol/L；尿滲透壓 290。下列敘述何者錯誤？",
+   "options": [
+    "血漿滲透壓估算約 250",
+    "病人的抗利尿激素是沒有分泌的",
+    "病人應限制水分攝取",
+    "用高濃度食鹽水靜脈輸注時，應每 2 小時監測血鈉，超過 130 就應停止"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。SIADH 是 ADH 分泌過多或功能過強。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：小細胞肺癌、化療（cyclophosphamide）。"
+  },
+  {
+   "id": "electrolyte-disorders-fc12",
+   "type": "single",
+   "tag": "低血鈉的表現、治療與 ODS",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "75 歲女性最近 1 個月食慾不振、全身虛弱，有高血壓及糖尿病約 10 年，上星期門診與此次急診都發現低血鈉。下列敘述何者最不適當？",
+   "options": [
+    "須做血糖評估，以排除高血糖導致的低血鈉",
+    "全身水腫時，應考慮與心衰竭、腎臟疾病有關",
+    "血液鈉離子小於 130 mEq/L，緊急處置必須包含靜脈滴注 3% hypertonic saline",
+    "嚴重低血鈉補充時，上升速度不可超過每 24 小時 6 mEq"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**最不適當（本題答案）**。只有中重度神經症狀才用 3% NaCl。",
+    "正確。"
+   ],
+   "explain": "考點：3% NaCl 100 mL bolus，總共升 4–6 mM。"
+  },
+  {
+   "id": "electrolyte-disorders-fc13",
+   "type": "single",
+   "tag": "低血鈉的表現、治療與 ODS",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "60 歲婦女因意識不清和倦怠住院，有糖尿病長期服用 metformin，去年診斷小細胞肺癌仍在治療。血壓 136/80、脈搏 76，無水腫，深部肌腱反射對稱性減弱。血鈉 108、鉀 3.8、HCO₃⁻ 24、尿素氮 5、肌酸酐 0.5，血漿滲透壓 220、尿滲透壓 400。若太快校正此病人之電解質異常，最擔心發生下列何種併發症？",
+   "options": [
+    "反彈性高血糖",
+    "滲透性大腦去髓鞘症候群",
+    "肺水腫",
+    "腦水腫"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。低血鈉本身才造成腦水腫。"
+   ],
+   "explain": "考點：ODS 高風險——酗酒、營養不良、低血鉀、肝移植。"
+  },
+  {
+   "id": "electrolyte-disorders-fc14",
+   "type": "single",
+   "tag": "高血鈉：原因、表現與補水",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "35 歲男性因意識不清送急診，血鈉 160 mEq/L（參考值 135–145）。有關高血鈉的處理，下列何者最適當？",
+   "options": [
+    "估算全身水量：女性是體重的 60%，男性是體重的 50%",
+    "體重 70 公斤，free water 缺乏量約 5,000 c.c.",
+    "不易感知的水分流失約 5 mL/kg/day",
+    "血鈉的矯正值不超過 10 mM/day，以避免腦部水腫"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。男 60%、女 50%。",
+    "錯。約 6 L。",
+    "錯。約 2.5 mL/kg/天。",
+    "**正確**。"
+   ],
+   "explain": "考點：自由水缺乏 = TBW × [(Na⁺ − 140) / 140]。"
+  },
+  {
+   "id": "electrolyte-disorders-fc15",
+   "type": "single",
+   "tag": "多尿與尿崩症",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "病人主訴頻尿，每次尿量都很多，未使用利尿劑。24 小時尿液：總尿量 3,500 mL/day、urine osmolality 450 mOsm/L。最符合下列哪一種多尿症？",
+   "options": [
+    "solute diuresis",
+    "primary polydipsia",
+    "central diabetes insipidus",
+    "nephrogenic diabetes insipidus"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。尿滲透壓 > 300。",
+    "錯。< 100。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：多尿 > 3 L/天，先看尿滲透壓。"
+  },
+  {
+   "id": "electrolyte-disorders-fc16",
+   "type": "single",
+   "tag": "多尿與尿崩症",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "20 歲男性有嚴重多尿。禁水 4 小時後尿滲透壓沒有明顯上升，注射 desmopressin（DDAVP）後尿滲透壓亦沒有明顯上升，最可能的診斷？",
+   "options": [
+    "正常",
+    "精神性多尿症",
+    "中樞性尿崩症",
+    "腎性尿崩症"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。DDAVP 後會上升。",
+    "**正確**。"
+   ],
+   "explain": "考點：腎性 → thiazide、治療原因。"
+  },
+  {
+   "id": "electrolyte-disorders-fc17",
+   "type": "single",
+   "tag": "多尿與尿崩症",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "26 歲女性最近一週多喝和多尿，體重 50 公斤，血液 osmolality 290、Na 140、K 3.8，尿液 osmolality 200。限水試驗 2 小時後體重 47 公斤、尿液 osmolality 290；給 DDAVP 後 2 小時內最高尿 osmolality 320。下列敘述何者最正確？",
+   "options": [
+    "最可能的診斷是原發性多飲症",
+    "治療使用限水",
+    "治療使用 thiazides",
+    "最可能的診斷是中樞型尿崩症"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。原發性多飲限水後應可 ≥ 600。",
+    "錯。",
+    "**正確**。腎性尿崩症 → thiazide。",
+    "錯。DDAVP 只微升。"
+   ],
+   "explain": "考點：腎性尿崩症原因——高血鈣、鋰鹽。"
+  },
+  {
+   "id": "electrolyte-disorders-fc18",
+   "type": "single",
+   "tag": "多尿與尿崩症",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "35 歲女性因多尿就醫。限水前血漿滲透壓 288（normal 282–295）、尿滲透壓 250；限水 6 小時後血漿 298、尿 300；皮下注射 Pitressin 5 單位 1 小時後，血漿 290、尿 550。最可能的診斷？",
+   "options": [
+    "腦下垂體部分 ADH 分泌不足",
+    "腦下垂體全部 ADH 分泌不足",
+    "心理性飲水過量",
+    "腎原性尿崩症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。DDAVP 後 300 → 550，上升 > 50%。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：> 50% 中樞性、< 10% 腎性、10–50% 部分型。"
+  },
+  {
+   "id": "electrolyte-disorders-n01",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "自編",
+   "stem": "（改寫自 FC 111 年）ADH 作用在哪些腎小管部位增加水的通透性？",
+   "options": [
+    "遠端小管與集尿管",
+    "近端小管",
+    "Henle 氏環下行枝",
+    "Henle 氏環上行枝粗段",
+    "腎絲球"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。V2 受體 → aquaporin-2。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ADH 作用部位。"
+  },
+  {
+   "id": "electrolyte-disorders-i01",
+   "type": "single",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖低血鈉診斷流程，低張性低血鈉、臨床低血容、尿鈉 < 20，最可能？",
+   "options": [
+    "腎外流失（嘔吐、腹瀉、燒傷）",
+    "利尿劑",
+    "醛固酮缺乏",
+    "SIADH",
+    "心衰竭"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。腎臟流失尿鈉 > 20。",
+    "錯。腎臟流失。",
+    "錯。正常容積。",
+    "錯。高血容。"
+   ],
+   "explain": "考點：低血容 → 0.9% NS。\n**看圖**：先評估容積，再用**尿鈉（UNa）**分支：\n- **低血容**（總水 ↓、總鈉 ↓↓）：UNa > 20 → **腎臟流失**（利尿劑、礦物皮質素缺乏、失鹽性腎病、RTA/代謝性鹼中毒的重碳酸尿、酮尿、滲透性利尿、**cerebral salt wasting**）；UNa < 20 → **腎外流失**（嘔吐、腹瀉、第三空間、燒傷、胰臟炎）\n- **正常容積**（總水 ↑、總鈉不變）：UNa > 20 → **糖皮質素缺乏、甲狀腺低下、壓力、藥物、SIADH**\n- **高血容**（總水 ↑↑、總鈉 ↑）：UNa > 20 → **腎衰竭**；UNa < 20 → **腎病症候群、肝硬化、心衰竭**",
+   "img": [
+    {
+     "src": "figures/electrolyte-disorders/h56-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "electrolyte-disorders-i02",
+   "type": "single",
+   "tag": "高血鈉：原因、表現與補水",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖高血鈉診斷流程，尿量多、尿滲透壓低（< 300），最可能？",
+   "options": [
+    "尿崩症",
+    "無感性流失",
+    "給太多高張鈉",
+    "滲透性腹瀉",
+    "口渴感差的老人"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：已經高血鈉的病人不可做限水試驗。\n**看圖**：① **ECF 容積增加** → 給了太多高張 NaCl 或 NaHCO₃\n② 容積沒增加 → **有沒有排出「少量、最大濃縮」的尿**？\n- 有（尿量 < 500 mL/d、**Uosm > 800**）→ 腎臟正常反應 → **腎外失水**（無感性、腸胃道）或之前的腎臟失水\n- 沒有 → 看**每日尿溶質排泄量**：**> 750 mOsm/d** → **利尿劑、滲透性利尿**；否則是水利尿 → **DDAVP 試驗**：尿滲透壓上升 → **Central DI**；不變 → **Nephrogenic DI**",
+   "img": [
+    {
+     "src": "figures/electrolyte-disorders/h56-6.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "electrolyte-disorders-i03",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖 vasopressin 調控集尿管的機轉，AVP 結合哪個受體使哪種通道插入管腔膜？",
+   "options": [
+    "V2 受體 → aquaporin-2",
+    "V1 受體 → ENaC",
+    "V2 受體 → ROMK",
+    "V1 受體 → aquaporin-1",
+    "MR → aquaporin-2"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ADH 作用部位。\n**看圖**：AVP 結合基底側的 **V2 receptor** → adenylyl cyclase → cAMP → PKA → 把裝著 **aquaporin-2** 的小泡插入管腔側細胞膜 → 水經 AQP2 進入細胞、再經基底側 AQP3/4 回到血液。",
+   "img": [
+    {
+     "src": "figures/electrolyte-disorders/h56-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "electrolyte-disorders-n02",
+   "type": "single",
+   "tag": "SIADH",
+   "sec": 3,
+   "source": "自編",
+   "stem": "SIADH 的診斷條件，何者錯誤？",
+   "options": [
+    "尿酸通常偏高",
+    "Posm < 275",
+    "尿滲透壓 > 100",
+    "尿鈉 > 30",
+    "臨床正常容積"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。尿酸 < 4。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：先排除甲狀腺低下、腎上腺不足、利尿劑。"
+  },
+  {
+   "id": "electrolyte-disorders-n03",
+   "type": "single",
+   "tag": "低血鈉的表現、治療與 ODS",
+   "sec": 4,
+   "source": "自編",
+   "stem": "酗酒營養不良病人低血鈉 110，第一天升到 124，最該做？",
+   "options": [
+    "DDAVP＋D5W 把血鈉拉回",
+    "繼續 3% NaCl",
+    "限水",
+    "給 vaptan",
+    "不需處理"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。矯正過快，ODS 高風險。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：第一個 24 小時升 < 6–8 mM。"
+  },
+  {
+   "id": "electrolyte-disorders-c01",
+   "type": "case",
+   "tag": "SIADH",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：癌症病人意識改變",
+   "stem": "65 歲小細胞肺癌男性嗜睡、抽搐一次。Na 112，Posm 240，尿滲透壓 450，尿鈉 50，無水腫，TSH 與 cortisol 正常。",
+   "steps": [
+    {
+     "stem": "診斷？",
+     "options": [
+      "SIADH",
+      "低血容低血鈉",
+      "假性低血鈉",
+      "心衰竭",
+      "尿崩症"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "低張、尿濃、尿鈉高、正常容積。"
+    },
+    {
+     "stem": "有抽搐，立即處置？",
+     "options": [
+      "3% NaCl 100 mL bolus，總共升 4–6 mM",
+      "限水即可",
+      "0.9% NS 大量",
+      "D5W",
+      "不處理"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "中重度神經症狀才用 3%。"
+    },
+    {
+     "stem": "穩定後長期處置？",
+     "options": [
+      "限水，效果差加口服鹽或 loop diuretic，或 vaptan",
+      "大量喝水",
+      "thiazide",
+      "DDAVP",
+      "高張鹽水長期滴注"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。會更低鈉。",
+      "錯。"
+     ],
+     "explain": "SIADH 治療。"
+    }
+   ]
+  },
+  {
+   "id": "electrolyte-disorders-f01",
+   "type": "flash",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "滲透壓與 ADH？",
+   "back": "Posm ≈ **2Na + 糖/18 + BUN/2.8**；ADH 最重要調控：**下視丘滲透壓感受器**；作用**遠端小管與集尿管**；TBW 男 60%、女 50%。"
+  },
+  {
+   "id": "electrolyte-disorders-f02",
+   "type": "flash",
+   "tag": "低血鈉",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "低血鈉分類？",
+   "back": "先 Posm；**低血容**：腎外（尿鈉 < 20）、腎（> 20）→ NS；**高血容**：HF、肝硬化、腎病（尿鈉 < 20）；**正常**：SIADH、甲低、腎上腺不足。"
+  },
+  {
+   "id": "electrolyte-disorders-f03",
+   "type": "flash",
+   "tag": "低血鈉的表現、治療與 ODS",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "低血鈉治療速度？",
+   "back": "**中重度神經症狀 → 3% NaCl**，升 4–6 即可；慢性第一天 **< 6–8**；過快 → **ODS** → DDAVP＋D5W。"
+  },
+  {
+   "id": "electrolyte-disorders-f04",
+   "type": "flash",
+   "tag": "高血鈉：原因、表現與補水",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "高血鈉？",
+   "back": "自由水缺乏 = TBW ×（Na − 140）/140；**≤ 10 mM/天**；口服水或 D5W；無感性 2.5 mL/kg/天。"
+  },
+  {
+   "id": "electrolyte-disorders-f05",
+   "type": "flash",
+   "tag": "多尿與尿崩症",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "多尿鑑別？",
+   "back": "尿滲透壓 **> 300 溶質性**、**< 100 原發性多飲**；DDAVP **> 50% 中樞**（DDAVP）、**< 10% 腎性**（thiazide）。"
+  }
+ ]
+}

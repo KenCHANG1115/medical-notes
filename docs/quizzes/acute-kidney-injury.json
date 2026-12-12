@@ -1,0 +1,621 @@
+{
+ "id": "acute-kidney-injury",
+ "note": "acute-kidney-injury",
+ "title": "Acute Kidney Injury (一)：診斷、分類與處置",
+ "version": 1,
+ "questions": [
+  {
+   "id": "acute-kidney-injury-fc1",
+   "type": "single",
+   "tag": "定義與分期",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "依照 2012 年 KDIGO 準則，下列診斷急性腎損傷之定義何者錯誤？",
+   "options": [
+    "血清肌酸酐值於 48 小時內上升幅度 ≥ 0.3 mg/dL",
+    "血清肌酸酐值於 5 天內上升幅度 ≥ 25%",
+    "血清肌酸酐值於一星期內上升幅度 ≥ 50%",
+    "尿液每小時之排出量少於 0.5 mL/kg，並持續 6 小時"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。是 7 天內上升到基線的 1.5 倍（上升 50%）。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：KDIGO——48 小時 ≥ 0.3、7 天 ≥ 1.5 倍、尿量 < 0.5 mL/kg/h × 6 小時。"
+  },
+  {
+   "id": "acute-kidney-injury-fc2",
+   "type": "single",
+   "tag": "定義與分期",
+   "sec": 1,
+   "source": "FC 95 年",
+   "stem": "一位 75 歲女性，體重 60 kg，serum creatinine 3 mg/dL，她的 estimated GFR 約為多少 mL/min？",
+   "options": [
+    "45",
+    "35",
+    "25",
+    "15"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。(140 − 75) × 60 ÷ (72 × 3) × 0.85 ≈ 15。"
+   ],
+   "explain": "考點：Cockcroft-Gault，女性 × 0.85。"
+  },
+  {
+   "id": "acute-kidney-injury-fc3",
+   "type": "single",
+   "tag": "GFR 的調控",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關腎小管-腎絲球回饋機轉（tubuloglomerular feedback, TGF），下列敘述何者正確？",
+   "options": [
+    "藉由出球小動脈的反射性血管收縮或擴張來調節 GFR",
+    "藉由 Henle 氏環上行枝粗段管腔膜上的緻密斑細胞來感應腎小管內 NaCl 濃度",
+    "當過高的 GFR 使流經緻密斑的 NaCl 濃度過高時，會誘發出球小動脈收縮，使 GFR 下降至正常",
+    "NaCl 再吸收增加時，ADP 是緻密斑細胞釋放出來的訊號"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。肌源性反射，作用在入球。",
+    "**正確**。",
+    "錯。收縮的是入球小動脈。",
+    "錯。訊號是 ATP／adenosine。"
+   ],
+   "explain": "考點：TGF 感受器在上行枝粗段的緻密斑。"
+  },
+  {
+   "id": "acute-kidney-injury-fc5",
+   "type": "single",
+   "tag": "腎前性 AKI",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "有關 angiotensin-converting enzyme inhibitors 的腎臟保護作用，下列何者錯誤？",
+   "options": [
+    "可以降低血壓",
+    "可以降低蛋白尿",
+    "可以增加腎絲球過濾速率",
+    "可以降低出球小動脈的壓力"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。出球放鬆 → 腎絲球內壓下降 → GFR 會先下降。",
+    "正確。"
+   ],
+   "explain": "考點：ACEI 腎保護——降血壓、降蛋白尿、降腎絲球內壓。"
+  },
+  {
+   "id": "acute-kidney-injury-fc6",
+   "type": "single",
+   "tag": "腎前性 AKI",
+   "sec": 4,
+   "source": "FC 99 年",
+   "stem": "下列情況使用血管張力素受器阻斷劑（ARB），何者最容易引起急性腎衰竭？",
+   "options": [
+    "合併使用利尿劑",
+    "鬱血性心臟衰竭",
+    "原發性皮質醛酮症",
+    "雙側腎動脈狹窄"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。GFR 完全靠出球小動脈收縮撐住。"
+   ],
+   "explain": "考點：雙側（或單一腎）腎動脈狹窄。"
+  },
+  {
+   "id": "acute-kidney-injury-fc7",
+   "type": "single",
+   "tag": "腎前性 AKI",
+   "sec": 4,
+   "source": "FC 99 年",
+   "stem": "下列哪一種藥物引起的急性腎衰竭，其機轉和其他三者不同？",
+   "options": [
+    "captopril",
+    "valsartan",
+    "gentamicin",
+    "indomethacin"
+   ],
+   "answer": 2,
+   "why": [
+    "腎血管。",
+    "腎血管。",
+    "**不同（本題答案）**。Aminoglycoside 直接造成腎小管壞死。",
+    "腎血管：入球收縮。"
+   ],
+   "explain": "考點：NSAID 拆掉入球擴張、ACEI／ARB 拆掉出球收縮。"
+  },
+  {
+   "id": "acute-kidney-injury-fc8",
+   "type": "single",
+   "tag": "腎前性 AKI",
+   "sec": 4,
+   "source": "FC 99 年",
+   "stem": "一位 69 歲糖尿病病人，血清肌酸酐 2.3 mg/dL，醫師最近加了一項降血壓藥，2 週後肌酸酐上升至 4.5 mg/dL，最可能是哪一類藥物？",
+   "options": [
+    "ACE inhibitors",
+    "β-blockers",
+    "calcium channel blockers",
+    "α-blockers"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：慢性腎病或糖尿病病人新加 ACEI 後 Cr 大幅上升 → 先想 ACEI。"
+  },
+  {
+   "id": "acute-kidney-injury-fc9",
+   "type": "single",
+   "tag": "腎前性 AKI",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "下列藥物可能引起急性腎臟損傷，主要作用是腎血管的影響，何者例外？",
+   "options": [
+    "NSAID",
+    "ACE inhibitors",
+    "含鉑的抗癌製劑（如 cisplatin）",
+    "腎素抑制劑"
+   ],
+   "answer": 2,
+   "why": [
+    "腎血管。",
+    "腎血管。",
+    "**例外（本題答案）**。Cisplatin 造成 ATN。",
+    "腎血管。"
+   ],
+   "explain": "考點：作用在腎血管——NSAID、ACEI、ARB、renin 抑制劑。"
+  },
+  {
+   "id": "acute-kidney-injury-fc10",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "一位 40 歲病人原本腎功能正常，血清 creatinine 在 48 小時內上升至 2.5 mg/dL，下列何種狀況最可判斷傾向內生性急性腎損傷？",
+   "options": [
+    "FeNa < 1%",
+    "尿液滲透壓 > 500 mOsm/L",
+    "BUN/Cr > 20",
+    "尿沉渣可見顆粒性圓柱體"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。支持腎前性。",
+    "錯。支持腎前性。",
+    "錯。支持腎前性。",
+    "**正確**。顆粒性圓柱體（muddy brown）= ATN。"
+   ],
+   "explain": "考點：腎前性 FeNa < 1%、BUN/Cr > 20、尿滲透壓 > 500。"
+  },
+  {
+   "id": "acute-kidney-injury-fc11",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "一位 40 歲病人原來腎功能正常，現血肌酸酐上升至 2.1 mg/dL，下列何種狀況最可判斷傾向腎因性而不是腎前性急性腎衰竭？",
+   "options": [
+    "尿中出現透明圓柱體",
+    "BUN 48 mg/dL",
+    "尿鈉濃度 8 mmol/L",
+    "FeNa 為 2%"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。透明圓柱體是腎前性。",
+    "錯。",
+    "錯。尿鈉 < 20 是腎前性。",
+    "**正確**。FeNa > 1%。"
+   ],
+   "explain": "考點：ATN——FeNa > 1%、尿鈉 > 40。"
+  },
+  {
+   "id": "acute-kidney-injury-fc12",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "下列何種檢查結果代表病人可能有腎前性氮血症？",
+   "options": [
+    "BUN/Pcr < 10:1",
+    "尿鈉 > 40 meq/L",
+    "尿滲透壓 < 350 mOsm/kg H₂O",
+    "Ucr/Pcr > 40"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。ATN。",
+    "錯。ATN。",
+    "**正確**。"
+   ],
+   "explain": "考點：Ucr/Pcr > 40 = 腎前性。"
+  },
+  {
+   "id": "acute-kidney-injury-fc13",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "針對嘔吐導致急性腎損傷的病人，欲區分 prerenal 或 intrinsic 病因，下列何項指標最為適合？",
+   "options": [
+    "FeNa",
+    "urine-to-plasma urea ratio",
+    "fractional excretion of chloride",
+    "urine osmolality"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。嘔吐時不準。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：代謝性鹼中毒時 HCO₃⁻ 以 NaHCO₃ 排出，把鈉帶走 → FeNa 不準 → 看 FeCl。"
+  },
+  {
+   "id": "acute-kidney-injury-fc14",
+   "type": "single",
+   "tag": "處置與緊急透析（AEIOU）",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "關於急性腎損傷處置的敘述，下列何者錯誤？",
+   "options": [
+    "非出血性休克病人的靜脈輸液，建議使用等張晶體溶液",
+    "建議重症病人以低蛋白飲食來延緩透析",
+    "在體液容積足夠的情況下，furosemide stress test 能夠作為急性腎損傷惡化的預測工具",
+    "不建議使用低劑量 dopamine 來預防急性腎損傷"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。AKI 蛋白質不要過度限制（0.8–1.7 g/kg/天）。",
+    "正確。",
+    "正確：低劑量 dopamine 無效。"
+   ],
+   "explain": "考點：等張晶體液、MAP > 65。"
+  },
+  {
+   "id": "acute-kidney-injury-fc15",
+   "type": "single",
+   "tag": "處置與緊急透析（AEIOU）",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "下列有關需緊急血液透析的適應症，何者最不適當？",
+   "options": [
+    "經藥物治療無效的高血鉀症",
+    "急性肺水腫且合併對利尿劑無反應的寡尿",
+    "碳酸氫鈉無法矯正的代謝性酸血症",
+    "腎絲球過濾率 6 mL/min/1.73 m² 之慢性腎臟病患者，不論有無尿毒症狀"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。只看 GFR 數字、沒有症狀不是緊急透析適應症。"
+   ],
+   "explain": "考點：AEIOU。"
+  },
+  {
+   "id": "acute-kidney-injury-n01",
+   "type": "single",
+   "tag": "處置與緊急透析（AEIOU）",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 96 年）AKI 病人下列何組皆為緊急透析適應症？①急性肺水腫 ②嚴重高血鉀 ③尿毒性心包膜炎 ④BUN/Cr > 80/5 ⑤24 小時尿量 < 300 mL",
+   "options": [
+    "①②③",
+    "①②③④⑤",
+    "④⑤",
+    "①④",
+    "②⑤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。④⑤ 單看數字或尿量不是。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：利尿劑無效的體液過多、內科無效的高血鉀與酸中毒、中毒、尿毒症狀。"
+  },
+  {
+   "id": "acute-kidney-injury-n02",
+   "type": "single",
+   "tag": "GFR 的調控",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 105 年）GFR 自主調節，何者正確？",
+   "options": [
+    "肌源性反射與 TGF 都作用在入球小動脈",
+    "肌源性反射作用在出球小動脈",
+    "TGF 作用在出球小動脈",
+    "Ang II 優先收縮入球小動脈",
+    "前列腺素收縮入球小動脈"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。優先收縮出球。",
+    "錯。前列腺素擴張入球。"
+   ],
+   "explain": "考點：肌源性最快、Ang II 最慢。"
+  },
+  {
+   "id": "acute-kidney-injury-i01",
+   "type": "single",
+   "tag": "GFR 的調控",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖，有效循環量下降的老人同時服用 NSAID 與 ACEI，GFR 為什麼會掉？",
+   "options": [
+    "NSAID 使入球無法擴張、ACEI 使出球無法收縮",
+    "NSAID 使出球收縮",
+    "ACEI 使入球收縮",
+    "兩者都直接造成腎小管壞死",
+    "兩者都增加腎絲球內壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：再加上利尿劑 = triple whammy。\n**看圖**：四格圖，看箭頭粗細（血流）與黃色框（調節因子）：\n- **A 正常**：入球、出球阻力平衡 → GFR 正常\n- **B 灌流壓下降**：前列腺素↑讓**入球擴張**、Ang II↑讓**出球收縮** → 腎絲球內壓撐住 → **GFR 仍正常**\n- **C 加上 NSAID**：前列腺素被抑制 → **入球無法擴張** → 進來的血不夠 → **GFR 下降**\n- **D 加上 ACEi/ARB**：Ang II 作用被阻斷 → **出球無法收縮** → 壓力「漏掉」→ **GFR 下降**",
+   "img": [
+    {
+     "src": "figures/acute-kidney-injury/h321-2.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "acute-kidney-injury-i02",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖 AKI 尿沉渣判讀，尿液出現 WBC cast，最可能的類別？",
+   "options": [
+    "間質性腎炎、腎盂腎炎",
+    "腎前性",
+    "腎後性",
+    "ATN",
+    "結晶性腎病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沉渣正常。",
+    "錯。沉渣正常。",
+    "錯。顆粒性圓柱體。",
+    "錯。"
+   ],
+   "explain": "考點：沉渣正常 → 腎前、腎後、血管性。\n**看圖**：先分「**正常或幾乎正常**」vs「**異常**」：\n- **沉渣乾淨（或只有 hyaline cast）**：腎前性、腎後性、**血管性**（腎動脈血栓/栓塞、入球前血管炎、HUS/TTP、硬皮症腎危象）——血管性 AKI 的尿可以很乾淨！\n- **RBC / RBC cast**：GN、血管炎、惡性高血壓、TMA\n- **WBC / WBC cast**：間質性腎炎、腎盂腎炎、GN、移植排斥、惡性浸潤\n- **腎小管上皮細胞 / 上皮細胞 cast / 色素 cast**：**ATN**、肌紅素尿、血紅素尿\n- **Granular cast**：ATN、GN、血管炎、小管間質性腎炎\n- **嗜酸性球尿**：AIN、膽固醇栓塞、腎盂腎炎、膀胱炎、GN（特異性差）\n- **結晶尿**：尿酸（TLS）、**草酸鈣（乙二醇中毒）**、藥物（acyclovir、indinavir、sulfadiazine、amoxicillin）",
+   "img": [
+    {
+     "src": "figures/acute-kidney-injury/h321-6.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "acute-kidney-injury-i03",
+   "type": "single",
+   "tag": "腎後性 AKI（阻塞性）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖腎後性 AKI 的阻塞部位，最常見的部位與住院病人第一件事？",
+   "options": [
+    "膀胱頸（攝護腺肥大）；檢查 Foley 有沒有塞住",
+    "單側輸尿管結石；立刻手術",
+    "腎盂；不用處理",
+    "尿道；做 CT",
+    "後腹膜；切片"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。要雙側才會 AKI。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：尿量正常不能排除部分阻塞；解除後注意阻塞後利尿。\n**看圖**：從上到下三個層次：\n- **輸尿管 / 腎盂**（上方黃框）：**結石、血塊、外部壓迫、腫瘤、後腹膜纖維化**——必須**雙側**才會造成 AKI\n- **膀胱頸 / 攝護腺**（中間）：**攝護腺肥大、血塊、癌症**——**最常見**的腎後性原因，一處阻塞就影響兩側\n- **尿道**（下方）：**狹窄、Foley 導尿管阻塞**",
+   "img": [
+    {
+     "src": "figures/acute-kidney-injury/h321-5.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "acute-kidney-injury-i04",
+   "type": "single",
+   "tag": "GFR 的調控",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖為腎元與近腎絲球複合體。分泌 renin 的是？",
+   "options": [
+    "入球小動脈壁上的顆粒細胞",
+    "緻密斑",
+    "足細胞",
+    "近端小管",
+    "集尿管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。緻密斑是 TGF 的 NaCl 感受器。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TGF 感受器在上行枝粗段，作用在入球小動脈。\n**看圖**：左邊是整個腎元，方框放大成右圖。**入球小動脈**（Afferent，下方）進入腎絲球，**出球小動脈**（Efferent，上方）離開。\n- **緻密斑 (macula densa)**：Henle 氏環上行枝的細胞，貼在入球與出球小動脈之間 → 感應 NaCl，是 **TGF 的感受器**\n- **顆粒細胞 (granular cells)**：入球小動脈壁上特化的平滑肌細胞 → **分泌 renin**",
+   "img": [
+    {
+     "src": "figures/acute-kidney-injury/fc-jg-complex.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "acute-kidney-injury-n03",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "自編",
+   "stem": "用過 furosemide 的病人要分辨腎前性或 ATN，應看？",
+   "options": [
+    "FEUrea < 35% 支持腎前性",
+    "FeNa",
+    "尿量",
+    "BUN 單值",
+    "尿比重"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。利尿劑會讓 FeNa 不準。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腎因性卻 FeNa < 1%——早期敗血症、顯影劑、橫紋肌溶解、早期 GN。"
+  },
+  {
+   "id": "acute-kidney-injury-c01",
+   "type": "case",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：住院病人 Cr 上升",
+   "stem": "78 歲男性肺炎住院第 3 天，Cr 從 1.0 升到 2.2，留置 Foley，尿量少。",
+   "steps": [
+    {
+     "stem": "第一件事？",
+     "options": [
+      "檢查 Foley 有沒有塞住、排除阻塞",
+      "立即透析",
+      "給低劑量 dopamine",
+      "腎臟切片",
+      "限制蛋白質"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。無效。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "先排除腎後性。"
+    },
+    {
+     "stem": "Foley 通暢、超音波無水腎。BUN/Cr 30，FeNa 0.4%，尿沉渣正常。最可能？",
+     "options": [
+      "腎前性",
+      "ATN",
+      "間質性腎炎",
+      "GN",
+      "腎後性"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "FeNa < 1%、BUN/Cr > 20。"
+    },
+    {
+     "stem": "處置？",
+     "options": [
+      "等張晶體液，停腎毒性藥物，依腎功能調藥",
+      "加 NSAID 退燒",
+      "加 ACEI",
+      "給低劑量 dopamine",
+      "立即 CRRT"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "診斷靠恢復灌流後腎功能回來。"
+    }
+   ]
+  },
+  {
+   "id": "acute-kidney-injury-f01",
+   "type": "flash",
+   "tag": "定義與分期",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "KDIGO AKI？",
+   "back": "SCr **48 h ≥ 0.3**、**7 天 ≥ 1.5 倍**、尿量 **< 0.5 mL/kg/h × 6 h**；Cockcroft-Gault 女性 × 0.85。"
+  },
+  {
+   "id": "acute-kidney-injury-f02",
+   "type": "flash",
+   "tag": "GFR 的調控",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "GFR 自調？",
+   "back": "**肌源性、TGF → 入球**（緻密斑、ATP／adenosine）；**Ang II → 優先出球**；NSAID 拆入球、ACEI 拆出球。"
+  },
+  {
+   "id": "acute-kidney-injury-f03",
+   "type": "flash",
+   "tag": "診斷工具箱",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "腎前性 vs ATN？",
+   "back": "**腎前**：FeNa < 1%、BUN/Cr > 20、Uosm > 500、Ucr/Pcr > 40、hyaline；**ATN**：FeNa > 1%、muddy brown；利尿劑 → FEUrea；嘔吐 → FeCl。"
+  },
+  {
+   "id": "acute-kidney-injury-f04",
+   "type": "flash",
+   "tag": "腎後性 AKI（阻塞性）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "腎後性 AKI？",
+   "back": "要**雙側**；**膀胱頸**最常見；住院先查 **Foley**；尿量正常不能排除；阻塞後利尿。"
+  },
+  {
+   "id": "acute-kidney-injury-f05",
+   "type": "flash",
+   "tag": "處置與緊急透析（AEIOU）",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "緊急透析 AEIOU？",
+   "back": "**酸、電解質（K）、中毒、體液過多、尿毒症狀**；**只看 GFR 數字不是**；不穩 → CRRT；低劑量 dopamine 無效。"
+  }
+ ]
+}

@@ -692,6 +692,105 @@
     "case": 1,
     "flash": 5
    }
+  },
+  {
+   "id": "nephritic-syndrome",
+   "note": "nephritic-syndrome",
+   "title": "Nephritic Syndrome (腎炎症候群)",
+   "counts": {
+    "fc": 13,
+    "single": 19,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "nephrotic-syndrome",
+   "note": "nephrotic-syndrome",
+   "title": "Nephrotic Syndrome (腎病症候群)",
+   "counts": {
+    "fc": 9,
+    "single": 15,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "acute-kidney-injury",
+   "note": "acute-kidney-injury",
+   "title": "Acute Kidney Injury (一)：診斷、分類與處置",
+   "counts": {
+    "fc": 14,
+    "single": 21,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "aki-intrinsic",
+   "note": "aki-intrinsic",
+   "title": "Acute Kidney Injury (二)：腎因性 AKI 各論",
+   "counts": {
+    "fc": 20,
+    "single": 26,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "chronic-kidney-disease",
+   "note": "chronic-kidney-disease",
+   "title": "Chronic Kidney Disease (慢性腎臟病)",
+   "counts": {
+    "fc": 19,
+    "single": 26,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "dialysis-transplantation",
+   "note": "dialysis-transplantation",
+   "title": "Dialysis and Kidney Transplantation (透析與腎移植)",
+   "counts": {
+    "fc": 20,
+    "single": 26,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "acid-base-disorders",
+   "note": "acid-base-disorders",
+   "title": "Acid-Base Disorders (酸鹼平衡異常)",
+   "counts": {
+    "fc": 13,
+    "single": 19,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "electrolyte-disorders",
+   "note": "electrolyte-disorders",
+   "title": "Electrolyte Disorders (一)：鈉與水",
+   "counts": {
+    "fc": 17,
+    "single": 23,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "electrolytes-k-ca",
+   "note": "electrolytes-k-ca",
+   "title": "Electrolyte Disorders (二)：鉀、鈣、鎂、磷",
+   "counts": {
+    "fc": 25,
+    "single": 31,
+    "case": 1,
+    "flash": 6
+   }
   }
  ]
 }

@@ -1,0 +1,563 @@
+{
+ "id": "acid-base-disorders",
+ "note": "acid-base-disorders",
+ "title": "Acid-Base Disorders (酸鹼平衡異常)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "acid-base-disorders-fc1",
+   "type": "single",
+   "tag": "總覽：酸鹼生理與正常值",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "腎絲球過濾液中大部分的重碳酸離子（HCO₃⁻）在腎小管何處再吸收？",
+   "options": [
+    "近端腎小管",
+    "亨利氏環粗上升支",
+    "遠端腎小管",
+    "集尿小管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腎臟管 HCO₃⁻、肺管 CO₂。"
+  },
+  {
+   "id": "acid-base-disorders-fc2",
+   "type": "single",
+   "tag": "ABG 判讀七步驟（工具箱）",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "血陰離子隙（blood anion gap）是反應下列何項離子的多寡？",
+   "options": [
+    "未測量之陽離子",
+    "鈉離子 + 鉀離子",
+    "未測量之陰離子",
+    "重碳酸離子 + 氯離子"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：AG = Na⁺ − (Cl⁻ + HCO₃⁻)，正常約 10；低白蛋白要校正。"
+  },
+  {
+   "id": "acid-base-disorders-fc3",
+   "type": "single",
+   "tag": "ABG 判讀七步驟（工具箱）",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "一位病人血液氣體分析顯示 pH 7.51、PaCO₂ 49 mmHg、HCO₃⁻ 38 mmol/L，下列何者正確？",
+   "options": [
+    "代謝性酸中毒",
+    "代謝性鹼中毒",
+    "呼吸性酸中毒",
+    "呼吸性鹼中毒"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。pH 偏鹼、HCO₃⁻ 上升；預期 PaCO₂ ≈ 38 + 15 = 53，實際 49 大致符合。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：代謝性異常 → PaCO₂ 同方向代償。"
+  },
+  {
+   "id": "acid-base-disorders-fc4",
+   "type": "single",
+   "tag": "高 AG 代謝性酸中毒",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "下列何者不是高陰離子間隙代謝性酸中毒的原因？",
+   "options": [
+    "lactic acidosis",
+    "ketoacidosis",
+    "diarrhea",
+    "salicylate intoxication"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。腹瀉是正常 AG。",
+    "是。"
+   ],
+   "explain": "考點：乳酸、酮酸、有毒醇類、水楊酸、晚期腎衰竭。"
+  },
+  {
+   "id": "acid-base-disorders-fc5",
+   "type": "single",
+   "tag": "正常 AG 代謝性酸中毒（腹瀉與 RTA）",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "56 歲男性糖尿病病人因胸部不適急診，血中 creatinine 2.0 mg/dL、K⁺ 5.8、Na⁺ 139、Cl⁻ 116、HCO₃⁻ 18 mEq/L、osmolality 290；尿中 creatinine 12 mg/dL、K 9.6 mEq/dL、osmolality 580。最可能的診斷？",
+   "options": [
+    "第二型腎小管酸血症",
+    "metformin 引發酸血症",
+    "低腎素低醛固酮血症",
+    "糖尿病酮酸血症"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。高血鉀＋正常 AG 酸中毒 → 第 4 型 RTA。",
+    "錯。"
+   ],
+   "explain": "考點：Type 4 RTA 糖尿病腎病變最常見。"
+  },
+  {
+   "id": "acid-base-disorders-fc6",
+   "type": "single",
+   "tag": "正常 AG 代謝性酸中毒（腹瀉與 RTA）",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "下列有關低腎素醛固酮分泌不足症（hyporeninemic hypoaldosteronism）之特徵敘述，何者正確？",
+   "options": [
+    "代謝性鹼中毒和高鉀血症",
+    "代謝性酸中毒和高鉀血症",
+    "代謝性鹼中毒和低鉀血症",
+    "代謝性酸中毒和低鈉血症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：醛固酮留鈉排鉀排酸，功能低下 → 高鉀＋酸中毒。"
+  },
+  {
+   "id": "acid-base-disorders-fc7",
+   "type": "single",
+   "tag": "正常 AG 代謝性酸中毒（腹瀉與 RTA）",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "下列哪一個病例較符合所列之動脈血氣體分析和血清電解質？[pH 7.32、PaO₂ 110、PaCO₂ 33、HCO₃⁻ 18、Na⁺ 138、K⁺ 3.0、Cl⁻ 109]",
+   "options": [
+    "19 歲第一型糖尿病女學生因期末考熬夜，忘記注射胰島素",
+    "39 歲女性經理服用作用於遠端腎小管之利尿劑減重",
+    "59 歲第五期慢性腎臟病女性",
+    "69 歲女性腹瀉三天"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。DKA 高 AG。",
+    "錯。thiazide 造成鹼中毒。",
+    "錯。高 AG。",
+    "**正確**。AG = 11、預期 PaCO₂ 33 → 單純正常 AG 酸中毒。"
+   ],
+   "explain": "考點：腹瀉看尿 NH₄⁺ 高。"
+  },
+  {
+   "id": "acid-base-disorders-fc8",
+   "type": "single",
+   "tag": "代謝性鹼中毒",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "一位 35 歲女性因最近血壓升高來就診，生化檢查都在正常範圍內，除了血清鉀離子 2.5 mmol/L。下列哪一個診斷最不可能考慮？",
+   "options": [
+    "單側腎動脈狹窄",
+    "服用甘草",
+    "高登症候群",
+    "原發性皮質醛酮症"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。Gordon 是高血鉀。",
+    "可能。"
+   ],
+   "explain": "考點：低血鉀＋高血壓鑑別。"
+  },
+  {
+   "id": "acid-base-disorders-fc9",
+   "type": "single",
+   "tag": "代謝性鹼中毒",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "65 歲男性嘔吐不止兩天至急診，過去有十二指腸潰瘍。脈搏 124、血壓 85/50 mmHg，無黃疸或貧血。Na⁺ 132、K⁺ 2.9、Cl⁻ 85；pH 7.49、PaCO₂ 47、PaO₂ 90、HCO₃⁻ 32。下列何者最為正確？",
+   "options": [
+    "血清滲透壓應該 > 310",
+    "尿液的鉀離子應該 < 10 mmol/L",
+    "尿液的滲透壓應該 > 500",
+    "尿液氯離子應該 > 20 mmol/L"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。可能下降。",
+    "錯。鹼中毒時尿鉀高。",
+    "**正確**。脫水 → 尿濃縮。",
+    "錯。"
+   ],
+   "explain": "考點：正在吐時尿 Na⁺ 高、不能代表容積。"
+  },
+  {
+   "id": "acid-base-disorders-fc10",
+   "type": "single",
+   "tag": "代謝性鹼中毒",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "下列哪一個病例最不符合所列之動脈血氣體分析和血清電解質？[pH 7.49、PaO₂ 90、PaCO₂ 43、HCO₃⁻ 28、Na⁺ 139、K⁺ 3.0、Cl⁻ 89]",
+   "options": [
+    "長期使用利尿劑",
+    "急性腹瀉三天",
+    "原發性皮質醛酮症",
+    "噁心嘔吐兩天"
+   ],
+   "answer": 1,
+   "why": [
+    "符合。",
+    "**最不符合（本題答案）**。腹瀉是正常 AG 代謝性酸中毒。",
+    "符合。",
+    "符合。"
+   ],
+   "explain": "考點：預期 PaCO₂ = 28 + 15 = 43 → 原發代謝性鹼中毒。"
+  },
+  {
+   "id": "acid-base-disorders-fc11",
+   "type": "single",
+   "tag": "代謝性鹼中毒",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "下列哪一個病例不符合所列之動脈血氣體分析和血清電解質？[pH 7.49、PaO₂ 90、PaCO₂ 43、HCO₃⁻ 28、Na⁺ 139、K⁺ 3.0、Cl⁻ 89]",
+   "options": [
+    "40 歲最近半年發現高血壓，有時會下肢無力，血漿皮質醛固酮 38 ng/dL（正常 10–25）",
+    "37 歲女性患有 Sjögren's syndrome，腎臟超音波發現兩側腎臟的腎盂有鈣化跡象",
+    "30 歲男性因急性胰臟炎住院，給予鼻胃管引流，每天約引流出 3,000 mL",
+    "22 歲女性長期服用 thiazide diuretics 減肥"
+   ],
+   "answer": 1,
+   "why": [
+    "符合：原發性醛固酮症。",
+    "**不符合（本題答案）**。遠端 RTA 是代謝性酸中毒。",
+    "符合：鼻胃管引流失去 HCl。",
+    "符合：thiazide。"
+   ],
+   "explain": "考點：Type 1 RTA——尿 pH > 5.5、低鉀、腎結石、Sjögren。"
+  },
+  {
+   "id": "acid-base-disorders-fc12",
+   "type": "single",
+   "tag": "代謝性鹼中毒",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "承上題（甲：40 歲高血壓、醛固酮 38；乙：Sjögren 合併腎盂鈣化；丙：急性胰臟炎鼻胃管每天引流 3,000 mL；丁：長期服用 thiazide 減肥），檢查該病人尿液，發現氯離子濃度為 10 mmol/L，何者最為符合？",
+   "options": [
+    "甲（高血壓、醛固酮高）",
+    "乙（Sjögren）",
+    "丙（鼻胃管引流）",
+    "丁（服用 thiazide）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。尿 Cl > 20（高血壓組）。",
+    "錯。",
+    "**正確**。尿 Cl < 20 → 生理食鹽水有效。",
+    "錯。還在服用利尿劑，尿 Cl > 20。"
+   ],
+   "explain": "考點：尿 Cl⁻ < 20 → 嘔吐、鼻胃管、利尿劑停用後。"
+  },
+  {
+   "id": "acid-base-disorders-fc13",
+   "type": "single",
+   "tag": "呼吸性鹼中毒",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "下列哪一種藥物或狀況最不可能造成呼吸性鹼中毒？",
+   "options": [
+    "水楊酸鹽",
+    "高山",
+    "懷孕",
+    "嗎啡"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會：低血氧。",
+    "會：progesterone。",
+    "**最不可能（本題答案）**。嗎啡抑制呼吸 → 呼吸性酸中毒。"
+   ],
+   "explain": "考點：過度換氣的原因。"
+  },
+  {
+   "id": "acid-base-disorders-i01",
+   "type": "single",
+   "tag": "ABG 判讀七步驟（工具箱）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖 anion gap 離子柱狀圖，乳酸中毒時 AG 上升，是因為哪一部分增加？",
+   "options": [
+    "未測量之陰離子",
+    "氯離子",
+    "重碳酸根",
+    "鈉離子",
+    "未測量之陽離子"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。正常 AG 酸中毒才是 Cl⁻ 升。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：正常 AG = 高氯性。\n**看圖**：左柱是陽離子、右柱是陰離子，兩邊一定等高（電中性）。\n- **A**：真實組成。陽離子除了 Na⁺ 還有 K⁺、Mg²⁺、Ca²⁺；陰離子除了 Cl⁻、HCO₃⁻ 還有白蛋白（Pr⁻）、磷酸、硫酸、有機陰離子\n- **B**：只量 Na⁺、Cl⁻、HCO₃⁻ → 差額就是 **AG ≈ 10**\n- **C**：AG = **所有未測量陰離子 − 所有未測量陽離子**",
+   "img": [
+    {
+     "src": "figures/acid-base-disorders/fc-anion-gap.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "acid-base-disorders-i02",
+   "type": "single",
+   "tag": "總覽：酸鹼生理與正常值",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖為酸鹼列線圖。何種情況提示混合型酸鹼異常？",
+   "options": [
+    "PaCO₂ 與 HCO₃⁻ 方向相反",
+    "PaCO₂ 與 HCO₃⁻ 同方向且代償符合",
+    "pH 偏酸",
+    "pH 偏鹼",
+    "AG 正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。單純型。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：代償不足或過度、ΔAG 與 ΔHCO₃⁻ 不相稱也是破綻。\n**看圖**：x 軸是 pH、y 軸是 HCO₃⁻，曲線是等 PaCO₂ 線。藍色區塊是各種**單純酸鹼異常**的生理代償範圍；中間橢圓是正常。\n- 往左下：**代謝性酸中毒**；往右上：**代謝性鹼中毒**\n- **急性呼吸性**異常沿著水平方向（HCO₃⁻ 變化小）；**慢性**則 HCO₃⁻ 變化大\n- **慢性呼吸性鹼中毒**的區塊幾乎貼著 pH 7.4 → 唯一能代償回正常的異常",
+   "img": [
+    {
+     "src": "figures/acid-base-disorders/h58-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "acid-base-disorders-n01",
+   "type": "single",
+   "tag": "高 AG 代謝性酸中毒",
+   "sec": 3,
+   "source": "自編",
+   "stem": "高 AG 代謝性酸中毒合併 osmolal gap 25，最可能？治療？",
+   "options": [
+    "甲醇或乙二醇；fomepizole、透析",
+    "DKA；胰島素",
+    "乳酸中毒；補鹼",
+    "腹瀉；補水",
+    "RTA；補鉀"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：osmolal gap > 10–15。"
+  },
+  {
+   "id": "acid-base-disorders-n02",
+   "type": "single",
+   "tag": "高 AG 代謝性酸中毒",
+   "sec": 3,
+   "source": "自編",
+   "stem": "高 AG 代謝性酸中毒病人，AG 從 10 升到 24（ΔAG 14），HCO₃⁻ 卻只從 24 降到 20（ΔHCO₃⁻ 4）。代表？",
+   "options": [
+    "合併代謝性鹼中毒（ΔAG ≫ ΔHCO₃⁻）",
+    "單純高 AG",
+    "合併正常 AG 酸中毒",
+    "呼吸性鹼中毒",
+    "數據錯誤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。ΔHCO₃⁻ ≫ ΔAG 才是。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：pH 正常不代表沒有異常，一定要算 AG。"
+  },
+  {
+   "id": "acid-base-disorders-n03",
+   "type": "single",
+   "tag": "代謝性鹼中毒",
+   "sec": 5,
+   "source": "自編",
+   "stem": "代謝性鹼中毒、尿 Cl⁻ 45、高血壓、醛固酮高、renin 低。最可能？",
+   "options": [
+    "原發性醛固酮症",
+    "腎動脈狹窄",
+    "甘草",
+    "嘔吐",
+    "Bartter"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。renin 高。",
+    "錯。醛固酮低。",
+    "錯。尿 Cl < 20。",
+    "錯。血壓正常。"
+   ],
+   "explain": "考點：高醛高腎 → 續發；高醛低腎 → 原發；低醛低腎 → 非醛。"
+  },
+  {
+   "id": "acid-base-disorders-n04",
+   "type": "single",
+   "tag": "呼吸性酸中毒",
+   "sec": 6,
+   "source": "自編",
+   "stem": "COPD 病人慢性 CO₂ 滯留，PaCO₂ 從 40 升到 60，HCO₃⁻ 預期約？",
+   "options": [
+    "32（慢性每 10 升 4）",
+    "26（急性每 10 升 1）",
+    "24",
+    "20",
+    "40"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。急性。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：給氧要小心滴定。"
+  },
+  {
+   "id": "acid-base-disorders-c01",
+   "type": "case",
+   "tag": "高 AG 代謝性酸中毒",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：DKA",
+   "stem": "20 歲第一型糖尿病，血糖 520，Na 135、Cl 98、HCO₃⁻ 10，pH 7.12、PaCO₂ 23。",
+   "steps": [
+    {
+     "stem": "AG？",
+     "options": [
+      "27",
+      "10",
+      "17",
+      "37",
+      "5"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。135 − (98 + 10)。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "AG = Na⁺ − (Cl⁻ + HCO₃⁻)。"
+    },
+    {
+     "stem": "呼吸代償？預期 PaCO₂ ≈ HCO₃⁻ ＋ 15 = 25",
+     "options": [
+      "代償適當（單純高 AG 代謝性酸中毒）",
+      "合併呼吸性酸中毒",
+      "合併代謝性鹼中毒",
+      "呼吸性鹼中毒為原發",
+      "無法判斷"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。23 接近 25。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "代償符合 → 單純型。"
+    },
+    {
+     "stem": "胰島素要給到何時？",
+     "options": [
+      "AG 恢復正常",
+      "血糖 < 250 就停",
+      "pH > 7.2",
+      "尿酮陰性 1 天",
+      "24 小時固定停"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "過度輸生理食鹽水 → 高氯性酸中毒。"
+    }
+   ]
+  },
+  {
+   "id": "acid-base-disorders-f01",
+   "type": "flash",
+   "tag": "ABG 判讀七步驟（工具箱）",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "ABG 判讀步驟？",
+   "back": "數據 → **pH 定原發** → **預期代償** → **AG（每題都算、白蛋白校正）** → ΔAG/ΔHCO₃⁻ → osmolal gap → 尿 NH₄⁺／尿 Cl⁻。"
+  },
+  {
+   "id": "acid-base-disorders-f02",
+   "type": "flash",
+   "tag": "高 AG 代謝性酸中毒",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "高 AG 代謝性酸中毒？",
+   "back": "**乳酸、酮酸、有毒醇類、水楊酸、腎衰竭**；腹瀉不是；甲醇乙二醇 → osmolal gap、fomepizole。"
+  },
+  {
+   "id": "acid-base-disorders-f03",
+   "type": "flash",
+   "tag": "正常 AG 代謝性酸中毒（腹瀉與 RTA）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "RTA？",
+   "back": "**Type 1 遠端**：尿 pH > 5.5、低鉀、結石、Sjögren；**Type 2 近端**：Fanconi；**Type 4**：**高鉀**、低腎素低醛、DM。"
+  },
+  {
+   "id": "acid-base-disorders-f04",
+   "type": "flash",
+   "tag": "代謝性鹼中毒",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "代謝性鹼中毒？",
+   "back": "**尿 Cl < 20**：嘔吐、鼻胃管 → NS；**> 20**：高血壓（醛固酮、甘草、Cushing）或正常（利尿劑、Bartter、Gitelman）。"
+  },
+  {
+   "id": "acid-base-disorders-f05",
+   "type": "flash",
+   "tag": "呼吸性酸中毒",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "呼吸性代償？",
+   "back": "酸中毒每 PaCO₂ 10：**急 1、慢 4**；鹼中毒：**急 2、慢 4**；嗎啡 → 呼吸酸；懷孕、高山、水楊酸 → 呼吸鹼。"
+  }
+ ]
+}

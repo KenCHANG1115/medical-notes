@@ -1,0 +1,481 @@
+{
+ "id": "nephrotic-syndrome",
+ "note": "nephrotic-syndrome",
+ "title": "Nephrotic Syndrome (腎病症候群)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "nephrotic-syndrome-fc1",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "80 歲男性有高血壓、糖尿病、高血脂及痛風，最近 3 週全身水腫，早晨眼皮與臉部腫脹，日間活動後改善；平躺不喘、半夜不會喘醒。下列抽血結果何者最符合？",
+   "options": [
+    "NT-proBNP 2500 pg/mL",
+    "Albumin 1.8 g/dL",
+    "TSH 9.0 μIU/mL",
+    "Free T4 2.8 ng/dL"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。沒有端坐呼吸、夜間陣發性呼吸困難，不像心衰竭。",
+    "**正確**。老人全身水腫、早上眼皮臉腫 → 驗白蛋白。",
+    "錯。不到黏液水腫的程度。",
+    "錯。"
+   ],
+   "explain": "考點：腎病症候群——蛋白尿 > 3.5 g/天、低白蛋白、水腫、高血脂。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc2",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "有關水腫之敘述，何者正確？",
+   "options": [
+    "肝硬化引起水腫常伴隨頸靜脈曲張",
+    "單側下肢水腫常是因為靜脈或淋巴阻塞",
+    "血中蛋白質降低如 nephrotic syndrome，不會引起水腫",
+    "典型心衰竭引起的水腫，大致上和 dependent sites 無關"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。頸靜脈怒張是心衰竭。",
+    "**正確**。",
+    "錯。低白蛋白會水腫。",
+    "錯。心衰竭水腫與 dependent sites 有關。"
+   ],
+   "explain": "考點：單側下肢水腫多是靜脈或淋巴阻塞。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc3",
+   "type": "single",
+   "tag": "Minimal Change Disease (MCD)",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "18 歲男性大學新生，一週前體檢正常。三天前打籃球後關節痛，自行服用 diclofenac 後出現小便泡沫與腳腫。血壓 160/90，四肢紅疹，雙下肢 4+ 水腫。BUN 52、Cr 2.0、白蛋白 1.8、WBC 7,000、Hb 10.2、膽固醇 320、TG 260；尿 RBC 2–3、WBC 3–5、UPCR 12 g/g。最可能的診斷？",
+   "options": [
+    "hemolytic uremic syndrome",
+    "minimal change disease",
+    "RPGN",
+    "IgA nephropathy"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。NSAID 誘發 MCD。",
+    "錯。尿液沒有紅血球圓柱。",
+    "錯。"
+   ],
+   "explain": "考點：MCD 續發原因——NSAID、rifampin、interferon、Hodgkin 淋巴瘤。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc4",
+   "type": "single",
+   "tag": "Minimal Change Disease (MCD)",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "20 歲男性下肢水腫，白蛋白 2.3，BUN／Cr 27/1.2，24 小時尿蛋白 18 g。切片光學顯微鏡下腎絲球結構正常。何者正確？",
+   "options": [
+    "電子顯微鏡下應該看得到電子密集沈積",
+    "通常血清補體是正常的",
+    "如果治療有效，通常不會再發",
+    "通常對類固醇治療的效果不佳，有效約只有 30%"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。電顯是足突融合，沒有電子密集沉積。",
+    "**正確**。",
+    "錯。容易復發。",
+    "錯。類固醇反應約 70–90%。"
+   ],
+   "explain": "考點：光學鏡與免疫螢光正常。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc5",
+   "type": "single",
+   "tag": "Minimal Change Disease (MCD)",
+   "sec": 3,
+   "source": "FC 100 年",
+   "stem": "13 歲兒童嚴重水腫，每日尿蛋白平均 5.6 公克，血中蛋白偏低、膽固醇升高。腎臟切片在光學顯微鏡最常見的變化為何？",
+   "options": [
+    "腎小球間質細胞增生",
+    "幾乎和正常腎小球一樣",
+    "腎小球間質有大量免疫複合體沈著",
+    "腎小球基底膜增厚"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。MCD 光鏡下幾乎正常。",
+    "錯。",
+    "錯。膜性才 GBM 增厚。"
+   ],
+   "explain": "考點：兒童腎病症候群約 80% 是 MCD，可先試類固醇。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc6",
+   "type": "single",
+   "tag": "Focal Segmental Glomerulosclerosis (FSGS)",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "有關 FSGS 的敘述，何者錯誤？",
+   "options": [
+    "以血尿、高血壓、各種程度的蛋白尿及腎功能不全表現，腎功能不全、大量蛋白尿者進入透析風險較高",
+    "病理報告應包括 corticomedullary junction 的腎絲球，切片太淺常被誤判為 MCD",
+    "collapsing type FSGS 代表有比較好的預後",
+    "治療續發性 FSGS 不需使用類固醇，必須針對根本原因治療"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Collapsing 型預後最差（HIV 相關）。",
+    "正確。"
+   ],
+   "explain": "考點：切片太淺易誤判成 MCD。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc7",
+   "type": "single",
+   "tag": "Membranous Nephropathy (MN)",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "下列原發性腎病變引起的腎病症候群，哪一種最容易發生血栓併發症？",
+   "options": [
+    "type I MPGN",
+    "FSGS",
+    "membranous nephropathy",
+    "minimal change disease"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。膜性腎病變最容易血栓。",
+    "錯。"
+   ],
+   "explain": "考點：腎靜脈血栓、深部靜脈血栓、肺栓塞。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc8",
+   "type": "single",
+   "tag": "糖尿病腎病變與沉積性疾病（類澱粉、LCDD、Fabry）",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "有關糖尿病腎病變之敘述，何者錯誤？",
+   "options": [
+    "蛋白尿或微蛋白尿不會出現於新診斷第二型糖尿病病人",
+    "腎絲球基底膜變厚及 mesangium 擴張是常見的",
+    "使用 RAS 阻斷劑",
+    "國內每年新透析病人的原發病因以糖尿病腎病變占第一位"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。新診斷的第二型也可能已有微量白蛋白尿。",
+    "正確。",
+    "正確。",
+    "正確：台灣新透析原發病因第一位。"
+   ],
+   "explain": "考點：Kimmelstiel-Wilson 結節。"
+  },
+  {
+   "id": "nephrotic-syndrome-fc9",
+   "type": "single",
+   "tag": "糖尿病腎病變與沉積性疾病（類澱粉、LCDD、Fabry）",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "下列何項是第 2 型糖尿病腎病變最早期的臨床表現？",
+   "options": [
+    "尿液白蛋白排泄量 > 30 mg/day",
+    "血清肌酸酐 > 1.2 mg/dL",
+    "腎絲球過濾率 > 120 mL/min",
+    "血壓 > 130/80 mmHg"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。之後才出現。",
+    "錯。",
+    "**正確**。高過濾是最早期表現。",
+    "錯。"
+   ],
+   "explain": "考點：GFR 上升 → 微量白蛋白尿 → 明顯蛋白尿 → 末期腎病。"
+  },
+  {
+   "id": "nephrotic-syndrome-i01",
+   "type": "single",
+   "tag": "Membranous Nephropathy (MN)",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖腎絲球示意圖可見 GBM 外側的沉積與足突融合。這種腎病最容易出現哪個併發症？",
+   "options": [
+    "腎靜脈血栓等血栓",
+    "大量血尿",
+    "低血壓",
+    "高血鉀",
+    "腎結石"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。膜性腎病變。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膜性——GBM 增厚、silver stain spikes、subepithelial 沉積。\n**看圖**：許多小的藍色沉積物排列在 **GBM 外側、足細胞下方（subepithelial）**，足突融合。",
+   "img": [
+    {
+     "src": "figures/nephrotic-syndrome/gs6.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "nephrotic-syndrome-i02",
+   "type": "single",
+   "tag": "Minimal Change Disease (MCD)",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖示意的腎病光鏡下腎絲球幾乎正常。電顯會看到？",
+   "options": [
+    "足突融合，沒有電子密集沉積",
+    "Subepithelial humps",
+    "Tram-track",
+    "新月體",
+    "Kimmelstiel-Wilson 結節"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。PSGN。",
+    "錯。MPGN。",
+    "錯。RPGN。",
+    "錯。糖尿病。"
+   ],
+   "explain": "考點：MCD 補體正常。\n**看圖**：和正常腎絲球幾乎一樣：**沒有沉積物、沒有細胞增生、GBM 正常**。唯一的變化在電顯才看得到——足細胞（粉紅）的**足突融合（effacement）**、slit-pore membrane 變弱。",
+   "img": [
+    {
+     "src": "figures/nephrotic-syndrome/gs4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "nephrotic-syndrome-i03",
+   "type": "single",
+   "tag": "診斷工具箱",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖腎病症候群病因，成人最常見的原發性病因（依 FC）？",
+   "options": [
+    "膜性腎病變",
+    "MCD",
+    "IgA 腎病",
+    "PSGN",
+    "Alport"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。兒童最常見。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：找續發原因——糖尿病、B／C 肝、HIV、NSAID、腫瘤、狼瘡。\n**看圖**：五個主要病理類型，各分**原發**與**續發**：\n- **MCD**：續發 → **淋巴增生疾病（Hodgkin）**、**NSAID**\n- **FSGS**：續發 → **海洛因**、**適應性損傷（肥胖、DM）**\n- **Membranous**：原發 → 特發性、**anti-PLA2R**（70%）；續發 → **藥物（ampicillin、NSAID、金、汞、penicillamine）、SLE、瘧疾、血吸蟲、癌症（GI、攝護腺、乳癌、肺、膀胱）**\n- **MPGN（低補體）**：原發 → **C3 腎絲球病變（C3GN、DDD）**；續發 → **SLE、冷凝球蛋白、SBE、感染後**\n- **其他**：**糖尿病**、**HIV、COVID-19**、**類澱粉（AL、SAA）**",
+   "img": [
+    {
+     "src": "figures/nephrotic-syndrome/h319-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "nephrotic-syndrome-n01",
+   "type": "single",
+   "tag": "感染相關的腎病症候群",
+   "sec": 7,
+   "source": "自編",
+   "stem": "感染與腎病的配對，何者正確？",
+   "options": [
+    "B 肝 → 膜性；C 肝 → MPGN；HIV → collapsing FSGS",
+    "B 肝 → MCD",
+    "C 肝 → 膜性",
+    "HIV → MCD",
+    "以上皆非"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：感染相關腎病症候群。"
+  },
+  {
+   "id": "nephrotic-syndrome-n02",
+   "type": "single",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "自編",
+   "stem": "腎病症候群一般治療，何者正確？",
+   "options": [
+    "限鈉、利尿劑、ACEI 或 ARB 減少蛋白尿",
+    "高鈉飲食",
+    "常規輸白蛋白",
+    "避免 ACEI",
+    "不需治療高血脂"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也治療高血脂、血栓時抗凝。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：併發症——血栓、感染、高血脂、營養不良。"
+  },
+  {
+   "id": "nephrotic-syndrome-n03",
+   "type": "single",
+   "tag": "Minimal Change Disease (MCD)",
+   "sec": 3,
+   "source": "自編",
+   "stem": "25 歲男性新發腎病症候群，同時發現頸部淋巴結腫大、夜間盜汗。要找哪個續發原因？",
+   "options": [
+    "Hodgkin 淋巴瘤（MCD）",
+    "肺癌（膜性）",
+    "C 肝",
+    "IgA",
+    "Alport"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膜性的續發原因是實體腫瘤。"
+  },
+  {
+   "id": "nephrotic-syndrome-c01",
+   "type": "case",
+   "tag": "Minimal Change Disease (MCD)",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：兒童水腫",
+   "stem": "6 歲男童全身水腫 1 週，尿蛋白 4+，白蛋白 1.6，膽固醇 380，無血尿，血壓正常，補體正常。",
+   "steps": [
+    {
+     "stem": "最可能？",
+     "options": [
+      "MCD",
+      "膜性",
+      "PSGN",
+      "IgA",
+      "FSGS collapsing"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。兒童最常見。",
+      "錯。成人。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "兒童約 80% 是 MCD。"
+    },
+    {
+     "stem": "下一步？",
+     "options": [
+      "先試類固醇，不必先切片",
+      "立即切片",
+      "透析",
+      "抗生素",
+      "只觀察"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "MCD 對類固醇反應好。"
+    },
+    {
+     "stem": "家長問以後會不會再發？",
+     "options": [
+      "容易復發",
+      "治好就不會再發",
+      "一定進展成洗腎",
+      "與類固醇無關",
+      "只會在成年後發作"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "反應好但容易復發。"
+    }
+   ]
+  },
+  {
+   "id": "nephrotic-syndrome-f01",
+   "type": "flash",
+   "tag": "總覽",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "腎病症候群定義與併發症？",
+   "back": "**蛋白尿 > 3.5 g/天、低白蛋白、水腫、高血脂**；併發**血栓**、感染；限鈉、利尿、ACEI/ARB。"
+  },
+  {
+   "id": "nephrotic-syndrome-f02",
+   "type": "flash",
+   "tag": "Minimal Change Disease (MCD)",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "MCD？",
+   "back": "兒童最常見；**光鏡正常、電顯足突融合**；補體正常；類固醇反應好但易復發；NSAID、Hodgkin。"
+  },
+  {
+   "id": "nephrotic-syndrome-f03",
+   "type": "flash",
+   "tag": "Focal Segmental Glomerulosclerosis (FSGS)",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "FSGS？",
+   "back": "切片淺易誤判 MCD；**collapsing 最差（HIV）**；續發性治原因。"
+  },
+  {
+   "id": "nephrotic-syndrome-f04",
+   "type": "flash",
+   "tag": "Membranous Nephropathy (MN)",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "膜性腎病？",
+   "back": "成人最常見（FC）；**最容易血栓**；spikes、subepithelial；B 肝、狼瘡、實體腫瘤。"
+  },
+  {
+   "id": "nephrotic-syndrome-f05",
+   "type": "flash",
+   "tag": "糖尿病腎病變與沉積性疾病（類澱粉、LCDD、Fabry）",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "糖尿病腎病變？",
+   "back": "**最早 GFR 上升（高過濾）** → 微量白蛋白尿；KW 結節；台灣透析第一位；RAS 阻斷。"
+  }
+ ]
+}

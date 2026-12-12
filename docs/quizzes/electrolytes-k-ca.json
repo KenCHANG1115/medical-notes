@@ -1,0 +1,848 @@
+{
+ "id": "electrolytes-k-ca",
+ "note": "electrolytes-k-ca",
+ "title": "Electrolyte Disorders (二)：鉀、鈣、鎂、磷",
+ "version": 1,
+ "questions": [
+  {
+   "id": "electrolytes-k-ca-fc1",
+   "type": "single",
+   "tag": "鉀的恆定與集尿管排鉀",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "在皮質集尿管有三種上皮細胞，下列敘述何者正確？",
+   "options": [
+    "主細胞是負責鉀離子的再吸收細胞",
+    "作用在主細胞的包括：醛固酮、K⁺-sparing 利尿劑及醛固酮拮抗劑",
+    "A 型間細胞控制酸的再吸收與重碳酸根分泌",
+    "B 型間細胞控制酸的分泌與重碳酸根再吸收"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。主細胞留鈉排鉀。",
+    "**正確**。",
+    "錯。A 型排酸保鹼。",
+    "錯。B 型排鹼保酸。"
+   ],
+   "explain": "考點：醛固酮增加 ENaC 與 Na⁺/K⁺-ATPase。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc2",
+   "type": "single",
+   "tag": "低血鉀①",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "下列有關低血鉀症的敘述，何者最不適當？",
+   "options": [
+    "低血鉀症的心電圖常呈現 QTc 延長",
+    "嚴重低血鉀症可能導致心房顫動及 torsades de pointes 等心律不整",
+    "hyperaldosteronism 所導致的低血鉀症，TTKG 通常大於 5 mEq/L",
+    "低血鉀症病人的尿液鈣磷比若小於 1.6，可以作為甲狀腺亢進週期性癱瘓的診斷佐證"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**最不適當（本題答案）**。TPP 尿鈣磷比 > 1.7。"
+   ],
+   "explain": "考點：TPP 年輕亞洲男性、凌晨四肢無力。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc3",
+   "type": "single",
+   "tag": "低血鉀①",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "25 歲男性突然下肢無力、無法站立與走路，隔天上午就醫。低血鉀 2.0 mEq/L、低血磷 1.8 mg/dL，肌酸酐 0.6、鈉 139、鈣 2.2 mmol/L、血清滲透壓 290 皆正常；尿液鉀 10 mEq/L、滲透壓 580。下列敘述何者最適當？",
+   "options": [
+    "TTKG 計算後等於 2.0",
+    "此病患低血鉀是因腎臟排出過多鉀離子",
+    "需加驗甲狀腺功能",
+    "經由周邊靜脈補鉀時，應將氯化鉀加在葡萄糖水裡，鉀離子濃度儘量不超過 20–40 mmol/L"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。TTKG = 2.5。",
+    "錯。TTKG < 3 → 腎外或轉移。",
+    "**正確**。",
+    "錯。不加在葡萄糖水，轉移型不可大量補鉀。"
+   ],
+   "explain": "考點：TPP 常伴低血磷。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc4",
+   "type": "single",
+   "tag": "低血鉀①",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "32 歲男性過去健康，近一日四肢無力急診。意識清醒、心跳 124、血壓 120/78，四肢無法舉離病床，感覺正常，深部肌腱反射下降。血鉀 1.5 mEq/L、CK 671 IU/L（38–174）、TSH 0.013 μIU/mL（0.35–5.5）、free T4 4.51 ng/dL（0.89–1.80）。最可能的診斷？",
+   "options": [
+    "原發性皮質醛酮過多症",
+    "甲狀腺毒性週期性麻痺",
+    "利尿劑使用過多",
+    "第一型及第二型腎小管酸血症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。TSH 低、free T4 高。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TPP 治療用 propranolol。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc5",
+   "type": "single",
+   "tag": "低血鉀①",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "20 歲男性突發四肢無力急診，血壓 150/90、心跳 110。血鈉 138、鉀 2.4、氯 106、肌酸酐 0.9、滲透壓 290、pH 7.40、HCO₃⁻ 23；尿液肌酸酐 98.5、鈉 102、鉀 10.4、氯 98、滲透壓 600。下列敘述何者錯誤？",
+   "options": [
+    "可能罹患甲狀腺功能亢進，需檢測甲狀腺功能",
+    "病患因尿液排泄大量鉀離子，需大量補充鉀離子",
+    "鉀離子之補充加入生理食鹽水比加入 5% 葡萄糖要好",
+    "需密切監測血鉀，以避免反彈性高血鉀"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。TTKG 偏低、轉移型 → 不可大量補鉀。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：反彈性高血鉀。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc6",
+   "type": "single",
+   "tag": "低血鉀②",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "35 歲女性因夜尿就診，血壓 150/94、脈搏 78。BUN 15、Cr 1.0、空腹血糖 97 mg/dL；血鈉 142、鉀 2.8、氯 90 mmol/L，尿沉渣正常，尿鉀排泄 50 mmol/day；pH 7.45、HCO₃⁻ 30、PaCO₂ 44。最可能罹患？",
+   "options": [
+    "腎小管酸血症",
+    "Bartter's syndrome",
+    "絨毛狀腺瘤",
+    "原發性皮質醛酮症"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。血壓正常。",
+    "錯。",
+    "**正確**。高血壓＋低血鉀＋尿鉀高＋鹼中毒。"
+   ],
+   "explain": "考點：礦物皮質素過多。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc7",
+   "type": "single",
+   "tag": "低血鉀②",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "52 歲男性因反覆下肢癱瘓入院，血壓 168/98。鈉 146、鉀 2.0、氯 100 mmol/L，pH 7.56、HCO₃⁻ 38；renin 0.1 ng/mL/hr（0.3–3）、醛固酮 8 ng/dL（2–9）。下列敘述何者錯誤？",
+   "options": [
+    "病患為留鹽激素過多狀態",
+    "應補充大量鉀離子直到肌肉力量恢復",
+    "因 renin 偏低，可以排除分泌 renin 的腫瘤及續發性高醛固酮症",
+    "因醛固酮正常，可以排除原發性高醛固酮症"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。renin 被壓低，醛固酮「正常」仍是不適當地高。"
+   ],
+   "explain": "考點：renin 低、醛固酮高 → 原發性。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc8",
+   "type": "single",
+   "tag": "低血鉀②",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "一位 35 歲女性因最近血壓升高就診，生化檢查都在正常範圍內，除了血清鉀 2.5 mmol/L。下列哪一個診斷最不可能考慮？",
+   "options": [
+    "單側腎動脈狹窄",
+    "服用甘草",
+    "高登症候群",
+    "原發性皮質醛酮症"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。Gordon 是高血鉀。",
+    "可能。"
+   ],
+   "explain": "考點：兩者都低 → Liddle、甘草、Cushing。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc9",
+   "type": "single",
+   "tag": "低血鉀③：表現與治療",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "74 歲男性有高血壓病史，因喘、下肢水腫住院，左心室功能正常、無心律不整，給予利尿劑與抗高血壓藥物治療。數日後反覆不省人事、無脈搏、無血壓，需電擊治療，心電圖監測如下圖。最可能合併何種電解質異常？",
+   "options": [
+    "低血鈉症",
+    "高血鉀症",
+    "高血鈣症",
+    "低血鉀症"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。T 波平、QT 延長 → torsades de pointes。"
+   ],
+   "explain": "考點：利尿劑造成低血鉀。\n**看圖**：兩條監測紀錄都是先有幾個正常竇性心跳，接著出現**寬 QRS、振幅忽大忽小、像繞著基線扭轉**的心室心搏過速 → **torsades de pointes**；上一條可見自行停止，下一條持續。",
+   "img": [
+    {
+     "src": "figures/electrolytes-k-ca/fc-torsades.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "electrolytes-k-ca-fc10",
+   "type": "single",
+   "tag": "低血鉀③：表現與治療",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "關於低血鉀的敘述，下列何者最正確？",
+   "options": [
+    "利尿劑 spironolactone 是造成低血鉀症的原因",
+    "輕度且穩定的低血鉀症病人，補充鉀離子應該以口服方式為主",
+    "低血鉀症可能同時合併有高血鎂的情形",
+    "建議補充氯化鉀加入含有葡萄糖溶液中，以利鉀離子儘快吸收"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。spironolactone 造成高血鉀。",
+    "**正確**。",
+    "錯。合併低血鎂。",
+    "錯。不加葡萄糖。"
+   ],
+   "explain": "考點：低血鎂 → 補鉀補不起來。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc11",
+   "type": "single",
+   "tag": "低血鉀③：表現與治療",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "下列有關低血鉀的治療敘述，何者錯誤？",
+   "options": [
+    "腎小管酸血症引起的低血鉀，補充 potassium citrate 優於 potassium chloride",
+    "周邊靜脈輸注 KCl 時，速度每小時不應超過 20 mmol",
+    "KCl 可加在 normal saline 或 dextrose solution，輸注後升鉀的效果一樣",
+    "中心靜脈補充鉀離子時，KCl 注射液濃度可至 60 mmol/L"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。葡萄糖刺激 insulin 把鉀移入細胞，效果較差。",
+    "正確。"
+   ],
+   "explain": "考點：周邊靜脈每小時 ≤ 20 mmol。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc12",
+   "type": "single",
+   "tag": "高血鉀①",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "下列哪一種情形最可能發生高血鉀？",
+   "options": [
+    "注射胰島素",
+    "鎂缺乏",
+    "使用非類固醇抗發炎藥物",
+    "使用 β₂-adrenergic agonists 支氣管擴張劑"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。移入細胞。",
+    "錯。",
+    "**正確**。NSAID → 低腎素低醛固酮。",
+    "錯。移入細胞。"
+   ],
+   "explain": "考點：最常見根本原因是腎臟排鉀減少。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc13",
+   "type": "single",
+   "tag": "高血鉀②",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "66 歲糖尿病合併腎病變病人，胸悶、咳嗽、呼吸急促、意識昏睡；血壓 80/40、心跳 40、呼吸 26、體溫 36°C。鉀 7.7 mmol/L、血糖 300 mg/dL；pH 7.20、HCO₃⁻ 12、BE −12。下列治療何者不適當？",
+   "options": [
+    "靜脈給予碳酸氫鈉，可將鉀由細胞外移入細胞內",
+    "靜脈給予葡萄糖水及胰島素，可將鉀由細胞外移入細胞內",
+    "靜脈快速灌注生理食鹽水 1,000 mL，治療低血壓與稀釋鉀離子",
+    "靜脈給予氯化鈣，以拮抗鉀離子對心臟細胞膜電位的影響"
+   ],
+   "answer": 2,
+   "why": [
+    "適當（依 FC）。",
+    "適當。",
+    "**不適當（本題答案）**。快速灌 NS 反而稀釋性酸中毒。",
+    "適當。"
+   ],
+   "explain": "考點：Harrison 22e 認為 NaHCO₃ 沒有急性降鉀角色。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc14",
+   "type": "single",
+   "tag": "高血鉀②",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "59 歲腹膜透析腎病患者，血壓 125/80、心跳 76，12 導程心電圖有 peaked T waves，血鉀 7.0 mmol/L，無溶血。下列處置何者最不優先？",
+   "options": [
+    "會診腎臟科後，等待做腹膜透析",
+    "葡萄糖加胰島素",
+    "碳酸氫鈉",
+    "噴霧式支氣管擴張藥物（albuterol）"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不優先（本題答案）**。已有 EKG 變化，不能只等透析。",
+    "優先。",
+    "FC 列為可用。",
+    "優先。"
+   ],
+   "explain": "考點：穩定心肌 → 移入細胞 → 排出體外。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc15",
+   "type": "single",
+   "tag": "高血鉀②",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "50 歲男性慢性腎臟病 8 年，一個月前肌酸酐 3.0 mg/dL，現因身體虛弱就診，肌酸酐 6.0、血鉀 7.2 mmol/L，心電圖呈現高而尖的 T 波及 QRS 期間延長。下列敘述何者錯誤？",
+   "options": [
+    "給予口服鉀離子交換樹脂",
+    "給予重碳酸鈉靜脈注射",
+    "給予口服氧化鎂",
+    "緊急血液透析治療"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確（FC）。",
+    "**錯誤（本題答案）**。氧化鎂不是高血鉀的治療。",
+    "正確。"
+   ],
+   "explain": "考點：EKG：T 高尖 → P 消失 → QRS 寬 → sine wave。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc16",
+   "type": "single",
+   "tag": "高血鉀②",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "下列治療高血鉀症方法中，何者能夠有效降低體內的鉀量？",
+   "options": [
+    "β₂ 受體促效劑",
+    "樹脂",
+    "氯化鈣",
+    "葡萄糖 + 胰島素"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。移入細胞。",
+    "**正確**。經糞便排出體外。",
+    "錯。只穩定心肌。",
+    "錯。移入細胞。"
+   ],
+   "explain": "考點：真正降低總鉀量——樹脂、利尿劑、透析。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc17",
+   "type": "single",
+   "tag": "高血鉀②",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "60 歲男性在診所發現心律不整轉診急診，血鉀 6.0 mEq/L。下列藥物何者不是治療的優先考量？",
+   "options": [
+    "calcium chloride",
+    "insulin plus glucose",
+    "sodium bicarbonate",
+    "atropine"
+   ],
+   "answer": 3,
+   "why": [
+    "優先。",
+    "優先。",
+    "FC 列為可用。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：高血鉀急救三步驟。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc18",
+   "type": "single",
+   "tag": "高血鈣①",
+   "sec": 7,
+   "source": "FC 113 年",
+   "stem": "75 歲男性因最近 2 日嗜睡、進食明顯減少就醫，有高血壓與糖尿病 25 年以上，因末期腎病接受長期血液透析 10 年。病人平躺時將其脖子向前彎，觀察其髖部及膝蓋是否有自主性屈曲動作，此項身體診察欲測試的為何？",
+   "options": [
+    "Babinski's sign",
+    "Brudzinski's sign",
+    "Kernig's sign",
+    "Trendelenburg's sign"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。頸部前彎引發髖膝屈曲。",
+    "錯。Kernig 是屈髖屈膝後伸直膝關節。",
+    "錯。"
+   ],
+   "explain": "考點：腦膜刺激徵。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc19",
+   "type": "single",
+   "tag": "高血鈣①",
+   "sec": 7,
+   "source": "FC 113 年",
+   "stem": "承上題（75 歲長期血液透析病人，嗜睡、進食減少），實驗室檢查發現血鈣 2.78 mmol/L、血清白蛋白 2.8 g/dL、胸部 X 光片異常。此病人高鈣血症最不可能由下列哪一原因引起？",
+   "options": [
+    "肺結核",
+    "肺部鱗狀細胞癌",
+    "次發性副甲狀腺機能亢進",
+    "三發性副甲狀腺機能亢進"
+   ],
+   "answer": 2,
+   "why": [
+    "可能：肉芽腫。",
+    "可能：PTHrP。",
+    "**最不可能（本題答案）**。次級副甲狀腺亢進不會高血鈣。",
+    "可能：長期透析後自主分泌。"
+   ],
+   "explain": "考點：校正 Ca = Ca + 0.8 × (4.0 − albumin)。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc20",
+   "type": "single",
+   "tag": "高血鈣①",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "57 歲女性有挑食習慣，幾天沒解大便、腹脹不舒服，醫師說是代謝方面引起的急性便秘。下列哪一情況較不易引起急性便秘？",
+   "options": [
+    "hypothyroidism",
+    "hypoadrenalism",
+    "hypokalemia",
+    "hypocalcemia"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**較不易（本題答案）**。高血鈣才便秘。"
+   ],
+   "explain": "考點：高血鈣表現——便秘、多尿、腎結石、意識改變、QTc 縮短。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc21",
+   "type": "single",
+   "tag": "高血鈣①",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "50 歲女性最近一個月胃口不佳、比較累、噁心、晚上小便次數增加，血壓 175/100。BUN 40、肌酸酐 2.3、Na 142、K 3.5、Cl 91 mmol/L、free Ca 3.0 mmol/L。詢問病史時，下列何者對鑑別診斷較無幫助？",
+   "options": [
+    "有無服用 thiazide 類利尿劑",
+    "有無尿道結石病史",
+    "有無使用維生素 D",
+    "有無使用類固醇"
+   ],
+   "answer": 3,
+   "why": [
+    "有幫助：thiazide。",
+    "有幫助。",
+    "有幫助：維生素 D 中毒。",
+    "**較無幫助（本題答案）**。類固醇造成高尿鈣，不是高血鈣。"
+   ],
+   "explain": "考點：PTH 低的原因。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc22",
+   "type": "single",
+   "tag": "高血鈣②：治療",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "57 歲男性因神智不清送急診，無發燒、血壓 134/89、脈搏 90；頸部可摸到兩公分大小的淋巴結，心肺腹部無特殊，神經學檢查無局部缺損，神智錯亂、譫妄。BUN 88、肌酸酐 2.8、血糖 90 mg/dL；Na 143、K 4.0、Cl 90、Ca 3.45 mmol/L。下列處置何者正確？",
+   "options": [
+    "給與 1,000 mL 生理食鹽水，並給與利尿劑",
+    "緊急血液透析",
+    "給與 5% 葡萄糖 1,000 mL，並給與鎮靜劑",
+    "給與氯化鈣靜脈注射"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。先 NS，容積恢復後加利尿劑。",
+    "錯。",
+    "錯。",
+    "錯。給鈣只會加重。"
+   ],
+   "explain": "考點：再加 IV bisphosphonate。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc23",
+   "type": "single",
+   "tag": "高血鈣②：治療",
+   "sec": 8,
+   "source": "FC 107 年",
+   "stem": "高血鈣急症的治療原則，下列哪一項最不適當？",
+   "options": [
+    "立即補充生理食鹽水",
+    "使用 thiazide 類利尿劑",
+    "惡性腫瘤引發高血鈣可以考慮給予雙磷酸鹽",
+    "維生素 D 造成的高血鈣可以考慮使用類固醇治療"
+   ],
+   "answer": 1,
+   "why": [
+    "適當。",
+    "**最不適當（本題答案）**。Thiazide 加重高血鈣。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：維生素 D 中毒、肉芽腫 → 類固醇。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc24",
+   "type": "single",
+   "tag": "低血鈣",
+   "sec": 9,
+   "source": "FC 113 年",
+   "stem": "56 歲女性 3 天前接受甲狀腺全切除手術，因食慾不振、虛弱無力就醫，游離鈣離子 3.5 mg/dL。下列何者最不適當？",
+   "options": [
+    "嚴重低血鈣可能出現錐體外症狀、癲癇發作和幻覺",
+    "用手指輕敲耳前面頰，顏面肌肉跟著收縮，為 Chvostek sign",
+    "低血鈣的心電圖經常呈現 QTc 縮短及 T 波變高",
+    "若使用毛地黃藥物，靜脈補充鈣離子可能會增加毒性"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**最不適當（本題答案）**。低血鈣 QTc 延長。",
+    "正確。"
+   ],
+   "explain": "考點：有症狀 → IV calcium gluconate。"
+  },
+  {
+   "id": "electrolytes-k-ca-fc25",
+   "type": "single",
+   "tag": "低血鈣",
+   "sec": 9,
+   "source": "FC 113 年",
+   "stem": "進行身體診察時，以手指拍打病人耳前之面神經分支，同側面部肌肉會收縮；以血壓計袖帶包裹手臂、加壓至高於收縮壓 20 mmHg 維持 3 分鐘，出現手腕抽筋。該病人最可能有下列何種離子異常？",
+   "options": [
+    "高血鈣",
+    "低血鈣",
+    "高血磷",
+    "低血磷"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。Chvostek＋Trousseau。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：低血鈣神經肌肉興奮。"
+  },
+  {
+   "id": "electrolytes-k-ca-i01",
+   "type": "single",
+   "tag": "低血鉀①",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖低血鉀流程，TTKG < 3、無酸鹼異常，下一步想？",
+   "options": [
+    "細胞內轉移（如甲亢週期性麻痺）或腎外流失",
+    "原發性醛固酮症",
+    "Bartter",
+    "Gitelman",
+    "利尿劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。TTKG > 5。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：先排除假性（極度白血球增多）。",
+   "img": [
+    {
+     "src": "figures/electrolyte-disorders/h56-7.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "electrolytes-k-ca-i02",
+   "type": "single",
+   "tag": "高血鉀①",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖高血鉀流程，排除假性與轉移後，最常見根本原因？",
+   "options": [
+    "腎臟排鉀減少",
+    "攝取過多",
+    "溶血",
+    "白血球增多",
+    "抽血握拳"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。假性。",
+    "錯。假性。",
+    "錯。假性。"
+   ],
+   "explain": "考點：ACEI、ARB、MRA、NSAID、trimethoprim、heparin。",
+   "img": [
+    {
+     "src": "figures/electrolyte-disorders/h56-8.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "electrolytes-k-ca-i03",
+   "type": "single",
+   "tag": "高血鈣①",
+   "sec": 7,
+   "source": "自編",
+   "stem": "依下圖細胞外鈣的回饋調控，血鈣下降時 PTH 的作用不包括？",
+   "options": [
+    "抑制腎臟 1α-hydroxylase",
+    "增加骨吸收",
+    "增加腎小管鈣再吸收",
+    "增加活性維生素 D 生成",
+    "增加腎臟排磷"
+   ],
+   "answer": 0,
+   "why": [
+    "**不包括（本題答案）**。PTH 促進 1α-hydroxylase。",
+    "包括。",
+    "包括。",
+    "包括。",
+    "包括。"
+   ],
+   "explain": "考點：PTH 高或不當正常 → 原發、三級、鋰鹽、FHH。\n**看圖**：依數字順序：\n① ECF Ca²⁺ 下降 → 副甲狀腺 **CaSR** 偵測 → **PTH ↑**\n② PTH → **骨頭**釋鈣（osteocyte RANKL ↑ → 蝕骨細胞）＋ **腎臟遠端**回收鈣 ↑（同時排磷）\n③ PTH → 腎臟近端製造 **1,25(OH)₂D** ↑\n④ 1,25(OH)₂D → **小腸**吸收鈣 ↑",
+   "img": [
+    {
+     "src": "figures/electrolyte-disorders/h57-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "electrolytes-k-ca-n01",
+   "type": "single",
+   "tag": "鎂與磷（含 refeeding）",
+   "sec": 10,
+   "source": "自編",
+   "stem": "神經性厭食病人開始鼻胃管灌食 3 天後無力、呼吸衰竭。最可能的電解質問題？",
+   "options": [
+    "Refeeding：低磷、低鉀、低鎂",
+    "高血鈉",
+    "高血鉀",
+    "高血鈣",
+    "低血糖"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。insulin 把磷鉀鎂移入細胞。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：慢慢開始餵食、事先補充。"
+  },
+  {
+   "id": "electrolytes-k-ca-n02",
+   "type": "single",
+   "tag": "鎂與磷（含 refeeding）",
+   "sec": 10,
+   "source": "自編",
+   "stem": "子癲前症病人使用 MgSO₄，鎂中毒最早的警訊？",
+   "options": [
+    "深部肌腱反射消失",
+    "呼吸停止",
+    "心跳停止",
+    "低血壓",
+    "多尿"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。解毒：calcium gluconate。",
+    "錯。較晚。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：高血鎂沒有腎衰竭很少見。"
+  },
+  {
+   "id": "electrolytes-k-ca-n03",
+   "type": "single",
+   "tag": "低血鉀②",
+   "sec": 3,
+   "source": "自編",
+   "stem": "血壓正常、低血鉀、代謝性鹼中毒、尿鈣低、低血鎂。最可能？",
+   "options": [
+    "Gitelman 症候群",
+    "Bartter 症候群",
+    "原發性醛固酮症",
+    "Liddle 症候群",
+    "偷偷嘔吐"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。像 thiazide。",
+    "錯。像 loop、尿鈣高。",
+    "錯。高血壓。",
+    "錯。高血壓。",
+    "錯。尿氯低。"
+   ],
+   "explain": "考點：血壓正常的低鉀鹼中毒。"
+  },
+  {
+   "id": "electrolytes-k-ca-c01",
+   "type": "case",
+   "tag": "高血鉀②",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：透析病人高血鉀",
+   "stem": "60 歲血液透析病人錯過一次透析，無力。K 7.4，EKG T 波高尖、QRS 寬。",
+   "steps": [
+    {
+     "stem": "第一個藥？",
+     "options": [
+      "Calcium gluconate 或 CaCl₂",
+      "Kayexalate",
+      "Furosemide",
+      "Atropine",
+      "口服氧化鎂"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。穩定心肌（不降鉀）。",
+      "錯。慢。",
+      "錯。透析病人效果差。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "① 穩定心肌。"
+    },
+    {
+     "stem": "接著？",
+     "options": [
+      "Insulin＋glucose、albuterol",
+      "大量 NS 稀釋",
+      "等透析就好",
+      "補鉀",
+      "給 β-blocker"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。移入細胞。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。會升鉀。"
+     ],
+     "explain": "② 移入細胞。"
+    },
+    {
+     "stem": "真正降低體內總鉀量？",
+     "options": [
+      "緊急透析",
+      "Calcium",
+      "Insulin",
+      "Albuterol",
+      "以上皆可"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "③ 排出：樹脂、利尿劑、透析。"
+    }
+   ]
+  },
+  {
+   "id": "electrolytes-k-ca-f01",
+   "type": "flash",
+   "tag": "低血鉀①",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "低血鉀：轉移 vs 流失？",
+   "back": "**TTKG < 3** → 腎外或轉移；**TPP**：亞洲男性、TSH 低、**不大量補鉀**、propranolol；尿鈣磷比 > 1.7。"
+  },
+  {
+   "id": "electrolytes-k-ca-f02",
+   "type": "flash",
+   "tag": "低血鉀②",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "高血壓＋低鉀＋鹼中毒？",
+   "back": "**renin 低醛高 → 原發**；renin 高醛高 → RAS、renin 腫瘤；都低 → Liddle、甘草、Cushing；**Gordon 是高鉀**。"
+  },
+  {
+   "id": "electrolytes-k-ca-f03",
+   "type": "flash",
+   "tag": "低血鉀③：表現與治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "低血鉀治療？",
+   "back": "輕度口服；IV **加 NS 不加葡萄糖**；周邊 **≤ 20 mmol/h**；RTA → K citrate；**先補鎂**。"
+  },
+  {
+   "id": "electrolytes-k-ca-f04",
+   "type": "flash",
+   "tag": "高血鉀②",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "高血鉀急救？",
+   "back": "① **Ca 穩定心肌** ② **insulin＋glucose、albuterol** ③ **樹脂、利尿劑、透析**；不要灌 NS、氧化鎂、atropine。"
+  },
+  {
+   "id": "electrolytes-k-ca-f05",
+   "type": "flash",
+   "tag": "高血鈣①",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "高血鈣？",
+   "back": "**PTH 高**：原發、三級、鋰；**PTH 低**：惡性、維生素 D、肉芽腫、thiazide；**次級不會高鈣**；治療 **NS → loop → bisphosphonate**，禁 thiazide。"
+  },
+  {
+   "id": "electrolytes-k-ca-f06",
+   "type": "flash",
+   "tag": "低血鈣",
+   "sec": 9,
+   "source": "必背速記",
+   "front": "低血鈣？",
+   "back": "**Chvostek、Trousseau**；**QTc 延長**；PTH 低：術後、**低鎂**；PTH 高：維生素 D 缺乏、CKD；IV calcium gluconate。"
+  }
+ ]
+}
