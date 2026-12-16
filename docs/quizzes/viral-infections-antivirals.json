@@ -1,0 +1,435 @@
+{
+ "id": "viral-infections-antivirals",
+ "note": "viral-infections-antivirals",
+ "title": "Viral Infections and Antivirals (病毒感染與抗病毒藥)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "viral-infections-antivirals-fc1",
+   "type": "single",
+   "tag": "流感：診斷、治療與疫苗",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "下列有關流感之敘述，何者錯誤？",
+   "options": [
+    "流行性感冒病毒屬於 RNA 病毒",
+    "主要傳播方式是透過飛沫傳染與接觸傳染",
+    "免疫缺損病人及兒童可傳染期較成人病例為長",
+    "流感快篩陰性，即可排除流感"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。快篩敏感度只有 50–70%。"
+   ],
+   "explain": "考點：高度懷疑 → PCR 或直接給抗病毒藥。 FC 詳解：快篩敏感度相對較低（通常 50–70%），陰性不能完全排除；臨床高度懷疑時應做 PCR，或依臨床表現開始抗病毒治療。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc2",
+   "type": "single",
+   "tag": "流感：診斷、治療與疫苗",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "下列何者不是抗流感病毒藥物？",
+   "options": [
+    "acyclovir（Zovirax）",
+    "oseltamivir（Tamiflu）",
+    "peramivir（Rapiacta）",
+    "zanamivir（Relenza）"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。Acyclovir 治療 HSV、VZV。",
+    "是。口服。",
+    "是。靜脈。",
+    "是。吸入。"
+   ],
+   "explain": "考點：neuraminidase 抑制劑。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc3",
+   "type": "single",
+   "tag": "流感：診斷、治療與疫苗",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "下列有關注射型流感疫苗之敘述，何者錯誤？",
+   "options": [
+    "採肌肉注射",
+    "年齡 6 個月以下者，不予接種",
+    "孕婦及免疫不全病人屬於禁忌，不應接種",
+    "已知對「蛋」之蛋白質過敏者，不予接種"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。孕婦與免疫不全是建議接種對象。",
+    "當年 FC 視為正確；📌 現行 CDC 蛋過敏也可以打。"
+   ],
+   "explain": "考點：注射型流感疫苗。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc4",
+   "type": "single",
+   "tag": "COVID-19、SARS 與呼吸道病毒的隔離",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "下列何者不是 COVID-19 肺部感染的特徵？",
+   "options": [
+    "COVID-19 引起的呼吸衰竭主要是第二型呼吸衰竭（type II respiratory failure）",
+    "COVID-19 可以造成急性呼吸窘迫症候群",
+    "COVID-19 引起的呼吸衰竭，通常需要呼吸器來幫忙維持足夠的血氧濃度",
+    "嚴重感染 COVID-19 時，肺泡充滿了液體，內含有許多的發炎物質"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。COVID-19 是第一型（低血氧）呼吸衰竭。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：第二型（高碳酸）是 COPD、神經肌肉疾病。 FC 詳解：COVID-19 通常造成第一型呼吸衰竭（低血氧、二氧化碳正常或偏低），是肺泡氣體交換受損；第二型（高碳酸）多見於 COPD 或神經肌肉疾病。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc5",
+   "type": "single",
+   "tag": "COVID-19、SARS 與呼吸道病毒的隔離",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "下列哪一個致病菌目前沒有有效的抗微生物製劑治療，且必須進行特殊隔離，以免傳播給其他人？",
+   "options": [
+    "嚴重急性呼吸道症候群（SARS）",
+    "炭疽病（anthrax）",
+    "漢生病（Hansen's disease）",
+    "流行性感冒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。沒有有效抗病毒藥，且要特殊隔離。",
+    "錯。不會人傳人。",
+    "錯。傳染力低。",
+    "錯。一般隔離即可。"
+   ],
+   "explain": "考點：侵入性呼吸道處置會產生飛沫核。 FC 詳解：SARS 以飛沫傳染為主，但侵入性呼吸道處置可能產生飛沫核懸浮於空氣中；炭疽不會人傳人；漢生病傳染力低；流感是飛沫傳染、唾液乾後即無傳染力，一般自主隔離即可，不須負壓隔離。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc6",
+   "type": "single",
+   "tag": "發燒出疹",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "1 歲大女嬰出現發燒、咳嗽、流鼻水及結膜炎，發燒後 3~4 天口腔出現柯氏斑點（Koplik's spots），最有可能診斷為何？",
+   "options": [
+    "嬰兒玫瑰疹",
+    "猩紅熱",
+    "川崎氏症",
+    "麻疹"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。Koplik 斑是麻疹特有。"
+   ],
+   "explain": "考點：前驅期 3C＋發燒。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc7",
+   "type": "single",
+   "tag": "發燒出疹",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "下列有關麻疹的敘述，何者錯誤？",
+   "options": [
+    "麻疹病毒是一種 RNA 病毒，主要藉由飛沫傳染，亦可經由接觸傳染",
+    "發病初期的症狀以發燒、鼻炎、結膜炎以及咳嗽為主",
+    "發病 2 至 4 天後，皮膚上會出現柯氏斑點（Koplik's spots）以及紅疹，由頭部向下移至軀幹",
+    "施打 MMR 疫苗可以用來預防麻疹、流行性腮腺炎以及德國麻疹"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Koplik 斑在頰黏膜，出疹前約 2 天先出現。",
+    "正確。"
+   ],
+   "explain": "考點：紅疹從頭往下。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc8",
+   "type": "single",
+   "tag": "單核球增多症樣表現",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "20 歲男性大學生持續發燒 10 天，合併頭痛、肌肉疼痛及咽喉疼痛，家人同學沒有類似症狀。身體檢查有頸部和鼠蹊淋巴腺腫大及軀幹斑丘疹。白血球 4,200/μL（多核球 35%、淋巴球 45%、單核球 15%、非典型淋巴球 5%），GOT 56、GPT 60 U/L、總膽紅素 1.0 mg/dL。請問最不需要選擇下列何種檢驗？",
+   "options": [
+    "HIV test",
+    "CMV IgM",
+    "EB VCA IgM",
+    "measles IgM"
+   ],
+   "answer": 3,
+   "why": [
+    "需要。急性 HIV。",
+    "需要。",
+    "需要。",
+    "**最不需要（本題答案）**。"
+   ],
+   "explain": "考點：類單核球增多症——EBV、CMV、急性 HIV。 FC 詳解：感染性單核球增多症常見病原為 EBV、CMV、HIV。"
+  },
+  {
+   "id": "viral-infections-antivirals-fc9",
+   "type": "single",
+   "tag": "疱疹病毒家族與抗病毒藥",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "下列有關疱疹相關病毒的敘述，何者正確？",
+   "options": [
+    "免疫正常的人發生過皮膚性帶狀疱疹，大於 10% 會反覆發作",
+    "未接種水痘疫苗且未曾感染過水痘者，在接觸水痘病人後有小於 40% 會被感染",
+    "感染性單核細胞增多症的最常見症狀是發燒、喉嚨痛、淋巴結腫大",
+    "在年輕人，感染性單核細胞增多症的潛伏期為 5~10 天"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。易感者至少 90%。",
+    "**正確**。",
+    "錯。約 4–6 週。"
+   ],
+   "explain": "考點：疱疹病毒會潛伏、再活化。"
+  },
+  {
+   "id": "viral-infections-antivirals-n01",
+   "type": "single",
+   "tag": "流感：診斷、治療與疫苗",
+   "sec": 1,
+   "source": "自編",
+   "stem": "有氣喘的流感病人，下列哪個抗病毒藥相對禁忌？",
+   "options": [
+    "Zanamivir（吸入）",
+    "Oseltamivir",
+    "Peramivir",
+    "Acyclovir",
+    "都可以"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。吸入劑。",
+    "錯。",
+    "錯。",
+    "錯。不是抗流感藥。",
+    "錯。"
+   ],
+   "explain": "考點：症狀 48 小時內給效果最好。"
+  },
+  {
+   "id": "viral-infections-antivirals-n02",
+   "type": "single",
+   "tag": "COVID-19、SARS 與呼吸道病毒的隔離",
+   "sec": 2,
+   "source": "自編",
+   "stem": "COVID-19 住院需要氧氣的病人，標準加上？",
+   "options": [
+    "Dexamethasone",
+    "Nirmatrelvir-ritonavir 一定要",
+    "Oseltamivir",
+    "Acyclovir",
+    "高劑量維生素 C"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。嚴重者可加 IL-6 或 JAK 抑制劑擇一。",
+    "錯。門診症狀 5 天內。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：COVID-19 治療分層。"
+  },
+  {
+   "id": "viral-infections-antivirals-n03",
+   "type": "single",
+   "tag": "COVID-19、SARS 與呼吸道病毒的隔離",
+   "sec": 2,
+   "source": "自編",
+   "stem": "使用 nirmatrelvir-ritonavir 最需注意？",
+   "options": [
+    "Ritonavir 的藥物交互作用",
+    "腎小管結晶",
+    "骨髓抑制",
+    "紅人症候群",
+    "QTc 延長是主要問題"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。acyclovir。",
+    "錯。ganciclovir。",
+    "錯。vancomycin。",
+    "錯。"
+   ],
+   "explain": "考點：症狀 5 天內。"
+  },
+  {
+   "id": "viral-infections-antivirals-n04",
+   "type": "single",
+   "tag": "疱疹病毒家族與抗病毒藥",
+   "sec": 5,
+   "source": "自編",
+   "stem": "腎移植病人 CMV 再活化，用 ganciclovir 1 週後嗜中性球與血小板下降。原因？",
+   "options": [
+    "Ganciclovir 骨髓抑制",
+    "Acyclovir 結晶",
+    "Foscarnet 腎毒性",
+    "CMV 好轉",
+    "排斥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：抗藥 CMV → foscarnet（腎毒性）。"
+  },
+  {
+   "id": "viral-infections-antivirals-n05",
+   "type": "single",
+   "tag": "疱疹病毒家族與抗病毒藥",
+   "sec": 5,
+   "source": "自編",
+   "stem": "HSV 腦炎病人 IV acyclovir 後肌酸酐上升，預防重點？",
+   "options": [
+    "避免脫水（脫水會促成腎小管結晶）",
+    "改口服",
+    "加 NSAID",
+    "限水",
+    "停藥改觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：IV acyclovir、脫水 → 腎小管結晶。"
+  },
+  {
+   "id": "viral-infections-antivirals-n06",
+   "type": "single",
+   "tag": "發燒出疹",
+   "sec": 3,
+   "source": "自編",
+   "stem": "麻疹的支持療法要加？",
+   "options": [
+    "維生素 A",
+    "維生素 C",
+    "Acyclovir",
+    "抗生素預防",
+    "類固醇"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MMR 預防麻疹、腮腺炎、德國麻疹。"
+  },
+  {
+   "id": "viral-infections-antivirals-c01",
+   "type": "case",
+   "tag": "單核球增多症樣表現",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：類單核球增多症",
+   "stem": "22 歲男性發燒 10 天、咽痛、頸部淋巴結腫大、軀幹斑丘疹，非典型淋巴球增加，轉胺酶輕微上升。上個月有無保護性行為。",
+   "steps": [
+    {
+     "stem": "鑑別診斷要驗？",
+     "options": [
+      "EBV VCA IgM、CMV IgM、HIV（含急性 HIV）",
+      "只驗 EBV",
+      "Measles IgM",
+      "血液培養即可",
+      "自體免疫抗體"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。前驅期不同。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "類單核球增多症病原：EBV、CMV、急性 HIV、弓漿蟲。"
+    },
+    {
+     "stem": "下列哪項檢驗最不需要？",
+     "options": [
+      "Measles IgM",
+      "HIV",
+      "CMV IgM",
+      "EBV VCA IgM",
+      "肝功能"
+     ],
+     "answer": 0,
+     "why": [
+      "**最不需要（本題答案）**。麻疹前驅期是咳嗽、鼻炎、結膜炎。",
+      "需要。有高風險性行為一定要想急性 HIV。",
+      "需要。",
+      "需要。",
+      "需要。"
+     ],
+     "explain": "見〈HIV（一）〉。"
+    }
+   ]
+  },
+  {
+   "id": "viral-infections-antivirals-f01",
+   "type": "flash",
+   "tag": "流感：診斷、治療與疫苗",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "流感重點？",
+   "back": "快篩陰性**不能排除**；**oseltamivir 口服、zanamivir 吸入（氣喘避免）、peramivir 靜脈**；48 小時內；孕婦、免疫不全**要打疫苗**。"
+  },
+  {
+   "id": "viral-infections-antivirals-f02",
+   "type": "flash",
+   "tag": "COVID-19、SARS 與呼吸道病毒的隔離",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "COVID-19？",
+   "back": "**第一型**呼吸衰竭；門診 **nirmatrelvir-ritonavir**（5 天內）；住院需氧 **dexamethasone**；SARS 無藥且要特殊隔離。"
+  },
+  {
+   "id": "viral-infections-antivirals-f03",
+   "type": "flash",
+   "tag": "發燒出疹",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "麻疹？",
+   "back": "前驅期咳嗽、鼻炎、結膜炎＋發燒；**Koplik 斑出疹前 2 天**；紅疹由頭往下；維生素 A；MMR。"
+  },
+  {
+   "id": "viral-infections-antivirals-f04",
+   "type": "flash",
+   "tag": "疱疹病毒家族與抗病毒藥",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "抗疱疹病毒藥副作用？",
+   "back": "**Acyclovir**：腎小管結晶；**Ganciclovir**：骨髓抑制；**Foscarnet**：腎毒性。"
+  }
+ ]
+}

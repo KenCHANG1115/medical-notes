@@ -1,0 +1,465 @@
+{
+ "id": "skin-soft-tissue-bone-joint",
+ "note": "skin-soft-tissue-bone-joint",
+ "title": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "skin-soft-tissue-bone-joint-fc1",
+   "type": "single",
+   "tag": "分層與一般蜂窩性組織炎",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "關於蜂窩性組織炎的致病菌描述，下列何者錯誤？",
+   "options": [
+    "經由切片（punch biopsy）培養陽性結果的機會可高達 70%",
+    "鏈球菌在下肢循環不良的病人常導致反覆感染",
+    "被貓狗咬傷易產生厭氧菌相關感染",
+    "綠膿桿菌可見於被鐵釘穿刺傷造成的傷口感染"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。切片培養陽性率低（20–30%）。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：蜂窩性組織炎以臨床診斷為主。 FC 詳解：切片或針吸檢測致病菌陽性率偏低（約 20–30%），臨床不常使用。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc2",
+   "type": "single",
+   "tag": "分層與一般蜂窩性組織炎",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "皮膚軟組織感染之經驗性抗微生物製劑選擇，若過去無藥物過敏紀錄且沒有其他慢性疾病，則下述各診斷建議的第一線治療何者最不恰當？",
+   "options": [
+    "狗咬傷 — amoxicillin-clavulanate 或 ampicillin-sulbactam",
+    "帶狀疱疹（免疫力正常，大於 50 歲）— acyclovir",
+    "蜂窩性組織炎（staphylococcal or streptococcal）— vancomycin",
+    "壞死性筋膜炎 — 能同時治療嗜氧菌及厭氧菌的抗生素組合"
+   ],
+   "answer": 2,
+   "why": [
+    "恰當。",
+    "恰當。",
+    "**最不恰當（本題答案）**。vancomycin 保留給 MRSA。",
+    "恰當。"
+   ],
+   "explain": "考點：第一線 oxacillin、penicillin、第一代頭孢。 FC 詳解：vancomycin 主要保留給 MRSA 或其他抗藥性感染，不是第一線用藥。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc3",
+   "type": "single",
+   "tag": "分層與一般蜂窩性組織炎",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "引起皮膚軟組織感染的病原菌可能有不同接觸史或表現形態，下列何者錯誤？",
+   "options": [
+    "Pseudomonas — hot-tub folliculitis",
+    "Streptococcus pyogenes — lymphangitis",
+    "Treponema pallidum — 露珠狀水泡（dewdrop vesicle）",
+    "herpes simplex virus-1 — 唇邊水泡"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。露珠狀水泡是水痘或帶狀疱疹。",
+    "正確。"
+   ],
+   "explain": "考點：病原與表現。 FC 詳解：梅毒的硬下疳是無痛性潰瘍，二期是廣泛性皮疹，不會出現「露珠狀水泡」；這是水痘、帶狀疱疹的典型描述。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc4",
+   "type": "single",
+   "tag": "水泡的鑑別與壞死性筋膜炎",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "當皮膚軟組織感染合併水泡（vesicles or bullae），下列敘述何者錯誤？",
+   "options": [
+    "coxsackievirus 常好發於小孩，小水泡多分布於手腳或嘴巴",
+    "Vibrio vulnificus 的危險因子為接觸淡水",
+    "staphylococcal scalded skin syndrome 與 toxic epidermal necrolysis 不容易於外觀分辨，切片可幫助鑑別診斷",
+    "當水泡為紅黑色、紅腫區域快速蔓延或合併感染處感覺異常（anesthesia），應把壞死性筋膜炎列入鑑別診斷"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。創傷弧菌的危險因子是海水。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：Aeromonas 才是淡水。 FC 詳解：創傷弧菌的危險因子是接觸海水。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc5",
+   "type": "single",
+   "tag": "暴露史猜菌",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "40 歲男性有肝硬化病史多年，夏天在高雄旗津海邊釣魚被魚刺刺傷左腳，隔天因左腳紅腫熱痛被送至急診，左腳有紫紅色水泡，且有休克現象。這位病人最可能的致病菌為何？",
+   "options": [
+    "Staphylococcus aureus",
+    "Streptococcus pyogenes",
+    "Pseudomonas aeruginosa",
+    "Vibrio vulnificus"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。肝硬化＋海水傷口＋紫紅色水泡＋休克。"
+   ],
+   "explain": "考點：創傷弧菌。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc6",
+   "type": "single",
+   "tag": "暴露史猜菌",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "承上題（肝硬化男性在海邊被魚刺刺傷，左腳紫紅色水泡合併休克，懷疑創傷弧菌），下列何種抗生素治療對這位病人最為恰當？",
+   "options": [
+    "vancomycin + gentamicin",
+    "clindamycin + penicillin",
+    "ceftazidime + tetracycline",
+    "cefazolin + amikacin"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：第三代頭孢＋tetracycline 類、緊急清創。 FC 詳解：ceftazidime 對革蘭氏陰性菌（包括創傷弧菌）有效，tetracycline 是針對弧菌的一線藥，特別適合抑制毒素產生。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc7",
+   "type": "single",
+   "tag": "暴露史猜菌",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "一位肝硬化病人，8 小時前釣魚時右腳被牡蠣殼割傷，右下肢紅腫並迅速往小腿擴散，有水泡及組織壞死，伴隨發燒發冷。關於該病人疾病，下列敘述何者錯誤？",
+   "options": [
+    "需詳細詢問病人接觸史，包含海水暴露史",
+    "若無海水暴露史，即可排除壞死性筋膜炎",
+    "食用未煮熟的海鮮也有可能引發壞死性筋膜炎",
+    "若病人皮膚未明顯發紅，但病人表示劇烈疼痛，仍不可排除壞死性筋膜炎"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。生食海鮮也會。",
+    "正確。",
+    "正確。疼痛比外觀嚴重。"
+   ],
+   "explain": "考點：沒有海水暴露不能排除壞死性筋膜炎。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc8",
+   "type": "single",
+   "tag": "暴露史猜菌",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "承上題（肝硬化病人釣魚被牡蠣殼割傷，下肢水泡、組織壞死快速擴散），關於病人處置，下列敘述何者錯誤？",
+   "options": [
+    "安排電腦斷層確定病灶範圍",
+    "儘快留取感染部位檢體，並且給予適當抗生素",
+    "聯絡外科清創處理",
+    "若該病人最後死亡，其原因主要與細菌侵犯組織有關，與毒素無關"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。死亡與細菌侵犯組織和毒素都有關。"
+   ],
+   "explain": "考點：CT 確定範圍、儘快採檢體、緊急清創。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc9",
+   "type": "single",
+   "tag": "暴露史猜菌",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "70 歲有肝硬化病史的老先生，近幾週因生蠔盛產，自己剝生蠔來吃。到急診時發燒已兩天，今天皮膚出現水泡（如下圖），血壓 90/50 mmHg。最可能感染的病原菌？",
+   "options": [
+    "Staphylococcus aureus",
+    "Vibrio vulnificus",
+    "group A streptococcus",
+    "Klebsiella pneumoniae"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。肝硬化＋生蠔＋水泡＋低血壓。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：生食海鮮 → 敗血症再到皮膚。\n**看圖**：下肢一個**很大、緊繃、紫紅色**的出血性水泡（箭頭），周圍皮膚紅腫。",
+   "img": [
+    {
+     "src": "figures/skin-soft-tissue-bone-joint/fc-vibrio-bullae.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc10",
+   "type": "single",
+   "tag": "骨髓炎",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "56 歲女性右腳紅腫熱痛，已在診所吃了一週口服第一代 cephalosporin 沒有改善。有糖尿病十多年、不清楚血糖控制；在廚房擔任清潔工作，長時間穿膠鞋且常碰水。右足底有一潰瘍及黃綠色膿狀分泌物。下列何者錯誤？",
+   "options": [
+    "如果懷疑骨髓炎，可以採取 probe-to-bone 測試，以金屬探針穿刺傷口處，若可觸及骨頭則高度懷疑骨髓炎",
+    "進一步可用磁振造影（MRI）診斷，其敏感度高於 X 光檢查",
+    "傷口檢體（wound swab）與骨頭切片培養的結果通常是一致的，故骨頭切片培養是不必要的處置",
+    "因有綠膿桿菌感染風險，可考慮使用 piperacillin-tazobactam 或 cefepime"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。傷口拭子會被表面菌汙染，骨切片培養是黃金標準。",
+    "正確。"
+   ],
+   "explain": "考點：糖尿病足骨髓炎。 FC 詳解：傷口拭子可能受表面汙染菌影響，和深部感染的致病菌不一致；骨頭切片培養是診斷骨髓炎的黃金標準。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-fc11",
+   "type": "single",
+   "tag": "骨髓炎",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "細菌性脊椎骨髓炎最常見致病菌種為：",
+   "options": [
+    "Staphylococcus aureus",
+    "Salmonella enteritidis",
+    "Escherichia coli",
+    "Viridans group Streptococcus"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：脊椎骨髓炎是成人最常見的血行性骨髓炎。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-n01",
+   "type": "single",
+   "tag": "毒素症候群與氣性壞疽",
+   "sec": 4,
+   "source": "自編",
+   "stem": "傷口周圍古銅色皮膚、水泡、捻髮音，X 光皮下氣體，Gram 染色大型鈍端 G(+) 桿菌。處置？",
+   "options": [
+    "氣性壞疽：緊急清創、筋膜切開＋高劑量 penicillin G＋clindamycin",
+    "蜂窩性組織炎：口服 cephalexin",
+    "TSS：只給 IVIG",
+    "SSSS：局部藥膏",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Clostridium perfringens。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：毒素症候群。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-n02",
+   "type": "single",
+   "tag": "毒素症候群與氣性壞疽",
+   "sec": 4,
+   "source": "自編",
+   "stem": "發燒、低血壓、全身紅斑，1–2 週後脫皮，多器官受損。最可能？",
+   "options": [
+    "金黃色葡萄球菌中毒性休克症候群（TSST-1）",
+    "SSSS",
+    "猩紅熱",
+    "藥疹",
+    "川崎病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。小孩、Nikolsky 陽性。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：STSS 通常有深部感染灶。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-n03",
+   "type": "single",
+   "tag": "化膿性關節炎",
+   "sec": 6,
+   "source": "自編",
+   "stem": "25 歲性活躍女性遊走性多關節痛、手腕肌腱滑膜炎、四肢少量膿疱。關節液培養陰性。下一步？",
+   "options": [
+    "從生殖道、咽、直腸採檢淋病；ceftriaxone",
+    "診斷類風濕性關節炎",
+    "關節置換",
+    "口服 NSAID 觀察",
+    "驗萊姆病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。淋病性關節炎關節液培養陽性率 < 40%。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：非淋病性——單一關節、白血球 > 10 萬、金葡菌最常見。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-n04",
+   "type": "single",
+   "tag": "水泡的鑑別與壞死性筋膜炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "A 群鏈球菌壞死性筋膜炎，為何加 clindamycin？",
+   "options": [
+    "抑制毒素產生",
+    "打 MRSA",
+    "打綠膿桿菌",
+    "降低腎毒性",
+    "取代清創"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。仍要緊急清創。"
+   ],
+   "explain": "考點：penicillin＋clindamycin。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-c01",
+   "type": "case",
+   "tag": "骨髓炎",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：糖尿病足",
+   "stem": "62 歲糖尿病女性右足底潰瘍 3 週，探針可觸及骨頭，X 光正常。",
+   "steps": [
+    {
+     "stem": "診斷思路？",
+     "options": [
+      "高度懷疑骨髓炎，安排 MRI",
+      "X 光正常可排除骨髓炎",
+      "只是表淺潰瘍",
+      "蜂窩性組織炎",
+      "痛風"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。probe-to-bone 陽性預測值約 90%。",
+      "錯。MRI 比 X 光敏感。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "probe-to-bone。"
+    },
+    {
+     "stem": "致病菌依據？",
+     "options": [
+      "骨頭切片培養",
+      "傷口拭子即可",
+      "血液培養一定陽性",
+      "不需培養",
+      "尿液培養"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。會被表面菌汙染。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "黃金標準。"
+    },
+    {
+     "stem": "她常穿膠鞋碰水，經驗用藥要蓋？",
+     "options": [
+      "綠膿桿菌：piperacillin-tazobactam 或 cefepime",
+      "只蓋鏈球菌",
+      "只蓋厭氧菌",
+      "黴菌",
+      "結核"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "潮濕環境。"
+    }
+   ]
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-f01",
+   "type": "flash",
+   "tag": "分層與一般蜂窩性組織炎",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "蜂窩性組織炎？",
+   "back": "金葡、鏈球菌；臨床診斷，切片培養陽性率低；第一線 oxacillin、第一代頭孢；**vanco 留給 MRSA**；咬傷 amox-clav。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-f02",
+   "type": "flash",
+   "tag": "水泡的鑑別與壞死性筋膜炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "壞死性筋膜炎線索？",
+   "back": "**紫紅水泡、瘀斑、麻木、疼痛比外觀嚴重**；CT、CK；**緊急清創**＋廣效；GAS 加 clindamycin。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-f03",
+   "type": "flash",
+   "tag": "暴露史猜菌",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "創傷弧菌？",
+   "back": "**海水、溫暖、肝硬化**；海水傷口或**生蠔**；出血性水泡、休克；**第三代頭孢＋tetracycline＋清創**；Aeromonas 是淡水。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-f04",
+   "type": "flash",
+   "tag": "骨髓炎",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "骨髓炎？",
+   "back": "糖尿病足 **probe-to-bone**、**MRI**、**骨切片培養**；潮濕 → 綠膿；**脊椎骨髓炎金葡最常見**。"
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint-f05",
+   "type": "flash",
+   "tag": "化膿性關節炎",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "化膿性關節炎？",
+   "back": "**非淋病性**：單一關節、WBC > 10 萬、金葡；**淋病性**：年輕、遊走性、肌腱滑膜炎、皮疹、**ceftriaxone**。"
+  }
+ ]
+}

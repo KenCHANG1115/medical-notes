@@ -1,0 +1,489 @@
+{
+ "id": "urinary-tract-infection",
+ "note": "urinary-tract-infection",
+ "title": "Urinary Tract Infection (泌尿道感染)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "urinary-tract-infection-fc1",
+   "type": "single",
+   "tag": "尿液有菌",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "70 歲女性有糖尿病和高血壓，控制良好，意識清楚且生活可自理。年度健康檢查自解尿液作常規檢驗，發現有膿尿及菌尿症；經問診及理學檢查，確認病人無發燒、頻尿、解尿疼痛、腰部疼痛等，下列處置何者最適當？",
+   "options": [
+    "進行腹部電腦斷層檢查",
+    "住院進行靜脈抗生素治療",
+    "給予口服抗生素治療",
+    "觀察及衛教，不需抗生素治療"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。老人、糖尿病的無症狀菌尿不治療，合併膿尿也一樣。"
+   ],
+   "explain": "考點：膿尿不等於要治療。"
+  },
+  {
+   "id": "urinary-tract-infection-fc2",
+   "type": "single",
+   "tag": "尿液有菌",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列何類病人發生無症狀性菌尿症（asymptomatic bacteriuria）時最需要給予抗生素治療？",
+   "options": [
+    "孕婦",
+    "罹患結核症的老年人",
+    "有留置導尿管者",
+    "糖尿病患者"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不治 → 腎盂腎炎、早產、低出生體重。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：只有懷孕、泌尿黏膜手術前要篩檢並治療。"
+  },
+  {
+   "id": "urinary-tract-infection-fc3",
+   "type": "single",
+   "tag": "定位、分類與病原菌",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "有關泌尿道感染，下列何者最為正確？",
+   "options": [
+    "27 歲女性在過去一年發生了三次膀胱炎、一次急性腎盂腎炎，通常這個年紀的感染以革蘭氏陽性菌為主",
+    "懷孕 25 週 32 歲婦女例行檢查尿液，高倍鏡下有 15~20 個白血球、尿液培養有大腸桿菌，她並無症狀，因此不須治療",
+    "68 歲女性因脊椎損傷出現神經性膀胱，需長期留置導尿管，尿液檢查高倍鏡下有 30~40 個白血球、尿液培養有大腸桿菌，應給予抗生素治療",
+    "56 歲婦女發生三次過腎盂腎炎，超音波發現兩側有鹿角狀結石，尿液酸鹼值是 8.5，尿液通常會培養出變形桿菌屬細菌，如 Proteus mirabilis"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。年輕女性以 E. coli 等革蘭氏陰性菌為主。",
+    "錯。孕婦要治療。",
+    "錯。長期導尿管的無症狀菌尿不治療。",
+    "**正確**。鹿角結石＋鹼性尿 → Proteus。"
+   ],
+   "explain": "考點：urease 分解尿素。 FC 詳解：腎結石的泌尿道感染最常見為 Proteus spp.（urease → 鹼性尿 → 鹿角結石）。(A) 年輕女性以 E. coli 等革蘭氏陰性菌為主；(B) 孕婦的無症狀菌尿要治療；(C) 長期導尿管的無症狀菌尿不治療。"
+  },
+  {
+   "id": "urinary-tract-infection-fc4",
+   "type": "single",
+   "tag": "診斷工具",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "35 歲過去無特殊病史的已婚女性，因兩天的發燒、頻尿、左腰痛求診。急診血液培養：Staphylococcus epidermidis（只在一瓶需氧血液培養瓶長出；另一瓶厭氧瓶及另一套血液培養都沒有長菌）；尿液常規有膿尿，尿液培養：Escherichia coli（菌量 > 100,000 CFU/mL），腎臟超音波無特殊發現。此時最適當的臨床處置為何？",
+   "options": [
+    "安排心臟超音波，尋找感染性心內膜炎之證據",
+    "依血液培養報告選擇抗生素，積極治療 S. epidermidis 菌血症",
+    "依尿液培養報告選擇抗生素，治療 E. coli 泌尿道感染",
+    "依血液與尿液培養報告選擇抗生素，同時治療 S. epidermidis 菌血症與 E. coli 泌尿道感染"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。一瓶長 CoNS 多半是汙染。",
+    "**正確**。急性腎盂腎炎，依尿液培養治療。",
+    "錯。"
+   ],
+   "explain": "考點：血液培養只有一瓶長凝固酶陰性葡萄球菌 → 汙染。"
+  },
+  {
+   "id": "urinary-tract-infection-fc5",
+   "type": "single",
+   "tag": "急性腎盂腎炎",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "病人主訴發燒和右側腰部疼痛，電腦斷層檢查呈現如下圖，下列哪一項有關右側腎臟的診斷最正確？",
+   "options": [
+    "acute pyelonephritis",
+    "renal cell carcinoma",
+    "angiomyolipoma",
+    "hydronephrosis"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。楔形低顯影。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：72 小時沒反應 → CT。 FC 詳解：急性腎盂腎炎的 CT 表現是楔形發炎區（wedge-shaped inflammation），顯影差（poor contrast enhancement）。\n**看圖**：病人的右腎在影像左側。和均勻顯影的左腎相比，右腎實質顯影**不均勻**，有**楔形、條紋狀的低顯影區**；腎臟沒有變形、沒有腫塊。",
+   "img": [
+    {
+     "src": "figures/urinary-tract-infection/fc-apn-ct.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "urinary-tract-infection-fc6",
+   "type": "single",
+   "tag": "導尿管相關感染（CAUTI）與念珠菌尿",
+   "sec": 7,
+   "source": "FC 113 年",
+   "stem": "導管長期置放是造成醫療照護相關感染的常見危險因子，導尿管置放後每日發生尿路感染的機會約為多少？",
+   "options": [
+    "0.03%~0.07%",
+    "0.3%~0.7%",
+    "3%~7%",
+    "30%~70%"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：有導尿管幾乎一定會菌尿。 FC 詳解：導尿管置放後每日發生尿路感染的機會約是 3~7%。"
+  },
+  {
+   "id": "urinary-tract-infection-fc7",
+   "type": "single",
+   "tag": "導尿管相關感染（CAUTI）與念珠菌尿",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "下列關於導管相關尿路感染（catheter-associated urinary tract infection）的敘述，何者正確？",
+   "options": [
+    "常規使用抗生素塗抹於尿道口是預防導管相關尿路感染最有效的措施",
+    "常規使用口服抗生素預防導管相關尿路感染是實證依據強烈建議的措施",
+    "導管相關尿路感染的發生與尿路導管材質的品質關係最大",
+    "經尿管輸液沖洗膀胱，即使在輸液內加入抗生素，仍可能增加導管相關尿路感染的機會"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。抗菌導管沒有明顯效益。",
+    "**正確**。"
+   ],
+   "explain": "考點：最有效的預防是不放不必要的導尿管、盡早拔。"
+  },
+  {
+   "id": "urinary-tract-infection-fc8",
+   "type": "single",
+   "tag": "導尿管相關感染（CAUTI）與念珠菌尿",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "下列關於預防院內泌尿道感染之原則，何者錯誤？",
+   "options": [
+    "尿液中本來就有細菌，因此放置留置型導尿管不須採取無菌技術",
+    "放置留置型導尿管須採取無菌技術，以預防泌尿道感染",
+    "不應該為了照顧者之方便而放置留置型導尿管",
+    "留置型導尿管不需要時應儘早拔除"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。正常膀胱尿液是無菌的，要無菌技術。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：CAUTI 預防。"
+  },
+  {
+   "id": "urinary-tract-infection-i01",
+   "type": "single",
+   "tag": "急性腎盂腎炎",
+   "sec": 5,
+   "source": "自編",
+   "stem": "糖尿病男性腎盂腎炎治療反應差，CT 如下圖（右腎實質內與後腹腔可見黑色氣體）。診斷與處置？",
+   "options": [
+    "氣腫性腎盂腎炎；經皮引流 ± 腎切除",
+    "腎細胞癌；化療",
+    "單純腎盂腎炎；改口服",
+    "腎結石；體外震波",
+    "腎囊腫；觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：72 小時沒反應 → CT 找膿瘍、阻塞、乳頭壞死、氣腫性。\n**看圖**：糖尿病男性的右腎被產氣的 E. coli 感染。長箭頭：右腎實質被破壞、充滿**黑色的氣體**；短箭頭：氣體沿著**後腹腔**擴散。對照左腎正常。",
+   "img": [
+    {
+     "src": "figures/urinary-tract-infection/h140-2.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "urinary-tract-infection-i02",
+   "type": "single",
+   "tag": "急性腎盂腎炎",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖腎臟標本可見巨大鹿角結石與黃色區域。此病常被誤認為？",
+   "options": [
+    "腎細胞癌",
+    "多囊腎",
+    "腎動脈狹窄",
+    "急性腎小管壞死",
+    "腎結核"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。黃色肉芽腫性腎盂腎炎（XGP）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：鹿角結石 + 慢性阻塞（常合併 Proteus）。",
+   "img": [
+    {
+     "src": "figures/urinary-tract-infection/h140-3.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "urinary-tract-infection-i03",
+   "type": "single",
+   "tag": "定位、分類與病原菌",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖 UTI 診斷思路，健康非懷孕女性有急性排尿症狀、沒有陰道分泌物，處置？",
+   "options": [
+    "不必驗尿培養，直接經驗性治療",
+    "一定要做 CT",
+    "住院打 IV 抗生素",
+    "先做膀胱鏡",
+    "觀察不治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。UTI 機率接近 90%。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：男性一律送培養。\n**看圖**：由左往右三欄：**臨床表現 → 病人特徵 → 診斷與處置**。這張圖就是本筆記第 3–9 章的總目錄。",
+   "img": [
+    {
+     "src": "figures/urinary-tract-infection/h140-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "urinary-tract-infection-n01",
+   "type": "single",
+   "tag": "急性膀胱炎",
+   "sec": 4,
+   "source": "自編",
+   "stem": "單純膀胱炎的首選，何者錯誤？",
+   "options": [
+    "Ciprofloxacin 為第一線",
+    "Nitrofurantoin 5 天",
+    "TMP-SMX 3 天",
+    "Fosfomycin 單劑",
+    "Pivmecillinam"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。FQ 不當第一線（副作用、抗藥性）。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：nitrofurantoin CrCl < 30 不可用，不能治腎盂腎炎。"
+  },
+  {
+   "id": "urinary-tract-infection-n02",
+   "type": "single",
+   "tag": "診斷工具",
+   "sec": 3,
+   "source": "自編",
+   "stem": "尿液試紙 nitrite 陰性但有膿尿、症狀典型，可能是哪種菌造成偽陰性？",
+   "options": [
+    "腸球菌或 S. saprophyticus",
+    "E. coli",
+    "Klebsiella",
+    "Proteus",
+    "Enterobacter"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。只有腸道桿菌會產生 nitrite。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：孕婦篩檢要用培養。"
+  },
+  {
+   "id": "urinary-tract-infection-n03",
+   "type": "single",
+   "tag": "前列腺炎與男性 UTI",
+   "sec": 6,
+   "source": "自編",
+   "stem": "急性細菌性前列腺炎（發燒、會陰痛、前列腺極度壓痛），何者錯誤？",
+   "options": [
+    "做前列腺按摩取分泌物培養",
+    "送尿液和血液培養",
+    "用 FQ 或 TMP-SMX",
+    "男性發燒型 UTI 第一次就要影像",
+    "療程數週"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。不要按摩前列腺。",
+    "正確。",
+    "正確。前列腺穿透好。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：慢性細菌性 → 同一菌反覆膀胱炎。"
+  },
+  {
+   "id": "urinary-tract-infection-n04",
+   "type": "single",
+   "tag": "定位、分類與病原菌",
+   "sec": 2,
+   "source": "自編",
+   "stem": "尿液培養長出 S. aureus，下一步？",
+   "options": [
+    "抽血液培養，想血行性感染",
+    "視為汙染",
+    "只治膀胱炎",
+    "不需處理",
+    "做膀胱鏡"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：E. coli 最多；年輕女性第二常見 S. saprophyticus。"
+  },
+  {
+   "id": "urinary-tract-infection-c01",
+   "type": "case",
+   "tag": "導尿管相關感染（CAUTI）與念珠菌尿",
+   "sec": 7,
+   "source": "自編題組",
+   "title": "題組：導尿管病人發燒",
+   "stem": "80 歲臥床女性長期留置導尿管，發燒 38.8°C、CVA 叩痛。肺部乾淨，無其他感染源。",
+   "steps": [
+    {
+     "stem": "治療前先做？",
+     "options": [
+      "先換或拔導尿管，再從新管送培養",
+      "直接從舊管抽尿培養",
+      "不需培養",
+      "先膀胱沖洗",
+      "只送試紙"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。會增加感染。",
+      "錯。"
+     ],
+     "explain": "先換管 → 培養 → 抗生素。"
+    },
+    {
+     "stem": "診斷 CAUTI 的菌量門檻？",
+     "options": [
+      "≥ 10³ CFU/mL",
+      "≥ 10⁵ 才算",
+      "≥ 10⁷",
+      "任何菌量",
+      "不看菌量"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "加上症狀、膿尿，並排除其他發燒原因。"
+    },
+    {
+     "stem": "若她沒有發燒、只是尿液培養長菌？",
+     "options": [
+      "不治療",
+      "口服抗生素 7 天",
+      "IV 抗生素",
+      "每週篩檢",
+      "換管後預防性抗生素"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "有導尿管幾乎一定菌尿。"
+    }
+   ]
+  },
+  {
+   "id": "urinary-tract-infection-f01",
+   "type": "flash",
+   "tag": "尿液有菌",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "無症狀菌尿誰要治？",
+   "back": "**只有懷孕**與**泌尿黏膜手術前**；老人、糖尿病、導尿管、脊髓損傷 → 不篩不治。"
+  },
+  {
+   "id": "urinary-tract-infection-f02",
+   "type": "flash",
+   "tag": "定位、分類與病原菌",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "UTI 病原菌？",
+   "back": "**E. coli**；年輕女性第二 **S. saprophyticus**；複雜型腸球菌、綠膿；**鹿角結石鹼性尿 → Proteus**；尿 S. aureus → 血行性。"
+  },
+  {
+   "id": "urinary-tract-infection-f03",
+   "type": "flash",
+   "tag": "急性膀胱炎",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "膀胱炎 vs 腎盂腎炎用藥？",
+   "back": "**膀胱炎**：nitrofurantoin 5 天、TMP-SMX 3 天、fosfomycin；**腎盂腎炎**：FQ 5–7 天或 IV β-lactam；nitrofurantoin／fosfomycin **不能治腎盂**。"
+  },
+  {
+   "id": "urinary-tract-infection-f04",
+   "type": "flash",
+   "tag": "急性腎盂腎炎",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "腎盂腎炎 72 小時沒反應？",
+   "back": "**CT**：膿瘍、阻塞、乳頭壞死、**氣腫性（糖尿病）**；楔形低顯影 = APN；XGP 像腫瘤。"
+  },
+  {
+   "id": "urinary-tract-infection-f05",
+   "type": "flash",
+   "tag": "導尿管相關感染（CAUTI）與念珠菌尿",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "CAUTI？",
+   "back": "每天 **3–7%**；**先換管再培養**；≥ 10³；預防靠**不放、早拔、無菌技術**，不靠藥膏、沖洗、抗菌管。"
+  }
+ ]
+}

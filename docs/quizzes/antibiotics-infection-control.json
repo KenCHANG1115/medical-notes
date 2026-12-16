@@ -1,0 +1,681 @@
+{
+ "id": "antibiotics-infection-control",
+ "note": "antibiotics-infection-control",
+ "title": "Antibiotics and Infection Control (抗生素與感染管制)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "antibiotics-infection-control-fc1",
+   "type": "single",
+   "tag": "作用機轉與分類",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "下列有關抗生素的主要抑制機轉配對，何者最不適當？",
+   "options": [
+    "盤尼西林 — 細胞壁合成",
+    "四環黴素 — 蛋白質合成",
+    "巨環素（macrolide）— DNA 合成",
+    "磺胺類 — 葉酸合成"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**最不適當（本題答案）**。Macrolide 抑制蛋白質合成。",
+    "正確。"
+   ],
+   "explain": "考點：FQ → DNA gyrase。 FC 詳解：macrolide 的作用機轉是抑制蛋白質合成。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc2",
+   "type": "single",
+   "tag": "β-lactam 家族",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "下列關於 cephalosporin 用於治療細菌感染之敘述，何者正確？",
+   "options": [
+    "第一代 cephalosporin 可治療沙門氏桿菌感染",
+    "第二代 cephalosporin 可治療腸球菌感染",
+    "第三代 cephalosporin 可治療克雷伯氏桿菌腦膜炎",
+    "第三代 cephalosporin 可治療李斯特菌腦膜炎"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。第一代打不到沙門氏菌。",
+    "錯。所有頭孢都打不到腸球菌。",
+    "**正確**。第三代能進中樞。",
+    "錯。打不到 Listeria。"
+   ],
+   "explain": "考點：頭孢世代。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc3",
+   "type": "single",
+   "tag": "β-lactam 家族",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "下列哪一種抗生素較不適合用來治療綠膿桿菌（Pseudomonas aeruginosa）的感染？",
+   "options": [
+    "ceftazidime",
+    "aztreonam",
+    "ertapenem",
+    "ciprofloxacin"
+   ],
+   "answer": 2,
+   "why": [
+    "可以。",
+    "可以。",
+    "**較不適合（本題答案）**。Ertapenem 打不到綠膿桿菌。",
+    "可以。"
+   ],
+   "explain": "考點：ertapenem 也打不到 Acinetobacter。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc4",
+   "type": "single",
+   "tag": "抗藥菌",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "60 歲男性已接受血液透析 10 年，此次因發燒、喘及胸部 X 光診斷為肺炎，住院後痰液培養為 methicillin-resistant Staphylococcus aureus（MRSA），則可能的抗生素治療中，下列何者不宜？",
+   "options": [
+    "vancomycin",
+    "teicoplanin",
+    "linezolid",
+    "oxacillin"
+   ],
+   "answer": 3,
+   "why": [
+    "可以。",
+    "可以。",
+    "可以。",
+    "**不宜（本題答案）**。MRSA 對 oxacillin 抗藥。"
+   ],
+   "explain": "考點：肺炎不用 daptomycin。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc5",
+   "type": "single",
+   "tag": "抗藥菌",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "Extended-spectrum β-lactamase（ESBL）可以水解下列哪些 β-lactam 類抗生素，而使其失效？① cefotaxime（第三代頭孢）② aztreonam（monobactam）③ ertapenem（carbapenem）",
+   "options": [
+    "①②",
+    "②③",
+    "①③",
+    "①②③"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。carbapenem 不會被 ESBL 分解。"
+   ],
+   "explain": "考點：ESBL 分解第一到四代頭孢與 aztreonam。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc6",
+   "type": "single",
+   "tag": "抗藥菌",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "78 歲女性有高血壓、慢性腎功能不全、陳舊性中風，長期使用導尿管、住在慢性養護機構；因高燒兩天、消化不佳、解黑便及意識不清住院。血液和尿液培養皆長出 ESBL 大腸桿菌，下列抗生素藥物治療及投與途徑，何者最適合用於治療初期？",
+   "options": [
+    "oral cephalexin",
+    "intravenous cefotaxime",
+    "intravenous ertapenem",
+    "intramuscular gentamicin"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。ESBL 會分解。",
+    "**正確**。",
+    "錯。不適合當主力。"
+   ],
+   "explain": "考點：ESBL 菌血症 → IV carbapenem。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc7",
+   "type": "single",
+   "tag": "抗藥菌",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "62 歲女性乳癌病人，因化學治療後嗜中性白血球低下發燒住院，後來血液培養長出綠膿桿菌，選用何者抗生素治療最適當？",
+   "options": [
+    "cefazolin（第一代）",
+    "cefuroxime（第二代）",
+    "ceftazidime（第三代）",
+    "ceftriaxone（第三代）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：打綠膿桿菌的頭孢——ceftazidime、cefepime。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc8",
+   "type": "single",
+   "tag": "非 β-lactam",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "下列關於氟喹諾酮類抗生素（quinolone，如 ciprofloxacin、levofloxacin）的敘述，何者正確？",
+   "options": [
+    "是抑菌而不是殺菌型藥物",
+    "對淋病球菌（Neisseria gonorrhoeae）抗藥性增加，不建議做為第一線治療藥物",
+    "主要是由膽汁排泄清除，腎衰竭病人不需調整劑量",
+    "由於對綠膿桿菌的殺菌作用不佳，發燒和中性顆粒細胞減少症病人不適用"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。殺菌型。",
+    "**正確**。",
+    "錯。腎臟排除，要調劑量。",
+    "錯。ciprofloxacin 打綠膿桿菌。"
+   ],
+   "explain": "考點：FQ 副作用 QTc、肌腱、主動脈瘤。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc9",
+   "type": "single",
+   "tag": "非 β-lactam",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "造血幹細胞移植後使用 trimethoprim-sulfamethoxazole（TMP-SMX）預防，可以減少的致病原感染，下列何者最不適當？",
+   "options": [
+    "Listeria monocytogenes",
+    "Nocardia spp.",
+    "Streptococcus pneumoniae",
+    "Neisseria meningitidis"
+   ],
+   "answer": 3,
+   "why": [
+    "可減少。",
+    "可減少。",
+    "可減少。",
+    "**最不適當（本題答案）**。對腦膜炎雙球菌效果有限。"
+   ],
+   "explain": "考點：TMP-SMX 預防。 FC 詳解：TMP-SMX 對 Neisseria meningitidis 的效果有限。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc10",
+   "type": "single",
+   "tag": "非 β-lactam",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "60 歲男性長期抽菸，有 40 年慢性 B 型肝炎及慢性支氣管炎，因食慾不佳及黃疸住院，診斷為慢性 B 型肝炎急性惡化。入院 15 天後突發高燒 39°C、輕微腹瀉、呼吸困難，白血球 26,700/mm³、低血鈉（130），室內空氣下血氧飽和度下降，立即插管接呼吸器，胸部 X 光右下肺葉大葉性肺炎。氣管內管抽出黃白色痰液，Gram 染色見眾多多核白血球，但沒有鱗狀上皮細胞、細菌或其他微生物；抗酸染色陰性。下列何種抗生素為最適當之治療選擇？",
+   "options": [
+    "ciprofloxacin",
+    "fluconazole",
+    "imipenem/cilastatin",
+    "vancomycin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。想 Legionella：腹瀉、低血鈉、痰白血球多但看不到細菌。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Legionella → FQ 或 macrolide。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc11",
+   "type": "single",
+   "tag": "經驗用藥",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "對於年紀 3 個月以下嬰兒、55 歲以上民眾及細胞媒介免疫缺損病人感染細菌性腦膜炎時，要考慮針對革蘭氏陽性桿菌 Listeria monocytogenes 的治療，應以下列何種藥物為首選？",
+   "options": [
+    "ceftriaxone",
+    "ampicillin",
+    "vancomycin",
+    "ciprofloxacin"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：所有頭孢都打不到 Listeria。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc12",
+   "type": "single",
+   "tag": "經驗用藥",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "52 歲女性糖尿病病人，診斷為 Klebsiella pneumoniae 菌血症合併眼內炎（endophthalmitis）及腦膜炎，選用何者抗生素治療相對最適當？",
+   "options": [
+    "cefazolin（第一代）",
+    "cefuroxime（第二代）",
+    "ceftriaxone（第三代）",
+    "aminoglycosides"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。能進中樞。",
+    "錯。不易進中樞。"
+   ],
+   "explain": "考點：克雷伯氏菌侵襲症候群。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc13",
+   "type": "single",
+   "tag": "經驗用藥",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "80 歲病人有慢性 C 型肝炎相關的肝硬化，因為腹痛、腹瀉和發燒住院；住院後血壓低、有黃疸，糞便和血液培養均長出 Campylobacter jejuni。在藥物敏感試驗報告出來前，下列何者是最適當的抗生素治療？",
+   "options": [
+    "trimethoprim-sulfamethoxazole",
+    "metronidazole",
+    "ampicillin",
+    "carbapenem"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。抗藥性普遍。",
+    "**正確**。"
+   ],
+   "explain": "考點：病情嚴重時首選 carbapenem。 FC 詳解：Campylobacter jejuni 是革蘭氏陰性菌，ampicillin 與 carbapenem 都可能有效，但 ampicillin 抗藥性普遍，病情嚴重時首選 carbapenem。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc14",
+   "type": "single",
+   "tag": "宿主因素與副作用",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "下列何種抗生素懷孕婦女應避免使用？",
+   "options": [
+    "azithromycin",
+    "clindamycin",
+    "erythromycin",
+    "tetracycline"
+   ],
+   "answer": 3,
+   "why": [
+    "相對安全。",
+    "相對安全。",
+    "相對安全。",
+    "**應避免（本題答案）**。"
+   ],
+   "explain": "考點：懷孕也避免 FQ、chloramphenicol。 FC 詳解：tetracycline 可穿過胎盤累積在胎兒骨骼和牙齒，造成牙齒永久性黃染、牙釉質發育不良與骨骼生長受抑制；妊娠晚期使用可能引起孕婦肝毒性。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc16",
+   "type": "single",
+   "tag": "抗生素管理與 C. difficile",
+   "sec": 7,
+   "source": "FC 106 年",
+   "stem": "有關抗生素的使用，下列敘述何者錯誤？",
+   "options": [
+    "不當的使用抗生素會增加細菌抗藥性的產生，以及巨大的醫療浪費",
+    "不當的使用抗生素會增加病患的死亡率及副作用",
+    "抗生素之選用必須依病人年齡、免疫情況、代謝情況、營養情況、水和電解質平衡、肝和腎功能、病情嚴重程度等而調整",
+    "抗生素藥物劑量濃度高低與細菌是否產生抗藥性無關"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。劑量不足也會促進抗藥。"
+   ],
+   "explain": "考點：有培養結果就降階。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc17",
+   "type": "single",
+   "tag": "抗生素管理與 C. difficile",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "下列有關 Clostridium difficile 及其導致之腹瀉疾病之敘述，何者錯誤？",
+   "options": [
+    "健康新生兒無症狀腸道帶菌並不罕見",
+    "通常為醫療照護相關之感染",
+    "抗微生物製劑的使用是誘發本疾病的主因",
+    "治療後的復發率常低於 5%"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。復發約 15–30%。"
+   ],
+   "explain": "考點：口服 fidaxomicin 或 vancomycin。 FC 詳解：復發率常見約 20–30%；Harrison：約 15–30%。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc18",
+   "type": "single",
+   "tag": "感染管制",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "有關中心靜脈導管相關血流感染之預防措施組合（bundle），包括下列哪些項目：① 參與導管及置放照護人員需接受教育訓練 ② 中心導管置入時使用最大無菌面防護（maximal barrier precaution）③ 皮膚消毒使用含有 chlorhexidine 的抗菌液 ④ 常規每兩週更換中心靜脈導管",
+   "options": [
+    "①②③④",
+    "僅①②③",
+    "僅③④",
+    "僅①②④"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：不要常規每兩週更換中心靜脈導管。 FC 詳解：常規頻繁更換中心靜脈導管反而可能增加感染風險。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc19",
+   "type": "single",
+   "tag": "感染管制",
+   "sec": 8,
+   "source": "FC 108 年",
+   "stem": "臨床上中央靜脈導管常使用於輸液注射與藥物給與，但必須預防併發導管相關的血流感染。此病原菌感染最常見的來源是：",
+   "options": [
+    "經由皮膚置入導管部位的汙染",
+    "製備注射藥物的汙染",
+    "由其他部位菌血症引起的細菌植入",
+    "製造輸液過程中的汙染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：置入處皮膚細菌沿導管外側進入。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc20",
+   "type": "single",
+   "tag": "感染管制",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "關於醫療人員手部衛生（濕洗手或以酒精乾洗手）時機之敘述，下列何者錯誤？① 醫師查房時手未碰觸病人，僅碰觸病人床欄，離開病室不用洗手 ② 輸送人員到病房接病人至檢查室、協助病人從床上移至輪椅，不用洗手 ③ 加護病房護理人員倒第一床病人的尿壺時因有戴手套且未碰到病人床，再倒第二床之間都不洗手 ④ 護理人員在準備藥物或是協助病人清潔身體前不洗手 ⑤ 呼吸照護病房護理人員準備替病人導尿，將圍簾拉起，乾洗手後再幫病人導尿",
+   "options": [
+    "僅①②③④",
+    "僅②③⑤",
+    "僅①④⑤",
+    "①②③④⑤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：洗手五時機。 FC 詳解：五大時機是接觸病人前、執行無菌操作前、接觸體液後、接觸病人後、接觸病人周邊環境後；①–④ 都違反，⑤ 正確。"
+  },
+  {
+   "id": "antibiotics-infection-control-fc22",
+   "type": "single",
+   "tag": "感染管制",
+   "sec": 8,
+   "source": "FC 103 年",
+   "stem": "有關世界衛生組織（WHO）與臺灣衛生福利部疾病管制署推動之手部衛生運動中，所謂洗手 5 時機，包括下列哪些情形？① 幫病人做身體檢查前 ② 只接觸病人身體體表之一般檢查之後 ③ 預期接觸到病人血液或體液才須洗手 ④ 執行侵入性檢查戴無菌手套之前 ⑤ 進入病人房間，只觸碰到床欄桿就離開病人房間",
+   "options": [
+    "①②③④⑤",
+    "僅①②④⑤",
+    "僅①③④",
+    "僅②③⑤"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：③ 錯在「預期才洗」。 FC 詳解：洗手五時機 = 接觸病人前、執行清潔或無菌操作前、暴觸病人體液風險後、接觸病人後、接觸病人周遭環境後。③ 錯在「預期才洗」：只要有體液暴露風險後就要洗。"
+  },
+  {
+   "id": "antibiotics-infection-control-n01",
+   "type": "single",
+   "tag": "感染管制",
+   "sec": 8,
+   "source": "自編",
+   "stem": "（改寫自 FC 111 年）下列哪兩種情境不適合單獨使用酒精性乾洗手液？",
+   "options": [
+    "手部明顯髒汙、照護 C. difficile 患者後",
+    "置放導尿管前、照護 COVID-19 前",
+    "接觸病人前、接觸病人後",
+    "只碰床欄、準備藥物前",
+    "戴手套前、脫手套後"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。用肥皂和水。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：芽孢不怕酒精。"
+  },
+  {
+   "id": "antibiotics-infection-control-n02",
+   "type": "single",
+   "tag": "宿主因素與副作用",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 106 年）抗生素招牌副作用配對，何者錯誤？",
+   "options": [
+    "Linezolid — 皮疹",
+    "Vancomycin — 紅人症候群",
+    "Gentamicin — 腎毒性",
+    "Clindamycin — 腹瀉",
+    "FQ — 肌腱斷裂"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。招牌是骨髓抑制。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：TMP-SMX 過敏與高血鉀。"
+  },
+  {
+   "id": "antibiotics-infection-control-n03",
+   "type": "single",
+   "tag": "β-lactam 家族",
+   "sec": 2,
+   "source": "自編",
+   "stem": "β-lactam 嚴重過敏的病人需要打革蘭氏陰性（含綠膿桿菌），可考慮？",
+   "options": [
+    "Aztreonam",
+    "Ceftazidime",
+    "Cefazolin",
+    "Ampicillin",
+    "Ertapenem"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。但與 ceftazidime 有交叉過敏。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：monobactam 只打革蘭氏陰性。"
+  },
+  {
+   "id": "antibiotics-infection-control-n04",
+   "type": "single",
+   "tag": "非 β-lactam",
+   "sec": 4,
+   "source": "自編",
+   "stem": "Aminoglycoside 對厭氧菌無效的原因？",
+   "options": [
+    "無法進入厭氧環境的菌體",
+    "被 β-lactamase 分解",
+    "只作用細胞壁",
+    "只在酸性環境作用",
+    "厭氧菌沒有核糖體"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腎毒性多可逆、耳毒性可能不可逆。"
+  },
+  {
+   "id": "antibiotics-infection-control-n05",
+   "type": "single",
+   "tag": "非 β-lactam",
+   "sec": 4,
+   "source": "自編",
+   "stem": "長期使用 linezolid 合併 SSRI，要注意？",
+   "options": [
+    "血清素症候群；另外有骨髓抑制",
+    "紅人症候群",
+    "腎毒性",
+    "高血鉀",
+    "肌腱斷裂"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。vancomycin。",
+    "錯。",
+    "錯。TMP-SMX。",
+    "錯。FQ。"
+   ],
+   "explain": "考點：linezolid 治 MRSA、VRE。"
+  },
+  {
+   "id": "antibiotics-infection-control-c01",
+   "type": "case",
+   "tag": "經驗用藥",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：老年細菌性腦膜炎",
+   "stem": "70 歲男性發燒、頸部僵硬、意識混亂，腦脊髓液嗜中性球為主、葡萄糖低。",
+   "steps": [
+    {
+     "stem": "經驗性治療要蓋哪個特殊菌？",
+     "options": [
+      "Listeria（≥ 55 歲）",
+      "綠膿桿菌",
+      "C. difficile",
+      "Nocardia",
+      "MRSA 為唯一考量"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "3 個月以下、55 歲以上、細胞免疫缺損。"
+    },
+    {
+     "stem": "因此要加？",
+     "options": [
+      "Ampicillin",
+      "Cefazolin",
+      "Ertapenem",
+      "Metronidazole",
+      "Aztreonam"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。頭孢打不到。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "Listeria 首選 ampicillin。"
+    },
+    {
+     "stem": "配合的頭孢？",
+     "options": [
+      "Ceftriaxone（能進中樞）",
+      "Cefazolin",
+      "Cefuroxime",
+      "Cephalexin 口服",
+      "不需頭孢"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "第三代能進中樞。"
+    }
+   ]
+  },
+  {
+   "id": "antibiotics-infection-control-f01",
+   "type": "flash",
+   "tag": "作用機轉與分類",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "抗生素作用機轉？",
+   "back": "**細胞壁**：β-lactam、vanco；**蛋白質**：macrolide、tetracycline、AG、clindamycin、linezolid；**DNA**：FQ；**葉酸**：SMX、TMP。"
+  },
+  {
+   "id": "antibiotics-infection-control-f02",
+   "type": "flash",
+   "tag": "β-lactam 家族",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "頭孢重點？",
+   "back": "**第三代 ceftriaxone 進中樞**；**頭孢都打不到 Listeria、腸球菌**；打綠膿：**ceftazidime、cefepime**；第五代 ceftaroline 打 MRSA。"
+  },
+  {
+   "id": "antibiotics-infection-control-f03",
+   "type": "flash",
+   "tag": "抗藥菌",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "抗藥菌？",
+   "back": "**MRSA**：vanco、teico、linezolid；**ESBL**：分解頭孢與 aztreonam → **carbapenem**；**ertapenem 打不到綠膿、Acinetobacter**。"
+  },
+  {
+   "id": "antibiotics-infection-control-f04",
+   "type": "flash",
+   "tag": "宿主因素與副作用",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "懷孕避免？",
+   "back": "**tetracycline、FQ**、chloramphenicol；相對安全：penicillin、頭孢、azithro、clindamycin。"
+  },
+  {
+   "id": "antibiotics-infection-control-f05",
+   "type": "flash",
+   "tag": "感染管制",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "手部衛生？",
+   "back": "**五時機**：接觸病人前、無菌操作前、體液風險後、接觸病人後、接觸環境後；**髒汙或 C. diff → 肥皂水**；CVC bundle 不常規換管。"
+  }
+ ]
+}

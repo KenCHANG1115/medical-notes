@@ -1,0 +1,856 @@
+{
+ "id": "fever-exposure-zoonoses",
+ "note": "fever-exposure-zoonoses",
+ "title": "Fever and Exposure History (發燒與暴露史：人畜共通、蟲媒與旅遊感染)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "fever-exposure-zoonoses-fc1",
+   "type": "single",
+   "tag": "發燒病人怎麼問暴露史",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "詳細的詢問病史及身體診查，是診斷傳染性疾病最重要的一環，下列何者不是常用口訣 TOCC 中的一項？",
+   "options": [
+    "治療用藥史",
+    "職業史",
+    "接觸史",
+    "群聚現象"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：TOCC = 旅遊、職業、接觸、群聚。 FC 詳解：TOCC = Travel、Occupation、Contact、Cluster。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc2",
+   "type": "single",
+   "tag": "發燒病人怎麼問暴露史",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "下列有關不明熱（fever of unknown origin）的分類，何者錯誤？",
+   "options": [
+    "院內型的不明熱",
+    "社區型的不明熱",
+    "愛滋病毒相關的不明熱",
+    "嗜中性白血球低下的不明熱"
+   ],
+   "answer": 1,
+   "why": [
+    "有。",
+    "**錯誤（本題答案）**。沒有「社區型」。",
+    "有。",
+    "有。"
+   ],
+   "explain": "考點：典型、院內型、嗜中性球低下、HIV 相關。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc3",
+   "type": "single",
+   "tag": "草叢與離島",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "22 歲女性因發燒及頭痛一週就醫，最近兩天全身有淡淡紅疹，兩週前曾至蘭嶼旅遊三天。理學檢查在膕窩有一黑色結痂病灶、無觸痛（如下圖）。白血球 9,800/mm³（Band 16%、Seg 35%、Mono 9%、Lymph 40%），血紅素 13.2 g/dL，血小板 195,000/mm³，GOT/GPT 154/180 IU/L；胸部 X 光、腹部超音波、尿液檢驗皆無異常。此病人最可能之診斷？",
+   "options": [
+    "scrub typhus",
+    "drug allergy",
+    "chickenpox",
+    "measles"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。離島旅遊＋潛伏期吻合＋焦痂。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：恙蟲病。\n**看圖**：膕窩皮膚上一個圓形病灶，中央是**黑色的結痂**、周圍有一圈紅暈（左下為放大圖）；病人說**不痛**。",
+   "img": [
+    {
+     "src": "figures/fever-exposure-zoonoses/fc-eschar.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc4",
+   "type": "single",
+   "tag": "草叢與離島",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "下列有關恙蟲病（scrub typhus）之敘述，何者錯誤？",
+   "options": [
+    "病原為 Orientia tsutsugamushi",
+    "傳播媒介是鳥",
+    "潛伏期為 6~21 天",
+    "最佳治療藥物是 tetracycline 類藥物"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。媒介是恙蟎幼蟲（chigger）。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：恙蟲病。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc5",
+   "type": "single",
+   "tag": "草叢與離島",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "25 歲男性平日身體健康、喜歡野外旅遊，10 天前剛從澎湖旅遊回到臺中，2 天前開始發燒、倦怠及頭痛，診所開感冒藥未退燒。到醫院檢查白血球 3,600/μL、AST 120 IU/L、ALT 80 IU/L，右側腋窩附近有一焦痂（eschar）。最有可能的致病原為何？",
+   "options": [
+    "Orientia tsutsugamushi",
+    "Hantavirus",
+    "Burkholderia pseudomallei",
+    "Coxiella burnetii"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。類鼻疽。",
+    "錯。Q 熱。"
+   ],
+   "explain": "考點：澎湖、蘭嶼、野外＋焦痂。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc6",
+   "type": "single",
+   "tag": "草叢與離島",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "承上題（25 歲男性澎湖旅遊回來發燒、腋窩焦痂、白血球低、轉胺酶上升，診斷恙蟲病），此時下列何者為最適當之抗微生物製劑選擇？",
+   "options": [
+    "oxacillin",
+    "ampicillin",
+    "vancomycin",
+    "doxycycline"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。立克次體是細胞內菌。"
+   ],
+   "explain": "考點：替代 azithromycin、chloramphenicol。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc7",
+   "type": "single",
+   "tag": "水、土與老鼠",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "35 歲男性家住山上，在颱風之後清掃自家附近水溝，當時注意到有很多死老鼠，一週後因黃疸、茶色尿及發高燒被送到急診。最可能的致病菌是：",
+   "options": [
+    "鉤端螺旋體",
+    "腸病毒",
+    "流感病毒",
+    "登革熱病毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。颱風後、清水溝、死老鼠。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Weil 症候群：黃疸＋急性腎損傷＋出血。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc8",
+   "type": "single",
+   "tag": "水、土與老鼠",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "八八水災造成屏東低窪地區嚴重淹水，十天後該地區一位 50 歲男性發生急性高燒 38.5°C、頭痛、肌肉酸痛，白血球 17,000/μL、血小板 120,000/μL、GOT 150 U/L、GPT 162 U/L、總膽紅素 4.1 mg/dL、血清肌酸酐 3.2 mg/dL。下列何種抗生素為最適當之治療選擇？",
+   "options": [
+    "amikacin",
+    "ciprofloxacin",
+    "crystal penicillin G",
+    "vancomycin"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。重症 IV penicillin G。",
+    "錯。對 vancomycin 無效。"
+   ],
+   "explain": "考點：淹水後鉤端螺旋體病。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc9",
+   "type": "single",
+   "tag": "水、土與老鼠",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "關於類鼻疽（melioidosis），下列敘述何者正確？",
+   "options": [
+    "通常是由人與人互相傳播而造成感染",
+    "病人在急性肺炎感染時，可以由血液或痰的培養來診斷疾病",
+    "首選抗生素是 cefazolin（第一代頭孢子素）",
+    "使用有效的抗生素 2 週可治癒"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。不是人傳人。",
+    "**正確**。",
+    "錯。ceftazidime 或 carbapenem。",
+    "錯。要長期口服維持。"
+   ],
+   "explain": "考點：類鼻疽最常見是急性社區型肺炎。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc10",
+   "type": "single",
+   "tag": "水、土與老鼠",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "下列有關類鼻疽（melioidosis）之敘述，何者錯誤？",
+   "options": [
+    "致病菌為 Burkholderia pseudomallei",
+    "最常見臨床表現為急性社區型肺炎",
+    "最佳治療選擇為 ceftazidime 或 carbapenems 等後線抗生素",
+    "療程約 4 週內，復發率低"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。療程短容易復發，要長期口服維持。"
+   ],
+   "explain": "考點：類鼻疽治療。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc11",
+   "type": "single",
+   "tag": "牛羊與動物咬傷",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "下列有關 Q 熱（Q fever）的敘述，何者正確？",
+   "options": [
+    "相同的暴露風險下，小於 15 歲的年輕人相對於年長者有症狀的感染是較常見的",
+    "人傳人是常見的傳播途徑",
+    "急性感染常表現為心內膜炎",
+    "宿主可經由吸入霧化空氣（aerosol）中的 Q 熱細菌而感染"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。年長者較易有症狀。",
+    "錯。人傳人很少。",
+    "錯。心內膜炎是慢性 Q 熱。",
+    "**正確**。"
+   ],
+   "explain": "考點：Q 熱經吸入牛羊生產時的氣溶膠。 FC 詳解：(A) 年長者較容易出現症狀性感染，15 歲以下多為無症狀；(B) 主要經吸入受汙染的氣溶膠傳播；(C) 心內膜炎是**慢性** Q 熱的典型表現。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc12",
+   "type": "single",
+   "tag": "牛羊與動物咬傷",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "下列有關 Q 熱感染（Q fever）的病因與表現的敘述，何者正確？",
+   "options": [
+    "在臺灣的個案以境外移入為主",
+    "皮膚發現紅疹可以做為感染 Q 熱診斷依據",
+    "在原有瓣膜疾病問題的病患，可能導致心內膜炎",
+    "是急性感染症，不會造成慢性感染"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。紅疹少也不能診斷。",
+    "**正確**。",
+    "錯。有慢性 Q 熱。"
+   ],
+   "explain": "考點：慢性 Q 熱高風險——瓣膜疾病、人工瓣膜、動脈瘤。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc13",
+   "type": "single",
+   "tag": "牛羊與動物咬傷",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "下列「狂犬病暴露後的疫苗注射」及建議時間，何者正確？",
+   "options": [
+    "第 0、3、7、14、28 天，共 5 次",
+    "第 0、7、14、28 天，共 4 次",
+    "第 0、7、28 天，共 3 次",
+    "第 0、14、28 天，共 3 次"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（FC）。",
+    "錯。Harrison 美國用 4 劑，作答照 FC。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：沒打過疫苗 → 免疫球蛋白＋疫苗。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc14",
+   "type": "single",
+   "tag": "蚊子",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "下列何者不是登革出血熱的臨床表現？",
+   "options": [
+    "發燒",
+    "點狀出血、紫斑",
+    "血小板下降（thrombocytopenia）",
+    "血比容下降 20% 以上"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。血漿滲漏 → 血比容上升。"
+   ],
+   "explain": "考點：危險期第 3–7 天。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc15",
+   "type": "single",
+   "tag": "蚊子",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "下列關於登革熱（dengue fever）的敘述，何者錯誤？",
+   "options": [
+    "登革病毒的主要傳播媒介埃及斑蚊分布在住家附近，且在白天叮咬人類",
+    "登革病毒分四個血清型，感染其中一型可對四種血清型病毒終身免疫",
+    "若先前曾經感染某一血清型登革病毒，後來再感染另一種血清型，則可能發生出血性登革熱或登革休克症候群",
+    "登革熱的典型症狀包含發燒、頭痛、眼窩後痛、背痛、嚴重肌肉疼痛及皮疹"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。感染一型不能保護其他型。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：再感染不同型 → 重症。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc16",
+   "type": "single",
+   "tag": "蚊子",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "35 歲男性主訴發燒五天，發病前三天從印尼旅遊一週回來，其他症狀包括眼窩後酸痛、背部肌肉酸痛、食慾減退、軟便及下肢和腹部紅疹（如下圖）。血壓 130/85 mmHg、額溫 38.9°C、脈搏 88/分、呼吸 18/分；白血球 2,350/mm³、血球容積比 49%、血小板 43,000/mm³、GOT/GPT 84/67 U/L。病人最可能是哪種感染症？",
+   "options": [
+    "流行性感冒",
+    "梅毒",
+    "登革熱",
+    "肺炎黴漿菌感染"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：後眼窩痛、白血球血小板下降、血比容偏高。\n**看圖**：兩側小腿**大片瀰漫性的紅疹**，紅色背景中散著幾塊**淡色、近正常膚色的小區塊**；沒有水泡、沒有焦痂。",
+   "img": [
+    {
+     "src": "figures/fever-exposure-zoonoses/fc-dengue-rash.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc17",
+   "type": "single",
+   "tag": "蚊子",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "下列各項有關西尼羅病毒感染（West Nile virus infection）之敘述，何者最不適當？",
+   "options": [
+    "鳥類是主要的傳染媒介（vector）",
+    "大部分受感染者為無症狀的感染",
+    "其嚴重併發症為腦炎及腦膜炎之神經侵襲性疾病",
+    "偶會合併嚴重致死性肝炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。媒介是家蚊，鳥類是宿主。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：西尼羅病毒。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc18",
+   "type": "single",
+   "tag": "出國回來發燒",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "下列何者不是瘧疾預防性藥物？",
+   "options": [
+    "chloroquine",
+    "doxycycline",
+    "Malarone（atovaquone/proguanil）",
+    "quinine"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。Quinine 是治療藥。"
+   ],
+   "explain": "考點：預防藥——chloroquine、mefloquine、Malarone、doxycycline。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc19",
+   "type": "single",
+   "tag": "出國回來發燒",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "病毒性出血熱可能隨著國際旅遊而傳播，下列何者死亡率最高？",
+   "options": [
+    "Hantavirus",
+    "Ebola virus",
+    "Dengue virus",
+    "Yellow fever"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：伊波拉在非洲，接觸體液傳染。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc20",
+   "type": "single",
+   "tag": "出國回來發燒",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "下列關於病毒性傳染病的主要地理分布，何者錯誤？",
+   "options": [
+    "北美洲的 West Nile encephalitis",
+    "東南亞的 Japanese encephalitis",
+    "東南亞的 dengue fever",
+    "南美洲的 Ebola virus infection"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。伊波拉在非洲。"
+   ],
+   "explain": "考點：地理分布。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc21",
+   "type": "single",
+   "tag": "吃喝來的",
+   "sec": 7,
+   "source": "FC 112 年",
+   "stem": "下列有關傷寒（typhoid fever）的敘述，何者最正確？",
+   "options": [
+    "常見有多天的發燒、腹瀉及血便為主要的表現",
+    "病人可能有白血球下降、肝功能異常及脾腫大",
+    "使用抗生素後，最容易培養出細菌的方法是糞便培養",
+    "Salmonella typhi 菌株對於 fluoroquinolone 類抗生素沒有抗藥性的產生"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。腹瀉血便是非傷寒沙門氏菌。",
+    "**正確**。",
+    "錯。用過抗生素後骨髓培養最敏感。",
+    "錯。已有 FQ 抗藥。"
+   ],
+   "explain": "考點：相對心搏過緩、玫瑰疹。 FC 詳解：(A) 傷寒典型是持續高燒，腹瀉血便是非傷寒沙門氏菌的表現；(C) 用過抗生素後骨髓培養最敏感；(D) S. Typhi 已出現 FQ 抗藥，尤其南亞與東南亞。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc22",
+   "type": "single",
+   "tag": "吃喝來的",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "62 歲商人出差到國外，因水土不服腹瀉很厲害，到當地醫院就醫，醫師診斷他是感染性腹瀉而且有敗血症的現象，下列哪一種細菌最有可能造成此病況？",
+   "options": [
+    "Campylobacter species",
+    "Salmonella species",
+    "Yersinia enterocolitica",
+    "Aeromonas hydrophila"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：出國腹瀉合併敗血症 → Salmonella。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc23",
+   "type": "single",
+   "tag": "吃喝來的",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "26 歲男性發生腸道感染，下列何種情形不須使用抗微生物製劑治療？",
+   "options": [
+    "nontyphoidal salmonellosis",
+    "giardiasis",
+    "有發燒和血便現象之 traveler's diarrhea",
+    "病人有發燒及糞便中很多白血球"
+   ],
+   "answer": 0,
+   "why": [
+    "**不須（本題答案）**。非傷寒沙門氏菌腸胃炎自限性。",
+    "須治療。",
+    "須治療。",
+    "須治療。"
+   ],
+   "explain": "考點：傷寒一定要治療。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc24",
+   "type": "single",
+   "tag": "吃喝來的",
+   "sec": 7,
+   "source": "FC 112 年",
+   "stem": "關於細菌性食物中毒與旅行者腹瀉（traveler's diarrhea）的敘述，下列何者錯誤？",
+   "options": [
+    "潛伏期最短的致病菌是 Staphylococcus aureus 和 Bacillus cereus",
+    "Shigella spp. 只能藉由汙染的飲水和食物傳播，不會由人對人直接傳染",
+    "Shigella spp.、Entamoeba histolytica、Giardia lamblia 引起疾病所需感染劑量遠低於 Vibrio cholerae",
+    "Vibrio cholerae 所致的腹瀉係因產生 enterotoxin，糞便中鮮少或不會出現白血球"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。Shigella 也會人傳人。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：霍亂米湯樣水瀉、幾乎沒有白血球。 FC 詳解：Shigella 除了經汙染的食物和水，也能經人與人接觸傳染；S. aureus 和 B. cereus（嘔吐型）的毒素已先在食物中產生，潛伏期約 1–6 小時；Shigella 只需十幾到數百個菌、Giardia 約 10 個囊體，霍亂弧菌則需要大量細菌；霍亂糞便呈米湯樣、幾乎沒有白血球。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc25",
+   "type": "single",
+   "tag": "吃喝來的",
+   "sec": 7,
+   "source": "FC 111 年",
+   "stem": "20 歲男性自兒童時期被診斷有 hypogammaglobulinemia，需要定期輸注免疫球蛋白。近期與同學到山區露營，返家 5 天後出現日趨嚴重的腹瀉、腹脹、噁心、嘔吐和體重降低，止瀉藥和 ciprofloxacin 都沒有改善。整個病程沒有發燒，糞便潛血陰性，細菌培養沒有長出腸道致病菌，糞便鏡檢 400 倍下看到會移動的寄生原蟲。下列敘述何者正確？",
+   "options": [
+    "最有可能的致病原是 Giardia lamblia",
+    "針對此感染最好的治療是 azithromycin",
+    "預防此感染原的最好方法是飲用經氯消毒處理的水",
+    "治癒後很常出現 Guillain-Barré syndrome 併發症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。metronidazole、tinidazole。",
+    "錯。囊體抗氯，要煮沸或過濾。",
+    "錯。"
+   ],
+   "explain": "考點：梨形鞭毛蟲——露營、脂肪便、不發燒。 FC 詳解：(B) 首選 metronidazole 或 tinidazole；(C) 囊體對氯有一定抵抗力，最好煮沸或用能濾除囊體的濾水器；(D) 梨形鞭毛蟲感染後很少引發 Guillain-Barré 症候群。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc26",
+   "type": "single",
+   "tag": "吃喝來的",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "杜先生 26 歲，自俄羅斯遊學 1 個月返國後，持續 6 週腹部絞痛、打嗝、過度排氣及水瀉，這段期間沒有發燒，但體重減輕 5 公斤。最可能的致病原？",
+   "options": [
+    "enterotoxigenic E. coli",
+    "Giardia lamblia",
+    "Salmonella enteritidis",
+    "Shigella sonnei"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。慢性、不發燒、體重減輕。",
+    "錯。會發燒。",
+    "錯。會發燒。"
+   ],
+   "explain": "考點：Giardia。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-fc27",
+   "type": "single",
+   "tag": "貓與生肉：弓漿蟲",
+   "sec": 8,
+   "source": "FC 103 年",
+   "stem": "下列各項有關弓形蟲感染症（Toxoplasma infection）之敘述，何者最不適當？",
+   "options": [
+    "可經由食入、輸血或接受器官移植而感染",
+    "免疫功能正常的人感染弓漿蟲通常沒有症狀",
+    "免疫功能正常成人有症狀之急性弓形蟲感染，主要臨床表現為頸部淋巴病變",
+    "先天性弓形蟲感染大多是孕婦懷孕過程中再次感染所引發"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**最不適當（本題答案）**。孕期「初次」感染才造成先天性感染。"
+   ],
+   "explain": "考點：貓是終宿主。 FC 詳解：孕期**初次**感染弓漿蟲才會造成先天性感染。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-n01",
+   "type": "single",
+   "tag": "出國回來發燒",
+   "sec": 6,
+   "source": "自編",
+   "stem": "非洲旅遊回來發燒、貧血、脾腫大、血紅素尿、急性腎衰竭。最可能？",
+   "options": [
+    "惡性瘧（黑水熱）",
+    "間日瘧",
+    "登革熱",
+    "傷寒",
+    "伊波拉"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。較輕，會復發。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：發燒時抹血片鏡檢。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-n02",
+   "type": "single",
+   "tag": "出國回來發燒",
+   "sec": 6,
+   "source": "自編",
+   "stem": "間日瘧以 chloroquine 治療後，為什麼還要加 primaquine？",
+   "options": [
+    "清除肝內隱眠體避免復發",
+    "殺配子體",
+    "預防抗藥",
+    "治療貧血",
+    "降低腦性瘧"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。間日瘧、卵形瘧。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：瘧疾三大症狀。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-n03",
+   "type": "single",
+   "tag": "蚊子",
+   "sec": 5,
+   "source": "自編",
+   "stem": "登革熱病人發燒第 5 天退燒，但腹痛、持續嘔吐、血比容上升伴血小板快速下降。屬於？",
+   "options": [
+    "有警示徵象（危險期血漿滲漏）",
+    "恢復期",
+    "沒有警示徵象",
+    "已痊癒",
+    "只是腸胃炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：退燒用 acetaminophen，避免 aspirin、NSAID。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-n04",
+   "type": "single",
+   "tag": "牛羊與動物咬傷",
+   "sec": 4,
+   "source": "自編",
+   "stem": "被流浪狗咬傷手部，從未打過狂犬病疫苗。處置？",
+   "options": [
+    "肥皂和水徹底清洗＋傷口周圍免疫球蛋白＋疫苗",
+    "只打疫苗",
+    "只清洗",
+    "等狗發病再決定",
+    "口服抗病毒藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：健康的狗貓可觀察 10 天；曾完整接種只補 2 劑。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-n05",
+   "type": "single",
+   "tag": "貓與生肉：弓漿蟲",
+   "sec": 8,
+   "source": "自編",
+   "stem": "弓漿蟲治療首選？",
+   "options": [
+    "Pyrimethamine＋sulfadiazine",
+    "Metronidazole",
+    "Doxycycline",
+    "Chloroquine",
+    "Fluconazole"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。替代 clindamycin＋pyrimethamine。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：免疫正常多無症狀，有症狀最常見頸部淋巴結腫大。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-c01",
+   "type": "case",
+   "tag": "水、土與老鼠",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：颱風後發燒",
+   "stem": "45 歲農夫颱風後赤腳下田，1 週後發燒、咳嗽，胸部 X 光右上肺浸潤，血液培養長出革蘭氏陰性桿菌。有糖尿病。",
+   "steps": [
+    {
+     "stem": "最該想到？",
+     "options": [
+      "類鼻疽（Burkholderia pseudomallei）",
+      "恙蟲病",
+      "Q 熱",
+      "登革熱",
+      "狂犬病"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "颱風後、傷口接觸積水。"
+    },
+    {
+     "stem": "急性期治療？",
+     "options": [
+      "Ceftazidime 或 carbapenem",
+      "Cefazolin",
+      "Doxycycline 單用",
+      "Vancomycin",
+      "不需抗生素"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "2–4 週。"
+    },
+    {
+     "stem": "急性期後？",
+     "options": [
+      "長期口服維持，避免復發",
+      "停藥",
+      "只追蹤 X 光",
+      "預防性 penicillin",
+      "隔離家人"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。容易復發。",
+      "錯。",
+      "錯。",
+      "錯。不是人傳人。"
+     ],
+     "explain": "療程短容易復發。"
+    }
+   ]
+  },
+  {
+   "id": "fever-exposure-zoonoses-f01",
+   "type": "flash",
+   "tag": "草叢與離島",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "恙蟲病？",
+   "back": "**Orientia**、**恙蟎幼蟲**；離島草叢；潛伏 **6–21 天**；**焦痂**；**doxycycline**。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-f02",
+   "type": "flash",
+   "tag": "水、土與老鼠",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "鉤端螺旋體 vs 類鼻疽？",
+   "back": "**鉤端**：老鼠尿、淹水；Weil（黃疸＋AKI＋出血）；**IV penicillin G**。**類鼻疽**：土壤積水、肺炎、**ceftazidime／carbapenem＋長期口服**。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-f03",
+   "type": "flash",
+   "tag": "牛羊與動物咬傷",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Q 熱？",
+   "back": "吸入**牛羊生產氣溶膠**；急性肺炎肝炎、年長者易症狀；**慢性 → 心內膜炎**（瓣膜病）；doxycycline。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-f04",
+   "type": "flash",
+   "tag": "蚊子",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "登革熱？",
+   "back": "斑蚊白天叮；**一型不保護他型**；**血比容上升**＋血小板下降；危險期 3–7 天；NS1；避 NSAID。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-f05",
+   "type": "flash",
+   "tag": "出國回來發燒",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "瘧疾？",
+   "back": "發燒貧血脾大；**惡性瘧最重**（腦性、黑水熱）；間日／卵形 → **primaquine**；**quinine 不是預防藥**；伊波拉在非洲、死亡率最高。"
+  },
+  {
+   "id": "fever-exposure-zoonoses-f06",
+   "type": "flash",
+   "tag": "吃喝來的",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "傷寒 vs 非傷寒沙門氏菌？",
+   "back": "**傷寒**：持續高燒、白血球↓、脾大；**骨髓培養**；FQ 抗藥 → ceftriaxone、azithro。**非傷寒**：腸胃炎不給抗生素。"
+  }
+ ]
+}

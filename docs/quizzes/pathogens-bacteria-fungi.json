@@ -1,0 +1,390 @@
+{
+ "id": "pathogens-bacteria-fungi",
+ "note": "pathogens-bacteria-fungi",
+ "title": "Pathogens: Bacteria and Fungi (病原體各論：從臨床線索認菌)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pathogens-bacteria-fungi-fc1",
+   "type": "single",
+   "tag": "毒素疾病",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "下列各項有關肉毒桿菌毒素（botulism toxin）造成嚴重中毒臨床表現之敘述，何者最不可能？",
+   "options": [
+    "複視",
+    "吞嚥困難",
+    "呼吸困難",
+    "神智不清"
+   ],
+   "answer": 3,
+   "why": [
+    "可能。",
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。毒素不直接影響中樞，病人意識清楚。"
+   ],
+   "explain": "考點：雙側腦神經麻痺＋對稱性下行性弛緩性麻痺。 FC 詳解：眼肌麻痺造成複視、咽部肌肉麻痺造成吞嚥困難、橫膈與呼吸肌受累引發呼吸衰竭；毒素不直接影響中樞神經，病人通常神智清醒。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-fc2",
+   "type": "single",
+   "tag": "毒素疾病",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列各項有關炭疽病（anthrax）之敘述，何者最適當？",
+   "options": [
+    "吸入型炭疽病潛伏期為 1 至 2 天",
+    "容易造成人與人之間的傳播",
+    "在吸入型炭疽病，其胸部 X 光特徵為縱膈腔變寬及肋膜積水",
+    "在暴露後，預防性抗生素使用建議使用 14 天的 ciprofloxacin 或 doxycycline"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。1–7 天（可長達 60 天）。",
+    "錯。不會人傳人。",
+    "**正確**。",
+    "錯。要 60 天。"
+   ],
+   "explain": "考點：吸入型炭疽 → 縱膈腔變寬、肋膜積液。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-fc3",
+   "type": "single",
+   "tag": "A 群鏈球菌與急性風濕熱",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "有關急性風濕熱（acute rheumatic fever）的敘述，下列何者正確？",
+   "options": [
+    "大多數都是由感染 group B Streptococci 所引起",
+    "從感染到出現關節炎，平均大概會間隔 3 個月左右",
+    "erythema marginatum 屬於較罕見臨床表徵（約小於 5%）",
+    "大概有 10% 病人會進展到風濕性心臟病"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。是 A 群鏈球菌。",
+    "錯。約 3 週（1–5 週）。",
+    "**正確**。環狀紅斑現在很少見。",
+    "錯。FC 30–60%。"
+   ],
+   "explain": "考點：急性風濕熱。 FC 詳解：(A) 由 A 群鏈球菌引起；(B) 潛伏期通常 2–4 週；(D) 約 30–60% 會進展為風濕性心臟病（Harrison：最多 75%）。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-fc4",
+   "type": "single",
+   "tag": "分支絲狀菌",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "下列關於 Nocardia species 的敘述，何者錯誤？",
+   "options": [
+    "格蘭氏染色呈格蘭氏陽性球菌",
+    "在細胞免疫缺損的病人可能引起全身感染，包括腦膿瘍",
+    "在健康宿主可能因接觸土壤或植物而感染皮膚淋巴型的疾病",
+    "首選藥物是磺胺類，例如 trimethoprim-sulfamethoxazole"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。Nocardia 是分支絲狀革蘭氏陽性桿菌。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：Nocardia 好氧、弱抗酸陽性。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-fc5",
+   "type": "single",
+   "tag": "分支絲狀菌",
+   "sec": 3,
+   "source": "FC 98 年",
+   "stem": "下列關於 Actinomycosis 的敘述，何者正確？",
+   "options": [
+    "Actinomyces israelii 是屬於嗜氧的革蘭氏陽性菌",
+    "腹腔是最常見的感染部位",
+    "Sulfur granules 是典型的組織病理變化",
+    "以 penicillin 治療 1~2 週即可治癒"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。厭氧。",
+    "錯。口腔頸部最常見。",
+    "**正確**。",
+    "錯。要長療程＋清創。"
+   ],
+   "explain": "考點：Actinomyces。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-fc6",
+   "type": "single",
+   "tag": "克雷伯氏菌侵襲症候群",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "50 歲男性患有糖尿病多年，未規則服用降血糖藥物，因右眼紅腫疼痛及發燒 2 天到急診，診斷有眼內炎（endophthalmitis），腹部超音波發現有肝臟膿瘍。在國內，這位病人最恰當的抗生素治療為何？",
+   "options": [
+    "ceftriaxone",
+    "vancomycin",
+    "cefazolin",
+    "cefmetazole"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。克雷伯氏菌侵襲症候群，第三代頭孢進得了眼與中樞。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：要找肝膿瘍和眼內炎，及早會診眼科。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-fc7",
+   "type": "single",
+   "tag": "Legionella",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "退伍軍人菌（Legionella）肺炎若有適當痰液可供革蘭氏染色，則最不易有下列何種發現？",
+   "options": [
+    "每低倍鏡視野白血球多於 25 個",
+    "每低倍鏡視野上皮細胞少於 10 個",
+    "細菌極少",
+    "容易看到細長之革蘭氏陰性桿菌"
+   ],
+   "answer": 3,
+   "why": [
+    "會有。",
+    "會有。",
+    "會有。",
+    "**最不易（本題答案）**。一般 Gram 染色幾乎看不到 Legionella。"
+   ],
+   "explain": "考點：BCYE 培養基。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-fc8",
+   "type": "single",
+   "tag": "黴菌",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "60 歲糖尿病人因右眼視力模糊、鼻腔有黑色分泌物住院，經耳鼻喉科開刀，病理化驗結果如下圖（銀染色，400 倍），下列何者是最可能的致病菌？",
+   "options": [
+    "麴菌（Aspergillus）",
+    "念珠菌（Candida）",
+    "非結核分枝桿菌（NTM）",
+    "金黃色葡萄球菌（Staphylococcus aureus）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。有分隔、細、銳角分支。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：白黴菌是寬、無分隔、緞帶狀。 FC 詳解：銀染色，有分隔的菌絲加上銳角分支 → 麴菌。\n**看圖**：銀染色把黴菌染成黑色。可以看到很多**細長、粗細一致、有分隔**的菌絲，分支多呈**銳角（約 45°）**。",
+   "img": [
+    {
+     "src": "figures/pathogens-bacteria-fungi/fc-aspergillus.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pathogens-bacteria-fungi-n01",
+   "type": "single",
+   "tag": "毒素疾病",
+   "sec": 1,
+   "source": "自編",
+   "stem": "40 歲男性全身僵直痙攣、牙關緊閉、意識清楚，一週前被生鏽鐵釘刺傷。機轉與治療？",
+   "options": [
+    "破傷風：抑制 GABA、glycine 釋放；免疫球蛋白＋清創＋metronidazole",
+    "肉毒：抑制 ACh；抗毒素",
+    "腦膜炎：ceftriaxone",
+    "低血鈣：補鈣",
+    "狂犬病：疫苗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。肉毒是弛緩性麻痺。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肉毒——自製罐頭、嬰兒吃蜂蜜。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-n02",
+   "type": "single",
+   "tag": "黴菌",
+   "sec": 6,
+   "source": "自編",
+   "stem": "DKA 病人鼻腔黑色壞死、眼窩腫，切片見寬、無分隔、緞帶狀菌絲。治療？",
+   "options": [
+    "Amphotericin B＋積極清創",
+    "Fluconazole",
+    "Voriconazole 單用",
+    "Echinocandin",
+    "只觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。白黴菌。",
+    "錯。對黴無效。",
+    "錯。麴菌用。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DKA 酸中毒讓鐵游離、利於黴菌生長。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-n03",
+   "type": "single",
+   "tag": "黴菌",
+   "sec": 6,
+   "source": "自編",
+   "stem": "住院病人痰液培養長念珠菌，無症狀。處置？",
+   "options": [
+    "多半是移生，不一定治療",
+    "立即 amphotericin B",
+    "Echinocandin 2 週",
+    "拔除所有管路",
+    "做眼底檢查後必治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：無菌處（血液）培養到要治療。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-n04",
+   "type": "single",
+   "tag": "Legionella",
+   "sec": 5,
+   "source": "自編",
+   "stem": "Legionella 的感染來源與治療？",
+   "options": [
+    "空調冷卻水塔氣溶膠；macrolide 或 FQ",
+    "人傳人飛沫；penicillin",
+    "老鼠尿；doxycycline",
+    "土壤；TMP-SMX",
+    "生食；ceftriaxone"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。兼性細胞內菌 → β-lactam 無效。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腹瀉、低血鈉；輕症龐帝亞克熱。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-c01",
+   "type": "case",
+   "tag": "克雷伯氏菌侵襲症候群",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：糖尿病肝膿瘍",
+   "stem": "58 歲糖尿病男性發燒寒顫 3 天，CT 見單一肝膿瘍，血液培養長出 Klebsiella pneumoniae。",
+   "steps": [
+    {
+     "stem": "除了引流，還要主動找？",
+     "options": [
+      "眼內炎（會診眼科）、腦膜炎",
+      "心內膜炎一定要做 TEE",
+      "大腸癌",
+      "肺結核",
+      "泌尿道結石"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "等到有症狀通常來不及。"
+    },
+    {
+     "stem": "抗生素？",
+     "options": [
+      "Ceftriaxone",
+      "Cefazolin",
+      "Vancomycin",
+      "Cefmetazole",
+      "Ertapenem 一定要"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。第三代頭孢進得了眼與中樞。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "高毒力克雷伯氏菌。"
+    },
+    {
+     "stem": "與預後最相關的處置？",
+     "options": [
+      "感染源控制（膿瘍引流）",
+      "只靠口服抗生素",
+      "類固醇",
+      "輸血",
+      "觀察"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "感染源控制非常重要。"
+    }
+   ]
+  },
+  {
+   "id": "pathogens-bacteria-fungi-f01",
+   "type": "flash",
+   "tag": "毒素疾病",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "毒素疾病？",
+   "back": "**肉毒**：複視、吞嚥困難、下行性弛緩性麻痺、**意識清楚**；**破傷風**：牙關緊閉、僵直；**炭疽**：縱膈變寬、不人傳人、預防 60 天。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-f02",
+   "type": "flash",
+   "tag": "分支絲狀菌",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Nocardia vs Actinomyces？",
+   "back": "都是**分支絲狀 G(+) 桿菌**；**Actinomyces 厭氧、硫磺顆粒、口腔頸部、penicillin 長療程**；**Nocardia 好氧、弱抗酸、腦膿瘍、TMP-SMX**。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-f03",
+   "type": "flash",
+   "tag": "Legionella",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Legionella？",
+   "back": "冷卻水塔；> 55 歲、抽菸；**腹瀉、低血鈉**；Gram 染色**看不到菌**；BCYE；**macrolide 或 FQ**。"
+  },
+  {
+   "id": "pathogens-bacteria-fungi-f04",
+   "type": "flash",
+   "tag": "黴菌",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "看菌絲認黴菌？",
+   "back": "**麴菌**：有分隔、細、45° 分支 → voriconazole；**白黴菌**：寬、無分隔 → **amphotericin B＋清創**；fluconazole 對黴無效。"
+  }
+ ]
+}

@@ -1,0 +1,519 @@
+{
+ "id": "hiv-fundamentals-diagnosis",
+ "note": "hiv-fundamentals-diagnosis",
+ "title": "HIV/AIDS (一)：基礎與診斷",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hiv-fundamentals-diagnosis-fc1",
+   "type": "single",
+   "tag": "病毒學",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "關於人類免疫不全病毒（HIV）的特徵，下列敘述何者錯誤？",
+   "options": [
+    "HIV 藉由與帶有 CD8 受器和 CCR5 或 CXCR4 的輔助受器結合，進入人類 CD8 T 淋巴球",
+    "HIV 是 RNA 病毒，複製過程中需要將 RNA 反轉錄為 DNA",
+    "在淋巴球內的複製過程中，HIV 的 DNA 會進入細胞核並嵌入宿主細胞的 DNA 中",
+    "異性間不安全性行為，依然是全球 HIV 感染最主要的傳播途徑"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。主要靶細胞是 CD4 T 細胞。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：HIV 是反轉錄病毒，嵌合酶把 DNA 嵌進宿主染色體 → 無法根治。 FC 詳解：HIV 感染的主要靶細胞是 CD4 T 淋巴球（helper T cells），不是 CD8 T 淋巴球。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-fc2",
+   "type": "single",
+   "tag": "病毒學",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "HIV 感染 CD4 T 細胞，先與 CD4 接受器結合，再與副接受器（co-receptor）結合，副接受器也是一種趨化素接受器。下列何種副接受器若在 open reading frame 上兩個對偶基因都有 32 鹼基對缺失，則宿主不會感染 HIV？",
+   "options": [
+    "CCR2",
+    "CCR5",
+    "CXCR4",
+    "CXCR6"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。CCR5 Δ32 同型合子抵抗 R5 病毒。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：催生 maraviroc。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-fc3",
+   "type": "single",
+   "tag": "傳播途徑、U = U 與母子垂直傳染",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "人類免疫不全病毒（HIV）感染的孕婦服用合併抗反轉錄病毒治療，若偵測不到血漿 HIV 病毒量（< 20 copies/mL），則生下嬰兒感染 HIV 機會大約多少？",
+   "options": [
+    "25%",
+    "15%",
+    "7%",
+    "< 1%"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：U = U；最重要的危險因子是母親病毒量。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-fc4",
+   "type": "single",
+   "tag": "傳播途徑、U = U 與母子垂直傳染",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "發生人類後天免疫缺乏病毒（HIV）母子傳染最主要時期為：",
+   "options": [
+    "第一及第二妊娠期",
+    "第三妊娠期",
+    "分娩",
+    "哺乳"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。約 50–65%。",
+    "錯。"
+   ],
+   "explain": "考點：未治療垂直傳染 15–25%。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-fc5",
+   "type": "single",
+   "tag": "致病機轉與自然病程",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "下列有關 HIV 初次感染（primary infection）引起 acute HIV syndrome 之敘述，何者錯誤？",
+   "options": [
+    "大多數 HIV 初次感染之病人於急性期並無症狀，只有小於 10% 的病人會出現急性症狀",
+    "急性症狀通常在感染後 3~6 週時出現",
+    "此時病人會有病毒血症（viremia），血中會有很高量之 HIV 病毒",
+    "出現 acute HIV syndrome 後若未給與抗病毒藥物治療，症狀也會自然消失"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。Harrison 50–70% 有症狀（FC 40–90%）。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：像單核球增多症；會自行緩解。 FC 詳解：大約 40–90% 的初次感染者會出現急性症狀（發燒、淋巴結腫大、喉嚨痛、皮疹等）；Harrison 寫 50–70%。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-fc6",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "25 歲病人因為發燒多日、腹瀉、皮疹、咽喉痛和頸部淋巴腺腫就醫，口腔上顎有幾點白斑，血液相出現白血球與血小板降低，轉胺酶 10 倍上升。醫師懷疑是 HIV 急性感染所引起的急性反轉錄病毒感染症候群；病人在 14 天前第一次與網路上認識的一位男性發生未戴保險套的肛交性行為。下列敘述何者正確？",
+   "options": [
+    "此時以第四代合併抗原與抗體的 HIV 檢測，對這位病人 100% 可以確診 HIV 感染",
+    "此時儘快進行西方墨點法（Western blot），因為它是最敏感而且確認的檢測",
+    "HIV 核酸檢測（nucleic-acid amplification test）是診斷這位急性 HIV 感染病人最敏感和特異性最高的檢測方式",
+    "急性 HIV 感染病症會自然改善，並不急著給與抗病毒治療；根據國內外治療指引，等到 CD4 降低到 350 cells/mm³ 以下或出現愛滋病相關病症再開始治療即可"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。第四代不是 100%，2 週內可能偽陰性。",
+    "錯。Western blot 已不用來確認。",
+    "**正確**。",
+    "錯。確診就開始 ART。"
+   ],
+   "explain": "考點：急性期或空窗期 → NAT。 FC 詳解：(A) 第四代檢測在暴露後 2 週內可能因抗原或抗體尚未達偵測水平而偽陰性，急性期需用核酸檢測確診；(B) Western blot 敏感度不高，急性期可能陰性或不確定，已被核酸檢測取代；(D) 所有確診者應儘早開始 ART，不必等 CD4 下降或出現 AIDS 症狀。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-fc7",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "下列診斷標誌，何者可以最早偵測急性人類免疫不全病毒（HIV）感染？",
+   "options": [
+    "p24 antigen",
+    "HIV viral load",
+    "HIV antibody",
+    "Western blot"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。第二。",
+    "**正確**。HIV RNA 最早。",
+    "錯。第三。",
+    "錯。"
+   ],
+   "explain": "考點：出現順序 RNA → p24 → 抗體。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-fc8",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "從遭到愛滋病毒感染，到以檢測試劑可偵測到感染的這約一個月的期間，稱為：",
+   "options": [
+    "空窗期",
+    "潛伏期",
+    "恢復期",
+    "惡化期"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：空窗期約一個月。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-i01",
+   "type": "single",
+   "tag": "病毒學",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖 HIV 複製週期，PI（-navir）作用在哪一步？",
+   "options": [
+    "出芽後蛋白酶切開前驅蛋白使病毒成熟",
+    "gp120 結合 CD4",
+    "反轉錄",
+    "DNA 嵌入宿主染色體",
+    "轉錄出病毒 RNA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。產生沒有感染力的病毒顆粒。",
+    "錯。entry inhibitor。",
+    "錯。NRTI／NNRTI。",
+    "錯。INSTI。",
+    "錯。"
+   ],
+   "explain": "考點：每一步都是藥物作用點。\n**看圖**：從左上角順時針：① gp120 與 **CD4** 結合、再接上**輔助受器（CCR5 或 CXCR4）**，病毒膜與細胞膜融合 → ② 病毒 RNA、反轉錄酶、嵌合酶進入細胞 → ③ **反轉錄**成雙股 DNA → ④ DNA 進入細胞核，由**嵌合酶**嵌入宿主 DNA → ⑤ 轉錄出新的病毒 RNA 並轉譯成蛋白 → ⑥ 在細胞膜組裝、出芽成**未成熟病毒** → ⑦ **蛋白酶**切開長鏈前驅蛋白，病毒才成熟、有感染力。",
+   "img": [
+    {
+     "src": "figures/hiv-fundamentals-diagnosis/h208-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-i02",
+   "type": "single",
+   "tag": "病毒學",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖 HIV 與細胞融合的過程，enfuvirtide 卡住哪個蛋白？",
+   "options": [
+    "gp41（融合）",
+    "gp120（結合）",
+    "CCR5",
+    "CD4",
+    "p24"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。maraviroc。",
+    "錯。ibalizumab。",
+    "錯。capsid。"
+   ],
+   "explain": "考點：gp120 = 結合、gp41 = 融合。\n**看圖**：左：病毒表面的套膜蛋白是三聚體，外面是 **gp120**、插在病毒膜裡的是 **gp41**；細胞上有 **CD4** 與 **CCR5/CXCR4**。中：gp120 結合 CD4 後**構形改變**，露出與輔助受器結合的部位，gp41 伸出插入細胞膜。右：gp41 **摺疊成髮夾狀**，把兩層膜拉近融合。",
+   "img": [
+    {
+     "src": "figures/hiv-fundamentals-diagnosis/h208-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-i03",
+   "type": "single",
+   "tag": "致病機轉與自然病程",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖未治療 HIV 的典型病程，臨床潛伏期何者正確？",
+   "options": [
+    "病毒持續複製、CD4 每年約降 50",
+    "病毒停止複製",
+    "CD4 穩定不變",
+    "潛伏期約 1 年",
+    "此時傳染力最強"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。中位數約 10 年。",
+    "錯。急性期最強。"
+   ],
+   "explain": "考點：CD4 < 200 → 伺機性感染。\n**看圖**：紫線（左軸）= **CD4**，綠線（右軸，對數）= **血中 HIV RNA**。前 12 週（週為單位）：初次感染後病毒量**爆衝**、CD4 **急降**，此時可能出現急性 HIV 症候群；接著免疫反應把病毒壓到**設定點**，CD4 部分回升。之後進入以「年」為單位的**臨床潛伏期**：病毒量緩慢上升、CD4 每年約掉 **50/μL**。約第 8 年出現全身症狀，CD4 < 200 後出現**伺機性感染**，最後死亡。",
+   "img": [
+    {
+     "src": "figures/hiv-fundamentals-diagnosis/h208-17.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-i04",
+   "type": "single",
+   "tag": "致病機轉與自然病程",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖病毒量與進展的關係，何者正確？",
+   "options": [
+    "病毒量預測進展速度，CD4 反映目前免疫",
+    "CD4 預測速度、病毒量反映目前免疫",
+    "病毒量與進展無關",
+    "病毒量 > 30,000 者 10 年多半仍無 AIDS",
+    "只要 CD4 高就不會進展"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。講反。",
+    "錯。",
+    "錯。只剩不到 10%。",
+    "錯。"
+   ],
+   "explain": "考點：ART 目標是把病毒量壓到最低。\n**看圖**：依血中 HIV RNA（copies/mL）分成五組，縱軸是「仍未發展成 AIDS 的比例」。病毒量 **< 500** 的人 10 年後約 85% 仍沒有 AIDS；**> 30,000** 的人 10 年後只剩不到 10%。",
+   "img": [
+    {
+     "src": "figures/hiv-fundamentals-diagnosis/h208-22.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-i05",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 4,
+   "source": "自編",
+   "stem": "依下圖 CDC 診斷流程，第四代篩檢重複陽性、HIV-1/2 抗體分型陰性、HIV-1 NAT 陽性，代表？",
+   "options": [
+    "急性 HIV-1 感染",
+    "偽陽性",
+    "HIV-2 感染",
+    "已治癒",
+    "需做 Western blot 確認"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。抗原先出來、抗體還沒出來。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。Western blot 已不用。"
+   ],
+   "explain": "考點：篩檢陽性＋HIV RNA 陽性是診斷黃金標準。\n**看圖**：第一步：**第四代 HIV-1/2 抗原/抗體合併檢驗**（測 p24 抗原 + 抗體）。陰性 → 排除（除非 3 個月內有暴露）。陽性 → 重複一次；仍陽性 → **HIV-1/HIV-2 抗體分型檢驗**（如 Geenius）：HIV-1 或 HIV-2 陽性即可確診。分型檢驗**陰性或不確定** → 驗 **HIV-1 NAT**：NAT 陽性 = **急性 HIV-1 感染**（抗原先出來、抗體還沒出來）；NAT 陰性 → 再考慮 HIV-2 NAT，若都陰性 = 第四代篩檢偽陽性。",
+   "img": [
+    {
+     "src": "figures/hiv-fundamentals-diagnosis/h208-31.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-n01",
+   "type": "single",
+   "tag": "傳播途徑、U = U 與母子垂直傳染",
+   "sec": 2,
+   "source": "自編",
+   "stem": "單次暴露傳染風險最高的是？",
+   "options": [
+    "輸血",
+    "接受方肛交",
+    "針扎",
+    "陰道性交",
+    "口交"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。性行為中最高。",
+    "錯。約 0.23%。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：針扎 HBV 6–30% > HCV 1.8% > HIV。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-n02",
+   "type": "single",
+   "tag": "確診之後",
+   "sec": 5,
+   "source": "自編",
+   "stem": "台灣 AIDS 定義與美國 CDC 不同之處？",
+   "options": [
+    "單純肺結核要合併 CD4 < 200 才算 AIDS",
+    "台灣不看 CD4",
+    "台灣 CD4 < 350 即算",
+    "台灣任何結核都算",
+    "台灣只看病毒量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。美國才是。",
+    "錯。"
+   ],
+   "explain": "考點：AIDS = CD4 < 200（或 < 14%）或 AIDS-defining illness。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-n03",
+   "type": "single",
+   "tag": "確診之後",
+   "sec": 5,
+   "source": "自編",
+   "stem": "新確診 HIV，考慮使用 abacavir 前要驗？",
+   "options": [
+    "HLA-B5701",
+    "HLA-B27",
+    "HLA-B1502",
+    "G6PD",
+    "TPMT"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：確診時也驗 CD4、病毒量、抗藥性基因、梅毒、肝炎、潛伏結核。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-c01",
+   "type": "case",
+   "tag": "診斷",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：類單核球症狀",
+   "stem": "22 歲男性 3 週前有無保護肛交，發燒、咽痛、頸部淋巴結腫大、皮疹 5 天。",
+   "steps": [
+    {
+     "stem": "最該想到？",
+     "options": [
+      "急性 HIV 症候群",
+      "鏈球菌咽炎",
+      "藥疹",
+      "川崎病",
+      "過敏"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。也要鑑別 EBV、CMV。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "感染後 3–6 週。"
+    },
+    {
+     "stem": "第四代 Ag/Ab 陰性。下一步？",
+     "options": [
+      "驗 HIV RNA（NAT）",
+      "排除 HIV",
+      "Western blot",
+      "3 個月後再說",
+      "驗 CD4 就好"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。不是 100%。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "急性期抗體可能還沒出現。"
+    },
+    {
+     "stem": "NAT 陽性。治療時機？",
+     "options": [
+      "確診就開始 ART",
+      "CD4 < 350 才開始",
+      "CD4 < 200 才開始",
+      "症狀消失後不需治療",
+      "等出現伺機感染"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。舊觀念。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "急性期傳染力最強。"
+    }
+   ]
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-f01",
+   "type": "flash",
+   "tag": "病毒學",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "HIV 病毒學？",
+   "back": "**CD4** + **CCR5／CXCR4**；**gp120 結合、gp41 融合**、p24 capsid；CCR5 Δ32 抵抗；反轉錄 → 嵌合 → 無法根治。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-f02",
+   "type": "flash",
+   "tag": "傳播途徑、U = U 與母子垂直傳染",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "HIV 傳播？",
+   "back": "輸血最高；接受方肛交；針扎 0.23%；**U = U**；垂直**生產時最多**，ART 測不到 → < 1%。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-f03",
+   "type": "flash",
+   "tag": "致病機轉與自然病程",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "急性 HIV？",
+   "back": "**3–6 週**、50–70% 有症狀、像單核球症；病毒量極高、抗體可能陰性；潛伏期中位 10 年。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-f04",
+   "type": "flash",
+   "tag": "診斷",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "HIV 診斷？",
+   "back": "**RNA → p24 → 抗體**；第四代 Ag/Ab → 分型 → **NAT**；**Western blot 不再用**；空窗期約 1 個月。"
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis-f05",
+   "type": "flash",
+   "tag": "確診之後",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "AIDS 定義？",
+   "back": "**CD4 < 200（< 14%）或 AIDS-defining illness**；台灣肺結核要合併 CD4 < 200；abacavir 前驗 **HLA-B5701**。"
+  }
+ ]
+}

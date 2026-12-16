@@ -1,0 +1,400 @@
+{
+ "id": "sexually-transmitted-infections",
+ "note": "sexually-transmitted-infections",
+ "title": "Sexually Transmitted Infections (性傳染病)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "sexually-transmitted-infections-fc1",
+   "type": "single",
+   "tag": "症候群總覽與共同原則",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "下列有關性病及病原菌配對，何者錯誤？",
+   "options": [
+    "chancre — Treponema pallidum",
+    "chancroid — Haemophilus ducreyi",
+    "lymphogranuloma venereum — Chlamydia trachomatis",
+    "granuloma inguinale（donovanosis）— Mycoplasma genitalium"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。腹股溝肉芽腫是 Klebsiella granulomatis。"
+   ],
+   "explain": "考點：病原配對。"
+  },
+  {
+   "id": "sexually-transmitted-infections-fc2",
+   "type": "single",
+   "tag": "尿道炎與子宮頸炎",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "19 歲男大學生主訴兩天的解尿疼痛與尿道口膿樣分泌物，過去一個月內曾與三位女性有性行為，皆未使用保險套。尿道分泌物革蘭氏染色鏡檢如下圖，這位病患最可能感染何種微生物？",
+   "options": [
+    "Escherichia coli",
+    "Acinetobacter baumannii",
+    "Neisseria gonorrhoeae",
+    "Haemophilus ducreyi"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。白血球內革蘭氏陰性雙球菌。",
+    "錯。軟性下疳。"
+   ],
+   "explain": "考點：淋病潛伏期短、大量膿性分泌物。\n**看圖**：粉紅色的是**嗜中性球**；畫面中央一顆嗜中性球裡面擠滿了成對的小粉紅色球菌。",
+   "img": [
+    {
+     "src": "figures/sexually-transmitted-infections/fc-gonorrhea-gram.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "sexually-transmitted-infections-fc3",
+   "type": "single",
+   "tag": "尿道炎與子宮頸炎",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "承上題（19 歲男性尿道炎，Gram 染色見白血球內革蘭氏陰性雙球菌），此病患沒有藥物過敏病史，治療用藥最佳選擇為何？",
+   "options": [
+    "intravenous cefazolin",
+    "intramuscular ceftriaxone",
+    "oral ciprofloxacin",
+    "oral erythromycin"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。抗藥增加。",
+    "錯。"
+   ],
+   "explain": "考點：ceftriaxone 500 mg IM 單一劑；未排除披衣菌加 doxycycline 7 天。"
+  },
+  {
+   "id": "sexually-transmitted-infections-fc4",
+   "type": "single",
+   "tag": "尿道炎與子宮頸炎",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "一個 3 天大新生兒雙眼有化膿性分泌物，革蘭氏染色為革蘭氏陰性雙球菌，應選用何種抗生素治療？",
+   "options": [
+    "ceftriaxone",
+    "erythromycin",
+    "oxacillin",
+    "tetracycline"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：新生兒淋病眼炎出生 2–5 天發作。"
+  },
+  {
+   "id": "sexually-transmitted-infections-fc5",
+   "type": "single",
+   "tag": "梅毒（一）：分期與表現",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "30 歲本國籍未婚男性，有多位男女性伴侶；最近沒有服藥、出國旅遊或飼養寵物。五天來陸續出現紅疹與無痛或癢感的雙手病灶（如下圖）；生殖器沒有特殊病灶，也沒有發燒。最可能的致病原？",
+   "options": [
+    "Streptococcus pyogenes",
+    "Treponema pallidum",
+    "Dengue virus",
+    "Measles virus"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。二期梅毒掌部紅疹。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：有性病史＋無痛無癢掌部紅疹。\n**看圖**：上圖手腕、下圖手掌有**散在的淡紅色斑疹**，不痛也不癢；沒有水泡。",
+   "img": [
+    {
+     "src": "figures/sexually-transmitted-infections/fc-secondary-syphilis.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "sexually-transmitted-infections-fc7",
+   "type": "single",
+   "tag": "梅毒（二）：血清學與治療",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "梅毒血清檢驗包括 nontreponemal tests（如 VDRL 或 RPR）與 treponemal tests（如 FTA-ABS、TP-PA 或 TPHA），下列敘述何者錯誤？",
+   "options": [
+    "大規模篩檢建議用 VDRL 或 RPR",
+    "確定診斷建議用 FTA-ABS、TP-PA 或 TPHA",
+    "評估治療反應建議用 FTA-ABS、TP-PA 或 TPHA",
+    "診斷神經性梅毒，腦脊髓液建議用 VDRL 檢查"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。評估治療反應看 VDRL/RPR 效價。",
+    "正確。"
+   ],
+   "explain": "考點：TPPA 等通常終身陽性。"
+  },
+  {
+   "id": "sexually-transmitted-infections-n01",
+   "type": "single",
+   "tag": "梅毒（二）：血清學與治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "（改寫自 FC 113 年）一期合併二期梅毒、沒有 HIV，治療後療效追蹤應該？",
+   "options": [
+    "6 與 12 個月追蹤 RPR/VDRL 效價",
+    "6 與 12 個月追蹤 TPPA 效價下降 4 倍",
+    "不需追蹤",
+    "每月做腰椎穿刺",
+    "追蹤 FTA-ABS 轉陰"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。TPPA 通常終身陽性，不能追蹤療效。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：效價四倍上升持續 > 2 週 → 再感染或治療失敗。"
+  },
+  {
+   "id": "sexually-transmitted-infections-n02",
+   "type": "single",
+   "tag": "梅毒（二）：血清學與治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "早期梅毒、沒有 penicillin 過敏、沒有神經症狀。治療？",
+   "options": [
+    "Benzathine penicillin G 2.4 百萬單位 IM 單一劑",
+    "Doxycycline 7 天",
+    "Ceftriaxone 單一劑",
+    "Azithromycin 單一劑",
+    "Acyclovir"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。過敏才用 doxycycline，且要 14 天。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：懷孕只能 penicillin（過敏要減敏）。"
+  },
+  {
+   "id": "sexually-transmitted-infections-n03",
+   "type": "single",
+   "tag": "梅毒（二）：血清學與治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "梅毒病人打完 benzathine penicillin 數小時後發燒、全身不適。最可能？",
+   "options": [
+    "Jarisch-Herxheimer 反應",
+    "Penicillin 過敏性休克",
+    "神經梅毒",
+    "治療失敗",
+    "再感染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：梅毒治療。"
+  },
+  {
+   "id": "sexually-transmitted-infections-n04",
+   "type": "single",
+   "tag": "生殖器潰瘍",
+   "sec": 3,
+   "source": "自編",
+   "stem": "生殖器多個疼痛淺潰瘍，先有小水泡。最可能？",
+   "options": [
+    "HSV",
+    "梅毒",
+    "LGV",
+    "腹股溝肉芽腫",
+    "淋病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不痛、硬。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：先問痛不痛；所有潰瘍都要驗梅毒。"
+  },
+  {
+   "id": "sexually-transmitted-infections-n05",
+   "type": "single",
+   "tag": "陰道分泌物與骨盆腔炎",
+   "sec": 6,
+   "source": "自編",
+   "stem": "陰道分泌物 pH 升高、KOH 魚腥味、鏡檢線索細胞。診斷？",
+   "options": [
+    "細菌性陰道病",
+    "念珠菌",
+    "滴蟲",
+    "淋病",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。pH ≤ 4.5、偽菌絲。",
+    "錯。會動的滴蟲。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：陰道分泌物三大原因。"
+  },
+  {
+   "id": "sexually-transmitted-infections-n06",
+   "type": "single",
+   "tag": "陰道分泌物與骨盆腔炎",
+   "sec": 6,
+   "source": "自編",
+   "stem": "滴蟲陰道炎的處置？",
+   "options": [
+    "Metronidazole，伴侶一起治療",
+    "Fluconazole",
+    "只治療病人",
+    "Ceftriaxone",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。滴蟲是性傳染病。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：滴蟲。"
+  },
+  {
+   "id": "sexually-transmitted-infections-c01",
+   "type": "case",
+   "tag": "尿道炎與子宮頸炎",
+   "sec": 2,
+   "source": "自編題組",
+   "title": "題組：女性子宮頸炎",
+   "stem": "24 歲女性陰道分泌物增加、性交後出血，子宮頸有膿性分泌物。Gram 染色沒看到雙球菌。",
+   "steps": [
+    {
+     "stem": "下一步？",
+     "options": [
+      "送 NAAT（淋病、披衣菌）",
+      "排除淋病",
+      "只治念珠菌",
+      "子宮頸抹片即可",
+      "不需檢查"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。女性 Gram 染色不敏感。",
+      "錯。沒看到也不能排除。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "NAAT 或培養。"
+    },
+    {
+     "stem": "非淋病性尿道炎或子宮頸炎最常見病原？",
+     "options": [
+      "披衣菌",
+      "HSV",
+      "念珠菌",
+      "梅毒",
+      "大腸桿菌"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "doxycycline 7 天首選。"
+    },
+    {
+     "stem": "共同原則？",
+     "options": [
+      "性伴侶一起治療、篩檢 HIV 與梅毒",
+      "只治療病人",
+      "不需追蹤",
+      "只篩 HIV",
+      "只篩梅毒"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "治療期間避免性行為。"
+    }
+   ]
+  },
+  {
+   "id": "sexually-transmitted-infections-f01",
+   "type": "flash",
+   "tag": "症候群總覽與共同原則",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "性病病原配對？",
+   "back": "硬下疳 → 梅毒；軟性下疳 → H. ducreyi；LGV → C. trachomatis；腹股溝肉芽腫 → Klebsiella granulomatis。"
+  },
+  {
+   "id": "sexually-transmitted-infections-f02",
+   "type": "flash",
+   "tag": "尿道炎與子宮頸炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "淋病治療？",
+   "back": "**ceftriaxone 500 mg IM 單一劑**；未排除披衣菌 → 加 **doxycycline 7 天**；新生兒眼炎也用 ceftriaxone。"
+  },
+  {
+   "id": "sexually-transmitted-infections-f03",
+   "type": "flash",
+   "tag": "梅毒（一）：分期與表現",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "梅毒分期？",
+   "back": "**一期**：無痛硬下疳；**二期**：手掌腳掌紅疹、扁平濕疣；潛伏期；三期；神經梅毒任何時期。"
+  },
+  {
+   "id": "sexually-transmitted-infections-f04",
+   "type": "flash",
+   "tag": "梅毒（二）：血清學與治療",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "梅毒血清與治療？",
+   "back": "**RPR 篩檢 → TPPA 確認**；**追蹤 RPR 效價**（TPPA 終身陽性）；**benzathine PCN G 2.4 MU IM**；過敏 doxycycline 14 天。"
+  }
+ ]
+}

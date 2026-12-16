@@ -791,6 +791,116 @@
     "case": 1,
     "flash": 6
    }
+  },
+  {
+   "id": "urinary-tract-infection",
+   "note": "urinary-tract-infection",
+   "title": "Urinary Tract Infection (泌尿道感染)",
+   "counts": {
+    "fc": 8,
+    "single": 15,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "hiv-fundamentals-diagnosis",
+   "note": "hiv-fundamentals-diagnosis",
+   "title": "HIV/AIDS (一)：基礎與診斷",
+   "counts": {
+    "fc": 8,
+    "single": 16,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "hiv-opportunistic-infections",
+   "note": "hiv-opportunistic-infections",
+   "title": "HIV/AIDS (二)：伺機性感染與併發症",
+   "counts": {
+    "fc": 4,
+    "single": 15,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "hiv-treatment-art",
+   "note": "hiv-treatment-art",
+   "title": "HIV/AIDS (三)：ART 治療與預防",
+   "counts": {
+    "fc": 2,
+    "single": 13,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "fever-exposure-zoonoses",
+   "note": "fever-exposure-zoonoses",
+   "title": "Fever and Exposure History (發燒與暴露史：人畜共通、蟲媒與旅遊感染)",
+   "counts": {
+    "fc": 27,
+    "single": 32,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "antibiotics-infection-control",
+   "note": "antibiotics-infection-control",
+   "title": "Antibiotics and Infection Control (抗生素與感染管制)",
+   "counts": {
+    "fc": 20,
+    "single": 25,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "pathogens-bacteria-fungi",
+   "note": "pathogens-bacteria-fungi",
+   "title": "Pathogens: Bacteria and Fungi (病原體各論：從臨床線索認菌)",
+   "counts": {
+    "fc": 8,
+    "single": 12,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "skin-soft-tissue-bone-joint",
+   "note": "skin-soft-tissue-bone-joint",
+   "title": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)",
+   "counts": {
+    "fc": 11,
+    "single": 15,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "viral-infections-antivirals",
+   "note": "viral-infections-antivirals",
+   "title": "Viral Infections and Antivirals (病毒感染與抗病毒藥)",
+   "counts": {
+    "fc": 9,
+    "single": 15,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "sexually-transmitted-infections",
+   "note": "sexually-transmitted-infections",
+   "title": "Sexually Transmitted Infections (性傳染病)",
+   "counts": {
+    "fc": 6,
+    "single": 12,
+    "case": 1,
+    "flash": 4
+   }
   }
  ]
 }

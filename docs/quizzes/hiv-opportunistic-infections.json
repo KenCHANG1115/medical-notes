@@ -1,0 +1,515 @@
+{
+ "id": "hiv-opportunistic-infections",
+ "note": "hiv-opportunistic-infections",
+ "title": "HIV/AIDS (二)：伺機性感染與併發症",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hiv-opportunistic-infections-fc1",
+   "type": "single",
+   "tag": "中樞神經",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "48 歲男性二週來頭隱隱的痛與漸進步履不穩，入院時沒有發燒，但有口腔念珠菌感染，且難以維持軀幹平衡，胸部 X 光無異常。電腦斷層發現右側一個 3.5 cm 小腦腫瘤併有病灶周圍水腫。HIV 西方墨點法陽性，CD4 48 cells/mm³，血漿 HIV 病毒量 432,000 copies/mL；弓漿蟲（Toxoplasma gondii）抗體陽性，隱球菌抗原陰性。針對這些病徵的病因與處置，下列敘述何者錯誤？",
+   "options": [
+    "此臨床腦部病徵最常見的病因是原發性中樞神經淋巴瘤，預後不好，開顱手術有風險應該避免，同時應儘快給與化學治療",
+    "先以抗弓蟲腦炎治療一到二週後再追蹤腦部影像學變化，如果沒有改善，需要開顱手術確認診斷",
+    "病人已經符合愛滋病診斷，在排除隱球菌腦膜腦炎和結核腦膜腦炎後，儘快投與抗病毒組合治療",
+    "這位病人需要服用 trimethoprim-sulfamethoxazole 預防 Pneumocystis jirovecii 肺炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。HIV 腦部占位最常見是弓漿蟲。",
+    "正確。先經驗治療，沒改善才切片。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：多發環狀顯影、偏心標靶徵、IgG 陽性。 FC 詳解：HIV/AIDS 病人最常見的腦部占位病變是弓漿蟲腦炎，遠比原發性中樞神經淋巴瘤常見。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-fc2",
+   "type": "single",
+   "tag": "中樞神經",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "40 歲病人因劇烈頭痛、發燒到急診，之前沒有用過抗生素。腦脊髓液檢查：開放壓 300 mmH₂O，白血球 100/μL（淋巴球：嗜中性球 = 90：10），蛋白 45 mg/dL。最不可能的致病菌為何？",
+   "options": [
+    "herpes simplex virus",
+    "Mycobacterium tuberculosis",
+    "Cryptococcus neoformans",
+    "Klebsiella pneumoniae"
+   ],
+   "answer": 3,
+   "why": [
+    "可能。",
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。細菌性通常白血球 > 1,000、蛋白 > 100。"
+   ],
+   "explain": "考點：淋巴球為主、蛋白不高 → 病毒、結核、黴菌。 FC 詳解：細菌性腦膜炎的蛋白通常 > 100 mg/dL、白血球 > 1,000/μL；這位是淋巴球為主、蛋白不高。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-fc3",
+   "type": "single",
+   "tag": "中樞神經",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "承上題（40 歲劇烈頭痛發燒，腦脊髓液開放壓 300 mmH₂O、白血球 100/μL 以淋巴球為主、蛋白 45 mg/dL），腦脊髓液培養初步結果顯示有 yeast，下列處置何者錯誤？",
+   "options": [
+    "給 amphotericin B + flucytosine",
+    "檢查 HIV screening test",
+    "照胸部 X 光，抽血做黴菌培養及抗原檢測",
+    "給 echinocandin 類藥物"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。誘導用 amphotericin B + flucytosine。",
+    "正確。確診隱球菌要篩檢 HIV。",
+    "正確。",
+    "**錯誤（本題答案）**。echinocandin 對隱球菌無效。"
+   ],
+   "explain": "考點：重複腰椎穿刺降壓。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-fc4",
+   "type": "single",
+   "tag": "其他器官與梅毒共同感染",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "人類免疫不全病毒（HIV）感染者感染梅毒或其他性行為傳染疾病的臨床表徵敘述，何者錯誤？",
+   "options": [
+    "HIV 感染者感染到梅毒，與一般人比較其疾病嚴重度及病程進展並無不同",
+    "大多數 HIV 感染者的血清學檢測可用於確認梅毒的診斷",
+    "感染淋病可能會增加 HIV 感染的危險，且淋病在男性不一定有明顯的症狀，更需小心診斷",
+    "梅毒是 HIV 感染的危險因素"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。HIV 感染者梅毒可較快侵犯神經。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：梅毒、淋病等性病增加 HIV 傳染。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-i01",
+   "type": "single",
+   "tag": "中樞神經",
+   "sec": 3,
+   "source": "自編",
+   "stem": "AIDS 病人（CD4 40、Toxoplasma IgG 陽性）頭痛、右側無力，MRI 如下圖（環狀顯影內有偏心小結節）。下一步？",
+   "options": [
+    "先給弓漿蟲經驗治療，2–4 週沒改善才切片",
+    "立即開顱切片",
+    "先放療",
+    "只給 ART",
+    "隱球菌治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。偏心標靶徵。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：弓漿蟲是 HIV 腦部占位最常見原因。\n**看圖**：冠狀切面 T1 顯影後 MRI：左額葉一個**周邊環狀顯影**的病灶，環內有一個**偏向一側的小結節狀顯影**（箭頭）。",
+   "img": [
+    {
+     "src": "figures/hiv-opportunistic-infections/h208-41.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-i02",
+   "type": "single",
+   "tag": "中樞神經",
+   "sec": 3,
+   "source": "自編",
+   "stem": "HIV 病人弓漿蟲治療 2 週無反應，MRI 如下圖（病灶較少、較深、沿室管膜顯影）。最可能？與哪個病毒相關？",
+   "options": [
+    "中樞神經淋巴瘤；EBV",
+    "PML；JC virus",
+    "弓漿蟲；不需處理",
+    "CMV 腦炎；CMV",
+    "隱球菌瘤；無"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。PML 不顯影、沒有占位效應。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PCNSL EBV 陽性接近 100%。\n**看圖**：軸切面 T1 顯影後 MRI：多個顯影病灶，部分呈環狀；左側外側溝的病灶有腦迴與皮質下顯影；尾核與胼胝體壓部的病灶（箭頭）**沿著鄰近的室管膜表面顯影**。",
+   "img": [
+    {
+     "src": "figures/hiv-opportunistic-infections/h208-45.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-i03",
+   "type": "single",
+   "tag": "口腔、消化道與肝膽",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖 B 為 HIV 病人舌頭側緣白色、刮不掉的皺褶狀斑塊。病因與意義？",
+   "options": [
+    "EBV；不是癌前病變",
+    "念珠菌；刮得掉",
+    "HPV；癌前病變",
+    "HSV；疼痛潰瘍",
+    "HHV-8；Kaposi"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。口腔毛狀白斑。",
+    "錯。圖 A 鵝口瘡。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：兩者都代表 CD4 < 300。\n**看圖**：**A 鵝口瘡**：後咽與軟顎**紅色黏膜上的白色乳酪狀滲出物**。**B 口腔毛狀白斑**：**舌頭側緣**白色、**刮不掉**的皺褶狀斑塊。**C 口瘡潰瘍**：後咽的疼痛性潰瘍。**D KS**：硬顎上紫紅色的斑塊。",
+   "img": [
+    {
+     "src": "figures/hiv-opportunistic-infections/h208-35.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-i04",
+   "type": "single",
+   "tag": "腫瘤",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下圖 AIDS 病人皮膚紫紅色、像瘀青的斑塊。相關病毒？",
+   "options": [
+    "HHV-8（Kaposi sarcoma）",
+    "EBV",
+    "HPV",
+    "CMV",
+    "JC virus"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。淋巴瘤。",
+    "錯。子宮頸、肛門癌。",
+    "錯。",
+    "錯。PML。"
+   ],
+   "explain": "考點：AIDS-defining 腫瘤——KS、NHL、侵襲性子宮頸癌。\n**看圖**：左：**眼周水腫與瘀青樣**變色、鼻與額頭散在紫紅色丘疹。中：**軀幹**散布多個紫紅至褐色、沿皮紋分布的斑塊。右：上肢多處紅紫色病灶，有一個被圈起來（準備切片）。",
+   "img": [
+    {
+     "src": "figures/hiv-opportunistic-infections/h208-42.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-i05",
+   "type": "single",
+   "tag": "腫瘤",
+   "sec": 6,
+   "source": "自編",
+   "stem": "AIDS 病人皮膚紫紅色病灶，胸部 X 光如下圖（兩側下肺濃密浸潤、肋膈角變鈍）。最可能？",
+   "options": [
+    "肺部 Kaposi sarcoma",
+    "PJP",
+    "粟粒性結核",
+    "細菌性肺炎",
+    "肺水腫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。70% 有肋膜積液。",
+    "錯。PJP 很少肋膜積液。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：治療先把 ART 做好。\n**看圖**：胸部正面 X 光：兩側**下肺野濃密浸潤**，把**心臟邊緣與橫膈遮住**；兩側肋膈角變鈍（**肋膜積液**）。",
+   "img": [
+    {
+     "src": "figures/hiv-opportunistic-infections/h208-43.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-i06",
+   "type": "single",
+   "tag": "CD4 分層與預防",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖各伺機性疾病診斷時的 CD4，何者通常在 CD4 最低時才出現？",
+   "options": [
+    "播散性 MAC",
+    "帶狀疱疹",
+    "Kaposi sarcoma",
+    "PJP",
+    "肺炎鏈球菌肺炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。平均 CD4 約 10。",
+    "錯。CD4 很高也可能。",
+    "錯。任何 CD4。",
+    "錯。< 200。",
+    "錯。"
+   ],
+   "explain": "考點：< 200 PJP；< 100 隱球菌、弓漿蟲；< 50 CMV、MAC、PCNSL。\n**看圖**：每個方框是該疾病診斷時 CD4 的分布（框內橫線 = 中位數、星號 = 平均）。從左到右 CD4 越來越低：**HSV、帶狀疱疹**可以在 CD4 很高時發生；**隱孢子蟲、KS、隱球菌、食道念珠菌、PJP、NHL** 約在 100 上下；**失智、PML、wasting、弓漿蟲、CMV、復發 PJP、MAC** 都在 50 以下。",
+   "img": [
+    {
+     "src": "figures/hiv-opportunistic-infections/h208-32.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-i07",
+   "type": "single",
+   "tag": "口腔、消化道與肝膽",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖 HIV 腹瀉檢查流程，第一步？",
+   "options": [
+    "糞便培養、蟲卵寄生蟲 × 3、C. difficile 毒素",
+    "直接大腸鏡",
+    "直接診斷 HIV 腸病變",
+    "經驗性抗生素",
+    "腹部 CT"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 50% 在這一步找到原因。",
+    "錯。",
+    "錯。排除性診斷。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：隱孢子蟲（小）vs Isospora（大，TMP-SMX）。\n**看圖**：第一步：病史理學 + **糞便培養、蟲卵寄生蟲 × 3、C. difficile 毒素**（約 50% 在這一步找到原因）→ 沒有診斷時，依**有無大腸炎的懷疑**分成上消化道內視鏡切片或大腸鏡切片（約 30% 找到微孢子蟲或分枝桿菌）→ 仍沒有診斷 → **HIV 相關腸病變**。",
+   "img": [
+    {
+     "src": "figures/hiv-opportunistic-infections/h208-37.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-n01",
+   "type": "single",
+   "tag": "肺",
+   "sec": 2,
+   "source": "自編",
+   "stem": "HIV 病人 PJP，PaO₂ 62 mmHg。治療？",
+   "options": [
+    "TMP-SMX 21 天＋類固醇",
+    "TMP-SMX 7 天",
+    "只用類固醇",
+    "Fluconazole",
+    "Azithromycin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。PaO₂ < 70 或 A-a > 35 加類固醇。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：LDH 上升、X 光正常或間質浸潤。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-n02",
+   "type": "single",
+   "tag": "CD4 分層與預防",
+   "sec": 1,
+   "source": "自編",
+   "stem": "CD4 150 的 HIV 病人，Toxoplasma IgG 陽性。初級預防？",
+   "options": [
+    "TMP-SMX（PJP）",
+    "不需預防",
+    "Azithromycin",
+    "Fluconazole",
+    "Valganciclovir"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。弓漿蟲要 CD4 < 100 才預防，同一顆 TMP-SMX。",
+    "錯。",
+    "錯。MAC < 50。",
+    "錯。隱球菌只做次級。",
+    "錯。CMV 只做次級。"
+   ],
+   "explain": "考點：初級預防。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-n03",
+   "type": "single",
+   "tag": "眼睛與全身性感染",
+   "sec": 4,
+   "source": "自編",
+   "stem": "CD4 30 的 AIDS 病人無痛視力模糊、飛蚊，眼底血管旁出血與滲出。診斷與治療？",
+   "options": [
+    "CMV 視網膜炎；valganciclovir",
+    "急性視網膜壞死；acyclovir",
+    "棉絮斑；不需治療",
+    "弓漿蟲；TMP-SMX",
+    "MAC；clarithromycin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。ganciclovir → 骨髓抑制。",
+    "錯。會痛、進展快。",
+    "錯。不影響視力。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CMV < 50。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-n04",
+   "type": "single",
+   "tag": "IRIS 與合併伺機性感染時何時開始 ART",
+   "sec": 8,
+   "source": "自編",
+   "stem": "AIDS 合併隱球菌腦膜炎，何時開始 ART？",
+   "options": [
+    "抗黴菌治療 4–6 週後",
+    "立刻",
+    "2 週內",
+    "1 年後",
+    "不需 ART"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。避免 IRIS 讓顱內壓上升。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：結核且 CD4 ≥ 50 → 2–8 週後；CD4 < 50 儘快。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-c01",
+   "type": "case",
+   "tag": "IRIS 與合併伺機性感染時何時開始 ART",
+   "sec": 8,
+   "source": "自編題組",
+   "title": "題組：IRIS",
+   "stem": "35 歲 AIDS 病人（CD4 30）診斷肺結核，開始抗結核藥。",
+   "steps": [
+    {
+     "stem": "ART 何時開始？",
+     "options": [
+      "儘快（CD4 < 50）",
+      "8 週後",
+      "抗結核結束後",
+      "不需 ART",
+      "CD4 > 200 再開始"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。CD4 ≥ 50 才可延。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "rifampin 時 DTG 一天兩次。"
+    },
+    {
+     "stem": "開始 ART 3 週後發燒、淋巴結變大，但痰抹片轉陰。最可能？",
+     "options": [
+      "IRIS（反常惡化）",
+      "抗藥性結核",
+      "ART 失敗",
+      "藥物過敏",
+      "新的細菌感染一定"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "高風險：CD4 < 50、結核或隱球菌。"
+    },
+    {
+     "stem": "處置？",
+     "options": [
+      "繼續 ART 與抗結核，嚴重時加類固醇",
+      "停 ART",
+      "停抗結核",
+      "全部停藥",
+      "加大 ART 劑量"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "IRIS 處理。"
+    }
+   ]
+  },
+  {
+   "id": "hiv-opportunistic-infections-f01",
+   "type": "flash",
+   "tag": "CD4 分層與預防",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "CD4 與伺機感染？",
+   "back": "任何：肺炎鏈球菌、結核、帶狀疱疹、KS；**< 200 PJP**；**< 100 隱球菌、弓漿蟲**；**< 50 CMV、MAC、PCNSL**。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-f02",
+   "type": "flash",
+   "tag": "CD4 分層與預防",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "初級預防？",
+   "back": "**PJP**（CD4 < 200）、**弓漿蟲**（IgG+、< 100）→ TMP-SMX；**MAC**（< 50 未開 ART）→ azithromycin；隱球菌、CMV 只做次級。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-f03",
+   "type": "flash",
+   "tag": "中樞神經",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "HIV 腦部？",
+   "back": "**弓漿蟲最常見**（偏心標靶、先經驗治療）；PCNSL（EBV、較深、無反應）；PML（JC、不顯影）；隱球菌 → AmB＋5-FC，echinocandin 無效。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-f04",
+   "type": "flash",
+   "tag": "腫瘤",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "HIV 腫瘤？",
+   "back": "**KS ↔ HHV-8**；B 細胞淋巴瘤 ↔ **EBV**；子宮頸／肛門 ↔ **HPV**；肺 KS 常肋膜積液。"
+  },
+  {
+   "id": "hiv-opportunistic-infections-f05",
+   "type": "flash",
+   "tag": "IRIS 與合併伺機性感染時何時開始 ART",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "IRIS？",
+   "back": "開始 ART 後反常惡化或 unmasking；CD4 < 50、結核、隱球菌高風險；**繼續 ART**，嚴重加類固醇；**隱球菌 ART 延 4–6 週**。"
+  }
+ ]
+}
