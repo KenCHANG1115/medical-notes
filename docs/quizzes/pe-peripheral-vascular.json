@@ -1,0 +1,353 @@
+{
+ "id": "pe-peripheral-vascular",
+ "note": "pe-peripheral-vascular",
+ "title": "Peripheral Vascular (周邊血管理學檢查)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pe-peripheral-vascular-i01",
+   "type": "single",
+   "tag": "異常發現鑑別",
+   "sec": 8,
+   "source": "自編",
+   "stem": "下圖左右兩腳對照。左腳蒼白、掉毛、腳趾潰瘍；右腳腫、內踝上方褐色色素與潰瘍。判斷？",
+   "options": [
+    "左：慢性動脈不足；右：慢性靜脈不足",
+    "左：靜脈；右：動脈",
+    "兩者都是動脈",
+    "兩者都是淋巴水腫",
+    "兩者都是蜂窩性組織炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：動脈 vs 靜脈不足。\n**看圖**：左：腳趾發黑壞疽、足背潰瘍——**動脈不足**的潰瘍在**腳趾與受傷點**，可以壞疽。右：**內踝上方**的潰瘍，周圍皮膚**褐色色素沉著、增厚**——**靜脈不足**。",
+   "img": [
+    {
+     "src": "figures/pe-pv/t17-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-peripheral-vascular-n01",
+   "type": "single",
+   "tag": "上肢",
+   "sec": 2,
+   "source": "自編",
+   "stem": "脈搏分級（ACC/AHA，Bates），2+ 代表？",
+   "options": [
+    "正常（brisk）",
+    "洪脈",
+    "減弱",
+    "摸不到",
+    "動脈瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。3+。",
+    "錯。1+。",
+    "錯。0。",
+    "錯。"
+   ],
+   "explain": "考點：Box 17-3。"
+  },
+  {
+   "id": "pe-peripheral-vascular-i02",
+   "type": "single",
+   "tag": "下肢動脈脈搏與溫度",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖觸診足背動脈的正確位置？",
+   "options": [
+    "足背、大腳趾伸肌腱外側",
+    "內踝後下方",
+    "外踝前方",
+    "膝後膕窩",
+    "腳跟"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可能先天缺如。",
+    "錯。脛後動脈。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：足背動脈。\n**看圖**：手指放在足背、大腳趾伸肌腱外側。",
+   "img": [
+    {
+     "src": "figures/pe-pv/b17-22.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-peripheral-vascular-i03",
+   "type": "single",
+   "tag": "下肢動脈脈搏與溫度",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖仰躺摸膕動脈摸不到時，下一步？",
+   "options": [
+    "改趴姿、膝彎 90°，兩拇指深壓膕窩",
+    "直接記錄 0",
+    "改摸橈動脈",
+    "叫病人站起來",
+    "放棄"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。膕動脈最難摸。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膕動脈。\n**看圖**：病人膝蓋稍彎放鬆，檢查者兩手手指在膝後中線會合，深壓膕窩。",
+   "img": [
+    {
+     "src": "figures/pe-pv/b17-20.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-peripheral-vascular-n02",
+   "type": "single",
+   "tag": "下肢動脈脈搏與溫度",
+   "sec": 4,
+   "source": "自編",
+   "stem": "股、膕動脈正常但兩側足部脈搏消失，代表？",
+   "options": [
+    "強烈支持 PAD（LR > 14）",
+    "正常",
+    "DVT",
+    "心衰竭",
+    "淋巴水腫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Bates）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：脈搏判讀。"
+  },
+  {
+   "id": "pe-peripheral-vascular-n03",
+   "type": "single",
+   "tag": "下肢動脈脈搏與溫度",
+   "sec": 4,
+   "source": "自編",
+   "stem": "急性肢體缺血的 6P，下列何者「不是」？",
+   "options": [
+    "Pitting edema",
+    "Pain",
+    "Pallor",
+    "Pulselessness",
+    "Paralysis"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。",
+    "是。",
+    "是。",
+    "是。",
+    "是。（另有 poikilothermia、paresthesia）"
+   ],
+   "explain": "考點：6P。"
+  },
+  {
+   "id": "pe-peripheral-vascular-i04",
+   "type": "single",
+   "tag": "靜脈、水腫與 DVT 的理學檢查",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖足背壓出明顯凹痕、約 30 秒回彈，分級？",
+   "options": [
+    "3+",
+    "1+",
+    "2+",
+    "4+",
+    "0"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。幾乎看不出。",
+    "錯。15 秒。",
+    "錯。> 30 秒。",
+    "錯。"
+   ],
+   "explain": "考點：水腫分級。\n**看圖**：足背壓出明顯凹痕。",
+   "img": [
+    {
+     "src": "figures/pe-pv/b17-25.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-peripheral-vascular-n04",
+   "type": "single",
+   "tag": "靜脈、水腫與 DVT 的理學檢查",
+   "sec": 5,
+   "source": "自編",
+   "stem": "關於 DVT 的理學檢查，何者正確？",
+   "options": [
+    "理學檢查無法排除 DVT；用 Wells → D-dimer → 超音波",
+    "Homan sign 陰性可排除",
+    "沒有小腿壓痛就排除",
+    "兩側小腿圍一樣就排除",
+    "只要摸足背脈搏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不敏感不特異。",
+    "錯。小腿 DVT 只一半有壓痛。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DVT。"
+  },
+  {
+   "id": "pe-peripheral-vascular-n05",
+   "type": "single",
+   "tag": "特殊檢查",
+   "sec": 6,
+   "source": "自編",
+   "stem": "ABI 怎麼算？",
+   "options": [
+    "該腳踝足背／脛後較高壓力 ÷ 肱動脈收縮壓",
+    "腳踝較低壓力 ÷ 肱動脈",
+    "肱動脈 ÷ 腳踝",
+    "腳踝舒張壓 ÷ 肱動脈舒張壓",
+    "兩腳平均 ÷ 肱動脈"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ABI。"
+  },
+  {
+   "id": "pe-peripheral-vascular-n06",
+   "type": "single",
+   "tag": "特殊檢查",
+   "sec": 6,
+   "source": "自編",
+   "stem": "糖尿病老人 ABI 1.6，解讀？",
+   "options": [
+    "血管鈣化壓不扁 → 假性升高，不能排除 PAD",
+    "正常，排除 PAD",
+    "嚴重 PAD",
+    "休息痛",
+    "重度缺血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ABI > 1.40。"
+  },
+  {
+   "id": "pe-peripheral-vascular-i05",
+   "type": "single",
+   "tag": "特殊檢查",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下圖 Allen test：壓住橈、尺動脈後放開尺動脈，手掌持續蒼白。代表？",
+   "options": [
+    "尺動脈不通（異常），不宜在該側橈動脈穿刺",
+    "正常",
+    "橈動脈阻塞",
+    "靜脈不足",
+    "要再握拳 10 次就好"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。正常是手掌變紅。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Allen test。\n**看圖**：放開尺動脈後手掌仍然蒼白。",
+   "img": [
+    {
+     "src": "figures/pe-pv/b17-32.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-peripheral-vascular-n07",
+   "type": "single",
+   "tag": "下肢視診",
+   "sec": 3,
+   "source": "自編",
+   "stem": "靜脈曲張怎麼看？",
+   "options": [
+    "病人站起來看",
+    "平躺看",
+    "抬高腿看",
+    "趴著看",
+    "只摸不看"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。站著才充血。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：視診。"
+  },
+  {
+   "id": "pe-peripheral-vascular-f01",
+   "type": "flash",
+   "tag": "讀前說明：一條主線",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "動脈 vs 靜脈不足？",
+   "back": "動脈：冷、白（抬高更白）、無脈、掉毛、潰瘍在腳趾；靜脈：腫、褐色色素、脈搏正常、潰瘍在內踝。"
+  },
+  {
+   "id": "pe-peripheral-vascular-f02",
+   "type": "flash",
+   "tag": "特殊檢查",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "ABI 判讀？",
+   "back": "0.90–1.40 正常；< 0.90 PAD、< 0.50 嚴重；> 1.40 鈣化假性升高；敏感度低、特異度高。"
+  },
+  {
+   "id": "pe-peripheral-vascular-f03",
+   "type": "flash",
+   "tag": "靜脈、水腫與 DVT 的理學檢查",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "凹陷性水腫？",
+   "back": "拇指壓 ≥ 2 秒，足背、內踝後、脛前；1+ 幾乎看不出、2+ 15 秒、3+ 30 秒、4+ > 30 秒回彈。"
+  }
+ ]
+}

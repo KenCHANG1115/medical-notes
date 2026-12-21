@@ -1640,6 +1640,17 @@
    }
   },
   {
+   "id": "pe-head-neck",
+   "note": "pe-head-neck",
+   "title": "Head & Neck (頭頸部、甲狀腺與淋巴結理學檢查)",
+   "counts": {
+    "fc": 0,
+    "single": 12,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
    "id": "pe-thorax-lungs",
    "note": "pe-thorax-lungs",
    "title": "Thorax & Lungs (胸廓與肺部理學檢查)",
@@ -1662,12 +1673,34 @@
    }
   },
   {
+   "id": "pe-peripheral-vascular",
+   "note": "pe-peripheral-vascular",
+   "title": "Peripheral Vascular (周邊血管理學檢查)",
+   "counts": {
+    "fc": 0,
+    "single": 12,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
    "id": "pe-breast-axilla",
    "note": "pe-breast-axilla",
    "title": "Breasts & Axillae 乳房與腋下理學檢查：四個姿勢視診、垂直條帶觸診、腫塊描述與腋下淋巴結",
    "counts": {
     "fc": 0,
     "single": 12,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "pe-abdomen",
+   "note": "pe-abdomen",
+   "title": "Abdomen 腹部理學檢查：視聽叩觸、肝脾腎、腹水與急腹症徵象",
+   "counts": {
+    "fc": 0,
+    "single": 13,
     "case": 0,
     "flash": 3
    }
