@@ -1,0 +1,537 @@
+{
+ "id": "onc-supportive-emergencies",
+ "note": "onc-supportive-emergencies",
+ "title": "Oncology (三)：照顧癌症病人——嗜中性球低下發燒、腫瘤急症與症狀控制",
+ "version": 1,
+ "questions": [
+  {
+   "id": "onc-supportive-emergencies-fc1",
+   "type": "single",
+   "tag": "嗜中性球低下發燒",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "下列何種做法，對於降低癌症治療造成的中性球低下併發燒（febrile neutropenia）的致死率最沒有幫助？",
+   "options": [
+    "一旦發生中性球低下併發燒，立刻給與以經驗為依據的（empirical）抗細菌藥物",
+    "如果中性球低下併發燒持續 4 至 7 天以上，使用抗生素治療後，仍持續發燒且無培養結果，給與以經驗為依據的抗黴菌藥物",
+    "如果中性球低下併發燒持續 7 至 10 天以上，給與以經驗為依據的抗病毒藥物",
+    "一旦發生極重度中性球低下（例如：惡性淋巴瘤接受高劑量化學治療後），在未發燒前就立刻給與以經驗為依據的抗細菌藥物預防"
+   ],
+   "answer": 2,
+   "why": [
+    "有幫助。",
+    "有幫助。",
+    "**最沒有幫助（本題答案）**。經驗性抗病毒藥不是常規。",
+    "有幫助。"
+   ],
+   "explain": "考點：1 小時內給抗綠膿桿菌廣效藥物。 FC 詳解：病毒感染雖可發生，但在 FN 中通常不是主要考量，除非有特定風險，empirical 抗病毒藥物並非常規處置。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc2",
+   "type": "single",
+   "tag": "嗜中性球低下發燒",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "有關癌症患者化學治療期間發生細菌感染，在下列何種情況最常見？",
+   "options": [
+    "corticosteroid 治療",
+    "中性顆粒細胞（neutrophil）計數 < 500/μL",
+    "Hb < 7 gm/dL",
+    "體重損失 > 10%"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：白血球最低點約化療後 6–14 天。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc3",
+   "type": "single",
+   "tag": "結構性急症",
+   "sec": 2,
+   "source": "FC 101 年",
+   "stem": "51 歲男性，抽菸二十年，每天一包，並經常咳嗽。最近兩個月出現下背酸痛。其腰椎磁振造影（MRI）如下圖（左：T1 影像；右：顯影劑注射後之影像）。最有可能的診斷為：",
+   "options": [
+    "感染性脊椎炎",
+    "癌細胞骨轉移",
+    "退行性脊柱變化",
+    "僵直性脊椎炎"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。T1 低信號、顯影後增強。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：抽菸者背痛 → 想肺癌骨轉移、脊髓壓迫。 FC 詳解：T1 影像骨髓呈低信號（hypointensity），對比影像轉移性腫瘤常有強烈增強（enhancement）。\n**看圖**：左圖 T1：正常骨髓含脂肪，在 T1 偏亮；被腫瘤取代的椎體會變**暗（低訊號）**。右圖打顯影劑後：同一處椎體出現**圓形明顯增強**。椎間盤本身相對保留。",
+   "img": [
+    {
+     "src": "figures/onc-supportive-emergencies/fc-101-mri.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "onc-supportive-emergencies-fc4",
+   "type": "single",
+   "tag": "代謝與治療相關急症",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "有關腫瘤溶解症候群（tumor lysis syndrome），下列敘述何者最不適當？",
+   "options": [
+    "因為大量腫瘤細胞死亡，細胞內代謝物釋放至血液中導致高尿酸血症、高血鉀症、高血磷症",
+    "由於尿酸結晶會堆積於腎小管，處置上必須給與大量補充體液，並用 rasburicase 藥物來預防高尿酸血症",
+    "鹼化尿液能夠減少磷酸鈣（calcium phosphate）的沉澱而降低急性腎損傷",
+    "若造成急性腎損傷合併寡尿、高血鉀症，可考慮透析治療"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。鹼化反而增加磷酸鈣沉積。",
+    "適當。"
+   ],
+   "explain": "考點：TLS = K↑ PO₄↑ 尿酸↑ Ca↓。 FC 詳解：鹼化尿液反而會使磷酸鈣結晶更容易沉積，導致腎損傷。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc5",
+   "type": "single",
+   "tag": "代謝與治療相關急症",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "下列有關癌症治療引起副作用的敘述，何者最不恰當？",
+   "options": [
+    "預防 tumor lysis syndrome 最重要的方式是 urine alkalization",
+    "輸注 rituximab 時發生的 fever、chill 和 bronchospasm，是一種 infusion reaction",
+    "使用 chimeric antigen receptor（CAR）-engineered T cell therapy 重要的急性毒性之一是 cytokine release syndrome",
+    "某些化學治療藥物可能引起過敏反應（hypersensitivity reaction），如：taxane 類藥物的過敏反應大多於第一或第二療程發生；而 platinum 類藥物的過敏反應則常於長期暴露後發生"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不恰當（本題答案）**。尿液鹼化已不再建議。",
+    "恰當。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：CAR-T → CRS → tocilizumab。 FC 詳解：尿液鹼化以往曾用來避免尿酸結晶沉積，但現已不再常規推薦，因為鹼性環境會增加磷酸鈣結晶的風險，反而加重腎損傷。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc6",
+   "type": "single",
+   "tag": "代謝與治療相關急症",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "癌細胞透過製造並釋放類似內分泌的體液因子（humoral factors）而產生了所謂的 paraneoplastic syndrome。下列 paraneoplastic syndrome 與其癌細胞分泌的體液因子之組合，何者錯誤？",
+   "options": [
+    "hypercalcemia of malignancy；1,25-dihydroxyvitamin D",
+    "Cushing's syndrome；ACTH",
+    "SIADH；vasopressin",
+    "hypercalcemia of malignancy；thyroid hormone"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。淋巴瘤。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。"
+   ],
+   "explain": "考點：惡性高血鈣沒有甲狀腺素。 FC 詳解：惡性腫瘤所致高血鈣常見機制為 PTHrP（最常見）、1,25-(OH)₂ vitamin D（某些淋巴瘤）、骨轉移直接破壞骨質，皆與 thyroid hormone 無關。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc7",
+   "type": "single",
+   "tag": "代謝與治療相關急症",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "42 歲男性患有鼻咽癌且正接受放射治療，近數日食慾不振且全身倦怠，抽血檢查 Ca 16.0 mg/dL、Albumin 2.9 g/dL。下列敘述何者最不適當？",
+   "options": [
+    "校正後 Ca 應為 16.88 mg/dL",
+    "心電圖可能出現 QT 段縮短",
+    "血液透析對於高血鈣治療效果有限",
+    "calcitonin 的治療效果比 bisphosphonates 快"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。16 + 0.8 × 1.1。",
+    "正確。",
+    "**最不適當（本題答案）**。透析有效且快。",
+    "正確。"
+   ],
+   "explain": "考點：生理食鹽水 → bisphosphonate。 FC 詳解：血液透析是相當有效且快速的降鈣方法，可以迅速控制血鈣。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc8",
+   "type": "single",
+   "tag": "疼痛控制",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "下列關於末期病人疼痛控制的敘述，何者錯誤？",
+   "options": [
+    "疼痛的評估應包括生理、心理、社會及靈性層面",
+    "針劑止痛的效果最為迅速，因此為末期病人止痛給藥途徑的首選",
+    "若末期病人的疼痛屬於本體痛（nociceptive pain），對嗎啡類藥物反應良好",
+    "骨頭轉移的疼痛，以非類固醇類抗發炎藥物（NSAID）為首選"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。口服或皮下優先。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：全人疼痛。 FC 詳解：末期病人通常以口服或皮下止痛作為首選。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc9",
+   "type": "single",
+   "tag": "疼痛控制",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "癌症末期疼痛治療的原則，下列敘述何者錯誤？",
+   "options": [
+    "經口給藥是使用止痛藥的優先考慮途徑",
+    "以「疼痛時才給藥」的處方方式為原則",
+    "適時使用輔助藥物",
+    "使用正確的藥物品項及劑量，與正確的時間間隔，大多數的癌痛可以得到緩解"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。定時給藥。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：再配合突發痛的額外劑量。 FC 詳解：癌末病人多為持續性慢性疼痛，應採用定時給藥，以維持穩定的血中藥物濃度，避免疼痛反覆發作。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc10",
+   "type": "single",
+   "tag": "疼痛控制",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "52 歲男性，罹患轉移性腎細胞癌，主訴從臀部往下到左小腿之疼痛已數天。他描述疼痛性質是尖銳如刀刺、有灼熱感，疼痛分數可達 7/10。下列何者是處理此病人疼痛最適當之藥物？",
+   "options": [
+    "gabapentin",
+    "codeine",
+    "meperidine",
+    "NSAID"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。神經痛。",
+    "錯。",
+    "錯。",
+    "錯。骨轉移痛。"
+   ],
+   "explain": "考點：依機轉選藥。 FC 詳解：gabapentin 為抗癲癇藥，也是神經病變性疼痛的一線用藥，調節鈣離子通道，對灼熱、刀割、放射性等神經性疼痛特別有效。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc11",
+   "type": "single",
+   "tag": "疼痛控制",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "當開立麻醉止痛藥（narcotic analgesic）給癌末病人時，下列何者是最需要同時開立之藥物？",
+   "options": [
+    "預防便祕之藥物",
+    "加強鎮靜（sedation）作用之藥物",
+    "預防頭暈之藥物",
+    "抗憂鬱劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。便秘不會產生耐受性。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：鴉片類副作用。 FC 詳解：便祕是麻醉性止痛藥最常見且幾乎必然會發生的副作用，癌末病人尤其明顯。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc12",
+   "type": "single",
+   "tag": "呼吸困難、惡病質與安寧緩和",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "當末期病人呼吸困難（dyspnea）時，下列安寧緩和醫療常用方法中，何者最不適當？",
+   "options": [
+    "給與氧氣",
+    "給與低劑量嗎啡",
+    "給與鎮定",
+    "給與氣管擴張劑"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。最有效。",
+    "**最不適當（本題答案）**。鎮靜劑不是常規。",
+    "適當。"
+   ],
+   "explain": "考點：先找可逆原因。 FC 詳解：單純呼吸困難時，benzodiazepine 改善呼吸困難的證據不足，甚至可能因呼吸抑制增加不適；除非有嚴重焦慮、恐慌、躁動或進入臨終過程，否則不常規使用鎮定劑。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc13",
+   "type": "single",
+   "tag": "呼吸困難、惡病質與安寧緩和",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "一位 65 歲男性被診斷為肺癌第四期，預期生命不超過 3 個月，自述有呼吸困難，胸部 X 光顯示腫瘤逐漸增大，不使用氧氣下氧氣飽和度為 94%。下列何者最可能解除病人呼吸困難之症狀？",
+   "options": [
+    "鴉片類藥物（opioids）",
+    "鎮靜劑，如 benzodiazepines",
+    "NSAIDs",
+    "支氣管擴張劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SpO₂ 94% 不需要氧氣。"
+  },
+  {
+   "id": "onc-supportive-emergencies-fc14",
+   "type": "single",
+   "tag": "呼吸困難、惡病質與安寧緩和",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "56 歲女性，15 個月前被診斷為卵巢癌接受化學治療，最近主訴有噁心、嘔吐及食慾不振（anorexia）。半年前開始體重逐漸下降，已減輕 20 公斤，感覺越來越虛弱。檢查發現呼吸每分鐘約 25 次，結膜蒼白，腹部鼓脹，有腹水且有一 10×30 cm 之腫塊。治療此病人之惡病質（cachexia）與食慾不振，下列那一種藥物較適當？",
+   "options": [
+    "corticosteroid",
+    "prochlorperazine",
+    "morphine sulfate",
+    "cyproheptadine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（FC）。Harrison 新版首選 olanzapine。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：惡病質；管灌或靜脈營養不建議常規。 FC 詳解：治療目標是改善症狀與生活品質，而非逆轉體重下降，最常用的藥物是 corticosteroids 或 progestational agents（如 megestrol acetate）。Harrison 新版改以 olanzapine 為食慾不振首選（見 §呼吸困難、惡病質與安寧緩和）。"
+  },
+  {
+   "id": "onc-supportive-emergencies-i01",
+   "type": "single",
+   "tag": "結構性急症",
+   "sec": 2,
+   "source": "自編",
+   "stem": "肺癌病人臉、頸、上肢腫脹，影像如下圖。最該先排除的致命情況？",
+   "options": [
+    "氣管阻塞（喉頭、腦水腫）",
+    "心包膜填塞",
+    "肺栓塞",
+    "氣胸",
+    "主動脈剝離"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。上腔靜脈症候群。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：治療看病理；小細胞與淋巴瘤 → 化療。\n**看圖**：A：胸部 X 光，**右側氣管旁腫塊**合併右側肋膜積水（上縱膈變寬）；B：電腦斷層，肺癌（方塊）壓迫並使**上腔靜脈栓塞**（箭頭），並可見**側枝循環**（三角）；C：氣球擴張（三角）後放置**支架**（箭頭）。",
+   "img": [
+    {
+     "src": "figures/onc-supportive-emergencies/h80-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "onc-supportive-emergencies-n01",
+   "type": "single",
+   "tag": "結構性急症",
+   "sec": 2,
+   "source": "自編",
+   "stem": "肺癌病人新出現持續胸背痛，懷疑脊髓壓迫。處置？",
+   "options": [
+    "立刻 dexamethasone＋緊急 MRI",
+    "先照 X 光",
+    "止痛觀察一週",
+    "骨掃描",
+    "只給 NSAID"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。脊髓壓迫。",
+    "錯。不敏感。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：背痛是最早症狀；胸椎最常見。"
+  },
+  {
+   "id": "onc-supportive-emergencies-n02",
+   "type": "single",
+   "tag": "代謝與治療相關急症",
+   "sec": 3,
+   "source": "自編",
+   "stem": "Burkitt 淋巴瘤化療後 K⁺ 6.5、PO₄ 9、尿酸 14、Ca 6.8、Cr 上升。高尿酸用？",
+   "options": [
+    "Rasburicase（確認無 G6PD 缺乏）",
+    "鹼化尿液",
+    "Allopurinol 即可",
+    "限水",
+    "Thiazide"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不再建議。",
+    "錯。高風險用 rasburicase。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TLS。"
+  },
+  {
+   "id": "onc-supportive-emergencies-n03",
+   "type": "single",
+   "tag": "嗜中性球低下發燒",
+   "sec": 1,
+   "source": "自編",
+   "stem": "化療後嗜中性球低下發燒持續約 5 天，培養陰性。下一步？",
+   "options": [
+    "加抗黴菌藥（caspofungin 或 liposomal amphotericin B）",
+    "加抗病毒藥",
+    "停抗生素",
+    "加 G-CSF 即可",
+    "只觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不是常規。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：FN 定義 ≥ 38.3°C 一次或 ≥ 38.0°C 持續 1 小時＋ANC < 500。"
+  },
+  {
+   "id": "onc-supportive-emergencies-c01",
+   "type": "case",
+   "tag": "疼痛控制",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：癌末疼痛",
+   "stem": "70 歲攝護腺癌骨轉移病人，持續性骨痛 7/10。",
+   "steps": [
+    {
+     "stem": "給藥原則？",
+     "options": [
+      "口服、定時給藥，再加突發痛劑量",
+      "痛才給",
+      "一律針劑",
+      "只用安慰劑",
+      "避免鴉片類"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "口服優先。"
+    },
+    {
+     "stem": "骨轉移痛的首選輔助？",
+     "options": [
+      "NSAID",
+      "Gabapentin",
+      "Benzodiazepine",
+      "抗組織胺",
+      "鎮靜劑"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。神經痛。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "依機轉選藥。"
+    },
+    {
+     "stem": "開嗎啡時同時開？",
+     "options": [
+      "預防便秘的藥",
+      "鎮靜劑",
+      "抗憂鬱劑",
+      "止暈藥",
+      "不需要"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "便秘不會產生耐受性。"
+    }
+   ]
+  },
+  {
+   "id": "onc-supportive-emergencies-f01",
+   "type": "flash",
+   "tag": "嗜中性球低下發燒",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "嗜中性球低下發燒？",
+   "back": "ANC < 500＋≥ 38.3°C；**1 小時內抗綠膿廣效**；燒約 5 天 → 抗黴菌；抗病毒不是常規。"
+  },
+  {
+   "id": "onc-supportive-emergencies-f02",
+   "type": "flash",
+   "tag": "結構性急症",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "結構性急症？",
+   "back": "**SVC**：肺癌，先排除氣管阻塞；**脊髓壓迫**：背痛最早、胸椎 → **dexamethasone＋緊急 MRI**。"
+  },
+  {
+   "id": "onc-supportive-emergencies-f03",
+   "type": "flash",
+   "tag": "代謝與治療相關急症",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "TLS 與高血鈣？",
+   "back": "TLS：水化＋allopurinol／rasburicase，**不鹼化**；高血鈣：NS → bisphosphonate、calcitonin 最快、透析有效；QT 縮短。"
+  },
+  {
+   "id": "onc-supportive-emergencies-f04",
+   "type": "flash",
+   "tag": "疼痛控制",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "癌痛原則？",
+   "back": "**口服、定時**；骨 → NSAID；神經痛 → **gabapentin**；鴉片類 → **預防便秘**。"
+  },
+  {
+   "id": "onc-supportive-emergencies-f05",
+   "type": "flash",
+   "tag": "呼吸困難、惡病質與安寧緩和",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "末期呼吸困難與惡病質？",
+   "back": "**低劑量嗎啡最有效**；SpO₂ ≤ 90% 才給氧；鎮靜劑非常規；惡病質 → 類固醇或 megestrol（Harrison：olanzapine）。"
+  }
+ ]
+}

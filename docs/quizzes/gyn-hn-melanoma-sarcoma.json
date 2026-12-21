@@ -1,0 +1,553 @@
+{
+ "id": "gyn-hn-melanoma-sarcoma",
+ "note": "gyn-hn-melanoma-sarcoma",
+ "title": "Gyn, Head & Neck, Melanoma, Sarcoma (婦癌、頭頸癌、黑色素瘤與肉瘤)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc1",
+   "type": "single",
+   "tag": "頸部腫塊與頭頸癌",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "關於頭頸癌與病毒感染的相關敘述，下列何者錯誤？",
+   "options": [
+    "與口咽癌發生有關的病毒是 HPV 16",
+    "HPV 感染與西方國家口咽癌發生率上升相關",
+    "HPV 相關的口咽癌較 HPV 不相關的口咽癌預後較差",
+    "與鼻咽癌發生有關的病毒是 Epstein-Barr virus（EBV）"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。HPV 相關預後較好。",
+    "正確。"
+   ],
+   "explain": "考點：HPV-16 → 口咽癌。 FC 詳解：HPV 陽性的口咽癌患者，其治療反應較好、復發率較低、整體存活率較佳。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc2",
+   "type": "single",
+   "tag": "頸部腫塊與頭頸癌",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "下列關於頭頸癌的敘述何者錯誤？",
+   "options": [
+    "在西方國家，人類乳突病毒與口咽部頭頸癌的發生率增加有關",
+    "人類乳突病毒相關的頭頸癌與人類乳突病毒不相關的頭頸癌比較，預後較差",
+    "早期頭頸癌治療後，有可能在頭頸其他部位、肺部、食道出現第二原發癌症",
+    "晚期頭頸癌有效的藥物治療，包括化學治療、標靶治療"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。HPV 相關預後較好。",
+    "正確。第二原發癌。",
+    "正確。"
+   ],
+   "explain": "考點：頭頸癌。 FC 詳解：相較於 HPV 陰性頭頸癌，HPV 陽性口咽癌的預後反而更佳，對放化療的敏感度更高，整體存活率更好。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc3",
+   "type": "single",
+   "tag": "頸部腫塊與頭頸癌",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "下列何者不是口咽部原發鱗狀上皮癌的危險因子？",
+   "options": [
+    "吸菸",
+    "喝酒",
+    "Epstein-Barr 病毒感染",
+    "人類乳突病毒感染（HPV）"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。EBV → 鼻咽癌。",
+    "是。"
+   ],
+   "explain": "考點：菸酒加乘、檳榔。 FC 詳解：EBV 雖與鼻咽癌密切相關，但並不增加口咽部鱗狀上皮癌的風險。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc4",
+   "type": "single",
+   "tag": "頸部腫塊與頭頸癌",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "一 30 歲男子因流鼻血 4 週求診。理學檢查顯示左邊 submandibular angle 有一 firm、non-tender and fixed mass，沒有局部感染之徵候，在這個階段最適當的檢查為何？",
+   "options": [
+    "淋巴結超音波",
+    "切除生檢",
+    "細針穿刺",
+    "fiberoscopic 檢查和鼻咽部的生檢"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：年輕人流鼻血＋上頸部腫塊 → 鼻咽癌。 FC 詳解：此情境高度懷疑鼻咽癌，經纖維內視鏡評估鼻咽部黏膜並對可疑區域切片，才能得到組織學診斷。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc5",
+   "type": "single",
+   "tag": "頸部腫塊與頭頸癌",
+   "sec": 1,
+   "source": "FC 99 年",
+   "stem": "鼻咽癌患者經放射治療後，追蹤檢查項目中那一項對於發現腫瘤遠隔轉移最無價值？",
+   "options": [
+    "血液 LDH",
+    "EBV anti-VCA titer",
+    "血液中 EBV DNA",
+    "胸部 X 光"
+   ],
+   "answer": 1,
+   "why": [
+    "有價值。",
+    "**最無價值（本題答案）**。治療後常持續存在。",
+    "有價值。",
+    "有價值。"
+   ],
+   "explain": "考點：鼻咽癌追蹤看 EBV DNA。 FC 詳解：NCCN 建議追蹤包含理學檢查、鼻咽內視鏡、鼻咽頸部 CT、胸部 X 光、EBV DNA、LDH；EBV anti-VCA IgG 抗體在 NPC 患者常陽性，但治療後常持續存在，無法有效追蹤復發或轉移。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc6",
+   "type": "single",
+   "tag": "頸部腫塊與頭頸癌",
+   "sec": 1,
+   "source": "FC 98 年",
+   "stem": "一位 55 歲健康狀況良好的男性因上鎖骨窩淋巴腺腫大求醫，下列檢查何者最不需要？",
+   "options": [
+    "頭頸部理學檢查",
+    "淋巴腺穿刺細胞學檢查",
+    "頭頸部磁振影像檢查",
+    "胸部電腦斷層掃描"
+   ],
+   "answer": 2,
+   "why": [
+    "需要。",
+    "需要。",
+    "**最不需要（本題答案）**。",
+    "需要。"
+   ],
+   "explain": "考點：鎖骨上淋巴結也可能來自胸腹腔。 FC 詳解：上鎖骨窩淋巴結（尤其左側 Virchow's node）常提示胸腔或腹腔惡性腫瘤轉移，也可能來自頭頸部；在尚未確定惡性來源時，MRI 並非初步常規必做。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc7",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "下列關於子宮頸癌的敘述，何者錯誤？",
+   "options": [
+    "發生率較高的地域包括南美洲、加勒比海及東南亞",
+    "有性行為前接受 HPV 疫苗注射可以減少 HPV-16 及 HPV-18 的感染，也可減少子宮頸的 dysplasia",
+    "HPV 的 E6 及 E8 分子是 HPV 相關子宮頸癌之致病因子",
+    "侵犯骨盆腔或陰道下三分之一的子宮頸癌屬於 FIGO 分期的第三期"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。是 E6、E7。",
+    "正確。"
+   ],
+   "explain": "考點：E6 擋 p53、E7 擋 Rb。 FC 詳解：HPV 的 E6 和 E7 兩個早期基因與子宮頸癌最有關係，抑制了 p53 及 Rb 兩個腫瘤抑制基因。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc8",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "子宮頸癌治療預後常跟原發腫瘤之侵犯位置與侵犯周邊器官有關，下列何者臨床狀況，其 5 年預後最差？",
+   "options": [
+    "只侵犯到子宮頸區域",
+    "侵犯到陰道之下 1/3 區域",
+    "侵犯到骨盆側壁",
+    "侵犯到膀胱區域"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。III 期。",
+    "錯。III 期。",
+    "**正確**。IVA。"
+   ],
+   "explain": "考點：子宮頸癌分期。 FC 詳解：侵犯膀胱或直腸黏膜（Stage IVA）代表癌症已超越子宮頸及其鄰近組織，預後最差。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc9",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "以下何者不是子宮內膜癌的危險因子？",
+   "options": [
+    "肥胖",
+    "使用 tamoxifen 治療乳癌",
+    "單獨使用 estrogen 來治療停經後症候群",
+    "使用 progestin 治療不孕症"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。黃體素是保護因子。"
+   ],
+   "explain": "考點：無拮抗的雌激素。 FC 詳解：progestin 會拮抗雌激素對子宮內膜的增生作用，反而可降低子宮內膜癌風險。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc10",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "一位 45 歲婦女經診斷為卵巢上皮細胞癌，關於其治療之敘述，下列何者錯誤？",
+   "options": [
+    "optimal resection 定義為腫瘤切除手術後，殘餘腫瘤直徑介於 1 到 2 公分之間",
+    "BRCA1 或 BRCA2 可能與卵巢上皮細胞癌發生有關",
+    "paclitaxel 和 carboplatin 是卵巢上皮細胞癌常用的有效輔助性化學藥物",
+    "histologic grade 與預後相關"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。optimal = 殘餘 < 1 cm。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：PARP 抑制劑維持。 FC 詳解：optimal resection 定義為手術後殘餘腫瘤最大直徑 < 1 cm。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc11",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "以下那個遺傳基因變異導致卵巢癌發生的風險最高？",
+   "options": [
+    "BRCA1",
+    "BRCA2",
+    "MSH2",
+    "CHK2"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：BRCA1 39–63%、BRCA2 16.5–27%。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc12",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "以下何者不是 Krukenberg tumor 常見的原發腫瘤部位？",
+   "options": [
+    "大腸",
+    "肺",
+    "胃",
+    "乳房"
+   ],
+   "answer": 1,
+   "why": [
+    "常見。",
+    "**不是（本題答案）**。",
+    "常見。",
+    "常見。"
+   ],
+   "explain": "考點：Krukenberg。 FC 詳解：Krukenberg tumor 是轉移到卵巢的腫瘤，來源主要為消化道（胃、大腸）或乳房（較少見），以分泌黏液的 signet ring cell 最常見。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc13",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 102 年",
+   "stem": "臨床上偶見雙側卵巢轉移癌（Krukenberg tumor），最可能由何種細胞型態的消化系原發癌發生轉移？",
+   "options": [
+    "鱗狀上皮細胞癌",
+    "不分泌黏液之腺癌",
+    "分泌黏液之腺癌",
+    "肝細胞癌"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。印戒細胞。",
+    "錯。"
+   ],
+   "explain": "考點：Krukenberg。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc14",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "一位 30 歲孕婦，產前檢查時診斷罹患侵襲性滋養層細胞疾病（invasive trophoblastic disease），下列何者狀況不屬於高危險因子，因此此病人可以不須接受多種化學藥物組合治療？",
+   "options": [
+    "腦部轉移",
+    "懷孕四個月後才發生此疾病",
+    "肺部轉移",
+    "肝臟轉移"
+   ],
+   "answer": 2,
+   "why": [
+    "高危險。",
+    "高危險。",
+    "**不屬於（本題答案）**。",
+    "高危險。"
+   ],
+   "explain": "考點：GTD 高風險 → 多藥化療。 FC 詳解：依 WHO 預後評分，高危險因子包含腦轉移、肝轉移、hCG 高於 100,000 mIU/mL、在分娩或葡萄胎後超過 4 個月才診斷、過去化療失敗、其他遠端轉移。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc15",
+   "type": "single",
+   "tag": "黑色素瘤",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "關於第四期的皮膚惡性黑色素細胞癌之治療，下列敘述何者最不適當？",
+   "options": [
+    "標靶治療（BRAF 抑制劑 + MEK 抑制劑）相較於免疫治療（抗 CTLA-4 抗體、抗 PD-1 抗體）最大的好處是標靶治療效果的持久性（durability）較佳",
+    "使用標靶治療的副作用之一為產生皮膚鱗狀上皮癌。合併使用 BRAF 抑制劑加上 MEK 抑制劑，產生此一副作用之機會比單獨使用 BRAF 抑制劑為低",
+    "如果是沒有 BRAF 突變的惡性黑色素細胞癌，第一線的治療可以使用免疫治療",
+    "如果是有 BRAF 突變的惡性黑色素細胞癌，第一線的治療可以使用免疫治療或標靶治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。免疫治療較持久。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：BRAF＋MEK 反應快但易抗藥。 FC 詳解：BRAF 突變（約 40–50%）者用 BRAF/MEK 抑制劑可快速顯著縮小腫瘤，但易產生抗藥性，有時 6–12 個月內惡化；免疫治療反應率較低，但若有反應通常較持久，部分病人可維持多年。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc16",
+   "type": "single",
+   "tag": "黑色素瘤",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "下列關於惡性黑色素細胞癌的敘述，何者正確？",
+   "options": [
+    "西方病患惡性黑色素細胞癌的基因突變最多的是 NRAS 突變",
+    "東方病患惡性黑色素細胞癌的型態最常見的是肢端黑斑（acral lentiginous）型",
+    "惡性黑色素細胞癌的初級預防是教育、篩檢、早期偵測",
+    "轉移性惡性黑色素細胞癌的藥物治療只有標靶治療"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。BRAF 最多。",
+    "**正確**。",
+    "錯。那是次級預防。",
+    "錯。也有免疫治療。"
+   ],
+   "explain": "考點：黑色素瘤。 FC 詳解：西方族群 BRAF 突變最常見、NRAS 次之；初級預防是減少危險因子，篩檢與早期偵測屬次級預防；轉移性除標靶外，免疫檢查點抑制劑也是主要且持久的選擇。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-fc17",
+   "type": "single",
+   "tag": "肉瘤",
+   "sec": 4,
+   "source": "FC 100 年",
+   "stem": "一位 16 歲的高中生打籃球後左膝蓋一直疼痛不癒，推拿後反而漸漸腫脹。X 光發現遠端股骨有異常，切片診斷為惡性骨肉瘤。下列敘述何者錯誤？",
+   "options": [
+    "X 光檢查可能發現 Codman's triangle",
+    "胸部 X 光檢查發現有一個可能是轉移的腫瘤，此階段已無法治療",
+    "胸部電腦斷層檢查是必要的",
+    "化學治療是不可缺少的"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。單一肺轉移仍可開刀。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：骨肉瘤。 FC 詳解：sarcoma 的 single lung metastasis 可考慮開刀治療（Codman 三角見上方附圖）。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-i01",
+   "type": "single",
+   "tag": "肉瘤",
+   "sec": 4,
+   "source": "自編",
+   "stem": "16 歲男孩膝蓋痛腫，遠端股骨 X 光如下圖箭頭處的骨膜反應。最可能？",
+   "options": [
+    "骨肉瘤（Codman 三角）",
+    "骨髓炎",
+    "運動傷害",
+    "良性骨囊腫",
+    "生長板骨折"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：胸部 CT 必要、化療不可缺。\n**看圖**：箭頭處：骨皮質外的**骨膜被腫瘤向外掀起**，在腫瘤邊緣與骨皮質之間形成一個小三角形的新生骨——這就是 **Codman 三角**。上方可見腫瘤造成的骨質變化與軟組織腫脹。",
+   "img": [
+    {
+     "src": "figures/gyn-hn-melanoma-sarcoma/fc-100-codman.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-n01",
+   "type": "single",
+   "tag": "黑色素瘤",
+   "sec": 3,
+   "source": "自編",
+   "stem": "黑色素瘤預後最重要的因子？",
+   "options": [
+    "Breslow 厚度",
+    "直徑",
+    "顏色",
+    "位置",
+    "年齡"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。其次潰瘍。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ABCDE。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-n02",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "自編",
+   "stem": "子宮頸癌 IIB 局部進展。標準治療？",
+   "options": [
+    "同步化放療（cisplatin）",
+    "根治性子宮切除",
+    "單純化療",
+    "觀察",
+    "荷爾蒙治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。早期 IA–IB1。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：轉移 → taxane＋platinum。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-n03",
+   "type": "single",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "自編",
+   "stem": "停經後出血的 60 歲肥胖女性，最該排除？",
+   "options": [
+    "子宮內膜癌",
+    "子宮頸癌",
+    "卵巢癌",
+    "GTD",
+    "子宮肌瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：無拮抗的雌激素。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-n04",
+   "type": "single",
+   "tag": "肉瘤",
+   "sec": 4,
+   "source": "自編",
+   "stem": "Li-Fraumeni 症候群（p53）相關的腫瘤，何者錯誤？",
+   "options": [
+    "大腸癌為主",
+    "肉瘤",
+    "乳癌",
+    "腦瘤",
+    "腎上腺癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。也有白血病。"
+   ],
+   "explain": "考點：遺傳性癌症症候群。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-f01",
+   "type": "flash",
+   "tag": "頸部腫塊與頭頸癌",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "頭頸癌病毒？",
+   "back": "**HPV-16 → 口咽癌（預後較好）**；**EBV → 鼻咽癌**（追蹤 EBV DNA）；菸酒檳榔。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-f02",
+   "type": "flash",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "子宮頸癌？",
+   "back": "**E6 → p53、E7 → Rb**；陰道下 1/3、骨盆側壁 = III；**膀胱直腸 = IVA**；局部進展 → 同步化放療。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-f03",
+   "type": "flash",
+   "tag": "婦癌",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "卵巢與 GTD？",
+   "back": "卵巢：**BRCA1 最高**、**optimal < 1 cm**、carboplatin＋paclitaxel；**Krukenberg 來自分泌黏液腸胃道腺癌**；GTD 高風險 → 腦肝轉移、≥ 4 個月。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-f04",
+   "type": "flash",
+   "tag": "黑色素瘤",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "黑色素瘤？",
+   "back": "東方 **肢端型**、西方 **BRAF**；**Breslow**；免疫治療持久；BRAF＋MEK 快但易抗藥。"
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma-f05",
+   "type": "flash",
+   "tag": "肉瘤",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "骨肉瘤？",
+   "back": "**Codman 三角**、日芒狀；胸部 CT；**化療不可缺**、保肢；單一肺轉移可開刀。"
+  }
+ ]
+}

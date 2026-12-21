@@ -1,0 +1,460 @@
+{
+ "id": "onc-cancer-treatment",
+ "note": "onc-cancer-treatment",
+ "title": "Oncology (二)：治療癌症——治療目的、化學治療、標靶與免疫治療",
+ "version": 1,
+ "questions": [
+  {
+   "id": "onc-cancer-treatment-fc1",
+   "type": "single",
+   "tag": "治療目的與體能評估",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "下列何種惡性病最可能以化學治療藥物（chemotherapy）治癒？",
+   "options": [
+    "non-small cell lung carcinoma",
+    "colorectal carcinoma",
+    "seminoma",
+    "chronic myeloid leukemia"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：化療單獨可能治癒的晚期癌。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc2",
+   "type": "single",
+   "tag": "治療目的與體能評估",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "評估癌症病人的活動能力（performance status），如採用 Karnofsky performance status scale，70 分表示：",
+   "options": [
+    "活動及工作皆不受限制",
+    "整日臥床，完全無法照顧自己",
+    "能照顧自己，但已不能工作或做正常的活動",
+    "日常生活需要他人相當多的協助及醫療照顧"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。KPS 100。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：KPS < 70 或 ECOG ≥ 3 預後差。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc3",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "癌症治療學的進展一方面大大提升癌症病患的存活機會，但也可能合併許多 late treatment consequences。下列癌症治療藥物和 late treatment consequence 的組合，何者最不恰當？",
+   "options": [
+    "anthracycline — neuropathy",
+    "bleomycin — pulmonary fibrosis",
+    "trastuzumab — cardiac dysfunction",
+    "glucocorticoids — avascular necrosis of bones"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不恰當（本題答案）**。anthracycline → 心臟毒性。",
+    "恰當。",
+    "恰當。可逆心臟功能下降。",
+    "恰當。"
+   ],
+   "explain": "考點：晚期副作用。 FC 詳解：anthracycline 顯著的 late effect 是 cardiotoxicity，會造成 dose-dependent 心臟衰竭，且常為不可逆。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc4",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "某些癌症的治療可能與某些 second malignancies 的發生相關。下列有關癌症治療與 second malignancy 的組合，何者最不恰當？",
+   "options": [
+    "topoisomerase inhibitors；acute lymphoblastic leukemia associated with deletions in chromosome 5 or 7",
+    "tamoxifen；endometrial cancer",
+    "異體骨髓移植使用 T-cell depletion；EBV-associated lymphoproliferative disorder",
+    "化學治療；myelodysplastic syndrome"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不恰當（本題答案）**。拓樸異構酶 II 抑制劑 → AML。",
+    "恰當。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：續發癌。 FC 詳解：Topoisomerase II inhibitors（如 etoposide、doxorubicin）多與 AML 相關。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc5",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "66 歲男性，2 個月前發現兩側頸部、腋下與腹股溝淋巴結腫大，經左側淋巴結切片診斷為 angioimmunoblastic T cell lymphoma（AITL），接受標準劑量 CHOP（cyclophosphamide、adriamycin、vincristine 和 prednisolone）。化療 2 週後返回門診，主訴上腹脹、排便困難及手指指尖麻木，醫師懷疑可能發生 ileus。此副作用最可能由下列何種藥物引起？",
+   "options": [
+    "cyclophosphamide",
+    "adriamycin",
+    "prednisolone",
+    "vincristine"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。出血性膀胱炎。",
+    "錯。心臟。",
+    "錯。",
+    "**正確**。神經病變、便秘、腸阻塞。"
+   ],
+   "explain": "考點：招牌副作用。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc6",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "下列何種抗癌藥物最不會造成白血球減少（neutropenia）？",
+   "options": [
+    "sunitinib",
+    "paclitaxel",
+    "gefitinib",
+    "gemcitabine"
+   ],
+   "answer": 2,
+   "why": [
+    "會。",
+    "會。",
+    "**最不會（本題答案）**。",
+    "會。"
+   ],
+   "explain": "考點：-nib 激酶抑制劑。 FC 詳解：第 3–4 度嗜中性白血球減少發生率 paclitaxel 66%、gemcitabine 34%、sunitinib 12.8%、gefitinib < 1%。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc8",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "Mitomycin C 和下列何種症候群有關？",
+   "options": [
+    "hand-foot syndrome",
+    "hemolytic uremic syndrome",
+    "hyperviscosity syndrome",
+    "capillary leak syndrome"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。5-FU、capecitabine。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：mitomycin 也是延遲性骨髓抑制。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc9",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "下列何者不是 doxorubicin 的副作用？",
+   "options": [
+    "骨髓抑制",
+    "心臟毒性",
+    "噁心",
+    "腎毒性"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：doxorubicin → 心。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc10",
+   "type": "single",
+   "tag": "標靶治療",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "上皮生長激素受體（EGFR）的標靶治療（包括 EGFR small-molecule inhibitor、anti-EGFR antibody、anti-HER2 antibody）不被應用在下列何種癌症上？",
+   "options": [
+    "結腸癌",
+    "肺癌",
+    "腸平滑肌惡性肉瘤（intestinal leiomyosarcoma）",
+    "乳癌"
+   ],
+   "answer": 2,
+   "why": [
+    "會用。cetuximab。",
+    "會用。EGFR TKI。",
+    "**不被應用（本題答案）**。",
+    "會用。trastuzumab。"
+   ],
+   "explain": "考點：肉瘤不用 EGFR／HER2 標靶。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc11",
+   "type": "single",
+   "tag": "標靶治療",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "標靶治療藥物 imatinib 是何種蛋白的抑制劑？",
+   "options": [
+    "Bcr-Abl",
+    "PML-RARα",
+    "NF-κB",
+    "EGFRα"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也抑制 c-KIT。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：imatinib → CML、Ph+ ALL、GIST。"
+  },
+  {
+   "id": "onc-cancer-treatment-fc12",
+   "type": "single",
+   "tag": "標靶治療",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "關於 grade IV astrocytoma（glioblastoma）的敘述，何者錯誤？",
+   "options": [
+    "此疾病預後不佳，平均存活期小於 2 年",
+    "首次治療以手術，接續併用化學治療（temozolomide）及放射治療為主要治療方式",
+    "O6-methylguanine-DNA methyltransferase（MGMT）有表現的腫瘤，對於 temozolomide 的治療較有療效",
+    "bevacizumab 可用於復發後的病人，此藥物可以減少腫瘤周邊的水腫，也可延長 progression-free survival"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。MGMT 表現 → DNA 損傷被修復 → 療效差。",
+    "正確。"
+   ],
+   "explain": "考點：glioblastoma。 FC 詳解：MGMT 表現量上升時，temozolomide 所造成的 DNA 損傷會被逆轉，腫瘤細胞不會走向死亡。"
+  },
+  {
+   "id": "onc-cancer-treatment-n01",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 105 年）Cisplatin 最經典的電解質副作用？",
+   "options": [
+    "低血鎂",
+    "高血鈣",
+    "高血鈉",
+    "高血氯",
+    "高血鎂"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。腎小管鎂流失。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：cisplatin → 腎、低鎂、耳、嘔吐。"
+  },
+  {
+   "id": "onc-cancer-treatment-n02",
+   "type": "single",
+   "tag": "免疫治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "（改寫自 FC 111 年）腫瘤逃避免疫的機轉，何者錯誤？",
+   "options": [
+    "腫瘤分泌 interferon-γ 抑制免疫",
+    "表現 PD-L1 結合 T 細胞 PD-1",
+    "MHC I 喪失",
+    "吸引調節性 T 細胞",
+    "經 B7–CTLA-4 抑制 T 細胞"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。CTLA-4 在 T 細胞上。"
+   ],
+   "explain": "考點：檢查點抑制劑解除煞車。"
+  },
+  {
+   "id": "onc-cancer-treatment-i01",
+   "type": "single",
+   "tag": "標靶治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖，BRAF V600E 黑色素瘤用的 vemurafenib 作用在哪條路徑？",
+   "options": [
+    "RAS → RAF → MEK → MAP",
+    "PI3K → AKT → mTOR",
+    "細胞核荷爾蒙受體",
+    "CDK 與細胞分裂",
+    "血管新生"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。-limus 是 mTOR 抑制劑。",
+    "錯。",
+    "錯。",
+    "錯。bevacizumab。"
+   ],
+   "explain": "考點：靶點 → 癌別。\n**看圖**：細胞膜上的**受體酪胺酸激酶**（生長因子受體，如 EGFR、HER2）接到訊號後自我磷酸化 → 往下分兩條：左邊 **PI3K → AKT → mTOR**（蛋白合成、代謝）；右邊 **RAS → RAF → MEK → MAP 激酶**（進核促進分裂）。虛線標示各類藥物擋住的位置：**受體酪胺酸激酶抑制劑**（膜上）、**RAF／MEK 抑制劑**、**多重激酶抑制劑**、mTOR（代謝調節）、**CDK 抑制劑**、**荷爾蒙拮抗劑**（核內荷爾蒙受體 HR）；右下是腫瘤間質的**血管**（抗 VEGF 的作用點）。",
+   "img": [
+    {
+     "src": "figures/onc-cancer-treatment/h78-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "onc-cancer-treatment-n03",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "自編",
+   "stem": "Cyclophosphamide 或 ifosfamide 引起出血性膀胱炎，預防用？",
+   "options": [
+    "Mesna",
+    "Leucovorin",
+    "Dexrazoxane",
+    "Hyaluronidase",
+    "Allopurinol"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。MTX 救援。",
+    "錯。anthracycline 外滲。",
+    "錯。vinca 外滲。",
+    "錯。"
+   ],
+   "explain": "考點：解毒劑配對。"
+  },
+  {
+   "id": "onc-cancer-treatment-n04",
+   "type": "single",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "自編",
+   "stem": "Doxorubicin 外滲。處置？",
+   "options": [
+    "冰敷＋dexrazoxane",
+    "熱敷＋hyaluronidase",
+    "只抬高",
+    "熱敷",
+    "立即手術"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。vinca。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：發泡劑外滲。"
+  },
+  {
+   "id": "onc-cancer-treatment-n05",
+   "type": "single",
+   "tag": "標靶治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "Cetuximab 用於大腸癌前一定要確認？",
+   "options": [
+    "KRAS 沒有突變",
+    "HER2 陽性",
+    "EGFR exon 19 缺失",
+    "BRAF V600E",
+    "MSI-H"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。KRAS 突變無效。",
+    "錯。",
+    "錯。肺癌 TKI。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：EGFR 抗體 → 大腸、頭頸。"
+  },
+  {
+   "id": "onc-cancer-treatment-n06",
+   "type": "single",
+   "tag": "免疫治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "Ipilimumab 治療後頭痛、疲倦，多種腦下垂體激素低下。最可能？",
+   "options": [
+    "腦下垂體炎（免疫相關）",
+    "腦轉移",
+    "SIADH",
+    "敗血症",
+    "輸注反應"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。CTLA-4 多、常永久。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：免疫相關副作用 → 類固醇。"
+  },
+  {
+   "id": "onc-cancer-treatment-f01",
+   "type": "flash",
+   "tag": "治療目的與體能評估",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "化療可治癒的晚期癌？",
+   "back": "白血病、何杰金、部分淋巴瘤、**生殖細胞瘤**、妊娠滋養層、兒童腫瘤、小細胞肺癌、卵巢癌。"
+  },
+  {
+   "id": "onc-cancer-treatment-f02",
+   "type": "flash",
+   "tag": "化學治療",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "化療招牌副作用？",
+   "back": "**cisplatin 腎低鎂耳**；**doxorubicin 心**；**bleomycin 肺**；**vincristine 神經便秘**；**cyclophosphamide 膀胱炎（mesna）**；**mitomycin HUS**；5-FU 手足；irinotecan 腹瀉。"
+  },
+  {
+   "id": "onc-cancer-treatment-f03",
+   "type": "flash",
+   "tag": "標靶治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "標靶配對？",
+   "back": "**EGFR**：cetuximab（大腸、頭頸，KRAS 突變無效）、TKI（肺）；**HER2**：trastuzumab（乳、胃）；**imatinib**：BCR-ABL、c-KIT；**VEGF**：bevacizumab。"
+  },
+  {
+   "id": "onc-cancer-treatment-f04",
+   "type": "flash",
+   "tag": "免疫治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "檢查點抑制劑副作用？",
+   "back": "皮膚最常見、腸炎、肝炎、甲狀腺低下、**腦下垂體炎（CTLA-4）**、肺炎、**心肌炎** → 類固醇；CAR-T → **CRS**。"
+  }
+ ]
+}

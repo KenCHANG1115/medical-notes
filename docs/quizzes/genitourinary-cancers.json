@@ -1,0 +1,502 @@
+{
+ "id": "genitourinary-cancers",
+ "note": "genitourinary-cancers",
+ "title": "Genitourinary Cancers (泌尿生殖腫瘤)：無痛血尿、腎臟腫塊、PSA 與睪丸腫塊",
+ "version": 1,
+ "questions": [
+  {
+   "id": "genitourinary-cancers-fc1",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "一名 60 歲女性，3 小時前開始左腰疼痛並出現血尿，體溫 38.3°C，靜脈腎盂攝影檢查注射前、注射後 10 分鐘的影像如下圖（左、右）。下列何項治療處置應最優先考慮？",
+   "options": [
+    "給與 α1 腎上腺素受體阻斷劑",
+    "照會泌尿科醫師尋求介入治療",
+    "投與經驗性抗生素並追蹤培養結果",
+    "開立止痛藥並鼓勵大量喝水"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。阻塞性腎盂腎炎要介入引流。",
+    "錯。不夠。",
+    "錯。"
+   ],
+   "explain": "考點：腰痛＋血尿＋發燒。 FC 詳解：發燒與血尿，高度懷疑輸尿管結石合併感染性阻塞性腎病變（obstructive pyelonephritis），是泌尿道急症，需照會泌尿科尋求介入治療。\n**看圖**：影像的左右與病人相反（看片者右側 = 病人左側）。右圖注射顯影劑 10 分鐘後：**病人右腎**的腎盂、輸尿管已顯影（排泄正常）；**病人左腎**只見腎實質變白（**持續的腎實質顯影**），**收集系統沒有顯影**——代表左側排泄受阻。",
+   "img": [
+    {
+     "src": "figures/genitourinary-cancers/fc-111-ivp.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "genitourinary-cancers-fc2",
+   "type": "single",
+   "tag": "腎細胞癌",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "下列藥物中何者最常使用於第四期腎細胞癌的全身性藥物治療？",
+   "options": [
+    "化學治療的 doxorubicin",
+    "標靶治療的 axitinib",
+    "標靶治療的 trastuzumab",
+    "免疫治療的 sipuleucel-T"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。化療無效。",
+    "**正確**。VEGFR-TKI。",
+    "錯。HER2。",
+    "錯。攝護腺癌。"
+   ],
+   "explain": "考點：VHL → VEGF↑。 FC 詳解：axitinib 是 VEGFR-TKI，目前轉移性 RCC 常用；trastuzumab 用於 HER2 乳癌、胃癌；sipuleucel-T 用於轉移性去勢抗性前列腺癌。"
+  },
+  {
+   "id": "genitourinary-cancers-fc3",
+   "type": "single",
+   "tag": "腎細胞癌",
+   "sec": 2,
+   "source": "FC 99 年",
+   "stem": "一位 56 歲男性發現右側腎細胞癌合併多處肝轉移，經腎臟切除後，下列治療何者最不適當？",
+   "options": [
+    "使用 interleukin-2 治療",
+    "使用 sunitinib 治療",
+    "使用 temsirolimus（mTOR inhibitor）治療",
+    "使用放射治療"
+   ],
+   "answer": 3,
+   "why": [
+    "舊選項。",
+    "可用。",
+    "舊選項。",
+    "**最不適當（本題答案）**。RCC 對放療反應差。"
+   ],
+   "explain": "考點：現行第一線 ICI＋VEGF-TKI。 FC 詳解：RCC 對放射線反應差，放療只用於骨、腦轉移或緩解局部症狀，非標準全身治療；高劑量 IL-2 與 temsirolimus 已被 NCCN 2024 移除第一線推薦，改以免疫檢查點抑制劑 + VEGF-TKI 或 nivolumab + ipilimumab 為首選。"
+  },
+  {
+   "id": "genitourinary-cancers-fc4",
+   "type": "single",
+   "tag": "膀胱癌",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "關於膀胱癌的敘述，下列何者錯誤？",
+   "options": [
+    "原發性膀胱癌最常見的組織型是泌尿上皮癌",
+    "低惡性度膀胱癌常見的基因變異是 FGFR3 突變或基因融合；高惡性度膀胱癌常見的基因變異是 TP53 突變、RB1 突變",
+    "剛發現時，絕大多數的膀胱癌都已經遠端轉移，其次是平滑肌肉層侵犯膀胱癌、非平滑肌肉層侵犯膀胱癌最少",
+    "對於高風險（例如 T1 腫瘤、high-grade、CIS）的非平滑肌肉層侵犯膀胱癌，使用經尿道膀胱腫瘤切除術切除所有肉眼可見的腫瘤後，膀胱灌注 BCG 可以減少復發的機會"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。約 90%。",
+    "正確。",
+    "**錯誤（本題答案）**。約 70% 非肌層侵犯、只有 10% 已轉移。",
+    "正確。"
+   ],
+   "explain": "考點：膀胱癌分期分布。 FC 詳解：70% 的膀胱癌病人初診時並未遠端轉移，以表淺性或黏膜下層侵犯為主。"
+  },
+  {
+   "id": "genitourinary-cancers-fc5",
+   "type": "single",
+   "tag": "膀胱癌",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "一位 54 歲男性病人主訴血尿，由膀胱鏡檢及經尿道膀胱腫瘤切除術，病理報告為膀胱尿路上皮癌，侵犯到黏膜下 lamina propria，但整個切片看不到肌肉層組織。下列處置何者最適宜？",
+   "options": [
+    "按表淺層膀胱尿路上皮癌處理",
+    "按侵犯型膀胱尿路上皮癌處理",
+    "膀胱切除術",
+    "找適當時機再做膀胱鏡檢及經尿道膀胱腫瘤刮除術，重新做病理分期"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。分期不完整要重做。"
+   ],
+   "explain": "考點：關鍵是有沒有侵犯肌肉層。 FC 詳解：未切到肌肉層會導致 incomplete staging，需要重做。"
+  },
+  {
+   "id": "genitourinary-cancers-fc6",
+   "type": "single",
+   "tag": "攝護腺癌",
+   "sec": 4,
+   "source": "FC 98 年",
+   "stem": "陳先生是一位 45 歲有吸菸習慣的業務員，平日無身體不適，同事 1 個月前因攝護腺癌接受手術，使他焦慮而找家庭醫師作攝護腺癌檢查。最符合實證醫學的處理方式為何？",
+   "options": [
+    "陳先生目前無攝護腺癌檢查的必要",
+    "陳先生有吸菸習慣，有必要作攝護腺特異性抗原（PSA）檢查",
+    "肛門指診敏感度低，陳先生需接受經直腸超音波檢查",
+    "陳先生已步入中年，有必要作攝護腺特異性抗原檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：USPSTF 55–69 歲個別討論。 FC 詳解：無症狀、年齡 < 50 歲、無高風險，不需常規篩檢。"
+  },
+  {
+   "id": "genitourinary-cancers-fc7",
+   "type": "single",
+   "tag": "攝護腺癌",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "下列何種情形血中攝護腺特異性抗原（PSA）最不可能高於正常值？",
+   "options": [
+    "良性攝護腺肥大",
+    "攝護腺切片之後",
+    "攝護腺癌",
+    "根除性攝護腺切除之後"
+   ],
+   "answer": 3,
+   "why": [
+    "會高。",
+    "會高。",
+    "會高。",
+    "**最不可能（本題答案）**。"
+   ],
+   "explain": "考點：PSA 攝護腺專一、不是癌症專一。 FC 詳解：完全切除攝護腺後體內已無 PSA 的主要來源，術後 PSA 應降至 ≤ 0.2 ng/mL；若術後 PSA 上升，須考慮癌症復發或轉移。"
+  },
+  {
+   "id": "genitourinary-cancers-fc8",
+   "type": "single",
+   "tag": "攝護腺癌",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "一位第四期癌症病人有噁心、嘔吐、頭暈及其他神經症狀，且證實有腦部轉移，下列腦部轉移的原發部位何者機率最低？",
+   "options": [
+    "肺癌",
+    "乳癌",
+    "前列腺癌",
+    "黑色素癌"
+   ],
+   "answer": 2,
+   "why": [
+    "高。",
+    "高。",
+    "**最低（本題答案）**。",
+    "高。"
+   ],
+   "explain": "考點：攝護腺癌好發造骨性骨轉移。 FC 詳解：前列腺癌易轉移至骨骼，但極少發生腦轉移。"
+  },
+  {
+   "id": "genitourinary-cancers-fc9",
+   "type": "single",
+   "tag": "攝護腺癌",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "攝護腺癌合併遠端轉移，病患血中睪固酮已經小於 50 ng/mL（FC 原文；去勢濃度一般寫作 < 50 ng/dL），下列何種藥物目前尚無明確證實有效的證據？",
+   "options": [
+    "abiraterone acetate + prednisone",
+    "enzalutamide",
+    "化學治療的 docetaxel",
+    "免疫治療的 pembrolizumab"
+   ],
+   "answer": 3,
+   "why": [
+    "有效。",
+    "有效。",
+    "有效。",
+    "**尚無明確證據（本題答案）**。"
+   ],
+   "explain": "考點：去勢抗性的藥物。"
+  },
+  {
+   "id": "genitourinary-cancers-fc10",
+   "type": "single",
+   "tag": "攝護腺癌",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "去勢治療失敗的（castration-resistant）攝護腺癌，其藥物治療不包括下列何者？",
+   "options": [
+    "flutamide",
+    "enzalutamide",
+    "abiraterone acetate",
+    "docetaxel"
+   ],
+   "answer": 0,
+   "why": [
+    "**不包括（本題答案）**。",
+    "包括。",
+    "包括。",
+    "包括。"
+   ],
+   "explain": "考點：mCRPC。 FC 詳解：mCRPC 傳統以 docetaxel 併用 prednisolone；新藥包括 cabazitaxel、mitoxantrone、abiraterone（口服雄性激素生合成抑制劑）、enzalutamide（口服雄性激素受體抑制劑）。"
+  },
+  {
+   "id": "genitourinary-cancers-fc11",
+   "type": "single",
+   "tag": "睪丸生殖細胞瘤",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "男性睪丸生殖細胞腫瘤（germ cell tumor）治癒後，下列敘述何者錯誤？",
+   "options": [
+    "如果當初接受過包括 cisplatin 的化學治療，會增加後續發生高血壓、高血脂、代謝症候群、心血管事件的風險",
+    "如果當初接受過高累積劑量的 etoposide 的化學治療，會增加發生 11q23 轉位的急性骨髓性白血病的絕對風險至 80%",
+    "如果當初接受過 cisplatin 的化學治療，會增加後續發生第二個固態癌症的風險",
+    "如果當初接受過放射治療，會增加後續發生第二個固態癌症的風險"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。絕對風險約 1–2%（FC 1–5%）。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：生殖細胞瘤長期副作用。 FC 詳解：etoposide 過量確實增加 therapy-related AML（與 11q23／MLL 重排有關），但絕對風險約 1–5%（Harrison：1–2%）。"
+  },
+  {
+   "id": "genitourinary-cancers-fc12",
+   "type": "single",
+   "tag": "睪丸生殖細胞瘤",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "一 20 歲男士有隱睪症病史，因睪丸腫大求診。體格檢查發現雙邊鎖骨上淋巴結腫大和乳房女性化。在這個階段最不合適的檢查應為：",
+   "options": [
+    "血清甲型胎兒蛋白（AFP）",
+    "血清 β-HCG",
+    "血清 LDH",
+    "乳房超音波"
+   ],
+   "answer": 3,
+   "why": [
+    "合適。",
+    "合適。",
+    "合適。",
+    "**最不合適（本題答案）**。"
+   ],
+   "explain": "考點：AFP、β-hCG、LDH 切除前後都驗。 FC 詳解：乳房女性化對診斷睪丸癌沒有幫助，重點是確定睪丸腫瘤的診斷與分期。"
+  },
+  {
+   "id": "genitourinary-cancers-n01",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "自編",
+   "stem": "65 歲吸菸男性無痛肉眼血尿。檢查？",
+   "options": [
+    "膀胱鏡＋CT 泌尿道攝影＋細胞學",
+    "只做尿液細胞學",
+    "給抗生素觀察",
+    "腎臟超音波即可",
+    "PSA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。細胞學陰性不能排除。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：無痛血尿 = 泌尿道癌症第一個表現。"
+  },
+  {
+   "id": "genitourinary-cancers-n02",
+   "type": "single",
+   "tag": "睪丸生殖細胞瘤",
+   "sec": 5,
+   "source": "自編",
+   "stem": "20 歲男性無痛睪丸硬塊。下列處置何者錯誤？",
+   "options": [
+    "經陰囊細針抽吸確診",
+    "陰囊超音波",
+    "驗 AFP、β-hCG、LDH",
+    "經腹股溝根治性睪丸切除",
+    "找鎖骨上淋巴結"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。會種植到陰囊、腹股溝淋巴結。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：精母細胞瘤 AFP 永遠不高。"
+  },
+  {
+   "id": "genitourinary-cancers-n03",
+   "type": "single",
+   "tag": "膀胱癌",
+   "sec": 3,
+   "source": "自編",
+   "stem": "膀胱癌的危險因子，何者正確？",
+   "options": [
+    "染料、皮革、橡膠業的芳香胺",
+    "飲酒",
+    "HPV",
+    "H. pylori",
+    "高纖飲食"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。吸菸最重要；也有砷。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Lynch → 上泌尿道。"
+  },
+  {
+   "id": "genitourinary-cancers-n04",
+   "type": "single",
+   "tag": "腎細胞癌",
+   "sec": 2,
+   "source": "自編",
+   "stem": "腎細胞癌的腫瘤旁症候群，何者正確？",
+   "options": [
+    "紅血球增多、高血鈣、Stauffer 症候群",
+    "SIADH",
+    "Lambert-Eaton",
+    "低血糖（IGF-II）",
+    "重症肌無力"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。小細胞肺癌。",
+    "錯。",
+    "錯。肉瘤。",
+    "錯。胸腺瘤。"
+   ],
+   "explain": "考點：腎實心腫塊在證明之前當惡性。"
+  },
+  {
+   "id": "genitourinary-cancers-n05",
+   "type": "single",
+   "tag": "攝護腺癌",
+   "sec": 4,
+   "source": "自編",
+   "stem": "轉移性攝護腺癌合併脊髓壓迫風險，開始 ADT 要避免？",
+   "options": [
+    "單用 GnRH 促效劑（flare）",
+    "Abiraterone",
+    "Docetaxel",
+    "Enzalutamide",
+    "Bisphosphonate"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。初期睪固酮上升。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ADT。"
+  },
+  {
+   "id": "genitourinary-cancers-c01",
+   "type": "case",
+   "tag": "膀胱癌",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：血尿的工人",
+   "stem": "60 歲橡膠廠工人、吸菸，無痛血尿。膀胱鏡切除腫瘤，病理為高惡性度泌尿上皮癌，侵犯黏膜下層，有切到肌肉層但未侵犯。",
+   "steps": [
+    {
+     "stem": "分期屬於？",
+     "options": [
+      "非肌層侵犯（NMIBC）",
+      "肌層侵犯（MIBC）",
+      "轉移",
+      "無法分期",
+      "良性"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。有切到肌肉層。",
+      "錯。"
+     ],
+     "explain": "T1 高惡性度。"
+    },
+    {
+     "stem": "降低復發？",
+     "options": [
+      "膀胱內 BCG",
+      "根治性膀胱切除＋前導化療",
+      "只追蹤",
+      "放療",
+      "全身免疫治療"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。MIBC 才用。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "中高風險 NMIBC。"
+    },
+    {
+     "stem": "若日後侵犯肌肉層？",
+     "options": [
+      "前導 cisplatin 化療＋根治性膀胱切除",
+      "BCG 繼續",
+      "觀察",
+      "只做 TURBT",
+      "ADT"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "MIBC。"
+    }
+   ]
+  },
+  {
+   "id": "genitourinary-cancers-f01",
+   "type": "flash",
+   "tag": "腎細胞癌",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "腎細胞癌？",
+   "back": "透明細胞、**VHL → VEGF↑**；紅血球增多、Stauffer；局部手術；轉移 **ICI＋VEGF-TKI（axitinib）**；化放療無效。"
+  },
+  {
+   "id": "genitourinary-cancers-f02",
+   "type": "flash",
+   "tag": "膀胱癌",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "膀胱癌？",
+   "back": "泌尿上皮 90%、吸菸、芳香胺；**70% NMIBC**；**沒切到肌肉層 → 重做 TURBT**；NMIBC → BCG；MIBC → 前導化療＋膀胱切除。"
+  },
+  {
+   "id": "genitourinary-cancers-f03",
+   "type": "flash",
+   "tag": "攝護腺癌",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "攝護腺癌？",
+   "back": "PSA BPH／炎／切片都升；**根除術後測不到**；**55–69 個別討論**；骨轉移、少腦轉移；轉移 → ADT；CRPC → abiraterone、enzalutamide、docetaxel。"
+  },
+  {
+   "id": "genitourinary-cancers-f04",
+   "type": "flash",
+   "tag": "睪丸生殖細胞瘤",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "睪丸癌？",
+   "back": "隱睪；超音波＋**AFP、β-hCG、LDH**；**經腹股溝切除、不可經陰囊**；精母細胞瘤 AFP 不高；**BEP**。"
+  }
+ ]
+}

@@ -1000,6 +1000,72 @@
     "case": 1,
     "flash": 4
    }
+  },
+  {
+   "id": "onc-cancer-detection",
+   "note": "onc-cancer-detection",
+   "title": "Oncology (一)：找出癌症——篩檢、遺傳、腫瘤標記、原發不明癌與腫瘤旁症候群",
+   "counts": {
+    "fc": 14,
+    "single": 19,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "onc-cancer-treatment",
+   "note": "onc-cancer-treatment",
+   "title": "Oncology (二)：治療癌症——治療目的、化學治療、標靶與免疫治療",
+   "counts": {
+    "fc": 11,
+    "single": 18,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "onc-supportive-emergencies",
+   "note": "onc-supportive-emergencies",
+   "title": "Oncology (三)：照顧癌症病人——嗜中性球低下發燒、腫瘤急症與症狀控制",
+   "counts": {
+    "fc": 14,
+    "single": 18,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "breast-cancer",
+   "note": "breast-cancer",
+   "title": "Breast Cancer (乳癌)：從乳房腫塊到依分子分型治療",
+   "counts": {
+    "fc": 16,
+    "single": 21,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "genitourinary-cancers",
+   "note": "genitourinary-cancers",
+   "title": "Genitourinary Cancers (泌尿生殖腫瘤)：無痛血尿、腎臟腫塊、PSA 與睪丸腫塊",
+   "counts": {
+    "fc": 12,
+    "single": 17,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "gyn-hn-melanoma-sarcoma",
+   "note": "gyn-hn-melanoma-sarcoma",
+   "title": "Gyn, Head & Neck, Melanoma, Sarcoma (婦癌、頭頸癌、黑色素瘤與肉瘤)",
+   "counts": {
+    "fc": 17,
+    "single": 22,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }

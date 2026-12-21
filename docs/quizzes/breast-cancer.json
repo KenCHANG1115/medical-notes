@@ -1,0 +1,531 @@
+{
+ "id": "breast-cancer",
+ "note": "breast-cancer",
+ "title": "Breast Cancer (乳癌)：從乳房腫塊到依分子分型治療",
+ "version": 1,
+ "questions": [
+  {
+   "id": "breast-cancer-fc1",
+   "type": "single",
+   "tag": "危險因子、遺傳與預防",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "一位 40 歲女性，有癌症家族史，來諮詢她發生乳癌的風險。她有兩個姑媽在 60 歲左右時診斷乳癌，爸爸有淋巴癌，堂兄有結腸癌，她的姑媽 BRCA-1 和 BRCA-2 基因檢測的結果為陰性。下列敘述何者正確？",
+   "options": [
+    "相關的基因遺傳非來自父系",
+    "她是發生癌症的高危險群，應該每年接受正子攝影（PET）檢查",
+    "應考慮 BRCA-1 及 BRCA-2 以外的基因檢測",
+    "她應開始服用芳香環轉化酶抑制劑（aromatase inhibitor）以降低風險"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。父系母系都會遺傳。",
+    "錯。不用 PET 篩檢。",
+    "**正確**。多基因面板。",
+    "錯。"
+   ],
+   "explain": "考點：TP53、PALB2、CHEK2、PTEN、ATM、CDH1。 FC 詳解：BRCA1/2 及其他高風險致癌基因可自父系或母系遺傳；NCCN／USPSTF 不建議以 PET-CT 作為常規篩檢，高風險者可在乳房 X 光外增做 MRI 或超音波；姑媽 BRCA1/2 陰性且家族多系統腫瘤，符合多基因面板檢測，宜評估 TP53、PALB2、CHEK2、PTEN、ATM、CDH1；預防性內分泌治療限於有 atypical hyperplasia 或 LCIS 病理證據者。"
+  },
+  {
+   "id": "breast-cancer-fc2",
+   "type": "single",
+   "tag": "危險因子、遺傳與預防",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "一位 45 歲女性病人，已知帶有 BRCA 突變基因，乳房攝影亦呈現異常，經穿針生檢（core needle biopsy）證實為侵犯型乳癌，依據目前的醫學知識，由 BRCA 突變導致的乳癌，最可能有下列何種病理特徵？",
+   "options": [
+    "ER(+)、PR(+)、HER2/neu negative",
+    "ER(+)、PR(−)、HER2/neu positive",
+    "ER(+)、PR(−)、HER2/neu negative",
+    "ER(−)、PR(−)、HER2/neu negative"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。三陰性（BRCA1）。"
+   ],
+   "explain": "考點：BRCA2 多為 ER 陽性。"
+  },
+  {
+   "id": "breast-cancer-fc3",
+   "type": "single",
+   "tag": "篩檢與評估",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "對一個無乳癌家族或個人史的女性，下列何種乳癌篩選，比較符合美國、加拿大及歐洲的相關建議？",
+   "options": [
+    "自 50 歲起每 2 年做一次核磁共振檢查（MRI）",
+    "自 40 歲起每 2 年做一次乳房超音波",
+    "自 50 歲起每 2 年做一次乳房攝影（mammography）",
+    "自 35 歲起每 2 年做正子攝影檢查（PET）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**（FC）。",
+    "錯。"
+   ],
+   "explain": "考點：一般風險篩檢用乳房攝影。"
+  },
+  {
+   "id": "breast-cancer-fc4",
+   "type": "single",
+   "tag": "篩檢與評估",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "55 歲有糖尿病的徐女士於 2 週前接受乳房攝影檢查，今天回診要看報告，報告上寫著 BIRADS category 0（0 級），接下來給她何種建議？",
+   "options": [
+    "建議她趕快去看乳房外科並幫忙預約乳房外科門診",
+    "告訴她第 4 級及以上才是比較有惡性病變的可能，暫時觀察等明年再檢查",
+    "告訴她 0 級表示沒有腫瘤，可兩年再檢查一次即可",
+    "告訴她 0 級表示不能排除有異狀，將為她安排乳房超音波檢查來協助進一步診斷"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。0 = 未完成。"
+   ],
+   "explain": "考點：BI-RADS 4、5 → 切片。 FC 詳解：BI-RADS 0 = incomplete, need additional imaging evaluation."
+  },
+  {
+   "id": "breast-cancer-fc5",
+   "type": "single",
+   "tag": "篩檢與評估",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "一 40 歲女士因左乳房腫塊求診。體檢發現單一腫塊，堅實，無觸痛感，邊界不規則及模糊，固定不動於皮膚。在這個階段最適當的檢查為何？",
+   "options": [
+    "乳房 X 光攝影",
+    "切除性生檢（excisional biopsy）",
+    "乳房 X 光攝影後切除性生檢",
+    "PET 掃描"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**（FC）。",
+    "錯。"
+   ],
+   "explain": "考點：可疑腫塊 → 診斷性影像 → 切片。"
+  },
+  {
+   "id": "breast-cancer-fc6",
+   "type": "single",
+   "tag": "篩檢與評估",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "一位 38 歲女性，一開始以左側腋下腫瘤表現至醫院就診，腋下腫瘤切片證實為腺癌（adenocarcinoma），但乳房影像檢查（包括超音波、攝影及核磁共振）並無顯現乳房腫塊，關於此病人後續檢查或治療，下列何者最不合適？",
+   "options": [
+    "檢測 estrogen receptor、GATA3、HER-2 基因表現",
+    "同側乳房切除手術治療",
+    "局部放射治療",
+    "全身性化學治療或抗賀爾蒙治療"
+   ],
+   "answer": 1,
+   "why": [
+    "合適。",
+    "**最不合適（本題答案）**。不必做乳房切除。",
+    "合適。",
+    "合適。"
+   ],
+   "explain": "考點：隱藏性乳癌當乳癌治療。 FC 詳解：隱藏性乳癌最常見來源仍是乳房；依 NCCN 四種處置都有其適應場景，但同側乳房切除侵入性最大、對生活品質影響較大，在找不到原發且可選擇腋下清除 + 全乳放療時通常不作首選。"
+  },
+  {
+   "id": "breast-cancer-fc7",
+   "type": "single",
+   "tag": "篩檢與評估",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "一位 25 歲女性，無特殊過去病史，因右腋下有一硬塊以及一個月內體重減輕 5 公斤而至醫院求診，理學檢查除了右側腋下有一 5×6 cm、固定、無痛性硬塊以外其餘皆正常，亦無可觸性的乳房腫塊。切片報告（incisional biopsy）為 poorly differentiated carcinoma，下一步該如何處理最適當？",
+   "options": [
+    "抽血檢驗 CEA、CA-125、AFP 及 PSA",
+    "針對病理切片和病理科醫師討論，並安排進一步相關免疫染色基因檢測之檢查",
+    "儘快安排右側乳房切除術及腋下淋巴結切除術",
+    "立即給予 cyclophosphamide、adriamycin 及 5-fluorouracil"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。免疫染色找來源。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：原發不明癌。 FC 詳解：原發不明癌可以靠病理上的免疫染色判別來源（另見〈Oncology (一)〉的 CK7／CK20）。"
+  },
+  {
+   "id": "breast-cancer-fc8",
+   "type": "single",
+   "tag": "病理、分子分型與局部治療",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "下列何者不是乳癌患者接受乳房保留手術（breast-conserving surgery）的相對或絕對禁忌症？",
+   "options": [
+    "腋下淋巴轉移",
+    "同側乳房多發性病灶",
+    "腫瘤侵犯 nipple-areola",
+    "collagen-vascular disease 患者"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。",
+    "是。",
+    "是（FC）。",
+    "是（FC）。"
+   ],
+   "explain": "考點：保乳＋放療 = 改良式根除性切除。 FC 詳解：單純的腋下淋巴結轉移並不構成 BCS 禁忌，腋下轉移病人仍可考慮 BCS + axillary dissection + adjuvant therapy。"
+  },
+  {
+   "id": "breast-cancer-fc9",
+   "type": "single",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "一位 35 歲婦女，因右側乳房有一腫塊，切除切片證實為 ER 陽性、PR 陽性、HER2 陽性（組織免疫染色 3+）之侵襲性乳癌，病人接受右側乳房保留手術和前哨淋巴結切片手術，最後病理證實腫瘤直徑 3 公分，腋下淋巴結 2 顆轉移，下列何者術後輔助治療對降低局部及遠處轉移之效果最好？",
+   "options": [
+    "anthracycline 為主化學治療，加上抗賀爾蒙治療以及放射線治療",
+    "紫杉醇為主化學治療，加上抗賀爾蒙治療和放射線治療",
+    "合併化學治療以及卵巢去功能手術",
+    "化學治療合併 trastuzumab，以及抗賀爾蒙治療和放射線治療"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。缺 anti-HER2。",
+    "錯。缺 anti-HER2。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：依分型選武器。 FC 詳解：ER+、PR+ 需抗賀爾蒙治療；HER2+（IHC 3+）需抗 HER2 標靶治療；腋下淋巴轉移且腫瘤 3 公分（stage II，T2N1）需含 anthracycline + taxane 的化療，加上前述兩個輔助治療。"
+  },
+  {
+   "id": "breast-cancer-fc10",
+   "type": "single",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "下列何者不是芳香酶抑制劑（aromatase inhibitor）？",
+   "options": [
+    "anastrazole",
+    "exemestane",
+    "letrozole",
+    "tamoxifen"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。tamoxifen 是 SERM。"
+   ],
+   "explain": "考點：停經後用 AI。 FC 詳解：tamoxifen 是 SERM，與雌激素受體結合，在不同組織表現拮抗或促效作用，不屬於芳香酶抑制劑。"
+  },
+  {
+   "id": "breast-cancer-fc11",
+   "type": "single",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "在早期癌症病患接受根治性手術後，何種癌症可以用所列出之標靶治療為輔助性療法（adjuvant therapy），以有效提升整體存活率？",
+   "options": [
+    "EGFR 基因突變之肺癌：gefitinib",
+    "K-RAS 無突變之大腸癌：cetuximab",
+    "HER2 基因過度表現之乳癌：trastuzumab",
+    "HBV 相關的肝癌：sorafenib"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：trastuzumab 共 1 年。"
+  },
+  {
+   "id": "breast-cancer-fc12",
+   "type": "single",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "一位 55 歲停經後女性乳癌病人，第 3 期（T2 [3 cm] N1 [1/10] M0），ER+、PR+、HER2-negative，grade 2，其他方面健康良好，下列何者為較好的術後輔助治療？",
+   "options": [
+    "先行化學治療，再接續使用雌激素拮抗劑（如 tamoxifen）5 年，不用芳香環轉化酶抑制劑",
+    "同時使用化學治療和雌激素拮抗劑",
+    "先行化學治療，再接續使用芳香環轉化酶抑制劑（如 anastrozole）",
+    "同時使用化學治療和芳香環轉化酶抑制劑"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。停經後用 AI。",
+    "錯。不同時。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：先化療再荷爾蒙。 FC 詳解：腫瘤大於 2 公分需術後化療；HER2−、ER+、PR+ → 化療後持續荷爾蒙治療，停經婦女選擇芳香環轉化酶抑制劑。"
+  },
+  {
+   "id": "breast-cancer-fc13",
+   "type": "single",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "一位 40 歲女性乳癌病人，手術後經過 6 次化學治療包括 5-fluorouracil、methotrexate 和 cyclophosphamide，此位病人長期最可能發生的副作用為何？",
+   "options": [
+    "心臟毒性",
+    "白血病",
+    "提早停經",
+    "神經毒性"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：化療長期副作用。"
+  },
+  {
+   "id": "breast-cancer-fc14",
+   "type": "single",
+   "tag": "轉移性乳癌",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "60 歲已停經女性，經乳房腫瘤切片證實罹患乳癌，ER 及 PR 皆為陽性，HER2 為陰性，骨骼掃描發現多處肋骨轉移，斷層掃描並未發現胸腹有任何轉移，下列何種藥物最適合當作第一線治療？",
+   "options": [
+    "bevacizumab",
+    "trastuzumab",
+    "chemotherapy",
+    "aromatase inhibitor"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。HER2 陰性。",
+    "錯。內臟危象才化療。",
+    "**正確**。"
+   ],
+   "explain": "考點：轉移性乳癌以緩和為目標。"
+  },
+  {
+   "id": "breast-cancer-fc15",
+   "type": "single",
+   "tag": "轉移性乳癌",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "一位 65 歲女性 10 年前停經後得到第一期乳癌，只以外科治療。最近發現蝕骨性骨骼病灶，證實為乳癌轉移 ER+、HER2-negative，此外無其他臟器轉移，下列何者為最適當的治療？",
+   "options": [
+    "芳香環轉化酶抑制劑 + 雙磷酸鹽",
+    "多種藥劑化學治療 + 雙磷酸鹽",
+    "capecitabine + 雙磷酸鹽",
+    "單一藥劑化學治療 + strontium-89"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：骨轉移加 bisphosphonate 或 denosumab。"
+  },
+  {
+   "id": "breast-cancer-fc16",
+   "type": "single",
+   "tag": "轉移性乳癌",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "乳癌標靶治療發展日新月異，目前有很多標靶藥物上市，下列標靶治療藥物與相對應的主要分子標靶配對何者錯誤？",
+   "options": [
+    "pertuzumab — 抗 HER2 抗體",
+    "denosumab — 抗 RANK ligand 抗體",
+    "ribociclib — CDK4/6 抑制劑",
+    "everolimus — EGFR 抑制劑"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。everolimus 是 mTOR 抑制劑。"
+   ],
+   "explain": "考點：olaparib = PARP。 FC 詳解：everolimus 並非 EGFR 抑制劑，而是 mTOR 抑制劑。"
+  },
+  {
+   "id": "breast-cancer-i01",
+   "type": "single",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "依下圖，aromatase inhibitor 與 tamoxifen 的作用差在哪？",
+   "options": [
+    "AI 阻斷雄性素轉成雌激素；tamoxifen 在雌激素受體競爭結合",
+    "兩者都阻斷受體",
+    "AI 作用在受體；tamoxifen 阻斷合成",
+    "兩者都抑制卵巢",
+    "AI 是 SERM"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。相反。",
+    "錯。",
+    "錯。tamoxifen 才是。"
+   ],
+   "explain": "考點：停經後用 AI；停經前 tamoxifen。\n**看圖**：停經後卵巢不再製造雌激素，雌激素主要來自**周邊組織**（皮下脂肪、肝、肌肉、腦）的 **aromatase**：把 androstenedione 轉成 estrone、testosterone 轉成 estradiol。**AI** 擋住這一步，讓雌激素「做不出來」；**tamoxifen** 則在乳癌細胞上**佔住雌激素受體**，讓雌激素「接不上」。",
+   "img": [
+    {
+     "src": "figures/breast-cancer/fc-ai-tamoxifen.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "breast-cancer-n01",
+   "type": "single",
+   "tag": "病理、分子分型與局部治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "小葉癌的特徵？",
+   "options": [
+    "E-cadherin 缺失，會轉移到漿膜面",
+    "HER2 陽性為主",
+    "三陰性為主",
+    "只侵犯腋下",
+    "預後最差"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。腹膜、肋膜、腦膜、卵巢、腸胃道。",
+    "錯。多 ER+、HER2−。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Luminal A 最好、三陰性最差。"
+  },
+  {
+   "id": "breast-cancer-n02",
+   "type": "single",
+   "tag": "病理、分子分型與局部治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "臨床腋下淋巴結陰性的早期乳癌，腋下處理？",
+   "options": [
+    "前哨淋巴結切片",
+    "腋下全清除",
+    "不處理",
+    "PET 追蹤",
+    "只放療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。摸得到或前哨大量侵犯才清除。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：局部治療。"
+  },
+  {
+   "id": "breast-cancer-n03",
+   "type": "single",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "ER+、HER2−、淋巴結 0–3 顆，決定要不要化療可參考？",
+   "options": [
+    "多基因檢測（Oncotype DX 等）",
+    "CA 15-3",
+    "PET",
+    "BRCA 檢測",
+    "Ki-67 單獨"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：化療適應症。"
+  },
+  {
+   "id": "breast-cancer-n04",
+   "type": "single",
+   "tag": "轉移性乳癌",
+   "sec": 5,
+   "source": "自編",
+   "stem": "BRCA 突變的轉移性乳癌可用？",
+   "options": [
+    "PARP 抑制劑（olaparib）",
+    "Everolimus",
+    "Trastuzumab",
+    "Denosumab 單用",
+    "Imatinib"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。mTOR。",
+    "錯。HER2+。",
+    "錯。骨轉移輔助。",
+    "錯。"
+   ],
+   "explain": "考點：配對。"
+  },
+  {
+   "id": "breast-cancer-f01",
+   "type": "flash",
+   "tag": "危險因子、遺傳與預防",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "乳癌遺傳？",
+   "back": "**BRCA1/2** 父母系皆可；**BRCA1 → 三陰性**；BRCA 陰性但家族強 → **多基因面板**。"
+  },
+  {
+   "id": "breast-cancer-f02",
+   "type": "flash",
+   "tag": "篩檢與評估",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "篩檢與評估？",
+   "back": "一般風險**乳房攝影**（台灣 40–74 每 2 年）；**BI-RADS 0 → 再影像**；腋下腺癌＋乳房無腫瘤 → 當乳癌治療。"
+  },
+  {
+   "id": "breast-cancer-f03",
+   "type": "flash",
+   "tag": "病理、分子分型與局部治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "局部治療？",
+   "back": "**保乳＋放療 = 乳房切除**；**腋下轉移不是保乳禁忌**；腋下陰性 → 前哨淋巴結。"
+  },
+  {
+   "id": "breast-cancer-f04",
+   "type": "flash",
+   "tag": "早期乳癌的全身輔助治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "輔助治療？",
+   "back": "ER+：停經前 **tamoxifen**、停經後 **AI**；HER2+：化療＋**trastuzumab 1 年**；**先化療再荷爾蒙**。"
+  },
+  {
+   "id": "breast-cancer-f05",
+   "type": "flash",
+   "tag": "轉移性乳癌",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "轉移性？",
+   "back": "ER+ HER2− 骨轉移 → **AI ± CDK4/6**＋bisphosphonate；內臟危象才化療；everolimus = mTOR。"
+  }
+ ]
+}
