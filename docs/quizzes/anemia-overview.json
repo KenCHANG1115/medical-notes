@@ -1,0 +1,562 @@
+{
+ "id": "anemia-overview",
+ "note": "anemia-overview",
+ "title": "Anemia (一)：總論與小球性貧血",
+ "version": 1,
+ "questions": [
+  {
+   "id": "anemia-overview-fc1",
+   "type": "single",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "46 歲女性常頭暈、爬樓梯會喘，臉色與結膜蒼白，其他無異常；血壓 106/76、脈搏 72。Hb 7.6 g/dL、白血球 4,030/μL、血小板 418,000/μL、MCV 74.8 fL、ferritin 3.84 ng/mL、serum iron 10 μg/dL、TIBC 459 μg/dL，抹片如下圖。有關這位病人最可能的疾病之描述，下列何者錯誤？",
+   "options": [
+    "此類病人的血液中的 reticulocyte counts 常是降低的",
+    "此類病人的骨髓中的 sideroblast 比例常是降低的",
+    "此類病人的紅血球中的 protoporphyrin 量常是降低的",
+    "此類病人的 RDW 常是增加的"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。網狀紅血球低。",
+    "正確。鐵芽細胞減少。",
+    "**錯誤（本題答案）**。FEP 上升。",
+    "正確。RDW 上升。"
+   ],
+   "explain": "考點：缺鐵的檢驗型態。 FC 詳解：缺鐵時紅血球內的游離原紫質（FEP）因無法與鐵結合而**上升**；網狀紅血球下降、鐵芽細胞減少。\n**看圖**：紅血球普遍偏小、**中央淡染區變大**（低色素），大小不一，可見一個**鉛筆狀**的細長紅血球；中間的淋巴球細胞核可以當尺比大小。",
+   "img": [
+    {
+     "src": "figures/anemia-overview/fc-ida-smear.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-overview-fc2",
+   "type": "single",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "38 歲女性最近 6 個月運動時呼吸困難越來越嚴重。RBC 3.91 M/μL、Hb 7.0 g/dL、Hct 26.2%、MCV 67.0 fL、MCH 17.9 pg、MCHC 26.7 g/dL、血小板 382 k/μL、白血球 6.07 k/μL。以下哪個檢查對這個病人之診斷較無相關？",
+   "options": [
+    "血清鐵蛋白（ferritin）",
+    "糞便潛血檢查",
+    "血清中鐵的濃度",
+    "血清中銅的濃度"
+   ],
+   "answer": 3,
+   "why": [
+    "相關。",
+    "相關。女性先想月經，也要排除腸胃道出血。",
+    "相關。",
+    "**較無相關（本題答案）**。"
+   ],
+   "explain": "考點：小球性貧血先評估鐵。 FC 詳解：MCV 低的女性先考慮缺鐵，最常見是月經過多或大腸癌等慢性腸胃道出血。"
+  },
+  {
+   "id": "anemia-overview-fc3",
+   "type": "single",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "57 歲男性在 40 歲健檢時血液相正常；15 年前因胃潰瘍穿孔接受三分之二胃切除。最近容易疲倦，Hb 8.7 g/dL、MCV 71 fL、白血球 3,650/μL、血小板 395,000/μL；糞便潛血陰性，胃鏡沒有潰瘍或腫瘤。此病人最可能的診斷？",
+   "options": [
+    "thalassemia",
+    "anemia of chronic disorder",
+    "iron deficiency anemia",
+    "vitamin B12 deficiency anemia"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。40 歲時正常 → 不是先天。",
+    "錯。",
+    "**正確**。胃切除後鐵吸收差。",
+    "錯。B12 缺乏是大球性。"
+   ],
+   "explain": "考點：鐵在十二指腸吸收、需要胃酸。"
+  },
+  {
+   "id": "anemia-overview-fc4",
+   "type": "single",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "55 歲男性健檢意外發現 Hb 6.0 g/dL、MCV 70 fL、RBC 2.00 百萬/mm³。沒有明顯活動性喘，但最近較無力，爬樓梯無法一口氣上四樓；食慾、排便習慣與顏色都正常。下列敘述何者錯誤？",
+   "options": [
+    "他的貧血病因應該不是 thalassemia",
+    "hemoglobin electrophoresis 應非需要優先安排的檢查",
+    "應予以檢查糞便潛血反應",
+    "不需要安排大腸檢查"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。先做缺鐵評估。",
+    "正確。",
+    "**錯誤（本題答案）**。男性缺鐵要做大腸鏡＋胃鏡。"
+   ],
+   "explain": "考點：右側大腸癌常只表現為缺鐵。 FC 詳解：沒有月經失血的男性出現小球性貧血，最常見是慢性腸胃道出血造成缺鐵，最需要排除大腸癌或腺瘤；海洋性貧血 RBC 數多偏高或正常，所以先做缺鐵評估。"
+  },
+  {
+   "id": "anemia-overview-fc5",
+   "type": "single",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "下列何種病人發生缺鐵性貧血的機會最小？",
+   "options": [
+    "gastrectomy",
+    "menorrhagia",
+    "paroxysmal nocturnal hemoglobinuria",
+    "thalassemia"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。尿中流失鐵。",
+    "**機會最小（本題答案）**。反而鐵過多。"
+   ],
+   "explain": "考點：海洋性貧血不會缺鐵。"
+  },
+  {
+   "id": "anemia-overview-fc6",
+   "type": "single",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "50 歲男性有缺鐵性貧血病史，因左鎖骨上腫塊求診，病理切片為轉移性腺癌合併戒環細胞分化（signet ring cell differentiation）。在這個階段最適當的檢查為：",
+   "options": [
+    "上消化道內視鏡",
+    "胸部 CT 掃描",
+    "骨掃描",
+    "PET 掃描"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Virchow 淋巴結 → 胃癌。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：男性缺鐵多為腸胃道慢性出血。 FC 詳解：男性缺鐵多為腸胃道慢性出血；左鎖骨上淋巴結是 Virchow's node，為胃癌的特殊轉移位置 → 胃鏡。"
+  },
+  {
+   "id": "anemia-overview-fc7",
+   "type": "single",
+   "tag": "血紅素與海洋性貧血",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "下列哪一種人類的 hemoglobin 在胎兒 10~11 週時，是主要的 hemoglobin？",
+   "options": [
+    "Hb Portland（ζ2γ2）",
+    "Hb Gower I（ζ2ε2）",
+    "Hb Gower II（α2ε2）",
+    "HbF（α2γ2）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。胚胎期。",
+    "錯。胚胎期。",
+    "錯。胚胎期。",
+    "**正確**。10 週起到出生以 HbF 為主。"
+   ],
+   "explain": "考點：血紅素發育。 FC 詳解：HbF 在 8–10 週開始上升，10 週起至出生為主要血紅素（出生時 70–90%）。"
+  },
+  {
+   "id": "anemia-overview-fc8",
+   "type": "single",
+   "tag": "血紅素與海洋性貧血",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "24 歲病人被發現有血紅蛋白 H 疾病（hemoglobin H disease），下列何種血紅蛋白在此病人特別多？",
+   "options": [
+    "α2γ2",
+    "α2δ2",
+    "β4",
+    "γ4"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。HbF。",
+    "錯。HbA2。",
+    "**正確**。",
+    "錯。Hb Bart's。"
+   ],
+   "explain": "考點：缺 3 個 α 基因 → β4。"
+  },
+  {
+   "id": "anemia-overview-fc9",
+   "type": "single",
+   "tag": "小球性貧血的鑑別",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "52 歲男性咳嗽一星期，胸部 X 光右下肺野有疑似腫瘤病灶；例行血液檢驗發現 Hb 9 g/dL、MCV 72 fL。下列何種檢驗無助於診斷？",
+   "options": [
+    "serum vitamin B12",
+    "serum ferritin",
+    "serum Hb electrophoresis",
+    "Hb H stain"
+   ],
+   "answer": 0,
+   "why": [
+    "**無助（本題答案）**。B12 缺乏是大球性。",
+    "有助。",
+    "有助。",
+    "有助。"
+   ],
+   "explain": "考點：小球性貧血的鑑別。 FC 詳解：小球性貧血的鑑別不包括 B12。"
+  },
+  {
+   "id": "anemia-overview-i01",
+   "type": "single",
+   "tag": "判讀工具",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖抹片中多數紅血球的形態，最常見於哪類疾病？",
+   "options": [
+    "海洋性貧血、肝病（標靶細胞）",
+    "骨髓纖維化",
+    "鉛中毒",
+    "TMA",
+    "多發性骨髓瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。淚滴細胞。",
+    "錯。嗜鹼性點彩。",
+    "錯。碎裂紅血球。",
+    "錯。錢串。"
+   ],
+   "explain": "考點：抹片形態。\n**看圖**：牛眼狀（bull's eye）：中央淡染區裡面又有一個深染的中心。",
+   "img": [
+    {
+     "src": "figures/anemia-overview/h65-13.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-overview-i02",
+   "type": "single",
+   "tag": "判讀工具",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖抹片中的異常紅血球，最可能的原因？",
+   "options": [
+    "人工瓣膜或 TMA（碎裂紅血球）",
+    "缺鐵",
+    "遺傳性球形紅血球症",
+    "海洋性貧血",
+    "B12 缺乏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：碎裂紅血球 → 機械性溶血。\n**看圖**：紅血球碎片：頭盔狀（helmet cell）、三角形、不規則碎片。",
+   "img": [
+    {
+     "src": "figures/anemia-overview/h65-11.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-overview-i03",
+   "type": "single",
+   "tag": "判讀工具",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖抹片的淚滴狀紅血球與有核紅血球，最該想到？",
+   "options": [
+    "骨髓纖維化或骨髓浸潤",
+    "缺鐵",
+    "自體免疫溶血",
+    "急性出血",
+    "腎衰竭"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：淚滴細胞。\n**看圖**：左：淚滴狀紅血球（dacrocyte）；右：有核紅血球。",
+   "img": [
+    {
+     "src": "figures/anemia-overview/h65-18.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-overview-i04",
+   "type": "single",
+   "tag": "判讀工具",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖紅血球內的藍色細點，配合腹痛與周邊神經病變，最可能？",
+   "options": [
+    "鉛中毒（嗜鹼性點彩）",
+    "瘧疾",
+    "Howell-Jolly body（脾切除）",
+    "缺鐵",
+    "B12 缺乏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也見於海洋性貧血。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：嗜鹼性點彩。\n**看圖**：紅血球內散布**粗大的藍色小點** = 沉澱的核糖體 RNA。",
+   "img": [
+    {
+     "src": "figures/anemia-overview/h65-21.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-overview-i05",
+   "type": "single",
+   "tag": "判讀工具",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖紅血球疊成一串，最常見於？",
+   "options": [
+    "多發性骨髓瘤（rouleaux）",
+    "缺鐵",
+    "HS",
+    "骨髓纖維化",
+    "鉛中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血漿蛋白增加。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Rouleaux。\n**看圖**：紅血球**疊成一串**，像一疊硬幣。",
+   "img": [
+    {
+     "src": "figures/anemia-overview/h65-9.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-overview-n01",
+   "type": "single",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "自編",
+   "stem": "缺鐵性貧血病人開始口服鐵劑，何時評估反應？",
+   "options": [
+    "1 週網狀紅血球上升、2 週 Hb 上升 ≥ 1 g/dL",
+    "3 天 Hb 正常",
+    "1 年後",
+    "只看 ferritin",
+    "不需評估"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。否則找原因（沒吃、持續失血、吸收不良）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：口服鐵隔天吃。"
+  },
+  {
+   "id": "anemia-overview-n02",
+   "type": "single",
+   "tag": "慢性病（發炎）貧血",
+   "sec": 5,
+   "source": "自編",
+   "stem": "類風濕病人 Hb 9.5、MCV 80、serum iron 低、TIBC 低、ferritin 250。最可能？",
+   "options": [
+    "慢性病（發炎）貧血",
+    "缺鐵性貧血",
+    "β 海洋性貧血帶因",
+    "鐵芽球性貧血",
+    "B12 缺乏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Hepcidin 上升鎖住鐵。",
+    "錯。ferritin 低、TIBC 高。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ferritin < 100 通常當作合併缺鐵。"
+  },
+  {
+   "id": "anemia-overview-n03",
+   "type": "single",
+   "tag": "血紅素與海洋性貧血",
+   "sec": 6,
+   "source": "自編",
+   "stem": "MCV 62、Hb 11.8、RBC 6.1 百萬、ferritin 正常、HbA2 上升。最可能？",
+   "options": [
+    "β 海洋性貧血帶因",
+    "缺鐵",
+    "慢性病貧血",
+    "α 海洋性貧血帶因",
+    "鉛中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。HbA2 正常。",
+    "錯。"
+   ],
+   "explain": "考點：MCV 很低但貧血輕、RBC 多；同時缺鐵會壓低 HbA2。"
+  },
+  {
+   "id": "anemia-overview-n04",
+   "type": "single",
+   "tag": "分類與診斷流程",
+   "sec": 3,
+   "source": "自編",
+   "stem": "網狀紅血球低、MCV 正常，最該想到哪類？",
+   "options": [
+    "腎臟病、骨髓衰竭、內分泌",
+    "溶血",
+    "急性出血",
+    "缺鐵",
+    "B12 缺乏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。網狀紅血球高。",
+    "錯。",
+    "錯。小球。",
+    "錯。大球。"
+   ],
+   "explain": "考點：網狀紅血球低 → 用 MCV 分。"
+  },
+  {
+   "id": "anemia-overview-c01",
+   "type": "case",
+   "tag": "血紅素與海洋性貧血",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：婚前檢查",
+   "stem": "夫妻兩人都是小球性（MCV 65–68）、ferritin 正常、HbA2 正常，計畫懷孕。",
+   "steps": [
+    {
+     "stem": "最該想到？",
+     "options": [
+      "α 海洋性貧血帶因",
+      "β 海洋性貧血帶因",
+      "缺鐵",
+      "慢性病貧血",
+      "鉛中毒"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。HbA2 會上升。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "台灣高盛行，多為基因缺失。"
+    },
+    {
+     "stem": "下一步？",
+     "options": [
+      "DNA 分析",
+      "補鐵 3 個月再看",
+      "骨髓檢查",
+      "不需處理",
+      "輸血"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。海洋性貧血不要補鐵。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "確認缺失型態。"
+    },
+    {
+     "stem": "若兩人都是同側缺失（−−/αα），每胎風險？",
+     "options": [
+      "1/4 為 Hb Bart's 胎兒水腫",
+      "全部正常",
+      "1/2 為 HbH 病",
+      "全部帶因",
+      "無法預測"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "Hb Bart's（γ4）。"
+    }
+   ]
+  },
+  {
+   "id": "anemia-overview-f01",
+   "type": "flash",
+   "tag": "分類與診斷流程",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "貧血診斷流程？",
+   "back": "先看**網狀紅血球**：低 → 用 **MCV** 分（小：缺鐵、慢性病、海洋性、鐵芽球；正：腎、骨髓、內分泌；大：B12、葉酸、MDS）；高 → 溶血或出血。"
+  },
+  {
+   "id": "anemia-overview-f02",
+   "type": "flash",
+   "tag": "鐵代謝與缺鐵性貧血",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "缺鐵檢驗？",
+   "back": "ferritin ↓（最先）、iron ↓、**TIBC ↑**、TSAT ↓、**RDW ↑**、**FEP ↑**；男性／停經 → 胃鏡＋大腸鏡。"
+  },
+  {
+   "id": "anemia-overview-f03",
+   "type": "flash",
+   "tag": "慢性病（發炎）貧血",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "慢性病貧血？",
+   "back": "IL-6 → **hepcidin ↑** → 鐵鎖在巨噬細胞；ferritin 正常或高、**TIBC 正常或低**。"
+  },
+  {
+   "id": "anemia-overview-f04",
+   "type": "flash",
+   "tag": "血紅素與海洋性貧血",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "海洋性貧血？",
+   "back": "β 帶因：MCV 很低、RBC 多、**HbA2 ↑**；α：**HbH = β4**（缺 3 個）、**Bart's = γ4**（全缺 → 水腫）；**不要補鐵**。"
+  }
+ ]
+}

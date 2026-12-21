@@ -1,0 +1,551 @@
+{
+ "id": "anemia-hemolytic",
+ "note": "anemia-hemolytic",
+ "title": "Anemia (三)：正球性貧血——溶血與骨髓衰竭",
+ "version": 1,
+ "questions": [
+  {
+   "id": "anemia-hemolytic-fc1",
+   "type": "single",
+   "tag": "急性失血性貧血",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "下列何者不是一般急性出血後貧血（acute post hemorrhagic anemia）的特徵？",
+   "options": [
+    "初期病人可能有休克但只有輕度的貧血",
+    "在出血過多導致休克經 optimal fluid resuscitation 矯正後，血液相會有血球濃縮（hemoconcentration）",
+    "周邊血 reticulocyte 數量上升",
+    "血清中 erythropoietin 值上升"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。輸液後是血液稀釋。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：剛出血時 Hb、Hct 還沒下降。 FC 詳解：輸液後血液稀釋，Hb 與 Hct 降低（hemodilution）。"
+  },
+  {
+   "id": "anemia-hemolytic-fc2",
+   "type": "single",
+   "tag": "紅血球內在缺陷",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "23 歲病人因咳嗽、喉嚨痛吃了兩天藥房買的藥後，突然發現小便呈暗紅色；尿潛血陽性，沉渣紅血球 0~2/HPF、白血球 1~2/HPF。Hb 10.8 g/dL、網狀紅血球 7.6%、白血球 9,850/μL、血小板 178,000/μL，抹片如下圖；AST 72、ALT 35 U/L、LDH 1,080 U/L、總膽紅素 4.3（直接型 0.8）mg/dL、Coombs 陰性。他回憶小時候也曾在吃感冒藥後發生類似狀況，幾天就好了。最可能的診斷？",
+   "options": [
+    "autoimmune hemolytic anemia",
+    "G6PD deficiency",
+    "acute glomerulonephritis",
+    "acute hepatitis"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。Coombs 陰性。",
+    "**正確**。吃藥後反覆血管內溶血、咬痕細胞。",
+    "錯。沉渣幾乎沒有紅血球。",
+    "錯。"
+   ],
+   "explain": "考點：急性期後 2–3 週重驗 G6PD。 FC 詳解：尿潛血陽性但沉渣幾乎沒有紅血球 → 血紅素尿（溶血）；網狀紅血球上升、LDH 與間接膽紅素上升、Coombs 陰性 → 非免疫性血管內溶血；抹片有咬痕或水泡細胞 → 氧化傷害；吃藥後反覆發作、男性 → G6PD 缺乏（X 連鎖，台灣盛行率約 3–5%）。急性期後 2–3 週重驗 G6PD 活性，以免假陰性。\n**看圖**：多顆紅血球邊緣有**被咬掉一口的缺角**（**咬痕細胞，bite cell**），有的血紅素集中在一側、旁邊留下空泡（**水泡細胞，blister cell**）。",
+   "img": [
+    {
+     "src": "figures/anemia-hemolytic/fc-g6pd-bite.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-hemolytic-fc3",
+   "type": "single",
+   "tag": "紅血球內在缺陷",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "下列有關遺傳性球形紅血球症（hereditary spherocytosis）的敘述，何者錯誤？",
+   "options": [
+    "過高的 MCHC（> 34）是此病的重要特徵",
+    "所呈現的溶血主要是血管內溶血",
+    "是基因突變引起的疾病，ANK1、SLC4A1、SPTB、SPTA1 等基因之突變均可能造成此病",
+    "並不全然是 autosomal dominant 的遺傳形式，也可以是 autosomal recessive"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。在脾臟破壞，是血管外溶血。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：HS 多為體染色體顯性，也可隱性或新突變。 FC 詳解：球形紅血球失去彈性，在脾臟被破壞（血管外溶血）；MCHC 相對上升；約 70–80% 為體染色體顯性，其餘為隱性或新突變。"
+  },
+  {
+   "id": "anemia-hemolytic-fc4",
+   "type": "single",
+   "tag": "陣發性夜間血紅素尿（PNH）",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "下列為陣發性夜間血色素尿（paroxysmal nocturnal hemoglobinuria）的特徵，何者錯誤？",
+   "options": [
+    "PIG-A gene mutation",
+    "hemolysis due to deficiency of CD16 and CD66 on RBC",
+    "complication of thrombosis",
+    "iron deficiency"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。紅血球缺 CD55、CD59。",
+    "正確。",
+    "正確。尿中流失鐵。"
+   ],
+   "explain": "考點：PNH 三大表現。 FC 詳解：紅血球缺的是 CD55、CD59；CD16、CD66 是白血球缺的。"
+  },
+  {
+   "id": "anemia-hemolytic-fc5",
+   "type": "single",
+   "tag": "免疫性與其他外在因素的溶血",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "除了遺傳性小圓球症（hereditary spherocytosis）外，microspherocyte 最常在下列何種疾病的血液抹片中觀察到？",
+   "options": [
+    "輸血後溶血反應",
+    "自體免疫溶血性貧血",
+    "重度燒傷",
+    "敗血症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。IgG 被巨噬細胞咬掉部分膜。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：溫型 AIHA。"
+  },
+  {
+   "id": "anemia-hemolytic-fc6",
+   "type": "single",
+   "tag": "全血球低下",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "30 歲平常健康的男性，2~3 週來容易疲倦。結膜蒼白、沒有黃疸，頸部兩側多個不到一公分的淋巴結，沒有肝脾腫大，下肢有不癢的紅色細小斑點。白血球 1,280/μL（N/L/Mo = 5/94/1）、Hb 7.5 gm/dL、MCV 86 fL、血小板 8,000/μL；ALT 42、總膽紅素 0.6、Cr 1.1、Alb 3.7。下列何種檢驗最有利於正確診斷？",
+   "options": [
+    "淋巴結切片",
+    "正子造影（PET）",
+    "骨髓切片",
+    "血液培養"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。三系都低 → 看骨髓。",
+    "錯。"
+   ],
+   "explain": "考點：全血球低下。"
+  },
+  {
+   "id": "anemia-hemolytic-fc7",
+   "type": "single",
+   "tag": "全血球低下",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "35 歲男性公務員一個月來體力不濟，沒有特別病史或用藥。結膜蒼白、心跳 96、無黃疸、無淋巴結或肝脾腫大，兩下肢散在新舊出血點。白血球 1,300/μL（N/L/Mo = 5/92/3）、Hb 7.6 gm/dL、MCV 92.3 fL、血小板 10,000/μL；HIV Ab 陰性、HBsAb 陽性、Cr 0.68、ALT/AST 26/32、LDH 140。下列哪一項檢查對診斷此病人之血球減少最有幫助？",
+   "options": [
+    "parvovirus B19",
+    "serum G-6-PD",
+    "bone marrow biopsy",
+    "serum ANA"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。懷疑嚴重再生不良性貧血。",
+    "錯。"
+   ],
+   "explain": "考點：不明原因全血球低下 → 骨髓切片。 FC 詳解：全血球低下應懷疑嚴重再生不良性貧血，以骨髓確診。"
+  },
+  {
+   "id": "anemia-hemolytic-fc8",
+   "type": "single",
+   "tag": "全血球低下",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "下列何者造成全血球減少（pancytopenia）的機會最小？",
+   "options": [
+    "systemic lupus erythematosus",
+    "paroxysmal nocturnal hemoglobinuria",
+    "vitamin B12 deficiency",
+    "iron deficiency"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。骨髓滿的。",
+    "**機會最小（本題答案）**。血小板反而常偏高。"
+   ],
+   "explain": "考點：骨髓空的 vs 滿的。"
+  },
+  {
+   "id": "anemia-hemolytic-fc10",
+   "type": "single",
+   "tag": "再生不良性貧血與單一系列骨髓衰竭",
+   "sec": 8,
+   "source": "FC 108 年",
+   "stem": "下列何種疾病無法用異體造血幹細胞移植（hematopoietic stem cell transplantation）的方式來達到長期緩解？",
+   "options": [
+    "骨髓化生不良症",
+    "嚴重再生不良性貧血",
+    "重度海洋性貧血",
+    "肝細胞癌"
+   ],
+   "answer": 3,
+   "why": [
+    "可以。",
+    "可以。",
+    "可以。",
+    "**不行（本題答案）**。"
+   ],
+   "explain": "考點：異體移植治療造血系統疾病。"
+  },
+  {
+   "id": "anemia-hemolytic-fc11",
+   "type": "single",
+   "tag": "骨髓化生不良症候群（MDS）與骨髓痨",
+   "sec": 9,
+   "source": "FC 98 年",
+   "stem": "下列骨髓化生不良症候群（myelodysplastic syndrome, MDS）各亞型中，何者預後最差？",
+   "options": [
+    "refractory anemia",
+    "refractory anemia with ringed sideroblasts",
+    "refractory anemia with excess blasts",
+    "MDS with isolated del(5q)"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**最差（本題答案）**。芽細胞最多、最接近 AML。",
+    "錯。預後較好，lenalidomide 有效。"
+   ],
+   "explain": "考點：芽細胞比例是最重要預後指標。 FC 詳解：芽細胞比例是最重要的預後指標，越高越接近 AML；RAEB 芽細胞比例最高（5–19%）、轉成 AML 風險最高、中位存活最短（約 1–2 年）。WHO 2022 改稱「芽細胞增加」。"
+  },
+  {
+   "id": "anemia-hemolytic-n01",
+   "type": "single",
+   "tag": "再生不良性貧血與單一系列骨髓衰竭",
+   "sec": 8,
+   "source": "自編",
+   "stem": "（改寫自 FC 111 年）嚴重型後天再生不良性貧血的治療，何者最不恰當？",
+   "options": [
+    "類固醇為第一線，療效甚佳",
+    "年輕有相合手足 → 異體造血幹細胞移植",
+    "ATG＋cyclosporine（＋eltrombopag）",
+    "G-CSF 只在嗜中性球極低合併感染時短期使用",
+    "肝炎後再生不良也是免疫攻擊"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不恰當（本題答案）**。",
+    "恰當。可治癒。",
+    "恰當。",
+    "恰當。",
+    "正確。"
+   ],
+   "explain": "考點：嚴重型 = ANC < 500、血小板 < 2 萬、網狀紅血球 < 1%（三項符合兩項）。"
+  },
+  {
+   "id": "anemia-hemolytic-i01",
+   "type": "single",
+   "tag": "紅血球內在缺陷",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖 A 抹片可見許多小而圓、沒有中央淡染區的紅血球，MCHC 36，Coombs 陰性，有家族史。最可能？",
+   "options": [
+    "遺傳性球形紅血球症",
+    "溫型 AIHA",
+    "G6PD 缺乏",
+    "PNH",
+    "海洋性貧血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。Coombs 陽性。",
+    "錯。咬痕細胞。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膜骨架蛋白缺陷 → 脾臟破壞。\n**看圖**：**A**：很多**小而圓、沒有中央蒼白區**的球形紅血球。**B**：大量**橢圓形**紅血球。**C**：各種奇形怪狀的小碎片紅血球。",
+   "img": [
+    {
+     "src": "figures/anemia-hemolytic/h105-4.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-hemolytic-i02",
+   "type": "single",
+   "tag": "陣發性夜間血紅素尿（PNH）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖，PNH 紅血球被補體溶解的原因？",
+   "options": [
+    "缺 GPI 錨定的 CD55、CD59",
+    "缺 C3",
+    "補體過多",
+    "抗體結合",
+    "膜骨架缺陷"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。PIGA 突變。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：C5 抑制劑治療前打腦膜炎雙球菌疫苗。\n**看圖**：三條補體路徑（古典、凝集素、替代）都匯集到 **C3 → C5 → C5b–C9 膜攻擊複合物（MAC）**。**A 正常**：**CD55** 擋住 C3 片段沉積、**CD59** 擋住 MAC 插入膜 → 紅血球安全。**B PNH**：沒有 CD55/CD59 → **MAC 打洞 → 血管內溶血**。**C 用 eculizumab／ravulizumab（抗 C5）**：MAC 做不出來，血管內溶血停止；**但 C3 片段仍包在紅血球上 → 被巨噬細胞吃掉（藥物造成的血管外溶血）**，**Coombs 轉陽性**。**D 用 pegcetacoplan（抗 C3）、iptacopan（抗 factor B）、danicopan（抗 factor D）**：從上游擋住 → 血管內與血管外溶血都停。",
+   "img": [
+    {
+     "src": "figures/anemia-hemolytic/h105-10.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "anemia-hemolytic-n02",
+   "type": "single",
+   "tag": "紅血球內在缺陷",
+   "sec": 4,
+   "source": "自編",
+   "stem": "G6PD 缺乏病人使用前一定要驗 G6PD 的藥物？",
+   "options": [
+    "Rasburicase",
+    "Allopurinol",
+    "Acetaminophen",
+    "Amoxicillin",
+    "Omeprazole"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。pegloticase 也是。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：氧化壓力（藥物、感染、蠶豆）。"
+  },
+  {
+   "id": "anemia-hemolytic-n03",
+   "type": "single",
+   "tag": "免疫性與其他外在因素的溶血",
+   "sec": 6,
+   "source": "自編",
+   "stem": "冷凝集素病的特徵，何者錯誤？",
+   "options": [
+    "類固醇與脾切除效果好",
+    "IgM",
+    "活化補體",
+    "要避寒",
+    "Coombs 陽性"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。無效。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：溫型 IgG → 類固醇 ± rituximab。"
+  },
+  {
+   "id": "anemia-hemolytic-n04",
+   "type": "single",
+   "tag": "溶血總論",
+   "sec": 3,
+   "source": "自編",
+   "stem": "血管內溶血與血管外溶血的區別，何者屬於血管內溶血？",
+   "options": [
+    "血紅素尿、haptoglobin 測不到",
+    "脾腫大",
+    "膽結石",
+    "球形紅血球",
+    "慢性病程"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。血管外。",
+    "錯。血管外。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：共同破壞證據：間接膽紅素 ↑、LDH ↑、haptoglobin ↓。"
+  },
+  {
+   "id": "anemia-hemolytic-n05",
+   "type": "single",
+   "tag": "再生不良性貧血與單一系列骨髓衰竭",
+   "sec": 8,
+   "source": "自編",
+   "stem": "免疫抑制病人只有紅血球系低下，網狀紅血球幾乎為零。最可能與治療？",
+   "options": [
+    "持續性 parvovirus B19 的 PRCA；IVIG",
+    "再生不良性貧血；ATG",
+    "MDS；azacitidine",
+    "AIHA；類固醇",
+    "缺鐵；補鐵"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也要想胸腺瘤。",
+    "錯。三系。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：純紅血球再生不良。"
+  },
+  {
+   "id": "anemia-hemolytic-n06",
+   "type": "single",
+   "tag": "骨髓化生不良症候群（MDS）與骨髓痨",
+   "sec": 9,
+   "source": "自編",
+   "stem": "老人全血球低下，抹片淚滴細胞、有核紅血球與不成熟白血球。最可能？",
+   "options": [
+    "骨髓痨（骨髓被腫瘤或纖維取代）",
+    "再生不良性貧血",
+    "ITP",
+    "缺鐵",
+    "G6PD 缺乏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：白血球紅血球母細胞反應。"
+  },
+  {
+   "id": "anemia-hemolytic-c01",
+   "type": "case",
+   "tag": "陣發性夜間血紅素尿（PNH）",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：年輕人腹痛與尿色深",
+   "stem": "28 歲男性反覆早上尿色深、LDH 很高、Coombs 陰性，此次因腹脹、腹水，影像見肝靜脈血栓。全血球偏低。",
+   "steps": [
+    {
+     "stem": "最可能？",
+     "options": [
+      "PNH",
+      "G6PD 缺乏",
+      "HS",
+      "AIHA",
+      "TTP"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。溶血＋血栓（Budd-Chiari）＋骨髓衰竭。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "PNH 三大表現。"
+    },
+    {
+     "stem": "確診？",
+     "options": [
+      "流式細胞儀看 CD55、CD59",
+      "Coombs",
+      "骨髓切片",
+      "G6PD 活性",
+      "滲透脆性試驗"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "紅血球缺 CD55、CD59。"
+    },
+    {
+     "stem": "開始 eculizumab 前一定要？",
+     "options": [
+      "打腦膜炎雙球菌疫苗",
+      "脾切除",
+      "補鐵",
+      "輸血",
+      "骨髓移植"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "C5 抑制劑。"
+    }
+   ]
+  },
+  {
+   "id": "anemia-hemolytic-f01",
+   "type": "flash",
+   "tag": "溶血總論",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "溶血的證據？",
+   "back": "網狀紅血球 ↑、**間接膽紅素 ↑、LDH ↑、haptoglobin ↓**；血管內 → 血紅素尿；血管外 → 脾大、膽結石。"
+  },
+  {
+   "id": "anemia-hemolytic-f02",
+   "type": "flash",
+   "tag": "紅血球內在缺陷",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "HS vs G6PD？",
+   "back": "**HS**：膜骨架、球形、**MCHC > 34**、血管外、脾切除；**G6PD**：X 連鎖、藥物蠶豆、**咬痕細胞**、血管內、急性期後重驗。"
+  },
+  {
+   "id": "anemia-hemolytic-f03",
+   "type": "flash",
+   "tag": "陣發性夜間血紅素尿（PNH）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "PNH？",
+   "back": "PIGA → 缺 GPI → **CD55、CD59**；溶血＋**血栓**＋骨髓衰竭；**eculizumab**（先打腦膜炎疫苗）。"
+  },
+  {
+   "id": "anemia-hemolytic-f04",
+   "type": "flash",
+   "tag": "再生不良性貧血與單一系列骨髓衰竭",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "再生不良性貧血治療？",
+   "back": "年輕有相合手足 → **異體移植**；否則 **ATG＋cyclosporine（＋eltrombopag）**；**類固醇不是主要治療**。"
+  },
+  {
+   "id": "anemia-hemolytic-f05",
+   "type": "flash",
+   "tag": "骨髓化生不良症候群（MDS）與骨髓痨",
+   "sec": 9,
+   "source": "必背速記",
+   "front": "MDS？",
+   "back": "無效造血＋轉 AML；**芽細胞比例最重要**（RAEB 最差）；**5q− → lenalidomide**；高風險 → azacitidine 或移植。"
+  }
+ ]
+}

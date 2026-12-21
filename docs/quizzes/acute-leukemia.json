@@ -1,0 +1,537 @@
+{
+ "id": "acute-leukemia",
+ "note": "acute-leukemia",
+ "title": "Acute Leukemia (急性白血病與造血幹細胞移植)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "acute-leukemia-fc1",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "依據國際衛生組織（WHO）的分類，如欲診斷急性白血病，骨髓中芽球（blast form）至少需占有核細胞的百分比為何？",
+   "options": [
+    "50%",
+    "40%",
+    "30%",
+    "20%"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。FAB 舊制。",
+    "**正確**。WHO ≥ 20%。"
+   ],
+   "explain": "考點：WHO 2022 特定基因異常 < 20% 也診斷 AML。"
+  },
+  {
+   "id": "acute-leukemia-fc2",
+   "type": "single",
+   "tag": "AML",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "下列發生於 acute myeloid leukemia 的染色體變化與相對應的基因融合（fusion），何者錯誤？",
+   "options": [
+    "t(8;21) 與 RUNX1-RUNX1T1",
+    "t(15;17) 與 PML-RARA",
+    "inv(16) 與 CBFB-MYH11",
+    "t(9;11) 與 DEK-NUP214"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。t(9;11) → MLLT3::KMT2A；DEK::NUP214 是 t(6;9)。"
+   ],
+   "explain": "考點：融合基因配對。"
+  },
+  {
+   "id": "acute-leukemia-fc3",
+   "type": "single",
+   "tag": "AML",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "下列何種病人得到急性骨髓性白血病的機率不會較一般人高？",
+   "options": [
+    "唐氏症",
+    "類風濕性關節炎",
+    "長期接觸苯（benzene）",
+    "過去用過 etoposide（VP-16）"
+   ],
+   "answer": 1,
+   "why": [
+    "會較高。",
+    "**不會較高（本題答案）**。",
+    "會較高。",
+    "會較高。topoisomerase II 抑制劑 1–3 年後。"
+   ],
+   "explain": "考點：AML 危險因子。 FC 詳解：Down syndrome 與 AML 的 M7 有關。"
+  },
+  {
+   "id": "acute-leukemia-fc4",
+   "type": "single",
+   "tag": "AML",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "急性骨髓性白血病人，帶有下列何種染色體或基因異常者，預後不好？",
+   "options": [
+    "NPM1 mutation",
+    "FLT3-ITD",
+    "CEBPA mutation",
+    "inv(16)"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。好（沒有 FLT3-ITD 時）。",
+    "**正確**。預後差。",
+    "錯。",
+    "錯。好。"
+   ],
+   "explain": "考點：t(15;17)、t(8;21)、inv(16) 預後好。"
+  },
+  {
+   "id": "acute-leukemia-fc5",
+   "type": "single",
+   "tag": "APL（急性前骨髓細胞白血病）",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "下列有關急性前骨髓細胞白血病（acute promyelocytic leukemia）的敘述，何者錯誤？",
+   "options": [
+    "容易發生瀰漫性血管內凝血（DIC）",
+    "帶有染色體異常 t(5;7)",
+    "有異常之 PML/RARα 融合基因",
+    "以反轉式維甲酸 tretinoin 治療，可以達到完全緩解"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。APL 是 t(15;17)。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：PML::RARA。"
+  },
+  {
+   "id": "acute-leukemia-fc6",
+   "type": "single",
+   "tag": "APL（急性前骨髓細胞白血病）",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "下列有關急性前骨髓細胞白血病的敘述，何者錯誤？",
+   "options": [
+    "大多數病人的白血病細胞內有染色體異常 t(15;17)",
+    "大多數病人的白血病細胞內有異常的融合基因 AML1/ETO",
+    "病人常出現瀰漫性血管內凝血（DIC）",
+    "最適當的誘導性治療為 tretinoin（all-trans retinoic acid）加 anthracycline 化學治療"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。AML1/ETO 屬於 t(8;21)。",
+    "正確。",
+    "正確（FC）。"
+   ],
+   "explain": "考點：APL。"
+  },
+  {
+   "id": "acute-leukemia-fc7",
+   "type": "single",
+   "tag": "APL（急性前骨髓細胞白血病）",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "一位 27 歲男性因為牙齦出血不止來到醫院，血液檢查發現血紅素為 8.2 gm/dL，白血球 1,250/µL，其中 promyelocyte 18%、segmented neutrophil 2%、monocytes 8%、lymphocytes 72%，血小板 21,000/µL。骨髓穿刺檢查證明為 acute promyelocytic leukemia。下列各選項，何者是治療此病人所必須的？①platelet transfusion ②chemotherapy ③all-trans retinoic acid",
+   "options": [
+    "①②",
+    "②③",
+    "①③",
+    "①②③"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**（FC）。"
+   ],
+   "explain": "考點：懷疑 APL 立即 ATRA，同時矯正 DIC；現行低風險多用 ATRA＋arsenic。"
+  },
+  {
+   "id": "acute-leukemia-fc8",
+   "type": "single",
+   "tag": "ALL",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "下列有關 acute lymphoblastic leukemia 之治療的敘述，何者最不適當？",
+   "options": [
+    "以現代的化學治療處方，初次治療之完全緩解率可以高達 80% 以上",
+    "維持治療通常包含 6-mercaptopurine 與 methotrexate，並且長達 2 年至 2 年半",
+    "對於帶有 Philadelphia chromosome 之 ALL 的維持治療，建議加上 tyrosine kinase inhibitor",
+    "對於帶有 Philadelphia chromosome 之 ALL 之中樞神經的預防與治療，imatinib 是理想選項"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。imatinib 進不太去中樞神經。"
+   ],
+   "explain": "考點：dasatinib 可以進中樞。 FC 詳解：imatinib 無法有效穿透血腦屏障，不能單獨用於中樞神經的預防或治療。"
+  },
+  {
+   "id": "acute-leukemia-fc12",
+   "type": "single",
+   "tag": "造血幹細胞移植",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "排除病患年齡因素，現今一般共識認為成人異體造血幹細胞移植最不符合優先治療適應症者為何？",
+   "options": [
+    "嚴重型再生不良性貧血",
+    "急性骨髓性白血病第二次緩解期",
+    "急性淋巴性白血病第一次緩解期",
+    "新診斷之費城染色體陽性慢性骨髓性白血病慢性期"
+   ],
+   "answer": 3,
+   "why": [
+    "符合。",
+    "符合。",
+    "符合。",
+    "**最不符合（本題答案）**。CML 慢性期首選 TKI。"
+   ],
+   "explain": "考點：移植適應症。"
+  },
+  {
+   "id": "acute-leukemia-fc13",
+   "type": "single",
+   "tag": "造血幹細胞移植",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "林先生 36 歲，罹患急性骨髓性白血病，在化學治療後成功達到完全緩解狀態，在醫師建議下接受異體造血幹細胞移植。以下何種檢驗其可靠性及時效最能證實移植成功？",
+   "options": [
+    "RBCs ABO grouping",
+    "DNA/STR（short tandem repeat）analysis",
+    "chromosomal study",
+    "Rh system"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。STR 看嵌合狀態。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：確認植入。 FC 詳解：STR 平常用於親子鑑定，也可以做 donor engraftment test。"
+  },
+  {
+   "id": "acute-leukemia-fc14",
+   "type": "single",
+   "tag": "造血幹細胞移植",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "下列何種造血幹細胞移植的移植後 100 天內死亡併發率（100-day mortality rate）最低？",
+   "options": [
+    "自體造血幹細胞移植",
+    "人類白血球抗原吻合之手足造血幹細胞移植",
+    "人類白血球抗原吻合之非血親造血幹細胞移植",
+    "人類白血球抗原吻合之臍帶血移植"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：自體沒有 GVHD、移植相關死亡最低。"
+  },
+  {
+   "id": "acute-leukemia-n01",
+   "type": "single",
+   "tag": "造血幹細胞移植",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 112 年）造血幹細胞移植，下列何者正確？",
+   "options": [
+    "ABO 不合也可移植，處理移植物即可",
+    "ABO 不合要加重免疫抑制或切脾",
+    "自體移植會發生 GVHD",
+    "自體移植有 GVL 效果",
+    "骨髓是最常用的幹細胞來源"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。異體才有。",
+    "錯。G-CSF 動員後周邊血最常用。"
+   ],
+   "explain": "考點：n 個手足至少一個 HLA 全合 = 1 − (0.75)ⁿ；動員不足加 plerixafor。"
+  },
+  {
+   "id": "acute-leukemia-n02",
+   "type": "single",
+   "tag": "造血幹細胞移植",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 105 年）造血幹細胞的兩大特徵？",
+   "options": [
+    "自我更新與分化",
+    "增殖與凋亡",
+    "遷移與吞噬",
+    "抗原呈現與分泌",
+    "只有增殖"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：住在骨髓微環境（niche）。"
+  },
+  {
+   "id": "acute-leukemia-i01",
+   "type": "single",
+   "tag": "APL（急性前骨髓細胞白血病）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖 C 的骨髓抹片（細胞質充滿顆粒、多條 Auer 小體），病人牙齦出血、fibrinogen 低。第一步？",
+   "options": [
+    "立即給 ATRA，同時輸血小板、FFP 或冷凍沉澱品",
+    "等基因結果再治療",
+    "給 heparin",
+    "只輸紅血球",
+    "先做異體移植"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。懷疑 APL 就給。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：APL 是預後最好的 AML。\n**看圖**：**A** 一群大小一致的**骨髓芽細胞**：染色質細緻、有核仁、細胞質有少量顆粒。**B** 中間那顆芽細胞的細胞質裡有一根**粉紅色細長的 Auer 小體**（旁邊是正常分葉嗜中性球）。**C** **APL**：細胞質塞滿**粗大的紫紅色顆粒**。**D** **過氧化酶（MPO）染色**陽性：顆粒染成深藍黑色。",
+   "img": [
+    {
+     "src": "figures/acute-leukemia/h109-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "acute-leukemia-n03",
+   "type": "single",
+   "tag": "APL（急性前骨髓細胞白血病）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "APL 病人以 ATRA 治療中出現分化症候群。處置？",
+   "options": [
+    "類固醇（分化症候群）",
+    "加大 ATRA",
+    "停所有藥觀察",
+    "輸血小板",
+    "加 heparin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：APL 併發症。"
+  },
+  {
+   "id": "acute-leukemia-n04",
+   "type": "single",
+   "tag": "AML",
+   "sec": 2,
+   "source": "自編",
+   "stem": "65 歲以上、不能耐受強化療的 AML 病人？",
+   "options": [
+    "Azacitidine 或 decitabine（或低劑量 cytarabine）＋venetoclax",
+    "7+3 後異體移植",
+    "ATRA",
+    "Imatinib",
+    "只觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。APL。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：誘導 7+3（cytarabine 7 天＋anthracycline 3 天）。"
+  },
+  {
+   "id": "acute-leukemia-n05",
+   "type": "single",
+   "tag": "支持治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "急性白血病剛診斷、白血球很高，預防腫瘤溶解，病人 G6PD 缺乏。降尿酸用？",
+   "options": [
+    "水分＋allopurinol（避免 rasburicase）",
+    "Rasburicase",
+    "不需處理",
+    "利尿劑限水",
+    "Probenecid"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。G6PD 缺乏禁用。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：高白血球 → hydroxyurea 減積。"
+  },
+  {
+   "id": "acute-leukemia-n06",
+   "type": "single",
+   "tag": "ALL",
+   "sec": 4,
+   "source": "自編",
+   "stem": "年輕男性 ALL，縱膈腔腫塊、白血球高、中樞神經侵犯。最可能？",
+   "options": [
+    "T-ALL",
+    "B-ALL",
+    "APL",
+    "CML 急變",
+    "CLL"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。CD7、cyCD3。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MRD 是 ALL 最重要的預後因子。"
+  },
+  {
+   "id": "acute-leukemia-c01",
+   "type": "case",
+   "tag": "支持治療",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：化療後發燒",
+   "stem": "AML 化療後第 10 天，體溫 38.6°C，ANC 200，血壓正常，無導管紅腫。",
+   "steps": [
+    {
+     "stem": "第一步？",
+     "options": [
+      "抽血培養後立即給 cefepime 等抗綠膿桿菌 β-lactam",
+      "等培養結果",
+      "只給退燒藥",
+      "立即加抗黴菌藥",
+      "先照 CT 再決定"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。燒 4–7 天不退才加。",
+      "錯。"
+     ],
+     "explain": "嗜中性球低下發燒是急症。"
+    },
+    {
+     "stem": "何時加 vancomycin？",
+     "options": [
+      "導管感染、革蘭氏陽性菌血症、休克、MRSA",
+      "所有病人都要",
+      "從不需要",
+      "燒 1 天就加",
+      "血小板低時"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "依情境。"
+    },
+    {
+     "stem": "血小板輸注閾值？",
+     "options": [
+      "維持 ≥ 1 萬（發燒、出血、DIC 要更高）",
+      "維持 ≥ 10 萬",
+      "不輸",
+      "< 5 萬就輸",
+      "只看出血"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "用去白血球、照射過的血品。"
+    }
+   ]
+  },
+  {
+   "id": "acute-leukemia-f01",
+   "type": "flash",
+   "tag": "入口",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "急性白血病診斷與 CR？",
+   "back": "芽細胞 **≥ 20%**；CR = 骨髓芽細胞 **< 5%**、周邊無芽細胞、ANC ≥ 1000、血小板 ≥ 10 萬。"
+  },
+  {
+   "id": "acute-leukemia-f02",
+   "type": "flash",
+   "tag": "AML",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "AML 預後？",
+   "back": "**好**：t(15;17)、t(8;21)、inv(16)、NPM1（無 FLT3-ITD）；**差**：**FLT3-ITD**、複雜核型、−5、−7、TP53。"
+  },
+  {
+   "id": "acute-leukemia-f03",
+   "type": "flash",
+   "tag": "APL（急性前骨髓細胞白血病）",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "APL？",
+   "back": "**t(15;17) PML::RARA**；**DIC**；**立即 ATRA**；低風險 ATRA＋arsenic；**分化症候群 → 類固醇**。"
+  },
+  {
+   "id": "acute-leukemia-f04",
+   "type": "flash",
+   "tag": "ALL",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "ALL？",
+   "back": "兒童最常見癌症；成人 Ph+ 隨年齡增加 → **加 TKI**（中樞用 dasatinib）；維持 **6-MP＋MTX 約 2 年**；**MRD** 最重要。"
+  },
+  {
+   "id": "acute-leukemia-f05",
+   "type": "flash",
+   "tag": "造血幹細胞移植",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "幹細胞移植？",
+   "back": "**自體**：無 GVHD／GVL、死亡最低；**異體**：GVHD＋GVL；**STR** 看植入；CML 慢性期不移植。"
+  }
+ ]
+}

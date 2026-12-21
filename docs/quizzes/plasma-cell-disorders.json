@@ -1,0 +1,516 @@
+{
+ "id": "plasma-cell-disorders",
+ "note": "plasma-cell-disorders",
+ "title": "Plasma Cell Disorders (漿細胞疾病：MGUS、多發性骨髓瘤與類澱粉沉積症)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "plasma-cell-disorders-fc1",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "一位 65 歲老先生跌倒，造成右下肢骨折送醫，X 光檢查發現兩側下肢長骨及鎖骨另有多處蝕骨（osteolytic）現象。腫瘤標記包括 PSA、CEA、SCC、AFP 皆在正常範圍。以下檢查何者為診斷及分期所必要？①血液常規 ②血液球蛋白免疫電泳分析 ③腎功能 ④骨髓檢查",
+   "options": [
+    "僅①③",
+    "僅②③④",
+    "僅①②④",
+    "①②③④"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：老人溶骨病灶 → 骨髓瘤評估。"
+  },
+  {
+   "id": "plasma-cell-disorders-fc2",
+   "type": "single",
+   "tag": "多發性骨髓瘤的表現",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "下列何者最不可能是多發性骨髓瘤（multiple myeloma）常見的臨床表現特徵？",
+   "options": [
+    "骨骼病變",
+    "腎功能異常",
+    "高血鈣症（hypercalcemia）",
+    "多血症（polycythemia）"
+   ],
+   "answer": 3,
+   "why": [
+    "常見。",
+    "常見。",
+    "常見。",
+    "**最不可能（本題答案）**。骨髓瘤是貧血。"
+   ],
+   "explain": "考點：CRAB。 FC 詳解：Multiple myeloma 通常導致貧血，而非紅血球過多。"
+  },
+  {
+   "id": "plasma-cell-disorders-fc3",
+   "type": "single",
+   "tag": "診斷、分期與骨骼影像",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "有關多發性骨髓瘤（multiple myeloma）的敘述，下列何者最不適當？",
+   "options": [
+    "病人因免疫力低，常常容易受感染，最常見的感染病原菌之一是 Streptococcus pneumoniae",
+    "病人常有骨骼疼痛的表現",
+    "病人常有高血鈣症",
+    "偵測病人骨骼的病灶，用同位素骨掃描（bone scan）比用 X 光（bone radiograph）更精確"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。骨掃描偵測造骨，溶骨病灶常看不到。"
+   ],
+   "explain": "考點：用 X 光、低劑量全身 CT、PET-CT。 FC 詳解：bone scan 主要偵測造骨活性，多發性骨髓瘤為 osteolytic lesions，所以骨掃描通常無法偵測。"
+  },
+  {
+   "id": "plasma-cell-disorders-fc4",
+   "type": "single",
+   "tag": "多發性骨髓瘤的表現",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "一位 62 歲男性因跌倒就醫，實驗室檢查顯示 Hb 7.6 g/dL、MCV 85 fL、platelet 120,000/µL。下圖分別為其骨髓抹片及 X 光，其診斷最可能為下列何者？",
+   "options": [
+    "腺癌併多處骨轉移",
+    "vitamin D 嚴重缺乏症",
+    "多發性骨髓瘤",
+    "骨癌併多處轉移"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。大量漿細胞＋打洞樣病灶。",
+    "錯。"
+   ],
+   "explain": "考點：溶骨病灶。 FC 詳解：骨髓抹片顯示大量漿細胞（> 10%），X 光可見 punched-out lesions。\n**看圖**：上：骨髓抹片滿是**漿細胞**——細胞質豐富偏藍、**核偏一側**、核旁有淡染區（高基氏體），有的是雙核。左下：頭顱側面 X 光有許多大小相近、邊緣清楚的**圓形透亮洞（punched-out lesions）**。右下：肱骨也有溶骨病灶。",
+   "img": [
+    {
+     "src": "figures/plasma-cell-disorders/fc-myeloma-112.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "plasma-cell-disorders-fc5",
+   "type": "single",
+   "tag": "多發性骨髓瘤的表現",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "一位 75 歲女性，平常健康狀況良好，但是近三個月感到食慾不振、疲乏無力、下背疼痛。臉色與結膜蒼白，無肝脾腫大。白血球 5,310/µL，分類無異常，血紅素 7.8 g/dL，血小板 171,000/µL，肝功能正常，serum creatinine 3.4 mg/dL。腰部脊椎影像呈現嚴重塌陷，骨髓抹片如下圖。以下關於最可能疾病之診斷與治療，何者錯誤？",
+   "options": [
+    "此疾病好發於老人",
+    "診斷之後，立即給與高劑量的靜脈輸注化學治療是目前標準的治療方法",
+    "即使血液中測量不到 monoclonal protein，也不能排除此病",
+    "lenalidomide、steroid 與 bortezomib 是治療此病的有效處方"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。老人不適合高強度化療。",
+    "正確。輕鏈型或非分泌型。",
+    "正確。"
+   ],
+   "explain": "考點：不適合移植者不做高劑量化療。 FC 詳解：年紀過大不適合高強度化療。\n**看圖**：中間一群細胞：**細胞質深藍、核偏在一側**、核周圍有淡染的光暈——典型的漿細胞成群出現。",
+   "img": [
+    {
+     "src": "figures/plasma-cell-disorders/fc-myeloma-marrow-109.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "plasma-cell-disorders-fc6",
+   "type": "single",
+   "tag": "多發性骨髓瘤的表現",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "一位 68 歲女性被發現有蛋白尿，抽血檢查顯示血紅素 8.7 gm/dL，白血球及血小板正常，白蛋白 3.3 gm/dL，球蛋白 1.8 gm/dL，Cr 1.7 mg/dL，尿中 Bence-Jones protein 陽性，頭部 X 光如下圖。此病人最可能的診斷為？",
+   "options": [
+    "multiple myeloma",
+    "carcinoma with bone metastasis",
+    "anemia secondary to chronic kidney disease",
+    "Paget's disease"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：打洞樣頭骨病灶＋Bence-Jones 蛋白。\n**看圖**：頭顱骨可見散佈的小圓形透亮區（溶骨），沒有周圍硬化邊；正面與側面都有。",
+   "img": [
+    {
+     "src": "figures/plasma-cell-disorders/fc-myeloma-skull-106.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "plasma-cell-disorders-fc7",
+   "type": "single",
+   "tag": "診斷、分期與骨骼影像",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "一位 50 歲男性主訴下背痛，X 光顯示 L2–L4 壓迫性骨折。albumin 3.0 g/dL（3.7–5.3）、total protein 4.2 g/dL（6.4–8.4）、calcium 10.4 mg/dL（8.4–10.6）、creatinine 2.5 mg/dL（0.7–1.5）、IgG 498 mg/dL（751–1,560）、IgA 55 mg/dL（82–453）、IgM 27 mg/dL（46–304）。骨髓穿刺：normocellularity with fair maturation of erythroid and myeloid series，但有 15% plasma cells。下列敘述何者錯誤？",
+   "options": [
+    "末梢血液抹片可能沒有 rouleaux formation",
+    "末梢血液抹片 plasma cells 很少見",
+    "尿液 dipstick test 可偵測到蛋白尿",
+    "小便檢驗應可測出 monoclonal light chain"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。試紙只驗白蛋白。",
+    "正確。"
+   ],
+   "explain": "考點：輕鏈型骨髓瘤。 FC 詳解：一般尿試紙主要偵測白蛋白，對游離單株輕鏈（Bence Jones protein）不敏感，結果常陰性或僅微量陽性。"
+  },
+  {
+   "id": "plasma-cell-disorders-fc8",
+   "type": "single",
+   "tag": "診斷、分期與骨骼影像",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "一位病人被診斷為多發性骨髓瘤，抽血檢查發現其白蛋白為 2.5 gm/dL，β2-microglobulin 為 5.7 mg/L。依照國際分類系統（international staging system），此病人是屬於第幾期？",
+   "options": [
+    "0",
+    "I",
+    "II",
+    "III"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。β2M > 5.5。"
+   ],
+   "explain": "考點：ISS。"
+  },
+  {
+   "id": "plasma-cell-disorders-fc9",
+   "type": "single",
+   "tag": "診斷、分期與骨骼影像",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "一位 50 歲男性因背痛到門診，X 光發現 L2–L4 壓迫性骨折；albumin 3.0、total protein 4.2、calcium 10.4、creatinine 2.5、IgG 498、IgA 55、IgM 27；骨髓檢查 normocellularity with fair maturation of erythroid and myeloid series，but 15% plasma cells。以下何種檢查對身體其他部位的骨骼系統是否被破壞，最為方便有效？",
+   "options": [
+    "whole body bone scan",
+    "serum alkaline phosphatase level",
+    "whole body bone scan + serum alkaline phosphatase level",
+    "plain films（X-ray）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：骨掃描與鹼性磷酸酶不可靠。"
+  },
+  {
+   "id": "plasma-cell-disorders-fc10",
+   "type": "single",
+   "tag": "治療與併發症",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "承上題（50 歲男性 L2–L4 壓迫性骨折、Cr 2.5、免疫球蛋白都低、骨髓 15% 漿細胞，診斷輕鏈型多發性骨髓瘤），有關於上述病患之治療下列何者錯誤？",
+   "options": [
+    "即使在沒有高血鈣的情況下，bisphosphonate 也是一個有效的附加治療",
+    "melphalan + prednisolone（MP）可當作主要的一線化學治療",
+    "bortezomib 之類的所謂新型製劑合併化學治療可提高這類新診斷病患誘導治療的完全緩解率",
+    "日後的自體造血幹細胞移植可以提高長期存活率"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。MP 不再是一線，且傷害幹細胞收集。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：誘導 → 自體移植 → lenalidomide 維持。 FC 詳解：對年輕、具自體移植潛力的病人，MP 效果遠低於含新型藥物的三合一（如 VRd、VTD），且 melphalan 會損害造血幹細胞動員；bortezomib-MP 的完全緩解率 30% 明顯優於單純 MP 的 4%。"
+  },
+  {
+   "id": "plasma-cell-disorders-fc11",
+   "type": "single",
+   "tag": "治療與併發症",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "多發性骨髓瘤病患出現高鈣血症時，下列何種藥物治療不能達到治療目的？",
+   "options": [
+    "bisphosphonate",
+    "fluoride",
+    "corticosteroid",
+    "calcitonin"
+   ],
+   "answer": 1,
+   "why": [
+    "可以。",
+    "**不能（本題答案）**。",
+    "可以。",
+    "可以。快速。"
+   ],
+   "explain": "考點：大量水分＋bisphosphonate＋類固醇 ± calcitonin。"
+  },
+  {
+   "id": "plasma-cell-disorders-n01",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "自編",
+   "stem": "MGUS 進展為骨髓瘤的危險因子，何者錯誤？",
+   "options": [
+    "IgG 型",
+    "非 IgG 型",
+    "游離輕鏈比異常",
+    "M 蛋白 > 1.5 g/dL",
+    "以上都是危險因子"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。非 IgG 才是。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "錯。"
+   ],
+   "explain": "考點：MGUS 每年約 1% 進展。"
+  },
+  {
+   "id": "plasma-cell-disorders-n02",
+   "type": "single",
+   "tag": "多發性骨髓瘤的表現",
+   "sec": 2,
+   "source": "自編",
+   "stem": "骨髓瘤腎衰竭最常見的原因？",
+   "options": [
+    "高血鈣",
+    "類澱粉",
+    "顯影劑",
+    "NSAID",
+    "腎結石"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：還有輕鏈管柱腎病變、成人 Fanconi。"
+  },
+  {
+   "id": "plasma-cell-disorders-n03",
+   "type": "single",
+   "tag": "多發性骨髓瘤的表現",
+   "sec": 2,
+   "source": "自編",
+   "stem": "骨髓瘤病人的電解質，何者常見？",
+   "options": [
+    "陰離子間隙降低、假性低血鈉",
+    "陰離子間隙升高",
+    "高血鉀",
+    "低血鈣",
+    "代謝性鹼中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：其他表現。"
+  },
+  {
+   "id": "plasma-cell-disorders-n04",
+   "type": "single",
+   "tag": "治療與併發症",
+   "sec": 4,
+   "source": "自編",
+   "stem": "所有需治療的骨髓瘤病人都給 bisphosphonate，副作用要注意？",
+   "options": [
+    "下顎骨壞死、腎毒性",
+    "肺纖維化",
+    "神經病變",
+    "心毒性",
+    "出血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：即使血鈣正常也給。"
+  },
+  {
+   "id": "plasma-cell-disorders-n05",
+   "type": "single",
+   "tag": "類澱粉沉積症與 Waldenström 巨球蛋白血症（精簡）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "腎病症候群合併心肌病、巨舌，懷疑類澱粉。第一步組織診斷？",
+   "options": [
+    "腹部脂肪抽吸，Congo red 偏光看蘋果綠",
+    "心肌切片",
+    "腎臟切片",
+    "骨髓切片",
+    "PET"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。陰性才切器官。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：AL = 輕鏈。"
+  },
+  {
+   "id": "plasma-cell-disorders-n06",
+   "type": "single",
+   "tag": "類澱粉沉積症與 Waldenström 巨球蛋白血症（精簡）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "IgM 單株蛋白、頭痛、視力模糊、肝脾腫大。急性處置？",
+   "options": [
+    "血漿置換（Waldenström 高黏滯）",
+    "放血",
+    "Bisphosphonate",
+    "輸血",
+    "只觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。IgM 85% 在血管內。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MYD88 突變 > 90%。"
+  },
+  {
+   "id": "plasma-cell-disorders-c01",
+   "type": "case",
+   "tag": "診斷、分期與骨骼影像",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：老人背痛",
+   "stem": "70 歲男性背痛、Cr 2.8、Ca 11.8、Hb 8.5，總蛋白偏高，SPEP 有 M spike。",
+   "steps": [
+    {
+     "stem": "骨骼評估？",
+     "options": [
+      "低劑量全身 CT 或 X 光",
+      "骨掃描",
+      "鹼性磷酸酶",
+      "MRI 只看腰椎",
+      "不需評估"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "溶骨病灶。"
+    },
+    {
+     "stem": "ISS 分期要的兩項？",
+     "options": [
+      "β2-microglobulin 與白蛋白",
+      "Ca 與 Cr",
+      "Hb 與血小板",
+      "LDH 與尿酸",
+      "M 蛋白與 IgG"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "β2M < 3.5 + 白蛋白 ≥ 3.5 → I；β2M > 5.5 → III。"
+    },
+    {
+     "stem": "高血鈣處置？",
+     "options": [
+      "大量水分＋bisphosphonate＋類固醇",
+      "Fluoride",
+      "限水",
+      "Thiazide",
+      "補鈣"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。無效。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "± calcitonin。"
+    }
+   ]
+  },
+  {
+   "id": "plasma-cell-disorders-f01",
+   "type": "flash",
+   "tag": "入口",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "MGUS vs 悶燃 vs 骨髓瘤？",
+   "back": "骨髓瘤 = 漿細胞 ≥ 10% + **SLiM-CRAB**；悶燃 = 沒有器官傷害；**MGUS 每年約 1% 進展**。"
+  },
+  {
+   "id": "plasma-cell-disorders-f02",
+   "type": "flash",
+   "tag": "多發性骨髓瘤的表現",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "CRAB？",
+   "back": "**高血鈣、腎衰竭、貧血、骨病灶**；骨痛最常見；肺炎鏈球菌感染；**陰離子間隙低**；不是紅血球增多。"
+  },
+  {
+   "id": "plasma-cell-disorders-f03",
+   "type": "flash",
+   "tag": "診斷、分期與骨骼影像",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "診斷與分期？",
+   "back": "SPEP＋IFE＋**尿電泳＋游離輕鏈**（約 20% 輕鏈型）；**試紙陰性**；**骨掃描不可靠**；ISS 看 β2M、白蛋白。"
+  },
+  {
+   "id": "plasma-cell-disorders-f04",
+   "type": "flash",
+   "tag": "治療與併發症",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "治療？",
+   "back": "適合移植：**誘導（VRd ± dara）→ melphalan＋自體移植 → lenalidomide 維持**；老人不做高劑量；**都給 bisphosphonate**；**MP 不再一線**。"
+  }
+ ]
+}

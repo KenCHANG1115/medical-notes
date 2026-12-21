@@ -901,6 +901,105 @@
     "case": 1,
     "flash": 4
    }
+  },
+  {
+   "id": "anemia-overview",
+   "note": "anemia-overview",
+   "title": "Anemia (一)：總論與小球性貧血",
+   "counts": {
+    "fc": 9,
+    "single": 18,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "anemia-megaloblastic",
+   "note": "anemia-megaloblastic",
+   "title": "Anemia (二)：大球性貧血與巨芽細胞貧血",
+   "counts": {
+    "fc": 4,
+    "single": 11,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "anemia-hemolytic",
+   "note": "anemia-hemolytic",
+   "title": "Anemia (三)：正球性貧血——溶血與骨髓衰竭",
+   "counts": {
+    "fc": 10,
+    "single": 18,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "bleeding-disorders",
+   "note": "bleeding-disorders",
+   "title": "Bleeding Disorders (出血：凝血檢查與出血疾病)",
+   "counts": {
+    "fc": 11,
+    "single": 19,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "acute-leukemia",
+   "note": "acute-leukemia",
+   "title": "Acute Leukemia (急性白血病與造血幹細胞移植)",
+   "counts": {
+    "fc": 11,
+    "single": 18,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
+   "id": "myeloproliferative-neoplasms",
+   "note": "myeloproliferative-neoplasms",
+   "title": "Myeloproliferative Neoplasms (骨髓增生性腫瘤與血球增減的鑑別)",
+   "counts": {
+    "fc": 10,
+    "single": 15,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "lymphoma-cll",
+   "note": "lymphoma-cll",
+   "title": "Lymphoma & CLL (淋巴瘤與慢性淋巴球性白血病)",
+   "counts": {
+    "fc": 14,
+    "single": 19,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "plasma-cell-disorders",
+   "note": "plasma-cell-disorders",
+   "title": "Plasma Cell Disorders (漿細胞疾病：MGUS、多發性骨髓瘤與類澱粉沉積症)",
+   "counts": {
+    "fc": 11,
+    "single": 17,
+    "case": 1,
+    "flash": 4
+   }
+  },
+  {
+   "id": "transfusion-medicine",
+   "note": "transfusion-medicine",
+   "title": "Transfusion Medicine (輸血醫學：血品適應症、相容性與輸血反應)",
+   "counts": {
+    "fc": 5,
+    "single": 13,
+    "case": 1,
+    "flash": 4
+   }
   }
  ]
 }

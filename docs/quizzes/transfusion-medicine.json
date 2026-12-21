@@ -1,0 +1,420 @@
+{
+ "id": "transfusion-medicine",
+ "note": "transfusion-medicine",
+ "title": "Transfusion Medicine (輸血醫學：血品適應症、相容性與輸血反應)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "transfusion-medicine-fc1",
+   "type": "single",
+   "tag": "血型與相容性",
+   "sec": 2,
+   "source": "FC 100 年",
+   "stem": "病患因經常輸紅血球，導致產生 allo-antibodies，在臺灣最常見的原因是下列何者？",
+   "options": [
+    "Bombay blood group",
+    "Anti-Rh E and Rh c",
+    "Anti-Fyᵃ or Fyᵇ",
+    "Anti-JKᵃ or JKᵇ"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：例行涵蓋 Rh、Kell、Duffy、Kidd、MNS。"
+  },
+  {
+   "id": "transfusion-medicine-fc2",
+   "type": "single",
+   "tag": "血品的特殊處理",
+   "sec": 3,
+   "source": "FC 99 年",
+   "stem": "減白的血小板（leucocyte-depleted platelet），可降低藉輸血發生下列哪一種傳染疾病的機率？",
+   "options": [
+    "Cytomegalovirus",
+    "Hepatitis A virus",
+    "Human immunodeficiency virus type 1（HIV-1）",
+    "Hepatitis C virus"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。CMV 存在白血球內。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：減白也減少發燒反應與 HLA 致敏。"
+  },
+  {
+   "id": "transfusion-medicine-fc3",
+   "type": "single",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "FC 101 年",
+   "stem": "下列有關發熱性非溶血性輸血反應的敘述，何者錯誤？",
+   "options": [
+    "是輸注血球成分血常見的反應",
+    "常肇因於受血者（recipient）體內有對抗給血者（donor）白血球的抗體",
+    "在輸血時，將血球成分血通過白血球過濾器（filter），可完全避免此輸血反應的發生",
+    "可用退燒解熱劑，如 acetaminophen 治療或預防"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。最常見。",
+    "正確。",
+    "**錯誤（本題答案）**。減白不能完全避免。",
+    "正確。"
+   ],
+   "explain": "考點：血漿中的 cytokine 仍在。"
+  },
+  {
+   "id": "transfusion-medicine-fc4",
+   "type": "single",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "FC 99 年",
+   "stem": "病人輸血時發燒到 38°C 以上，若臨床上已經完全排除溶血反應或感染，關於此類病人的輸血反應，下列敘述何者錯誤？",
+   "options": [
+    "常發生於過去多產的女性受血者",
+    "因受血者對捐贈者血漿中的蛋白過敏",
+    "選擇使用減白的血液製品（leucocyte-depleted RBC or platelet），可以減少發生的機率",
+    "對經常發生的受血者，輸血前先口服 acetaminophen 可改善發燒反應"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。對血漿蛋白過敏是過敏反應。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：發熱性非溶血。"
+  },
+  {
+   "id": "transfusion-medicine-fc5",
+   "type": "single",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "FC 99 年",
+   "stem": "輸血反應中，非溶血性發熱反應之發生頻率為：",
+   "options": [
+    "1/6,000",
+    "1/200",
+    "1/1,000",
+    "1/25,000"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：發熱性非溶血是最常見反應。"
+  },
+  {
+   "id": "transfusion-medicine-i01",
+   "type": "single",
+   "tag": "血型與相容性",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖上半的試驗是把抗人類球蛋白直接加到病人的紅血球。它用來偵測？",
+   "options": [
+    "已經附著在病人紅血球上的抗體或補體（如 AIHA）",
+    "病人血清中游離的抗紅血球抗體",
+    "ABO 血型",
+    "HLA 抗體",
+    "血小板抗體"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。直接 Coombs（DAT）。",
+    "錯。間接 Coombs（抗體篩檢）。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：直接 vs 間接 Coombs。\n**看圖**：左：**直接**——取病人的紅血球（表面已黏著抗體）洗過後加入**抗人類抗體**（綠色）→ 抗體在紅血球之間搭橋 → **凝集 = 陽性**。右：**間接**——取病人**血清**（含抗體）→ 加入捐血者紅血球 → 抗體黏上去 → 再加抗人類抗體 → **凝集 = 陽性**。",
+   "img": [
+    {
+     "src": "figures/transfusion-medicine/h118-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "transfusion-medicine-n01",
+   "type": "single",
+   "tag": "血品與適應症",
+   "sec": 1,
+   "source": "自編",
+   "stem": "穩定的住院病人，無心臟病，Hb 7.5 g/dL。輸血？",
+   "options": [
+    "不需要（< 7 才輸）",
+    "輸 2 單位",
+    "輸到 10",
+    "輸 FFP",
+    "輸血小板"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急性冠心症 9–10；心臟或骨科手術 < 8。"
+  },
+  {
+   "id": "transfusion-medicine-n02",
+   "type": "single",
+   "tag": "血品與適應症",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列何者原則上不輸血小板（除非危及生命出血）？",
+   "options": [
+    "TTP",
+    "化療後血小板 5000",
+    "DIC 出血、血小板 3 萬",
+    "神經外科手術前血小板 6 萬",
+    "手術前血小板 4 萬"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。ITP、HIT 也是。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：血小板適應症。"
+  },
+  {
+   "id": "transfusion-medicine-n03",
+   "type": "single",
+   "tag": "血品與適應症",
+   "sec": 1,
+   "source": "自編",
+   "stem": "要補 fibrinogen，給？",
+   "options": [
+    "冷凍沉澱品",
+    "FFP 少量即可",
+    "紅血球",
+    "血小板",
+    "Albumin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也含 VIII、vWF、XIII。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：血品。"
+  },
+  {
+   "id": "transfusion-medicine-n04",
+   "type": "single",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "自編",
+   "stem": "輸血 30 分鐘後發燒、腰背痛、低血壓、血紅素尿。最可能與處置？",
+   "options": [
+    "ABO 不合急性溶血；停輸血、大量輸液＋利尿劑",
+    "發熱性非溶血；acetaminophen",
+    "過敏；抗組織胺",
+    "TACO；利尿劑",
+    "延遲性溶血；觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。多因辨識錯誤。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：IgM 抗體活化補體 → 血管內溶血。"
+  },
+  {
+   "id": "transfusion-medicine-n05",
+   "type": "single",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "自編",
+   "stem": "輸血後 2 小時呼吸困難、低血壓、雙側浸潤，BNP 正常。最可能？",
+   "options": [
+    "TRALI",
+    "TACO",
+    "過敏",
+    "急性溶血",
+    "細菌污染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。捐血者抗 HLA 抗體、非心因性。",
+    "錯。高血壓、BNP 高。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TRALI 支持療法。"
+  },
+  {
+   "id": "transfusion-medicine-n06",
+   "type": "single",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "自編",
+   "stem": "IgA 缺乏病人輸血後過敏性休克。日後要用？",
+   "options": [
+    "洗滌血品",
+    "減白",
+    "照射",
+    "一般血品＋退燒藥",
+    "冷凍沉澱品"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。去除血漿。",
+    "錯。",
+    "錯。防 GVHD。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：血品特殊處理。"
+  },
+  {
+   "id": "transfusion-medicine-n07",
+   "type": "single",
+   "tag": "血品的特殊處理",
+   "sec": 3,
+   "source": "自編",
+   "stem": "造血幹細胞移植病人輸血，血品要照射的目的？",
+   "options": [
+    "預防輸血相關 GVHD",
+    "預防 CMV",
+    "預防發燒",
+    "預防過敏",
+    "延長保存"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。唯一目的。",
+    "錯。減白。",
+    "錯。減白。",
+    "錯。洗滌。",
+    "錯。"
+   ],
+   "explain": "考點：嚴重免疫低下、親屬捐血也要照射。"
+  },
+  {
+   "id": "transfusion-medicine-c01",
+   "type": "case",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：大量輸血",
+   "stem": "車禍病人 4 小時內輸了 12 單位紅血球，出現口周麻，體溫 35°C。",
+   "steps": [
+    {
+     "stem": "口周麻的原因？",
+     "options": [
+      "Citrate 造成低血鈣",
+      "高血鈣",
+      "低血鈉",
+      "過敏",
+      "TRALI"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "補鈣。"
+    },
+    {
+     "stem": "低體溫的預防？",
+     "options": [
+      "血品加溫器",
+      "加快輸血",
+      "減少輸液",
+      "給退燒藥",
+      "不需處理"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "大量輸血併發症。"
+    },
+    {
+     "stem": "輸注比例？",
+     "options": [
+      "紅血球、血漿、血小板平衡輸注（約 1：1：0.25）",
+      "只給紅血球",
+      "只給晶體液",
+      "只給血漿",
+      "只給血小板"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。稀釋性凝血病變。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "也注意高血鉀。"
+    }
+   ]
+  },
+  {
+   "id": "transfusion-medicine-f01",
+   "type": "flash",
+   "tag": "血品與適應症",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "輸血閾值？",
+   "back": "紅血球 **Hb < 7**（心臟或骨科手術 < 8、ACS 9–10）；血小板預防 ≤ 5000–1 萬、手術 ≤ 5 萬、神外眼科 ≤ 8 萬；**ITP、TTP、HIT 不輸**。"
+  },
+  {
+   "id": "transfusion-medicine-f02",
+   "type": "flash",
+   "tag": "血型與相容性",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "血型？",
+   "back": "ABO 抗體天然、**IgM** → 血管內溶血；**O 萬能紅血球、AB 萬能血漿**；Rh D 第二易致敏；育齡女性 D、Kell 相容。"
+  },
+  {
+   "id": "transfusion-medicine-f03",
+   "type": "flash",
+   "tag": "血品的特殊處理",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "減白／照射／洗滌？",
+   "back": "**減白**：發燒、CMV、HLA；**照射**：防 TA-GVHD；**洗滌**：IgA 缺乏、嚴重過敏。"
+  },
+  {
+   "id": "transfusion-medicine-f04",
+   "type": "flash",
+   "tag": "輸血反應",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "輸血反應？",
+   "back": "**任何反應先停輸**；急性溶血 = ABO；延遲 3–10 天；**發熱最常見**；TRALI（低血壓、BNP 正常）vs TACO（高血壓、BNP 高）。"
+  }
+ ]
+}

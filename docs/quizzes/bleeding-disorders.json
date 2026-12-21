@@ -1,0 +1,567 @@
+{
+ "id": "bleeding-disorders",
+ "note": "bleeding-disorders",
+ "title": "Bleeding Disorders (出血：凝血檢查與出血疾病)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "bleeding-disorders-fc1",
+   "type": "single",
+   "tag": "止血生理與出血型態",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "下列有關血小板（platelet）的敘述，何者錯誤？",
+   "options": [
+    "血小板無核，也無 RNA，因此沒有合成蛋白質的能力",
+    "正常的血小板之直徑約 1–5 µm，平均在血液中的存活期約 7–10 天",
+    "血小板的 GPIb-IX-V 複合體，對血小板之黏附（adhesion）與血小板之活化非常重要",
+    "在急性冠狀動脈症候群的病人血液中，其血小板彼此之間，以及血小板與白血球之間的交互作用均增強"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。合成蛋白的能力有限，不是沒有。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：血小板 GP Ib-IX-V ↔ vWF。"
+  },
+  {
+   "id": "bleeding-disorders-fc2",
+   "type": "single",
+   "tag": "止血生理與出血型態",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "凝血因子 X（coagulation factor X）活化為 Xa 的反應中，下列何因子沒有參與？",
+   "options": [
+    "factor Va",
+    "factor VIIa",
+    "factor VIIIa",
+    "factor IXa"
+   ],
+   "answer": 0,
+   "why": [
+    "**沒有參與（本題答案）**。Va 是 Xa 的輔因子。",
+    "有。VIIa＋組織因子。",
+    "有。IXa＋VIIIa。",
+    "有。"
+   ],
+   "explain": "考點：X 的活化。"
+  },
+  {
+   "id": "bleeding-disorders-fc3",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "79 歲女性，自訴以往健康良好，沒有服用任何藥物或營養品，某天早上起床時發現全身四肢多處瘀青，隔日就診，身體檢查發現口腔裡有多處潰瘍和血塊。RBC 5.02 M/µL、Hb 11.1 g/dL、Hct 34.6%、MCV 68.9 fL、PLT 5 K/µL、WBC 10.14 K/µL，分類 Seg 58.1%、Eos 1.0%、Baso 0.4%、Mono 4.1%、Lym 36.4%。以下何項敘述錯誤？",
+   "options": [
+    "病人應考慮接受骨髓檢查協助診斷",
+    "病人有可能是假性的血小板低下症，需要用含肝素（heparin）的採血管採集病人的血液之後，再做一次檢查",
+    "病人應該立即輸注血小板濃縮液",
+    "病人應避免劇烈活動"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。假性血小板低下不會出血。",
+    "正確。< 2 萬合併自發性出血。",
+    "正確。"
+   ],
+   "explain": "考點：假性要改 citrate 或 heparin 管重抽。 FC 詳解：突發性血小板低下需做骨髓檢查；血小板 < 2 萬合併自發性出血，建議輸血小板並避免劇烈活動。"
+  },
+  {
+   "id": "bleeding-disorders-fc4",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "30 歲女性，過去健康良好，近 5 年體檢多次發現血小板低下，數目多維持在 40,000/µL 左右，其他血球數目與白血球分類未見異常。最近一次白血球 9,600/µL、Hb 12.7 g/dL、血小板 41,000/µL，分類無異常。否認服藥或毒物暴露，也無主觀上的不適。以下關於最可能疾病之診斷與治療，何者錯誤？",
+   "options": [
+    "雖然病人沒有明顯的出血狀況，但是為了預防出血，仍需給與類固醇以提升血小板數量至 100,000/µL 以上",
+    "此病人不需要立即安排骨髓切片檢查",
+    "皮下注射 romiplostim 或口服 eltrombopag 常可有效的提升此類病人之血小板數量",
+    "此種病人之周邊血液之血球型態與分化，一般而言是正常的，但是偶而有較大的 platelets"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。> 3 萬、沒出血 → 觀察。",
+    "正確。",
+    "正確。",
+    "正確。只見大血小板。"
+   ],
+   "explain": "考點：ITP 是排除性診斷。"
+  },
+  {
+   "id": "bleeding-disorders-fc5",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "一位病人在體檢時發現血小板數為 65,000/µL，紅血球及白血球正常，下列何項檢查對於釐清血小板低下的原因幫忙最小？",
+   "options": [
+    "platelet antibody",
+    "antibody to hepatitis C virus",
+    "antibody to human immunodeficiency virus",
+    "antinuclear antibody"
+   ],
+   "answer": 0,
+   "why": [
+    "**幫忙最小（本題答案）**。敏感度與特異度都低。",
+    "有幫助。",
+    "有幫助。",
+    "有幫助。"
+   ],
+   "explain": "考點：找次發性 ITP。"
+  },
+  {
+   "id": "bleeding-disorders-fc6",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "30 歲婦女，產前 7 天血壓正常、血液肌酸酐 0.6 mg/dL。產後當天有出血、高血壓、少尿、水腫。理學檢查皮膚沒有紅斑或紫斑，Hb 8.0 g/dL、血小板 70,000/mm³，血液抹片有 fragmented RBCs、haptoglobin 下降，BUN 100 mg/dL、肌酸酐 3.6 mg/dL，尿液 osmolality 400 mOsmol/kg H₂O、尿 Na⁺ 10 mmol/L、尿液紅血球 20–30/HPF、尿液蛋白質 trace。最可能的診斷是：",
+   "options": [
+    "急性腎小管壞死",
+    "溶血性尿毒症候群",
+    "Goodpasture 氏症候群",
+    "冷凝球蛋白血症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。產後急性腎衰竭＋溶血＋血小板低。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TMA = 微血管病性溶血＋血小板低＋器官缺血。 FC 詳解：pregnancy-associated HUS 以突發急性腎衰竭、急性溶血性貧血及血小板低下為特徵，可能為感染（STEC、肺炎鏈球菌）、藥物、補體調節異常所致。"
+  },
+  {
+   "id": "bleeding-disorders-fc7",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "35 歲女性病人，上呼吸道感染後全身乏力、無腹瀉，肌酸酐由 0.8 mg/dL 上升至 6.2 mg/dL，血色素由 12.0 g/dL 下降至 8.6 g/dL，血小板 80×10³/µL，血液抹片呈微小血管溶血性貧血，ADAMTS13 > 15%，下列何種治療最為適當？",
+   "options": [
+    "bortezomib",
+    "rituximab",
+    "eculizumab",
+    "immunoglobulin"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。ADAMTS13 不低 → aHUS → 抗 C5。",
+    "錯。"
+   ],
+   "explain": "考點：TTP ADAMTS13 < 10% → 血漿置換。"
+  },
+  {
+   "id": "bleeding-disorders-fc8",
+   "type": "single",
+   "tag": "血小板功能異常與血管性紫斑",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "下列何者對血小板功能的影響最小？",
+   "options": [
+    "heparin",
+    "aspirin",
+    "uremia",
+    "von Willebrand disease"
+   ],
+   "answer": 0,
+   "why": [
+    "**影響最小（本題答案）**。作用在凝血因子。",
+    "影響。",
+    "影響。",
+    "影響。"
+   ],
+   "explain": "考點：血小板功能異常。"
+  },
+  {
+   "id": "bleeding-disorders-fc9",
+   "type": "single",
+   "tag": "vWD 與血友病（含後天性血友病）",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "35 歲女性因月經流量太大應診，Hb 11.2 g/dL、白血球 7,550/µL、血小板 196,500/µL、PT INR 1.0、aPTT 56 秒（control 28–35 秒），下列何種檢查對此病人的診斷不是必要的？",
+   "options": [
+    "factor VIII activity",
+    "factor IX activity",
+    "factor XIII activity",
+    "von Willebrand factor activity"
+   ],
+   "answer": 2,
+   "why": [
+    "必要。",
+    "必要。",
+    "**不是必要（本題答案）**。XIII 不影響 PT、aPTT。",
+    "必要。"
+   ],
+   "explain": "考點：單獨 aPTT 延長＋出血 → VIII、IX、vWF。 FC 詳解：factor XIII 與 PT、aPTT 都無關。"
+  },
+  {
+   "id": "bleeding-disorders-fc10",
+   "type": "single",
+   "tag": "vWD 與血友病（含後天性血友病）",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "30 歲女性，過去健康良好，3 個月前剖腹產下一健康男嬰，懷孕及生產過程順利。產後卻發現即使沒有碰撞也常有皮膚大片瘀青，有時甚至有皮下血腫。否認服用藥物或毒物暴露。白血球 9,600/µL、Hb 10.7 g/dL、血小板 210,000/µL，白血球分類無異常。PT 10.3 秒（INR 0.95）、aPTT 98 秒，以 normal plasma 做 mixing test 無法完全矯正延長的 aPTT；factor VIIIc 活性小於 1%，factor VIII antibody 為 28.41 BU/mL（參考值 < 0.6）。以下關於最可能疾病之診斷與治療，何者錯誤？",
+   "options": [
+    "此類病人常常有 hemarthrosis",
+    "除了懷孕生產之外，此病亦可能與惡性腫瘤與自體免疫疾病有關連性，但是約有一半的病人找不到明顯的原因",
+    "嚴重出血危及生命時，可以輸注 PCC 或是 recombinant factor VIIa 來止血",
+    "治療有反應者，在停藥之後，還是可能有高達約 20% 的病人在半年內復發"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。後天性血友病關節出血少見。",
+    "正確。",
+    "正確。繞道製劑。",
+    "正確。"
+   ],
+   "explain": "考點：混合試驗不矯正 → 抑制物。 FC 詳解：後天性血友病 A 和傳統血友病不一樣，較少關節內出血，多表現為皮下出血。"
+  },
+  {
+   "id": "bleeding-disorders-fc11",
+   "type": "single",
+   "tag": "考題練習與速查表",
+   "sec": 8,
+   "source": "FC 106 年",
+   "stem": "一位 62 歲病人，過去有心臟病史，正在接受治療，最近因出血傾向接受檢查，周邊血中血紅素、白血球及血小板數正常，PT INR 3.5、aPTT 26 秒（正常對照 27 秒）。下列何者是引起這位病人容易出血的最可能原因？",
+   "options": [
+    "coumadin treatment",
+    "heparin treatment",
+    "liver disease",
+    "von Willebrand disease"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。單獨 PT 延長。",
+    "錯。aPTT 延長。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：VII 半衰期最短。"
+  },
+  {
+   "id": "bleeding-disorders-i01",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "自編",
+   "stem": "病人血小板 3 萬但完全沒有出血，下圖 B 為 EDTA 管抽血的抹片。下一步？",
+   "options": [
+    "改用 citrate 或 heparin 管重抽",
+    "立即輸血小板",
+    "開始類固醇",
+    "骨髓檢查",
+    "驗抗血小板抗體"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。假性血小板低下（成團）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：第一步看抹片。\n**看圖**：**A** 正常：紅血球之間散著小小的紫色血小板。**B** 假性血小板低下：血小板**擠成一團一團**（右上、左下的紫色顆粒團）→ 機器把一團算成一顆，數值假性偏低。**C** 體染色體顯性巨大血小板症：血小板**和紅血球差不多大**。**D** 微血管病性溶血：**破碎紅血球（schistocytes）**——三角形、頭盔形的碎片，血小板也很少。",
+   "img": [
+    {
+     "src": "figures/bleeding-disorders/h120-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "bleeding-disorders-i02",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖，HIT 通常在使用 heparin 第幾天發生？",
+   "options": [
+    "第 5–14 天",
+    "第 1 天內",
+    "1 個月後",
+    "停藥 3 個月後",
+    "任何時間都一樣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。近期用過可更早。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HIT 是血栓而非出血 → 停所有 heparin。\n**看圖**：灰色區 = **第 5–14 天**最常發生；**第 0–5 天**就發生，只見於**過去約 100 天內用過 heparin**（體內已有抗體）；14 天後才發生（延遲型）很少見。",
+   "img": [
+    {
+     "src": "figures/bleeding-disorders/h120-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "bleeding-disorders-n01",
+   "type": "single",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "自編",
+   "stem": "DIC 的實驗室表現，何者錯誤？",
+   "options": [
+    "Fibrinogen 上升",
+    "血小板下降",
+    "PT、aPTT 延長",
+    "D-dimer 上升",
+    "破碎紅血球"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。fibrinogen 下降。",
+    "正確。",
+    "正確。TTP/HUS 才正常。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：治療根本病因；fibrinogen 維持 > 150。"
+  },
+  {
+   "id": "bleeding-disorders-n02",
+   "type": "single",
+   "tag": "血小板功能異常與血管性紫斑",
+   "sec": 4,
+   "source": "自編",
+   "stem": "尿毒症病人黏膜出血，需做侵入性處置。快速改善？",
+   "options": [
+    "DDAVP 0.3 µg/kg",
+    "輸 FFP",
+    "Vitamin K",
+    "Protamine",
+    "Heparin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。透析最有效；Hct 提高到 27–32% 也有幫助。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：尿毒症血小板功能異常。"
+  },
+  {
+   "id": "bleeding-disorders-n03",
+   "type": "single",
+   "tag": "血小板功能異常與血管性紫斑",
+   "sec": 4,
+   "source": "自編",
+   "stem": "兒童期出血，血小板數正常、不能聚集，缺 GP IIb/IIIa。診斷？",
+   "options": [
+    "Glanzmann 血小板無力症",
+    "Bernard-Soulier",
+    "vWD",
+    "血友病 A",
+    "ITP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。缺 GP Ib-IX-V、不能黏附。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：兩者都是體染色體隱性。"
+  },
+  {
+   "id": "bleeding-disorders-n04",
+   "type": "single",
+   "tag": "vWD 與血友病（含後天性血友病）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "第 1 型 vWD 的治療？",
+   "options": [
+    "DDAVP",
+    "Vitamin K",
+    "血漿置換",
+    "Eculizumab",
+    "類固醇"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。釋放內皮儲存的 vWF 與 VIII。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：vWD 最常見的遺傳性出血疾病。"
+  },
+  {
+   "id": "bleeding-disorders-n05",
+   "type": "single",
+   "tag": "維他命 K 缺乏、肝病、warfarin 過量與抗凝劑反轉",
+   "sec": 6,
+   "source": "自編",
+   "stem": "Warfarin 病人 INR 12、沒有出血。處置？",
+   "options": [
+    "停藥＋口服 vitamin K",
+    "只停藥",
+    "靜脈 vitamin K＋4F-PCC",
+    "Protamine",
+    "Idarucizumab"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。INR 3.5–10 無出血才只停藥。",
+    "錯。嚴重出血才用。",
+    "錯。heparin。",
+    "錯。dabigatran。"
+   ],
+   "explain": "考點：反轉劑。"
+  },
+  {
+   "id": "bleeding-disorders-n06",
+   "type": "single",
+   "tag": "維他命 K 缺乏、肝病、warfarin 過量與抗凝劑反轉",
+   "sec": 6,
+   "source": "自編",
+   "stem": "PT、aPTT 都延長，factor V 正常、VII 低。最可能？",
+   "options": [
+    "維他命 K 缺乏",
+    "嚴重肝病",
+    "DIC",
+    "血友病",
+    "vWD"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。V 也會低。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：維他命 K 依賴 II、VII、IX、X、protein C/S。"
+  },
+  {
+   "id": "bleeding-disorders-c01",
+   "type": "case",
+   "tag": "vWD 與血友病（含後天性血友病）",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：關節血腫的男孩",
+   "stem": "8 歲男孩反覆膝關節腫痛出血，舅舅也有類似問題。PT 正常、aPTT 延長、血小板正常。",
+   "steps": [
+    {
+     "stem": "混合試驗矯正，下一步？",
+     "options": [
+      "測 VIII、IX 活性",
+      "Bethesda 試驗",
+      "驗 lupus anticoagulant",
+      "測 XIII",
+      "骨髓檢查"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。矯正 = 因子缺乏。",
+      "錯。不矯正才做。",
+      "錯。",
+      "錯。不影響 aPTT。",
+      "錯。"
+     ],
+     "explain": "血友病 A（VIII，80%）、B（IX）。"
+    },
+    {
+     "stem": "VIII < 1%，嚴重度？",
+     "options": [
+      "嚴重",
+      "中度",
+      "輕度",
+      "帶因",
+      "正常"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。1–5%。",
+      "錯。6–30%。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "X 連鎖隱性。"
+    },
+    {
+     "stem": "治療中最大的併發症？",
+     "options": [
+      "抑制物",
+      "血栓",
+      "肝衰竭",
+      "過敏",
+      "高血壓"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。嚴重 A 約 30%。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "補 VIII 一天兩次；避免抗血小板藥。"
+    }
+   ]
+  },
+  {
+   "id": "bleeding-disorders-f01",
+   "type": "flash",
+   "tag": "四格判讀與混合試驗",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "PT／aPTT 四格？",
+   "back": "單 PT → **VII**（warfarin、早期 vit K）；單 aPTT → **VIII、IX、XI、vWD**、heparin、LA；兩者 → DIC、肝病、vit K；都正常 → 血小板功能、vWD、**XIII**。"
+  },
+  {
+   "id": "bleeding-disorders-f02",
+   "type": "flash",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "ITP？",
+   "back": "排除性；**抗血小板抗體沒幫助**；驗 HIV、HCV；**> 3 萬沒出血觀察**；類固醇 ± IVIG；慢性 TPO-RA。"
+  },
+  {
+   "id": "bleeding-disorders-f03",
+   "type": "flash",
+   "tag": "血小板低下",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "TMA 三型？",
+   "back": "**TTP**：ADAMTS13 < 10% → **血漿置換**；**HUS**：腹瀉後、腎；**aHUS**：補體 → **eculizumab**；PT/aPTT 正常。"
+  },
+  {
+   "id": "bleeding-disorders-f04",
+   "type": "flash",
+   "tag": "vWD 與血友病（含後天性血友病）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "血友病 vs 後天性？",
+   "back": "**血友病**：X 連鎖、關節血腫、混合矯正；**後天性**：老人或產後、**關節出血少**、**不矯正** → 繞道製劑＋類固醇。"
+  },
+  {
+   "id": "bleeding-disorders-f05",
+   "type": "flash",
+   "tag": "維他命 K 缺乏、肝病、warfarin 過量與抗凝劑反轉",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "抗凝反轉？",
+   "back": "warfarin → **vit K ± 4F-PCC**；heparin → **protamine**；dabigatran → **idarucizumab**；Xa 抑制劑 → **andexanet**。"
+  }
+ ]
+}

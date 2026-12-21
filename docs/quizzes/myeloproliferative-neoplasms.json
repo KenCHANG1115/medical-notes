@@ -1,0 +1,464 @@
+{
+ "id": "myeloproliferative-neoplasms",
+ "note": "myeloproliferative-neoplasms",
+ "title": "Myeloproliferative Neoplasms (骨髓增生性腫瘤與血球增減的鑑別)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "myeloproliferative-neoplasms-fc1",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "24 歲女性，於員工健檢的血球檢查數據如下（括弧內是正常參考數值）：RBC 4.08 M/µL、Hb 12.0 g/dL、Hct 37.2%、MCV 91.2 fL、MCH 29.4 pg、MCHC 32.3 g/dL、PLT 606 k/µL（150–361）、WBC 171.25 k/µL（3.54–9.06），血球分類：Blast 0.5%、Promyel. 5.8%、Myelo. 14.8%、Meta 17.0%、Band 12.0%、Seg 37.9%、Eos. 1.0%、Baso. 3.5%、Mono. 4.0%、Lym. 3.5%。為了確立診斷，下列哪一項檢查較不需要？",
+   "options": [
+    "骨髓細胞染色體分析",
+    "周邊血 BCR/ABL1 基因定性檢定",
+    "白血球 LAP score",
+    "周邊血球免疫分型檢查（immunophenotyping）"
+   ],
+   "answer": 3,
+   "why": [
+    "需要。",
+    "需要。",
+    "需要。LAP 低。",
+    "**較不需要（本題答案）**。"
+   ],
+   "explain": "考點：CML 線索 → 驗 t(9;22)／BCR::ABL1。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc2",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "58 歲男性，近半年感到腹部不適，某日就診時發現有兩側頸部、腋下與腹股溝淋巴結腫大。病人體溫 38.8°C，血壓 90/50 mmHg，並有畏寒與疲累的症狀。RBC 4.12 M/µL、Hb 12.4 g/dL、Retic. 1.48%、PLT 261 k/µL、WBC 9.74 k/µL，Blast 0%、Seg 5.0%、Eos. 3.0%、Baso. 1.0%、Mono. 8.0%、Lym. 83.0%、Aty.Lym. 0.0%、Plasma cell 0.0%。以下哪個敘述錯誤？",
+   "options": [
+    "因為白血球總數正常，只需要症狀治療",
+    "應該要做詳細的身體檢查，以找出可能的感染來源",
+    "應該要接受血液細菌培養",
+    "應該要儘早投與靜脈注射的廣效性抗生素"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。ANC 約 490，嗜中性球低下發燒是急症。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：白血球總數正常也可能 ANC 很低。 FC 詳解：ANC ≈ 0.49 × 10³/µL（< 500），屬嚴重嗜中性球低下；發燒或敗血時為血液科急症（neutropenic fever），必須立即抽血培養並於 1 小時內給予靜脈廣效（抗綠膿桿菌）抗生素。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc3",
+   "type": "single",
+   "tag": "原發性血小板增多症（ET）與原發性骨髓纖維化（PMF）",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "一位 56 歲無特殊病史男性，亦無任何不適，在一次健康檢查時發現血紅素為 13.5 gm/dL，白血球 11,500/µL，血小板 875,000/µL；理學檢查無特殊異常。下列何項抽血檢驗的結果可確定診斷此病人為原發性血小板增多症（essential thrombocythemia）而非次發性？",
+   "options": [
+    "low thrombopoietin level",
+    "increased LAP score",
+    "JAK2 mutation",
+    "immature myeloid cells"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：數值高低不能分辨反應性或 MPN。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc4",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "下列何種情況出現血小板數目增多（thrombocytosis）的機會最小？",
+   "options": [
+    "iron deficiency anemia",
+    "polycythemia vera",
+    "splenectomy",
+    "hepatitis C virus infection"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**機會最小（本題答案）**。"
+   ],
+   "explain": "考點：先排除缺鐵、發炎、癌症、脾切除後。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc5",
+   "type": "single",
+   "tag": "CML",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "慢性骨髓性白血病，其病因是在第 9 號染色體（ABL locus）和第 22 號染色體（BCR 區）的長臂有相互平衡的轉位，導致有 BCR-ABL1 癌蛋白產生。下列敘述何者錯誤？",
+   "options": [
+    "因染色體斷裂點不同，可以導致有不同分子量之 BCR-ABL1 癌蛋白，其中以 p210 最為常見",
+    "BCR-ABL1 癌蛋白會使 tyrosine kinase 的活性增加而使細胞過度生長",
+    "臨床上可以利用定量此一變異來檢測疾病控制的效果",
+    "輻射傷害常常會導致這種轉位"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。定量 PCR。",
+    "**錯誤（本題答案）**。多數找不到原因。"
+   ],
+   "explain": "考點：CML 最常見 p210。 FC 詳解：輻射最常與急性白血病、MDS 和甲狀腺癌相關，與 CML 的關聯並不明確。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc6",
+   "type": "single",
+   "tag": "CML",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "45 歲女性，近三個月感到腹脹、食慾不振、疲乏無力。臉色與結膜蒼白，可摸到明顯脾臟與肝臟腫大。白血球 260,000/µL、Hb 7.7 g/dL、血小板 650,000/µL，分類 blast 10%、promyelocyte 19%、myelocyte 9.8%、metamyelocyte 9.5%、band 12.3%、segmented neutrophil 24%、basophil 7%、eosinophil 6.3%、lymphocyte 1.3%。骨髓染色體 t(9;22)(q34;q11)，骨髓 blasts 2%，血液抹片如下圖。以下何者錯誤？",
+   "options": [
+    "現在治療此病的第一線藥物是 tyrosine kinase inhibitors，例如 imatinib、dasatinib 或 nilotinib",
+    "在慢性期，如果病人沒有明顯之臨床症狀，可以先觀察追蹤，不需立即用藥治療",
+    "這類病人之 LAP score 常常是降低的",
+    "對這個疾病而言，少有一開始診斷即是急性期"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。一確診就開始 TKI。",
+    "正確。",
+    "正確。約 90% 在慢性期。"
+   ],
+   "explain": "考點：每 3 個月定量 BCR::ABL1。 FC 詳解：自 TKI 問世後，所有確診的慢性期 CML 都應立即啟動 TKI；每 3 個月定量 PCR，未達分子里程碑或耐受不良換第二代 TKI，T315I 等可考慮 asciminib 或異體移植。\n**看圖**：同一視野裡有**不同成熟階段**的骨髓系細胞：右邊大顆、核仁不明顯的是不成熟細胞，中間有骨髓細胞、後骨髓細胞，下方是分葉的成熟嗜中性球；左下一團紫色顆粒是**血小板團**（血小板增多）。",
+   "img": [
+    {
+     "src": "figures/myeloproliferative-neoplasms/fc-cml-smear.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc7",
+   "type": "single",
+   "tag": "CML",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "32 歲男性主訴兩三個月來易倦、腹脹，結膜蒼白，脾臟在左肋下可觸診；WBC 120,000/µL，blast/promyelocyte/myelocyte/metamyelocyte/neutrophil/monocyte/eosinophil/basophil/lymphocyte = 1/3/6/10/54/3/15/5/3%，骨髓染色體 46XY, t(9;22) in 19/20 metaphases。目前學界共識第一線治療為何？",
+   "options": [
+    "hydroxyurea",
+    "interferon-alpha",
+    "tyrosine kinase inhibitor",
+    "allogeneic hematopoietic stem cell transplantation"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。TKI 失敗或加速、急變期才用。"
+   ],
+   "explain": "考點：CML 第一線 TKI。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc8",
+   "type": "single",
+   "tag": "真性紅血球增多症（PV）",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "68 歲女性因倦怠無力就醫，臉色特別紅潤、脾臟腫大。白血球 12,200/µL（seg 79.7%、lymph 12.7%，無不成熟細胞），Hb 20.3 g/dL、Hct 61.5%、MCV 89.2 fL、MCHC 33.8 g/dL，血小板 446,000/µL，尿酸 7.6 mg/dL。骨髓 hypercellularity，紅血球系、白血球系與巨核細胞均明顯增生，JAK2 V617F 突變。以下何者錯誤？",
+   "options": [
+    "Interferon 可以縮小脾臟、降低各種血球數目，也可以減少突變基因 JAK2 V617F 之 allelic burden",
+    "對於紅血球過多所引起之 hyperviscosity，第一線的解決方法是 phlebotomy",
+    "這種病人的 plasma volume 也是增加的，因此有些病人其 hematocrit 反而不會明顯增加",
+    "這種病人的 serum erythropoietin levels 通常是升高的"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。PV 的 EPO 低。"
+   ],
+   "explain": "考點：EPO 高 → 缺氧或腫瘤。 FC 詳解：PV 為自律性紅血球增生，腎臟 EPO 受負回饋抑制，大多呈低值；若 EPO 升高，應考慮缺氧、腎腫瘤或其他次發性原因。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc9",
+   "type": "single",
+   "tag": "真性紅血球增多症（PV）",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "54 歲男性，無全身性疾病，家人注意到他臉總是紅紅的；血壓 130/86 mmHg，脾臟在左肋緣下 1 指幅可觸摸到。Hb 19.5 gm/dL、Hct 60%、白血球 12,500/µL、血小板 546,000/µL，血清 erythropoietin 3 mIU/mL（正常 3.7–31.5），JAK2 基因突變。對此病人最適當的治療為何？",
+   "options": [
+    "hydroxyurea",
+    "anagrelide",
+    "radioactive phosphorus ³²P",
+    "phlebotomy"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。> 60 歲或曾血栓才加。",
+    "錯。ET 用。",
+    "錯。致白血病，避免。",
+    "**正確**。Hct < 45%。"
+   ],
+   "explain": "考點：PV 治療。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-fc10",
+   "type": "single",
+   "tag": "原發性血小板增多症（ET）與原發性骨髓纖維化（PMF）",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "下列何者最不可能是骨髓增生性腫瘤（myeloproliferative neoplasm, MPN）常見產生突變的基因？",
+   "options": [
+    "JAK2",
+    "MPL",
+    "CALR",
+    "FLT-3"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**最不可能（本題答案）**。FLT3 屬於 AML。"
+   ],
+   "explain": "考點：MPN 驅動突變 JAK2、CALR、MPL。 FC 詳解：FLT3 突變主要與 AML 相關，並非 MPN 典型突變。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-i01",
+   "type": "single",
+   "tag": "原發性血小板增多症（ET）與原發性骨髓纖維化（PMF）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖為一位巨脾病人的周邊血抹片（淚滴紅血球、有核紅血球）。骨髓抽吸 dry tap。最可能與可治癒的治療？",
+   "options": [
+    "原發性骨髓纖維化；異體移植",
+    "ET；aspirin",
+    "PV；放血",
+    "CML；imatinib",
+    "缺鐵；補鐵"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。ruxolitinib 縮脾、改善症狀。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PMF。\n**看圖**：背景多顆紅血球一端拉尖成**淚滴狀（teardrop／dacrocyte）**；右下有一顆**有核紅血球**；中間有不成熟的骨髓系細胞與分葉白血球——**有核紅血球 + 不成熟白血球 = 幼稚白血球紅血球症（leukoerythroblastosis）**。",
+   "img": [
+    {
+     "src": "figures/myeloproliferative-neoplasms/h108-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "myeloproliferative-neoplasms-n01",
+   "type": "single",
+   "tag": "真性紅血球增多症（PV）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "年輕女性 Budd-Chiari 症候群，Hct 偏高。要想到？",
+   "options": [
+    "PV（驗 JAK2）",
+    "CML",
+    "ITP",
+    "缺鐵",
+    "APL"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PV 血栓；洗澡後皮膚癢、紅斑肢痛症。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-n02",
+   "type": "single",
+   "tag": "原發性血小板增多症（ET）與原發性骨髓纖維化（PMF）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "ET 病人血小板 180 萬，反而牙齦出血。原因？",
+   "options": [
+    "後天性 vWD",
+    "血小板功能過強",
+    "DIC",
+    "ITP",
+    "維他命 K 缺乏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。此時 aspirin 可能加重出血。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：也會假性高血鉀。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-n03",
+   "type": "single",
+   "tag": "入口",
+   "sec": 1,
+   "source": "自編",
+   "stem": "甲狀腺亢進病人服用抗甲狀腺藥後 ANC 300、喉嚨痛發燒。處置？",
+   "options": [
+    "停藥、廣效抗生素；之後不要再挑戰",
+    "減量續用",
+    "換 PTU",
+    "只給退燒",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：藥物是最常見可逆原因，停藥 5–7 天恢復。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-n04",
+   "type": "single",
+   "tag": "CML",
+   "sec": 2,
+   "source": "自編",
+   "stem": "CML 病人 TKI 治療中出現 T315I 突變。選擇？",
+   "options": [
+    "Ponatinib 或 asciminib",
+    "Imatinib 加量",
+    "Dasatinib",
+    "Hydroxyurea 即可",
+    "ATRA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：異體移植只在 TKI 失敗或加速、急變期。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-c01",
+   "type": "case",
+   "tag": "入口",
+   "sec": 1,
+   "source": "自編題組",
+   "title": "題組：Hb 很高",
+   "stem": "50 歲男性 Hb 19 g/dL、Hct 58%，抽菸。",
+   "steps": [
+    {
+     "stem": "第一步？",
+     "options": [
+      "排除相對性（脫水），再驗 EPO",
+      "直接放血",
+      "骨髓切片",
+      "開始 hydroxyurea",
+      "驗 BCR::ABL1"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "紅血球多先排除相對性。"
+    },
+    {
+     "stem": "EPO 偏高，最可能？",
+     "options": [
+      "次發性（缺氧、腫瘤）",
+      "PV",
+      "ET",
+      "PMF",
+      "CML"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。PV EPO 低。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "抽菸、睡眠呼吸中止、腎腫瘤。"
+    },
+    {
+     "stem": "若 EPO 低、JAK2 V617F 陽性、脾大，60 歲以下無血栓，治療？",
+     "options": [
+      "放血到 Hct < 45%＋低劑量 aspirin",
+      "Hydroxyurea",
+      "³²P",
+      "Imatinib",
+      "觀察"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。> 60 歲或曾血栓。",
+      "錯。致白血病。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "PV 治療。"
+    }
+   ]
+  },
+  {
+   "id": "myeloproliferative-neoplasms-f01",
+   "type": "flash",
+   "tag": "入口",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "CML 線索？",
+   "back": "白血球極高＋各階段骨髓細胞＋**嗜鹼性球↑**＋**脾大**＋**LAP 低** → t(9;22)／BCR::ABL1。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-f02",
+   "type": "flash",
+   "tag": "CML",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "CML 治療？",
+   "back": "**確診即 TKI**（imatinib；二代 dasatinib、nilotinib）；**T315I → ponatinib、asciminib**；每 3 個月定量 PCR。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-f03",
+   "type": "flash",
+   "tag": "真性紅血球增多症（PV）",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "PV？",
+   "back": "**JAK2 V617F > 95%**、**EPO 低**；臉紅、洗澡後癢、血栓；**放血 Hct < 45%＋aspirin**；> 60 或曾血栓 → hydroxyurea。"
+  },
+  {
+   "id": "myeloproliferative-neoplasms-f04",
+   "type": "flash",
+   "tag": "原發性血小板增多症（ET）與原發性骨髓纖維化（PMF）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "ET 與 PMF？",
+   "back": "**ET**：JAK2、CALR、MPL；排除反應性；> 100 萬 → 後天 vWD。**PMF**：淚滴、巨脾、dry tap；ruxolitinib；移植唯一治癒。"
+  }
+ ]
+}
