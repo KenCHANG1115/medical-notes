@@ -1,0 +1,227 @@
+{
+ "id": "oncall-insomnia-agitation",
+ "note": "oncall-insomnia-agitation",
+ "title": "On Call: 失眠與躁動（要安眠藥、病人很躁動）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-insomnia-agitation-n01",
+   "type": "single",
+   "tag": "SBAR、常見錯誤、情境範例",
+   "sec": 6,
+   "source": "自編",
+   "stem": "78 歲阿公說睡不著、要下床回家、搞不清楚自己在哪裡。最適當？",
+   "options": [
+    "當譫妄：到床邊找原因、非藥物優先，有危險再低劑量 quetiapine 或 haloperidol 0.5 mg",
+    "Zolpidem 10 mg",
+    "Lorazepam 2 mg",
+    "Diphenhydramine",
+    "立刻約束"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。BZD 類會更混亂。",
+    "錯。",
+    "錯。抗膽鹼 → 譫妄。",
+    "錯。約束最後手段。"
+   ],
+   "explain": "考點：失眠 vs 譫妄。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-n02",
+   "type": "single",
+   "tag": "SBAR、常見錯誤、情境範例",
+   "sec": 6,
+   "source": "自編",
+   "stem": "45 歲膽囊術後第 1 天，意識清楚、傷口很痛、睡不著。第一步？",
+   "options": [
+    "先處理疼痛、減少夜間打擾",
+    "直接 haloperidol",
+    "Diphenhydramine",
+    "約束",
+    "Lorazepam IV"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。仍睡不著再 zolpidem 5–10 mg。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：失眠先找原因。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-n03",
+   "type": "single",
+   "tag": "SBAR、常見錯誤、情境範例",
+   "sec": 6,
+   "source": "自編",
+   "stem": "巴金森病阿嬤躁動、幻覺，前一班給過 haloperidol 後更僵硬。處置？",
+   "options": [
+    "不再追加 haloperidol；找原因，必要時低劑量 quetiapine",
+    "再加 haloperidol 5 mg",
+    "Metoclopramide",
+    "約束後不再評估",
+    "Diphenhydramine 大劑量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：巴金森避免 haloperidol。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-n04",
+   "type": "single",
+   "tag": "路 2",
+   "sec": 4,
+   "source": "自編",
+   "stem": "BZD 適合用於哪一種譫妄？",
+   "options": [
+    "酒精或 BZD 戒斷",
+    "一般老人譫妄",
+    "路易氏體失智症",
+    "肝性腦病變",
+    "敗血症相關"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。唯一適合的情況。",
+    "錯。更混亂。",
+    "錯。",
+    "錯。可能誘發。",
+    "錯。"
+   ],
+   "explain": "考點：BZD 角色。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-n05",
+   "type": "single",
+   "tag": "路 2",
+   "sec": 3,
+   "source": "自編",
+   "stem": "關於抗精神病藥用於譫妄，下列何者正確？",
+   "options": [
+    "只用在嚴重躁動、可能傷害自己或別人時；不能治療譫妄本身",
+    "可預防譫妄",
+    "應常規給所有老人",
+    "老人使用不增加死亡率",
+    "首選長期使用"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：抗精神病藥角色。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-n06",
+   "type": "single",
+   "tag": "路 1",
+   "sec": 2,
+   "source": "自編",
+   "stem": "老人失眠應避免的藥物？",
+   "options": [
+    "Diphenhydramine",
+    "Trazodone 25 mg",
+    "Zolpidem 5 mg",
+    "處理疼痛",
+    "把利尿劑改白天"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。抗膽鹼：尿滯留、譫妄。",
+    "可。",
+    "可（低劑量）。",
+    "應做。",
+    "應做。"
+   ],
+   "explain": "考點：老人安眠藥。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-n07",
+   "type": "single",
+   "tag": "路 1",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下列何者用安眠藥／鎮靜劑時最要小心呼吸抑制？",
+   "options": [
+    "已用鴉片類、CO₂ 滯留的 COPD、睡眠呼吸中止",
+    "年輕健康",
+    "只是興奮",
+    "術後第 7 天正常活動",
+    "飯後"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：呼吸抑制。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-n08",
+   "type": "single",
+   "tag": "約束、家屬溝通、白天追蹤",
+   "sec": 5,
+   "source": "自編",
+   "stem": "關於身體約束，下列何者正確？",
+   "options": [
+    "只在威脅自己或他人時使用，並定時重新評估、告知家屬",
+    "第一步就約束",
+    "約束可降低混亂",
+    "約束後不需記錄",
+    "約束比專人陪伴更有效"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。會更混亂。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：約束。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "睡不著先分？",
+   "back": "意識清楚 → 失眠；新的混亂、注意力差、幻覺、拔管路 → 譫妄（不只給安眠藥）。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-f02",
+   "type": "flash",
+   "tag": "路 1",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "失眠 order？",
+   "back": "處理原因（痛、喘、利尿劑白天）；非藥物；zolpidem 5–10 mg；trazodone 25–100 mg；避 diphenhydramine。"
+  },
+  {
+   "id": "oncall-insomnia-agitation-f03",
+   "type": "flash",
+   "tag": "路 2",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "躁動 order？",
+   "back": "老人：quetiapine 12.5–50 mg 或 risperidone 0.25–0.5 mg；嚴重：haloperidol 0.5–5 mg；戒斷：BZD；EPS → benztropine。"
+  }
+ ]
+}

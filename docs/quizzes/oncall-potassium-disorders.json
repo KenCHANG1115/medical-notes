@@ -1,0 +1,275 @@
+{
+ "id": "oncall-potassium-disorders",
+ "note": "oncall-potassium-disorders",
+ "title": "On Call: Potassium Disorders (值班鉀離子異常處置)",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-potassium-disorders-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "接到「K 6.8」的電話，第一件事？",
+   "options": [
+    "STAT 12 導程心電圖",
+    "等重抽結果再說",
+    "先給碳酸氫鈉推注",
+    "明早再處理",
+    "給 KCl"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。心電圖有變化就先治療、不等重抽。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：高鉀第一步。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n02",
+   "type": "single",
+   "tag": "高血鉀",
+   "sec": 2,
+   "source": "自編",
+   "stem": "高血鉀三步驟中，calcium gluconate 的作用？",
+   "options": [
+    "穩住心肌，不會降 K，撐 30–60 分鐘",
+    "把 K 推進細胞",
+    "把 K 排出體外",
+    "降低總鉀量",
+    "治療酸中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。insulin、albuterol。",
+    "錯。binder、利尿、透析。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：穩住 → 推進 → 排出。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n03",
+   "type": "single",
+   "tag": "高血鉀 Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "Insulin 治療高血鉀，下列何者錯誤？",
+   "options": [
+    "只給 D50W 就好",
+    "RI 10 U IV＋D50W 50 mL",
+    "之後 D10W 維持、每小時驗血糖",
+    "血糖 ≥ 250 只給 insulin",
+    "4–6 小時後 K 可能回升"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。高張反而升 K。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：insulin＋葡萄糖。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n04",
+   "type": "single",
+   "tag": "高血鉀 Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "急性高血鉀時碳酸氫鈉的角色（Harrison）？",
+   "options": [
+    "急性處置沒有角色；代謝性酸中毒才以等張慢滴",
+    "首選快速推注",
+    "比鈣劑更快",
+    "取代透析",
+    "一定要給"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。高血鈉、高滲。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：bicarbonate。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n05",
+   "type": "single",
+   "tag": "低血鉀 Order 範本",
+   "sec": 6,
+   "source": "自編",
+   "stem": "KCl 給藥的致命錯誤？",
+   "options": [
+    "IV 推注（IVP）",
+    "加入生理食鹽水滴注",
+    "每 20 mEq 驗 K",
+    "口服 KCl",
+    "中心靜脈 10–20 mEq/h 加心電圖監視"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確（本題答案）**。會心跳停止。",
+    "正確做法。",
+    "正確做法。",
+    "正確做法。",
+    "正確做法。"
+   ],
+   "explain": "考點：KCl 只能滴注。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n06",
+   "type": "single",
+   "tag": "低血鉀",
+   "sec": 5,
+   "source": "自編",
+   "stem": "低血鉀一直補不上去，要想到？",
+   "options": [
+    "低鎂 → 同時補鎂",
+    "高血鈣",
+    "低血糖",
+    "補太多水",
+    "甲狀腺低下"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：補鎂。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n07",
+   "type": "single",
+   "tag": "特殊情境",
+   "sec": 10,
+   "source": "自編",
+   "stem": "DKA insulin 2 小時後 K 從 5.2 掉到 3.1。處置？",
+   "options": [
+    "先補鉀、暫停或調低 insulin，K ≥ 3.3 再恢復",
+    "繼續 insulin 不補鉀",
+    "給碳酸氫鈉",
+    "加大 insulin",
+    "停所有點滴"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DKA 鉀。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n08",
+   "type": "single",
+   "tag": "特殊情境",
+   "sec": 10,
+   "source": "自編",
+   "stem": "用 digoxin 的高血鉀病人需要鈣劑時？",
+   "options": [
+    "稀釋後 20–30 分鐘慢滴",
+    "快速推注",
+    "不可給鈣",
+    "CaCl 周邊推注",
+    "口服鈣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：digoxin 與鈣。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n09",
+   "type": "single",
+   "tag": "低血鉀",
+   "sec": 5,
+   "source": "自編",
+   "stem": "周邊靜脈補 KCl，下列何者正確？",
+   "options": [
+    "用生理食鹽水配、濃度 20–40 mEq/L",
+    "用葡萄糖水配",
+    "濃度越高越好",
+    "可以推注",
+    "不需追蹤 K"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。刺激 insulin → 更低。",
+    "錯。靜脈炎。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：低鉀 IV。"
+  },
+  {
+   "id": "oncall-potassium-disorders-n10",
+   "type": "single",
+   "tag": "特殊情境",
+   "sec": 10,
+   "source": "自編",
+   "stem": "年輕男性突然四肢無力、K 很低、甲狀腺亢進。補鉀原則？",
+   "options": [
+    "少量謹慎，總量不缺，補太猛會反彈高鉀",
+    "大量快速補",
+    "不需處理",
+    "給 insulin",
+    "給利尿劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可考慮 propranolol。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：甲狀腺毒性週期性麻痺。"
+  },
+  {
+   "id": "oncall-potassium-disorders-f01",
+   "type": "flash",
+   "tag": "高血鉀",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "高鉀心電圖？",
+   "back": "5.5–6.5 T 高尖；6.5–7.5 P 消失；7–8 QRS 變寬；> 8 sine wave → VF/asystole；不敏感。"
+  },
+  {
+   "id": "oncall-potassium-disorders-f02",
+   "type": "flash",
+   "tag": "高血鉀 Order 範本",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "高鉀 order？",
+   "back": "Ca gluconate 10% 10 mL IV 2–3 min；RI 10 U＋D50W 50 mL；albuterol 10–20 mg 霧化；SZC/patiromer/PS；furosemide；透析；停含鉀藥。"
+  },
+  {
+   "id": "oncall-potassium-disorders-f03",
+   "type": "flash",
+   "tag": "低血鉀",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "低鉀補法？",
+   "back": "口服 KCl 為主；IV 周邊 20–40 mEq/L、NS 配；K < 2.5 → 中心 10–20 mEq/h＋監視；補鎂；每 20 mEq 驗一次。"
+  }
+ ]
+}

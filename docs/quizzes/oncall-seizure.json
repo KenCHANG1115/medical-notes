@@ -1,0 +1,251 @@
+{
+ "id": "oncall-seizure",
+ "note": "oncall-seizure",
+ "title": "On Call: 抽搐（正在抽、抽完了、癲癇重積）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-seizure-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "癲癇重積狀態的定義（Harrison）？",
+   "options": [
+    "抽搐 > 5 分鐘，或兩次發作之間意識沒恢復",
+    "抽搐 > 30 分鐘",
+    "一天發作 2 次",
+    "抽搐 > 1 分鐘",
+    "發作後嗜睡"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。5 分鐘就要給 BZD。",
+    "錯。舊定義。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：重積定義。"
+  },
+  {
+   "id": "oncall-seizure-n02",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "病人正在抽，電話中交代，下列何者錯誤？",
+   "options": [
+    "往嘴巴塞東西防咬舌",
+    "看時間",
+    "側躺、移開危險物",
+    "給氧、抽吸",
+    "One-touch 血糖"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：抽搐當下。"
+  },
+  {
+   "id": "oncall-seizure-n03",
+   "type": "single",
+   "tag": "時間軸處置",
+   "sec": 1,
+   "source": "自編",
+   "stem": "抽 > 5 分鐘的第一線藥物？",
+   "options": [
+    "Lorazepam 0.1 mg/kg IV 或 midazolam 0.2 mg/kg",
+    "Phenytoin 肌注",
+    "Haloperidol",
+    "Propofol",
+    "等它自己停"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。未停可重複一次。",
+    "錯。不可肌注。",
+    "錯。",
+    "錯。第三線。",
+    "錯。"
+   ],
+   "explain": "考點：第一線 BZD。"
+  },
+  {
+   "id": "oncall-seizure-n04",
+   "type": "single",
+   "tag": "時間軸處置",
+   "sec": 1,
+   "source": "自編",
+   "stem": "BZD 兩次後仍在抽，下一步？",
+   "options": [
+    "靜脈抗癲癇藥負荷（levetiracetam、valproate 或 phenytoin）",
+    "再小劑量 BZD 多次",
+    "觀察",
+    "口服抗癲癇藥",
+    "Haloperidol"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：第二線。"
+  },
+  {
+   "id": "oncall-seizure-n05",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "肺炎用 imipenem、Cr 3.2 的阿嬤抽 1 分鐘已停、叫得醒但混亂。最可能與處置？",
+   "options": [
+    "藥物誘發（carbapenem 累積）：監測、調整抗生素、驗電解質、CT",
+    "立即插管",
+    "馬上 phenytoin 負荷",
+    "腦瘤",
+    "假性發作"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。已停、短暫。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：藥物降低癲癇閾值。"
+  },
+  {
+   "id": "oncall-seizure-n06",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "懷孕 34 週抽搐、血壓 168/110。處置？",
+   "options": [
+    "Magnesium sulfate、控制血壓、立刻找產科",
+    "Phenytoin 單用",
+    "Lorazepam 後回病房",
+    "觀察",
+    "ACEI 降壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。子癲症；驗 HELLP。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：子癲症。"
+  },
+  {
+   "id": "oncall-seizure-n07",
+   "type": "single",
+   "tag": "電話中與床邊",
+   "sec": 2,
+   "source": "自編",
+   "stem": "抽完超過 30 分鐘一直沒醒，要想到？",
+   "options": [
+    "非抽搐性重積 → 腦波",
+    "一定是發作後正常",
+    "假性發作",
+    "睡著了",
+    "低血壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。也想藥物、結構性病灶。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：非抽搐性重積。"
+  },
+  {
+   "id": "oncall-seizure-n08",
+   "type": "single",
+   "tag": "常見錯誤",
+   "sec": 5,
+   "source": "自編",
+   "stem": "Phenytoin 使用的常見錯誤？",
+   "options": [
+    "推太快（心律不整、低血壓）或肌注",
+    "依體重給 20 mg/kg",
+    "心電圖監視",
+    "監測血壓",
+    "驗濃度"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤做法（本題答案）**。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：phenytoin。"
+  },
+  {
+   "id": "oncall-seizure-n09",
+   "type": "single",
+   "tag": "再評估、升級、家屬溝通與白天追蹤",
+   "sec": 4,
+   "source": "自編",
+   "stem": "已知癲癇病人禁食中漏藥後重積，BZD 後停止。接下來？",
+   "options": [
+    "給該抗癲癇藥 IV 負荷並恢復維持劑量",
+    "不需再給藥",
+    "改口服下週再吃",
+    "只觀察",
+    "停所有抗癲癇藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。漏藥是最常見誘因。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：漏藥。"
+  },
+  {
+   "id": "oncall-seizure-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "抽搐當下？",
+   "back": "看時間、側躺、不塞嘴、不壓制、給氧抽吸、血糖、BZD 與通路。"
+  },
+  {
+   "id": "oncall-seizure-f02",
+   "type": "flash",
+   "tag": "時間軸處置",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "重積時間軸？",
+   "back": "0–5 min ABC＋血糖＋抽血；5 min BZD（可重複）；仍抽 → IV ASM 負荷；再抽 → 插管、麻醉藥、加護、EEG。"
+  },
+  {
+   "id": "oncall-seizure-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "特殊情況？",
+   "back": "子癲症 → MgSO₄；酒精戒斷 → BZD＋thiamine；藥物（carbapenem、tramadol）→ 停藥；低血糖 → 給糖。"
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "oncall-dyspnea-hypoxemia",
+ "note": "oncall-dyspnea-hypoxemia",
+ "title": "On Call: 喘與血氧下降（呼吸急促、SpO₂ 掉）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-dyspnea-hypoxemia-n01",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "COPD 阿伯 SpO₂ 84%，護理師把氧氣開到 10 L 面罩，他越來越睏。處置？",
+   "options": [
+    "STAT ABG、改 Venturi 目標 88–92%，高碳酸酸血症且清醒 → BiPAP",
+    "再加氧到 15 L",
+    "給 BZD 讓他休息",
+    "關掉氧氣",
+    "等早上"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。缺氧比高碳酸更快致命。",
+    "錯。"
+   ],
+   "explain": "考點：CO₂ 滯留。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n02",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "術後第 4 天突然喘、SpO₂ 88%、心跳 125、肺部乾淨。最優先？",
+   "options": [
+    "肺栓塞：CTPA；高度懷疑且無出血禁忌 → 先抗凝",
+    "焦慮，給 BZD",
+    "肺水腫，利尿",
+    "肺炎，抗生素即可",
+    "氣喘，霧化"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。術後出血風險與外科討論。",
+    "錯。焦慮是排除診斷。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肺部乾淨的低血氧。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n03",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "剛放完中心靜脈導管，喘、右側呼吸音很小、血壓 82/50。處置？",
+   "options": [
+    "張力性氣胸：立即針刺減壓，不等 X 光",
+    "先照 X 光確認",
+    "Furosemide",
+    "CTPA",
+    "霧化"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：張力性氣胸。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n04",
+   "type": "single",
+   "tag": "交班範本、常見錯誤",
+   "sec": 5,
+   "source": "自編",
+   "stem": "心衰竭病人兩側囉音、頸靜脈怒張、今天輸入 2,800 輸出 900、血壓 156/90。處置？",
+   "options": [
+    "坐起、給氧、NTG 舌下、IV furosemide，考慮 NIV",
+    "再輸 1 L 生理食鹽水",
+    "抗生素",
+    "抗凝",
+    "針刺減壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。急性肺水腫。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急性肺水腫。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n05",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "NIV（BiPAP）的禁忌？",
+   "options": [
+    "休克、昏迷、分泌物多、無法保護呼吸道",
+    "COPD 高碳酸血症清醒病人",
+    "急性心因性肺水腫",
+    "輕度喘",
+    "血壓正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確** → 插管。",
+    "錯。是適應症。",
+    "錯。是適應症。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：NIV。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n06",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "COPD 急性惡化的類固醇？",
+   "options": [
+    "Prednisone 40 mg 口服 × 5 天",
+    "Prednisone 1 mg/kg × 1 個月",
+    "不建議類固醇",
+    "只用吸入類固醇",
+    "Dexamethasone 20 mg × 14 天"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：COPD 惡化。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n07",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "給氧目標 SpO₂？",
+   "options": [
+    "一般 ≥ 94%；COPD 或 CO₂ 滯留 88–92%",
+    "一律 100%",
+    "一律 85%",
+    "COPD ≥ 98%",
+    "一般 80–85%"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：給氧目標。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n08",
+   "type": "single",
+   "tag": "床邊評估",
+   "sec": 2,
+   "source": "自編",
+   "stem": "喘鳴音（stridor）、嘴唇腫、蕁麻疹、剛用新抗生素。處置？",
+   "options": [
+    "Epinephrine IM、停藥、找麻醉科準備呼吸道",
+    "霧化 β2 致效劑即可",
+    "Furosemide",
+    "抗凝",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。上呼吸道阻塞、過敏性休克。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：過敏性休克。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-n09",
+   "type": "single",
+   "tag": "延伸與相關筆記",
+   "sec": 7,
+   "source": "自編",
+   "stem": "A-a gradient 正常 + PaCO₂ 高，代表？",
+   "options": [
+    "換氣不足（藥物、神經肌肉）",
+    "分流",
+    "V/Q 不配合",
+    "肺栓塞",
+    "ARDS"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。naloxone、NIV。",
+    "錯。A-a 增加、給氧無效。",
+    "錯。A-a 增加。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：低血氧機轉。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "喘先做？",
+   "back": "給氧（COPD 88–92%、其他 ≥ 94%）、坐起、確認探頭；ABG、CXR、ECG；I/O；停鴉片與鎮靜下一劑。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-f02",
+   "type": "flash",
+   "tag": "床邊評估",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "聽診分五路？",
+   "back": "Wheeze → COPD/氣喘；兩側囉音＋JVP → 肺水腫；局部囉音發燒 → 肺炎；單側消失 → 氣胸、積水、痰塞；乾淨 → PE；stridor → 上呼吸道、過敏。"
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "PE 抗凝？",
+   "back": "UFH 80 U/kg bolus＋18 U/kg/h 或 enoxaparin 1 mg/kg q12h；休克 → 溶栓（tPA 100 mg/2 h）。"
+  }
+ ]
+}

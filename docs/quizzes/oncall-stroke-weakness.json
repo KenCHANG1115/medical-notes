@@ -1,0 +1,251 @@
+{
+ "id": "oncall-stroke-weakness",
+ "note": "oncall-stroke-weakness",
+ "title": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-stroke-weakness-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "病人突然一邊無力、講話不清楚，電話中第一件要記下的？",
+   "options": [
+    "最後一次被看到正常的時間（睡醒發現以入睡時間計）",
+    "發現的時間",
+    "家屬聯絡電話",
+    "上次排便",
+    "體重"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。決定時間窗。",
+    "錯。不是發作時間。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：last known well。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n02",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "疑似中風，CT 之前下列何者錯誤？",
+   "options": [
+    "先給 aspirin",
+    "驗指尖血糖",
+    "NPO",
+    "暫停抗凝",
+    "通知神經科"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。出血會致命。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：CT 前不給抗血栓。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n03",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 4,
+   "source": "自編",
+   "stem": "Alteplase 劑量？",
+   "options": [
+    "0.9 mg/kg（最多 90 mg），10% 推注、其餘 60 分鐘",
+    "0.25 mg/kg 一次推注",
+    "1 mg/kg 全推",
+    "100 mg 2 小時",
+    "0.6 mg/kg"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。是 tenecteplase。",
+    "錯。",
+    "錯。PE 溶栓。",
+    "錯。"
+   ],
+   "explain": "考點：rtPA。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n04",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 9,
+   "source": "自編",
+   "stem": "膝關節置換術後第 3 天急性左側無力。關於血栓溶解？",
+   "options": [
+    "14 天內大手術是禁忌；CTA 有大血管阻塞 → 評估取栓",
+    "立刻打 rtPA",
+    "術後可以打",
+    "直接給抗凝",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：禁忌。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n05",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 4,
+   "source": "自編",
+   "stem": "缺血性中風、不打血栓溶解劑，血壓 200/110。處置？",
+   "options": [
+    "容許性高血壓，> 220/120 才降",
+    "降到 140/90",
+    "降到 120/80",
+    "Nitroprusside",
+    "舌下 nifedipine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。缺血半影區靠血壓灌流。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：容許性高血壓。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n06",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 9,
+   "source": "自編",
+   "stem": "吃 warfarin 的病人頭痛、嘔吐、意識變差，CT 腦出血。下列何者正確？",
+   "options": [
+    "4 因子 PCC＋維生素 K、SBP 目標約 140",
+    "輸 FFP 優於 PCC",
+    "給類固醇降腦壓",
+    "腰椎穿刺",
+    "輸血小板"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。PCC 快、量少。",
+    "錯。",
+    "錯。可誘發腦疝。",
+    "錯。"
+   ],
+   "explain": "考點：抗凝相關 ICH。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n07",
+   "type": "single",
+   "tag": "顱內壓上升與腦疝",
+   "sec": 6,
+   "source": "自編",
+   "stem": "腦疝警訊下列何者「不」包括？",
+   "options": [
+    "心跳加快、血壓下降",
+    "意識逐漸變差",
+    "單側瞳孔放大",
+    "頭痛加劇、反覆嘔吐",
+    "血壓升高、心跳變慢"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確（本題答案）**。Cushing 是血壓升、心跳慢。",
+    "是。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：顱內壓上升。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n08",
+   "type": "single",
+   "tag": "顱內壓上升與腦疝",
+   "sec": 6,
+   "source": "自編",
+   "stem": "關於降顱內壓，下列何者正確？",
+   "options": [
+    "過度換氣只能短暫使用（橋接）",
+    "中風水腫用 dexamethasone",
+    "過度換氣長期使用",
+    "床頭放平",
+    "Mannitol 不需監測滲透壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只用於腫瘤、膿瘍。",
+    "錯。",
+    "錯。抬高。",
+    "錯。< 320。"
+   ],
+   "explain": "考點：ICP 處置。"
+  },
+  {
+   "id": "oncall-stroke-weakness-n09",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 9,
+   "source": "自編",
+   "stem": "右手沒力、血糖 38。處置？",
+   "options": [
+    "IV 葡萄糖後 15–30 分鐘重新檢查；沒恢復仍當中風",
+    "直接 rtPA",
+    "不需處理",
+    "給 aspirin",
+    "只驗 HbA1c"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：中風擬態。"
+  },
+  {
+   "id": "oncall-stroke-weakness-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "中風電話中？",
+   "back": "Last known well；血糖；生命徵象、NPO；啟動中風流程、STAT CT；暫停抗凝與抗血小板等 CT。"
+  },
+  {
+   "id": "oncall-stroke-weakness-f02",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "血栓溶解？",
+   "back": "≤ 4.5 h；alteplase 0.9 mg/kg 或 tenecteplase 0.25 mg/kg；打前 < 185/110、打後 ≤ 180/105；24 h 內不給其他抗血栓藥；取栓 6–24 h。"
+  },
+  {
+   "id": "oncall-stroke-weakness-f03",
+   "type": "flash",
+   "tag": "Order 範本：腦出血",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "ICH？",
+   "back": "SBP 約 140；warfarin → PCC＋Vit K；dabigatran → idarucizumab；Xa → andexanet；血小板 < 5 萬才輸；不 LP、不類固醇。"
+  }
+ ]
+}

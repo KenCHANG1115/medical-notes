@@ -1387,6 +1387,50 @@
    }
   },
   {
+   "id": "confusion-decreased-consciousness",
+   "note": "confusion-decreased-consciousness",
+   "title": "Confusion / Decreased Level of Consciousness (意識不清)",
+   "counts": {
+    "fc": 0,
+    "single": 11,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "oncall-potassium-disorders",
+   "note": "oncall-potassium-disorders",
+   "title": "On Call: Potassium Disorders (值班鉀離子異常處置)",
+   "counts": {
+    "fc": 0,
+    "single": 10,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-fever",
+   "note": "oncall-fever",
+   "title": "On Call: 發燒（住院病人發燒、敗血症、嗜中性球低下發燒）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-dyspnea-hypoxemia",
+   "note": "oncall-dyspnea-hypoxemia",
+   "title": "On Call: 喘與血氧下降（呼吸急促、SpO₂ 掉）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",
@@ -1412,6 +1456,17 @@
    "id": "oncall-glucose",
    "note": "oncall-glucose",
    "title": "On Call: 血糖異常（低血糖、住院高血糖、DKA／HHS）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-seizure",
+   "note": "oncall-seizure",
+   "title": "On Call: 抽搐（正在抽、抽完了、癲癇重積）",
    "counts": {
     "fc": 0,
     "single": 9,
@@ -1519,6 +1574,17 @@
    }
   },
   {
+   "id": "oncall-insomnia-agitation",
+   "note": "oncall-insomnia-agitation",
+   "title": "On Call: 失眠與躁動（要安眠藥、病人很躁動）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
    "id": "oncall-nausea-vomiting",
    "note": "oncall-nausea-vomiting",
    "title": "On Call: 噁心嘔吐（先找原因，再選止吐藥）",
@@ -1536,6 +1602,28 @@
    "counts": {
     "fc": 0,
     "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-dizziness",
+   "note": "oncall-dizziness",
+   "title": "On Call: 頭暈與眩暈（先排除危險的，再分周邊與中樞）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-stroke-weakness",
+   "note": "oncall-stroke-weakness",
+   "title": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
     "case": 0,
     "flash": 3
    }
