@@ -1,0 +1,399 @@
+{
+ "id": "rheum-spa",
+ "note": "rheum-spa",
+ "title": "Spondyloarthritis：僵直性脊椎炎、乾癬性關節炎與反應性關節炎",
+ "version": 1,
+ "questions": [
+  {
+   "id": "rheum-spa-fc1",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 100 年",
+   "stem": "下列風濕病主要侵犯的組織之解剖構造配對中，哪一項錯誤？",
+   "options": [
+    "RA—synovium",
+    "AS—bony end plate",
+    "OA—cartilage",
+    "Gout—joint space"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。AS 是肌腱附著點炎。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：各病主要侵犯構造。"
+  },
+  {
+   "id": "rheum-spa-fc2",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "目前認為脊椎關節炎最起始之病灶為何處？",
+   "options": [
+    "軟骨",
+    "肌腱附著點",
+    "硬骨",
+    "滑膜"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：enthesitis。"
+  },
+  {
+   "id": "rheum-spa-fc3",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "有關僵直性脊椎炎的治療，下列何者正確？",
+   "options": [
+    "sulfasalazine 對脊椎發炎比較有效",
+    "anti-TNF 只對周邊關節炎有效，對脊椎發炎沒有明顯幫助",
+    "NSAID 是第一線藥物",
+    "MTX 對於輔助 anti-TNF 治療 AS 很重要，最好每個病人都要併用"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。SSZ 對周邊關節較有效。",
+    "錯。對脊椎也有效。",
+    "**正確**。",
+    "錯。併用 MTX 無額外好處。"
+   ],
+   "explain": "考點：AS 治療。"
+  },
+  {
+   "id": "rheum-spa-fc4",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "有關僵直性脊椎炎，下列敘述何者正確？",
+   "options": [
+    "HLA-B27 陰性就不是 AS",
+    "結膜炎是 AS 常見的眼睛表現",
+    "AS 病人大多數是 HLA-B27 陽性",
+    "AS 病人女性比較多"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。是葡萄膜炎。",
+    "**正確**。",
+    "錯。男性較多。"
+   ],
+   "explain": "考點：AS。"
+  },
+  {
+   "id": "rheum-spa-fc5",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "下列何種發現對診斷 ankylosing spondylitis 最有幫助？",
+   "options": [
+    "positive HLA-B27",
+    "老年人下背痛病史",
+    "胸廓擴張時疼痛",
+    "X 光雙側對稱性薦腸關節炎"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：薦腸關節炎。"
+  },
+  {
+   "id": "rheum-spa-fc7",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "罹患僵直性脊椎炎的患者突覺左眼腫脹、怕光及視力模糊，首選治療藥物？",
+   "options": [
+    "methotrexate",
+    "hydroxychloroquine",
+    "local glucocorticoid",
+    "azathioprine"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。急性前葡萄膜炎。",
+    "錯。"
+   ],
+   "explain": "考點：AS 眼睛。"
+  },
+  {
+   "id": "rheum-spa-fc8",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "55 歲男性下背痛伴隨晨間僵硬（> 30 分鐘）兩年，骨盆 X 光無明顯異常，曾有左跟腱發炎病史。最可能的疾病？",
+   "options": [
+    "僵直性脊椎炎",
+    "中軸脊椎關節炎",
+    "退化性關節炎",
+    "乾癬性關節炎"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。X 光沒有薦腸關節炎。",
+    "**正確**。非放射學型 axSpA。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：nr-axSpA。"
+  },
+  {
+   "id": "rheum-spa-fc9",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "22 歲男性右膝關節腫痛一個多月，半年來常睡到下半夜因下背痠痛醒來，上星期突然眼痛、視力模糊，診斷為葡萄膜炎。下列哪一種檢查對診斷最有幫助？",
+   "options": [
+    "骨盆腔 X 光",
+    "右膝 X 光",
+    "RF 與 ANA",
+    "右膝關節液檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。看薦腸關節。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：發炎性下背痛＋葡萄膜炎。"
+  },
+  {
+   "id": "rheum-spa-fc10",
+   "type": "single",
+   "tag": "乾癬性關節炎與反應性關節炎（peripheral SpA）",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "35 歲病人兩天尿道分泌物與灼熱痛，診斷 nongonococcal urethritis；治癒約四週後出現膝、踝和薦椎部關節炎，同時有結膜炎與葡萄膜炎、手掌與腳部丘疹。下列敘述何者錯誤？",
+   "options": [
+    "病人發生葡萄球菌心內膜炎和化膿性關節炎",
+    "病人發生 reactive arthritis",
+    "先前的尿道炎與後續病症最可能和 Chlamydia trachomatis 相關",
+    "發生這些併發症的病人超過 80% 帶有 HLA-B27"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：反應性關節炎。"
+  },
+  {
+   "id": "rheum-spa-fc11",
+   "type": "single",
+   "tag": "乾癬性關節炎與反應性關節炎（peripheral SpA）",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "乾癬病人較常出現下列何種基因？",
+   "options": [
+    "HLA-A2",
+    "HLA-B27",
+    "HLA-Cw*06",
+    "HLA-DR4"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：乾癬 HLA。"
+  },
+  {
+   "id": "rheum-spa-fc12",
+   "type": "single",
+   "tag": "乾癬性關節炎與反應性關節炎（peripheral SpA）",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "61 歲乾癬病患，7 年後兩側手指逐漸腫脹如香腸指，遠端指間關節發炎，指甲變厚易脆。最可能的診斷？",
+   "options": [
+    "osteoarthritis",
+    "rheumatoid arthritis",
+    "fungal infection",
+    "psoriatic arthritis"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。香腸指、DIP、指甲。"
+   ],
+   "explain": "考點：乾癬性關節炎。"
+  },
+  {
+   "id": "rheum-spa-fc13",
+   "type": "single",
+   "tag": "乾癬性關節炎與反應性關節炎（peripheral SpA）",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "30 歲男病人左手第 2、3 指及右手第 3、4 指遠端指間關節紅腫熱痛 3 星期，兩側下肢皮膚出現許多突出會脫屑的紅疹塊。最可能的診斷？",
+   "options": [
+    "類風濕性關節炎",
+    "細菌性關節炎",
+    "SLE",
+    "乾癬性關節炎"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：DIP＋乾癬。"
+  },
+  {
+   "id": "rheum-spa-fc15",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "超音波最適合用來診斷下列何種肌肉骨骼疾病？",
+   "options": [
+    "轉移性骨病灶",
+    "慢性骨感染",
+    "缺血性骨壞死",
+    "腱鞘炎"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：超音波對骨頭穿透力不佳。"
+  },
+  {
+   "id": "rheum-spa-n01",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "（改寫自 FC 106 年）HLA-B27 陽性者大約多少比例會發生 axial SpA？",
+   "options": [
+    "約 5%",
+    "約 20%",
+    "約 50%",
+    "約 80%",
+    "幾乎全部"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：B27 陽性不等於 AS。"
+  },
+  {
+   "id": "rheum-spa-n02",
+   "type": "single",
+   "tag": "乾癬性關節炎與反應性關節炎（peripheral SpA）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 104 年）風濕病與眼病變的配對，何者正確？",
+   "options": [
+    "RA—鞏膜炎",
+    "AS—雙側慢性後段葡萄膜炎",
+    "ReA—視神經炎",
+    "Behçet—乾眼",
+    "PsA—急性前段單側"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。AS 急性前段單側。",
+    "錯。ReA 結膜炎。",
+    "錯。Behçet 全葡萄膜炎。",
+    "錯。PsA 雙側慢性後段。"
+   ],
+   "explain": "考點：FC 講義眼病變。"
+  },
+  {
+   "id": "rheum-spa-i01",
+   "type": "single",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖骨盆 X 光雙側薦腸關節硬化與侵蝕、頸椎韌帶骨贅。最可能？",
+   "options": [
+    "僵直性脊椎炎（放射學型 axSpA）",
+    "RA",
+    "OA",
+    "痛風",
+    "乾燥症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：axSpA 影像。",
+   "img": [
+    {
+     "src": "figures/rheum/h374-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-spa-f01",
+   "type": "flash",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "AS？",
+   "back": "年輕男性、發炎性下背痛、肌腱附著點炎、HLA-B27；X 光雙側薦腸關節炎；NSAID → anti-TNF。"
+  },
+  {
+   "id": "rheum-spa-f02",
+   "type": "flash",
+   "tag": "總論與僵直性脊椎炎（axial SpA）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "AS 眼睛？",
+   "back": "急性前葡萄膜炎 → 局部類固醇。"
+  },
+  {
+   "id": "rheum-spa-f03",
+   "type": "flash",
+   "tag": "乾癬性關節炎與反應性關節炎（peripheral SpA）",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "PsA vs ReA？",
+   "back": "PsA：DIP、香腸指、指甲、HLA-Cw6；ReA：尿道或腸道感染後、結膜炎、B27。"
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "id": "rheum-allergy-immunology",
+ "note": "rheum-allergy-immunology",
+ "title": "Allergy & Immunology：蕁麻疹、血管性水腫、過敏、自體免疫與免疫缺陷",
+ "version": 1,
+ "questions": [
+  {
+   "id": "rheum-allergy-immunology-fc1",
+   "type": "single",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "小李是計程車司機，近 6 個月每到傍晚身上就出現奇癢的膨疹；驗血沒有發現特別疾病，也沒有驗到過敏原。治療下列何者最適當？",
+   "options": [
+    "desloratadine 5 mg daily",
+    "diphenhydramine 50 mg q6h daily",
+    "prednisolone 0.5 mg/kg daily",
+    "topical clobetasol as-needed"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。第二代 H1 抗組織胺。",
+    "錯。第一代鎮靜。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：慢性蕁麻疹。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc2",
+   "type": "single",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "17 歲反覆紅斑膨疹，抗組織胺有效但無法根除。下列哪一種檢查對病因追查最有幫助？",
+   "options": [
+    "血清補體",
+    "嗜酸性球總數",
+    "allergen-specific IgE titer",
+    "血清冷凝球蛋白"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確（FC 答案）**。",
+    "錯。"
+   ],
+   "explain": "考點：FC 註記：現在認為 IgG 抗 FcεRIα 自體抗體是慢性蕁麻疹主因，特異性 IgE 供參考。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc3",
+   "type": "single",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "下列有關治療 urticaria/angioedema 的描述，何者最為正確？（B 選項 OCR 不清）",
+   "options": [
+    "局部類固醇對急性蕁麻疹最有效",
+    "H2 抗組織胺單用是首選",
+    "全身類固醇對慢性蕁麻疹最有效",
+    "持續性蕁麻疹性血管炎可用 hydroxychloroquine 輔助"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。主要用口服抗組織胺。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：蕁麻疹治療。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc5",
+   "type": "single",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "FC 93 年",
+   "stem": "遺傳性血管性水腫是由於缺乏下列何者所致？",
+   "options": [
+    "C1 inhibitor",
+    "C3 inhibitor",
+    "C4 inhibitor",
+    "C5 inhibitor"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HAE。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc6",
+   "type": "single",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "34 歲陳女士多次不明原因 laryngeal edema 掛急診，其中一次嚴重到無法插管；從小多次因嚴重腹痛合併腹水住院但找不到原因，常臉、手掌、腳掌突然腫起；發作時從無蕁麻疹，也找不到過敏原。下列處置何者對病情最沒有幫助？",
+   "options": [
+    "驗血中 C4",
+    "驗 C1 esterase inhibitor",
+    "驗 total IgE",
+    "給予 danazol"
+   ],
+   "answer": 2,
+   "why": [
+    "有幫助。C4 低。",
+    "有幫助。",
+    "**最沒有幫助（本題答案）**。",
+    "有幫助。增加 C1-INH 製造。"
+   ],
+   "explain": "考點：HAE 無蕁麻疹。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc7",
+   "type": "single",
+   "tag": "過敏性鼻炎與全身性過敏",
+   "sec": 2,
+   "source": "FC 94 年",
+   "stem": "對一位罹患多年鼻炎的患者，下列哪一項檢查結果有助於診斷為過敏性鼻炎？",
+   "options": [
+    "鼻液中有 mast cell",
+    "單株性高免疫球蛋白血症",
+    "ANA 陽性",
+    "即時型皮內注射陽性"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：過敏性鼻炎。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc8",
+   "type": "single",
+   "tag": "過敏性鼻炎與全身性過敏",
+   "sec": 2,
+   "source": "FC 94 年",
+   "stem": "20 歲女性有過敏性鼻炎病史，每到冬天尤其半夜至清晨易咳嗽，最可能的診斷？",
+   "options": [
+    "氣喘",
+    "COPD",
+    "心臟衰竭",
+    "支氣管擴張症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。夜間咳嗽。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：氣喘。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc9",
+   "type": "single",
+   "tag": "自體免疫與 HLA",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "下列哪一種自體免疫組織傷害主要是由自體反應性 T 淋巴球所引起？",
+   "options": [
+    "第一型糖尿病",
+    "重症肌無力",
+    "Goodpasture's syndrome",
+    "Graves' disease"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。抗體。",
+    "錯。抗體。",
+    "錯。抗體。"
+   ],
+   "explain": "考點：T 細胞媒介自體免疫。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc10",
+   "type": "single",
+   "tag": "自體免疫與 HLA",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "下列有關自體免疫疾病及其自體抗原的配對中，何者最為正確？",
+   "options": [
+    "multiple sclerosis—myelin basic protein",
+    "RA—F-actin",
+    "autoimmune hepatitis—collagen type II",
+    "Sjögren's—deoxyribonucleoprotein"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：自體抗原。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc11",
+   "type": "single",
+   "tag": "自體免疫與 HLA",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "下列有關自體免疫疾病與 HLA 的配對中，何者相關性最高？",
+   "options": [
+    "SLE—HLA-A8",
+    "RA—HLA-DR4",
+    "Behçet—HLA-C51",
+    "chronic active hepatitis—HLA-B27"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。是 B51。",
+    "錯。"
+   ],
+   "explain": "考點：HLA。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc12",
+   "type": "single",
+   "tag": "自體免疫與 HLA",
+   "sec": 3,
+   "source": "FC 101 年",
+   "stem": "風濕及免疫疾病的致病機轉與免疫遺傳學有關，下列相關性何者最為強烈？",
+   "options": [
+    "SLE 與 HLA-DR2",
+    "AS 與 HLA-B2704",
+    "Behçet 與 HLA-B51",
+    "Graves 與 HLA-B8",
+    "chronic active hepatitis 與 DR3"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Behçet–B51。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc13",
+   "type": "single",
+   "tag": "免疫學基礎與免疫缺陷",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "病人出現下列何種感染時，最應考慮補體系統缺損？",
+   "options": [
+    "反覆分枝桿菌感染",
+    "反覆奈瑟氏菌感染",
+    "帶狀疱疹",
+    "葡萄球菌感染"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。終端補體缺陷。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：補體缺損。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc14",
+   "type": "single",
+   "tag": "免疫學基礎與免疫缺陷",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "有關 T 淋巴球的敘述，下列何者正確？",
+   "options": [
+    "活化的 CD8 T 細胞可分化成分泌細胞激素的 Th1 或 Th2 細胞",
+    "宿主對抗結核菌感染，CD4 T 細胞的活化和增生最重要",
+    "Th1 主要製造 IFN-γ 以及 IL-4 和 IL-5",
+    "Th2 主要製造 IL-2、IL-10 和 IL-13"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。是 CD4。",
+    "**正確**。",
+    "錯。IL-4、IL-5 是 Th2。",
+    "錯。IL-2 是 Th1。"
+   ],
+   "explain": "考點：T 細胞。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc15",
+   "type": "single",
+   "tag": "免疫學基礎與免疫缺陷",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "病人有 interferon-γ/interleukin-12 pathway 缺陷，較易罹患一些特殊感染，下列何者除外？",
+   "options": [
+    "non-tuberculous mycobacteria",
+    "Mycobacterium tuberculosis",
+    "Listeria monocytogenes",
+    "Pseudomonas aeruginosa"
+   ],
+   "answer": 3,
+   "why": [
+    "易感。",
+    "易感。",
+    "易感。",
+    "**除外（本題答案）**。"
+   ],
+   "explain": "考點：IFN-γ/IL-12 清除細胞內微生物。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc16",
+   "type": "single",
+   "tag": "免疫學基礎與免疫缺陷",
+   "sec": 4,
+   "source": "FC 92 年",
+   "stem": "下列何者為第二型輔助 T 細胞（Th2）產生之細胞激素？",
+   "options": [
+    "IFN-γ",
+    "IL-10",
+    "IL-12",
+    "TNF-β"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Th2 細胞激素。"
+  },
+  {
+   "id": "rheum-allergy-immunology-fc17",
+   "type": "single",
+   "tag": "免疫學基礎與免疫缺陷",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "關於 IgG4-related disease 的描述，下列何者最適當？",
+   "options": [
+    "可侵犯眼部造成 periocular tissue swelling，可能合併 allergy 和 eosinophilia",
+    "主要病理特點為 IgG4 在組織血管內沉積，但不會看到 B 淋巴球浸潤",
+    "大於 90% 病人血中 IgG4 上升，且濃度與嚴重度成正相關",
+    "大量 IgG4 在組織活化 T 淋巴球，常造成急性器官破壞而應給大量 steroid"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。有淋巴漿細胞浸潤。",
+    "錯。只有 60–70%。",
+    "錯。中等劑量類固醇。"
+   ],
+   "explain": "考點：IgG4-RD。"
+  },
+  {
+   "id": "rheum-allergy-immunology-n01",
+   "type": "single",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "自編",
+   "stem": "（改寫自 FC 103 年）食物引起的蕁麻疹主要機轉？",
+   "options": [
+    "IgE-dependent",
+    "bradykinin-mediated",
+    "immune complex-mediated",
+    "T 細胞延遲型",
+    "補體缺損"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。ACEI、HAE。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：蕁麻疹機轉。"
+  },
+  {
+   "id": "rheum-allergy-immunology-f01",
+   "type": "flash",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "蕁麻疹？",
+   "back": "第二代 H1 抗組織胺首選；慢性多為自體抗體。"
+  },
+  {
+   "id": "rheum-allergy-immunology-f02",
+   "type": "flash",
+   "tag": "蕁麻疹與血管性水腫",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "HAE？",
+   "back": "C1-INH 缺乏、C4 低、無蕁麻疹、腹痛、喉頭水腫；bradykinin；danazol。"
+  },
+  {
+   "id": "rheum-allergy-immunology-f03",
+   "type": "flash",
+   "tag": "自體免疫與 HLA",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "HLA？",
+   "back": "RA–DR4、Behçet–B51、AS–B27、乾燥症–DR3、乾癬–Cw6。"
+  },
+  {
+   "id": "rheum-allergy-immunology-f04",
+   "type": "flash",
+   "tag": "免疫學基礎與免疫缺陷",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "免疫缺陷？",
+   "back": "奈瑟氏菌 → 終端補體；IFN-γ/IL-12 → 分枝桿菌、沙門氏、Listeria；IgG4-RD 中等劑量類固醇。"
+  }
+ ]
+}

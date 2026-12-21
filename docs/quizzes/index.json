@@ -1308,6 +1308,83 @@
     "case": 0,
     "flash": 3
    }
+  },
+  {
+   "id": "rheum-sle-aps",
+   "note": "rheum-sle-aps",
+   "title": "SLE & APS：紅斑性狼瘡與抗磷脂症候群",
+   "counts": {
+    "fc": 20,
+    "single": 23,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "rheum-ra",
+   "note": "rheum-ra",
+   "title": "Rheumatoid Arthritis：類風濕性關節炎",
+   "counts": {
+    "fc": 13,
+    "single": 16,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "rheum-other-ctd",
+   "note": "rheum-other-ctd",
+   "title": "Other CTD：乾燥症、全身性硬化症、皮肌炎／多發性肌炎與 MCTD",
+   "counts": {
+    "fc": 20,
+    "single": 23,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "rheum-vasculitis",
+   "note": "rheum-vasculitis",
+   "title": "Vasculitis：血管炎（大、中、小血管、ANCA 相關與 Behçet）",
+   "counts": {
+    "fc": 15,
+    "single": 18,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "rheum-spa",
+   "note": "rheum-spa",
+   "title": "Spondyloarthritis：僵直性脊椎炎、乾癬性關節炎與反應性關節炎",
+   "counts": {
+    "fc": 13,
+    "single": 16,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "rheum-arthritis-crystal",
+   "note": "rheum-arthritis-crystal",
+   "title": "Arthritis：關節炎鑑別、退化性關節炎、痛風、CPPD 與感染性關節炎",
+   "counts": {
+    "fc": 17,
+    "single": 18,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "rheum-allergy-immunology",
+   "note": "rheum-allergy-immunology",
+   "title": "Allergy & Immunology：蕁麻疹、血管性水腫、過敏、自體免疫與免疫缺陷",
+   "counts": {
+    "fc": 16,
+    "single": 17,
+    "case": 0,
+    "flash": 4
+   }
   }
  ]
 }

@@ -1,0 +1,458 @@
+{
+ "id": "rheum-vasculitis",
+ "note": "rheum-vasculitis",
+ "title": "Vasculitis：血管炎（大、中、小血管、ANCA 相關與 Behçet）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "rheum-vasculitis-fc1",
+   "type": "single",
+   "tag": "總論、分類與 ANCA",
+   "sec": 1,
+   "source": "FC 101 年",
+   "stem": "Anti-neutrophil cytoplasmic antibodies 最常出現在哪種疾病？",
+   "options": [
+    "Wegener's granulomatosis",
+    "Behçet's disease",
+    "rheumatoid arthritis",
+    "Sjögren's syndrome"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。GPA。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ANCA。"
+  },
+  {
+   "id": "rheum-vasculitis-fc2",
+   "type": "single",
+   "tag": "總論、分類與 ANCA",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "下列何種血管炎患者的血清會出現 antineutrophil cytoplasmic antibodies（ANCA）？",
+   "options": [
+    "serum sickness",
+    "Kawasaki disease",
+    "granulomatosis with polyangiitis",
+    "結締組織病相關血管炎"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。cANCA。",
+    "錯。"
+   ],
+   "explain": "考點：ANCA 相關血管炎。"
+  },
+  {
+   "id": "rheum-vasculitis-fc3",
+   "type": "single",
+   "tag": "總論、分類與 ANCA",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "Cytoplasmic ANCA 在下列哪一種全身性血管炎中出現的百分比最高？",
+   "options": [
+    "polyarteritis nodosa",
+    "Wegener's granulomatosis",
+    "Goodpasture's syndrome",
+    "Takayasu's arteritis"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。anti-GBM。",
+    "錯。"
+   ],
+   "explain": "考點：cANCA。"
+  },
+  {
+   "id": "rheum-vasculitis-fc4",
+   "type": "single",
+   "tag": "總論、分類與 ANCA",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "18 歲男性 10 天前喉嚨痛（當時 Cr 1.0），最近 4 天發燒、高血壓、少尿、水腫、運動性呼吸困難；Cr 1.6、補體明顯下降、尿 RBC 25–40/HPF、紅血球圓柱 (+)、蛋白 1+。最不可能的診斷？",
+   "options": [
+    "鏈球菌感染後腎絲球腎炎",
+    "Wegener's granulomatosis",
+    "狼瘡腎炎",
+    "感染性心內膜炎"
+   ],
+   "answer": 1,
+   "why": [
+    "可能。",
+    "**最不可能（本題答案）**。pauci-immune、不消耗補體。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：低補體腎炎。"
+  },
+  {
+   "id": "rheum-vasculitis-fc5",
+   "type": "single",
+   "tag": "大血管炎",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關 giant cell arteritis，下列敘述何者最適當？",
+   "options": [
+    "大多發生在 < 50 歲病人",
+    "男性比女性常見",
+    "可以用 tocilizumab 治療",
+    "約 5% 病人會合併 polymyalgia rheumatica"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。> 50 歲。",
+    "錯。女性較多。",
+    "**正確**。",
+    "錯。約 40–50%。"
+   ],
+   "explain": "考點：GCA。"
+  },
+  {
+   "id": "rheum-vasculitis-fc6",
+   "type": "single",
+   "tag": "大血管炎",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "有關顳動脈血管炎（temporal arteritis）的敘述，下列何者正確？",
+   "options": [
+    "屬於中小型血管炎",
+    "常與風濕性多肌痛一起發生",
+    "好發於 20–40 歲女性",
+    "通常對類固醇治療反應不佳"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。大血管炎。",
+    "**正確**。",
+    "錯。> 50 歲。",
+    "錯。反應佳。"
+   ],
+   "explain": "考點：顳動脈炎。"
+  },
+  {
+   "id": "rheum-vasculitis-fc7",
+   "type": "single",
+   "tag": "大血管炎",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "巨大細胞血管炎常與下列何種疾病共同發生？",
+   "options": [
+    "rheumatoid arthritis",
+    "Sjögren's syndrome",
+    "polymyalgia rheumatica",
+    "primary biliary cirrhosis"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：GCA 與 PMR。"
+  },
+  {
+   "id": "rheum-vasculitis-fc8",
+   "type": "single",
+   "tag": "中小血管",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "32 歲 C 型肝炎病人，最近數星期兩下肢皮膚出現許多有壓痛的小紅疹（可觸摸紫斑），四肢麻木疼痛，輕度蛋白尿。下列哪一項檢查陽性最具診斷價值？",
+   "options": [
+    "RF",
+    "ANA",
+    "cryoglobulin",
+    "C 肝病毒量"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：HCV 冷凝球蛋白血症。"
+  },
+  {
+   "id": "rheum-vasculitis-fc10",
+   "type": "single",
+   "tag": "ANCA 相關血管炎",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "28 歲女性近 2 年下肢偶有隆起性紫斑，並有 3 次急性氣喘發作；類固醇 30 mg/天 3 天後氣喘及紫斑很快消失；WBC 9,600、血小板 287,000、嗜酸性球 27%；ANA 1:80、ESR 17、CRP 0.81。下列何種檢查陽性對診斷最有幫助？",
+   "options": [
+    "ANCA",
+    "IgE",
+    "IgG4",
+    "sputum smear"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。懷疑 EGPA。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：氣喘＋嗜酸性球＋紫斑。"
+  },
+  {
+   "id": "rheum-vasculitis-fc11",
+   "type": "single",
+   "tag": "ANCA 相關血管炎",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "下列有關各種血管炎臨床特徵的描述，何者最為正確？",
+   "options": [
+    "GPA—urticaria",
+    "MPA—chronic sinusitis",
+    "Churg-Strauss syndrome—asthmatic attack",
+    "PAN—severe migraine"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：EGPA 氣喘。"
+  },
+  {
+   "id": "rheum-vasculitis-fc12",
+   "type": "single",
+   "tag": "ANCA 相關血管炎",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "下列何種全身性血管炎會有氣喘病的發作？",
+   "options": [
+    "Churg-Strauss syndrome",
+    "Goodpasture's syndrome",
+    "essential mixed cryoglobulinemia",
+    "drug-induced vasculitis"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：EGPA。"
+  },
+  {
+   "id": "rheum-vasculitis-fc13",
+   "type": "single",
+   "tag": "ANCA 相關血管炎",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "63 歲男性多次流鼻血，耳鼻喉科診斷慢性鼻竇炎引起鼻黏膜潰瘍出血；三個月後因感冒久咳三週，偶有多次小咳血；胸部 X 光可見數顆大小不等的腫塊；ANA 1:40 (−)、Hb 8.9、ESR 21、CRP 3.2。最可能的診斷？",
+   "options": [
+    "lung cancer",
+    "GPA（Wegener's）",
+    "Behçet's disease",
+    "lung tuberculoma"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。上呼吸道＋肺結節。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：GPA。"
+  },
+  {
+   "id": "rheum-vasculitis-fc14",
+   "type": "single",
+   "tag": "ANCA 相關血管炎",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "下列有關 Wegener's granulomatosis 之敘述，何者最正確？（D 選項 OCR 不清）",
+   "options": [
+    "血中可測到 anti-proteinase-3 抗體",
+    "黑人較白人常見",
+    "腎切片 > 50% 組織可見肉芽組織",
+    "ANCA 多為 p-ANCA（MPO）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。PR3-ANCA。",
+    "錯。",
+    "錯。",
+    "錯。GPA 多為 c-ANCA／PR3。"
+   ],
+   "explain": "考點：GPA。"
+  },
+  {
+   "id": "rheum-vasculitis-fc15",
+   "type": "single",
+   "tag": "Behçet 症候群",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "有關 Behçet's syndrome 的敘述，下列何者正確？",
+   "options": [
+    "病人常常會反覆口腔與生殖器潰瘍",
+    "很少攻擊眼睛",
+    "女性病人比男性多，而且病情較嚴重",
+    "很少會併發關節痛"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。常侵犯眼睛。",
+    "錯。男性較嚴重。",
+    "錯。"
+   ],
+   "explain": "考點：Behçet。"
+  },
+  {
+   "id": "rheum-vasculitis-fc16",
+   "type": "single",
+   "tag": "Behçet 症候群",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "32 歲男性因反覆發作葡萄膜炎從眼科轉診；詢問病史已有一年多常有口腔潰瘍疼痛，兩下肢也常出現有壓痛的皮膚紅疹，但無慢性下背痛病史。下列哪一項檢查可能具診斷價值？",
+   "options": [
+    "pathergy test",
+    "Schober test",
+    "Schirmer's test",
+    "PPD skin test"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。AS。",
+    "錯。乾燥症。",
+    "錯。TB。"
+   ],
+   "explain": "考點：pathergy test。"
+  },
+  {
+   "id": "rheum-vasculitis-n01",
+   "type": "single",
+   "tag": "中小血管",
+   "sec": 3,
+   "source": "自編",
+   "stem": "（改寫自 FC 103 年）兒童上呼吸道感染後下肢可觸摸紫斑、腹痛、關節痛與血尿。最可能？",
+   "options": [
+    "IgA 血管炎（Henoch-Schönlein purpura）",
+    "Takayasu 動脈炎",
+    "EGPA",
+    "巨細胞動脈炎",
+    "GPA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。IgA 沉積。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：IgA 血管炎。"
+  },
+  {
+   "id": "rheum-vasculitis-i01",
+   "type": "single",
+   "tag": "ANCA 相關血管炎",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖慢性鼻竇炎、咳血病人的胸部 CT，最可能？",
+   "options": [
+    "GPA",
+    "EGPA",
+    "Takayasu",
+    "PAN",
+    "Behçet"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。多發開洞結節。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：GPA。",
+   "img": [
+    {
+     "src": "figures/rheum/h375-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-vasculitis-i02",
+   "type": "single",
+   "tag": "Behçet 症候群",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖口腔與陰囊潰瘍，最可能？",
+   "options": [
+    "Behçet 症候群",
+    "梅毒",
+    "SLE",
+    "乾燥症",
+    "反應性關節炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Behçet。",
+   "img": [
+    {
+     "src": "figures/rheum/h376-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-vasculitis-f01",
+   "type": "flash",
+   "tag": "總論、分類與 ANCA",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "ANCA？",
+   "back": "GPA c-ANCA/PR3；MPA、EGPA 多 p-ANCA/MPO；pauci-immune 補體正常。"
+  },
+  {
+   "id": "rheum-vasculitis-f02",
+   "type": "flash",
+   "tag": "大血管炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "GCA？",
+   "back": "> 50 歲女性、PMR、類固醇反應佳、tocilizumab。"
+  },
+  {
+   "id": "rheum-vasculitis-f03",
+   "type": "flash",
+   "tag": "ANCA 相關血管炎",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "GPA vs EGPA？",
+   "back": "GPA：鼻竇、肺結節開洞、腎炎；EGPA：氣喘、嗜酸性球、ANCA。"
+  },
+  {
+   "id": "rheum-vasculitis-f04",
+   "type": "flash",
+   "tag": "Behçet 症候群",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Behçet？",
+   "back": "反覆口腔、生殖器潰瘍、葡萄膜炎、結節性紅斑、pathergy；HLA-B51；男性較重。"
+  }
+ ]
+}

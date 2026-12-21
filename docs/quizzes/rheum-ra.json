@@ -1,0 +1,414 @@
+{
+ "id": "rheum-ra",
+ "note": "rheum-ra",
+ "title": "Rheumatoid Arthritis：類風濕性關節炎",
+ "version": 1,
+ "questions": [
+  {
+   "id": "rheum-ra-fc1",
+   "type": "single",
+   "tag": "臨床表現與關節外表現",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "有關類風濕性關節炎的關節外表現，下列何者最常見？",
+   "options": [
+    "hyperandrogenism",
+    "osteoporosis",
+    "pulmonary artery hypertension",
+    "lumbar myelopathy"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。Harrison 是性腺功能低下。",
+    "**正確**。慢性發炎＋類固醇。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RA 關節外表現。"
+  },
+  {
+   "id": "rheum-ra-fc2",
+   "type": "single",
+   "tag": "臨床表現與關節外表現",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "下列疾病與 HLA 之相關性，何者最高？",
+   "options": [
+    "第一型糖尿病與 HLA-B5801",
+    "Behçet 病與 HLA-B1502",
+    "乾燥症與 HLA-DR8",
+    "類風濕性關節炎與 HLA-DR4"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。B5801 是 allopurinol SJS。",
+    "錯。Behçet 是 B51；B1502 是 carbamazepine。",
+    "錯。乾燥症 DR3。",
+    "**正確**。"
+   ],
+   "explain": "考點：HLA 關聯。 FC 詳解：T1DM–DR3/DR4、Behçet–B51、乾燥症–DR3、RA–DR4。HLA-B5801、HLA-B1502 是 allopurinol、carbamazepine 的 SJS/TEN 相關基因（Harrison Ch.63）。"
+  },
+  {
+   "id": "rheum-ra-fc3",
+   "type": "single",
+   "tag": "臨床表現與關節外表現",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "有關類風濕性關節炎臨床表現，下列何者正確？（選項 OCR 部分不清）",
+   "options": [
+    "通常一開始以左右不對稱、大關節發炎為主，後期才影響小關節",
+    "當遠端指間關節（DIP）也受影響時，通常代表同時也患有退化性關節炎",
+    "伸側肌腱發生腱鞘滑膜炎的機會比屈側常見很多",
+    "頸椎發炎雖然少見，但是通常發生在疾病早期（OCR 推定）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。對稱、小關節。",
+    "**正確**。DIP 是 OA。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RA 侵犯 PIP、MCP。"
+  },
+  {
+   "id": "rheum-ra-fc4",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "38 歲男性半年來陣發性單關節腫痛 3–5 天自癒；近 2 個月雙腕、雙手第 2–3 MCP 與右手第 2 PIP 持續腫痛。以下何種檢查對確診 RA 最為重要？",
+   "options": [
+    "血清尿酸",
+    "雙手 X 光",
+    "anti-CCP 抗體",
+    "血清 ANA"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。早期可正常。",
+    "**正確**。特異性高。",
+    "錯。"
+   ],
+   "explain": "考點：RA 診斷。"
+  },
+  {
+   "id": "rheum-ra-fc6",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "63 歲男性 B 肝帶原；5 年來兩手小關節、手腕、手肘、膝、踝酸痛；RF 29.7、ESR 18、CRP 1.0、ALT 62。下列何種檢查結果陽性對鑑別診斷最有幫助？",
+   "options": [
+    "ANA",
+    "anti-SSA/anti-SSB",
+    "anti-CCP",
+    "C3 與 C4"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。B、C 肝也可 RF 陽性。",
+    "錯。"
+   ],
+   "explain": "考點：anti-CCP 特異。"
+  },
+  {
+   "id": "rheum-ra-fc7",
+   "type": "single",
+   "tag": "治療",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "42 歲周女士因 RA 自 1 年前開始使用 adalimumab 40 mg 每 2 週；3 週前臉上、手臂伸側、上背部及頸後出現紅疹，ANA 與 anti-dsDNA 由用藥前陰性轉為陽性。下列處置何者最適當？",
+   "options": [
+    "停 adalimumab、改 etanercept",
+    "加 prednisolone 1 mg/kg/天、繼續 adalimumab",
+    "停 adalimumab、改 rituximab",
+    "停 adalimumab、改 infliximab"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。同為 TNF 抑制劑。",
+    "錯。",
+    "**正確**。改不同機轉。",
+    "錯。同為 TNF 抑制劑。"
+   ],
+   "explain": "考點：TNF 抑制劑誘發狼瘡。"
+  },
+  {
+   "id": "rheum-ra-fc8",
+   "type": "single",
+   "tag": "治療",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "Adalimumab 為抗 TNF 單株抗體，最不建議用於治療下列何種疾病？",
+   "options": [
+    "Crohn's disease",
+    "ankylosing spondylitis",
+    "rheumatoid arthritis",
+    "SLE"
+   ],
+   "answer": 3,
+   "why": [
+    "適用。",
+    "適用。",
+    "適用。",
+    "**最不建議（本題答案）**。"
+   ],
+   "explain": "考點：anti-TNF 可誘發狼瘡。"
+  },
+  {
+   "id": "rheum-ra-fc9",
+   "type": "single",
+   "tag": "治療",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "34 歲 RA 患者兩手 PIP、MCP 腫脹，腕關節腫脹且活動受限，兩肘腫脹變形；ESR 83、CRP 5.36、RF 635；經 methotrexate 15 mg/週＋sulfasalazine 500 mg QID＋prednisolone 10 mg QD 約半年無顯著效果，下一步最恰當？",
+   "options": [
+    "anti-TNF-α",
+    "IL-1 receptor antagonist",
+    "prednisolone 1,000 mg/天 脈衝 3 天",
+    "anti-pyrimidine agent"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。csDMARD 失敗 → 生物製劑。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RA 治療升階。"
+  },
+  {
+   "id": "rheum-ra-fc10",
+   "type": "single",
+   "tag": "治療",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "46 歲女性兩側手腕及手指關節腫痛 3 個多月；ESR、CRP 明顯上升，RF 陽性；雙手 X 光有關節邊緣性腐蝕。除 NSAID 外，最適宜再給予的免疫調節劑？",
+   "options": [
+    "methotrexate",
+    "cyclosporine",
+    "cyclophosphamide",
+    "azathioprine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。首選 csDMARD。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MTX。"
+  },
+  {
+   "id": "rheum-ra-fc11",
+   "type": "single",
+   "tag": "治療",
+   "sec": 3,
+   "source": "FC 102 年",
+   "stem": "下列何者對 COX-2 的選擇性抑制最高？",
+   "options": [
+    "aspirin",
+    "celecoxib",
+    "ibuprofen",
+    "indomethacin"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：COX-2 選擇性。"
+  },
+  {
+   "id": "rheum-ra-fc12",
+   "type": "single",
+   "tag": "免疫抑制劑機轉與懷孕用藥",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "下列何種免疫抑制劑作用於 T 淋巴球活化過程中的 costimulatory pathway？",
+   "options": [
+    "tacrolimus",
+    "mycophenolate mofetil",
+    "sirolimus",
+    "belatacept"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。CTLA-4 擬似、結合 CD80/86。"
+   ],
+   "explain": "考點：共刺激阻斷。"
+  },
+  {
+   "id": "rheum-ra-fc13",
+   "type": "single",
+   "tag": "免疫抑制劑機轉與懷孕用藥",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "下列何者免疫抑制劑與 FKBP-12 結合，可減少 IL-2 之產生？",
+   "options": [
+    "cyclosporine",
+    "tacrolimus",
+    "mycophenolate mofetil",
+    "sirolimus"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。也結合 FKBP-12 但抑制 mTOR。"
+   ],
+   "explain": "考點：tacrolimus 機轉。"
+  },
+  {
+   "id": "rheum-ra-fc14",
+   "type": "single",
+   "tag": "免疫抑制劑機轉與懷孕用藥",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "30 歲女性類風濕性關節炎長期吃藥控制，最近要準備懷孕，下列何種用藥建議最適當？（選項部分 OCR 不清）",
+   "options": [
+    "methotrexate 與 leflunomide 都可在懷孕前使用，驗到受孕再停即可",
+    "所有生物製劑都可以在懷孕中全程使用",
+    "hydroxychloroquine 與 sulfasalazine 都可以在懷孕中全程使用",
+    "低劑量類固醇在懷孕前可以使用，但驗到受孕就不能再使用"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。要事先停。",
+    "錯。",
+    "**正確**。",
+    "錯。低劑量懷孕中仍可用。"
+   ],
+   "explain": "考點：RA 懷孕用藥。"
+  },
+  {
+   "id": "rheum-ra-n01",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 106 年）關於 anti-CCP，下列何者正確？",
+   "options": [
+    "陽性與骨侵蝕、預後差相關",
+    "只出現在 SLE",
+    "濃度精確反映當下疾病活性",
+    "B 肝帶原常偽陽性",
+    "與 HLA-B27 相關"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。多出現在 RA。",
+    "錯。相對穩定。",
+    "錯。那是 RF。",
+    "錯。"
+   ],
+   "explain": "考點：anti-CCP。"
+  },
+  {
+   "id": "rheum-ra-i01",
+   "type": "single",
+   "tag": "臨床表現與關節外表現",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖手部表現最符合？",
+   "options": [
+    "RA：MCP 腫脹、尺側偏",
+    "OA：Heberden 結節",
+    "痛風石",
+    "乾癬性關節炎 DIP",
+    "硬皮症手指"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：RA 手部。",
+   "img": [
+    {
+     "src": "figures/rheum/h370-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-ra-i02",
+   "type": "single",
+   "tag": "診斷",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖晚期 RA 手部 X 光，以下何者「不」符合？",
+   "options": [
+    "DIP 骨贅增生為主",
+    "腕骨擁擠",
+    "MCP 關節腔消失與半脫位",
+    "PIP 骨侵蝕",
+    "關節旁骨質減少"
+   ],
+   "answer": 0,
+   "why": [
+    "**不符合（本題答案）**。是 OA 表現。",
+    "符合。",
+    "符合。",
+    "符合。",
+    "符合。"
+   ],
+   "explain": "考點：RA X 光。",
+   "img": [
+    {
+     "src": "figures/rheum/h370-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-ra-f01",
+   "type": "flash",
+   "tag": "臨床表現與關節外表現",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "RA 表現？",
+   "back": "對稱小關節（PIP、MCP、腕），DIP 不侵犯；晨僵；骨質疏鬆最常見關節外表現；HLA-DR4。"
+  },
+  {
+   "id": "rheum-ra-f02",
+   "type": "flash",
+   "tag": "診斷",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "RF vs anti-CCP？",
+   "back": "RF 敏感、B/C 肝也可陽性；anti-CCP 特異、預後差、濃度穩定。"
+  },
+  {
+   "id": "rheum-ra-f03",
+   "type": "flash",
+   "tag": "治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "RA 治療？",
+   "back": "MTX 首選 → 失敗加生物製劑（anti-TNF）；anti-TNF 不用於 SLE、可誘發狼瘡 → 改不同機轉。"
+  },
+  {
+   "id": "rheum-ra-f04",
+   "type": "flash",
+   "tag": "免疫抑制劑機轉與懷孕用藥",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "懷孕？",
+   "back": "HCQ、SSZ 可全程；MTX、LEF 事先停；低劑量類固醇可用。"
+  }
+ ]
+}

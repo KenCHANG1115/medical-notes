@@ -1,0 +1,568 @@
+{
+ "id": "rheum-other-ctd",
+ "note": "rheum-other-ctd",
+ "title": "Other CTD：乾燥症、全身性硬化症、皮肌炎／多發性肌炎與 MCTD",
+ "version": 1,
+ "questions": [
+  {
+   "id": "rheum-other-ctd-fc1",
+   "type": "single",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "有關乾燥症，下列敘述何者最適當？",
+   "options": [
+    "大於半數以上病人會有明顯臨床症狀之腎臟侵犯",
+    "唾液腺發炎是以 CD8+ T 淋巴球浸潤為主",
+    "關節炎大部分是屬於 non-erosive",
+    "跟 HLA-DR5 有關"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。約 5–10%。",
+    "錯。以 CD4+ 為主。",
+    "**正確**。",
+    "錯。與 DR3 有關。"
+   ],
+   "explain": "考點：乾燥症。"
+  },
+  {
+   "id": "rheum-other-ctd-fc2",
+   "type": "single",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "針對乾燥症合併腺體外表現的治療，下列何者正確？",
+   "options": [
+    "若併發關節炎通常使用 anti-TNF 治療",
+    "若併發血管炎可使用類固醇與免疫抑制劑治療",
+    "若併發淋巴癌使用高劑量類固醇治療即可",
+    "若併發雷諾氏症要使用 NSAID 治療"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。用 NSAID、HCQ。",
+    "**正確**。",
+    "錯。依淋巴瘤方案。",
+    "錯。用 CCB。"
+   ],
+   "explain": "考點：腺體外表現治療。"
+  },
+  {
+   "id": "rheum-other-ctd-fc3",
+   "type": "single",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "30 歲女性近半年口乾眼乾越來越嚴重，喝很多水也無法改善；眼科經 Schirmer test 確認乾眼症，轉介風濕免疫科。下列何種處置比較恰當？",
+   "options": [
+    "直接使用高劑量類固醇",
+    "直接使用 cyclophosphamide",
+    "直接使用 rituximab",
+    "先抽血檢驗 anti-SSA/SSB 抗體"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：先驗抗體。"
+  },
+  {
+   "id": "rheum-other-ctd-fc4",
+   "type": "single",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "56 歲婦女兩側手指關節及膝關節疼痛 3 個月，兩眼乾澀、常口渴喝水，最近 2 星期右側腮腺突然腫大。下列哪一項檢驗最不會出現陽性結果？",
+   "options": [
+    "rheumatoid factors",
+    "ANA",
+    "anti-SS-A/SS-B",
+    "anticardiolipin IgG 與 IgM"
+   ],
+   "answer": 3,
+   "why": [
+    "常陽性。",
+    "常陽性。",
+    "常陽性。",
+    "**最不會（本題答案）**。"
+   ],
+   "explain": "考點：乾燥症抗體。"
+  },
+  {
+   "id": "rheum-other-ctd-fc6",
+   "type": "single",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "Sjögren's syndrome 病人最有可能出現哪一種腫瘤？",
+   "options": [
+    "thymoma",
+    "肺小細胞癌",
+    "腎細胞癌",
+    "non-Hodgkin's lymphoma"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：乾燥症與淋巴瘤。"
+  },
+  {
+   "id": "rheum-other-ctd-fc7",
+   "type": "single",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "懷疑病人有乾眼症時，下列哪種檢查最常用以檢測淚腺分泌功能低下？",
+   "options": [
+    "Rose Bengal score",
+    "slit lamp examination",
+    "Schirmer's test",
+    "lacrimal gland biopsy"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：淚液分泌。"
+  },
+  {
+   "id": "rheum-other-ctd-fc8",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 102 年",
+   "stem": "以免疫螢光法做 ANA 時，下列哪一種染色類型與全身性硬化症最具相關性？",
+   "options": [
+    "centromere pattern",
+    "peripheral pattern",
+    "cytoplasmic pattern",
+    "homogenous pattern"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：anti-centromere。"
+  },
+  {
+   "id": "rheum-other-ctd-fc9",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關 diffuse 與 limited cutaneous systemic sclerosis 常見臨床表徵比較，下列敘述何者最適當？",
+   "options": [
+    "joint contractures 較常出現在 limited 型",
+    "快速進展的間質性肺炎較常出現在 diffuse 型",
+    "calcinosis cutis 較常出現在 diffuse 型",
+    "scleroderma renal crisis 較常出現在 limited 型"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。diffuse 型。",
+    "**正確**。",
+    "錯。limited 型。",
+    "錯。diffuse 型。"
+   ],
+   "explain": "考點：diffuse vs limited。"
+  },
+  {
+   "id": "rheum-other-ctd-fc10",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "關於 Raynaud's phenomenon 的描述，下列何者錯誤？",
+   "options": [
+    "常表現於硬皮症病人",
+    "原發性的病人常有較嚴重的症狀",
+    "年紀 50 歲以上，動脈粥狀硬化是常見原因",
+    "症狀嚴重可使用 dihydropyridine 鈣離子阻斷劑"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。原發性較輕。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：雷諾氏現象。"
+  },
+  {
+   "id": "rheum-other-ctd-fc11",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "相較於瀰漫型硬皮症，下列何者是侷限型硬皮症的特性？（選項部分 OCR 不清）",
+   "options": [
+    "皮膚硬化進展較快",
+    "間質性肺病進展比較緩慢",
+    "關節疼痛較嚴重",
+    "常常出現 anti-topoisomerase I 抗體陽性"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。diffuse 較快。",
+    "**正確**。",
+    "錯。",
+    "錯。anti-topo I 是 diffuse。"
+   ],
+   "explain": "考點：limited 型 SSc。"
+  },
+  {
+   "id": "rheum-other-ctd-fc12",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "47 歲女性近三年輕度口渴、掉髮，冬天手指會變白變紫，手掌手背明顯微血管擴張，近半年吞嚥障礙；ANA 1:160 centromere pattern、C3 108、C4 23.5、anti-Scl-70 85（< 120）、anti-centromere 218（< 120）、anti-SSA 128（< 120）、anti-dsDNA 108（< 120）、anti-Sm/RNP 正常。最可能的診斷？",
+   "options": [
+    "polymyositis",
+    "CREST syndrome",
+    "Sjögren's syndrome",
+    "SLE"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CREST＋anti-centromere。"
+  },
+  {
+   "id": "rheum-other-ctd-fc13",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "全身性硬化症最常侵犯的內臟是：",
+   "options": [
+    "食道",
+    "心臟",
+    "腎臟",
+    "眼睛"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SSc 最常侵犯食道。"
+  },
+  {
+   "id": "rheum-other-ctd-fc14",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "下列何種藥物對於硬皮症早期之間質性肺病變效果最佳？",
+   "options": [
+    "corticosteroid",
+    "hydroxychloroquine",
+    "D-penicillamine",
+    "cyclophosphamide"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確（FC 答案）**。"
+   ],
+   "explain": "考點：Harrison：cyclophosphamide 與 MMF 都有效，MMF 副作用較少、一般偏好。"
+  },
+  {
+   "id": "rheum-other-ctd-fc15",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "在硬皮症之免疫病變中，下列何種細胞激素可明顯影響組織內 fibroblast 產生大量膠原纖維？",
+   "options": [
+    "TNF-α",
+    "TGF-β",
+    "IL-4",
+    "IFN-α"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TGF-β 促纖維化。"
+  },
+  {
+   "id": "rheum-other-ctd-fc16",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "FC 102 年",
+   "stem": "74 歲多發性骨髓瘤緩解期男性，冬天雙手手指變白後變紫，不久右耳皮膚變黑壞死。下列何種檢查對診斷最有幫助？",
+   "options": [
+    "cryoglobulins",
+    "prothrombin time",
+    "ANA",
+    "protein electrophoresis"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。第一型冷凝球蛋白。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：骨髓瘤＋寒冷 → 冷凝球蛋白。"
+  },
+  {
+   "id": "rheum-other-ctd-fc17",
+   "type": "single",
+   "tag": "皮肌炎、多發性肌炎與其他發炎性肌病變",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "有關 inflammatory myopathies 的鑑別診斷，下列何者正確？",
+   "options": [
+    "DM 主要以成人為主，PM 成人跟幼童都可以發生",
+    "IBM 主要發生在 > 50 歲病人，且以女性居多",
+    "PM 肌肉切片以 endomysial 與 perivascular inflammation 表現，且以 CD8+ T cells 浸潤為主",
+    "necrotizing myopathy 與惡性腫瘤較無關"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。PM 幾乎只在成人。",
+    "錯。以男性為主。",
+    "**正確**。",
+    "錯。可能與癌症、statin 相關。"
+   ],
+   "explain": "考點：發炎性肌病變。"
+  },
+  {
+   "id": "rheum-other-ctd-fc18",
+   "type": "single",
+   "tag": "皮肌炎、多發性肌炎與其他發炎性肌病變",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "有關發炎性肌肉病變的敘述，下列何者正確？",
+   "options": [
+    "IBM 好發於年輕人",
+    "DM 通常不會有肌肉之外的表現",
+    "PM 通常有強烈的家族遺傳相關",
+    "DM 有可能與癌症相關"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：DM 與癌症。"
+  },
+  {
+   "id": "rheum-other-ctd-fc19",
+   "type": "single",
+   "tag": "皮肌炎、多發性肌炎與其他發炎性肌病變",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "36 歲女性自覺微燒，上眼瞼及臉頰有紅疹；近 2 週早上必須側身以雙手扶持起床；血液常規正常；ANA 1:40 speckled、C3 116、C4 9.8、ESR 31、CRP 1.1。最有可能的診斷？",
+   "options": [
+    "dermatomyositis",
+    "SLE",
+    "eczema",
+    "photosensitivity"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。近端無力＋heliotrope。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：皮肌炎。"
+  },
+  {
+   "id": "rheum-other-ctd-fc20",
+   "type": "single",
+   "tag": "皮肌炎、多發性肌炎與其他發炎性肌病變",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "有關多發性肌炎的敘述，下列何者正確？（C 選項 OCR 推定）",
+   "options": [
+    "statin 類藥物會引發類似 polymyositis 的表現",
+    "> 50 歲的發炎性肌肉病變中 polymyositis 最常見",
+    "關節攣縮常發生於 polymyositis",
+    "皮下鈣化常發生於 polymyositis"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。是 IBM。",
+    "錯。",
+    "錯。是 DM。"
+   ],
+   "explain": "考點：多發性肌炎。"
+  },
+  {
+   "id": "rheum-other-ctd-fc21",
+   "type": "single",
+   "tag": "混合結締組織病（MCTD）與重疊症候群",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "診斷混合結締組織疾病時，最有用的血清學標幟為何？",
+   "options": [
+    "anti-SSA",
+    "anti-U1 RNP",
+    "anti-Scl 70",
+    "anti-nucleolar"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MCTD。"
+  },
+  {
+   "id": "rheum-other-ctd-n01",
+   "type": "single",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "（改寫自 FC 106 年）2016 ACR/EULAR 原發性乾燥症分類，下列何者「不是」計分條件？",
+   "options": [
+    "關節疼痛",
+    "唇腺切片 focus score ≥ 1",
+    "anti-Ro/SSA 陽性",
+    "Schirmer test 異常",
+    "唾液流量下降"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確（本題答案）**。",
+    "3 分。",
+    "3 分。",
+    "1 分。",
+    "1 分。"
+   ],
+   "explain": "考點：≥ 4 分。"
+  },
+  {
+   "id": "rheum-other-ctd-i01",
+   "type": "single",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖手指腫脹變硬、PIP 屈曲攣縮。最相關的抗體？",
+   "options": [
+    "anti-centromere",
+    "anti-dsDNA",
+    "anti-CCP",
+    "anti-Jo-1",
+    "anti-SSB"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。侷限型 SSc。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：指端硬化。",
+   "img": [
+    {
+     "src": "figures/rheum/h372-8.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-other-ctd-i02",
+   "type": "single",
+   "tag": "皮肌炎、多發性肌炎與其他發炎性肌病變",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖手指關節伸側丘疹、前胸 V 字疹，最可能？",
+   "options": [
+    "皮肌炎",
+    "SLE",
+    "乾癬",
+    "硬皮症",
+    "濕疹"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Gottron。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DM 皮膚。",
+   "img": [
+    {
+     "src": "figures/rheum/h377-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-other-ctd-f01",
+   "type": "flash",
+   "tag": "乾燥症（Sjögren's）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "乾燥症？",
+   "back": "anti-SSA/SSB、Schirmer、唇腺切片；HLA-DR3；關節炎非侵蝕；NHL 風險。"
+  },
+  {
+   "id": "rheum-other-ctd-f02",
+   "type": "flash",
+   "tag": "全身性硬化症（SSc）",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "SSc？",
+   "back": "limited：anti-centromere、CREST、鈣化、PAH；diffuse：anti-Scl-70、ILD、腎危象、攣縮；最常食道；TGF-β。"
+  },
+  {
+   "id": "rheum-other-ctd-f03",
+   "type": "flash",
+   "tag": "皮肌炎、多發性肌炎與其他發炎性肌病變",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "肌病變？",
+   "back": "DM：heliotrope、Gottron、癌症；PM：CD8+、成人；IBM：老年男性；statin 壞死性。"
+  },
+  {
+   "id": "rheum-other-ctd-f04",
+   "type": "flash",
+   "tag": "混合結締組織病（MCTD）與重疊症候群",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "MCTD？",
+   "back": "anti-U1 RNP。"
+  }
+ ]
+}

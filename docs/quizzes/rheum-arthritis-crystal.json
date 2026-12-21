@@ -1,0 +1,442 @@
+{
+ "id": "rheum-arthritis-crystal",
+ "note": "rheum-arthritis-crystal",
+ "title": "Arthritis：關節炎鑑別、退化性關節炎、痛風、CPPD 與感染性關節炎",
+ "version": 1,
+ "questions": [
+  {
+   "id": "rheum-arthritis-crystal-fc1",
+   "type": "single",
+   "tag": "關節炎的鑑別與關節液判讀",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "80 歲男性膝關節疼痛，關節液黏稠、白血球 100/μL、以 mononuclear cell 為主，最可能患有？",
+   "options": [
+    "osteoarthritis",
+    "reactive arthritis",
+    "rheumatoid arthritis",
+    "septic arthritis"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。非發炎性關節液。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：關節液判讀。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc2",
+   "type": "single",
+   "tag": "關節炎的鑑別與關節液判讀",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "56 歲高血壓患者已服用利尿劑一段時間；某晚十點多突覺左大腳趾、足踝及腳背紅腫劇痛；左腳 X 光正常、ESR 28、CRP 11.4、WBC 9,650。下列何種檢查對診斷最有幫助？",
+   "options": [
+    "septic work-up",
+    "joint fluid examination",
+    "anticardiolipin antibodies",
+    "serum uric acid level"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。急性期意義有限。"
+   ],
+   "explain": "考點：關節液結晶。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc3",
+   "type": "single",
+   "tag": "關節炎的鑑別與關節液判讀",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "60 歲女性右膝腫脹輕微疼痛 2 週；關節液外表黃色透明、黏稠度甚高、WBC 250/mm³。最適宜的診斷？（選項 OCR 部分不清）",
+   "options": [
+    "痛風關節炎",
+    "退化性關節炎",
+    "細菌性關節炎",
+    "乾癬性關節炎"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。非發炎性。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：WBC < 2,000。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc4",
+   "type": "single",
+   "tag": "關節炎的鑑別與關節液判讀",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "下列關於關節炎分類的鑑別診斷，何種組合最正確？",
+   "options": [
+    "tuberculous arthritis—急性單關節",
+    "virus-induced arthritis—慢性單關節",
+    "sarcoidosis—慢性多關節",
+    "infectious arthritis—急性多關節"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。慢性單關節。",
+    "錯。急性多關節。",
+    "**正確**。",
+    "錯。急性單關節。"
+   ],
+   "explain": "考點：關節炎分類。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc5",
+   "type": "single",
+   "tag": "痛風",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "65 歲女性服用 trichlormethiazide 4 mg 控制血壓 10 年，某半夜突發左踝劇痛紅腫；關節液有針狀或桿狀強烈負雙折射結晶，部分被白血球吞噬。針對急性關節發炎，下列何種藥物最不恰當？",
+   "options": [
+    "colchicine",
+    "febuxostat",
+    "ibuprofen",
+    "prednisolone"
+   ],
+   "answer": 1,
+   "why": [
+    "恰當。",
+    "**最不恰當（本題答案）**。緩解期才開始。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：急性痛風。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc6",
+   "type": "single",
+   "tag": "痛風",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "痛風病人突發右腰劇痛、血尿；超音波兩側腎結石（約 2 公分），一般 X 光看不到。有關結石處置，下列何者最不適當？",
+   "options": [
+    "allopurinol",
+    "potassium citrate",
+    "probenecid",
+    "sodium bicarbonate"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。促進尿酸排泄。",
+    "適當。"
+   ],
+   "explain": "考點：尿酸結石。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc7",
+   "type": "single",
+   "tag": "痛風",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "關於痛風的敘述，下列何者最適當？",
+   "options": [
+    "常發生在中年男性，女性停經後發生率會降低",
+    "急性痛風關節炎發作時，血中 uric acid 可以在正常範圍內",
+    "X 光常看到明顯關節破壞，超音波較無法看到尿酸結晶",
+    "痛風合併腎功能不全時不應使用 glucocorticoid 治療急性發作"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。停經後上升。",
+    "**正確**。",
+    "錯。超音波較敏感。",
+    "錯。類固醇特別適用。"
+   ],
+   "explain": "考點：痛風。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc8",
+   "type": "single",
+   "tag": "痛風",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "下列關於痛風和急性痛風性關節炎的描述，何者錯誤？",
+   "options": [
+    "急性發作在下肢的機率比上肢高",
+    "男性機率比女性高",
+    "高尿酸血症是主要原因，因此急性發作時測血中尿酸對診斷很有幫助",
+    "關節液 WBC 可從數千至數萬"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。",
+    "正確。"
+   ],
+   "explain": "考點：急性期尿酸可正常。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc9",
+   "type": "single",
+   "tag": "痛風",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "關於造成高尿酸血症的敘述，下列何者正確？",
+   "options": [
+    "HPRT 基因位在 X 染色體上，突變時會造成高尿酸血症",
+    "uric acid 由肝臟代謝，肝功能不全會造成高尿酸",
+    "利尿劑會增加尿酸排出而降低血中尿酸",
+    "AML 化療時可用 benzbromarone 預防高尿酸血症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。腎臟排出。",
+    "錯。利尿劑減少排出。",
+    "錯。用 allopurinol 或 rasburicase。"
+   ],
+   "explain": "考點：高尿酸血症。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc10",
+   "type": "single",
+   "tag": "痛風",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "關於痛風和急性痛風性關節炎的治療，下列敘述何者錯誤？",
+   "options": [
+    "急性痛風性關節炎不治療也可在 3–10 天緩解",
+    "急性發作時合併 colchicine 和降尿酸藥（如 allopurinol）會有最好的消炎效果",
+    "帶有 HLA-B*5801 者用 allopurinol 產生嚴重皮膚過敏的機率高很多",
+    "febuxostat 是 xanthine oxidase inhibitor，腎功能不全也可使用"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：降尿酸藥時機。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc11",
+   "type": "single",
+   "tag": "CPPD（假性痛風）與 apatite",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "關於 CPPD disease 的描述，下列何者最適當？",
+   "options": [
+    "常被稱為假性痛風，較常發生在年輕人",
+    "有含 calcium 的結晶沉澱，但與原發性副甲狀腺亢進沒有關係",
+    "常侵犯膝關節，偏光顯微鏡可見菱形或棒狀的正偏光結晶",
+    "X 光可能看到 chondrocalcinosis，此現象在痛風也常見"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。老年人。",
+    "錯。與副甲狀腺亢進相關。",
+    "**正確**。",
+    "錯。痛風不常見。"
+   ],
+   "explain": "考點：CPPD。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc12",
+   "type": "single",
+   "tag": "CPPD（假性痛風）與 apatite",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "關於 CPPD 和 calcium apatite deposition 引起的關節炎，下列敘述何者錯誤？",
+   "options": [
+    "CPPD 急性關節炎與急性痛風臨床表現很相似",
+    "CPPD 急性關節炎常發生在年輕男性，因此要用關節液結晶分析鑑別",
+    "apatite 引起的關節與關節附近發炎更容易發生在慢性腎衰竭合併高磷者",
+    "兩者皆可用 colchicine 和 glucocorticoid 治療"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。老年人。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：CPPD vs apatite。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc13",
+   "type": "single",
+   "tag": "CPPD（假性痛風）與 apatite",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "50 歲婦女突發右肩嚴重疼痛，NSAID 數天無效，subdeltoid bursa 明顯壓痛；X 光肩關節周圍有鈣化沉積。最可能的疾病？",
+   "options": [
+    "痛風關節炎",
+    "RA",
+    "apatite 晶體引發之關節炎",
+    "冰凍肩"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：apatite 肩部。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc15",
+   "type": "single",
+   "tag": "退化性關節炎、感染性關節炎與其他",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "關於退化性關節炎的敘述，下列何者錯誤？",
+   "options": [
+    "常見、好發於年紀較大者",
+    "好發 DIP、髖、膝",
+    "X 光可見關節腔變窄，但通常不會有骨侵蝕",
+    "因為關節有發炎，病人血中 CRP 和 ESR 常會上升"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。OA 通常正常。"
+   ],
+   "explain": "考點：OA。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc16",
+   "type": "single",
+   "tag": "退化性關節炎、感染性關節炎與其他",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "70 歲男性退化性膝關節炎病人詢問使用葡萄糖胺能否改善關節疼痛；以實證醫學 PICO 方法查詢，下列何者最正確？",
+   "options": [
+    "patient：老年病人",
+    "intervention：葡萄糖胺",
+    "comparison：玻尿酸",
+    "clinical outcome：膝關節置換減少比例"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。一般照護。",
+    "錯。關節疼痛。"
+   ],
+   "explain": "考點：PICO。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc17",
+   "type": "single",
+   "tag": "退化性關節炎、感染性關節炎與其他",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "52 歲女性多處關節疼痛，診斷 fibromyalgia、未合併其他免疫疾病，其典型 CRP 和 ESR？",
+   "options": [
+    "皆上升",
+    "CRP 上升、ESR 正常",
+    "CRP 正常、ESR 上升",
+    "皆正常"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：纖維肌痛症。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-fc18",
+   "type": "single",
+   "tag": "退化性關節炎、感染性關節炎與其他",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "有關復發性多軟骨炎的敘述，下列何者正確？",
+   "options": [
+    "大部分病人類風濕因子陽性",
+    "大多數病人會合併關節炎",
+    "約 90% 會合併其他自體免疫疾病",
+    "治療以 anti-TNF 為主"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：復發性多軟骨炎。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-n01",
+   "type": "single",
+   "tag": "退化性關節炎、感染性關節炎與其他",
+   "sec": 4,
+   "source": "自編",
+   "stem": "（改寫自 FC 112 年）下列有關退化性關節炎的敘述，何者錯誤？",
+   "options": [
+    "90% 以上 OA 病人都必須先用 NSAID",
+    "好發 DIP、髖、膝",
+    "X 光關節腔變窄、通常無骨侵蝕",
+    "軟骨第二型膠原被 MMPs 破壞",
+    "CRP、ESR 通常正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。NSAID 不是所有 OA 的第一線。",
+    "正確。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：OA。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-f01",
+   "type": "flash",
+   "tag": "關節炎的鑑別與關節液判讀",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "關節液？",
+   "back": "OA < 2,000、單核；發炎 2,000–數萬；化膿 > 50,000；急性單關節 → 抽關節液。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-f02",
+   "type": "flash",
+   "tag": "痛風",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "痛風？",
+   "back": "針狀強負雙折射；急性：colchicine、NSAID、類固醇（腎差也可）；緩解期 allopurinol（B*5801）、febuxostat；急性期尿酸可正常。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-f03",
+   "type": "flash",
+   "tag": "CPPD（假性痛風）與 apatite",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "CPPD？",
+   "back": "老年、膝、菱形正雙折射、chondrocalcinosis、副甲狀腺亢進；apatite 肩部。"
+  },
+  {
+   "id": "rheum-arthritis-crystal-f04",
+   "type": "flash",
+   "tag": "退化性關節炎、感染性關節炎與其他",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "OA？",
+   "back": "DIP、髖、膝；無骨侵蝕；CRP/ESR 正常。"
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "id": "rheum-sle-aps",
+ "note": "rheum-sle-aps",
+ "title": "SLE & APS：紅斑性狼瘡與抗磷脂症候群",
+ "version": 1,
+ "questions": [
+  {
+   "id": "rheum-sle-aps-fc1",
+   "type": "single",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "22 歲蔡小姐反覆發燒、多處關節腫痛及下肢水腫約一個月；WBC 3,200、Hb 10、血小板 56,000、尿蛋白/肌酸酐 3,800 mg/g，胸部 X 光兩側少量肋膜積水。下列何項處置對疾病確診最無幫助？",
+   "options": [
+    "驗 ANA",
+    "驗抗磷脂質抗體",
+    "安排肺部 CT",
+    "安排腎臟切片"
+   ],
+   "answer": 2,
+   "why": [
+    "有幫助。",
+    "有幫助。",
+    "**最無幫助（本題答案）**。缺乏特異性。",
+    "有幫助。可評估狼瘡腎炎。"
+   ],
+   "explain": "考點：SLE 確診。"
+  },
+  {
+   "id": "rheum-sle-aps-fc2",
+   "type": "single",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "下列何項檢驗對確診 SLE 幫助最小？",
+   "options": [
+    "ANA",
+    "C4",
+    "CBC 與分類",
+    "anti-SSA"
+   ],
+   "answer": 3,
+   "why": [
+    "有幫助。",
+    "有幫助。",
+    "有幫助。",
+    "**幫助最小（本題答案）**。乾燥症較常見。"
+   ],
+   "explain": "考點：SLE 檢驗。"
+  },
+  {
+   "id": "rheum-sle-aps-fc3",
+   "type": "single",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "27 歲女性兩手小關節酸痛、光過敏、雷諾氏現象；ANA 1:160 speckled、RF 42、Hb 10.7、ESR 37、CRP 0.06、anti-dsDNA 144（< 120）、anti-SSB 164、anti-RNP 241；尿液正常。最可能的診斷？",
+   "options": [
+    "RA",
+    "SLE",
+    "乾燥症",
+    "全身性硬化症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。anti-dsDNA＋光過敏。",
+    "錯。anti-SSB 也可見於 SLE。",
+    "錯。"
+   ],
+   "explain": "考點：anti-dsDNA 對 SLE 特異。"
+  },
+  {
+   "id": "rheum-sle-aps-fc4",
+   "type": "single",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "33 歲女性持續發燒 1 個多月；12 歲曾診斷自體免疫血小板低下；WBC 3,200、Hgb 8.5、血小板 60,000、尿蛋白 3+、尿 RBC 10–20/HPF。下列何項檢查對確立診斷最有幫助？",
+   "options": [
+    "CRP",
+    "ANCA",
+    "ANA",
+    "間接 Coombs"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：三系血球低＋腎炎 → 驗 ANA。"
+  },
+  {
+   "id": "rheum-sle-aps-fc5",
+   "type": "single",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "下列對於 SLE 病人血清中各種自體抗體的描述，何者最正確？",
+   "options": [
+    "anti-RNP 對診斷 SLE 特異性最高",
+    "anti-histone 與 SLE 腎炎最有相關",
+    "anti-Sm 與 SLE 的 psychosis 最有相關",
+    "抗磷脂抗體與習慣性流產最有相關"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。最特異是 anti-Sm。",
+    "錯。anti-histone 是藥物性狼瘡。",
+    "錯。psychosis 與 anti-ribosomal P 相關。",
+    "**正確**。"
+   ],
+   "explain": "考點：SLE 抗體。"
+  },
+  {
+   "id": "rheum-sle-aps-fc6",
+   "type": "single",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "30 歲女性發燒及下肢水腫一週；38.2 °C、BP 170/100；下肢明顯凹陷性水腫；BUN 35、Cr 3.0；ANCA 陰性、ANA 陽性；尿蛋白 3+、RBC 25–30/HPF、紅血球圓柱 (+)。下列何項檢查對確立診斷有幫助？",
+   "options": [
+    "RF",
+    "anti-HCV",
+    "anti-dsDNA",
+    "冷凝球蛋白"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：ANA 陽性＋腎炎 → anti-dsDNA。"
+  },
+  {
+   "id": "rheum-sle-aps-fc7",
+   "type": "single",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "24 歲女性雙側手腕及手指關節痛一個多月，最近常口腔潰瘍及無故發燒，白血球偏低。下列哪一項檢驗陽性機率最高？",
+   "options": [
+    "ANA",
+    "RF",
+    "anti-dsDNA",
+    "anti-CCP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。敏感度最高。",
+    "錯。",
+    "錯。特異但敏感度較低。",
+    "錯。"
+   ],
+   "explain": "考點：ANA 篩檢。"
+  },
+  {
+   "id": "rheum-sle-aps-fc8",
+   "type": "single",
+   "tag": "臨床表現、分類準則與藥物性狼瘡",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "SLE 病人的神經及精神症狀中，下列何者最為常見？",
+   "options": [
+    "cognitive dysfunction",
+    "transverse myelopathy",
+    "cerebral hemorrhage",
+    "autonomic nerve imbalance"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 40–50%。",
+    "錯。約 1–2%。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：NPSLE。"
+  },
+  {
+   "id": "rheum-sle-aps-fc9",
+   "type": "single",
+   "tag": "臨床表現、分類準則與藥物性狼瘡",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "下列哪個疾病通常「不是」因為單一基因突變造成發炎體過度活化所引起？",
+   "options": [
+    "SLE",
+    "家族性地中海熱",
+    "Muckle-Wells 症候群",
+    "家族性寒冷自體發炎症候群"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。SLE 是多基因自體免疫。",
+    "錯。自體發炎。",
+    "錯。自體發炎。",
+    "錯。自體發炎。"
+   ],
+   "explain": "考點：自體免疫 vs 自體發炎。"
+  },
+  {
+   "id": "rheum-sle-aps-fc10",
+   "type": "single",
+   "tag": "臨床表現、分類準則與藥物性狼瘡",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "下列何者為 1997 年美國風濕病學院所訂 SLE 診斷基準之一？",
+   "options": [
+    "多發性關節痛",
+    "不明原因的 mononeuritis multiplex",
+    "尿液有 cellular casts",
+    "慢性皮膚潰瘍"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。要非侵蝕性關節炎。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：1997 ACR 準則。"
+  },
+  {
+   "id": "rheum-sle-aps-fc11",
+   "type": "single",
+   "tag": "狼瘡腎炎",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "26 歲女性多年 SLE 未規則追蹤，二週來喘、水腫、尿量減少、體重增加近 5 公斤；BP 160/94、BUN 110、Cr 4.0、尿蛋白 4+；腎切片為狼瘡腎炎。下列何者病理變化最不可能出現？",
+   "options": [
+    "瀰漫增生合併瀰漫性內皮下沉積",
+    "局部節段性腎絲球硬化",
+    "膜性腎絲球腎炎合併上皮下免疫複合物沉積",
+    "全面性內皮增生、新月體形成"
+   ],
+   "answer": 1,
+   "why": [
+    "可能。Class IV。",
+    "**最不可能（本題答案）**。",
+    "可能。Class V。",
+    "可能。"
+   ],
+   "explain": "考點：狼瘡腎炎分型。"
+  },
+  {
+   "id": "rheum-sle-aps-fc12",
+   "type": "single",
+   "tag": "狼瘡腎炎",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "25 歲 SLE 女性，最近尿 RBC 50–75/HPF，每日尿蛋白 3.2 公克，Cr 3 個月內由 1.2 升至 2.4。下列敘述何者錯誤？",
+   "options": [
+    "腎切片最可能是瀰漫增生性腎絲球腎炎",
+    "給予靜脈脈衝類固醇",
+    "給予 cyclophosphamide，也可用脈衝方式",
+    "anti-dsDNA 檢驗值高低不可當狼瘡腎炎活性指標"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。anti-dsDNA 常用來評估腎炎活性。"
+   ],
+   "explain": "考點：狼瘡腎炎治療。"
+  },
+  {
+   "id": "rheum-sle-aps-fc13",
+   "type": "single",
+   "tag": "狼瘡腎炎",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "狼瘡腎炎病人尿蛋白 2.0 g/天，合併腎功能不足（Cr 2.0），下列何種藥物最不適用？",
+   "options": [
+    "cyclosporine",
+    "leflunomide",
+    "rituximab",
+    "mycophenolate mofetil"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適用（本題答案）**。腎毒性。",
+    "可。",
+    "可。",
+    "可。"
+   ],
+   "explain": "考點：腎功能不全避用 cyclosporine。"
+  },
+  {
+   "id": "rheum-sle-aps-fc14",
+   "type": "single",
+   "tag": "治療、懷孕與免疫抑制劑",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "31 歲王小姐 SLE 併腎炎約 7 年，經 prednisolone 與 mycophenolate 治療後，近 5 年 24 小時尿蛋白都 < 0.5 克、Cr 0.6；目前 prednisolone 5 mg/天＋hydroxychloroquine 200 mg，即將結婚、計畫懷孕。下列何項處置最適當？",
+   "options": [
+    "將 prednisolone 換成等強度 dexamethasone",
+    "維持目前用藥不需改變",
+    "停掉 hydroxychloroquine",
+    "加上 azathioprine"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。dexamethasone 易穿透胎盤。",
+    "**正確**。",
+    "錯。HCQ 不宜停。",
+    "錯。"
+   ],
+   "explain": "考點：SLE 懷孕。"
+  },
+  {
+   "id": "rheum-sle-aps-fc15",
+   "type": "single",
+   "tag": "治療、懷孕與免疫抑制劑",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "最容易造成移植後糖尿病之免疫抑制劑為：",
+   "options": [
+    "cyclosporine",
+    "tacrolimus",
+    "mycophenolate mofetil",
+    "sirolimus"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：tacrolimus 更易糖尿病。"
+  },
+  {
+   "id": "rheum-sle-aps-fc17",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "33 歲女性反覆流產 3 次（兩次 8–9 週、一次 16 週），血小板 91,000。下列何項檢驗對確立診斷最無幫助？",
+   "options": [
+    "lupus anticoagulant",
+    "anti-platelet antibodies",
+    "anti-cardiolipin antibodies",
+    "anti-β2 glycoprotein I antibodies"
+   ],
+   "answer": 1,
+   "why": [
+    "有幫助。",
+    "**最無幫助（本題答案）**。與 ITP 相關。",
+    "有幫助。",
+    "有幫助。"
+   ],
+   "explain": "考點：APS 三種抗體。"
+  },
+  {
+   "id": "rheum-sle-aps-fc18",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "下列有關 lupus anticoagulant 陽性病患的描述，何者錯誤？",
+   "options": [
+    "通常沒有出血傾向",
+    "aPTT 經常延長，但混合正常血漿後會變正常",
+    "不是 SLE 也可能出現",
+    "VDRL 可能陽性"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。混合後通常不會完全矯正。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：lupus anticoagulant。"
+  },
+  {
+   "id": "rheum-sle-aps-fc19",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "抗磷脂質抗體症候群與下列何種異常最有相關？",
+   "options": [
+    "thrombocytopenia",
+    "proteinuria",
+    "photosensitivity",
+    "arthritis"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：APS 與血小板低下。"
+  },
+  {
+   "id": "rheum-sle-aps-fc20",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "36 歲女性無病史、未服藥，深層靜脈栓塞；血小板 123,000、PT INR 1.1、aPTT 55 秒（control 28）。最優先要做的檢查？",
+   "options": [
+    "lupus anticoagulant",
+    "factor VIII",
+    "protein S",
+    "protein C"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。aPTT 延長卻血栓 → LA。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：LA。"
+  },
+  {
+   "id": "rheum-sle-aps-fc21",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "懷疑抗磷脂質抗體症候群時，下列何種檢查最為重要？",
+   "options": [
+    "C3 及 C4",
+    "PT 及 aPTT",
+    "ESR 及 CRP",
+    "cholesterol 及 triglyceride"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。篩檢 LA。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：APS 篩檢。"
+  },
+  {
+   "id": "rheum-sle-aps-n01",
+   "type": "single",
+   "tag": "治療、懷孕與免疫抑制劑",
+   "sec": 4,
+   "source": "自編",
+   "stem": "（改寫自 FC 105 年）下列何者「不是」cyclosporine 的常見副作用？",
+   "options": [
+    "低血壓",
+    "高血壓",
+    "腎毒性",
+    "高血脂",
+    "多毛"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確（本題答案）**。是高血壓。",
+    "是。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：Harrison 也列 glucose intolerance。"
+  },
+  {
+   "id": "rheum-sle-aps-i01",
+   "type": "single",
+   "tag": "狼瘡腎炎",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖狼瘡腎炎分型中，「上皮下沉積、無白血球浸潤」是哪一型？",
+   "options": [
+    "Class V",
+    "Class I",
+    "Class II",
+    "Class III",
+    "Class IV"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。膜性。",
+    "錯。系膜沉積。",
+    "錯。系膜增生。",
+    "錯。內皮下。",
+    "錯。內皮下、瀰漫。"
+   ],
+   "explain": "考點：狼瘡腎炎分型。",
+   "img": [
+    {
+     "src": "figures/rheum/h368-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-sle-aps-i02",
+   "type": "single",
+   "tag": "臨床表現、分類準則與藥物性狼瘡",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖 E 的蝶形紅斑，以下何者正確？",
+   "options": [
+    "有光敏感、不跨過鼻唇溝",
+    "一定結疤",
+    "只見於 RA",
+    "要 anti-CCP 確診",
+    "與 SLE 無關"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。盤狀狼瘡才結疤。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SLE 皮膚表現。",
+   "img": [
+    {
+     "src": "figures/rheum/h368-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "rheum-sle-aps-f01",
+   "type": "flash",
+   "tag": "自體抗體與診斷",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "SLE 抗體？",
+   "back": "ANA 最敏感；anti-dsDNA、anti-Sm 特異；anti-histone 藥物性狼瘡；anti-ribosomal P psychosis；anti-dsDNA 追腎炎活性。"
+  },
+  {
+   "id": "rheum-sle-aps-f02",
+   "type": "flash",
+   "tag": "狼瘡腎炎",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "狼瘡腎炎？",
+   "back": "Class III/IV 內皮下 → 類固醇脈衝＋cyclophosphamide 或 MMF；Class V 上皮下；腎功能差避 cyclosporine。"
+  },
+  {
+   "id": "rheum-sle-aps-f03",
+   "type": "flash",
+   "tag": "治療、懷孕與免疫抑制劑",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "SLE 懷孕？",
+   "back": "繼續 HCQ；prednisolone 不換 dexamethasone；MMF 致畸。"
+  },
+  {
+   "id": "rheum-sle-aps-f04",
+   "type": "flash",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "APS？",
+   "back": "LA、anticardiolipin、anti-β2GPI；aPTT 延長但血栓、混合不矯正；流產、血小板低下、VDRL 偽陽性。"
+  }
+ ]
+}
