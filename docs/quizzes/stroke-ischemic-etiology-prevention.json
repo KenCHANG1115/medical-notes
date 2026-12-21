@@ -1,0 +1,475 @@
+{
+ "id": "stroke-ischemic-etiology-prevention",
+ "note": "stroke-ischemic-etiology-prevention",
+ "title": "Stroke (二)：缺血性中風病因分類與二級預防",
+ "version": 1,
+ "questions": [
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc1",
+   "type": "single",
+   "tag": "機轉與 TOAST 分類",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "腦梗塞的病因分類中，哪一種與高血壓最不相關？",
+   "options": [
+    "大血管粥狀動脈硬化",
+    "心臟栓塞",
+    "小血管小洞梗塞",
+    "血管炎"
+   ],
+   "answer": 3,
+   "why": [
+    "相關。",
+    "相關。心房顫動、左心室肥大。",
+    "相關。脂肪玻璃樣變性。",
+    "**最不相關（本題答案）**。"
+   ],
+   "explain": "考點：高血壓是最重要的可控制危險因子。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc2",
+   "type": "single",
+   "tag": "其他確定病因（年輕型中風）與 ESUS",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "35 歲健康女性晚上運動時突然失語、右側無力，最不可能的診斷？",
+   "options": [
+    "腦類澱粉血管病變",
+    "內頸動脈剝離",
+    "Takayasu 動脈炎",
+    "動靜脈畸形"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不可能（本題答案）**。CAA → 老人腦葉出血。",
+    "可能。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：年輕型中風。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc3",
+   "type": "single",
+   "tag": "其他確定病因（年輕型中風）與 ESUS",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "毛毛樣腦血管疾病（moyamoya）指的是？",
+   "options": [
+    "腦瘤沿小血管擴散",
+    "腦動靜脈畸形合併周圍血管增生",
+    "顱內大血管阻塞合併側枝循環增生",
+    "中樞結核合併血管炎"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。一團煙霧狀側枝、沒有發炎。",
+    "錯。"
+   ],
+   "explain": "考點：moyamoya。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc5",
+   "type": "single",
+   "tag": "其他確定病因（年輕型中風）與 ESUS",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "54 歲女性近 3 年記憶力減退，49 歲時曾右側無力後完全恢復，MMSE 22 分；父親、叔叔、哥哥都有中風與失智病史。最可能是哪個基因變異？",
+   "options": [
+    "Notch-3",
+    "MTHFR",
+    "SOD",
+    "PSEN-1"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。CADASIL。",
+    "錯。",
+    "錯。ALS。",
+    "錯。家族性阿茲海默。"
+   ],
+   "explain": "考點：體染色體顯性、中年小中風＋失智。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc6",
+   "type": "single",
+   "tag": "其他確定病因（年輕型中風）與 ESUS",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "45 歲男性有偏頭痛，無高血壓、糖尿病，因腦梗塞住院；父親與弟弟也有腦梗塞，弟弟並有失智。何者最正確？",
+   "options": [
+    "影像顯示水腦",
+    "合併多發性神經病變",
+    "可做 NOTCH3 基因分析",
+    "偏頭痛為診斷必要條件"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。約 40% 有偏頭痛，非必要。"
+   ],
+   "explain": "考點：CADASIL。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc7",
+   "type": "single",
+   "tag": "其他確定病因（年輕型中風）與 ESUS",
+   "sec": 6,
+   "source": "FC 97 年",
+   "stem": "24 歲電子工廠員工有用禁藥紀錄，因左側癱瘓住院，可能使用哪種藥導致中風？",
+   "options": [
+    "Demerol",
+    "Cocaine",
+    "Valium",
+    "Marijuana"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。血管痙攣、急性高血壓。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：古柯鹼、安非他命。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc8",
+   "type": "single",
+   "tag": "二級預防：危險因子控制",
+   "sec": 7,
+   "source": "FC 96 年",
+   "stem": "50 歲男性每天抽 2 包菸，BP 160/90，診斷 TIA。關於抽菸與中風，何者錯誤？",
+   "options": [
+    "吸菸者中風發生率高約 50%",
+    "低膽固醇血症對吸菸者發生中風有保護作用",
+    "吸菸者有高血壓時中風危險約為正常人的 20 倍",
+    "戒菸 5 年後風險降至與不吸菸者相同"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。膽固醇過低者腦出血較多。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：戒菸 1 年降 50%、5 年回到基準。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc9",
+   "type": "single",
+   "tag": "二級預防：危險因子控制",
+   "sec": 7,
+   "source": "FC 106 年",
+   "stem": "有關腦中風，何者錯誤？",
+   "options": [
+    "抗血小板藥可預防缺血性中風再發",
+    "治療高血壓可有效降低中風",
+    "抽菸與中風無直接關聯",
+    "缺血性中風合併心房顫動應建議抗凝"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。",
+    "正確。"
+   ],
+   "explain": "考點：抽菸是危險因子。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc10",
+   "type": "single",
+   "tag": "二級預防：危險因子控制",
+   "sec": 7,
+   "source": "FC 106 年",
+   "stem": "控制下列何種中風危險因子，最能有效減少腦中風再發生？",
+   "options": [
+    "高血壓用降壓藥",
+    "高血脂用 statin",
+    "心房顫動用抗凝劑如 warfarin",
+    "頸動脈狹窄用支架"
+   ],
+   "answer": 2,
+   "why": [
+    "受惠人數最多，但降幅較小。",
+    "錯。16–20%。",
+    "**正確**。降約 64–68%。",
+    "錯。"
+   ],
+   "explain": "考點：最能減少再中風 vs 受惠人數最多。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc11",
+   "type": "single",
+   "tag": "二級預防：抗血栓藥物選擇",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "有關中風預防策略，何者最不恰當？",
+   "options": [
+    "症狀性顱內 MCA 70% 狹窄，應優先考慮抗凝",
+    "症狀性顱外 ICA 70% 狹窄，可考慮頸動脈支架",
+    "ESUS 可用抗血小板",
+    "CHA₂DS₂-VASc 0 分的心房顫動，暫不用抗血栓藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不恰當（本題答案）**。顱內狹窄用抗血小板。",
+    "恰當。",
+    "恰當。DOAC 沒好處。",
+    "恰當。"
+   ],
+   "explain": "考點：WASID。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-fc12",
+   "type": "single",
+   "tag": "心因性栓塞",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "下列造成心因性缺血性中風的原因，何者最不建議用抗凝劑預防中風？",
+   "options": [
+    "非瓣膜性心房顫動、CHA₂DS₂-VASc 3 分",
+    "曾接受機械瓣置換",
+    "感染性心內膜炎",
+    "非細菌性血栓性心內膜炎"
+   ],
+   "answer": 2,
+   "why": [
+    "建議抗凝。",
+    "建議抗凝（warfarin）。",
+    "**最不建議（本題答案）**。菌性動脈瘤、出血。",
+    "建議抗凝。"
+   ],
+   "explain": "考點：感染性心內膜炎不抗凝。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-n01",
+   "type": "single",
+   "tag": "其他確定病因（年輕型中風）與 ESUS",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 103 年）35 歲亞洲女性反覆缺血性中風，血管攝影見顱內 ICA 末端漸進阻塞、豆紋動脈側枝增生。何者正確？",
+   "options": [
+    "Moyamoya；側枝易破裂，抗凝有風險，可考慮繞道手術",
+    "血管炎，需類固醇",
+    "應長期抗凝",
+    "CADASIL",
+    "PRES"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有發炎。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：台灣年輕型中風常見。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-i01",
+   "type": "single",
+   "tag": "機轉與 TOAST 分類",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖缺血性中風機轉，大血管狹窄造成的分水嶺梗塞屬於？",
+   "options": [
+    "低灌流",
+    "心因栓塞",
+    "動脈到動脈栓塞",
+    "小穿透支原位血栓",
+    "靜脈血栓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：三大機轉。\n**看圖**：由下往上：**心臟栓子** → **頸動脈斑塊產生的動脈到動脈栓子**或**造成血流不足的狹窄** → 上方是**顱內動脈粥狀硬化**與**穿透支動脈疾病**｜(B)(C) 頸動脈分支與內頸動脈高度狹窄的 CTA",
+   "img": [
+    {
+     "src": "figures/stroke/h438-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-i02",
+   "type": "single",
+   "tag": "小血管（小洞）中風",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖深部穿透動脈，小洞中風的特徵？",
+   "options": [
+    "沒有皮質症狀，梗塞 3 mm–2 cm",
+    "常有失語",
+    "常有視野缺損",
+    "多為心因栓塞",
+    "應長期 DAPT"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。SPS3。"
+   ],
+   "explain": "考點：高血壓、年齡 → 脂肪玻璃樣變性。\n**看圖**：上排：前循環的**豆紋動脈**由 ACA 與 MCA 近端發出｜下排：後循環的穿透支由椎動脈與基底動脈發出｜右側 CTA：這些小血管**太細，CTA 看不到**",
+   "img": [
+    {
+     "src": "figures/stroke/h438-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-n02",
+   "type": "single",
+   "tag": "大動脈粥狀硬化",
+   "sec": 4,
+   "source": "自編",
+   "stem": "有症狀、同側頸動脈 80% 狹窄的 TIA 病人，CEA 何時做效益最大？",
+   "options": [
+    "2 週內",
+    "3 個月後",
+    "6 個月後",
+    "1 年內任何時間",
+    "不建議手術"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。70–99% → CEA。"
+   ],
+   "explain": "考點：NASCET 26% → 9%。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-n03",
+   "type": "single",
+   "tag": "心因性栓塞",
+   "sec": 3,
+   "source": "自編",
+   "stem": "中重度二尖瓣狹窄合併心房顫動、曾中風，抗凝選？",
+   "options": [
+    "warfarin",
+    "dabigatran",
+    "aspirin",
+    "apixaban",
+    "不需抗凝"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。機械瓣有害；中重度 MS 不用 DOAC。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：中重度二尖瓣狹窄或機械瓣 → warfarin。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-n04",
+   "type": "single",
+   "tag": "病因檢查",
+   "sec": 2,
+   "source": "自編",
+   "stem": "隱源性中風，找間歇性心房顫動的方法？",
+   "options": [
+    "長時間心律監測（≥ 30 天）",
+    "單次心電圖",
+    "腦波",
+    "腰椎穿刺",
+    "頸動脈超音波"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：病因檢查。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-n05",
+   "type": "single",
+   "tag": "二級預防：危險因子控制",
+   "sec": 7,
+   "source": "自編",
+   "stem": "缺血性中風二級預防的血脂治療？",
+   "options": [
+    "atorvastatin 80 mg；合併動脈粥狀硬化 LDL < 70",
+    "不需治療",
+    "只用飲食控制",
+    "fibrate",
+    "LDL < 130 即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。SPARCL。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：危險因子控制。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-f01",
+   "type": "flash",
+   "tag": "機轉與 TOAST 分類",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "機轉與 TOAST？",
+   "back": "栓塞、原位血栓、低灌流；TOAST：大動脈、心因、小血管、其他、不明；約 30% 找不到原因。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-f02",
+   "type": "flash",
+   "tag": "心因性栓塞",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "心因性？",
+   "back": "心房顫動年中風約 5%、間歇與持續同；**CHA₂DS₂-VASc ≥ 2 → 抗凝**；MS／機械瓣 → warfarin；**IE 不抗凝**。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-f03",
+   "type": "flash",
+   "tag": "大動脈粥狀硬化",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "頸動脈與顱內？",
+   "back": "有症狀 70–99% → CEA（2 週內）；< 50% 不做；**顱內狹窄 → 抗血小板、不放支架**；EC-IC 無效。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-f04",
+   "type": "flash",
+   "tag": "其他確定病因（年輕型中風）與 ESUS",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "年輕型中風？",
+   "back": "**剝離**（頸痛、整脊）；**moyamoya**（煙霧、繞道）；**CADASIL**（NOTCH3）；古柯鹼；ESUS → 抗血小板。"
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention-f05",
+   "type": "flash",
+   "tag": "二級預防：抗血栓藥物選擇",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "抗血栓選擇？",
+   "back": "非心因 → 抗血小板；心房顫動 → DOAC；輕中風／高風險 TIA → DAPT 21 天；長期 DAPT 有害；胃潰瘍史 → clopidogrel。"
+  }
+ ]
+}

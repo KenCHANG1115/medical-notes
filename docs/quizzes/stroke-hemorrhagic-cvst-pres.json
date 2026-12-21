@@ -1,0 +1,843 @@
+{
+ "id": "stroke-hemorrhagic-cvst-pres",
+ "note": "stroke-hemorrhagic-cvst-pres",
+ "title": "Stroke (三)：出血性中風、腦靜脈竇血栓與 PRES",
+ "version": 1,
+ "questions": [
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc1",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 2,
+   "source": "FC 114 年",
+   "stem": "56 歲男性腦出血合併右側偏癱，高血壓多年未治療，最可能的病灶位置？",
+   "options": [
+    "殼核",
+    "前額葉",
+    "枕葉",
+    "小腦"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。壓迫內囊 → 對側偏癱。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：高血壓性出血最常見在殼核。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc2",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "長期高血壓造成的腦出血，最常見部位？",
+   "options": [
+    "殼核",
+    "額葉",
+    "橋腦",
+    "小腦"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：高血壓性出血部位。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc3",
+   "type": "single",
+   "tag": "腦出血急診處置",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "服用 Xa 抑制劑的病人發生腦出血，最恰當的藥物或治療？",
+   "options": [
+    "新鮮冷凍血漿",
+    "idarucizumab",
+    "PCC",
+    "血小板輸注"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。dabigatran 的解毒劑。",
+    "**正確**。沒有 andexanet 時用 4F-PCC。",
+    "錯。"
+   ],
+   "explain": "考點：逆轉抗凝。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc4",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "49 歲高血壓男性突發右側無力麻木，第 1 天 NCCT 見左基底核高密度病灶，第 6 天 MRI T1 見高訊號環。最可能的診斷？",
+   "options": [
+    "高血壓引發腦出血",
+    "腦腫瘤合併中心壞死",
+    "多發性硬化症急性發作",
+    "弓形蟲感染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。第 6 天 T1 高訊號環 = 細胞內 methemoglobin。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：血腫 MRI 演變。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc5",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 2,
+   "source": "FC 91 年",
+   "stem": "80 歲女性無高血壓，三年內兩次腦出血（左內額葉、右頂顳葉），近兩年智力明顯退化，最可能的診斷？",
+   "options": [
+    "常壓性水腦",
+    "腦類澱粉血管病變",
+    "AVM 出血",
+    "多發動脈瘤出血"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。老人反覆腦葉出血＋失智。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CAA。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc6",
+   "type": "single",
+   "tag": "出血性中風總覽與外傷性出血",
+   "sec": 1,
+   "source": "FC 91 年",
+   "stem": "有關顱內出血，何者最不適當？",
+   "options": [
+    "腦內出血最主要原因是高血壓",
+    "70 歲以上老人腦內出血主要相關因子是出血性傾向",
+    "硬腦膜下血塊通常是外傷後果",
+    "SAH 通常是動脈瘤或血管畸形破裂"
+   ],
+   "answer": 1,
+   "why": [
+    "適當。",
+    "**最不適當（本題答案）**。老人腦葉出血先想 CAA。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：顱內出血病因。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc7",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "下列何種腦血管疾病最不可能發生於兒童？",
+   "options": [
+    "缺血性梗塞",
+    "類澱粉血管病變",
+    "先天性心臟病與反常栓塞",
+    "moyamoya"
+   ],
+   "answer": 1,
+   "why": [
+    "可能。",
+    "**最不可能（本題答案）**。CAA 與年紀成正比。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：兒童腦血管疾病。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc8",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "下列遺傳性疾病，何者最容易有腦出血併發症？",
+   "options": [
+    "蛋白 C 缺乏",
+    "蛋白 S 缺乏",
+    "von Hippel-Lindau",
+    "抗凝血酶 III 缺乏"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。血栓。",
+    "錯。血栓。",
+    "**正確**。血管母細胞瘤易出血。",
+    "錯。血栓。"
+   ],
+   "explain": "考點：遺傳性出血。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc9",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "有關腦部出血相關疾病，何者正確？",
+   "options": [
+    "65 歲男性額顳葉交界出血是高血壓出血好發部位",
+    "硬腦膜下出血需儘早手術，因為是腦動脈出血",
+    "SAH 第一次被誤診的病人，症狀多屬 Hunt-Hess 1 級",
+    "小腦出血與高血壓有關，Romberg 與 tandem gait 會正常"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。高血壓好發基底核、視丘、橋腦、小腦。",
+    "錯。SDH 是橋接靜脈。",
+    "**正確**。",
+    "錯。小腦出血共濟失調。"
+   ],
+   "explain": "考點：出血相關疾病。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc10",
+   "type": "single",
+   "tag": "腦出血急診處置",
+   "sec": 3,
+   "source": "FC 93 年",
+   "stem": "有關動脈性腦組織內出血，何者錯誤？",
+   "options": [
+    "急性發病後常有 30–90 分鐘持續惡化",
+    "血塊直徑 > 2 cm 應使用 Glycerol 或 Mannitol",
+    "急性期收縮壓應控制在 120 mmHg",
+    "應盡量減少需搬動病人的檢查"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。目標約 140。",
+    "正確。"
+   ],
+   "explain": "考點：ICH 血壓。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc11",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 4,
+   "source": "FC 93 年",
+   "stem": "有關腦組織內出血，何者錯誤？",
+   "options": [
+    "高血壓出血最常見於殼核",
+    "血塊大小與預後密切相關",
+    "小腦出血 > 2 cm 直徑應考慮外科治療",
+    "視丘出血 > 3 cm 應給類固醇減少腦壓"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。類固醇不用於 ICH。"
+   ],
+   "explain": "考點：腦出血處置。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc12",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 4,
+   "source": "FC 92 年",
+   "stem": "下列何種情況的腦出血較適宜手術取出血塊？",
+   "options": [
+    "腦幹出血",
+    "小量出血且意識清醒",
+    "腦出血造成昏迷",
+    "大量小腦出血"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。原則保守。",
+    "錯。",
+    "錯。效益極低。",
+    "**正確**。壓迫腦幹、第四腦室。"
+   ],
+   "explain": "考點：小腦出血要手術。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc13",
+   "type": "single",
+   "tag": "腦出血急診處置",
+   "sec": 3,
+   "source": "FC 102 年",
+   "stem": "腦內動脈 CO₂ 濃度上升時，腦內血管與血流的變化？",
+   "options": [
+    "微動脈擴張、血流不變",
+    "微動脈擴張、血流上升",
+    "微動脈收縮、血流下降",
+    "微動脈收縮、血流不變"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CO₂ 上升 → 血管擴張 → 血流增加。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc14",
+   "type": "single",
+   "tag": "出血性中風總覽與外傷性出血",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "70 歲老人 2 天前跌倒撞到頭，今天左側無力且嗜睡，CT 顯示硬腦膜下血腫。何者錯誤？",
+   "options": [
+    "可能為中大腦動脈出血所致",
+    "可能需要手術",
+    "大多曾有頭部外傷",
+    "老年病人有時神經學變化較晚出現"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。SDH 是橋接靜脈。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：EDH 才是中腦膜動脈。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc15",
+   "type": "single",
+   "tag": "出血性中風總覽與外傷性出血",
+   "sec": 1,
+   "source": "FC 99 年",
+   "stem": "CT 顯示雙側額葉底部高密度出血，最可能的原因？",
+   "options": [
+    "高血壓",
+    "動靜脈畸形",
+    "頭部外傷",
+    "類澱粉血管病變"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。腦挫傷。",
+    "錯。"
+   ],
+   "explain": "考點：腦撞上前顱窩骨脊。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc16",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "57 歲高血壓男性洗澡時突發劇烈頭痛、嘔吐；30 分鐘後意識不清但對痛會睜眼、呻吟、會撥開刺痛物，頸部僵硬，BP 180/110、耳溫 37.9。最可能的診斷？",
+   "options": [
+    "一氧化碳中毒",
+    "SAH",
+    "急性腦膜腦炎",
+    "癲癇"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：突發最痛的頭痛＋頸僵硬。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc17",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "57 歲高血壓男性洗澡時突發劇烈頭痛、嘔吐，30 分鐘後意識不清、頸部僵硬，懷疑 SAH。急診醫師最先要做的處置？",
+   "options": [
+    "腦脊髓液檢查",
+    "高壓氧",
+    "頭部 CT",
+    "優先降血壓"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。CT 陰性才 LP。",
+    "錯。"
+   ],
+   "explain": "考點：SAH 先 NCCT。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc18",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 6,
+   "source": "FC 94 年",
+   "stem": "50 歲高血壓男性，20 分鐘前發生從未經歷過的劇烈頭痛，接著兩下肢無力，最可能的病變？",
+   "options": [
+    "前交通動脈瘤破裂",
+    "後交通動脈瘤破裂",
+    "脊髓梗塞",
+    "其他"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。影響雙側 ACA。",
+    "錯。動眼神經麻痺。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：前交通動脈瘤 → 雙下肢無力。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc19",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "55 歲女性突發頭痛、癲癇、意識障礙，CT 如下圖。何者錯誤？",
+   "options": [
+    "可能診斷為 SAH",
+    "最常見病因為動脈瘤破裂",
+    "併發症可能有水腦",
+    "併發症中血管痙攣通常比再出血早發生"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。再出血 24 小時內、痙攣第 3–14 天。"
+   ],
+   "explain": "考點：SAH 時間軸。\n**看圖**：(A) CTA：左上小腦動脈瘤｜(B) NCCT：sylvian 裂與側腦室內白色血液｜(C) 血管攝影：大動脈瘤｜(D) 線圈栓塞後",
+   "img": [
+    {
+     "src": "figures/stroke/h440-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc22",
+   "type": "single",
+   "tag": "血管畸形",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "22 歲女性左頂葉出血，腦血管攝影見雜亂糾結的血管團與早期靜脈引流，診斷是？",
+   "options": [
+    "AVM",
+    "靜脈畸形",
+    "靜脈竇栓塞",
+    "海綿狀血管瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。海蛇頭。",
+    "錯。顯影缺損。",
+    "錯。血管攝影看不到。"
+   ],
+   "explain": "考點：年輕人自發性腦出血。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc23",
+   "type": "single",
+   "tag": "腦靜脈竇血栓（CVST）",
+   "sec": 8,
+   "source": "FC 113 年",
+   "stem": "下列何者最不會是造成 CVST 的原因？",
+   "options": [
+    "避孕藥",
+    "抗磷脂症候群",
+    "腦膜炎",
+    "同半胱胺酸缺乏"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**最不會（本題答案）**。是高半胱胺酸過高。"
+   ],
+   "explain": "考點：CVST 危險因子。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc25",
+   "type": "single",
+   "tag": "腦靜脈竇血栓（CVST）",
+   "sec": 8,
+   "source": "FC 110 年",
+   "stem": "41 歲女性近幾天頭痛、噁心嘔吐，顯影後 CT 見上矢狀竇內三角形顯影缺損（周邊顯影、中央不顯影）。最可能是？",
+   "options": [
+    "硬腦膜下血腫",
+    "SAH",
+    "硬腦膜外血腫",
+    "靜脈竇栓塞"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。空三角徵象。"
+   ],
+   "explain": "考點：顯影 CT。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc27",
+   "type": "single",
+   "tag": "腦靜脈竇血栓（CVST）",
+   "sec": 8,
+   "source": "FC 108 年",
+   "stem": "CVST 最常見的臨床表現？",
+   "options": [
+    "複視",
+    "頭痛",
+    "單側肢體無力",
+    "意識障礙"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。> 90%。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CVST 表現。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc28",
+   "type": "single",
+   "tag": "腦靜脈竇血栓（CVST）",
+   "sec": 8,
+   "source": "FC 93 年",
+   "stem": "35 歲男性 3 週來漸進性右眼球痛、結膜水腫，右側 CN III、IV、VI 無力，CN V 眼支與上頜支受犯，最可能的病變位置？",
+   "options": [
+    "視神經管",
+    "上眼眶裂",
+    "海綿竇",
+    "圓孔"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。沒有 V2。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：海綿竇內 III、IV、VI、V1、V2。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-fc29",
+   "type": "single",
+   "tag": "可逆性後腦病變症候群（PRES）",
+   "sec": 9,
+   "source": "FC 112 年",
+   "stem": "針對 PRES，何者最不恰當？",
+   "options": [
+    "可能因血壓過高超過自動調節極限",
+    "神經症狀會顯著改善，但 MRI 通常長期存在明顯異常",
+    "常出現頭痛和視覺異常",
+    "典型影像為枕葉水腫，但也可能出現在其他腦區"
+   ],
+   "answer": 1,
+   "why": [
+    "恰當。",
+    "**最不恰當（本題答案）**。影像大多可逆。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：PRES。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-n01",
+   "type": "single",
+   "tag": "腦靜脈竇血栓（CVST）",
+   "sec": 8,
+   "source": "自編",
+   "stem": "（改寫自 FC 110 年）45 歲女性頭痛及癲癇，診斷 CVST 合併小量出血。何者正確？",
+   "options": [
+    "即使合併出血仍以抗凝為主",
+    "不會合併腦出血",
+    "CT 診斷價值最高",
+    "一律先腰椎穿刺",
+    "出血是抗凝禁忌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。最多 40%。",
+    "錯。MRI＋MRV。",
+    "錯。可能誘發腦疝。",
+    "錯。"
+   ],
+   "explain": "考點：國考最常設陷阱。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-n02",
+   "type": "single",
+   "tag": "腦靜脈竇血栓（CVST）",
+   "sec": 8,
+   "source": "自編",
+   "stem": "（改寫自 FC 110 年）CVST 常見的位置？",
+   "options": [
+    "上矢狀竇與橫竇都常見",
+    "只有下矢狀竇",
+    "只有海綿竇",
+    "只有直竇",
+    "只有頸靜脈"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。FC 更正兩者都給分。",
+    "錯。",
+    "錯。臉部感染。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CVST。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-n03",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 112 年）SAH 病人 CTA 高度懷疑前交通動脈瘤，下一步與治療？",
+   "options": [
+    "DSA 確診，儘早（24 小時內）栓塞或夾閉",
+    "必須做 MRA",
+    "觀察 2 週再處理",
+    "只給 nimodipine",
+    "腰椎穿刺"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。再出血 24 小時內最危險。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SAH 處置。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-i01",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 6,
+   "source": "自編",
+   "stem": "依下圖，最常見的囊狀動脈瘤位置？",
+   "options": [
+    "前交通動脈",
+    "基底動脈頂端",
+    "PICA",
+    "後交通動脈",
+    "MCA 分叉"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。動眼神經麻痺。",
+    "錯。"
+   ],
+   "explain": "考點：動脈瘤位置。\n**看圖**：由腦底面看 Willis 環；編號是動脈瘤位置：(1) 前交通 12%、(2) 內頸 30%、(3) 後交通 12%、(4) 中大腦 34%、(5)–(8) 後循環共 11%",
+   "img": [
+    {
+     "src": "figures/stroke/h440-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-i02",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 7,
+   "source": "自編",
+   "stem": "下圖為 SAH 後的血管痙攣，其高峰時間與預防用藥？",
+   "options": [
+    "第 7 天；口服 nimodipine",
+    "24 小時內；IV tPA",
+    "第 1 天；類固醇",
+    "第 30 天；aspirin",
+    "第 3 天；mannitol"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。第 3–14 天。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SAH 併發症。\n**看圖**：(A) 導管攝影：右 MCA 明顯變窄｜(B) 因症狀性遲發性腦缺血，用球囊血管成形擴張",
+   "img": [
+    {
+     "src": "figures/stroke/h440-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-i03",
+   "type": "single",
+   "tag": "腦出血",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖為高血壓性腦出血，此部位的典型臨床表現？",
+   "options": [
+    "對側偏癱、眼睛看向病灶側",
+    "針尖瞳孔、四肢癱",
+    "走不穩、沒有肢體無力",
+    "雙下肢無力",
+    "純感覺"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。殼核。",
+    "錯。橋腦。",
+    "錯。小腦。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：出血部位與表現。\n**看圖**：基底核層面的 NCCT：**左側殼核**高密度血腫（新鮮血是白的），病人右側偏癱快速進展",
+   "img": [
+    {
+     "src": "figures/stroke/h439-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-n04",
+   "type": "single",
+   "tag": "腦出血急診處置",
+   "sec": 3,
+   "source": "自編",
+   "stem": "服用 aspirin 的 ICH 病人，不需開刀。是否輸血小板？",
+   "options": [
+    "不要，有害",
+    "要，所有人",
+    "要，若血小板 < 300k",
+    "改輸 FFP",
+    "給 vitamin K"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：逆轉抗凝。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-n05",
+   "type": "single",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 7,
+   "source": "自編",
+   "stem": "SAH 病人出現低血鈉，最可能與正確處置？",
+   "options": [
+    "腦耗鹽，補鹽、維持正常血容量",
+    "SIADH，嚴格限水",
+    "水中毒，給利尿劑",
+    "腎衰竭，洗腎",
+    "不處理"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不要限水。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SAH 處置。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-n06",
+   "type": "single",
+   "tag": "可逆性後腦病變症候群（PRES）",
+   "sec": 9,
+   "source": "自編",
+   "stem": "PRES 的 MRI 特徵？",
+   "options": [
+    "雙側頂枕葉白質 T2／FLAIR 高訊號，DWI 通常正常",
+    "單側 MCA 區 DWI 亮",
+    "基底核出血",
+    "空三角徵象",
+    "前顳葉白質"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。梗塞。",
+    "錯。",
+    "錯。CVST。",
+    "錯。CADASIL。"
+   ],
+   "explain": "考點：PRES 誘因：高血壓危象、子癲、tacrolimus。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-f01",
+   "type": "flash",
+   "tag": "出血性中風總覽與外傷性出血",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "出血分類？",
+   "back": "ICH 小血管爆在實質；SAH 大血管破在表面；**SDH 橋接靜脈**、**EDH 中腦膜動脈**；雙側額底 → 挫傷。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-f02",
+   "type": "flash",
+   "tag": "腦出血",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "ICH 部位？",
+   "back": "**殼核**最常見；橋腦：針尖瞳孔；小腦：走不穩 → 手術；**老人腦葉 → CAA**。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-f03",
+   "type": "flash",
+   "tag": "腦出血急診處置",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "ICH 急診？",
+   "back": "SBP 約 140；warfarin → PCC＋Vit K；**Xa → andexanet/PCC**；dabigatran → idarucizumab；不輸血小板；不給類固醇。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-f04",
+   "type": "flash",
+   "tag": "蜘蛛膜下腔出血",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "SAH？",
+   "back": "囊狀動脈瘤；NCCT → 陰性 LP；**前交通最常見**；**再出血 24 小時內、痙攣 3–14 天**；nimodipine；不限水。"
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres-f05",
+   "type": "flash",
+   "tag": "腦靜脈竇血栓（CVST）",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "CVST？",
+   "back": "年輕女性、避孕藥、產後；頭痛 > 90%；空三角；**MRI＋MRV**；**有出血也抗凝**。"
+  }
+ ]
+}

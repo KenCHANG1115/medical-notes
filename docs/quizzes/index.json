@@ -1099,6 +1099,39 @@
     "case": 0,
     "flash": 4
    }
+  },
+  {
+   "id": "stroke-ischemic-acute",
+   "note": "stroke-ischemic-acute",
+   "title": "Stroke (一)：缺血性中風急性處置與 TIA",
+   "counts": {
+    "fc": 24,
+    "single": 33,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "stroke-ischemic-etiology-prevention",
+   "note": "stroke-ischemic-etiology-prevention",
+   "title": "Stroke (二)：缺血性中風病因分類與二級預防",
+   "counts": {
+    "fc": 11,
+    "single": 18,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "stroke-hemorrhagic-cvst-pres",
+   "note": "stroke-hemorrhagic-cvst-pres",
+   "title": "Stroke (三)：出血性中風、腦靜脈竇血栓與 PRES",
+   "counts": {
+    "fc": 25,
+    "single": 34,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }
