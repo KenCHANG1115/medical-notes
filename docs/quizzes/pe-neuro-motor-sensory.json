@@ -1,0 +1,407 @@
+{
+ "id": "pe-neuro-motor-sensory",
+ "note": "pe-neuro-motor-sensory",
+ "title": "Neuro (二) 運動、感覺、反射與協調：UMN vs LMN、DTR、Babinski、小腦與腦膜徵象",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pe-neuro-motor-sensory-i01",
+   "type": "single",
+   "tag": "運動系統",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下圖閉眼雙手前伸、掌心朝上，左前臂內旋往下掉。代表？",
+   "options": [
+    "右側大腦半球皮質脊髓徑病灶",
+    "左側小腦病灶",
+    "左側位置覺喪失",
+    "左側周邊神經病變",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（pronator drift，敏感又特異）。",
+    "錯。",
+    "錯。往側邊或往上飄才是。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：pronator drift。\n**看圖**：閉眼後左前臂**往內旋、往下掉**。",
+   "img": [
+    {
+     "src": "figures/pe-neuro-msr/b24-22.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n01",
+   "type": "single",
+   "tag": "運動系統",
+   "sec": 1,
+   "source": "自編",
+   "stem": "被動動作越快阻力越大，快速動作時阻力突然放掉。這是？病灶？",
+   "options": [
+    "痙攣（摺刀現象）；UMN／皮質脊髓徑",
+    "僵直；基底核",
+    "鬆軟；LMN",
+    "Paratonia；額葉",
+    "齒輪樣；小腦"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不受速度影響。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Table 24-12。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n02",
+   "type": "single",
+   "tag": "肌力：0–5 分與神經根",
+   "sec": 2,
+   "source": "自編",
+   "stem": "肌力「剛好抗重力、無法對抗任何阻力」是幾分（MRC）？",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1",
+    "5"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。抗重力＋部分阻力。",
+    "錯。去除重力能動。",
+    "錯。只有收縮。",
+    "錯。"
+   ],
+   "explain": "考點：肌力分級。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n03",
+   "type": "single",
+   "tag": "肌力：0–5 分與神經根",
+   "sec": 2,
+   "source": "自編",
+   "stem": "兩側對稱的近端無力、沒有肌束顫動、感覺正常。最可能？",
+   "options": [
+    "肌病變",
+    "多發性神經病變",
+    "運動神經元疾病",
+    "腕隧道症候群",
+    "小腦病變"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。對稱遠端無力。",
+    "錯。有肌束顫動。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：無力分布。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-i02",
+   "type": "single",
+   "tag": "反射",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖測三頭肌反射，對應的神經根（Bates）？",
+   "options": [
+    "C6、C7",
+    "C5、C6",
+    "L2–L4",
+    "S1",
+    "C8、T1"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。二頭肌、肱橈肌。",
+    "錯。膝。",
+    "錯。踝。",
+    "錯。"
+   ],
+   "explain": "考點：DTR。\n**看圖**：屈肘、手臂稍拉過胸前，敲肘後上方的三頭肌腱。",
+   "img": [
+    {
+     "src": "figures/pe-neuro-msr/b24-50.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-neuro-motor-sensory-i03",
+   "type": "single",
+   "tag": "反射",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖病人兩手勾住互拉後才敲得出膝反射。應記為？",
+   "options": [
+    "1+",
+    "0",
+    "2+",
+    "3+",
+    "4+"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。需要加強法 = 1+。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。要有陣攣。"
+   ],
+   "explain": "考點：反射分級與加強法。\n**看圖**：病人兩手勾住互拉，敲之前才用力。",
+   "img": [
+    {
+     "src": "figures/pe-neuro-msr/b24-47.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-neuro-motor-sensory-i04",
+   "type": "single",
+   "tag": "反射",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖劃腳底後大腳趾往上翹、其他腳趾張開。意義？",
+   "options": [
+    "Babinski 陽性：皮質脊髓徑病變（特異度約 99%）",
+    "正常",
+    "LMN 病變",
+    "小腦病變",
+    "周邊神經病變"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。正常是蹠屈。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Babinski。\n**看圖**：劃腳底後**大腳趾往上翹（背屈）**，其他腳趾可能**張開成扇形**。",
+   "img": [
+    {
+     "src": "figures/pe-neuro-msr/b24-62.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n04",
+   "type": "single",
+   "tag": "感覺系統",
+   "sec": 4,
+   "source": "自編",
+   "stem": "糖尿病病人最早喪失、最能提示周邊神經病變的感覺？",
+   "options": [
+    "震動覺（128 Hz）",
+    "痛覺",
+    "溫度覺",
+    "實體覺",
+    "兩點辨識"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可能性增加 16 倍。",
+    "錯。",
+    "錯。",
+    "錯。皮質。",
+    "錯。"
+   ],
+   "explain": "考點：感覺。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n05",
+   "type": "single",
+   "tag": "感覺系統",
+   "sec": 4,
+   "source": "自編",
+   "stem": "單側碰兩手都答對，兩側同時碰只說右手。病灶？",
+   "options": [
+    "右側大腦半球（尤其右頂葉）",
+    "左側頂葉",
+    "脊髓",
+    "周邊神經",
+    "小腦"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（消失現象）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：extinction。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n06",
+   "type": "single",
+   "tag": "協調與步態",
+   "sec": 5,
+   "source": "自編",
+   "stem": "睜眼站得好、閉眼就倒（Romberg 陽性），代表？",
+   "options": [
+    "本體覺喪失（感覺性失調）",
+    "小腦失調",
+    "前庭正常",
+    "UMN 病變",
+    "基底核"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。睜眼閉眼都站不穩。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Romberg。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-i05",
+   "type": "single",
+   "tag": "協調與步態",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖跟膝脛測試，腳跟超過膝蓋、沿脛骨左右晃，閉眼沒有更差。想到？",
+   "options": [
+    "小腦病變",
+    "位置覺喪失",
+    "UMN 無力",
+    "周邊神經病變",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（辨距不良、意向性顫抖）。",
+    "錯。閉眼更差。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：小腦。\n**看圖**：仰躺，一腳跟放在對側膝蓋上，沿脛骨往下滑。",
+   "img": [
+    {
+     "src": "figures/pe-neuro-msr/b24-37.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n07",
+   "type": "single",
+   "tag": "協調與步態",
+   "sec": 5,
+   "source": "自編",
+   "stem": "垂足、膝抬高後腳啪一聲放下、不能用腳跟走。步態？",
+   "options": [
+    "跨閾步態（steppage）",
+    "剪刀步態",
+    "巴金森步態",
+    "小腦失調步態",
+    "痙攣性偏癱步態"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。多為周邊神經。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：步態。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-i06",
+   "type": "single",
+   "tag": "腦膜徵象與撲翼樣顫抖",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下圖做「停車手勢」，手腕突然短暫往下垂再恢復。想到？",
+   "options": [
+    "代謝性腦病變：肝病、尿毒、高碳酸血症",
+    "巴金森",
+    "小腦病變",
+    "腦膜炎",
+    "腕隧道症候群"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（撲翼樣顫抖）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：asterixis。\n**看圖**：雙手伸直、手腕背屈、手指張開（停車手勢）。",
+   "img": [
+    {
+     "src": "figures/pe-neuro-msr/b24-65.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-neuro-motor-sensory-n08",
+   "type": "single",
+   "tag": "病灶定位",
+   "sec": 7,
+   "source": "自編",
+   "stem": "右側肌力 4 分、張力增加、DTR 3+、Babinski 陽性，合併右半身感覺下降。定位？",
+   "options": [
+    "左側大腦半球",
+    "右側大腦半球",
+    "頸髓",
+    "右側周邊神經",
+    "小腦"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。UMN、對側、感覺同側。",
+    "錯。",
+    "錯。常兩側、感覺平面。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：定位。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-f01",
+   "type": "flash",
+   "tag": "病灶定位",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "UMN vs LMN？",
+   "back": "UMN：無力＋痙攣＋DTR↑＋Babinski＋輕微萎縮；LMN：無力＋鬆軟＋DTR↓＋明顯萎縮＋肌束顫動。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-f02",
+   "type": "flash",
+   "tag": "反射",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "DTR 神經根？",
+   "back": "二頭肌 C5–6、肱橈肌 C5–6、三頭肌 C6–7、膝 L2–4、踝 S1；分級 0–4+，4+ 要有陣攣。"
+  },
+  {
+   "id": "pe-neuro-motor-sensory-f03",
+   "type": "flash",
+   "tag": "腦膜徵象與撲翼樣顫抖",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "腦膜徵象？",
+   "back": "頸部僵硬、Brudzinski（彎頸 → 屈髖膝）、Kernig（伸膝痛＋阻力）、jolt accentuation；Kernig/Brudzinski 敏感度低、特異度高。"
+  }
+ ]
+}
