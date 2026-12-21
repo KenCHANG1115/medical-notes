@@ -1132,6 +1132,50 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "epilepsy-classification-syndromes",
+   "note": "epilepsy-classification-syndromes",
+   "title": "Epilepsy (一)：分類、症候群與鑑別",
+   "counts": {
+    "fc": 29,
+    "single": 34,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "epilepsy-treatment-status",
+   "note": "epilepsy-treatment-status",
+   "title": "Epilepsy (二)：治療、重積狀態與手術",
+   "counts": {
+    "fc": 22,
+    "single": 30,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "headache",
+   "note": "headache",
+   "title": "Headache：偏頭痛、緊縮型、叢發型與次發性頭痛",
+   "counts": {
+    "fc": 33,
+    "single": 40,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "sleep-tga-porphyria",
+   "note": "sleep-tga-porphyria",
+   "title": "Sleep & Others：睡眠障礙、暫時性全面失憶與紫質症",
+   "counts": {
+    "fc": 22,
+    "single": 30,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }

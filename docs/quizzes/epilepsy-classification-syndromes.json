@@ -1,0 +1,823 @@
+{
+ "id": "epilepsy-classification-syndromes",
+ "note": "epilepsy-classification-syndromes",
+ "title": "Epilepsy (一)：分類、症候群與鑑別",
+ "version": 1,
+ "questions": [
+  {
+   "id": "epilepsy-classification-syndromes-fc1",
+   "type": "single",
+   "tag": "定義與病因",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "有關癲癇及癲癇發作之敘述，何者正確？",
+   "options": [
+    "90% 的腦傷病人在一年內會發生創傷後癲癇",
+    "在所有年齡層，頭部外傷都是最常見的癲癇病因",
+    "小於 15 歲病人其癲癇發病的最常見病因為腦血管病變",
+    "癲癇病人接受抗癲癇藥物治療，約 6–7 成可達到癲癇發作緩解"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。約 5–20%。",
+    "錯。",
+    "錯。兒童是先天腦部異常。",
+    "**正確**。"
+   ],
+   "explain": "考點：老人最常見腦血管病。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc2",
+   "type": "single",
+   "tag": "定義與病因",
+   "sec": 1,
+   "source": "FC 102 年",
+   "stem": "關於癲癇症病因的敘述，何者正確？",
+   "options": [
+    "小於 1 個月新生兒以腦部腫瘤最常見",
+    "嬰幼兒及少年（大於 1 個月，小於 12 歲）以基因異常或原發性為主",
+    "青少年（12–18 歲）以腦血管疾病為主",
+    "青年與成人（18–35 歲）以神經退化性疾病為主"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。缺氧、出血、代謝。",
+    "**正確**。",
+    "錯。",
+    "錯。老年人。"
+   ],
+   "explain": "考點：病因看年齡。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc3",
+   "type": "single",
+   "tag": "定義與病因",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "下列何者最不可能是癲癇誘發因素？",
+   "options": [
+    "15 歲女孩於 3 歲大時曾發作單純型熱痙攣，後續神經學功能正常無後遺症",
+    "60 歲陳舊性大片腦中風女性，近日尿路感染合併敗血症",
+    "38 歲男性癲癇患者，因藥物用完自行停藥三天",
+    "55 歲男性糖尿病血糖控制不佳，伴有酮酸中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不可能（本題答案）**。單純型熱痙攣不增加風險。",
+    "是誘發因素。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：誘發因素。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc4",
+   "type": "single",
+   "tag": "定義與病因",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列何者在急性中風時最易發生癲癇？",
+   "options": [
+    "額葉部腦出血",
+    "視丘腦出血",
+    "上矢靜脈竇栓塞",
+    "中大腦動脈梗塞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。侵犯皮質、出血。",
+    "錯。深部。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：中風後癲癇。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc5",
+   "type": "single",
+   "tag": "發作分類",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "對於癲癇診斷分類何者正確？",
+   "options": [
+    "失神性發作常常會有先兆，並且時間常常超過 5 分鐘以上",
+    "肌躍性發作以快速而短暫的肌肉收縮與躍動為主要表現",
+    "肌躍性發作主要影響四肢，並不會影響軀幹",
+    "失張力性發作往往在強直陣攣性發作後發生"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。無先兆、數秒。",
+    "**正確**。",
+    "錯。可影響全身。",
+    "錯。"
+   ],
+   "explain": "考點：發作分類。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc6",
+   "type": "single",
+   "tag": "發作分類",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "關於全面性強直陣攣發作的敘述，何者錯誤？",
+   "options": [
+    "一定會造成意識上的喪失",
+    "通常不會有前兆",
+    "ictal cry 是導因於呼吸肌與咽喉肌的強直攣縮",
+    "發作時因副交感作用的加強會導致血壓上升、心跳急促及瞳孔放大"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。是交感神經。"
+   ],
+   "explain": "考點：GTCS。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc7",
+   "type": "single",
+   "tag": "發作分類",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "關於癲癇的敘述，何者正確？",
+   "options": [
+    "當發作純粹為 déjà vu 或 jamais vu 時，歸類於 complex partial seizure",
+    "在 complex partial seizure 發作時，病人神智清醒",
+    "在 reflex epilepsies 中，以聲音誘發之發作最為常見",
+    "70% 至 80% 之 complex partial seizure 起源自大腦顳葉"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。簡單部分。",
+    "錯。必定影響意識。",
+    "錯。視覺誘發最常見。",
+    "**正確**。"
+   ],
+   "explain": "考點：複雜部分發作。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc8",
+   "type": "single",
+   "tag": "發作分類",
+   "sec": 2,
+   "source": "FC 93 年",
+   "stem": "下列哪一種現象可以用來鑑別失神型小發作及複雜型部分發作？",
+   "options": [
+    "發作中有意識障礙",
+    "有自動症",
+    "發作後仍精神混亂",
+    "發作中有肌肉抽動"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。失神發作完立刻恢復。",
+    "錯。"
+   ],
+   "explain": "考點：失神 vs 複雜部分。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc9",
+   "type": "single",
+   "tag": "發作分類",
+   "sec": 2,
+   "source": "FC 96 年",
+   "stem": "一癲癇病人，發作每次都從右手開始抽動，很快傳至右上臂、右臉，再傳到右腳。癲癇病灶最可能在左側大腦哪一個位置？",
+   "options": [
+    "額葉",
+    "海馬迴",
+    "視丘",
+    "枕葉"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。初級運動區。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Jacksonian march。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc10",
+   "type": "single",
+   "tag": "發作分類",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "發生在腦部哪部位的癲癇較常出現攻擊性行為？",
+   "options": [
+    "顳葉",
+    "頂葉",
+    "枕葉",
+    "基底核"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。杏仁核、海馬迴。",
+    "錯。感覺異常。",
+    "錯。視覺症狀。",
+    "錯。"
+   ],
+   "explain": "考點：顳葉與情緒。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc11",
+   "type": "single",
+   "tag": "局部癲癇：額葉與顳葉",
+   "sec": 3,
+   "source": "FC 114 年",
+   "stem": "26 歲女性，兩年來晚上睡眠中會突然臉部表情驚恐、四肢亂動，約 20 秒後結束，發作後意識清楚、能正確對答，每次表現都一樣。最近三個月幾乎每晚發作 5 次以上且都是叢發性，午睡時偶爾也會發作，清醒時完全正常。最可能的診斷？",
+   "options": [
+    "恐慌症",
+    "異睡症",
+    "額葉癲癇",
+    "顳葉癲癇"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。難叫醒、事後遺忘。",
+    "**正確**。短暫、叢發、夜間、刻板。",
+    "錯。有 aura 與發作後混亂。"
+   ],
+   "explain": "考點：額葉癲癇。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc12",
+   "type": "single",
+   "tag": "局部癲癇：額葉與顳葉",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "有關顳葉癲癇的敘述，何者錯誤？",
+   "options": [
+    "是成人最常見的癲癇症候群",
+    "癲癇發生區通常和外側顳葉結構有關",
+    "對藥物反應不佳的病人可接受顳葉切除術，大約一半的病人可以在一年後達到癲癇不發作的療效",
+    "海馬迴硬化是顳葉癲癇主要病因之一"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。通常是內側顳葉。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：顳葉癲癇。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc13",
+   "type": "single",
+   "tag": "局部癲癇：額葉與顳葉",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "有關額葉癲癇的描述何者錯誤？",
+   "options": [
+    "發作短暫，可能不會有發作後混亂",
+    "頭皮腦波可能看不出明顯異常",
+    "發作傾向在晚上睡眠中",
+    "phenytoin 為治療首選藥物"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。FC：首選 carbamazepine。"
+   ],
+   "explain": "考點：額葉癲癇。 FC 詳解：首選 carbamazepine。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc14",
+   "type": "single",
+   "tag": "失神癲癇",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "關於兒童失神癲癇的敘述，何者正確？",
+   "options": [
+    "好發於 1 至 3 歲",
+    "常伴有智力損傷或神經學檢查異常",
+    "每秒 4 到 6 次的棘慢波為其特徵性之腦電圖表現",
+    "屬於良性的原發性全面性癲癇之一"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。5–8 歲。",
+    "錯。神經檢查正常。",
+    "錯。3 Hz。",
+    "**正確**。"
+   ],
+   "explain": "考點：兒童失神癲癇。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc15",
+   "type": "single",
+   "tag": "失神癲癇",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "神經學檢查正常的 8 歲女孩，一天內常有上百次突然表情呆滯、動作暫停，對呼叫無反應，約 10 秒後恢復。何者錯誤？",
+   "options": [
+    "大腦 MRI 結果常為正常",
+    "最可能的診斷為兒童良性 rolandic 癲癇",
+    "可被過度換氣誘發",
+    "3 Hz 棘慢波為其特徵性之腦電圖表現"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。這是失神癲癇。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：一天上百次恍神。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc16",
+   "type": "single",
+   "tag": "失神癲癇",
+   "sec": 4,
+   "source": "FC 100 年",
+   "stem": "關於癲癇失神型小發作的敘述，何者最正確？",
+   "options": [
+    "首次發作通常發生於 15 歲到 20 歲之間",
+    "發作中不會有自動症",
+    "發作時腦電圖呈現局部性棘波",
+    "過度換氣會引起發作"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。幼童。",
+    "錯。可有自動症。",
+    "錯。3 Hz 全面。",
+    "**正確**。"
+   ],
+   "explain": "考點：過度換氣誘發。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc17",
+   "type": "single",
+   "tag": "青少年肌躍性癲癇（JME）",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "15 歲女孩，無過去病史，兩年前開始清晨剛睡醒時偶有全身性強直陣攣發作及雙手短暫抽動，也曾在白天短暫抽動，刷牙時因雙手突然抽動而將漱口杯甩掉，曾被見到短暫發呆。何者錯誤？",
+   "options": [
+    "家族成員中亦可能見到類似之癲癇病人",
+    "4–6 Hz 棘慢波及多棘波為其特徵性腦電圖表現",
+    "最可能的診斷為青少年肌躍性癲癇",
+    "屬於頑固性次發性全面性癲癇之一"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。原發性全面性。"
+   ],
+   "explain": "考點：JME。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc18",
+   "type": "single",
+   "tag": "青少年肌躍性癲癇（JME）",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "智力正常、有家族性癲癇病史的 14 歲女孩，常在起床後不自主肢體抽搐，有時甚至跌倒。何者錯誤？",
+   "options": [
+    "腦波可能出現 4–6 Hz 廣泛性棘波",
+    "家族癲癇基因的檢測有助於診斷",
+    "valproate 是治療首選藥物",
+    "診斷可能為兒童失神性癲癇"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。這是 JME。"
+   ],
+   "explain": "考點：起床後肌躍。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc19",
+   "type": "single",
+   "tag": "青少年肌躍性癲癇（JME）",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "關於青少年肌躍性癲癇的敘述，何者錯誤？",
+   "options": [
+    "發作都是全面癲癇發作",
+    "以晨間睡醒時肌陣攣發作為主",
+    "多數需要長期治療",
+    "目前尚未發現家族癲癇病史的相關性"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。已知多個相關基因。"
+   ],
+   "explain": "考點：JME 是原發性全面性癲癇。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc20",
+   "type": "single",
+   "tag": "青少年肌躍性癲癇（JME）",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "關於青少年肌抽躍癲癇的敘述，何者錯誤？",
+   "options": [
+    "肌抽躍發作常發生於清晨剛睡醒或疲勞時",
+    "亞急性硬化性全腦炎是常見的病因之一",
+    "4–6 Hz 不規則多重棘波為其特徵性之腦電圖表現",
+    "屬於良性的原發性全面性癲癇之一"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。SSPE 由麻疹引起。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：JME。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc21",
+   "type": "single",
+   "tag": "其他癲癇症候群",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "9 歲神經學檢查正常的男孩，偶在睡覺時有癲癇大發作，白天亦偶有半邊臉或手腳抽搐。何者錯誤？",
+   "options": [
+    "抗癲癇藥物治療效果及預後均佳，青春期後漸痊癒",
+    "部分病人與染色體 15q14 有關",
+    "半邊大腦切除術是最常用來治療此症的外科治療",
+    "中央及中顳葉區棘波為其腦電圖表現"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。青春期會好、不用手術。",
+    "正確。"
+   ],
+   "explain": "考點：Benign Rolandic。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc22",
+   "type": "single",
+   "tag": "其他癲癇症候群",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "3 歲男孩右臉及右手腳每隔 1 秒就抽動一次，神智清醒，右手腳已呈癱瘓，已持續 1 個月以上。何者錯誤？",
+   "options": [
+    "最可能的診斷是 Rasmussen encephalitis",
+    "epilepsia partialis continua 為其特徵性臨床表現",
+    "MRI 呈現左大腦半球萎縮現象",
+    "病理切片特徵為無數大小不一的空洞，即海綿狀腦病變"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。海綿狀變化是 CJD。"
+   ],
+   "explain": "考點：Rasmussen。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc23",
+   "type": "single",
+   "tag": "其他癲癇症候群",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "5 個月大男孩，剛睡醒時常有一陣陣全身抽動，每隔幾秒抽動一次，一連串可達 3–5 分鐘。何者錯誤？",
+   "options": [
+    "ACTH、corticosteroid 或 benzodiazepine 是常用的治療藥物",
+    "最可能的診斷是 West syndrome",
+    "90% 以上的病患在 1 歲後會逐漸康復痊癒",
+    "Hypsarrhythmia 為其特徵性之腦電圖表現"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。多數發展障礙或演變為 LGS。",
+    "正確。"
+   ],
+   "explain": "考點：West syndrome。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc24",
+   "type": "single",
+   "tag": "其他癲癇症候群",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "3 歲男孩，出生時難產腦缺氧，3 個月大時診斷點頭痙攣，現在還常有突然全身無力倒地、莫名發呆及全身性強直陣攣併神智喪失。何者錯誤？",
+   "options": [
+    "最可能的診斷為 Lennox-Gastaut syndrome",
+    "valproic acid 是常用於治療此症的藥物",
+    "智能發展遲緩為其診斷條件之一",
+    "80% 的病人在青春期後會逐漸康復而自動痊癒"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。終生難癒。"
+   ],
+   "explain": "考點：Lennox-Gastaut。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc25",
+   "type": "single",
+   "tag": "熱痙攣",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "關於簡單型熱痙攣之敘述，何者錯誤？",
+   "options": [
+    "於一歲以前發作者，易再發",
+    "與將來是否智能不足無關",
+    "與將來是否有行為異常無關",
+    "即使神經理學檢查正常，其死亡率仍較正常人顯著增加"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。死亡率與一般人相同。"
+   ],
+   "explain": "考點：熱痙攣預後好。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc26",
+   "type": "single",
+   "tag": "熱痙攣",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "有關簡單型熱痙攣的描述，何者正確？",
+   "options": [
+    "常有家族病史",
+    "通常到成人階段仍會發生",
+    "腦波檢查常發現不正常",
+    "常伴隨腦部病變"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。腦波正常。",
+    "錯。"
+   ],
+   "explain": "考點：簡單型熱痙攣。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc27",
+   "type": "single",
+   "tag": "熱痙攣",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "5 歲神經學檢查正常的女孩，過去 3 年內曾有數次感染發燒併發全身性強直陣攣發作，每次都在 1 分鐘內結束。何者錯誤？",
+   "options": [
+    "最可能的診斷為熱性痙攣",
+    "有強烈之遺傳傾向",
+    "其平常無發燒期間之特徵性腦電圖表現為局部顳葉棘波",
+    "與體溫 38 °C 以上有關"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。發作間期腦波通常正常。",
+    "正確。"
+   ],
+   "explain": "考點：熱痙攣。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc29",
+   "type": "single",
+   "tag": "癲癇 vs 暈厥",
+   "sec": 8,
+   "source": "FC 111 年",
+   "stem": "關於癲癇發作，何者最恰當？",
+   "options": [
+    "正常的腦部 MRI 可以排除病人有癲癇的可能",
+    "暈厥的病人如腦電圖出現棘波就可確診",
+    "嬰幼兒一旦曾發生熱痙攣就可確認以後會有癲癇",
+    "暈厥同時有短暫的肌肉強直仍不可確診為癲癇"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。暈厥也可有短暫強直。"
+   ],
+   "explain": "考點：癲癇 vs 暈厥。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-fc30",
+   "type": "single",
+   "tag": "癲癇 vs 暈厥",
+   "sec": 8,
+   "source": "FC 110 年",
+   "stem": "關於癲癇發作與昏厥的鑑別診斷，何者最不適合？",
+   "options": [
+    "若有 Valsalva maneuver 或姿勢性低血壓，應先考慮昏厥",
+    "若發生前有盜汗、疲倦，應先考慮癲癇",
+    "癲癇發作較常導致舌頭咬傷",
+    "幾秒鐘後立刻回復意識且合併心律不整者，應先考慮昏厥"
+   ],
+   "answer": 1,
+   "why": [
+    "適合。",
+    "**最不適合（本題答案）**。盜汗疲倦是昏厥前驅。",
+    "適合。",
+    "適合。"
+   ],
+   "explain": "考點：癲癇的前驅是 aura。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-n01",
+   "type": "single",
+   "tag": "定義與病因",
+   "sec": 1,
+   "source": "自編",
+   "stem": "Epilepsy 的診斷條件？",
+   "options": [
+    "兩次非誘發性發作，間隔 > 24 小時",
+    "一次任何發作",
+    "一次低血糖誘發的發作",
+    "腦波有棘波即可",
+    "兩次發作間隔 < 1 小時"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。或一次發作＋10 年再發率 > 60%。",
+    "錯。",
+    "錯。可矯正原因不算。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：seizure vs epilepsy。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-i01",
+   "type": "single",
+   "tag": "失神癲癇",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖 C 腦波的特徵最符合？",
+   "options": [
+    "失神發作（3 Hz 全面棘慢波）",
+    "JME",
+    "Rolandic",
+    "West",
+    "LGS"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。4–6 Hz 多棘慢波。",
+    "錯。中央中顳葉棘波。",
+    "錯。hypsarrhythmia。",
+    "錯。< 3 Hz 慢棘慢波。"
+   ],
+   "explain": "考點：癲癇腦波。",
+   "img": [
+    {
+     "src": "figures/epilepsy/h436-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "epilepsy-classification-syndromes-i02",
+   "type": "single",
+   "tag": "局部癲癇：額葉與顳葉",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖 MRI 箭頭所示，最常見於何種癲癇？",
+   "options": [
+    "內側顳葉癲癇（海馬迴硬化）",
+    "額葉癲癇",
+    "失神癲癇",
+    "JME",
+    "Rolandic"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。手術效果好。",
+    "錯。",
+    "錯。MRI 常正常。",
+    "錯。影像正常。",
+    "錯。"
+   ],
+   "explain": "考點：海馬迴縮小、T2 高訊號。",
+   "img": [
+    {
+     "src": "figures/epilepsy/h436-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "epilepsy-classification-syndromes-n02",
+   "type": "single",
+   "tag": "熱痙攣",
+   "sec": 7,
+   "source": "自編",
+   "stem": "複雜型熱痙攣的定義？",
+   "options": [
+    "重複、> 15 分鐘或局部表現",
+    "單次短暫全身對稱",
+    "發燒第 3 天以後",
+    "> 5 歲",
+    "有中樞感染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。簡單型。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：熱痙攣。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-n03",
+   "type": "single",
+   "tag": "發作分類",
+   "sec": 2,
+   "source": "自編",
+   "stem": "發作後單側暫時無力稱為？",
+   "options": [
+    "Todd's paralysis",
+    "Jacksonian march",
+    "EPC",
+    "aura",
+    "ictal cry"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：發作分類。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-f01",
+   "type": "flash",
+   "tag": "定義與病因",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "病因看年齡？",
+   "back": "新生兒缺氧缺血；兒童熱痙攣、遺傳；青年外傷、藥物、酒精；**老人腦血管病**（> 65 歲約 50%）。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-f02",
+   "type": "flash",
+   "tag": "局部癲癇：額葉與顳葉",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "額葉 vs 顳葉？",
+   "back": "**額葉**：短、叢發、夜間、立刻清醒、腦波常正常；**顳葉**：成人最常見、aura、自動症、發作後混亂、內側海馬迴硬化、手術好。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-f03",
+   "type": "flash",
+   "tag": "失神癲癇",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "失神 vs JME？",
+   "back": "**失神**：兒童、3 Hz、過度換氣、立刻恢復；**JME**：青春期、清晨肌躍、4–6 Hz 多棘慢波、原發性、長期治療。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-f04",
+   "type": "flash",
+   "tag": "其他癲癇症候群",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "其他症候群？",
+   "back": "**West**：< 1 歲、hypsarrhythmia、ACTH；**LGS**：< 3 Hz、發展遲緩、難治；**Rolandic**：夜間臉抽、不用開刀；**Rasmussen**：單側、EPC、半腦切除。"
+  },
+  {
+   "id": "epilepsy-classification-syndromes-f05",
+   "type": "flash",
+   "tag": "癲癇 vs 暈厥",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "癲癇 vs 暈厥？",
+   "back": "暈厥：誘因、盜汗噁心、蒼白、數秒清醒、可短暫抽動；癲癇：aura、發紺、發作後混亂、咬舌。"
+  }
+ ]
+}

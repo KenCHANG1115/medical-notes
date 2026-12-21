@@ -1,0 +1,741 @@
+{
+ "id": "epilepsy-treatment-status",
+ "note": "epilepsy-treatment-status",
+ "title": "Epilepsy (二)：治療、重積狀態與手術",
+ "version": 1,
+ "questions": [
+  {
+   "id": "epilepsy-treatment-status-fc1",
+   "type": "single",
+   "tag": "用藥原則",
+   "sec": 1,
+   "source": "FC 114 年",
+   "stem": "對於不是癲癇重積狀態的一般癲癇病人，下列抗癲癇藥物的使用，何者錯誤？",
+   "options": [
+    "起始治療應根據癲癇種類，選取單一種最適宜的藥物",
+    "起始治療劑量應由低劑量開始，以減少急性副作用",
+    "起始治療即應達到血中高藥物濃度，以確保療效",
+    "後續藥物調整，應根據病人的反應與副作用"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Start low, go slow。",
+    "正確。"
+   ],
+   "explain": "考點：用藥原則。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc3",
+   "type": "single",
+   "tag": "用藥原則",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "關於癲癇症候群藥物治療的敘述，何者錯誤？",
+   "options": [
+    "JME 常對單一抗癲癇藥的反應良好",
+    "青少年失神癲癇常對單一抗癲癇藥的反應良好",
+    "Lennox-Gastaut syndrome 常對單一抗癲癇藥的反應良好",
+    "內側顳葉癲癇常對單一抗癲癇藥的反應不佳"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。LGS 是藥物抗性。",
+    "正確。"
+   ],
+   "explain": "考點：症候群與藥物反應。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc4",
+   "type": "single",
+   "tag": "用藥原則",
+   "sec": 1,
+   "source": "FC 92 年",
+   "stem": "關於使用抗癲癇藥物的敘述，哪一個是正確的？",
+   "options": [
+    "低劑量同時使用多種藥物，以降低每種藥物的副作用",
+    "為了避免長期副作用，癲癇獲得控制後即應停藥",
+    "只要維持藥物濃度在治療範圍內，所有的癲癇發作都可受到控制",
+    "為了維持體內藥物濃度的穩定，投藥間隔應小於半衰期的一半"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。單一用藥優先。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：維持濃度穩定。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc5",
+   "type": "single",
+   "tag": "依發作型態選藥",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "8 歲男童經常出現短暫性的恍神，每次約 10 秒，智力正常，CT 與 MRI 無異常，腦波規律之全面性 3 Hz 棘慢波。最適合的藥物？",
+   "options": [
+    "valproic acid",
+    "levetiracetam",
+    "phenytoin",
+    "carbamazepine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。ethosuximide 不在選項時選 valproate。",
+    "錯。",
+    "錯。加重失神。",
+    "錯。加重失神。"
+   ],
+   "explain": "考點：失神用藥。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc6",
+   "type": "single",
+   "tag": "依發作型態選藥",
+   "sec": 2,
+   "source": "FC 96 年",
+   "stem": "6 歲男孩上課常發呆，檢查時突然兩眼直視、停止動作，約一分鐘恢復，腦波廣泛性每秒三週期 spike and wave。第一線用藥？",
+   "options": [
+    "carbamazepine",
+    "phenobarbital",
+    "ethosuximide",
+    "phenytoin"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：失神首選 ethosuximide。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc8",
+   "type": "single",
+   "tag": "依發作型態選藥",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "青少年肌躍性癲癇需避免使用下列何種藥物？",
+   "options": [
+    "levetiracetam",
+    "phenytoin",
+    "valproate",
+    "topiramate"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。會加重 JME。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：鈉通道阻斷劑加重全面性放電。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc9",
+   "type": "single",
+   "tag": "特殊族群與副作用",
+   "sec": 3,
+   "source": "FC 114 年",
+   "stem": "針對生育年齡婦女的癲癇治療，在致畸胎特性上，應最優先考慮哪一種藥品？",
+   "options": [
+    "valproate",
+    "topiramate",
+    "lamotrigine",
+    "phenytoin"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。神經管缺陷。",
+    "錯。唇顎裂。",
+    "**正確**。",
+    "錯。胎兒 hydantoin 症候群。"
+   ],
+   "explain": "考點：育齡婦女。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc10",
+   "type": "single",
+   "tag": "特殊族群與副作用",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "68 歲男性肝硬化，同時有高血壓和糖尿病，因大腦動脈梗塞造成中風後癲癇，何種抗癲癇藥物最合適？",
+   "options": [
+    "phenytoin",
+    "valproic acid",
+    "levetiracetam",
+    "perampanel"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。經肝代謝。",
+    "錯。",
+    "**正確**。幾乎不經肝代謝。",
+    "錯。"
+   ],
+   "explain": "考點：肝硬化與老人。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc11",
+   "type": "single",
+   "tag": "特殊族群與副作用",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "21 歲女性初次診斷為顳葉癲癇，準備開始用藥，何者考量最不適當？",
+   "options": [
+    "開立 phenytoin 之前要抽血檢驗，確認不帶有 HLA-B*1500 基因",
+    "有懷孕可能，避免開立 valproic acid",
+    "若正在服用避孕藥，開立 phenytoin 或 carbamazepine 應告知可能意外懷孕",
+    "藥物不能有效控制或影響生活品質，手術是可能的選擇"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。應驗 HLA-B*1502。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：特殊族群。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc12",
+   "type": "single",
+   "tag": "急診：首次與單次發作",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "一般癲癇發作時的處理原則，何者最優先？",
+   "options": [
+    "立即靜脈注射抗癲癇藥物",
+    "發作期間給予正壓人工呼吸",
+    "保護病人安全、確保呼吸道暢通",
+    "立即進行氣管內管插管"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：一般癲癇發作的處理。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc13",
+   "type": "single",
+   "tag": "急診：首次與單次發作",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "關於急診室內急性癲癇發作的處置，何者最正確？",
+   "options": [
+    "即使是單一短暫的發作過後，只要尚未清醒就須立即用藥",
+    "若有癲癇與用藥病史就只需測藥物濃度，不需血球、血糖、電解質",
+    "若至急診前有連續的發作，就必須立刻做腦部影像",
+    "首次癲癇並有局部發作的特徵，若血球、血糖、電解質全部正常時就需要腦部影像檢查"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：首次局部發作要影像。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc14",
+   "type": "single",
+   "tag": "急診：首次與單次發作",
+   "sec": 4,
+   "source": "FC 101 年",
+   "stem": "35 歲男性第一次癲癇發作約 5 分鐘，結束後仍意識混亂，送急診。哪一個處置正確？",
+   "options": [
+    "立刻在其口中塞入壓舌板",
+    "剛發作完血糖會過低，要立刻給予葡萄糖液靜脈注射",
+    "安排腦部 CT 或 MRI",
+    "立刻靜脈注射 phenytoin，每公斤 75 mg"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。不塞東西。",
+    "錯。先驗血糖。",
+    "**正確**。",
+    "錯。約 15–20 mg/kg。"
+   ],
+   "explain": "考點：成人首次發作。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc15",
+   "type": "single",
+   "tag": "急診：首次與單次發作",
+   "sec": 4,
+   "source": "FC 100 年",
+   "stem": "10 歲女童因全身抽搐至急診，體溫 38.5°C，已停止抽搐，意識清楚，過去無抽搐病史。何者最不適當？",
+   "options": [
+    "馬上給予 phenytoin",
+    "建立靜脈注射輸液路徑",
+    "若懷疑腦膜炎應安排腰椎穿刺",
+    "保持呼吸道通暢，給予氧氣"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。不是重積。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：已停止、意識清楚 → 找原因。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc16",
+   "type": "single",
+   "tag": "急診：首次與單次發作",
+   "sec": 4,
+   "source": "FC 98 年",
+   "stem": "符合哪一種狀況的癲癇病人，一定要接受腦部 MRI 或 CT？",
+   "options": [
+    "失神型小發作每天超過 5 次者",
+    "癲癇在 25 歲之後才發病者",
+    "良性 Rolandic 癲癇者",
+    "小孩發燒痙攣者"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。成年後發病找次發原因。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腦部影像。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc17",
+   "type": "single",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "關於重積癲癇的敘述，何者錯誤？",
+   "options": [
+    "在兒童抽搐性重積癲癇，死亡率為 50% 以上",
+    "血中 catecholamine 濃度升高可誘發致死性心律不整",
+    "抽搐性重積癲癇的發燒病人，若有腦膜炎跡象，也須做腰椎穿刺",
+    "抽搐性重積癲癇之成人及無發燒症狀之孩童，均須接受影像學檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。兒童通常 < 5%。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：重積癲癇。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc19",
+   "type": "single",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "關於重積癲癇治療，何者錯誤？",
+   "options": [
+    "應立即給與 phenytoin，並避免給予 benzodiazepines 如 lorazepam",
+    "應使用靜脈注射類而不是口服類",
+    "若仍持續發作進入 refractory status epilepticus，應再加上麻醉類藥物如 propofol",
+    "腦波監控是必要檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。lorazepam 首選。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：重積治療。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc20",
+   "type": "single",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "關於癲癇重積狀態的敘述，何者錯誤？",
+   "options": [
+    "定義為發作持續 60 分鐘以上，或任一次發作完神智 2 小時內未恢復",
+    "成人抽搐型死亡率高達 7–10%",
+    "以發燒感染、中風、藥物改變或服藥遵從性不佳、飲酒或其他藥物及代謝異常為主要原因",
+    "非抽搐型較常發生於中老年人，且過去多無癲癇病史"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。> 5 分鐘。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：重積定義。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc21",
+   "type": "single",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "FC 97 年",
+   "stem": "抽搐性癲癇重積狀態可造成血液中何種化學物質增加而導致心律不整？",
+   "options": [
+    "acetylcholine",
+    "catecholamine",
+    "serotonin",
+    "glutamate"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：致死性心律不整。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc22",
+   "type": "single",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "FC 93 年",
+   "stem": "以 phenytoin 治療痙攣型癲癇重積狀態首先應：",
+   "options": [
+    "肌肉注射每公斤 15–18 mg",
+    "靜脈注射每分鐘大於 200 mg",
+    "靜脈注射每分鐘小於 50 mg",
+    "從鼻胃管灌食每公斤 15–18 mg"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。太快致心律不整。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：phenytoin 靜注 < 50 mg/min。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc24",
+   "type": "single",
+   "tag": "酒精戒斷發作",
+   "sec": 6,
+   "source": "FC 95 年",
+   "stem": "關於酒精戒斷引起的癲癇發作，何者正確？",
+   "options": [
+    "90% 以上在戒斷後 48 小時內發生",
+    "通常為單純型部分發作",
+    "不會引起癲癇重積狀態",
+    "需要長期以藥物控制"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。通常是 GTCS。",
+    "錯。少數變成重積。",
+    "錯。不需長期。"
+   ],
+   "explain": "考點：酒精戒斷發作。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc25",
+   "type": "single",
+   "tag": "癲癇手術與神經刺激",
+   "sec": 7,
+   "source": "FC 109 年",
+   "stem": "28 歲男性頑固型癲癇，已用 3 種高劑量口服藥，每週仍有多次短暫發作，MRI 發現雙側海馬迴硬化。不建議採下列何種手術？",
+   "options": [
+    "迷走神經刺激術",
+    "深腦刺激術",
+    "雙側顳葉切除",
+    "反應式神經刺激術"
+   ],
+   "answer": 2,
+   "why": [
+    "可以。",
+    "可以。",
+    "**不建議（本題答案）**。永久失憶。",
+    "可以。"
+   ],
+   "explain": "考點：雙側海馬迴不能都切。"
+  },
+  {
+   "id": "epilepsy-treatment-status-fc26",
+   "type": "single",
+   "tag": "癲癇手術與神經刺激",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "關於癲癇手術的敘述，何者錯誤？",
+   "options": [
+    "Rasmussen encephalitis 以半邊大腦切除術為主",
+    "失張發作以胼胝體切開術為主",
+    "兒童失神性癲癇以迷走神經刺激術為主",
+    "內側顳葉硬化症以顳葉切除術或杏仁體海馬迴切除術為主"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。失神藥物控制好。",
+    "正確。"
+   ],
+   "explain": "考點：癲癇手術。"
+  },
+  {
+   "id": "epilepsy-treatment-status-n01",
+   "type": "single",
+   "tag": "用藥原則",
+   "sec": 1,
+   "source": "自編",
+   "stem": "（改寫自 FC 108 年）抗癲癇藥物達到穩定濃度約需幾個半衰期？",
+   "options": [
+    "5",
+    "1",
+    "2",
+    "3",
+    "10"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 97%。",
+    "錯。50%。",
+    "錯。75%。",
+    "錯。87.5%。",
+    "錯。"
+   ],
+   "explain": "考點：之後才再加量。"
+  },
+  {
+   "id": "epilepsy-treatment-status-n02",
+   "type": "single",
+   "tag": "依發作型態選藥",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 107 年）13 歲女學生熬夜後清晨肌躍、腦波 4–6 Hz 多棘慢波，有 B 型肝炎病史。最適合的藥物？",
+   "options": [
+    "levetiracetam",
+    "phenytoin",
+    "carbamazepine",
+    "ethosuximide",
+    "不需治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不經肝代謝；無肝病時 valproate 首選。",
+    "錯。加重 JME。",
+    "錯。加重 JME。",
+    "錯。對 GTCS 無效。",
+    "錯。"
+   ],
+   "explain": "考點：JME 用藥。"
+  },
+  {
+   "id": "epilepsy-treatment-status-n03",
+   "type": "single",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "自編",
+   "stem": "（改寫自 FC 108 年）成人抽搐發作已持續 6 分鐘仍未停止，第一線藥物？",
+   "options": [
+    "靜脈 benzodiazepine（lorazepam）",
+    "口服 phenytoin",
+    "肌注 phenytoin",
+    "鼻胃管 valproate",
+    "直接 propofol"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。要靜脈。",
+    "錯。",
+    "錯。",
+    "錯。第三線。"
+   ],
+   "explain": "考點：BZD → 靜脈抗癲癇藥 → 麻醉藥。"
+  },
+  {
+   "id": "epilepsy-treatment-status-n04",
+   "type": "single",
+   "tag": "酒精戒斷發作",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 112 年）酒精戒斷 30 小時、躁動並癲癇發作，第一線用藥？",
+   "options": [
+    "benzodiazepine",
+    "phenytoin",
+    "carbamazepine",
+    "長期 levetiracetam",
+    "haloperidol"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。不需長期。",
+    "錯。"
+   ],
+   "explain": "考點：酒精戒斷發作。"
+  },
+  {
+   "id": "epilepsy-treatment-status-i01",
+   "type": "single",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖重積狀態流程，30 分鐘後仍持續發作（難治型），下一步？",
+   "options": [
+    "麻醉藥（midazolam、propofol）＋腦波監測",
+    "再給口服藥",
+    "觀察",
+    "腰椎穿刺",
+    "停所有藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：重積治療順序。",
+   "img": [
+    {
+     "src": "figures/epilepsy/h436-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "epilepsy-treatment-status-i02",
+   "type": "single",
+   "tag": "急診：首次與單次發作",
+   "sec": 4,
+   "source": "自編",
+   "stem": "依下圖成人癲癇評估流程，無癲癇史的首次發作，代謝篩檢正常後？",
+   "options": [
+    "MRI 與腦波",
+    "直接長期用藥",
+    "不需檢查",
+    "只測藥物濃度",
+    "心導管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。有癲癇史才看藥物。",
+    "錯。"
+   ],
+   "explain": "考點：成人首次發作要影像。",
+   "img": [
+    {
+     "src": "figures/epilepsy/h436-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "epilepsy-treatment-status-n05",
+   "type": "single",
+   "tag": "特殊族群與副作用",
+   "sec": 3,
+   "source": "自編",
+   "stem": "服用含雌激素避孕藥的女性，哪種抗癲癇藥濃度會下降 > 50%？",
+   "options": [
+    "lamotrigine",
+    "levetiracetam",
+    "valproate",
+    "ethosuximide",
+    "gabapentin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：交互作用。"
+  },
+  {
+   "id": "epilepsy-treatment-status-n06",
+   "type": "single",
+   "tag": "用藥原則",
+   "sec": 1,
+   "source": "自編",
+   "stem": "何時可考慮停藥？",
+   "options": [
+    "無發作約 2 年、神經與腦波正常，2–3 個月慢慢減",
+    "控制 1 個月後",
+    "腦波正常即可馬上停",
+    "永遠不能停",
+    "血中濃度正常時"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：停藥條件。"
+  },
+  {
+   "id": "epilepsy-treatment-status-f01",
+   "type": "flash",
+   "tag": "用藥原則",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "用藥原則？",
+   "back": "單一用藥、start low go slow；5 個半衰期達穩定；無發作約 2 年可考慮停；LGS、內側顳葉反應差。"
+  },
+  {
+   "id": "epilepsy-treatment-status-f02",
+   "type": "flash",
+   "tag": "依發作型態選藥",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "依型態選藥？",
+   "back": "**失神 → ethosuximide**（無則 valproate）；**JME → valproate**（肝病／育齡 → levetiracetam）；**carbamazepine、phenytoin 加重失神與 JME**。"
+  },
+  {
+   "id": "epilepsy-treatment-status-f03",
+   "type": "flash",
+   "tag": "特殊族群與副作用",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "特殊族群？",
+   "back": "育齡避 valproate → lamotrigine、levetiracetam；肝硬化 → levetiracetam；驗 **HLA-B*1502**；雌激素降 lamotrigine。"
+  },
+  {
+   "id": "epilepsy-treatment-status-f04",
+   "type": "flash",
+   "tag": "癲癇重積狀態",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "重積？",
+   "back": "> 5 分鐘；**靜脈 BZD → phenytoin／valproate／levetiracetam → 麻醉藥**；phenytoin < 50 mg/min；腦波排除非抽搐型。"
+  },
+  {
+   "id": "epilepsy-treatment-status-f05",
+   "type": "flash",
+   "tag": "癲癇手術與神經刺激",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "手術？",
+   "back": "內側顳葉 → 顳葉切除（約 70%）；雙側不可；Rasmussen → 半腦；LGS 跌倒 → 胼胝體切開；VNS、RNS、DBS。"
+  }
+ ]
+}
