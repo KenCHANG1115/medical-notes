@@ -1,0 +1,557 @@
+{
+ "id": "cns-infection-encephalitis-chronic",
+ "note": "cns-infection-encephalitis-chronic",
+ "title": "CNS Infection (二)：腦炎、神經性梅毒與普利昂病",
+ "version": 1,
+ "questions": [
+  {
+   "id": "cns-infection-encephalitis-chronic-fc1",
+   "type": "single",
+   "tag": "腦炎總論",
+   "sec": 1,
+   "source": "FC 114 年",
+   "stem": "關於腦炎的敘述，下列何者錯誤？",
+   "options": [
+    "腦炎常因病毒感染而發生，也可以是因為自體免疫的機制而發病",
+    "常見的臨床病症包括發燒、意識障礙與癲癇發作",
+    "腦脊髓液檢查中白血球的數量增加是腦炎診斷的必要條件",
+    "當病人疑似罹患病毒性腦炎時，在確定感染的病原體前，可先開始使用 acyclovir"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。早期 HSV 或免疫抑制可能不增加。",
+    "正確。"
+   ],
+   "explain": "考點：腦炎總論。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc2",
+   "type": "single",
+   "tag": "單純疱疹病毒腦炎",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "下列何種造成中樞神經感染之病原體易攻擊腦部的前顳葉，常可於腦部磁振造影發現該處之病灶？",
+   "options": [
+    "單純疱疹病毒",
+    "肺炎鏈球菌",
+    "結核菌",
+    "隱球菌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。前顳葉與內側顳葉。",
+    "錯。腦膜為主。",
+    "錯。腦膜為主。",
+    "錯。腦膜為主。"
+   ],
+   "explain": "考點：HSV 腦炎。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc5",
+   "type": "single",
+   "tag": "自體免疫腦炎",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "20 歲女性最近兩週發生癲癇，也有幻視幻聽，妄想旁人要害她，肢體及臉、口部會有不自主的抽搐動作。過去身體健康，沒有使用任何藥物，腦部磁振造影正常。最可能的診斷是：",
+   "options": [
+    "抗 NMDA 受體腦炎",
+    "隱球菌腦膜炎",
+    "腸病毒腦炎",
+    "鏈球菌腦膜炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。常與卵巢畸胎瘤有關。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：精神症狀＋癲癇＋口臉不自主動作。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc6",
+   "type": "single",
+   "tag": "其他病毒",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "有關帶狀疱疹病毒神經病變之敘述，下列何者最不恰當？",
+   "options": [
+    "可能引起角膜損傷",
+    "帶狀疱疹病毒主要侵犯運動神經元",
+    "好發於肋間神經",
+    "好發於三叉神經第一分支"
+   ],
+   "answer": 1,
+   "why": [
+    "恰當。",
+    "**最不恰當（本題答案）**。潛伏在背根神經節、侵犯感覺。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：帶狀疱疹。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc7",
+   "type": "single",
+   "tag": "神經性梅毒",
+   "sec": 5,
+   "source": "FC 114 年",
+   "stem": "60 歲男性主訴漸進性步態不穩 6 個月，合併尿失禁，神經學檢查發現膝反射和踝反射消失、感覺性共濟失調，下肢振動覺和關節本體感覺受損，瞳孔光反射異常，聚焦反射正常。最可能的診斷為：",
+   "options": [
+    "前額葉腦中風",
+    "中腦中風",
+    "梅毒脊髓症 tabes dorsalis",
+    "亞急性合併退化"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。後索、反射消失、Argyll Robertson。",
+    "錯。反射消失卻有 Babinski。"
+   ],
+   "explain": "考點：脊髓癆。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc9",
+   "type": "single",
+   "tag": "神經性梅毒",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "下列何者與神經性梅毒較無關？",
+   "options": [
+    "tabes dorsalis",
+    "general paresis",
+    "Marcus-Gunn pupils",
+    "lancinating or lightning pains"
+   ],
+   "answer": 2,
+   "why": [
+    "有關。",
+    "有關。",
+    "**較無關（本題答案）**。是 RAPD。",
+    "有關。"
+   ],
+   "explain": "考點：神經性梅毒。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc10",
+   "type": "single",
+   "tag": "神經性梅毒",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "對於神經性梅毒的敘述，下列何者正確？",
+   "options": [
+    "若測得病患血中 VDRL 效價增高，即可確診神經性梅毒",
+    "病患的脊髓液需要做 FTA-ABS，這個試驗也可以用來監測治療效果",
+    "可以出現 Argyll-Robertson 瞳孔，症狀是光反射消失，兩眼往近看時瞳孔的收縮反射也消失",
+    "可以導致 tabes dorsalis，出現類似刀割的神經痛、進行性的共濟失調及本體感覺缺失"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。需 CSF 檢查。",
+    "錯。FTA-ABS 不用於追蹤。",
+    "錯。看近時瞳孔仍收縮。",
+    "**正確**。"
+   ],
+   "explain": "考點：神經性梅毒。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc11",
+   "type": "single",
+   "tag": "神經性梅毒",
+   "sec": 5,
+   "source": "FC 102 年",
+   "stem": "下列關於神經性梅毒之敘述，何者錯誤？",
+   "options": [
+    "在盤尼西林發明後較少發生，但自愛滋病出現以來再度受到重視",
+    "神經性梅毒對腦部之影響主要是顳葉，所以會產生類似精神分裂症患者之幻聽與妄想",
+    "其腦脊髓液有淋巴球增多及較多之蛋白質",
+    "神經性梅毒通常在感染梅毒螺旋菌 10 至 15 年後發生"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。主要與額葉病變有關。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：神經性梅毒。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc13",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "66 歲女性一個多月來記憶力減退、視幻覺、走路不穩，並有驚嚇肌躍，腦部 MRI 如下圖。最可能的診斷？",
+   "options": [
+    "邊緣性腦炎",
+    "庫賈氏症",
+    "血管性失智症",
+    "多發性硬化症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。皮質帶狀擴散受限＋快速失智、肌躍。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：庫賈氏症。",
+   "img": [
+    {
+     "src": "figures/cns-infection/h449-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc14",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "關於普利昂疾病，下列敘述何者錯誤？",
+   "options": [
+    "prion disease 是因為病毒感染造成普利昂蛋白錯誤摺疊之後形成的神經退化性疾病",
+    "可分為散發性、普利昂蛋白基因突變及後天性，其中以散發性最多",
+    "散發性庫賈氏症臨床表現為快速進展的認知功能障礙、行為改變、動作障礙、視覺障礙及全身性症狀",
+    "散發性庫賈氏症診斷除臨床表現之外，尚需要腦波、腦部磁振造影或腦脊髓液的 14-3-3 蛋白檢測"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。不是病毒感染。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：普利昂病。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc15",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "關於庫賈氏病致病原之敘述，下列何者正確？",
+   "options": [
+    "可以用 134°C 的高壓釜消毒手術器械，破壞該致病原",
+    "致病原內含有核糖核酸（RNA）",
+    "被致病原感染後的潛伏期短",
+    "食用罹患狂牛症的牛肉之後出現的變異型庫賈氏病較易出現在年輕人"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。需長時間或合併化學處理。",
+    "錯。沒有核酸。",
+    "錯。潛伏期很長。",
+    "**正確**。"
+   ],
+   "explain": "考點：vCJD 年輕人。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc16",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "下列和庫賈氏症相關的敘述，何者正確？",
+   "options": [
+    "普利昂蛋白經煮沸後會消失活性",
+    "臨床表徵可包括小腦共濟失調、肌肉抽搐、關節僵硬、肢體肌肉無力，最後有嚴重失智現象",
+    "正常人細胞的普利昂蛋白是以 PrPSc 的型式存在",
+    "和遲滯病毒感染的症狀相似，從感染到死亡通常超過 10 年"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。不怕高熱。",
+    "**正確**。",
+    "錯。正常為 PrPc。",
+    "錯。"
+   ],
+   "explain": "考點：CJD 表現。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc17",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "有關普利昂病腦組織病理變化的特點，下列何者錯誤？",
+   "options": [
+    "海綿樣病變",
+    "明顯的發炎性細胞浸潤",
+    "免疫細胞化學反應可見普利昂蛋白沉積物",
+    "神經元細胞數量減少且合併星狀膠質細胞增生"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。沒有發炎反應。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：海綿樣病變。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc18",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "有關變異型庫賈氏病的描述，下列何者正確？",
+   "options": [
+    "通常發生此病之平均年齡為 65 歲",
+    "常合併憂鬱、智能急速減退及肌躍症",
+    "平均存活時間比散發型庫賈氏病長",
+    "大多數於腦脊髓液中會有 14-3-3 蛋白上升，且可測得普利昂蛋白（選項部分 OCR 不清）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：vCJD 存活比 sCJD 長。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc19",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "變異型庫賈氏病和散發型庫賈氏病的差異，下列敘述何者錯誤？",
+   "options": [
+    "vCJD 的病程比 sCJD 較為緩慢",
+    "vCJD 的病人臨床上較少出現肌躍症",
+    "vCJD 病人腦脊液 14-3-3 蛋白上升的比率遠低於 sCJD",
+    "vCJD 病人腦波出現周期性銳波的機率遠高於 sCJD"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。vCJD 腦波沒有特異性。"
+   ],
+   "explain": "考點：vCJD vs sCJD。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc20",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "53 歲女性快速出現記憶力衰退、行為異常，三個月後語言能力逐漸喪失，四肢及軀幹會有肌抽躍。最可能的診斷是：",
+   "options": [
+    "皮克氏病",
+    "路易體病",
+    "阿茲海默症",
+    "庫賈氏症"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。迅速進展的失智。"
+   ],
+   "explain": "考點：CJD。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc21",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "53 歲女性快速記憶衰退、行為異常、語言喪失並出現肌抽躍，診斷庫賈氏症。最可能的致病原因？",
+   "options": [
+    "Tau 蛋白",
+    "普利昂蛋白",
+    "β-類澱粉蛋白",
+    "α-突觸核蛋白"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：普利昂蛋白。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-fc22",
+   "type": "single",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "FC 93 年",
+   "stem": "下列有關庫賈氏病的敘述，何者正確？",
+   "options": [
+    "是一種慢性進行性的腦部退化性疾病",
+    "常規腦脊髓液檢查有明顯的不正常",
+    "致病因子是 prion 蛋白",
+    "治療方式包括血漿置換術及使用類固醇類藥物"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。快速進行。",
+    "錯。可能僅蛋白稍高。",
+    "**正確**。",
+    "錯。支持療法。"
+   ],
+   "explain": "考點：CJD。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-n01",
+   "type": "single",
+   "tag": "單純疱疹病毒腦炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 91 年）腦波 PLEDs、MRI 顳葉出血性病灶與水腫，懷疑 HSV 腦炎。最重要的處置？",
+   "options": [
+    "立即靜脈 acyclovir（不等確診）",
+    "aspirin",
+    "腦血管攝影",
+    "先做腦切片再治療",
+    "只給抗生素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HSV 腦炎。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-n02",
+   "type": "single",
+   "tag": "神經性梅毒",
+   "sec": 5,
+   "source": "自編",
+   "stem": "（改寫自 FC 110 年）診斷神經性梅毒「特異性最高」的檢查？",
+   "options": [
+    "腦脊髓液 VDRL 陽性",
+    "血清 MHA-TP 陽性",
+    "腦脊髓液 TPHA 陽性",
+    "腦波 PLEDs",
+    "血清 VDRL 效價升高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只代表感染過。",
+    "錯。敏感但特異不足。",
+    "錯。HSV 腦炎。",
+    "錯。"
+   ],
+   "explain": "考點：神經性梅毒診斷。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-n03",
+   "type": "single",
+   "tag": "神經性梅毒",
+   "sec": 5,
+   "source": "自編",
+   "stem": "（改寫自 FC 106 年）神經性梅毒的治療？",
+   "options": [
+    "IV penicillin G 18–24 百萬單位／天 × 10–14 天",
+    "肌注 benzathine penicillin 每週一次 × 3",
+    "口服 doxycycline 1 週",
+    "acyclovir",
+    "不需治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是晚期潛伏梅毒。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：不是每週一次 benzathine 肌注。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-i01",
+   "type": "single",
+   "tag": "單純疱疹病毒腦炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖冠狀 FLAIR 右側顳葉高訊號，最可能？",
+   "options": [
+    "HSV 腦炎",
+    "細菌性腦膜炎",
+    "結核性腦膜炎",
+    "隱球菌",
+    "MS"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：HSV 侵犯顳葉。",
+   "img": [
+    {
+     "src": "figures/cns-infection/h142-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-f01",
+   "type": "flash",
+   "tag": "腦炎總論",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "腦炎 vs 腦膜炎？",
+   "back": "腦炎：意識改變、癲癇、局部缺損；CSF 白血球可不增加；懷疑病毒性先給 acyclovir。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-f02",
+   "type": "flash",
+   "tag": "單純疱疹病毒腦炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "HSV 腦炎？",
+   "back": "前顳葉、內側顳葉；PLEDs；MRI 顳葉；立即 IV acyclovir。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-f03",
+   "type": "flash",
+   "tag": "自體免疫腦炎",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "抗 NMDA 受體腦炎？",
+   "back": "年輕女性、精神症狀、癲癇、口臉不自主動作；卵巢畸胎瘤；MRI 可正常。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-f04",
+   "type": "flash",
+   "tag": "神經性梅毒",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "神經性梅毒？",
+   "back": "脊髓癆（閃電痛、後柱、反射消失）、general paresis（額葉）、Argyll Robertson；CSF VDRL；IV penicillin G。"
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic-f05",
+   "type": "flash",
+   "tag": "普利昂病：庫賈氏病",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "庫賈氏病？",
+   "back": "prion、無核酸、無發炎、海綿樣；快速失智＋肌躍；DWI 皮質帶狀；14-3-3；vCJD 年輕、病程較長、腦波無特異性。"
+  }
+ ]
+}

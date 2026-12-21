@@ -1253,6 +1253,28 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "cns-infection-meningitis",
+   "note": "cns-infection-meningitis",
+   "title": "CNS Infection (一)：腦膜炎、CSF 判讀與腦膿瘍",
+   "counts": {
+    "fc": 16,
+    "single": 22,
+    "case": 0,
+    "flash": 6
+   }
+  },
+  {
+   "id": "cns-infection-encephalitis-chronic",
+   "note": "cns-infection-encephalitis-chronic",
+   "title": "CNS Infection (二)：腦炎、神經性梅毒與普利昂病",
+   "counts": {
+    "fc": 18,
+    "single": 22,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }
