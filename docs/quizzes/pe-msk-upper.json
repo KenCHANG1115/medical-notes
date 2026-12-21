@@ -1,0 +1,407 @@
+{
+ "id": "pe-msk-upper",
+ "note": "pe-msk-upper",
+ "title": "MSK (一) 上肢：肩、肘、腕與手理學檢查",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pe-msk-upper-n01",
+   "type": "single",
+   "tag": "OSCE 開場、通則與上肢站流程",
+   "sec": 1,
+   "source": "自編",
+   "stem": "右肩主動外展只到 70°，被動可到 180°。問題最可能在？",
+   "options": [
+    "動力來源：肌肉、肌腱或神經（如 rotator cuff 撕裂）",
+    "關節本身（五十肩）",
+    "正常",
+    "關節炎",
+    "骨折"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。主被動都受限。",
+    "錯。",
+    "錯。主被動都受限。",
+    "錯。"
+   ],
+   "explain": "考點：主動 vs 被動 ROM。"
+  },
+  {
+   "id": "pe-msk-upper-i01",
+   "type": "single",
+   "tag": "肩：視診、觸診與活動度",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖病人雙手往前推，肩胛內緣往後翹。想到？",
+   "options": [
+    "前鋸肌無力／長胸神經受傷",
+    "棘上肌撕裂",
+    "肩鎖關節炎",
+    "五十肩",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（翼狀肩胛）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：翼狀肩胛。\n**看圖**：病人雙手往前推，箭頭指的肩胛骨內緣往後翹起、離開胸壁。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/b23-16.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-i02",
+   "type": "single",
+   "tag": "肩",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖手臂外展時在約 60°–120° 間疼痛，過 120° 反而不痛。代表？",
+   "options": [
+    "肩峰下夾擠／rotator cuff 肌腱炎",
+    "肩胛下肌撕裂",
+    "前向不穩定",
+    "二頭肌腱炎",
+    "肩鎖關節炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（painful arc）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：painful arc。\n**看圖**：手臂由體側外展到頭頂，中間一段弧形（約 60°–120°）會痛。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/box23-9-arc.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-i03",
+   "type": "single",
+   "tag": "肩",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖手背放在下背，檢查者抬離背部後放手，手掉回背上。哪條肌肉病變？",
+   "options": [
+    "肩胛下肌",
+    "棘上肌",
+    "棘下肌",
+    "小圓肌",
+    "三角肌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。LR− 0.04。",
+    "錯。",
+    "錯。",
+    "錯。hornblower。",
+    "錯。"
+   ],
+   "explain": "考點：IRLS。\n**看圖**：病人手背放在下背，檢查者把手抬離背部再放手。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/box23-9-irls.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-i04",
+   "type": "single",
+   "tag": "肩",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖病人手臂外展到 90° 後慢慢放下，突然掉下。代表？",
+   "options": [
+    "棘上肌撕裂（drop-arm 陽性）",
+    "肩鎖關節炎",
+    "前脫臼",
+    "二頭肌腱炎",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：drop arm。\n**看圖**：病人手臂外展到肩膀高度後慢慢放下。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/box23-9-droparm.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-i05",
+   "type": "single",
+   "tag": "肩",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖把手臂橫過胸前內收時痛。代表？",
+   "options": [
+    "肩鎖關節病變",
+    "棘上肌夾擠",
+    "肩胛下肌撕裂",
+    "五十肩",
+    "前向不穩定"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（crossover，LR+ 3.7）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：crossover。\n**看圖**：把手臂橫過胸前往對側內收。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/box23-9-crossover.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-n02",
+   "type": "single",
+   "tag": "肩",
+   "sec": 3,
+   "source": "自編",
+   "stem": "40–60 歲、單側肩痛，主動與被動 ROM 都進行性受限（尤其外旋）。最可能？",
+   "options": [
+    "五十肩",
+    "Rotator cuff 完全撕裂",
+    "鈣化性肌腱炎",
+    "前脫臼",
+    "二頭肌腱炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。被動正常。",
+    "錯。突然劇痛。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Table 23-5。"
+  },
+  {
+   "id": "pe-msk-upper-i06",
+   "type": "single",
+   "tag": "肘",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖穩住手肘，病人握拳抗阻力伸腕 → 外上髁痛。測試與診斷？",
+   "options": [
+    "Cozen test；外上髁炎（網球肘）",
+    "Finkelstein；de Quervain",
+    "Phalen；腕隧道",
+    "Tinel；肘隧道",
+    "Speed；二頭肌腱炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。多為 ECRB 肌腱變性。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Cozen。\n**看圖**：檢查者一手穩住手肘（拇指在外上髁），另一手擋住握拳的手背，病人用力伸腕。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/b23-27.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-i07",
+   "type": "single",
+   "tag": "腕與手",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖跌倒後解剖鼻煙壺壓痛，懷疑？",
+   "options": [
+    "舟狀骨骨折（易缺血性壞死）",
+    "Colles 骨折",
+    "de Quervain",
+    "腱鞘囊腫",
+    "腕隧道症候群"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。遠端橈骨壓痛。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：鼻煙壺。\n**看圖**：拇指外展時，在橈骨莖突遠端出現的凹陷，由拇指的外展與伸展肌腱圍成。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/b23-35.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-i08",
+   "type": "single",
+   "tag": "腕與手",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖 DIP 與 PIP 的硬骨性結節，MCP 正常。診斷？",
+   "options": [
+    "OA（Heberden、Bouchard 結節）",
+    "RA",
+    "痛風",
+    "乾癬性關節炎",
+    "Dupuytren"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。對稱 MCP、PIP、腕。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：OA vs RA。\n**看圖**：DIP 的骨性腫大是 Heberden 結節，PIP 的是 Bouchard 結節。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/b23-38.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-i09",
+   "type": "single",
+   "tag": "腕與手",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖拇指握在掌心、手腕往尺側彎，橈骨莖突處痛。診斷？",
+   "options": [
+    "de Quervain 腱鞘炎",
+    "腕隧道症候群",
+    "舟狀骨骨折",
+    "拇指腕掌關節炎",
+    "扳機指"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Finkelstein）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Finkelstein。\n**看圖**：病人拇指握在掌心，檢查者把手腕往尺側（小指側）彎。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/b23-48.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-n03",
+   "type": "single",
+   "tag": "神經壓迫",
+   "sec": 6,
+   "source": "自編",
+   "stem": "腕隧道症候群的理學檢查中，哪一項最有用（Bates）？",
+   "options": [
+    "正中神經區痛覺減退（LR+ 3.1）",
+    "Tinel sign",
+    "Phalen sign",
+    "握力",
+    "肘部 Tinel"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。LR ≤ 1.5。",
+    "錯。LR ≤ 1.5。",
+    "錯。",
+    "錯。尺神經。"
+   ],
+   "explain": "考點：腕隧道。"
+  },
+  {
+   "id": "pe-msk-upper-i10",
+   "type": "single",
+   "tag": "神經壓迫",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下圖 Phalen sign 的正確做法？",
+   "options": [
+    "雙手腕完全屈曲、手背相靠、手肘伸直，維持 60 秒",
+    "雙手腕伸直、掌心相合 10 秒",
+    "敲腕隧道",
+    "拇指握掌心尺偏",
+    "握拳抗阻力伸腕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。Tinel。",
+    "錯。Finkelstein。",
+    "錯。Cozen。"
+   ],
+   "explain": "考點：Phalen。\n**看圖**：雙手腕完全屈曲、手背互相靠著，維持 60 秒。",
+   "img": [
+    {
+     "src": "figures/pe-msk-ul/b23-51.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-upper-f01",
+   "type": "flash",
+   "tag": "神經壓迫",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "三條神經感覺快篩？",
+   "back": "食指指腹 = 正中；小指指腹 = 尺；虎口背側 = 橈。拇指外展＋對掌 = 正中（外展拇短肌）。"
+  },
+  {
+   "id": "pe-msk-upper-f02",
+   "type": "flash",
+   "tag": "肩",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Rotator cuff 測試？",
+   "back": "Painful arc（最好的疼痛測試）；ERLS（棘上＋棘下）、IRLS/lift-off（肩胛下）、drop arm（棘上）；ER resistance（棘下）；hornblower（小圓肌）。"
+  },
+  {
+   "id": "pe-msk-upper-f03",
+   "type": "flash",
+   "tag": "OSCE 開場、通則與上肢站流程",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "上肢反射神經根（Bates）？",
+   "back": "二頭肌 C5–6、肱橈肌 C5–6、三頭肌 C6–7（共筆簡化 C5/C6/C7）。"
+  }
+ ]
+}

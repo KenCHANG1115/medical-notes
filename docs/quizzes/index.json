@@ -1704,6 +1704,39 @@
     "case": 0,
     "flash": 3
    }
+  },
+  {
+   "id": "pe-msk-upper",
+   "note": "pe-msk-upper",
+   "title": "MSK (一) 上肢：肩、肘、腕與手理學檢查",
+   "counts": {
+    "fc": 0,
+    "single": 13,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "pe-msk-spine-hip",
+   "note": "pe-msk-spine-hip",
+   "title": "MSK (二) 脊椎與髖：頸椎、腰背痛與髖關節理學檢查",
+   "counts": {
+    "fc": 0,
+    "single": 13,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "pe-msk-lower",
+   "note": "pe-msk-lower",
+   "title": "MSK (三) 膝、踝與足：韌帶、半月板、積水與足部理學檢查",
+   "counts": {
+    "fc": 0,
+    "single": 13,
+    "case": 0,
+    "flash": 3
+   }
   }
  ]
 }

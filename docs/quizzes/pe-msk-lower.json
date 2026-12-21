@@ -1,0 +1,383 @@
+{
+ "id": "pe-msk-lower",
+ "note": "pe-msk-lower",
+ "title": "MSK (三) 膝、踝與足：韌帶、半月板、積水與足部理學檢查",
+ "version": 1,
+ "questions": [
+  {
+   "id": "pe-msk-lower-n01",
+   "type": "single",
+   "tag": "OSCE 開場、視診與伸肌機制",
+   "sec": 1,
+   "source": "自編",
+   "stem": "請病人「勾腳背、膝打直、整條腿抬起來」，抬不起來或伸不直。代表？",
+   "options": [
+    "伸肌機制斷裂（股四頭肌腱、髕骨、髕骨肌腱）",
+    "腰薦神經根病變",
+    "ACL 斷裂",
+    "半月板撕裂",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是被動 SLR。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：伸肌機制。"
+  },
+  {
+   "id": "pe-msk-lower-i01",
+   "type": "single",
+   "tag": "膝：觸診與積水測試",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖拍髕骨外緣後，內側鼓起一個波。判讀？",
+   "options": [
+    "Bulge sign 陽性：少量積水",
+    "大量積水",
+    "Baker cyst",
+    "髕前滑囊炎",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。大量積水改做 balloon 或浮髕。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：bulge sign。\n**看圖**：右手拍髕骨外緣後方，觀察**內側**（髕骨與股骨之間）。",
+   "img": [
+    {
+     "src": "figures/pe-msk-lo/b23-82.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-lower-n02",
+   "type": "single",
+   "tag": "膝：觸診與積水測試",
+   "sec": 2,
+   "source": "自編",
+   "stem": "髕骨正上方腫、常跪著工作，想到？",
+   "options": [
+    "髕前滑囊炎",
+    "鵝足滑囊炎",
+    "髕下滑囊炎",
+    "膕窩囊腫",
+    "膝 OA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（housemaid's knee）。",
+    "錯。偏內側。",
+    "錯。脛骨粗隆上方。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：滑囊炎。"
+  },
+  {
+   "id": "pe-msk-lower-n03",
+   "type": "single",
+   "tag": "膝：韌帶與半月板特殊測試",
+   "sec": 3,
+   "source": "自編",
+   "stem": "做 anterior drawer 之前要先看什麼？為什麼？",
+   "options": [
+    "Posterior sag：PCL 斷時往前拉會假陽性",
+    "Bulge sign",
+    "步態",
+    "腿長",
+    "McMurray"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Bates）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：posterior sag。"
+  },
+  {
+   "id": "pe-msk-lower-i02",
+   "type": "single",
+   "tag": "膝：韌帶與半月板特殊測試",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖膝微屈約 15°，一手握股骨遠端、一手把脛骨往前拉。這是？測什麼？",
+   "options": [
+    "Lachman test；ACL（比 anterior drawer 敏感）",
+    "Posterior drawer；PCL",
+    "McMurray；半月板",
+    "Valgus stress；MCL",
+    "Anterior drawer；PCL"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。LR+ 17.0。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Lachman。\n**看圖**：膝微屈約 15°，一手握股骨遠端、一手握脛骨近端，往相反方向拉。",
+   "img": [
+    {
+     "src": "figures/pe-msk-lo/box23-18-lachman.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-lower-i03",
+   "type": "single",
+   "tag": "膝：韌帶與半月板特殊測試",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖一手抵膝外側往內推、一手把腳踝往外拉，內側開口。哪條韌帶受傷？",
+   "options": [
+    "MCL",
+    "LCL",
+    "ACL",
+    "PCL",
+    "外側半月板"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（valgus stress）。",
+    "錯。varus。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：valgus。\n**看圖**：膝微屈，一手抵膝外側往內推、一手把腳踝往外拉。",
+   "img": [
+    {
+     "src": "figures/pe-msk-lo/box23-18-valgus.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-lower-n04",
+   "type": "single",
+   "tag": "膝：韌帶與半月板特殊測試",
+   "sec": 3,
+   "source": "自編",
+   "stem": "Varus／valgus stress test 要在什麼角度做？",
+   "options": [
+    "屈膝 20–30°",
+    "完全伸直",
+    "屈膝 90°",
+    "屈膝 135°",
+    "任何角度都一樣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。完全伸直時其他結構一起擋住。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：側韌帶測試。"
+  },
+  {
+   "id": "pe-msk-lower-i04",
+   "type": "single",
+   "tag": "膝：韌帶與半月板特殊測試",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下圖完全屈膝後外旋小腿並慢慢伸直，內側關節線出現 click。代表？",
+   "options": [
+    "內側半月板（後角）撕裂",
+    "外側半月板撕裂",
+    "ACL 斷裂",
+    "MCL 撕裂",
+    "髕股疼痛症候群"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。外旋測內側、內旋測外側。",
+    "錯。內旋測。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：McMurray。\n**看圖**：握腳跟完全屈膝，旋轉小腿後慢慢伸直，另一手指頭在關節線。",
+   "img": [
+    {
+     "src": "figures/pe-msk-lo/box23-18-mcmurray.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-lower-n05",
+   "type": "single",
+   "tag": "踝與足",
+   "sec": 4,
+   "source": "自編",
+   "stem": "踝扭傷後依 Ottawa 規則，哪一項「不」需要照 X 光？",
+   "options": [
+    "只有外踝前方軟組織腫脹、能走 4 步、骨頭無壓痛",
+    "外踝後緣骨壓痛",
+    "舟狀骨壓痛",
+    "第 5 蹠骨基部壓痛",
+    "無法承重走 4 步"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確（本題答案）**。",
+    "需要。",
+    "需要。",
+    "需要。",
+    "需要。"
+   ],
+   "explain": "考點：Ottawa。"
+  },
+  {
+   "id": "pe-msk-lower-n06",
+   "type": "single",
+   "tag": "踝與足",
+   "sec": 4,
+   "source": "自編",
+   "stem": "內翻扭傷最常傷到哪條韌帶？",
+   "options": [
+    "前距腓韌帶（ATFL）",
+    "三角韌帶",
+    "後距腓韌帶",
+    "前下脛腓韌帶",
+    "足底筋膜"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。內側。",
+    "錯。",
+    "錯。高位踝扭傷。",
+    "錯。"
+   ],
+   "explain": "考點：踝扭傷。"
+  },
+  {
+   "id": "pe-msk-lower-n07",
+   "type": "single",
+   "tag": "踝與足",
+   "sec": 4,
+   "source": "自編",
+   "stem": "病人趴著膝屈 90°，擠壓小腿踝不會蹠屈。診斷？",
+   "options": [
+    "Achilles 腱斷裂",
+    "足底筋膜炎",
+    "脛後肌腱炎",
+    "Morton 神經瘤",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**能踩不代表沒斷。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Achilles。"
+  },
+  {
+   "id": "pe-msk-lower-i05",
+   "type": "single",
+   "tag": "足部異常",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖大腳趾第一蹠趾關節紅、熱、腫、劇痛。最可能？要小心誤認為？",
+   "options": [
+    "急性痛風；蜂窩性組織炎",
+    "拇趾外翻；扁平足",
+    "Morton 神經瘤；雞眼",
+    "嵌甲；疣",
+    "OA；RA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：痛風。\n**看圖**：大腳趾第一蹠趾關節**紅、暗紅、腫、熱**，腫的範圍**超過關節邊緣**。",
+   "img": [
+    {
+     "src": "figures/pe-msk-lo/t23-10-gout.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-lower-i06",
+   "type": "single",
+   "tag": "足部異常",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖壓第 3、4 蹠骨頭之間足底並擠壓蹠骨，痛放射到腳趾。診斷？",
+   "options": [
+    "Morton 神經瘤",
+    "足底筋膜炎",
+    "拇趾外翻",
+    "痛風",
+    "槌狀趾"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不是真的腫瘤。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Morton。\n**看圖**：壓**第 3、第 4 蹠骨頭之間的足底**，另一手擠壓蹠骨。",
+   "img": [
+    {
+     "src": "figures/pe-msk-lo/t23-10-morton.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "pe-msk-lower-f01",
+   "type": "flash",
+   "tag": "膝：韌帶與半月板特殊測試",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "膝韌帶與半月板測試？",
+   "back": "ACL：anterior drawer（LR+ 11.5）、Lachman（17.0）；PCL：posterior drawer/sag（97.8）；MCL：valgus；LCL：varus（屈 20–30°）；半月板：McMurray（外旋 → 內側）。"
+  },
+  {
+   "id": "pe-msk-lower-f02",
+   "type": "flash",
+   "tag": "膝：觸診與積水測試",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "積水三測試？",
+   "back": "少量 → bulge sign（擠、撫內側、拍外側看內側鼓起）；大量 → balloon sign、浮髕。"
+  },
+  {
+   "id": "pe-msk-lower-f03",
+   "type": "flash",
+   "tag": "踝與足",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Ottawa 踝足規則？",
+   "back": "踝區痛＋（任一踝骨後緣骨壓痛，或舟狀骨／第 5 蹠骨基部骨壓痛，或無法承重走 4 步）→ X 光。"
+  }
+ ]
+}
