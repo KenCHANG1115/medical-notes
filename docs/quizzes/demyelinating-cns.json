@@ -1,0 +1,737 @@
+{
+ "id": "demyelinating-cns",
+ "note": "demyelinating-cns",
+ "title": "Demyelinating Disease (一)：多發性硬化症、視神經脊髓炎與 ADEM",
+ "version": 1,
+ "questions": [
+  {
+   "id": "demyelinating-cns-fc1",
+   "type": "single",
+   "tag": "去髓鞘總論",
+   "sec": 1,
+   "source": "FC 102 年",
+   "stem": "下列何種疾病與感染或異常免疫反應無關？",
+   "options": [
+    "多發性硬化症",
+    "急性散播性腦脊髓炎",
+    "腎上腺腦白質失養症（adrenoleukodystrophy）",
+    "急性神經根炎（Guillain-Barré syndrome）"
+   ],
+   "answer": 2,
+   "why": [
+    "有關。",
+    "有關。",
+    "**無關（本題答案）**。先天非常長鏈脂肪酸代謝異常。",
+    "有關。"
+   ],
+   "explain": "考點：腎上腺腦白質失養症。"
+  },
+  {
+   "id": "demyelinating-cns-fc2",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "關於多發性硬化症，下列敘述何者錯誤？",
+   "options": [
+    "為中樞神經白質去髓鞘病變",
+    "緯度愈高、天氣愈冷的地區，發生率愈低",
+    "視神經發炎是常見的初始症狀",
+    "病人可能合併疲倦及沮喪等症狀"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。緯度越高發生率越高。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：維生素 D、日照。"
+  },
+  {
+   "id": "demyelinating-cns-fc3",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "下列有關多發性硬化症的敘述，何者正確？",
+   "options": [
+    "典型發生於 20–40 歲的年輕人，而且男性明顯多於女性",
+    "常見症狀包括脊髓脫髓鞘病變、兩側聽神經麻痺及大面積類中風症狀",
+    "患者時常在背部有類似電流流過的現象，常因向後伸展頸椎而舒緩，稱為 Lhermitte 現象",
+    "某些患者在體溫升高的情形下會引發或加重其發作，稱為 Uhthoff 現象"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。女性多。",
+    "錯。雙側聽神經瘤是 NF2。",
+    "錯。頸部前彎誘發。",
+    "**正確**。"
+   ],
+   "explain": "考點：Uhthoff。"
+  },
+  {
+   "id": "demyelinating-cns-fc4",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 2,
+   "source": "FC 94 年",
+   "stem": "下列何種症狀少見於多發性硬化症？",
+   "options": [
+    "視覺障礙",
+    "眼振",
+    "肌腱反射增強",
+    "失語症"
+   ],
+   "answer": 3,
+   "why": [
+    "常見。",
+    "常見。",
+    "常見。",
+    "**少見（本題答案）**。失語是皮質。"
+   ],
+   "explain": "考點：MS 是白質病。"
+  },
+  {
+   "id": "demyelinating-cns-fc5",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 2,
+   "source": "FC 91 年",
+   "stem": "下列多發性硬化症造成的視覺障礙中，何者不是起源於視神經或視覺有關皮質之病變？",
+   "options": [
+    "雙眼複視",
+    "視力減退",
+    "視野變小",
+    "對色彩視覺辨識力變差"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。MLF → INO。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：MS 視覺障礙。"
+  },
+  {
+   "id": "demyelinating-cns-fc6",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "關於多發性硬化症急性發作時腦脊髓液檢查的敘述，下列何者錯誤？",
+   "options": [
+    "腦脊髓液中的總蛋白濃度常大於 100 mg/dL",
+    "部分病人腦脊髓液中的白血球數量有輕微程度的增加",
+    "部分病人的腦脊髓液經免疫電泳分析後，可以發現在病人血清樣本所不存在的 oligoclonal bands",
+    "腦脊髓液中葡萄糖量是在正常範圍"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。> 100 要想別的病。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：MS CSF。"
+  },
+  {
+   "id": "demyelinating-cns-fc7",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "腦脊髓液中的 IgG index 如何計算？",
+   "options": [
+    "IgG(CSF) × albumin(serum) / IgG(serum) × albumin(CSF)",
+    "IgG(CSF) × globulin(serum) / IgG(serum) × globulin(CSF)",
+    "IgG(serum) × albumin(CSF) / IgG(CSF) × albumin(serum)",
+    "IgG(serum) × globulin(CSF) / IgG(CSF) × globulin(serum)"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：IgG index > 0.7。"
+  },
+  {
+   "id": "demyelinating-cns-fc8",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "FC 99 年",
+   "stem": "下列何種檢查對於多發性硬化症的診斷價值最低？",
+   "options": [
+    "誘發電位",
+    "腦脊髓液",
+    "腦波",
+    "核磁共振"
+   ],
+   "answer": 2,
+   "why": [
+    "有價值。",
+    "有價值。",
+    "**最低（本題答案）**。看不到白質。",
+    "最敏感。"
+   ],
+   "explain": "考點：MS 檢查。"
+  },
+  {
+   "id": "demyelinating-cns-fc9",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "FC 99 年",
+   "stem": "28 歲女性近三年經常手腳麻而無力、臉麻、視力模糊，時好時壞。MRI 如下圖。最可能的診斷？",
+   "options": [
+    "CNS tuberculosis",
+    "CNS cryptococcal infection",
+    "multiple sclerosis",
+    "metastases"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。好發灰白質交界。"
+   ],
+   "explain": "考點：Dawson's fingers。",
+   "img": [
+    {
+     "src": "figures/demyelinating/h455-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "demyelinating-cns-fc10",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "FC 96 年",
+   "stem": "26 歲張女士兩天前突然雙下肢無力且小便失禁。兩年前曾左側半身麻木，三個月後恢復；半年前右眼視力模糊，十幾天後恢復。MRI 見腦室旁與脊髓多處病灶。最可能的診斷？",
+   "options": [
+    "多發性硬化症",
+    "多發性中風",
+    "病毒性腦脊髓炎",
+    "汞中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。時間與空間多發。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MS 診斷。"
+  },
+  {
+   "id": "demyelinating-cns-fc11",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "24 歲女性 7 天前出現雙下肢無力和麻痛，之後同時出現尿滯留。5 年前曾左眼視力突然喪失，診斷為視神經炎，2–3 個月後幾乎完全恢復；2 年前曾出現複視和右側肢體偏癱，2 個月幾乎完全復原。最可能的診斷？",
+   "options": [
+    "多發性硬化症",
+    "慢性脫髓鞘多發性神經炎",
+    "神經性梅毒",
+    "維生素 B1 缺乏之神經系統併發症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：三次發作、不同部位。"
+  },
+  {
+   "id": "demyelinating-cns-fc12",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "45 歲女性右腳無力兩天，右下肢無力，肚臍以下左側痛溫覺喪失，為發炎性脊髓病變。下列檢查結果之敘述何者錯誤？",
+   "options": [
+    "磁振造影呈現病灶處 T1 訊號上升、T2 訊號不變，則可能為急性脊髓炎",
+    "視神經檢查可幫助診斷視神經脊髓炎",
+    "腰椎穿刺結果可能發現細胞與蛋白分離",
+    "血液檢查可能出現 anti-SSA antibody"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。應為 T1 不變、T2 上升。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：發炎性脊髓病變。"
+  },
+  {
+   "id": "demyelinating-cns-fc13",
+   "type": "single",
+   "tag": "多發性硬化症：治療",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "復發緩解型多發性硬化症病人在緩解期須接受治療以減少復發，下列哪一項最不適當？",
+   "options": [
+    "interferon-β1b",
+    "interferon-β1a",
+    "nonsteroid anti-inflammatory drugs",
+    "glatiramer acetate"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。",
+    "適當。"
+   ],
+   "explain": "考點：疾病修飾治療。"
+  },
+  {
+   "id": "demyelinating-cns-fc14",
+   "type": "single",
+   "tag": "多發性硬化症：治療",
+   "sec": 4,
+   "source": "FC 92 年",
+   "stem": "下列有關多發性硬化症的敘述，何者正確？",
+   "options": [
+    "週邊神經常會出現發炎性病變",
+    "病變的位置最常出現在大腦灰質",
+    "以 MRI 偵測病灶，T1 效果比 T2 好",
+    "以 β 干擾素治療，可以降低發作頻率及嚴重度"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。中樞。",
+    "錯。白質。",
+    "錯。T2 較好。",
+    "**正確**。"
+   ],
+   "explain": "考點：β 干擾素。"
+  },
+  {
+   "id": "demyelinating-cns-fc15",
+   "type": "single",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "FC 114 年",
+   "stem": "下列何者不是視神經脊髓炎的核心臨床病症（core clinical characteristics）？",
+   "options": [
+    "最後區症候群",
+    "失語症",
+    "視神經炎",
+    "急性脊髓炎"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。皮質症狀。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：NMOSD 核心表現。"
+  },
+  {
+   "id": "demyelinating-cns-fc16",
+   "type": "single",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "關於多發性硬化症及視神經脊髓炎之比較，下列何者錯誤？",
+   "options": [
+    "MS 病人女比男多，而 NMOSD 病人男比女多",
+    "臨床症狀及預後，通常 NMOSD 比 MS 嚴重",
+    "寡株帶常見於 MS 病人的 CSF，而水通道蛋白抗體常見於 NMOSD 病人",
+    "MS 病人脊髓發炎長度大都小於三節，NMOSD 等於或多於三節"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。NMOSD 女性比例更高（9:1）。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：MS vs NMOSD。"
+  },
+  {
+   "id": "demyelinating-cns-fc17",
+   "type": "single",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "下列何者不是視神經脊髓炎病人常見的共病症？",
+   "options": [
+    "重症肌無力",
+    "胸腺瘤",
+    "Sjögren's 症候群",
+    "紅斑性狼瘡"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。胸腺瘤配 MG。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：NMOSD 共病。"
+  },
+  {
+   "id": "demyelinating-cns-fc18",
+   "type": "single",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "下列何者與視神經脊髓炎的相關性最為密切？",
+   "options": [
+    "anti-aquaporin-4 antibody",
+    "anti-ganglioside GQ1b antibody",
+    "anti-MuSK antibody",
+    "anti-GAD antibody"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。Miller Fisher。",
+    "錯。MG。",
+    "錯。自體免疫小腦失調。"
+   ],
+   "explain": "考點：AQP4。"
+  },
+  {
+   "id": "demyelinating-cns-fc20",
+   "type": "single",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "有關視神經脊髓炎和多發性硬化症的比較，下列敘述何者錯誤？",
+   "options": [
+    "NMO 對於脊髓的侵犯通常都大於 3 節",
+    "NMO 患者較容易出現 NMO-IgG 或 aquaporin-4 抗體",
+    "NMO 患者急性復發時須使用靜脈注射大劑量 methylprednisolone",
+    "β 干擾素和 glatiramer acetate 可以有效預防 NMO 復發，效果比預防 MS 復發更好"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。β 干擾素可能惡化。"
+   ],
+   "explain": "考點：NMOSD 預防。"
+  },
+  {
+   "id": "demyelinating-cns-fc22",
+   "type": "single",
+   "tag": "急性瀰漫性腦脊髓炎（ADEM）",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "下列有關急性散發性腦脊髓炎的敘述，何者錯誤？",
+   "options": [
+    "肇因於病毒感染後或疫苗接種後誘發的自體免疫疾病",
+    "很容易復發",
+    "若有嚴重大腦傷害，死亡率高",
+    "病理變化以髓鞘的破壞為主"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。多為單次病程。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：ADEM。"
+  },
+  {
+   "id": "demyelinating-cns-fc23",
+   "type": "single",
+   "tag": "急性瀰漫性腦脊髓炎（ADEM）",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "18 歲男學生上課時發生頭痛、意識混亂、雙腿無力及尿失禁。兩星期前曾有幾天上呼吸道感染、發燒，治療後症狀已完全緩解。最可能的診斷是：",
+   "options": [
+    "多發性硬化症",
+    "Guillain-Barré syndrome",
+    "病毒性腦膜腦炎",
+    "急性瀰漫性腦脊髓炎"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。感染後、腦病變＋多處缺損。"
+   ],
+   "explain": "考點：ADEM。"
+  },
+  {
+   "id": "demyelinating-cns-fc24",
+   "type": "single",
+   "tag": "急性瀰漫性腦脊髓炎（ADEM）",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "18 歲男學生上呼吸道感染兩週後，出現頭痛、意識混亂、雙腿無力及尿失禁，診斷為急性瀰漫性腦脊髓炎。最廣為採用的第一線治療是？",
+   "options": [
+    "血漿置換術",
+    "皮質類固醇治療",
+    "免疫球蛋白治療",
+    "acyclovir"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ADEM 第一線治療。"
+  },
+  {
+   "id": "demyelinating-cns-fc25",
+   "type": "single",
+   "tag": "急性瀰漫性腦脊髓炎（ADEM）",
+   "sec": 6,
+   "source": "FC 101 年",
+   "stem": "下列有關急性散漫性腦脊髓炎之敘述，何者錯誤？",
+   "options": [
+    "去髓鞘疾病",
+    "急性發炎反應",
+    "可產生腦膜浸潤",
+    "常侵犯神經細胞"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。相對保留神經元。"
+   ],
+   "explain": "考點：ADEM 病理。"
+  },
+  {
+   "id": "demyelinating-cns-fc26",
+   "type": "single",
+   "tag": "急性瀰漫性腦脊髓炎（ADEM）",
+   "sec": 6,
+   "source": "FC 91 年",
+   "stem": "下列有關急性壞死性出血性腦脊髓炎的敘述，何者正確？",
+   "options": [
+    "是脫髓鞘疾病最嚴重的一型",
+    "好發於老年人",
+    "常於病發數月前出現病毒性感染疾病",
+    "通常白血球會減少至 3,000 個以下"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。兒童年輕人。",
+    "錯。感染後立刻。",
+    "錯。可高達 30,000。"
+   ],
+   "explain": "考點：急性出血性白質腦炎。"
+  },
+  {
+   "id": "demyelinating-cns-n01",
+   "type": "single",
+   "tag": "急性瀰漫性腦脊髓炎（ADEM）",
+   "sec": 6,
+   "source": "自編",
+   "stem": "（改寫自 FC 114 年）關於 ADEM，何者正確？",
+   "options": [
+    "兒童、青少年較常見，多為單次病程",
+    "較好發於成年人",
+    "一定會反覆發病",
+    "與感染、疫苗無關",
+    "主要侵犯神經細胞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。少數復發（多相）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ADEM。"
+  },
+  {
+   "id": "demyelinating-cns-n02",
+   "type": "single",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "（改寫自 FC 108 年）關於 NMOSD，何者正確？",
+   "options": [
+    "脊髓侵犯常連續 ≥ 3 節",
+    "預後比 MS 好",
+    "寡株帶常見",
+    "會侵犯周邊神經",
+    "常單次發作"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。較差。",
+    "錯。< 20%。",
+    "錯。",
+    "錯。幾乎都反覆。"
+   ],
+   "explain": "考點：MS vs NMOSD。"
+  },
+  {
+   "id": "demyelinating-cns-i01",
+   "type": "single",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖 NMOSD 的 MRI 中，延髓最後區病灶造成的典型症狀？",
+   "options": [
+    "頑固性打嗝、噁心嘔吐",
+    "失語",
+    "舞蹈症",
+    "肌束顫動",
+    "尿崩"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：最後區症候群。",
+   "img": [
+    {
+     "src": "figures/demyelinating/h456-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "demyelinating-cns-n03",
+   "type": "single",
+   "tag": "多發性硬化症：治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "MS 病人發燒後舊症狀暫時加重、無新病灶。處置？",
+   "options": [
+    "治療發燒感染，不用類固醇（偽惡化）",
+    "高劑量類固醇",
+    "血漿置換",
+    "改用 NSAID 預防",
+    "換疾病修飾藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Uhthoff、偽惡化。"
+  },
+  {
+   "id": "demyelinating-cns-n04",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 2,
+   "source": "自編",
+   "stem": "年輕人出現雙側 INO，最強烈提示？",
+   "options": [
+    "MS",
+    "中風",
+    "重症肌無力",
+    "ALS",
+    "巴金森"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。老人單側較常。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MLF 病灶。"
+  },
+  {
+   "id": "demyelinating-cns-n05",
+   "type": "single",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "自編",
+   "stem": "MS 的 MRI 空間多發，McDonald 2017 的四個典型區域？",
+   "options": [
+    "腦室旁、皮質旁、天幕下、脊髓",
+    "基底核、視丘、小腦、脊髓",
+    "額葉、頂葉、顳葉、枕葉",
+    "腦幹、海馬迴、脊髓、視神經",
+    "只看脊髓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。至少 2 區。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MS 診斷。"
+  },
+  {
+   "id": "demyelinating-cns-f01",
+   "type": "flash",
+   "tag": "多發性硬化症",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "MS 臨床？",
+   "back": "20–40 歲女、緯度高、Vit D、EBV；視神經炎、INO、Lhermitte（前屈）、Uhthoff；失語少見。"
+  },
+  {
+   "id": "demyelinating-cns-f02",
+   "type": "flash",
+   "tag": "多發性硬化症",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "MS 診斷？",
+   "back": "時間空間多發；MRI 4 區（腦室旁、皮質旁、天幕下、脊髓）、Dawson；CSF 蛋白 < 100、**寡株帶**、IgG index > 0.7；VEP；EEG 最無用。"
+  },
+  {
+   "id": "demyelinating-cns-f03",
+   "type": "flash",
+   "tag": "多發性硬化症：治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "MS 治療？",
+   "back": "急性：methylprednisolone IV 3–5 天；無效 → PLEX；預防：β 干擾素、glatiramer；NSAID 不是。"
+  },
+  {
+   "id": "demyelinating-cns-f04",
+   "type": "flash",
+   "tag": "視神經脊髓炎（NMOSD）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "NMOSD？",
+   "back": "AQP4 抗體、女 9:1；雙側視神經炎、≥ 3 節脊髓炎、最後區打嗝；寡株帶少；共病 SLE、薛格連、MG；預防 rituximab；**不可用 β 干擾素**。"
+  },
+  {
+   "id": "demyelinating-cns-f05",
+   "type": "flash",
+   "tag": "急性瀰漫性腦脊髓炎（ADEM）",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "ADEM？",
+   "back": "感染或疫苗後、兒童、單次；意識改變、癲癇、多處缺損；病灶同時顯影；類固醇 → PLEX/IVIG。"
+  }
+ ]
+}

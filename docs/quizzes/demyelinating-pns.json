@@ -1,0 +1,439 @@
+{
+ "id": "demyelinating-pns",
+ "note": "demyelinating-pns",
+ "title": "Demyelinating Disease (二)：Guillain-Barré、CIDP 與 Charcot-Marie-Tooth",
+ "version": 1,
+ "questions": [
+  {
+   "id": "demyelinating-pns-fc1",
+   "type": "single",
+   "tag": "周邊神經病變總論",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "下列何者非周邊神經病變之常見症狀？",
+   "options": [
+    "運動功能障礙",
+    "肌腱反射增強",
+    "感覺功能障礙",
+    "自律神經病變"
+   ],
+   "answer": 1,
+   "why": [
+    "常見。",
+    "**不是（本題答案）**。UMN。",
+    "常見。",
+    "常見。"
+   ],
+   "explain": "考點：周邊神經病變。"
+  },
+  {
+   "id": "demyelinating-pns-fc2",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "關於急性發炎性脫髓鞘多發性神經病變症候群的敘述，下列何者正確？",
+   "options": [
+    "屬於感染性疾病",
+    "大部分病程在 2 至 3 個月到達頂點",
+    "典型症狀有肢體無力及感覺異常",
+    "不會有自律神經系統功能異常"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。自體免疫。",
+    "錯。4 週內到頂點。",
+    "**正確**。",
+    "錯。常見。"
+   ],
+   "explain": "考點：AIDP。"
+  },
+  {
+   "id": "demyelinating-pns-fc3",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "42 歲男性，沒有糖尿病及慢性器官衰竭病史；15 天前曾有 2 天腹瀉，緊接著雙腳腳底有麻刺感，逐漸轉為麻木，沿著腳底一路麻到膝蓋，兩側小腿肌肉鬆垮、力量減弱，雙手使用筷子及扭瓶蓋也變困難。下列診斷何者最正確？",
+   "options": [
+    "右側中大腦動脈大面積中風",
+    "遺傳性運動及感覺神經病變",
+    "陳舊性的脊髓白質病變後遺症",
+    "急性的周邊神經病變"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。腹瀉後上行性。"
+   ],
+   "explain": "考點：GBS。"
+  },
+  {
+   "id": "demyelinating-pns-fc5",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "36 歲油漆工，身體一向健康，10 天前罹患輕微感冒，5 天來出現漸進性四肢無力，肢體末端略感麻木，稍覺呼吸急促，但神智清楚，也無吞嚥困難或口齒不清。最可能罹患下列何種疾病？",
+   "options": [
+    "重症肌無力",
+    "多發性肌炎",
+    "急性發炎性脫髓鞘多發性神經病變症候群",
+    "腦幹中風"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：感冒後四肢無力。"
+  },
+  {
+   "id": "demyelinating-pns-fc6",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "下列有關急性發炎性脫髓鞘多發性神經病變症候群之敘述，何者錯誤？",
+   "options": [
+    "可能引起顏面神經病變",
+    "呼吸困難常是致命的主因",
+    "會有自主神經功能異常的症狀",
+    "糖尿病病人大部分會發生此病"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。"
+   ],
+   "explain": "考點：GBS 特徵。"
+  },
+  {
+   "id": "demyelinating-pns-fc7",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 3,
+   "source": "FC 114 年",
+   "stem": "68 歲男性上週出現發燒腹瀉，這幾天突然出現排尿困難及全身無力。意識正常，雙頰做臉部表情困難，四肢肌力 3 分，四肢末端有輕微麻木感及振動感覺下降，肌腱反射消失。下列敘述何者正確？",
+   "options": [
+    "神經電氣學檢查如果沒看到神經傳導變慢或傳導阻滯，就可以排除 GBS",
+    "使用類固醇治療無法縮短病程或影響預後",
+    "腦脊髓液檢查時白血球至少 >10 cells/μL",
+    "臨床症狀急速惡化下，血漿交換比靜脈免疫球蛋白更合適"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。早期可能正常。",
+    "**正確**。類固醇無效。",
+    "錯。蛋白高、白血球正常。",
+    "錯。兩者相當。"
+   ],
+   "explain": "考點：GBS 治療。"
+  },
+  {
+   "id": "demyelinating-pns-fc8",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "格林-巴利症候群合併呼吸肌無力時，首選治療為何？",
+   "options": [
+    "類固醇脈衝療法",
+    "cyclophosphamide 靜脈輸注",
+    "支持性內科療法即可，不至有生命危險",
+    "血漿交換或血漿分離術"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。可呼吸衰竭。",
+    "**正確**。"
+   ],
+   "explain": "考點：PLEX 或 IVIG。"
+  },
+  {
+   "id": "demyelinating-pns-fc9",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "42 歲男性腹瀉 15 天後雙腳麻刺、上行到膝蓋、小腿無力、雙手也變笨拙，懷疑 GBS。在急診，下列何者是最不需要的檢查？",
+   "options": [
+    "腰椎穿刺",
+    "神經傳導及肌電圖檢查",
+    "緊急安排骨頭掃描",
+    "監測血氧濃度及肺活量"
+   ],
+   "answer": 2,
+   "why": [
+    "需要。",
+    "需要。",
+    "**最不需要（本題答案）**。",
+    "需要。"
+   ],
+   "explain": "考點：GBS 急診檢查。"
+  },
+  {
+   "id": "demyelinating-pns-fc10",
+   "type": "single",
+   "tag": "慢性發炎性去髓鞘多發性神經病變（CIDP）",
+   "sec": 4,
+   "source": "FC 91 年",
+   "stem": "下列關於慢性發炎性去髓鞘性神經病變之敘述，何者錯誤？",
+   "options": [
+    "常規腦脊髓液檢查所見皆正常",
+    "呈兩側對稱性之運動及感覺異常",
+    "常呈緩慢發作，但也可見到急性發作之病例",
+    "類固醇治療有益"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。蛋白升高。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：CIDP。"
+  },
+  {
+   "id": "demyelinating-pns-fc11",
+   "type": "single",
+   "tag": "Charcot-Marie-Tooth 病",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "有關 Charcot-Marie-Tooth disease 的敘述，下列何者正確？",
+   "options": [
+    "屬於體染色體隱性遺傳",
+    "可見高弓足以及手內在肌肉萎縮",
+    "臨床表現主要為自主神經功能障礙",
+    "感覺缺失是最早出現的症狀且比肢體肌肉萎縮更明顯"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。CMT1 顯性。",
+    "**正確**。",
+    "錯。",
+    "錯。很少抱怨麻。"
+   ],
+   "explain": "考點：CMT。"
+  },
+  {
+   "id": "demyelinating-pns-fc12",
+   "type": "single",
+   "tag": "Charcot-Marie-Tooth 病",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "下列何者為最常見之遺傳性運動感覺神經病變？",
+   "options": [
+    "CMT1A",
+    "CMT2A",
+    "CMTX",
+    "CMT2D"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。PMP22 重複。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：最常見遺傳性神經病變。"
+  },
+  {
+   "id": "demyelinating-pns-n01",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 105 年）GBS 病人約多少比例有前驅感染？",
+   "options": [
+    "約 2/3（60–70%）",
+    "約 10%",
+    "約 30%",
+    "100%",
+    "幾乎沒有"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。呼吸道或腸胃道感染後 1–3 週。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：C. jejuni。"
+  },
+  {
+   "id": "demyelinating-pns-n02",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "眼肌麻痺、運動失調、反射消失，肢體不無力。哪種抗體 > 90% 陽性？",
+   "options": [
+    "抗 GQ1b",
+    "抗 AQP4",
+    "抗 MuSK",
+    "抗 GM1",
+    "抗 AChR"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Miller Fisher。",
+    "錯。NMOSD。",
+    "錯。MG。",
+    "錯。AMAN。",
+    "錯。MG。"
+   ],
+   "explain": "考點：GBS 分型。"
+  },
+  {
+   "id": "demyelinating-pns-n03",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "GBS 的 CSF 典型表現？",
+   "options": [
+    "蛋白細胞解離（蛋白高、白血球正常）",
+    "白血球很高、糖低",
+    "寡株帶",
+    "完全正常不會變",
+    "大量嗜酸性球"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。第一週末才上升。",
+    "錯。",
+    "錯。MS。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：白血球增多 → 想 HIV、CMV。"
+  },
+  {
+   "id": "demyelinating-pns-n04",
+   "type": "single",
+   "tag": "慢性發炎性去髓鞘多發性神經病變（CIDP）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "對稱運動感覺異常進展超過 8 週，CSF 蛋白升高、傳導阻斷。最可能與治療？",
+   "options": [
+    "CIDP；類固醇、IVIG、PLEX",
+    "GBS；類固醇無效",
+    "CMT；無藥",
+    "ALS；riluzole",
+    "MG；pyridostigmine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。4 週內到頂點。",
+    "錯。均勻變慢、遺傳。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：慢性版 GBS。"
+  },
+  {
+   "id": "demyelinating-pns-n05",
+   "type": "single",
+   "tag": "Charcot-Marie-Tooth 病",
+   "sec": 5,
+   "source": "自編",
+   "stem": "CMT1 的神經傳導？",
+   "options": [
+    "均勻變慢（< 38 m/s）",
+    "不均勻變慢、傳導阻斷",
+    "完全正常",
+    "只有波幅下降",
+    "遞減反應"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。後天去髓鞘。",
+    "錯。",
+    "錯。CMT2 軸突型。",
+    "錯。"
+   ],
+   "explain": "考點：遺傳 vs 後天去髓鞘。"
+  },
+  {
+   "id": "demyelinating-pns-n06",
+   "type": "single",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "GBS 病人早期就有明顯膀胱障礙與感覺平面。應考慮？",
+   "options": [
+    "脊髓病變",
+    "典型 GBS",
+    "CIDP",
+    "CMT",
+    "MG"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：GBS 紅旗。"
+  },
+  {
+   "id": "demyelinating-pns-f01",
+   "type": "flash",
+   "tag": "周邊神經病變總論",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "軸突 vs 去髓鞘？",
+   "back": "軸突：振幅低；去髓鞘：速度慢、潛時長；後天（GBS、CIDP）不均勻＋傳導阻斷；遺傳（CMT1）均勻。"
+  },
+  {
+   "id": "demyelinating-pns-f02",
+   "type": "flash",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "GBS 表現？",
+   "back": "感染後 1–3 週（C. jejuni）；快速、對稱、上行；反射消失；雙側顏面；自律神經；呼吸衰竭；4 週內到頂；Miller Fisher 抗 GQ1b。"
+  },
+  {
+   "id": "demyelinating-pns-f03",
+   "type": "flash",
+   "tag": "Guillain-Barré 症候群",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "GBS 治療？",
+   "back": "CSF 蛋白細胞解離（早期可正常）；**IVIG 或 PLEX**（相當、不合併）；**類固醇無效**；監測肺活量；85% 恢復。"
+  },
+  {
+   "id": "demyelinating-pns-f04",
+   "type": "flash",
+   "tag": "慢性發炎性去髓鞘多發性神經病變（CIDP）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "CIDP？",
+   "back": "> 8 週、階梯或復發；感覺較 GBS 明顯；CSF 蛋白↑；洋蔥球；**類固醇有效**、IVIG、PLEX。"
+  },
+  {
+   "id": "demyelinating-pns-f05",
+   "type": "flash",
+   "tag": "Charcot-Marie-Tooth 病",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "CMT？",
+   "back": "CMT1A PMP22 重複（顯性、最常見）；高弓足、倒香檳酒瓶腿；很少抱怨麻；支架、無藥。"
+  }
+ ]
+}

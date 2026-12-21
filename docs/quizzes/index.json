@@ -1209,6 +1209,50 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "als-electrodiagnosis",
+   "note": "als-electrodiagnosis",
+   "title": "ALS & Electrodiagnosis：肌萎縮側索硬化症、運動神經元疾病與神經電生理檢查",
+   "counts": {
+    "fc": 10,
+    "single": 17,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "nmj-muscle",
+   "note": "nmj-muscle",
+   "title": "NMJ & Muscle：重症肌無力、肌肉失養症、肌炎與週期性麻痺",
+   "counts": {
+    "fc": 30,
+    "single": 36,
+    "case": 0,
+    "flash": 6
+   }
+  },
+  {
+   "id": "demyelinating-cns",
+   "note": "demyelinating-cns",
+   "title": "Demyelinating Disease (一)：多發性硬化症、視神經脊髓炎與 ADEM",
+   "counts": {
+    "fc": 24,
+    "single": 30,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "demyelinating-pns",
+   "note": "demyelinating-pns",
+   "title": "Demyelinating Disease (二)：Guillain-Barré、CIDP 與 Charcot-Marie-Tooth",
+   "counts": {
+    "fc": 11,
+    "single": 17,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }
