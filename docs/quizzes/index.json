@@ -1275,6 +1275,39 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "brain-tumor",
+   "note": "brain-tumor",
+   "title": "Brain Tumor：腦膜瘤、膠質瘤、中樞神經淋巴瘤、腦轉移與神經皮膚症候群",
+   "counts": {
+    "fc": 15,
+    "single": 17,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "metabolic-nutritional-neuro",
+   "note": "metabolic-nutritional-neuro",
+   "title": "Metabolic & Nutritional：滲透壓去髓鞘、Wernicke、B12 缺乏與糖尿病神經病變",
+   "counts": {
+    "fc": 19,
+    "single": 20,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "neuroimaging",
+   "note": "neuroimaging",
+   "title": "Neuroimaging：CT 與 MRI 序列、梗塞與出血影像判讀",
+   "counts": {
+    "fc": 24,
+    "single": 26,
+    "case": 0,
+    "flash": 3
+   }
   }
  ]
 }

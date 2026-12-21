@@ -1,0 +1,629 @@
+{
+ "id": "neuroimaging",
+ "note": "neuroimaging",
+ "title": "Neuroimaging：CT 與 MRI 序列、梗塞與出血影像判讀",
+ "version": 1,
+ "questions": [
+  {
+   "id": "neuroimaging-fc1",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "下列有關腦梗塞的影像，何者錯誤？",
+   "options": [
+    "通常 12 小時內的頭部 CT 看不到明顯變化",
+    "兩週左右的 CT 或 MRI 注射顯影劑後可能有顯影加強",
+    "CT 比 MRI 更容易偵測腦梗塞後的出血性轉化",
+    "DWI 上偵測到的異常可持續兩週左右"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。MRI 對出血性轉化較敏感。",
+    "正確。"
+   ],
+   "explain": "考點：梗塞影像演變。"
+  },
+  {
+   "id": "neuroimaging-fc2",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "下列何種 MRI 序列對偵測梗塞數分鐘後產生的細胞毒性水腫最敏感？",
+   "options": [
+    "T1",
+    "T2",
+    "FLAIR",
+    "DWI"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：DWI 數分鐘內就亮。"
+  },
+  {
+   "id": "neuroimaging-fc3",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "MRI 對接近大腦皮質或腦室旁的梗塞，下列何種序列可提供最高敏感度將病灶突顯出來？",
+   "options": [
+    "T1",
+    "T2",
+    "FLAIR",
+    "SWI"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。把水的訊號減去。",
+    "錯。"
+   ],
+   "explain": "考點：FLAIR。"
+  },
+  {
+   "id": "neuroimaging-fc4",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "目前偵測早期腦梗塞，最敏銳的影像檢查是？",
+   "options": [
+    "DWI",
+    "T2 MRI",
+    "CT",
+    "T1 MRI"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：早期梗塞。"
+  },
+  {
+   "id": "neuroimaging-fc5",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 101 年",
+   "stem": "55 歲李先生右側運動失調、右臉及左側身體感覺異常、口齒不清、吞嚥障礙、右側 Horner 症候群，影像學檢查最可能是？",
+   "options": [
+    "T2 軸切 MRI：延腦外側病灶",
+    "CT：左大腦病變",
+    "CT：蜘蛛膜下腔出血",
+    "DWI 軸切 MRI：右基底核出血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Wallenberg。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：延腦外側症候群。"
+  },
+  {
+   "id": "neuroimaging-fc6",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 97 年",
+   "stem": "75 歲李老太太因中風住院，懷疑腦幹中風，最佳的影像檢查為？",
+   "options": [
+    "血管攝影",
+    "SPECT",
+    "CT",
+    "MRI"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。腦幹是 CT 盲點。",
+    "**正確**。"
+   ],
+   "explain": "考點：腦幹病灶。"
+  },
+  {
+   "id": "neuroimaging-fc7",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 93 年",
+   "stem": "選擇 CT 與常規 MRI 的考慮，何者最正確？（選項 OCR 部分不清，依詳解整理）",
+   "options": [
+    "MRI 對腦幹病變的診斷較佳",
+    "CT 對出血的診斷力較差",
+    "MRI 對頭骨病灶有較佳診斷力",
+    "CT 不適於曾以金屬夾治療動脈瘤的患者"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。出血在 CT 很清楚。",
+    "錯。骨頭 CT 較清楚。",
+    "錯。顧慮是 MRI。"
+   ],
+   "explain": "考點：CT vs MRI。"
+  },
+  {
+   "id": "neuroimaging-fc8",
+   "type": "single",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "84 歲伍爺爺突發頭痛及行動不便送急診，神經內科主治醫師認為是出血性中風，最合適的檢查？",
+   "options": [
+    "血管攝影",
+    "CT",
+    "MRI",
+    "transcranial Doppler"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：出血先 CT。"
+  },
+  {
+   "id": "neuroimaging-fc9",
+   "type": "single",
+   "tag": "梗塞的判讀與血管分布",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "66 歲女性有高血壓及心律不整，突然無法言語及右側肢體無力，之後意識逐漸昏迷；CT 見左側大腦半球外側大範圍低密度。最可能出問題的血管？",
+   "options": [
+    "左內頸動脈",
+    "左前大腦動脈",
+    "左中大腦動脈",
+    "左後大腦動脈"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：失語＋右側無力＋意識惡化 → 左 MCA 大範圍梗塞。"
+  },
+  {
+   "id": "neuroimaging-fc10",
+   "type": "single",
+   "tag": "梗塞的判讀與血管分布",
+   "sec": 2,
+   "source": "FC 97 年",
+   "stem": "58 歲女性兩天來講話困難、吞嚥困難、步態輕微不穩；MRI 延腦外側在 FLAIR 與 DWI 都呈高訊號。最可能的診斷？",
+   "options": [
+    "multiple sclerosis",
+    "pyramidal syndrome",
+    "wallerian degeneration",
+    "Wallenberg syndrome"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。FLAIR 亮＝有病灶；DWI 亮＝新梗塞。"
+   ],
+   "explain": "考點：Wallenberg。"
+  },
+  {
+   "id": "neuroimaging-fc11",
+   "type": "single",
+   "tag": "梗塞的判讀與血管分布",
+   "sec": 2,
+   "source": "FC 94 年",
+   "stem": "70 歲男性突然左側肢體無力，第三天 MRI T2 高訊號涵蓋側腦室前角以前、兩角之間、後角以後。病變屬於哪條血管灌流？",
+   "options": [
+    "內頸動脈",
+    "中大腦動脈",
+    "前大腦動脈",
+    "後大腦動脈"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ACA＋MCA 都受影響 → ICA。 FC 詳解：T2 亮的地方在側腦室前角以前、兩角之間、後角以後都可看見 → ICA。"
+  },
+  {
+   "id": "neuroimaging-fc12",
+   "type": "single",
+   "tag": "多發病灶與環狀顯影的鑑別",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "70 歲肺癌女性右腳無力，D-dimer 16 mg/L；MRI 雙側皮質下多處 FLAIR 與 DWI 高訊號，顯影後沒有結節或環狀增強。最可能的原因？",
+   "options": [
+    "多發性腦轉移",
+    "肺結核感染",
+    "PRES",
+    "多發性腦梗塞"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。癌症相關高凝。"
+   ],
+   "explain": "考點：多發 DWI 高訊號、無環狀顯影。"
+  },
+  {
+   "id": "neuroimaging-fc13",
+   "type": "single",
+   "tag": "多發病灶與環狀顯影的鑑別",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "50 歲男性左側肢體無力 2 週；MRI 如下圖（顯影 T1 環狀顯影、DWI 病灶中心高訊號）。最可能的診斷？",
+   "options": [
+    "GBM",
+    "細菌性膿瘍",
+    "轉移",
+    "多發性硬化症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。中心壞死 DWI 低。",
+    "**正確**。膿液 DWI 極高。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：環狀顯影鑑別。",
+   "img": [
+    {
+     "src": "figures/neuroimaging/h434-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "neuroimaging-fc14",
+   "type": "single",
+   "tag": "多發病灶與環狀顯影的鑑別",
+   "sec": 3,
+   "source": "FC 102 年",
+   "stem": "61 歲男性右側半身無力；FLAIR 見病灶周圍大片水腫，注射 Gd 後 T1 病灶明顯顯影。最適當的診斷？",
+   "options": [
+    "Acute MCA infarction with cytotoxic edema",
+    "Acute ACA infarction with cytotoxic edema",
+    "Metastasis with peripheral brain tissue edema",
+    "Subacute hematoma with peripheral brain tissue edema"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：顯影亮＋周圍水腫 → 轉移。"
+  },
+  {
+   "id": "neuroimaging-fc15",
+   "type": "single",
+   "tag": "多發病灶與環狀顯影的鑑別",
+   "sec": 3,
+   "source": "FC 100 年",
+   "stem": "65 歲女性十天來逐漸左側肢體無力、講話困難；顯影 CT 見環狀顯影病灶與周圍水腫。最可能的診斷？",
+   "options": [
+    "出血性梗塞",
+    "急性梗塞伴腦回狀顯影",
+    "轉移",
+    "高惡性度星狀細胞瘤"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：環狀顯影＋周圍水腫。"
+  },
+  {
+   "id": "neuroimaging-fc16",
+   "type": "single",
+   "tag": "多發病灶與環狀顯影的鑑別",
+   "sec": 3,
+   "source": "FC 96 年",
+   "stem": "42 歲男性近幾天嚴重頭痛、噁心、頸部僵硬；顯影 MRI 見右額葉大病灶、明顯環狀顯影、中心暗、周圍水腫。診斷？",
+   "options": [
+    "腦膿瘍",
+    "急性梗塞",
+    "吸收中的血塊",
+    "動脈瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。邊緣是含鐵血黃素黑圈。",
+    "錯。"
+   ],
+   "explain": "考點：頸僵＋環狀顯影。"
+  },
+  {
+   "id": "neuroimaging-fc17",
+   "type": "single",
+   "tag": "多發病灶與環狀顯影的鑑別",
+   "sec": 3,
+   "source": "FC 95 年",
+   "stem": "60 歲男性近一個月頭痛，顯影 CT 見多發顯影病灶與周圍水腫。最可能的診斷？",
+   "options": [
+    "惡性瘤轉移",
+    "動脈瘤",
+    "星狀細胞瘤",
+    "吸收中的血塊"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：多發病灶＋水腫 → 轉移。"
+  },
+  {
+   "id": "neuroimaging-fc19",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "50 歲男性突然右側肢體無力；未打藥 CT 見左基底核高密度出血，顯影 CT 血腫內出現小白點。其名稱及意義？",
+   "options": [
+    "spot sign；代表中風容易惡化且預後較差",
+    "lentiform nucleus sign；代表中風發生於基底核的小血管",
+    "dot sign；代表血管有阻塞，後續可能腦缺血",
+    "insula ribbon sign；代表先發生缺血性中風而後出血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。顯影劑外滲。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：spot sign。"
+  },
+  {
+   "id": "neuroimaging-fc20",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "70 歲高血壓男性晨間運動時突然失去意識倒地，CT 見基底池與腦溝高密度。最可能的診斷？",
+   "options": [
+    "腦室出血",
+    "蜘蛛膜下腔出血",
+    "基底動脈阻塞",
+    "內頸動脈阻塞"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：突然意識喪失。"
+  },
+  {
+   "id": "neuroimaging-fc21",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "72 歲男性突然昏倒，未打顯影劑 CT 見蜘蛛膜下腔瀰漫高密度。診斷？",
+   "options": [
+    "蜘蛛膜下腔出血",
+    "硬腦膜外血腫",
+    "急性腦梗塞",
+    "硬腦膜下血腫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SAH。"
+  },
+  {
+   "id": "neuroimaging-fc22",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "FC 97 年",
+   "stem": "約 60 歲女性路倒、意識不清；CT 見視丘高密度出血延伸入腦室。最適當的診斷？",
+   "options": [
+    "Hypertensive hemorrhage with extension into the ventricle",
+    "Contusion hemorrhage and traumatic IVH",
+    "Ruptured aneurysm with ICH and IVH",
+    "Ruptured AVM with ICH and IVH"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。視丘出血延伸入腦室。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：高血壓好發處。"
+  },
+  {
+   "id": "neuroimaging-fc23",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "FC 95 年",
+   "stem": "56 歲男性突然劇烈頭痛、送急診時已昏迷；CT 見腦脊液空間被血充滿。這種型態的自發性顱內出血最常見的原因？",
+   "options": [
+    "出血傾向（白血病、肝硬化、抗凝劑）",
+    "原有 AVM 破裂",
+    "原有動脈瘤破裂",
+    "高出血傾向的腦瘤出血"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。約 85%。",
+    "錯。"
+   ],
+   "explain": "考點：SAH 最常見原因。 FC 詳解：約 85%）。"
+  },
+  {
+   "id": "neuroimaging-fc24",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "FC 94 年",
+   "stem": "46 歲男性晚餐時突然頭痛，CT 與 CTA 如下圖。造成此病症最常見的原因？",
+   "options": [
+    "外傷",
+    "使用抗凝血劑",
+    "動靜脈畸型",
+    "顱內小動脈瘤"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：無外傷 SAH → 動脈瘤。",
+   "img": [
+    {
+     "src": "figures/neuroimaging/h434-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "neuroimaging-fc25",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "FC 94 年",
+   "stem": "56 歲男性腦內出血，CT 見殼核高密度血腫。最可能的病因？",
+   "options": [
+    "腫瘤出血",
+    "先天性血管疾病",
+    "動脈瘤出血",
+    "高血壓性出血性中風"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：殼核 ICH。"
+  },
+  {
+   "id": "neuroimaging-n01",
+   "type": "single",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "自編",
+   "stem": "（改寫自 FC 91 年）超急性或急性期出血在 MRI T2 的表現？",
+   "options": [
+    "低訊號（脫氧血紅素順磁性）",
+    "高訊號",
+    "與梗塞相同",
+    "完全看不到",
+    "只在 DWI 可見"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。梗塞、腦炎、膿瘍才是 T2 高。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：出血 MRI 演變。"
+  },
+  {
+   "id": "neuroimaging-i01",
+   "type": "single",
+   "tag": "梗塞的判讀與血管分布",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖急性左側無力，未打藥 CT 右 MCA 高密度、CTA 右 MCA 近端中斷。意義？",
+   "options": [
+    "右 MCA 阻塞，考慮取栓",
+    "右側 SAH",
+    "腦膿瘍",
+    "腫瘤",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。hyperdense MCA sign。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CT 灌流、CTA。",
+   "img": [
+    {
+     "src": "figures/neuroimaging/h434-2.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "neuroimaging-f01",
+   "type": "flash",
+   "tag": "CT 與 MRI 序列基本功",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "CT vs MRI？",
+   "back": "出血先 CT；**DWI 最早**；FLAIR 看皮質、腦室旁；腦幹看 MRI；MRI 對出血性轉化較敏感。"
+  },
+  {
+   "id": "neuroimaging-f02",
+   "type": "flash",
+   "tag": "多發病灶與環狀顯影的鑑別",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "環狀顯影？",
+   "back": "膿瘍 DWI 亮；腫瘤／轉移中心 DWI 暗；多發＋水腫 → 轉移；癌症＋多發 DWI 亮 → 高凝梗塞。"
+  },
+  {
+   "id": "neuroimaging-f03",
+   "type": "flash",
+   "tag": "顱內出血的影像",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "出血影像？",
+   "back": "spot sign = 持續出血；SAH 最常見動脈瘤；殼核、視丘 → 高血壓；急性出血 T2 低。"
+  }
+ ]
+}

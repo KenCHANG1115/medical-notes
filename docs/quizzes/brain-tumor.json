@@ -1,0 +1,449 @@
+{
+ "id": "brain-tumor",
+ "note": "brain-tumor",
+ "title": "Brain Tumor：腦膜瘤、膠質瘤、中樞神經淋巴瘤、腦轉移與神經皮膚症候群",
+ "version": 1,
+ "questions": [
+  {
+   "id": "brain-tumor-fc1",
+   "type": "single",
+   "tag": "總論",
+   "sec": 1,
+   "source": "FC 100 年",
+   "stem": "最常見的原發性腦瘤是？",
+   "options": [
+    "動脈瘤",
+    "腦下垂體腫瘤",
+    "神經膠質瘤",
+    "聽神經瘤"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確（本題選項中）**。",
+    "錯。"
+   ],
+   "explain": "考點：本題選項沒有腦膜瘤；FC 113 年與 Harrison 都說腦膜瘤是成人最常見的原發性顱內腫瘤。 FC 詳解：膠質瘤是成人最常見的原發性腦腫瘤。但 FC 113 年題與 Harrison 都說腦膜瘤最常見（本題選項沒有腦膜瘤），見 §總論的 📌 框。"
+  },
+  {
+   "id": "brain-tumor-fc2",
+   "type": "single",
+   "tag": "總論",
+   "sec": 1,
+   "source": "FC 102 年",
+   "stem": "鑑別復發性星狀細胞瘤與放射治療後的腦部壞死，最好的檢查是？",
+   "options": [
+    "CT",
+    "MRI",
+    "PET",
+    "SPECT"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。腫瘤高代謝、壞死低代謝。",
+    "錯。"
+   ],
+   "explain": "考點：復發 vs 放射線壞死。"
+  },
+  {
+   "id": "brain-tumor-fc3",
+   "type": "single",
+   "tag": "腦膜瘤（Meningioma）",
+   "sec": 2,
+   "source": "FC 114 年",
+   "stem": "關於腦膜瘤的影像特徵，下列敘述何者錯誤？",
+   "options": [
+    "腫瘤通常會貼著硬腦膜生長",
+    "腫瘤包圍大血管時通常不會造成血管狹窄",
+    "腫瘤細胞有可能會侵犯附近的骨頭",
+    "打完顯影劑以後通常有很好的顯影加強現象"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。可能造成狹窄、阻塞。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：腦膜瘤影像。"
+  },
+  {
+   "id": "brain-tumor-fc4",
+   "type": "single",
+   "tag": "腦膜瘤（Meningioma）",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "關於腦膜瘤的敘述，下列何者錯誤？",
+   "options": [
+    "是第二常見的原發性顱內腫瘤",
+    "發生機會隨年齡增加而增加",
+    "女性發生率比男性高",
+    "可能發生在脊髓硬腦膜"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。是最常見。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：腦膜瘤。"
+  },
+  {
+   "id": "brain-tumor-fc6",
+   "type": "single",
+   "tag": "腦膜瘤（Meningioma）",
+   "sec": 2,
+   "source": "FC 97 年",
+   "stem": "60 歲女性近一個月來頭痛，注射顯影劑後的 MRI 如下圖。病灶的診斷是？",
+   "options": [
+    "腦膜瘤",
+    "上矢狀竇之血管擴張",
+    "星狀細胞瘤",
+    "寡樹突膠質細胞瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。貼著硬腦膜、顯影強。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腦膜瘤。",
+   "img": [
+    {
+     "src": "figures/brain-tumor/h95-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "brain-tumor-fc8",
+   "type": "single",
+   "tag": "膠質瘤與室管膜瘤",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "高惡性度與低惡性度神經膠質瘤的臨床病症相比較，下列何者錯誤？",
+   "options": [
+    "高惡性度較可能發生認知功能障礙",
+    "高惡性度較可能發生單側上下肢無力",
+    "高惡性度較可能發生失語症",
+    "高惡性度較可能發生癲癇發作"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。低惡性度較常癲癇。"
+   ],
+   "explain": "考點：膠質瘤。"
+  },
+  {
+   "id": "brain-tumor-fc9",
+   "type": "single",
+   "tag": "原發性中樞神經淋巴瘤（PCNSL）",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "腦部原發性淋巴瘤的治療方式中，下列何者最不適當？",
+   "options": [
+    "外科手術",
+    "類固醇",
+    "放射治療",
+    "化學療法"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：PCNSL 對化放療反應佳。"
+  },
+  {
+   "id": "brain-tumor-fc10",
+   "type": "single",
+   "tag": "原發性中樞神經淋巴瘤（PCNSL）",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "愛滋病毒感染和器官移植後長期接受免疫抑制劑治療的病人，會增加下列何種腦腫瘤的罹患率？",
+   "options": [
+    "原發性中樞神經淋巴瘤",
+    "腦膜瘤",
+    "室管膜瘤",
+    "顱咽管瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：免疫低下 → PCNSL。"
+  },
+  {
+   "id": "brain-tumor-fc11",
+   "type": "single",
+   "tag": "原發性中樞神經淋巴瘤（PCNSL）",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "下列何種腦腫瘤使用皮質類固醇治療後，雖然會減輕腦水腫，但也會使腫瘤消退而影響正確的組織學診斷？",
+   "options": [
+    "多形性膠質母細胞瘤",
+    "室管膜瘤",
+    "顱咽管瘤",
+    "原發性中樞神經淋巴瘤"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：類固醇會讓 PCNSL 消退、影響切片。"
+  },
+  {
+   "id": "brain-tumor-fc12",
+   "type": "single",
+   "tag": "轉移性腦瘤",
+   "sec": 5,
+   "source": "FC 114 年",
+   "stem": "關於中樞神經系統惡性腫瘤轉移的敘述，下列何者最不恰當？",
+   "options": [
+    "最常發生腦轉移的是肺癌與乳癌",
+    "最常發生腦膜轉移的是淋巴癌",
+    "攝護腺癌與乳癌易轉移至硬腦膜",
+    "腦部最常發生轉移的部位是灰白質交界"
+   ],
+   "answer": 1,
+   "why": [
+    "恰當。",
+    "**最不恰當（本題答案）**。乳癌、肺癌、黑色素瘤。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：腦膜轉移。"
+  },
+  {
+   "id": "brain-tumor-fc13",
+   "type": "single",
+   "tag": "轉移性腦瘤",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "關於轉移性腦瘤的影像表現，下列敘述何者錯誤？",
+   "options": [
+    "若無出血，在未注射顯影劑的 CT 通常是低密度病灶",
+    "在 CT 和 MRI 注射顯影劑後通常呈現顯影加強",
+    "在成人的後顱窩腦實質病灶，最不可能是轉移性腦瘤",
+    "若是單一性，可能和原發性腦腫瘤無法區分"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。小腦是轉移常見部位。",
+    "正確。"
+   ],
+   "explain": "考點：轉移性腦瘤影像。"
+  },
+  {
+   "id": "brain-tumor-fc14",
+   "type": "single",
+   "tag": "神經皮膚症候群（Phakomatoses）",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "下列有關結節性硬化症的臨床表現，何者正確？",
+   "options": [
+    "臉上出現葡萄酒色斑",
+    "雙側額葉出現腦膜瘤",
+    "眼眶周圍出現 heliotrope 徵兆",
+    "在腦部出現室管膜下巨細胞星狀細胞瘤"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。Sturge-Weber。",
+    "錯。",
+    "錯。皮肌炎。",
+    "**正確**。SEGA。"
+   ],
+   "explain": "考點：結節性硬化症。"
+  },
+  {
+   "id": "brain-tumor-fc15",
+   "type": "single",
+   "tag": "神經皮膚症候群（Phakomatoses）",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "32 歲女性有癲癇、心智遲緩病史，未注射顯影劑的 CT 見腦室周圍多顆高密度小結節與腦室邊緣突出病灶。最可能的診斷？",
+   "options": [
+    "結節硬化症",
+    "NF1",
+    "NF2",
+    "von Hippel-Lindau"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。室管膜下結節＋SEGA。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TSC。"
+  },
+  {
+   "id": "brain-tumor-fc16",
+   "type": "single",
+   "tag": "神經皮膚症候群（Phakomatoses）",
+   "sec": 6,
+   "source": "FC 102 年",
+   "stem": "33 歲男性輕微智能不足、抽搐，CT 見腦室周圍多發鈣化結節。最適當的診斷？",
+   "options": [
+    "gliomatosis",
+    "multiple sclerosis",
+    "tuberous sclerosis",
+    "heterotopia of gray matter"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：TSC 體染色體顯性、多發鈣化。 FC 詳解：TSC 為體染色體顯性；智能障礙與癲癇；臉部血管纖維瘤、甲周纖維瘤、脫色斑、鯊魚皮斑、視網膜錯構瘤、皮質結節、室管膜下結節、SEGA、腎 AML；CT 可見多發鈣化。"
+  },
+  {
+   "id": "brain-tumor-fc17",
+   "type": "single",
+   "tag": "神經皮膚症候群（Phakomatoses）",
+   "sec": 6,
+   "source": "FC 91 年",
+   "stem": "臉部兩頰出現 adenomas of Pringle，是下列何種疾病的特徵？",
+   "options": [
+    "neurofibromatosis",
+    "tuberous sclerosis",
+    "Sturge-Weber syndrome",
+    "von Hippel-Lindau disease"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。adenoma sebaceum。",
+    "錯。葡萄酒色斑。",
+    "錯。"
+   ],
+   "explain": "考點：Pringle。"
+  },
+  {
+   "id": "brain-tumor-i01",
+   "type": "single",
+   "tag": "原發性中樞神經淋巴瘤（PCNSL）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖愛滋病人雙側額葉大型顯影病灶。切片前「應避免」？",
+   "options": [
+    "先給類固醇",
+    "腰椎穿刺看細胞學",
+    "驗 HIV",
+    "腦部 MRI",
+    "立體定位切片"
+   ],
+   "answer": 0,
+   "why": [
+    "**應避免（本題答案）**。會使淋巴瘤消退、影響診斷。",
+    "可。",
+    "可。",
+    "可。",
+    "可。"
+   ],
+   "explain": "考點：PCNSL。",
+   "img": [
+    {
+     "src": "figures/brain-tumor/h95-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "brain-tumor-i02",
+   "type": "single",
+   "tag": "轉移性腦瘤",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖肺癌病人右額葉與右小腦多發顯影病灶。最常見的腦轉移部位？",
+   "options": [
+    "灰白質交界",
+    "腦室內",
+    "腦幹",
+    "脊髓",
+    "硬腦膜外"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肺癌、乳癌最常腦轉移。",
+   "img": [
+    {
+     "src": "figures/brain-tumor/h95-7.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "brain-tumor-f01",
+   "type": "flash",
+   "tag": "總論",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "腦瘤總論？",
+   "back": "成人最常見原發是腦膜瘤；復發 vs 放射壞死 → PET。"
+  },
+  {
+   "id": "brain-tumor-f02",
+   "type": "flash",
+   "tag": "腦膜瘤（Meningioma）",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "腦膜瘤？",
+   "back": "貼硬腦膜、顯影強、可侵骨、可包血管造成狹窄；女性、年齡增加；可在脊髓。"
+  },
+  {
+   "id": "brain-tumor-f03",
+   "type": "flash",
+   "tag": "膠質瘤與室管膜瘤",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "膠質瘤？",
+   "back": "低惡性度較常癲癇；高惡性度認知、無力、失語。"
+  },
+  {
+   "id": "brain-tumor-f04",
+   "type": "flash",
+   "tag": "原發性中樞神經淋巴瘤（PCNSL）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PCNSL？",
+   "back": "HIV、移植；類固醇會讓腫瘤消退 → 切片前避免；化放療，不手術。"
+  },
+  {
+   "id": "brain-tumor-f05",
+   "type": "flash",
+   "tag": "神經皮膚症候群（Phakomatoses）",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "神經皮膚？",
+   "back": "**TSC**：SEGA、室管膜下結節、adenoma sebaceum、顯性；Sturge-Weber 葡萄酒斑；NF2 雙側聽神經瘤。"
+  }
+ ]
+}

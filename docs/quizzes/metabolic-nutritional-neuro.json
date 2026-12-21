@@ -1,0 +1,486 @@
+{
+ "id": "metabolic-nutritional-neuro",
+ "note": "metabolic-nutritional-neuro",
+ "title": "Metabolic & Nutritional：滲透壓去髓鞘、Wernicke、B12 缺乏與糖尿病神經病變",
+ "version": 1,
+ "questions": [
+  {
+   "id": "metabolic-nutritional-neuro-fc1",
+   "type": "single",
+   "tag": "滲透壓去髓鞘症候群（ODS／CPM）",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "45 歲女性為減重與避免高血壓，2 個月只吃極度少鹽少糖的餐點，因全身無力被送醫，Na 117；醫師緊急用 3% 食鹽水，6 小時內升到 137，病人出現神經學症狀。下列何者正確？",
+   "options": [
+    "鈉過低有癲癇危險，補充速度越快越濃越好",
+    "太快的鈉補充容易導致橋腦中央髓鞘溶解症",
+    "CPM 症狀通常在補鈉 2 週後產生",
+    "CPM 只會發生在橋腦的白質"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。約 2–6 天。",
+    "錯。可有橋腦外病灶。"
+   ],
+   "explain": "考點：滲透壓去髓鞘症候群。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc2",
+   "type": "single",
+   "tag": "滲透壓去髓鞘症候群（ODS／CPM）",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "48 歲輕度厭食症女性因嗜睡和全身無力送急診，Na 114；緩慢給予 3% NaCl，2 天後 Na 135，意識恢復、無力改善；再 3 天後突然四肢全癱、吞嚥與構音障礙、半昏迷。最可能的併發症？",
+   "options": [
+    "腦下垂體中風",
+    "急性多發性神經炎",
+    "中央橋腦髓鞘溶解症",
+    "多發性硬化症急性復發"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。先改善、數天後惡化。",
+    "錯。"
+   ],
+   "explain": "考點：CPM 雙相病程。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc3",
+   "type": "single",
+   "tag": "滲透壓去髓鞘症候群（ODS／CPM）",
+   "sec": 1,
+   "source": "FC 97 年",
+   "stem": "64 歲女性長期食慾不振，意識清楚但全身無力，Na 110；給 3% NaCl 持續 12 小時後 Na 132，此時病患可能發生什麼？",
+   "options": [
+    "急性肺水腫",
+    "急性腎衰竭",
+    "致命性心律不整",
+    "昏迷及四肢癱瘓"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。鈉上升太快。"
+   ],
+   "explain": "考點：CPM。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc4",
+   "type": "single",
+   "tag": "Thiamine（B1）缺乏",
+   "sec": 2,
+   "source": "FC 97 年",
+   "stem": "57 歲男性由女兒送至急診，衣衫襤褸、步態不穩、面無表情不回答問題；女兒說他每天酗酒不太進食，最近視力漸差。急診第一步處置應為？",
+   "options": [
+    "靜脈注射含葡萄糖輸液",
+    "會診神經內科醫師",
+    "靜脈注射 MgSO4",
+    "靜脈注射 thiamine，再給予靜脈輸液"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。先給糖會誘發 Wernicke。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：thiamine 先於葡萄糖。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc5",
+   "type": "single",
+   "tag": "Thiamine（B1）缺乏",
+   "sec": 2,
+   "source": "FC 93 年",
+   "stem": "45 歲男性數十年酗酒史，兩天來記憶缺失、凝視麻痺及虛構。最適當的治療？",
+   "options": [
+    "靜脈注射葡萄糖",
+    "靜脈注射 thiamine",
+    "靜脈注射 diazepam",
+    "靜脈注射類固醇"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Wernicke-Korsakoff。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc6",
+   "type": "single",
+   "tag": "B12 缺乏",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "63 歲病人漸進性痙攣步態，振動覺及位置覺喪失但痛溫覺正常；膝反射增強但踝反射減弱。最可能的診斷？",
+   "options": [
+    "肌萎縮性側索硬化",
+    "後脊髓動脈症候群",
+    "亞急性合併退化症",
+    "慢性脫髓鞘多發性神經病變"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。無感覺異常。",
+    "錯。",
+    "**正確**。後索＋錐體束＋周邊神經。",
+    "錯。"
+   ],
+   "explain": "考點：亞急性合併退化。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc7",
+   "type": "single",
+   "tag": "B12 缺乏",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "65 歲女性素食者，漸進性步態不穩 6 個月，血中 B12 偏低；膝反射和踝反射增強、Babinski 陽性，下肢振動覺和位置覺受損，神經傳導檢查出現周圍神經病變。最可能的診斷？",
+   "options": [
+    "前額葉腦中風",
+    "中腦中風",
+    "梅毒脊髓症",
+    "亞急性聯合變性"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。素食、B12 低。"
+   ],
+   "explain": "考點：SCD。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc8",
+   "type": "single",
+   "tag": "B12 缺乏",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "65 歲李先生，1 年前記憶力明顯減退，走路不穩、晚上常跌倒；兩腳無力、下肢肌腱反射下降、Babinski 陽性；雙腳本體感覺與音叉震動感消失，但針刺感正常；無家族史、未接觸化學溶劑或中藥；5 年前全胃切除。下列哪項檢查對診斷最有幫助？",
+   "options": [
+    "腦電圖",
+    "血中維他命 B12 濃度",
+    "腦部 CT 或 MRI",
+    "腦脊髓液檢查"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。全胃切除 → 缺內在因子。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：B12。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc9",
+   "type": "single",
+   "tag": "B12 缺乏",
+   "sec": 3,
+   "source": "FC 101 年",
+   "stem": "下列有關維生素缺乏引起之神經系統疾病的敘述，何者錯誤？",
+   "options": [
+    "亞急性聯合退化症是缺乏維生素 B12",
+    "Korsakoff 症候群是缺乏維生素 B1",
+    "神經性腳氣病是缺乏維生素 B 群",
+    "抗結核藥物 INH 之相關神經病變是缺乏維生素 B1"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。INH 是缺 B6。"
+   ],
+   "explain": "考點：維生素缺乏。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc10",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "關於軸突缺失與去髓鞘引起之神經病變的比較，下列敘述何者最恰當？",
+   "options": [
+    "去髓鞘神經病變時常造成早期肌肉萎縮",
+    "兩者均以近端肌肉無力表現",
+    "糖尿病神經病變可以出現軸突缺失和去髓鞘的神經病理變化",
+    "急性軸突缺失神經病變通常可同時觀察到去髓鞘的病理變化"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。軸突型萎縮較早。",
+    "錯。",
+    "**正確**。混合型。",
+    "錯。"
+   ],
+   "explain": "考點：軸突 vs 去髓鞘。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc11",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "下列有關糖尿病神經病變之敘述，何者錯誤？",
+   "options": [
+    "遠端對稱性以感覺為主的多發性神經病變最為常見",
+    "糖尿病患者之死亡率與大纖維神經病變密切相關",
+    "動眼神經病變為常見的糖尿病性顱神經病變",
+    "第一型糖尿病患者神經病變與高血糖密切相關"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。與死亡率相關的是自主神經病變。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：糖尿病神經病變。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc12",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "有關糖尿病多發性神經病變之敘述，下列何者錯誤？",
+   "options": [
+    "糖尿病是造成多發性神經病變最常見原因",
+    "最常見表現為慢性、漸進性且對稱侵犯遠端下肢足部感覺神經",
+    "病患常主訴足部及下肢麻、刺痛",
+    "足部潰爛相當罕見"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。"
+   ],
+   "explain": "考點：足部潰爛常見。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc13",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "一般臨床診療中，造成多發性神經病變最常見的原因？",
+   "options": [
+    "慢性酒精中毒",
+    "鉛中毒",
+    "糖尿病",
+    "尿毒症"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：多發性神經病變最常見原因。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc14",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "72 歲陳老太太糖尿病 10 年，規則服藥，飯前血糖約 180；近 3 個月逐漸手掌無力不靈活，晚上常因肢體末端灼熱感無法入睡。下列何者最不可能出現？",
+   "options": [
+    "肌腱反射低下",
+    "姿勢性低血壓",
+    "手掌肌肉萎縮",
+    "Babinski 大腳趾背伸反應"
+   ],
+   "answer": 3,
+   "why": [
+    "可能。",
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。UMN 徵象。"
+   ],
+   "explain": "考點：糖尿病神經病變是 LMN。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc15",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 101 年",
+   "stem": "下列何種神經病變較不可能是糖尿病所導致？",
+   "options": [
+    "Autonomic neuropathy",
+    "Distal sensory neuropathy",
+    "Cranial nerve palsy",
+    "Polyradiculoneuropathy"
+   ],
+   "answer": 3,
+   "why": [
+    "可能。",
+    "可能。",
+    "可能。",
+    "**較不可能（FC 答案）**。"
+   ],
+   "explain": "考點：FC：polyradiculoneuropathy 最常見是 GBS；但 Harrison 列有糖尿病神經根神經叢病變。 FC 詳解：polyradiculoneuropathy 最常見的是 GBS。但 Harrison 列有糖尿病神經根神經叢病變，見 §糖尿病神經病變的 📌 框。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc16",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 97 年",
+   "stem": "糖尿病引起的神經病變以何者最常見？",
+   "options": [
+    "第三對腦神經病變",
+    "多發單一神經病變",
+    "遠端性多發神經病變",
+    "自主神經病變"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。從雙下肢遠端開始。",
+    "錯。"
+   ],
+   "explain": "考點：長度依賴。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc17",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 95 年",
+   "stem": "糖尿病所造成之周邊神經病變不可能出現何種症狀？",
+   "options": [
+    "肌腱反射增強",
+    "振動及關節位置感覺消失",
+    "近端肌肉無力及萎縮",
+    "自主神經症狀"
+   ],
+   "answer": 0,
+   "why": [
+    "**不可能（本題答案）**。LMN 病變反射減弱。",
+    "可能。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：糖尿病神經病變。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc18",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 94 年",
+   "stem": "下列關於糖尿病多發性神經病變，何者錯誤？",
+   "options": [
+    "常先以感覺症狀為主",
+    "常先影響小的神經纖維",
+    "神經傳導檢查正常即可排除此診斷",
+    "一旦出現，即使嚴格控制血糖也常是不可逆的變化"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。小纖維時 NCV 可正常。",
+    "正確。"
+   ],
+   "explain": "考點：小纖維神經病變。 FC 詳解：非對稱性糖尿病神經病變才較可逆。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-fc19",
+   "type": "single",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "FC 92 年",
+   "stem": "下列有關糖尿病性神經病變的敘述，哪一個是正確的？",
+   "options": [
+    "糖尿病引起的動眼神經麻痺都會有瞳孔放大",
+    "糖尿病性神經病變不會侵犯自主神經系統",
+    "服用維生素 B 群可防止神經病變的產生",
+    "微細血管病變是引起動眼神經麻痺的原因"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。瞳孔不受影響。",
+    "錯。會。",
+    "錯。只有控制血糖能預防。",
+    "**正確**。"
+   ],
+   "explain": "考點：糖尿病動眼神經麻痺。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-n01",
+   "type": "single",
+   "tag": "Thiamine（B1）缺乏",
+   "sec": 2,
+   "source": "自編",
+   "stem": "Wernicke 腦病變的典型三徵？",
+   "options": [
+    "意識混亂、眼肌麻痺（凝視麻痺）、運動失調",
+    "發燒、頭痛、頸僵",
+    "失語、偏癱、偏盲",
+    "舞蹈症、失智、精神症狀",
+    "靜止顫抖、僵硬、動作慢"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：thiamine 缺乏。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-f01",
+   "type": "flash",
+   "tag": "滲透壓去髓鞘症候群（ODS／CPM）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "ODS／CPM？",
+   "back": "低血鈉矯正太快；補鈉後約 2–6 天；四肢癱、吞嚥構音、閉鎖；可有橋腦外病灶。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-f02",
+   "type": "flash",
+   "tag": "Thiamine（B1）缺乏",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Wernicke-Korsakoff？",
+   "back": "酗酒、營養不良；意識混亂、眼肌麻痺、失調；虛構；**先 thiamine 再葡萄糖**。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-f03",
+   "type": "flash",
+   "tag": "B12 缺乏",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "SCD？",
+   "back": "B12：後索＋錐體束＋周邊神經；反射可增強或減弱、Babinski；全胃切除、素食。"
+  },
+  {
+   "id": "metabolic-nutritional-neuro-f04",
+   "type": "flash",
+   "tag": "糖尿病神經病變",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "糖尿病神經病變？",
+   "back": "最常見遠端對稱感覺型；死亡率與自主神經病變相關；小纖維 NCV 可正常；動眼神經麻痺瞳孔正常（微血管）。"
+  }
+ ]
+}
