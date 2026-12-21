@@ -1176,6 +1176,39 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "dementia",
+   "note": "dementia",
+   "title": "Dementia：阿茲海默症、路易氏體、血管性、常壓性水腦與譫妄",
+   "counts": {
+    "fc": 33,
+    "single": 40,
+    "case": 0,
+    "flash": 6
+   }
+  },
+  {
+   "id": "parkinsonism",
+   "note": "parkinsonism",
+   "title": "Parkinsonism：巴金森氏病、非典型巴金森與震顫鑑別",
+   "counts": {
+    "fc": 20,
+    "single": 26,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "hyperkinetic-movement-disorders",
+   "note": "hyperkinetic-movement-disorders",
+   "title": "Hyperkinetic Movement Disorders：舞蹈症、Wilson 病與遺傳性運動失調",
+   "counts": {
+    "fc": 18,
+    "single": 23,
+    "case": 0,
+    "flash": 5
+   }
   }
  ]
 }

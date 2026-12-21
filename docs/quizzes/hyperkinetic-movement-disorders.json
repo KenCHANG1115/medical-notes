@@ -1,0 +1,581 @@
+{
+ "id": "hyperkinetic-movement-disorders",
+ "note": "hyperkinetic-movement-disorders",
+ "title": "Hyperkinetic Movement Disorders：舞蹈症、Wilson 病與遺傳性運動失調",
+ "version": 1,
+ "questions": [
+  {
+   "id": "hyperkinetic-movement-disorders-fc1",
+   "type": "single",
+   "tag": "分類與可治療的原因",
+   "sec": 1,
+   "source": "FC 93 年",
+   "stem": "下列何種神經系統疾病以基底核的功能異常為最主要表現方式？",
+   "options": [
+    "Pick's disease",
+    "Wilson's disease",
+    "Charcot-Marie-Tooth disease",
+    "Friedreich's ataxia"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。額顳葉。",
+    "**正確**。",
+    "錯。周邊神經。",
+    "錯。脊髓與小腦路徑。"
+   ],
+   "explain": "考點：以基底核為主的遺傳病。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc2",
+   "type": "single",
+   "tag": "亨丁頓舞蹈症",
+   "sec": 2,
+   "source": "FC 114 年",
+   "stem": "45 歲女性，六年前開始情緒不穩、常易怒煩躁；一年後動作變得笨拙且容易跌倒；再過兩年雙腿出現不自主、小幅度、無規律性扭動，之後持續惡化並延伸至上肢、軀幹及頭頸部，前已無法行走，同時也出現記憶衰退。病人父親於 40 歲時有類似症狀。最可能罹患：",
+   "options": [
+    "亨丁頓氏病",
+    "額顳葉失智症",
+    "威爾森氏病",
+    "第六型小腦脊髓共濟失調症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。顯性、精神症狀先、舞蹈症、認知退化。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：亨丁頓。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc3",
+   "type": "single",
+   "tag": "亨丁頓舞蹈症",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "王小姐 40 歲，三年前開始出現不自主的動作如擠眉弄眼、扮鬼臉、聳肩、抬手或扭腰等，在身體各部位出現，且愈來愈頻繁。一年前記憶力衰退、常打錯字。她的父親在 48 歲時也出現類似症狀，55 歲時自殺死亡。最可能的診斷：",
+   "options": [
+    "脊髓小腦共濟失調症",
+    "巴金森氏病",
+    "亨丁頓氏病",
+    "肌萎縮性側索硬化"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：舞蹈症＋認知＋自殺家族史。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc4",
+   "type": "single",
+   "tag": "亨丁頓舞蹈症",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "陳小姐 25 歲，二年前開始左手不自主甩動，接著右手、臉部及雙腳都會發生不自主動作（擠眉弄眼、聳肩、扮鬼臉、彈指或舉腿等），最後在身體各部位都出現，且愈來愈頻繁。一年前記憶力減低、常打錯字。她的母親在 48 歲時也出現類似症狀，55 歲時自殺身亡。理學檢查正常，但智力減低且易怒。最可能的診斷：",
+   "options": [
+    "亨丁頓舞蹈症",
+    "席登罕氏舞蹈症",
+    "甲狀腺亢進舞蹈症",
+    "中風性半邊舞蹈症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。兒童、風濕熱。",
+    "錯。",
+    "錯。老人單側。"
+   ],
+   "explain": "考點：亨丁頓三大症狀。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc5",
+   "type": "single",
+   "tag": "亨丁頓舞蹈症",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "關於亨丁頓舞蹈症之敘述，下列何者錯誤？",
+   "options": [
+    "可能在動作症狀出現前 15 年，便能看到尾核萎縮",
+    "隨著病程進行，舞蹈症的嚴重程度會逐漸加重",
+    "認知功能的退化，主要在執行功能",
+    "年輕發病的病人可能以巴金森症候群表現"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。晚期舞蹈症減少、改成僵硬。",
+    "正確。",
+    "正確。Westphal 型。"
+   ],
+   "explain": "考點：亨丁頓病程。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc6",
+   "type": "single",
+   "tag": "亨丁頓舞蹈症",
+   "sec": 2,
+   "source": "FC 101 年",
+   "stem": "下列有關典型的亨丁頓氏舞蹈症的敘述，何者錯誤？",
+   "options": [
+    "豆狀核萎縮",
+    "中年出現失智或類似精神分裂病的症狀",
+    "側腦室變小",
+    "有些病患的運動障礙為僵硬型（rigid）"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。側腦室變大。",
+    "正確。"
+   ],
+   "explain": "考點：尾核萎縮。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc7",
+   "type": "single",
+   "tag": "其他舞蹈症",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "吳小妹國小六年級，7 天前右手突然發生不自主的亂動，無法拿筷子吃飯；雙手平舉時整隻手臂一直舞動不停無法控制，但右手力量無減弱、感覺無異常，理學檢查有心雜音，ESR 升高。最可能的診斷：",
+   "options": [
+    "亨丁頓舞蹈症",
+    "席登罕氏舞蹈症",
+    "中風性半邊舞蹈症",
+    "甲狀腺亢進舞蹈症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。心雜音、ESR 升高。",
+    "錯。老人。",
+    "錯。無法解釋心雜音。"
+   ],
+   "explain": "考點：Sydenham 舞蹈症。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc8",
+   "type": "single",
+   "tag": "其他舞蹈症",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "國小六年級女童急性右手舞蹈樣動作，理學檢查有心雜音、ESR 升高，懷疑 Sydenham 舞蹈症。最有診斷價值的檢查是？",
+   "options": [
+    "腦部 MRI",
+    "腦波",
+    "抗鏈球菌溶血素 O 抗體 ASLO",
+    "腦脊髓液"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。通常正常。",
+    "錯。無特異性。",
+    "**正確**。",
+    "錯。無特異性。"
+   ],
+   "explain": "考點：證明近期鏈球菌感染。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc9",
+   "type": "single",
+   "tag": "其他舞蹈症",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "下列哪一個神經遺傳性疾病不會合併有棘紅血球（acanthocyte）？",
+   "options": [
+    "Wilson disease",
+    "abetalipoproteinemia",
+    "McLeod syndrome",
+    "Hallervorden-Spatz disease"
+   ],
+   "answer": 0,
+   "why": [
+    "**不會（本題答案）**。",
+    "會。最經典。",
+    "會。X 性聯。",
+    "會（部分 PKAN）。"
+   ],
+   "explain": "考點：棘紅血球。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc10",
+   "type": "single",
+   "tag": "Wilson 病",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "對於威爾森氏病之敘述，下列何者錯誤？",
+   "options": [
+    "是一種體染色體隱性遺傳疾病，因 ATP7B 基因突變導致",
+    "常見的神經學異常包括精神症狀、巴金森氏症、說話及吞嚥困難、肌張力不全、姿態性顫抖和步態異常等",
+    "因體內銅離子代謝異常，患者血液中 ceruloplasmin 的濃度通常高於正常值",
+    "治療可用排銅藥物（如 penicillamine）或抑制銅離子吸收（如 zinc sulphate）"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。ceruloplasmin 偏低。",
+    "正確。"
+   ],
+   "explain": "考點：Wilson 病。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc11",
+   "type": "single",
+   "tag": "Wilson 病",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "下列有關威爾森氏病的敘述，何者正確？",
+   "options": [
+    "體染色體顯性遺傳，致病基因是 ATP7B",
+    "和鐵離子代謝相關的疾病",
+    "常出現肝硬化及角膜周邊有所謂的 Kayser-Fleischer rings 棕綠色環",
+    "可以用 penicillin 來治療"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。隱性。",
+    "錯。銅。",
+    "**正確**。",
+    "錯。penicillamine。"
+   ],
+   "explain": "考點：KF 環。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc12",
+   "type": "single",
+   "tag": "Wilson 病",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "下列關於威爾森氏病治療的敘述，何者正確？",
+   "options": [
+    "D-penicillamine 最常見副作用是會產生多發性神經病變",
+    "在整個療程中，飲食可以不必忌諱高含銅食物",
+    "所有的病人都會在開始治療後惡化",
+    "若因 D-penicillamine 副作用而無法服用的患者可改用 trientine"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。骨髓抑制、肝腎毒性。",
+    "錯。",
+    "錯。只有部分神經型。",
+    "**正確**。"
+   ],
+   "explain": "考點：Wilson 治療。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc13",
+   "type": "single",
+   "tag": "Wilson 病",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "18 歲男性，近年來漸次出現肢體顫抖、步態不穩、構音障礙，學業成績退步、情緒不穩定。檢查發現眼角膜有棕綠色沉澱，上肢有拍翅樣顫抖（wing-beating tremor）及肌張力異常的姿勢。最可能的診斷：",
+   "options": [
+    "舞蹈棘紅血球症",
+    "席登罕氏舞蹈症",
+    "多發性硬化症",
+    "威爾森氏症"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。KF 環、拍翅樣顫抖。"
+   ],
+   "explain": "考點：Wilson 神經表現。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc14",
+   "type": "single",
+   "tag": "Wilson 病",
+   "sec": 4,
+   "source": "FC 95 年",
+   "stem": "18 歲男性兩年來有漸行性的動作性手抖、僵硬、手指徐動症、說話有點不清晰，無家族史。肝功能不正常，腹部超音波顯示肝硬化。目前對診斷最有幫忙的檢查為：",
+   "options": [
+    "血液中銅及藍胞漿素（ceruloplasmin）之濃度",
+    "血液中維生素 B1 濃度",
+    "基因測試",
+    "血液中氨（ammonia）的濃度"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：巴金森＋肝硬化 → Wilson。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc15",
+   "type": "single",
+   "tag": "三核苷酸重複與遺傳性運動失調",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "下列何種遺傳疾病的致病突變不是三核苷酸重複序列擴增？",
+   "options": [
+    "亨丁頓氏病",
+    "第二型小腦脊髓共濟失調症",
+    "威爾森氏病",
+    "第三型小腦脊髓共濟失調症"
+   ],
+   "answer": 2,
+   "why": [
+    "是。CAG。",
+    "是。",
+    "**不是（本題答案）**。ATP7B 點突變。",
+    "是。"
+   ],
+   "explain": "考點：三核苷酸重複。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc16",
+   "type": "single",
+   "tag": "三核苷酸重複與遺傳性運動失調",
+   "sec": 5,
+   "source": "FC 102 年",
+   "stem": "下列何者不屬於三核苷酸重複異常？",
+   "options": [
+    "亨丁頓舞蹈症",
+    "第三型脊髓小腦共濟失調",
+    "甘迺迪病（Kennedy disease）",
+    "運動神經元疾病（motor neuron disease）"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：Kennedy 病是 CAG。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc17",
+   "type": "single",
+   "tag": "三核苷酸重複與遺傳性運動失調",
+   "sec": 5,
+   "source": "FC 114 年",
+   "stem": "30 歲女性持柺杖至神經科門診，近一年來走路不穩愈來愈明顯，說話也口齒不清。身體診察發現眼動緩慢且有眼震、肢體測距不準、肌腱反射異常增強，她的父親及祖母也有類似症狀。最可能的診斷：",
+   "options": [
+    "脊髓小腦共濟失調",
+    "威爾森氏病",
+    "巴金森氏病",
+    "庫賈氏病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。好發更早。",
+    "錯。",
+    "錯。非家族遺傳。"
+   ],
+   "explain": "考點：SCA。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-fc18",
+   "type": "single",
+   "tag": "三核苷酸重複與遺傳性運動失調",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "下列有關脊髓小腦共濟失調症的敘述，何者正確？",
+   "options": [
+    "有些是體染色體顯性遺傳、有些是隱性遺傳、有些則是偶發性的",
+    "造成 SCA 的基因突變只有三核苷酸重複延長的型態",
+    "三核苷酸重複延長的位置只出現在編碼位置",
+    "巴金森氏症候群主要是因為丘腦的異常而導致，不會有小腦共濟失調的現象"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。SCA10 是五核苷酸。",
+    "錯。SCA8、SCA12 在非轉譯區。",
+    "錯。"
+   ],
+   "explain": "考點：SCA 遺傳。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-i01",
+   "type": "single",
+   "tag": "亨丁頓舞蹈症",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下圖 MRI 側腦室擴大、尾核萎縮，最可能的疾病與遺傳？",
+   "options": [
+    "亨丁頓，第 4 對 CAG 重複、體染色體顯性",
+    "Wilson，ATP7B 隱性",
+    "Friedreich，GAA 重複",
+    "NPH",
+    "SCA3"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。遺傳早現尤其自父親。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：亨丁頓。",
+   "img": [
+    {
+     "src": "figures/hyperkinetic/h447-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-i02",
+   "type": "single",
+   "tag": "Wilson 病",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下圖角膜周邊棕綠色環，最可能的疾病？",
+   "options": [
+    "Wilson 病",
+    "亨丁頓",
+    "Sydenham",
+    "神經棘紅血球症",
+    "PSP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。KF 環，有神經症狀者約 95%。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：銅沉積在 Descemet 膜。",
+   "img": [
+    {
+     "src": "figures/hyperkinetic/h427-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-n01",
+   "type": "single",
+   "tag": "其他舞蹈症",
+   "sec": 3,
+   "source": "自編",
+   "stem": "老年糖尿病人突發單側肢體大幅度甩動。最可能的病灶？",
+   "options": [
+    "對側 STN",
+    "同側小腦",
+    "對側枕葉",
+    "脊髓",
+    "周邊神經"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。半身芭蕾舞症，數週到數月緩解。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ballism。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-n02",
+   "type": "single",
+   "tag": "三核苷酸重複與遺傳性運動失調",
+   "sec": 5,
+   "source": "自編",
+   "stem": "Friedreich 運動失調的特徵？",
+   "options": [
+    "深部反射消失但 Babinski (+)、心肌病變",
+    "反射增強、無 Babinski",
+    "顯性遺傳",
+    "CAG 重複",
+    "只有肝病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。GAA 重複、隱性。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：遺傳性運動失調。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-n03",
+   "type": "single",
+   "tag": "分類與可治療的原因",
+   "sec": 1,
+   "source": "自編",
+   "stem": "下列何者是過動性動作障礙最常見的全身性病因？",
+   "options": [
+    "SLE",
+    "甲狀腺低下",
+    "維生素 C 缺乏",
+    "貧血",
+    "高血鉀"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。甲亢才會。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：可治療的過動。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-f01",
+   "type": "flash",
+   "tag": "分類與可治療的原因",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "過動分類？",
+   "back": "舞蹈（快、不規則）、芭蕾（近端甩、單側）、徐動（慢遠端）、肌張力不全（扭轉）、肌躍（< 100 ms）、抽動（可壓抑）。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-f02",
+   "type": "flash",
+   "tag": "亨丁頓舞蹈症",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "亨丁頓？",
+   "back": "顯性、第 4 對 CAG > 40、早現（父）；精神先 → 舞蹈 → 執行功能；晚期僵硬；尾核萎縮 → 側腦室大。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-f03",
+   "type": "flash",
+   "tag": "其他舞蹈症",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Sydenham？",
+   "back": "風濕熱、5–15 歲女、可延遲數月、心雜音、ESR；**ASLO**；自限。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-f04",
+   "type": "flash",
+   "tag": "Wilson 病",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Wilson？",
+   "back": "隱性 ATP7B（13）；年輕巴金森＋肝病；KF 環；**ceruloplasmin↓、尿銅↑**；penicillamine、trientine、鋅；不是三核苷酸重複。"
+  },
+  {
+   "id": "hyperkinetic-movement-disorders-f05",
+   "type": "flash",
+   "tag": "三核苷酸重複與遺傳性運動失調",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "重複疾病？",
+   "back": "CAG：亨丁頓、SCA1/2/3/6/7/17、Kennedy；GAA：Friedreich；Wilson、ALS 不是；SCA3 最常見。"
+  }
+ ]
+}

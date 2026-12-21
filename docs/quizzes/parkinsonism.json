@@ -1,0 +1,655 @@
+{
+ "id": "parkinsonism",
+ "note": "parkinsonism",
+ "title": "Parkinsonism：巴金森氏病、非典型巴金森與震顫鑑別",
+ "version": 1,
+ "questions": [
+  {
+   "id": "parkinsonism-fc1",
+   "type": "single",
+   "tag": "基底核迴路與 dopamine–ACh 平衡",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "因為一氧化碳中毒造成的巴金森症候群（parkinsonism），病灶位置常發生在：",
+   "options": [
+    "尾核 caudate",
+    "殼部 putamen",
+    "蒼白球 globus pallidus",
+    "黑質 substantia nigra"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。蒼白球對缺氧特別敏感。",
+    "錯。"
+   ],
+   "explain": "考點：CO、錳中毒。"
+  },
+  {
+   "id": "parkinsonism-fc2",
+   "type": "single",
+   "tag": "PD 的病理與臨床表現",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "關於巴金森氏症候群（parkinsonian syndrome）的敘述，下列何者錯誤？",
+   "options": [
+    "後天的巴金森氏症成因包含藥物、水腦、缺氧性腦病變、腦炎後遺症、一氧化碳中毒、腦中風等",
+    "常見的 Parkinson-plus syndrome 包含 CBD、MSA 及 PSP",
+    "巴金森氏病是最常見的神經退化性動作障礙疾病，主要症狀為顫抖、動作遲緩、肢體僵硬及姿勢不穩",
+    "巴金森氏病是運動障礙疾病，不會有非動作相關症狀"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。非動作症狀很常見。"
+   ],
+   "explain": "考點：嗅覺、便秘、RBD、憂鬱、失智。"
+  },
+  {
+   "id": "parkinsonism-fc3",
+   "type": "single",
+   "tag": "PD 的病理與臨床表現",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "60 歲男性，一年前右手拇指及食指出現顫抖；寫字不如以前靈活、字越寫越小，走路時右手不太擺動，但仍可以用鋤頭整地種菜，感覺功能正常。最近半年右腳比較僵硬、臉部表情較少。最可能的診斷？",
+   "options": [
+    "半身肌張力不全 hemidystonia",
+    "脊髓小腦共濟失調症",
+    "巴金森氏病",
+    "原發性顫抖 essential tremor"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。靜止性顫抖、小字症、表情少。",
+    "錯。姿勢性動作性。"
+   ],
+   "explain": "考點：TRAP、單側開始。"
+  },
+  {
+   "id": "parkinsonism-fc5",
+   "type": "single",
+   "tag": "PD 的病理與臨床表現",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "下列有關帕金森氏症的敘述，何者錯誤？",
+   "options": [
+    "和大腦黑質裡多巴胺受體（dopaminergic receptor）數量減少有關",
+    "造成原因也包括中樞神經感染或藥物濫用引發的腦病變",
+    "症狀包括意向性顫抖 intention tremor、肢體僵硬及動作遲緩等",
+    "即使藥物治療，神經退化仍是會持續進行"
+   ],
+   "answer": 2,
+   "why": [
+    "正確（FC 原答）。",
+    "正確。",
+    "**錯誤（本題答案）**。PD 是靜止性顫抖。",
+    "正確。"
+   ],
+   "explain": "考點：意向性顫抖是小腦。"
+  },
+  {
+   "id": "parkinsonism-fc6",
+   "type": "single",
+   "tag": "什麼時候「不像 PD」",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "59 歲女性，出現漸進性行動遲緩、左側肢體動作笨拙。如果這個病人是罹患巴金森氏病，最不可能出現下列何種症狀？",
+   "options": [
+    "靜坐時左手震顫",
+    "走路時左上肢擺動減少",
+    "左側肢體出現僵硬強直",
+    "左側上肢出現辨距障礙 dysmetria"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**最不可能（本題答案）**。考慮 MSA。"
+   ],
+   "explain": "考點：PD 紅旗。"
+  },
+  {
+   "id": "parkinsonism-fc7",
+   "type": "single",
+   "tag": "什麼時候「不像 PD」",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "當病人出現下列哪一個症狀，比較有可能不是原發性的巴金森氏病？",
+   "options": [
+    "嗅覺減退 hyposmia",
+    "不寧腳症候群 restless legs syndrome",
+    "皮質性感覺喪失 cortical sensory loss",
+    "快速動眼期睡眠行為異常 RBD"
+   ],
+   "answer": 2,
+   "why": [
+    "可見於 PD。",
+    "可見於 PD。",
+    "**不像 PD（本題答案）**。想 CBD。",
+    "可見於 PD。"
+   ],
+   "explain": "考點：嗅覺、RLS、RBD 不是紅旗。"
+  },
+  {
+   "id": "parkinsonism-fc8",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "關於巴金森氏病之治療，下列何者錯誤？",
+   "options": [
+    "左多巴 levodopa 是黃金治療準則，愈早使用大劑量對病患愈有利",
+    "多巴胺促效劑是治療選擇之一，尤其是對較年輕的患者",
+    "多巴胺促效劑可作用於不同類型之 dopamine receptors",
+    "對口服藥物藥效波動大的患者，可考慮視丘下核（STN）刺激術"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。用最低有效劑量。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：levodopa 運動併發症與劑量相關。"
+  },
+  {
+   "id": "parkinsonism-fc9",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "一位 55 歲男性巴金森氏病病人，在服用多巴胺促效劑之後，出現病態賭博的症狀，最可能是哪一種神經傳導素接受體被過度刺激的結果？",
+   "options": [
+    "D1 多巴胺接受體",
+    "D2 多巴胺接受體",
+    "D3 多巴胺接受體",
+    "5-HT 接受體"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。邊緣系統、獎賞。",
+    "錯。"
+   ],
+   "explain": "考點：衝動控制障礙。"
+  },
+  {
+   "id": "parkinsonism-fc10",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "巴金森氏病人服用左多巴者，會比服用多巴胺促效劑者容易出現下列何種副作用？",
+   "options": [
+    "異動症 dyskinesia",
+    "肢體水腫",
+    "幻覺",
+    "衝動控制失調"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。agonist 較常見。",
+    "錯。agonist 較常見。",
+    "錯。agonist 較常見。"
+   ],
+   "explain": "考點：levodopa vs agonist。"
+  },
+  {
+   "id": "parkinsonism-fc11",
+   "type": "single",
+   "tag": "晚期",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "當巴金森氏病病人在晚期開始出現運動阻滯（motor block）時，進行下列何種運動比較不受影響？",
+   "options": [
+    "上樓梯",
+    "在狹窄的走廊步行",
+    "過馬路",
+    "進出電梯門"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。樓梯橫線是視覺提示。",
+    "錯。",
+    "錯。時間壓力。",
+    "錯。門口。"
+   ],
+   "explain": "考點：凍僵。"
+  },
+  {
+   "id": "parkinsonism-fc12",
+   "type": "single",
+   "tag": "晚期",
+   "sec": 5,
+   "source": "FC 99 年",
+   "stem": "當帕金森氏病人在晚期開始出現運動阻滯時，進行下列何種動作比較不受影響？",
+   "options": [
+    "上樓梯",
+    "走平地",
+    "過旋轉門",
+    "進出電梯門"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：外在視覺提示。"
+  },
+  {
+   "id": "parkinsonism-fc13",
+   "type": "single",
+   "tag": "晚期",
+   "sec": 5,
+   "source": "FC 100 年",
+   "stem": "李先生三年前因行動緩慢、面容僵硬，在某醫學中心服藥治療，每餐一顆、一天三次，有不錯的療效。最近突發全身僵硬、無法移動，持續約一個半小時。醫師把藥量改為每次半顆、每天四次，情況獲得改善。下列推論何者正確？",
+   "options": [
+    "帕金森氏症及 L-dopa",
+    "Benedikt 症候群及 aspirin",
+    "Jacksonian seizure 及 phenytoin",
+    "Guillain-Barré 症候群及維生素 B1"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。on-off → 小劑量多次。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：藥效波動。"
+  },
+  {
+   "id": "parkinsonism-fc14",
+   "type": "single",
+   "tag": "非典型巴金森",
+   "sec": 6,
+   "source": "FC 114 年",
+   "stem": "53 歲男性至神經科門診，近一年來動作遲緩、僵硬，頭部總是向後仰，眼睛轉動緩慢，無法自主性往下看，家人觀察到他最近時常往後跌倒。最可能的診斷？",
+   "options": [
+    "巴金森氏病",
+    "多重系統萎縮症 MSA",
+    "進行性上眼神經核麻痺症 PSP",
+    "路易氏體失智症 DLB"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。向下看困難、早期往後跌。",
+    "錯。"
+   ],
+   "explain": "考點：PSP。"
+  },
+  {
+   "id": "parkinsonism-fc15",
+   "type": "single",
+   "tag": "非典型巴金森",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "59 歲男性因為姿勢性低血壓暈倒多次，同時還有動作遲緩、步態不穩及性功能障礙，腦部 MRI 如下圖。最可能的診斷？",
+   "options": [
+    "行為變異型額顳葉失智症",
+    "阿茲海默氏病",
+    "多重系統萎縮症",
+    "進行性上眼神經核麻痺症"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：自主神經＋巴金森＋小腦。",
+   "img": [
+    {
+     "src": "figures/parkinson/h451-6.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "parkinsonism-fc16",
+   "type": "single",
+   "tag": "非典型巴金森",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "50 歲男性，自 1 年前開始左手做動作時會出現不自主的抽動，半年後左側肢體動作開始變得不靈活，並且合併智力衰退。神經檢查出現肌躍症及肌張力不全，左手對針刺激特別敏感，但若讓他用左手摸硬幣或鑰匙，病人無法辨識，且常抱怨自己的左手像外星人的手。最可能的診斷？",
+   "options": [
+    "多發系統退化症 MSA",
+    "巴金森病",
+    "皮質基底核退化症 CBD",
+    "漸進性上核麻痺症 PSP"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。嚴重姿勢性低血壓。",
+    "錯。",
+    "**正確**。皮質感覺喪失、alien limb。",
+    "錯。通常對稱。"
+   ],
+   "explain": "考點：CBD。"
+  },
+  {
+   "id": "parkinsonism-fc17",
+   "type": "single",
+   "tag": "非典型巴金森",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "以巴金森症與自主神經障礙為主要表現的神經症候群為：",
+   "options": [
+    "肌躍-肌張力不全症",
+    "多發系統退化症 MSA",
+    "漸行性核上麻痺 PSP",
+    "皮質基底核退化症 CBD"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MSA。"
+  },
+  {
+   "id": "parkinsonism-fc18",
+   "type": "single",
+   "tag": "藥物引起的巴金森與其他錐體外症狀",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "一位 20 歲男性突然發生頸部僵硬的症狀，持續維持在奇怪的姿勢而很難轉動。無外傷，最近因為胃食道逆流服用 metoclopramide。此時最好的治療是給予：",
+   "options": [
+    "phenytoin",
+    "botulinum toxin",
+    "benztropine mesylate",
+    "haloperidol"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。會加重。"
+   ],
+   "explain": "考點：metoclopramide 急性肌張力不全。"
+  },
+  {
+   "id": "parkinsonism-fc19",
+   "type": "single",
+   "tag": "震顫鑑別",
+   "sec": 8,
+   "source": "FC 109 年",
+   "stem": "服用下列哪一種藥物之後，可能會出現兩手的顫抖，必須與本態性顫抖（essential tremor）做鑑別診斷？",
+   "options": [
+    "phenytoin",
+    "phenobarbital",
+    "valproic acid",
+    "carbamazepine"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。與劑量相關。",
+    "錯。"
+   ],
+   "explain": "考點：藥物性顫抖。"
+  },
+  {
+   "id": "parkinsonism-fc20",
+   "type": "single",
+   "tag": "震顫鑑別",
+   "sec": 8,
+   "source": "FC 105 年",
+   "stem": "劉太太 45 歲，最近四年雙手發抖相當嚴重，右手幾乎無法用湯匙喝湯或用筷子夾菜，無法寫字，左手也無法拿碗，然而她仍然可以提水桶到花園澆花。雙手發抖已將近 20 年，從右手開始，接著左手也發抖。她的父親也有類似長期雙手發抖現象，只是比較輕微，一位哥哥則有頭部顫抖。除此之外身體沒有其他異狀。最可能的診斷？",
+   "options": [
+    "全身性肌張力不全",
+    "脊髓小腦共濟失調症",
+    "巴金森病",
+    "原發性顫抖症 essential tremor"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。家族史、頭部顫抖、姿勢動作性。"
+   ],
+   "explain": "考點：原發性顫抖。"
+  },
+  {
+   "id": "parkinsonism-fc21",
+   "type": "single",
+   "tag": "震顫鑑別",
+   "sec": 8,
+   "source": "FC 105 年",
+   "stem": "45 歲女性雙手姿勢性與動作性顫抖近 20 年，父親與哥哥也有顫抖，診斷原發性顫抖症。下列治療藥物何者最有效？",
+   "options": [
+    "抗乙醯膽鹼藥物 anticholinergics",
+    "β 阻斷劑 β-blocker",
+    "左多巴 levodopa",
+    "clonazepam"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。propranolol。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ET 治療。"
+  },
+  {
+   "id": "parkinsonism-n01",
+   "type": "single",
+   "tag": "PD 的病理與臨床表現",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 111 年）典型原發性 PD 發病兩年內「最不會」出現？",
+   "options": [
+    "凍僵步態與早期跌倒",
+    "兩側不對稱的顫抖",
+    "動腦時顫抖加重",
+    "小字症",
+    "嗅覺減退"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不會（本題答案）**。晚期表現。",
+    "會。",
+    "會。",
+    "會。",
+    "會。"
+   ],
+   "explain": "考點：PD 紅旗。"
+  },
+  {
+   "id": "parkinsonism-i01",
+   "type": "single",
+   "tag": "基底核迴路與 dopamine–ACh 平衡",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖基底核迴路，PD 時哪些核放電增加？",
+   "options": [
+    "STN 與 GPi",
+    "紋狀體與視丘",
+    "SNc 與皮質",
+    "只有視丘",
+    "小腦齒狀核"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。過度抑制視丘 → 不動。",
+    "錯。",
+    "錯。SNc 退化。",
+    "錯。被抑制。",
+    "錯。"
+   ],
+   "explain": "考點：dopamine–ACh 平衡。",
+   "img": [
+    {
+     "src": "figures/parkinson/h446-5.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "parkinsonism-i02",
+   "type": "single",
+   "tag": "晚期",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖長期 levodopa 的運動反應變化，晚期的特徵？",
+   "options": [
+    "藥效短、on 時幾乎都伴異動症",
+    "藥效長、很少異動症",
+    "完全沒有 off",
+    "不需調整劑量",
+    "異動症只在 off 時"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。早期。",
+    "錯。",
+    "錯。",
+    "錯。多在藥效高峰。"
+   ],
+   "explain": "考點：wearing-off、peak-dose 異動症。",
+   "img": [
+    {
+     "src": "figures/parkinson/h446-6.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "parkinsonism-n02",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "唯一證實能減少異動症、又不加重巴金森的口服藥？",
+   "options": [
+    "amantadine",
+    "haloperidol",
+    "trihexyphenidyl",
+    "entacapone",
+    "selegiline"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。NMDA 拮抗。",
+    "錯。",
+    "錯。主要改善顫抖。",
+    "錯。延長 levodopa。",
+    "錯。"
+   ],
+   "explain": "考點：PD 藥物。"
+  },
+  {
+   "id": "parkinsonism-n03",
+   "type": "single",
+   "tag": "藥物引起的巴金森與其他錐體外症狀",
+   "sec": 7,
+   "source": "自編",
+   "stem": "服用抗精神病藥後高燒、僵硬、意識改變、CK 很高。處置？",
+   "options": [
+    "立即停藥、dantrolene、dopamine 類藥物",
+    "加量抗精神病藥",
+    "抗生素即可",
+    "benztropine 後繼續原藥",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。NMS。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PD 突然停 levodopa 也會誘發。"
+  },
+  {
+   "id": "parkinsonism-n04",
+   "type": "single",
+   "tag": "震顫鑑別",
+   "sec": 8,
+   "source": "自編",
+   "stem": "原發性顫抖與 PD 顫抖的區別？",
+   "options": [
+    "ET 姿勢動作性、喝酒改善、字變大",
+    "ET 靜止性",
+    "ET 小字症",
+    "ET 合併僵硬",
+    "ET 單側開始、levodopa 有效"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。PD。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：震顫鑑別。"
+  },
+  {
+   "id": "parkinsonism-f01",
+   "type": "flash",
+   "tag": "基底核迴路與 dopamine–ACh 平衡",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "基底核？",
+   "back": "SNc dopamine ↓ → STN、GPi ↑ → 視丘被抑制；ACh 相對過多；**CO、錳 → 蒼白球**。"
+  },
+  {
+   "id": "parkinsonism-f02",
+   "type": "flash",
+   "tag": "PD 的病理與臨床表現",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "PD 表現？",
+   "back": "**TRAP**：靜止 4–6 Hz、齒輪僵硬、動作遲緩小字、姿勢不穩；單側不對稱；非動作：嗅覺、便秘、RBD；凍僵跌倒是晚期。"
+  },
+  {
+   "id": "parkinsonism-f03",
+   "type": "flash",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PD 藥？",
+   "back": "levodopa＋DDC 最有效、最低有效劑量；agonist 年輕人、衝動控制（D3）；MAO-B、COMT 輔助；amantadine 減異動症；抗膽鹼老人避免。"
+  },
+  {
+   "id": "parkinsonism-f04",
+   "type": "flash",
+   "tag": "非典型巴金森",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "非典型巴金森？",
+   "back": "**MSA**：自主神經、hot cross bun；**PSP**：向下看難、往後跌、hummingbird；**CBD**：不對稱、皮質感覺、alien limb；**DLB**：1 年內失智。"
+  },
+  {
+   "id": "parkinsonism-f05",
+   "type": "flash",
+   "tag": "藥物引起的巴金森與其他錐體外症狀",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "藥物錐體外症狀？",
+   "back": "急性肌張力不全（數分鐘–天）→ benztropine；靜坐不能 → propranolol；遲發性異動症 → 逐步減、VMAT2；NMS → 停藥 dantrolene。"
+  }
+ ]
+}
