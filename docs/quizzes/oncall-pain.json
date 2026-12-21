@@ -1,0 +1,203 @@
+{
+ "id": "oncall-pain",
+ "note": "oncall-pain",
+ "title": "On Call: 疼痛控制（新的痛先找原因，再選止痛藥）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-pain-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "護理師說病人「新的、性質不同、突然加劇」的痛，要止痛藥。第一步？",
+   "options": [
+    "先到床邊找原因",
+    "直接開 morphine",
+    "開 PRN acetaminophen 就好",
+    "叫病人忍到早上",
+    "給安眠藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：新的痛 vs 已知的痛。"
+  },
+  {
+   "id": "oncall-pain-n02",
+   "type": "single",
+   "tag": "再評估、交班、常見錯誤",
+   "sec": 2,
+   "source": "自編",
+   "stem": "右小腿骨折打石膏，止痛後仍痛得要命、被動動腳趾就痛。最優先？",
+   "options": [
+    "懷疑腔室症候群：鬆開石膏、抬高到心臟高度、找骨科",
+    "加大 morphine",
+    "抬高到心臟以上很高",
+    "冰敷後明天再看",
+    "加 BZD"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。測壓、筋膜切開。",
+    "錯。不能只靠加藥。",
+    "錯。不要過高。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腔室症候群。"
+  },
+  {
+   "id": "oncall-pain-n03",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 1,
+   "source": "自編",
+   "stem": "開鴉片類時一定要同時開？",
+   "options": [
+    "軟便劑或瀉劑",
+    "BZD",
+    "Meperidine",
+    "NSAID",
+    "利尿劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。便秘幾乎一定發生。",
+    "錯。呼吸抑制。",
+    "錯。不建議常規用。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：鴉片類配套。"
+  },
+  {
+   "id": "oncall-pain-n04",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 1,
+   "source": "自編",
+   "stem": "鴉片類過量：呼吸 6 次/分、針尖瞳孔、叫不醒。處置？",
+   "options": [
+    "Naloxone 0.4–2 mg IV/IM，可重複並觀察再次抑制",
+    "Flumazenil",
+    "加大 morphine",
+    "等自然清醒",
+    "Atropine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。naloxone 作用比多數鴉片類短。",
+    "錯。那是 BZD。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：鴉片類過量。"
+  },
+  {
+   "id": "oncall-pain-n05",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 1,
+   "source": "自編",
+   "stem": "CKD、腸胃道出血風險高的病人輕度疼痛，首選？",
+   "options": [
+    "Acetaminophen",
+    "Ibuprofen",
+    "Ketorolac",
+    "Naproxen",
+    "Meperidine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。NSAID 避免腎差、出血。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：NSAID 禁忌。"
+  },
+  {
+   "id": "oncall-pain-n06",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 1,
+   "source": "自編",
+   "stem": "服用 SSRI 的病人給 tramadol 要注意？",
+   "options": [
+    "血清素症候群、降低癲癇閾值",
+    "高血鉀",
+    "低血糖",
+    "肝炎",
+    "高血壓急症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：tramadol。"
+  },
+  {
+   "id": "oncall-pain-n07",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 1,
+   "source": "自編",
+   "stem": "術後持續性疼痛最好的給藥方式？",
+   "options": [
+    "定時給藥＋突破性疼痛 PRN、多模式",
+    "只開 PRN",
+    "只用 meperidine",
+    "只靠 NSAID 大劑量",
+    "只開安眠藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。濃度穩定。",
+    "錯。濃度擺盪。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：定時＋多模式。"
+  },
+  {
+   "id": "oncall-pain-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "新的痛要想？",
+   "back": "胸痛（MI、剝離、PE）、腹痛（穿孔、缺血）、肢體（腔室症候群、缺血、DVT）、頭痛（出血）、背痛（脊髓壓迫）。"
+  },
+  {
+   "id": "oncall-pain-f02",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "止痛階梯？",
+   "back": "輕：acetaminophen、NSAID；中：ketorolac、tramadol、oxycodone；重：morphine、hydromorphone；神經痛：gabapentin、TCA、duloxetine；避免 meperidine。"
+  },
+  {
+   "id": "oncall-pain-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "鴉片類安全？",
+   "back": "老人、腎差從低劑量；監測呼吸、鎮靜、SpO₂；軟便劑；不併 BZD；過量 → naloxone。"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "oncall-hypotension",
+ "note": "oncall-hypotension",
+ "title": "On Call: 低血壓與休克（血壓掉了）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-hypotension-n01",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "阿嬤血壓 86/50，睡前吃了血壓藥和安眠藥，叫得醒、手腳溫暖、尿量好。處置？",
+   "options": [
+    "重量；暫停下一劑降壓藥與鎮靜劑、平躺、觀察",
+    "立即 norepinephrine",
+    "30 mL/kg 輸液",
+    "轉加護",
+    "插管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不是休克。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：先看灌流。"
+  },
+  {
+   "id": "oncall-hypotension-n02",
+   "type": "single",
+   "tag": "床邊評估：四種休克怎麼分",
+   "sec": 2,
+   "source": "自編",
+   "stem": "低血壓＋頸靜脈怒張＋肺部乾淨，最要想到？",
+   "options": [
+    "阻塞性休克（張力性氣胸、心包填塞、大塊肺栓塞）",
+    "低血容",
+    "敗血症早期",
+    "藥物",
+    "心因性肺水腫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。頸靜脈塌陷。",
+    "錯。",
+    "錯。",
+    "錯。肺部有囉音。"
+   ],
+   "explain": "考點：休克分類。"
+  },
+  {
+   "id": "oncall-hypotension-n03",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "長期吃 prednisolone、今天沒吃藥又嘔吐，血壓 74/40、Na 128、K 5.6、血糖 62。處置？",
+   "options": [
+    "先抽 cortisol，不等結果：hydrocortisone 100 mg IV → 200 mg/24 h、生理食鹽水",
+    "等 cortisol 報告再給",
+    "只給 norepinephrine",
+    "Furosemide",
+    "Fludrocortisone 口服"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。腎上腺危象。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腎上腺危象。"
+  },
+  {
+   "id": "oncall-hypotension-n04",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "心肌梗塞放完支架，血壓 82/56、喘、肺部囉音。處置？",
+   "options": [
+    "不要大量輸液；norepinephrine，低灌流加 dobutamine；心臟科",
+    "30 mL/kg 晶體液",
+    "Nitroglycerin 降前負荷",
+    "β 阻斷劑",
+    "觀察到早上"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。心因性休克。",
+    "錯。會肺水腫。",
+    "錯。低血壓禁。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：心因性休克。"
+  },
+  {
+   "id": "oncall-hypotension-n05",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "輸液後 MAP 仍 < 65，首選升壓劑？",
+   "options": [
+    "Norepinephrine",
+    "Dopamine",
+    "Phenylephrine",
+    "Vasopressin 單用",
+    "Dobutamine 單用"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。心律不整較多。",
+    "錯。",
+    "錯。",
+    "錯。是強心。"
+   ],
+   "explain": "考點：升壓劑。"
+  },
+  {
+   "id": "oncall-hypotension-n06",
+   "type": "single",
+   "tag": "床邊評估：四種休克怎麼分",
+   "sec": 2,
+   "source": "自編",
+   "stem": "被動抬腿試驗（PLR）心輸出量上升代表？",
+   "options": [
+    "輸液可能有反應",
+    "心因性休克",
+    "要立即利尿",
+    "一定是敗血症",
+    "需要插管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。相當於自體輸液。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PLR。"
+  },
+  {
+   "id": "oncall-hypotension-n07",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "敗血性休克 1 小時內的處置順序？",
+   "options": [
+    "培養 → 廣效抗生素 → 30 mL/kg 晶體液 → norepinephrine",
+    "先等培養結果再給抗生素",
+    "先上升壓劑、不給輸液",
+    "先類固醇",
+    "先做 CT"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。延誤抗生素。",
+    "錯。低血容沒補足。",
+    "錯。難治才給 hydrocortisone。",
+    "錯。"
+   ],
+   "explain": "考點：敗血性休克。"
+  },
+  {
+   "id": "oncall-hypotension-n08",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "判斷有無休克最重要的是？",
+   "options": [
+    "灌流：意識、皮膚、微血管回填、尿量、乳酸",
+    "單一血壓數字",
+    "心電圖",
+    "體溫",
+    "血糖"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：灌流不足。"
+  },
+  {
+   "id": "oncall-hypotension-f01",
+   "type": "flash",
+   "tag": "床邊評估：四種休克怎麼分",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "四種休克床邊分？",
+   "back": "頸靜脈（塌陷：低血容、分布性；怒張：心因性、阻塞性）；肺部（囉音 → 心因性；單側消失 → 氣胸）；四肢（溫 → 分布性）。"
+  },
+  {
+   "id": "oncall-hypotension-f02",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "輸液與升壓？",
+   "back": "晶體液小量分次評估（敗血症 30 mL/kg）；MAP < 65 → norepinephrine；心因性加 dobutamine；需升壓劑 → 加護。"
+  },
+  {
+   "id": "oncall-hypotension-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "特殊休克？",
+   "back": "過敏：epinephrine 0.3–0.5 mg IM；腎上腺：hydrocortisone 100 mg；張力性氣胸：針刺；填塞：心包穿刺；大塊 PE：溶栓。"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "oncall-abdominal-pain",
+ "note": "oncall-abdominal-pain",
+ "title": "On Call: 腹痛（住院病人新的腹痛）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-abdominal-pain-n01",
+   "type": "single",
+   "tag": "再評估、交班、常見錯誤與範例",
+   "sec": 3,
+   "source": "自編",
+   "stem": "70 歲高血壓阿伯突然左腰痛到會陰，血壓 84/50、冒冷汗。最可能與處置？",
+   "options": [
+    "主動脈瘤破裂；找血管外科、大口徑通路、備血，不穩定直接進手術室",
+    "腎結石；止痛",
+    "腸胃炎；輸液",
+    "腎盂腎炎；抗生素",
+    "帶狀疱疹；acyclovir"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。休克不是腎結石。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：AAA 破裂。"
+  },
+  {
+   "id": "oncall-abdominal-pain-n02",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "心房顫動未抗凝的老人瀰漫性劇烈腹痛，但腹部軟、壓痛輕微，乳酸 4.1。最可能？",
+   "options": [
+    "腸繫膜缺血",
+    "便秘",
+    "胃炎",
+    "焦慮",
+    "腸躁症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。pain out of proportion。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腸繫膜缺血。"
+  },
+  {
+   "id": "oncall-abdominal-pain-n03",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "腹痛病人止痛的原則？",
+   "options": [
+    "依疼痛程度給止痛（含鴉片類），不必等診斷",
+    "等外科看完才能止痛",
+    "禁止鴉片類",
+    "只能用 NSAID",
+    "給安慰劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：止痛不太會掩蓋診斷。"
+  },
+  {
+   "id": "oncall-abdominal-pain-n04",
+   "type": "single",
+   "tag": "電話中與床邊",
+   "sec": 1,
+   "source": "自編",
+   "stem": "住院病人新的上腹痛，下列哪項檢查不可漏？",
+   "options": [
+    "心電圖＋troponin",
+    "腦部 MRI",
+    "骨密度",
+    "甲狀腺超音波",
+    "肌電圖"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。上腹痛可能是心肌梗塞。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腹外原因。"
+  },
+  {
+   "id": "oncall-abdominal-pain-n05",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "自編",
+   "stem": "懷疑穿孔，最快的床邊影像？",
+   "options": [
+    "直立胸部 X 光看游離氣體",
+    "骨盆 MRI",
+    "心臟超音波",
+    "腦部 CT",
+    "腎臟掃描"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：游離氣體。"
+  },
+  {
+   "id": "oncall-abdominal-pain-n06",
+   "type": "single",
+   "tag": "電話中與床邊",
+   "sec": 1,
+   "source": "自編",
+   "stem": "住院用抗生素一週後腹痛、腹瀉、腹脹。要想到？",
+   "options": [
+    "C. difficile 腸炎（毒性巨結腸）",
+    "闌尾炎",
+    "腎結石",
+    "胰臟炎",
+    "子宮外孕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：抗生素相關。"
+  },
+  {
+   "id": "oncall-abdominal-pain-n07",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "育齡女性右下腹痛，抽血時不可漏？",
+   "options": [
+    "懷孕試驗",
+    "TSH",
+    "PSA",
+    "HbA1c",
+    "ANA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。子宮外孕。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：懷孕。"
+  },
+  {
+   "id": "oncall-abdominal-pain-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "腹痛紅旗？",
+   "back": "休克（AAA、出血、子宮外孕、穿孔、敗血症）、腹膜炎、pain out of proportion、腰痛到會陰＋低血壓、腹脹嘔吐無排氣、抗凝血腫。"
+  },
+  {
+   "id": "oncall-abdominal-pain-f02",
+   "type": "flash",
+   "tag": "電話中與床邊",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "腹外原因？",
+   "back": "MI、心包膜炎、下葉肺炎、PE、氣胸；DKA、尿毒、高血鈣、紫質症；帶狀疱疹；睪丸扭轉。"
+  },
+  {
+   "id": "oncall-abdominal-pain-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Order？",
+   "back": "CBC、乳酸、lipase、肝功能、troponin、懷孕；直立 CXR、腹部 CT；禁食、輸液、止痛；腹膜炎 → 抗生素、外科。"
+  }
+ ]
+}

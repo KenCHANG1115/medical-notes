@@ -1,0 +1,203 @@
+{
+ "id": "oncall-gi-bleeding",
+ "note": "oncall-gi-bleeding",
+ "title": "On Call: 腸胃道出血（吐血、黑便、血便）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-gi-bleeding-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "吐血病人心跳 118、血壓 94/58，但第一個 Hb 12。如何解讀？",
+   "options": [
+    "急性出血 Hb 可能還正常，要看血行動力",
+    "Hb 正常 → 出血不嚴重",
+    "一定是檢驗錯誤",
+    "不需處理",
+    "先給 β 阻斷劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。全血等比例流失。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Hb 延遲下降。"
+  },
+  {
+   "id": "oncall-gi-bleeding-n02",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 5,
+   "source": "自編",
+   "stem": "肝硬化病人吐一盆血、叫不太醒、BP 82/48。下列何者「不」應做？",
+   "options": [
+    "給 β 阻斷劑降門脈壓",
+    "插管保護呼吸道",
+    "Octreotide 50 μg bolus＋50 μg/h",
+    "Ceftriaxone 預防性抗生素",
+    "輸血目標 Hb 7–9"
+   ],
+   "answer": 0,
+   "why": [
+    "**不應做（本題答案）**。急性期血壓會更低。",
+    "應做。",
+    "應做。",
+    "應做。",
+    "應做。"
+   ],
+   "explain": "考點：靜脈曲張出血。"
+  },
+  {
+   "id": "oncall-gi-bleeding-n03",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "自編",
+   "stem": "肝硬化靜脈曲張出血的輸血目標？",
+   "options": [
+    "Hb 7–9",
+    "Hb > 12",
+    "Hb > 10",
+    "不輸血",
+    "Hb 5"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。輸太多增加門脈壓。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：限制性輸血。"
+  },
+  {
+   "id": "oncall-gi-bleeding-n04",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "自編",
+   "stem": "疑上消化道出血，鼻胃管抽不到血。意義？",
+   "options": [
+    "不能排除上消化道出血",
+    "可排除上消化道出血",
+    "一定是下消化道",
+    "可取消胃鏡",
+    "代表出血已停"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 15% 嚴重 UGIB 抽吸物無血。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：鼻胃管限制。"
+  },
+  {
+   "id": "oncall-gi-bleeding-n05",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 5,
+   "source": "自編",
+   "stem": "85 歲大量鮮紅血便、無腹痛、心跳 120、BP 88/50。處置順序？",
+   "options": [
+    "復甦 → 先排除上消化道 → CT 血管攝影或大腸鏡",
+    "直接大腸鏡，不必考慮上消化道",
+    "先給 β 阻斷劑",
+    "觀察到早上",
+    "先做腹部 MRI"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。憩室出血、血管發育異常常見。",
+    "錯。不穩定 → 先排除上消化道。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：下消化道出血。"
+  },
+  {
+   "id": "oncall-gi-bleeding-n06",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "自編",
+   "stem": "內視鏡前給 erythromycin 250 mg IV 的目的？",
+   "options": [
+    "促進胃排空、改善視野",
+    "殺 H. pylori",
+    "止血",
+    "降門脈壓",
+    "預防 SBP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。注意 QT。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：erythromycin。"
+  },
+  {
+   "id": "oncall-gi-bleeding-n07",
+   "type": "single",
+   "tag": "電話中與床邊",
+   "sec": 1,
+   "source": "自編",
+   "stem": "黑便最常見來源與 BUN 意義？",
+   "options": [
+    "上消化道；BUN 上升支持上消化道",
+    "下消化道；BUN 下降",
+    "小腸；BUN 無意義",
+    "肛門；BUN 上升",
+    "口腔；BUN 下降"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：上 vs 下。"
+  },
+  {
+   "id": "oncall-gi-bleeding-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "GI 出血第一分鐘？",
+   "back": "血行動力；兩條大口徑通路＋晶體液；CBC、備血、PT/INR、BUN/Cr；大量吐血意識差 → 插管；停抗凝、抗血小板、NSAID。"
+  },
+  {
+   "id": "oncall-gi-bleeding-f02",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "靜脈曲張出血？",
+   "back": "Octreotide 50 μg bolus＋50 μg/h；ceftriaxone；Hb 7–9；24 h 內胃鏡結紮；止不住 → 氣球、TIPS；急性期不給 β 阻斷劑。"
+  },
+  {
+   "id": "oncall-gi-bleeding-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "潰瘍出血？",
+   "back": "PPI 80 mg → 8 mg/h（高風險內視鏡處理後 3 天）；Hb < 7 輸血；Glasgow-Blatchford。"
+  }
+ ]
+}

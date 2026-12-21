@@ -1,0 +1,227 @@
+{
+ "id": "oncall-chest-pain",
+ "note": "oncall-chest-pain",
+ "title": "On Call: 胸痛（先抓會致命的五個）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-chest-pain-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "病人胸痛，電話中第一個要交代的？",
+   "options": [
+    "10 分鐘內 12 導程心電圖",
+    "先給 aspirin＋heparin",
+    "先打 morphine",
+    "明早再看",
+    "先做腹部超音波"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。先排除剝離與出血。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：胸痛第一步。"
+  },
+  {
+   "id": "oncall-chest-pain-n02",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "突然胸口撕裂痛到背，右手 182/100、左手 140/80。下列何者「不」應做？",
+   "options": [
+    "給 aspirin 與 heparin",
+    "IV β 阻斷劑降心跳到 60–80",
+    "止痛",
+    "STAT CT 血管攝影",
+    "找心臟外科"
+   ],
+   "answer": 0,
+   "why": [
+    "**不應做（本題答案）**。剝離。",
+    "應做。",
+    "應做。",
+    "應做。",
+    "應做。"
+   ],
+   "explain": "考點：主動脈剝離。"
+  },
+  {
+   "id": "oncall-chest-pain-n03",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "下壁 STEMI（II、III、aVF ST 上升），血壓 88/56。下列何者正確？",
+   "options": [
+    "做 V4R；不給硝酸鹽；小量輸液；啟動導管室",
+    "舌下 NTG 三次",
+    "大量 furosemide",
+    "給 β 阻斷劑降壓",
+    "等 troponin 結果再決定"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。右心室梗塞需要前負荷。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：右心室梗塞。"
+  },
+  {
+   "id": "oncall-chest-pain-n04",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "Nitroglycerin 的絕對禁忌？",
+   "options": [
+    "24 小時內用過 sildenafil",
+    "高血壓",
+    "缺血性胸痛",
+    "心衰竭",
+    "糖尿病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。tadalafil 48 小時內；也包括低血壓。",
+    "錯。",
+    "錯。是適應症。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PDE-5 抑制劑。"
+  },
+  {
+   "id": "oncall-chest-pain-n05",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 6,
+   "source": "自編",
+   "stem": "COPD 病人突然右胸痛、很喘、右側呼吸音很小、血壓 90/60。處置？",
+   "options": [
+    "疑張力性氣胸：立即針刺減壓、胸管",
+    "先做 CTPA",
+    "給 aspirin",
+    "舌下 NTG",
+    "只給氧觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：張力性氣胸。"
+  },
+  {
+   "id": "oncall-chest-pain-n06",
+   "type": "single",
+   "tag": "床邊評估與分流",
+   "sec": 2,
+   "source": "自編",
+   "stem": "第一次 troponin 正常，心電圖 V4–V6 新的 ST 下降。正確解讀？",
+   "options": [
+    "不能排除 ACS，依流程連續 troponin 與心電圖",
+    "可排除心肌梗塞",
+    "一定是肌肉痛",
+    "一定是剝離",
+    "不需任何追蹤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：troponin 時序。"
+  },
+  {
+   "id": "oncall-chest-pain-n07",
+   "type": "single",
+   "tag": "床邊評估與分流",
+   "sec": 2,
+   "source": "自編",
+   "stem": "V1–V3 ST 下降要想到？",
+   "options": [
+    "後壁梗塞",
+    "心包膜炎",
+    "正常變異",
+    "高血鉀",
+    "肺炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。廣泛 ST 上升＋PR 下降。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：後壁 STEMI。"
+  },
+  {
+   "id": "oncall-chest-pain-n08",
+   "type": "single",
+   "tag": "床邊評估與分流",
+   "sec": 2,
+   "source": "自編",
+   "stem": "低血壓、頸靜脈怒張、心音遙遠，最可能？",
+   "options": [
+    "心包填塞",
+    "氣胸",
+    "肺炎",
+    "胃食道逆流",
+    "肋軟骨炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。超音波 → 心包膜穿刺。",
+    "錯。單側呼吸音消失。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：阻塞性休克。"
+  },
+  {
+   "id": "oncall-chest-pain-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "胸痛致命五個？",
+   "back": "ACS、主動脈剝離、肺栓塞、張力性氣胸、心包填塞；另有食道破裂。"
+  },
+  {
+   "id": "oncall-chest-pain-f02",
+   "type": "flash",
+   "tag": "床邊評估與分流",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "為什麼先不給 aspirin？",
+   "back": "要先排除主動脈剝離與出血（兩手血壓、脈搏、痛性質、縱膈腔）。"
+  },
+  {
+   "id": "oncall-chest-pain-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "ACS order？",
+   "back": "Aspirin 150–325 mg 嚼碎；NTG 0.4 mg SL q5min × 3（無禁忌）；P2Y12、抗凝依心臟科；連續 troponin、心電圖。"
+  }
+ ]
+}

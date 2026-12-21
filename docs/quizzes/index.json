@@ -1385,6 +1385,160 @@
     "case": 0,
     "flash": 4
    }
+  },
+  {
+   "id": "oncall-hypotension",
+   "note": "oncall-hypotension",
+   "title": "On Call: 低血壓與休克（血壓掉了）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-chest-pain",
+   "note": "oncall-chest-pain",
+   "title": "On Call: 胸痛（先抓會致命的五個）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-glucose",
+   "note": "oncall-glucose",
+   "title": "On Call: 血糖異常（低血糖、住院高血糖、DKA／HHS）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-gi-bleeding",
+   "note": "oncall-gi-bleeding",
+   "title": "On Call: 腸胃道出血（吐血、黑便、血便）",
+   "counts": {
+    "fc": 0,
+    "single": 7,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-arrhythmia",
+   "note": "oncall-arrhythmia",
+   "title": "On Call: 心跳太快或太慢（有脈搏的心律不整）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-high-bp",
+   "note": "oncall-high-bp",
+   "title": "On Call: 血壓很高（嚴重高血壓 vs 高血壓急症）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-oliguria",
+   "note": "oncall-oliguria",
+   "title": "On Call: 尿少（少尿、無尿、肌酸酐上升）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-fall",
+   "note": "oncall-fall",
+   "title": "On Call: 病人跌倒（受傷評估、為什麼跌、預防再跌）",
+   "counts": {
+    "fc": 0,
+    "single": 6,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-hyponatremia",
+   "note": "oncall-hyponatremia",
+   "title": "On Call: 低血鈉（Na 118 怎麼辦）",
+   "counts": {
+    "fc": 0,
+    "single": 7,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-transfusion-reaction",
+   "note": "oncall-transfusion-reaction",
+   "title": "On Call: 輸血反應（輸血中發燒、喘、低血壓、起疹）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-abdominal-pain",
+   "note": "oncall-abdominal-pain",
+   "title": "On Call: 腹痛（住院病人新的腹痛）",
+   "counts": {
+    "fc": 0,
+    "single": 7,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-pain",
+   "note": "oncall-pain",
+   "title": "On Call: 疼痛控制（新的痛先找原因，再選止痛藥）",
+   "counts": {
+    "fc": 0,
+    "single": 7,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-nausea-vomiting",
+   "note": "oncall-nausea-vomiting",
+   "title": "On Call: 噁心嘔吐（先找原因，再選止吐藥）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-constipation-diarrhea",
+   "note": "oncall-constipation-diarrhea",
+   "title": "On Call: 便秘與腹瀉（住院病人的排便問題）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
   }
  ]
 }

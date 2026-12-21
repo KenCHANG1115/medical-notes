@@ -1,0 +1,251 @@
+{
+ "id": "oncall-arrhythmia",
+ "note": "oncall-arrhythmia",
+ "title": "On Call: 心跳太快或太慢（有脈搏的心律不整）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-arrhythmia-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "下列何者「不是」心律不整病人「不穩定」的徵象？",
+   "options": [
+    "心跳 150 但血壓正常、無症狀",
+    "急性意識改變",
+    "缺血性胸痛",
+    "急性心衰竭",
+    "低血壓、休克"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確（本題答案）**。",
+    "是。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：腦心肺＋血壓。"
+  },
+  {
+   "id": "oncall-arrhythmia-n02",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 5,
+   "source": "自編",
+   "stem": "AF 心跳 160、血壓 78/50、意識差。處置？",
+   "options": [
+    "同步整流 120–200 J（雙相），清醒者先鎮靜",
+    "Diltiazem IV 慢慢試",
+    "不同步電擊",
+    "觀察到早上",
+    "Adenosine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不穩定不要試藥。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：不穩定心搏過速。"
+  },
+  {
+   "id": "oncall-arrhythmia-n03",
+   "type": "single",
+   "tag": "心搏過速（> 150）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "穩定的寬 QRS 規則心搏過速，下列何者「不可」給？",
+   "options": [
+    "Verapamil",
+    "Amiodarone 150 mg IV 10 分鐘",
+    "Procainamide",
+    "12 導程心電圖",
+    "請心臟科"
+   ],
+   "answer": 0,
+   "why": [
+    "**不可（本題答案）**。當 VT 處理，不可用來猜。",
+    "可。",
+    "可。",
+    "應做。",
+    "應做。"
+   ],
+   "explain": "考點：寬 QRS 當 VT。"
+  },
+  {
+   "id": "oncall-arrhythmia-n04",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "穩定 PSVT 迷走神經刺激無效，下一步？",
+   "options": [
+    "Adenosine 6 mg 快速推注＋生理食鹽水沖 → 12 mg",
+    "Atropine",
+    "Amiodarone 300 mg",
+    "不同步電擊",
+    "Digoxin 慢推"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。靠近心臟的靜脈。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PSVT。"
+  },
+  {
+   "id": "oncall-arrhythmia-n05",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 5,
+   "source": "自編",
+   "stem": "術後心跳 145 規則窄 QRS（有 P 波），發燒、引流管很多血。處置？",
+   "options": [
+    "竇性心搏過速：找原因，輸液輸血、退燒止痛，不用藥壓",
+    "Metoprolol IV 壓心跳",
+    "同步整流",
+    "Adenosine",
+    "Amiodarone"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。拿走代償可能休克。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：竇性心搏過速。"
+  },
+  {
+   "id": "oncall-arrhythmia-n06",
+   "type": "single",
+   "tag": "心搏過緩（< 50）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "心跳 36、冒冷汗、血壓 82/50，三度房室阻斷。處置？",
+   "options": [
+    "Atropine 可試但常無效 → 直接準備經皮節律器、dopamine/epinephrine 橋接",
+    "只給 atropine 3 mg 等待",
+    "Adenosine",
+    "β 阻斷劑",
+    "觀察"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：不穩定心搏過緩。"
+  },
+  {
+   "id": "oncall-arrhythmia-n07",
+   "type": "single",
+   "tag": "心搏過速（> 150）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "心衰竭（心功能差）的 AF 控制心跳，應避免？",
+   "options": [
+    "Diltiazem",
+    "Amiodarone",
+    "Digoxin",
+    "矯正 K、Mg",
+    "處理誘因"
+   ],
+   "answer": 0,
+   "why": [
+    "**應避免（本題答案）**。壞心 ABD。",
+    "可。",
+    "可。",
+    "應做。",
+    "應做。"
+   ],
+   "explain": "考點：好心 ABCD、壞心 ABD。"
+  },
+  {
+   "id": "oncall-arrhythmia-n08",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "Torsades de pointes 有脈搏時的藥物？",
+   "options": [
+    "MgSO₄ 1–2 g IV",
+    "Amiodarone",
+    "Sotalol",
+    "Adenosine",
+    "Atropine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。停 QT 延長藥、矯正 K、Mg。",
+    "錯。",
+    "錯。QT 長禁用。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：torsades。"
+  },
+  {
+   "id": "oncall-arrhythmia-n09",
+   "type": "single",
+   "tag": "心搏過緩（< 50）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "心臟移植病人不穩定心搏過緩，atropine 為何無效？",
+   "options": [
+    "去神經支配",
+    "劑量太低",
+    "過敏",
+    "高血鉀",
+    "低體溫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。→ TCP、β 致效劑。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：移植心臟。"
+  },
+  {
+   "id": "oncall-arrhythmia-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "心律不整先問？",
+   "back": "穩不穩定（意識、胸痛、心衰竭、低血壓）；不穩定快 → 同步整流，慢 → atropine → TCP；12 導程、K、Mg。"
+  },
+  {
+   "id": "oncall-arrhythmia-f02",
+   "type": "flash",
+   "tag": "心搏過速（> 150）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "同步整流能量？",
+   "back": "窄規則 50–100 J；AF 120–200 J；寬規則 100 J；無脈搏 VT/VF、多形性 → 不同步。"
+  },
+  {
+   "id": "oncall-arrhythmia-f03",
+   "type": "flash",
+   "tag": "心搏過緩（< 50）",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Atropine？",
+   "back": "1 mg q3–5 min，最多 3 mg；Mobitz II、三度、移植心常無效。"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "oncall-transfusion-reaction",
+ "note": "oncall-transfusion-reaction",
+ "title": "On Call: 輸血反應（輸血中發燒、喘、低血壓、起疹）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-transfusion-reaction-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "輸血中病人發燒寒顫，電話中第一件事？",
+   "options": [
+    "立即停止輸血、保留通路改掛生理食鹽水",
+    "調慢速度繼續輸",
+    "給 acetaminophen 後繼續",
+    "把血袋丟掉",
+    "等輸完再說"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。再核對身分與血袋。",
+    "錯。不要只是調慢。",
+    "錯。先排除溶血與污染。",
+    "錯。要送回血庫。",
+    "錯。"
+   ],
+   "explain": "考點：輸血反應四件事。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-n02",
+   "type": "single",
+   "tag": "依症狀分流",
+   "sec": 1,
+   "source": "自編",
+   "stem": "哪一種輸血反應在症狀緩解後可以續輸同一袋？",
+   "options": [
+    "單純蕁麻疹",
+    "發熱性非溶血",
+    "TACO",
+    "TRALI",
+    "低血壓反應"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。唯一可續輸的。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：何時可續輸。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-n03",
+   "type": "single",
+   "tag": "依症狀分流",
+   "sec": 1,
+   "source": "自編",
+   "stem": "輸血後 2 小時喘、低血氧、雙側浸潤、血壓偏低、頸靜脈不脹、BNP 正常。最可能與處置？",
+   "options": [
+    "TRALI；支持療法，不給利尿劑",
+    "TACO；利尿劑",
+    "過敏；抗組織胺",
+    "溶血；大量輸液",
+    "細菌污染；抗生素即可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。TACO 血壓高、頸靜脈怒張。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TRALI vs TACO。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-n04",
+   "type": "single",
+   "tag": "依症狀分流",
+   "sec": 1,
+   "source": "自編",
+   "stem": "輸血中低血壓、腰背痛、尿變茶色、傷口滲血。最可能？",
+   "options": [
+    "急性溶血（ABO 不合）",
+    "發熱性非溶血",
+    "蕁麻疹",
+    "TACO",
+    "低血壓反應"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。多是辨識錯誤；大量生理食鹽水＋利尿劑、處理 DIC。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急性溶血。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-n05",
+   "type": "single",
+   "tag": "再評估、交班、常見錯誤",
+   "sec": 3,
+   "source": "自編",
+   "stem": "血小板輸了 10 分鐘，寒顫、40.1°C、血壓 82/48。最優先考慮？",
+   "options": [
+    "細菌污染（也排除溶血）：血袋與病人血液培養、廣效抗生素",
+    "發熱性非溶血；acetaminophen 後續輸",
+    "TACO",
+    "蕁麻疹",
+    "無需處理"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血小板室溫保存最常見。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：細菌污染。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-n06",
+   "type": "single",
+   "tag": "依症狀分流",
+   "sec": 1,
+   "source": "自編",
+   "stem": "輸血數分鐘內喘鳴、臉腫、血壓掉。處置？",
+   "options": [
+    "停輸、epinephrine 0.3–0.5 mg、類固醇、支氣管擴張劑",
+    "只給抗組織胺續輸",
+    "Furosemide",
+    "加快輸血",
+    "Acetaminophen"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。IgA 缺乏者的抗 IgA。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：過敏性休克。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-n07",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 2,
+   "source": "自編",
+   "stem": "輸血前常規給退燒藥？",
+   "options": [
+    "一般無法降低發生率，還可能掩蓋溶血或污染的發燒",
+    "可完全預防所有反應",
+    "可預防 TRALI",
+    "可預防溶血",
+    "一定要給"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：預防性退燒藥。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-n08",
+   "type": "single",
+   "tag": "依症狀分流",
+   "sec": 1,
+   "source": "自編",
+   "stem": "剛開始輸就低血壓、停輸即恢復，病人吃 ACEI。最可能？",
+   "options": [
+    "低血壓反應（緩激肽）",
+    "急性溶血",
+    "TRALI",
+    "細菌污染",
+    "TACO"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ACEI 與緩激肽。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "輸血反應四件事？",
+   "back": "停輸（不只調慢）；保留通路掛 NS；核對病人與血袋；生命徵象、尿色，血袋送回血庫。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-f02",
+   "type": "flash",
+   "tag": "依症狀分流",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "TRALI vs TACO？",
+   "back": "TRALI：免疫、血壓低、頸靜脈不脹、BNP 正常 → 支持；TACO：容積過多、血壓高、怒張、BNP 高 → 利尿劑。"
+  },
+  {
+   "id": "oncall-transfusion-reaction-f03",
+   "type": "flash",
+   "tag": "再評估、交班、常見錯誤",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "延遲性溶血？",
+   "back": "3–10 天後黃疸、貧血惡化 → 追蹤。"
+  }
+ ]
+}

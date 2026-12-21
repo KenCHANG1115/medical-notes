@@ -1,0 +1,227 @@
+{
+ "id": "oncall-constipation-diarrhea",
+ "note": "oncall-constipation-diarrhea",
+ "title": "On Call: 便秘與腹瀉（住院病人的排便問題）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-constipation-diarrhea-n01",
+   "type": "single",
+   "tag": "家屬溝通、交班、常見錯誤與範例",
+   "sec": 5,
+   "source": "自編",
+   "stem": "85 歲臥床、吃 morphine，一直滲水便，護理師問要不要開止瀉藥。下一步？",
+   "options": [
+    "肛門指診：疑溢流性腹瀉（糞便嵌塞）",
+    "開 loperamide",
+    "驗 C. difficile 後給止瀉藥",
+    "加 morphine",
+    "給纖維"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。挖便＋塞劑，之後規則瀉劑。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。鴉片類病人禁用纖維。"
+   ],
+   "explain": "考點：溢流性腹瀉。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-n02",
+   "type": "single",
+   "tag": "路 2",
+   "sec": 4,
+   "source": "自編",
+   "stem": "疑 C. difficile 的處置，下列何者錯誤？",
+   "options": [
+    "用靜脈 vancomycin 治療",
+    "停瀉劑",
+    "接觸隔離、肥皂洗手",
+    "停不必要的抗生素",
+    "口服 vancomycin 125 mg qid 或 fidaxomicin"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。IV vancomycin 對 CDI 無效。",
+    "正確。",
+    "正確。酒精殺不了芽孢。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：CDI 治療。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-n03",
+   "type": "single",
+   "tag": "路 2",
+   "sec": 4,
+   "source": "自編",
+   "stem": "嚴重 CDI 的指標？",
+   "options": [
+    "白血球 ≥ 15,000 或 Cr ≥ 1.5",
+    "一天腹瀉 3 次",
+    "體溫 37.5°C",
+    "腹部輕壓痛",
+    "血鉀 3.4"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（Harrison）。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：嚴重度。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-n04",
+   "type": "single",
+   "tag": "家屬溝通、交班、常見錯誤與範例",
+   "sec": 5,
+   "source": "自編",
+   "stem": "術後用抗生素第 8 天，發燒、腹脹、血壓 86/50，但今天沒腹瀉。要想到？",
+   "options": [
+    "猛爆性 C. difficile／毒性巨結腸（腸麻痺）",
+    "單純便秘",
+    "術後正常",
+    "腸胃炎好轉",
+    "藥物熱"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。口服或鼻胃管 vancomycin 500 mg＋IV metronidazole、外科。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：猛爆性 CDI。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-n05",
+   "type": "single",
+   "tag": "路 2",
+   "sec": 4,
+   "source": "自編",
+   "stem": "疑 C. difficile 時避免？",
+   "options": [
+    "Loperamide 等止瀉藥",
+    "補充水分",
+    "接觸隔離",
+    "驗白血球",
+    "停瀉劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可能掩蓋、加重。",
+    "應做。",
+    "應做。",
+    "應做。",
+    "應做。"
+   ],
+   "explain": "考點：止瀉藥。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-n06",
+   "type": "single",
+   "tag": "路 1",
+   "sec": 2,
+   "source": "自編",
+   "stem": "CKD 病人便秘，應避免？",
+   "options": [
+    "鎂製劑、磷酸鹽灌腸",
+    "Senna",
+    "Lactulose",
+    "Bisacodyl 塞劑",
+    "Docusate"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。高血鎂、磷酸鹽腎病變。",
+    "可。",
+    "可。",
+    "可。",
+    "可。"
+   ],
+   "explain": "考點：腎差瀉劑選擇。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-n07",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "腹脹、嘔吐、沒有排氣、腹絞痛的病人「幾天沒大便」。處置？",
+   "options": [
+    "疑腸阻塞，不要給瀉劑；X 光、外科",
+    "Lactulose",
+    "Senna",
+    "灌腸",
+    "纖維"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：先排除腸阻塞。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-n08",
+   "type": "single",
+   "tag": "路 2",
+   "sec": 4,
+   "source": "自編",
+   "stem": "C. difficile 檢驗的正確使用？",
+   "options": [
+    "只驗 24 小時 ≥ 3 次不成形便、未用瀉劑者；不做治癒檢驗",
+    "所有住院病人篩檢",
+    "治療後驗陰性才停藥",
+    "只驗成形便",
+    "用瀉劑者也照驗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CDI 檢驗。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "排便問題先排除？",
+   "back": "腸阻塞（不給瀉劑）、溢流性腹瀉（肛門指診）、嚴重 CDI、出血、脫水電解質。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-f02",
+   "type": "flash",
+   "tag": "路 1",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "便秘 order？",
+   "back": "Senna、bisacodyl、lactulose、PEG、docusate；鴉片類一開就給 senna＋docusate；嵌塞 → 挖便＋塞劑；腎差避鎂、磷酸鹽。"
+  },
+  {
+   "id": "oncall-constipation-diarrhea-f03",
+   "type": "flash",
+   "tag": "路 2",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "CDI？",
+   "back": "停瀉劑與抗生素、隔離肥皂洗手；口服 vanco 125 qid 或 fidaxomicin 200 bid × 10 天；猛爆：vanco 500 PO/NG＋IV metronidazole、外科；不給止瀉藥。"
+  }
+ ]
+}

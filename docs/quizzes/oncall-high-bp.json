@@ -1,0 +1,227 @@
+{
+ "id": "oncall-high-bp",
+ "note": "oncall-high-bp",
+ "title": "On Call: 血壓很高（嚴重高血壓 vs 高血壓急症）",
+ "version": 1,
+ "questions": [
+  {
+   "id": "oncall-high-bp-n01",
+   "type": "single",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "自編",
+   "stem": "高血壓急症（emergency）與嚴重高血壓的分別在於？",
+   "options": [
+    "有沒有正在進行的急性器官損傷",
+    "收縮壓是否 > 200",
+    "舒張壓是否 > 120",
+    "是否有高血壓病史",
+    "年齡"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。關鍵不是數字。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急症定義。"
+  },
+  {
+   "id": "oncall-high-bp-n02",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 5,
+   "source": "自編",
+   "stem": "術後阿伯血壓 200/110，傷口很痛、尿袋沒什麼尿，無神經或胸痛症狀。第一步？",
+   "options": [
+    "止痛＋膀胱超音波處理尿滯留，再量",
+    "舌下 nifedipine",
+    "Nicardipine IV 點滴",
+    "Nitroprusside",
+    "立刻轉加護"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。先找誘因。",
+    "錯。已淘汰：血壓驟降。",
+    "錯。不需靜脈藥。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：嚴重高血壓。"
+  },
+  {
+   "id": "oncall-high-bp-n03",
+   "type": "single",
+   "tag": "處置",
+   "sec": 2,
+   "source": "自編",
+   "stem": "高血壓腦病變的降壓目標？",
+   "options": [
+    "第 1 小時降不超過 25%，2–6 小時到 160/100–110",
+    "30 分鐘內降到 120/80",
+    "不需降壓",
+    "第 1 小時降 50%",
+    "只要收縮壓 < 200"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**（ACC/AHA 2017）。",
+    "錯。器官低灌流。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：自動調節曲線右移。"
+  },
+  {
+   "id": "oncall-high-bp-n04",
+   "type": "single",
+   "tag": "處置",
+   "sec": 2,
+   "source": "自編",
+   "stem": "主動脈剝離的血壓與心跳目標？",
+   "options": [
+    "第 1 小時收縮壓 < 120、心跳 60–80，先給 β 阻斷劑",
+    "收縮壓 < 160 即可",
+    "先給 nitroprusside 單用",
+    "不降壓",
+    "只降心跳不降壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。要先給 β 阻斷劑。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：剝離。"
+  },
+  {
+   "id": "oncall-high-bp-n05",
+   "type": "single",
+   "tag": "處置",
+   "sec": 2,
+   "source": "自編",
+   "stem": "缺血性中風、不打血栓溶解劑，血壓多少以上才降？",
+   "options": [
+    "≥ 220/120",
+    "≥ 140/90",
+    "≥ 160/100",
+    "≥ 185/110",
+    "任何血壓都要降到正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。24 小時降約 15%。",
+    "錯。",
+    "錯。",
+    "錯。要打血栓溶解劑時的目標 < 185/110。",
+    "錯。"
+   ],
+   "explain": "考點：中風血壓。"
+  },
+  {
+   "id": "oncall-high-bp-n06",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "腦壓高或中風病人，下列何種靜脈降壓藥應避免？",
+   "options": [
+    "Nitroglycerin／nitroprusside",
+    "Nicardipine",
+    "Labetalol",
+    "Esmolol",
+    "以上都可"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。增加腦壓。",
+    "錯。不增加腦壓。",
+    "錯。不增加腦壓。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：IV 降壓藥選擇。"
+  },
+  {
+   "id": "oncall-high-bp-n07",
+   "type": "single",
+   "tag": "情境範例：凌晨的電話",
+   "sec": 5,
+   "source": "自編",
+   "stem": "產後第 2 天血壓 170/112、頭痛。處置？",
+   "options": [
+    "找產科；magnesium sulfate＋labetalol/nifedipine/hydralazine；驗 HELLP",
+    "ACEI 口服",
+    "只觀察",
+    "Nitroprusside",
+    "舌下 nifedipine 後出院"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。孕產婦禁用 ACEI/ARB（依產科）。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：子癲前症。"
+  },
+  {
+   "id": "oncall-high-bp-n08",
+   "type": "single",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "自編",
+   "stem": "氣喘、二度房室阻斷病人的高血壓急症，應避免？",
+   "options": [
+    "Labetalol",
+    "Nicardipine",
+    "控制疼痛",
+    "頭部 CT",
+    "監測尿量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。β 阻斷。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：labetalol 禁忌。"
+  },
+  {
+   "id": "oncall-high-bp-f01",
+   "type": "flash",
+   "tag": "第一分鐘卡",
+   "sec": 0,
+   "source": "必背速記",
+   "front": "血壓 210/120 先做？",
+   "back": "重量（袖帶、兩手）；問器官損傷症狀；找誘因（痛、尿滯留、漏藥、戒斷）；不給舌下 nifedipine。"
+  },
+  {
+   "id": "oncall-high-bp-f02",
+   "type": "flash",
+   "tag": "處置",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "急症目標？",
+   "back": "1 小時 ≤ 25% → 2–6 h 160/100–110 → 24–48 h 正常；剝離 SBP < 120、HR 60–80；中風看是否 tPA。"
+  },
+  {
+   "id": "oncall-high-bp-f03",
+   "type": "flash",
+   "tag": "Order 範本",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "IV 藥？",
+   "back": "Nicardipine、labetalol（中風可用）；esmolol（剝離）；NTG（ACS、肺水腫）；nitroprusside（ICU、cyanide）；子癲 MgSO₄。"
+  }
+ ]
+}
