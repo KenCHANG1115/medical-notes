@@ -1706,6 +1706,28 @@
    }
   },
   {
+   "id": "pe-male-gu-anorectal",
+   "note": "pe-male-gu-anorectal",
+   "title": "Male GU & Anorectal 男性生殖器、鼠蹊疝氣與肛門直腸前列腺理學檢查",
+   "counts": {
+    "fc": 0,
+    "single": 12,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "pe-female-genitalia",
+   "note": "pe-female-genitalia",
+   "title": "Female Genitalia 女性生殖器與骨盆檢查：外陰、窺陰器、雙合診與直腸陰道檢查",
+   "counts": {
+    "fc": 0,
+    "single": 12,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
    "id": "pe-msk-upper",
    "note": "pe-msk-upper",
    "title": "MSK (一) 上肢：肩、肘、腕與手理學檢查",
