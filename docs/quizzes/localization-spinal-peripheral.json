@@ -1,0 +1,879 @@
+{
+ "id": "localization-spinal-peripheral",
+ "note": "localization-spinal-peripheral",
+ "title": "Localization (一)：脊髓、神經根、神經叢與周邊神經",
+ "version": 1,
+ "questions": [
+  {
+   "id": "localization-spinal-peripheral-fc1",
+   "type": "single",
+   "tag": "上下運動神經元與脊髓三大徑路",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "下列何者不是 LMN 病灶表徵？",
+   "options": [
+    "EMG 出現纖維顫動",
+    "痙攣",
+    "病人自覺肌束顫動",
+    "肌肉萎縮"
+   ],
+   "answer": 1,
+   "why": [
+    "是 LMN。",
+    "**不是（本題答案）**。痙攣是 UMN。",
+    "是 LMN。",
+    "是 LMN。"
+   ],
+   "explain": "考點：UMN vs LMN。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc2",
+   "type": "single",
+   "tag": "上下運動神經元與脊髓三大徑路",
+   "sec": 1,
+   "source": "FC 101 年",
+   "stem": "下列何者較不可能是 UMN 損傷的病徵？",
+   "options": [
+    "肌無力",
+    "肌束抽搐",
+    "深部腱反射增加",
+    "伸蹠反射"
+   ],
+   "answer": 1,
+   "why": [
+    "可能。",
+    "**較不可能（本題答案）**。肌束顫動是 LMN。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：UMN vs LMN。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc4",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 114 年",
+   "stem": "60 歲女性車禍後頸痛，雙上肢肌力 3 分、雙下肢 4 分，雙上肢與上身溫痛覺消失，關節位置覺存在。最可能的診斷？",
+   "options": [
+    "C5 脊髓休克",
+    "C5 後脊髓損傷",
+    "C5 中央脊髓症候群",
+    "C5 Brown-Séquard"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。上肢 > 下肢、披肩痛溫消失、後柱保留。",
+    "錯。"
+   ],
+   "explain": "考點：老人頸椎過伸傷。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc5",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "18 歲男性跳水撞到池底，肛門反射與球海綿體反射消失、四肢運動與感覺喪失。最佳診斷？",
+   "options": [
+    "C5 前脊髓損傷",
+    "C5 後脊髓損傷",
+    "C5 中央脊髓症候群",
+    "C5 脊髓休克"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。軟癱、所有反射消失。"
+   ],
+   "explain": "考點：脊髓休克含球海綿體、肛門反射消失。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc6",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "22 歲女性突發左半身無力（肌力 3 分）與右半身麻木，右側針刺覺明顯下降。下列何者最不可能合併出現？",
+   "options": [
+    "左腳 Babinski",
+    "右側振動覺明顯下降",
+    "左側關節位置覺明顯下降",
+    "右側溫度覺明顯下降"
+   ],
+   "answer": 1,
+   "why": [
+    "會出現。",
+    "**最不可能（本題答案）**。振動在同側（左）喪失。",
+    "會出現。",
+    "會出現。"
+   ],
+   "explain": "考點：左側 Brown-Séquard。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc7",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "30 歲女性騎馬墜落，右下肢無力、左側肚臍以下痛溫覺喪失。最可能？",
+   "options": [
+    "T10 以上前脊髓",
+    "T10 以上後脊髓",
+    "馬尾",
+    "T10 以上 Brown-Séquard"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。肚臍 = T10。"
+   ],
+   "explain": "考點：同側無力、對側痛溫。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc8",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "24 歲男性車禍後右下肢無力、左下肢冷熱痛覺下降延伸到同側肚臍，雙下肢反射增強、Babinski。病灶？",
+   "options": [
+    "右延腦",
+    "左大腦",
+    "右胸椎脊髓",
+    "其他"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。右側 T10 半切。",
+    "錯。"
+   ],
+   "explain": "考點：交叉症狀 → 脊髓。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc9",
+   "type": "single",
+   "tag": "判讀規則：分層級、定節段",
+   "sec": 2,
+   "source": "FC 92 年",
+   "stem": "30 歲男性右側手腳無力、反射加強、Babinski、本體感覺差；左側上下肢針刺痛覺降低。病灶？",
+   "options": [
+    "右側頸脊髓",
+    "右側延腦",
+    "左側橋腦",
+    "左側大腦"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。上肢也受影響 → 頸髓。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：大腦、腦幹的感覺運動都在對側，不會交叉。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc10",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 114 年",
+   "stem": "關於脊髓梗塞，何者最不恰當？",
+   "options": [
+    "胸椎前脊髓症候群典型為雙下肢無力及本體感覺喪失，但溫度覺不受影響",
+    "症狀常在數分鐘到數小時內惡化",
+    "初期常出現下肢肌腱反射喪失",
+    "梗塞區域的皮節常有疼痛"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不恰當（本題答案）**。前脊髓是痛溫喪失、本體振動保留。",
+    "恰當。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：前脊髓動脈供應前 2/3。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc11",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 102 年",
+   "stem": "60 歲男性腹主動脈剝離後 3 日雙下肢無力麻木、失禁，下肢感覺異常，但何者仍可能正常？",
+   "options": [
+    "振動感",
+    "觸覺",
+    "溫度覺",
+    "針刺感"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。後柱保留。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：主動脈剝離 → 前脊髓梗塞。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc12",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "關於脊髓空洞症，何者最不恰當？",
+   "options": [
+    "多發生在 20–49 歲男性",
+    "病變以下同側本體感覺及對側疼痛感覺會障礙",
+    "常合併 Chiari I 型畸形",
+    "可用 MRI 確診"
+   ],
+   "answer": 1,
+   "why": [
+    "恰當。",
+    "**最不恰當（本題答案）**。那是 Brown-Séquard。",
+    "恰當。",
+    "恰當。"
+   ],
+   "explain": "考點：空洞症 = 病灶水平披肩狀分離性感覺喪失。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc13",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "頸脊髓空洞症最典型的臨床症狀？",
+   "options": [
+    "區段分離性感覺異常",
+    "分離性感覺與運動障礙",
+    "聯合性後柱及側柱障礙",
+    "聯合性前柱及側柱障礙"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。B12 缺乏。",
+    "錯。"
+   ],
+   "explain": "考點：交叉的痛溫纖維受損、後柱完好。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc14",
+   "type": "single",
+   "tag": "判讀規則：分層級、定節段",
+   "sec": 2,
+   "source": "FC 98 年",
+   "stem": "65 歲男性雙下肢急性無力麻痺 2 天，尿滯留、背痛；左下肢肌力 3/5、右髖屈曲 4/5，雙側 Babinski、膝踝反射增強，乳頭以下針刺覺喪失。最可能？",
+   "options": [
+    "多發性肌炎",
+    "脊髓病變",
+    "多發性神經根炎",
+    "硬膜下血腫"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。T4 感覺平面＋UMN＋尿滯留。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：脊髓招牌。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc15",
+   "type": "single",
+   "tag": "判讀規則：分層級、定節段",
+   "sec": 2,
+   "source": "FC 97 年",
+   "stem": "患者下肢無力麻木，T6–T8 胸髓病灶。深部與表淺反射最可能？",
+   "options": [
+    "二頭肌與膝反射增強，無 Babinski",
+    "二頭肌正常、踝反射增強、有 Babinski",
+    "二頭肌與踝反射減弱、有 Babinski",
+    "二頭肌增強、膝反射減弱、無 Babinski"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：病灶以下反射增強＋Babinski。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc16",
+   "type": "single",
+   "tag": "相關脊髓疾病快速指引",
+   "sec": 7,
+   "source": "FC 97 年",
+   "stem": "下列何者最不可能是頸椎退化合併脊髓病變的表現？",
+   "options": [
+    "頸部僵硬疼痛",
+    "上肢疼痛",
+    "下肢僵硬無力",
+    "下肢肌肉萎縮"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**最不可能（本題答案）**。下肢是 UMN。"
+   ],
+   "explain": "考點：頸椎退化性脊髓病變。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc17",
+   "type": "single",
+   "tag": "判讀規則：分層級、定節段",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "有關檢查脊髓受傷病患，何者錯誤？",
+   "options": [
+    "上下肢完全麻痺但腦神經正常，通常表示頸椎受傷",
+    "僅下肢麻痺、上肢肌力正常，可完全排除頸椎受傷",
+    "外傷後 48–72 小時內還保留運動或感覺，預後較佳",
+    "任何脊椎受傷都不可任意移動頸部"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。頸髓外壓時下肢纖維先受影響。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：不能只靠上肢排除頸椎。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc19",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "有關馬尾症候群，何者正確？",
+   "options": [
+    "以 UMN 表徵為主",
+    "通常左右對稱",
+    "深部腱反射增強",
+    "球海綿體反射消失"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。LMN。",
+    "錯。常不對稱。",
+    "錯。反射減弱。",
+    "**正確**。"
+   ],
+   "explain": "考點：馬尾 S2–S4。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc20",
+   "type": "single",
+   "tag": "神經根病變",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "30 歲男性背 50 公斤沙袋跑完 100 公尺後嚴重腰痛，合併右下肢後側傳到腳底的麻痛。最可能？",
+   "options": [
+    "帶狀疱疹神經炎",
+    "GBS",
+    "多發性肌炎",
+    "腰椎椎間盤突出"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。S1 根。"
+   ],
+   "explain": "考點：腿後側到足底 → S1。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc21",
+   "type": "single",
+   "tag": "神經根病變",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "20 歲大學生搬 20 公斤飲料後腰痛，晚上加劇並蔓延到右腳酸麻無力。最可能？",
+   "options": [
+    "右脛神經",
+    "右腓神經",
+    "右股神經",
+    "右側腰椎神經根病變"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：急性下背痛放射單側下肢。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc22",
+   "type": "single",
+   "tag": "神經根病變",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "有關椎間盤突出引起的神經根病變，何者錯誤？",
+   "options": [
+    "好發 30–60 歲",
+    "可能局部肌肉萎縮",
+    "胸椎為好發部位",
+    "肌腱反射低下"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。好發腰椎。",
+    "正確。"
+   ],
+   "explain": "考點：神經根病變。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc23",
+   "type": "single",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "16 歲高中生長期午休趴桌睡，近 2 週左前臂與手掌麻，左小指最嚴重，拿筆寫字不靈活。最可能？",
+   "options": [
+    "腕隧道",
+    "尺神經病變",
+    "橈神經病變",
+    "臂神經叢病變"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。肘部長期受壓。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：小指麻＋手內在肌無力。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc24",
+   "type": "single",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "FC 102 年",
+   "stem": "20 歲大學生常打電腦遊戲，近 3 週右手掌麻，尤其拇指與食指，拿筆寫字不靈活。最可能？",
+   "options": [
+    "尺神經",
+    "橈神經",
+    "腕隧道症候群",
+    "臂神經叢"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：拇指、食指麻。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc25",
+   "type": "single",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "FC 98 年",
+   "stem": "45 歲製麵師傅右手掌第 1、2、3 指及部分第 4 指刺痛，夜間加劇。神經傳導最可能不正常的是？",
+   "options": [
+    "橈神經",
+    "正中神經",
+    "尺神經",
+    "腋神經"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。夜間加劇。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腕隧道症候群。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc26",
+   "type": "single",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "有關腕隧道症候群，何者錯誤？",
+   "options": [
+    "最常見的神經壓迫症候群",
+    "懷孕期間容易出現",
+    "尺骨神經減壓手術為有效治療",
+    "常因過度使用手部或職業傷害"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。是正中神經減壓。",
+    "正確。"
+   ],
+   "explain": "考點：腕隧道。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc27",
+   "type": "single",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "有關橈骨神經，何者錯誤？",
+   "options": [
+    "主要支配三頭肌、肱橈肌、旋後肌與伸指肌",
+    "主要源自 C6–C8 神經根",
+    "後骨間神經受傷只會侵犯手臂伸肌",
+    "鉛中毒常侵犯本神經"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。後骨間神經負責伸腕伸指，三頭肌保留。",
+    "正確。"
+   ],
+   "explain": "考點：橈神經。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc28",
+   "type": "single",
+   "tag": "周邊神經病變的分布型態",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "下列何種疾病主要且首先影響運動神經軸突，造成軸突性神經病變？",
+   "options": [
+    "鉛中毒",
+    "類澱粉神經病變",
+    "GBS",
+    "單株免疫球蛋白增高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。感覺自律為主。",
+    "錯。脫髓鞘。",
+    "錯。脫髓鞘。"
+   ],
+   "explain": "考點：鉛 → 運動軸突（垂腕）。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc29",
+   "type": "single",
+   "tag": "周邊神經病變的分布型態",
+   "sec": 6,
+   "source": "FC 91 年",
+   "stem": "關於鉛神經病變，何者正確？",
+   "options": [
+    "常侵犯橈神經支配肌肉而手腕下垂",
+    "常見於嬰兒鉛中毒",
+    "常出現感覺症狀",
+    "神經傳導速度常異常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。嬰幼兒以中樞為主。",
+    "錯。運動為主。",
+    "錯。常正常。"
+   ],
+   "explain": "考點：鉛神經病變。"
+  },
+  {
+   "id": "localization-spinal-peripheral-fc30",
+   "type": "single",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "FC 94 年",
+   "stem": "下列何種神經疾病不會造成垂足？",
+   "options": [
+    "腓神經受傷",
+    "小兒麻痺症",
+    "L5 神經根病變",
+    "脛神經受傷"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**不會（本題答案）**。脛神經管蹠屈。"
+   ],
+   "explain": "考點：垂足。"
+  },
+  {
+   "id": "localization-spinal-peripheral-n01",
+   "type": "single",
+   "tag": "上下運動神經元與脊髓三大徑路",
+   "sec": 1,
+   "source": "自編",
+   "stem": "（改寫自 FC 114 年）關於肢體僵硬（rigidity），何者正確？",
+   "options": [
+    "阻力與檢查速度無關",
+    "有折刀現象",
+    "速度越快阻力越大",
+    "只影響抗重力肌",
+    "是 UMN 病灶"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。鉛管或齒輪。",
+    "錯。spasticity。",
+    "錯。spasticity。",
+    "錯。spasticity。",
+    "錯。錐體外。"
+   ],
+   "explain": "考點：痙攣 vs 僵硬。"
+  },
+  {
+   "id": "localization-spinal-peripheral-n02",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "（改寫自 FC 109 年）頻尿、無法憋尿，臀部、大腿內側、雙足感覺喪失，最符合？",
+   "options": [
+    "馬尾或圓錐病灶",
+    "C5",
+    "T4",
+    "大腦",
+    "腦幹"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。馬鞍區＋膀胱。",
+    "錯。肩外側。",
+    "錯。乳頭平面。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：馬尾 vs 圓錐。"
+  },
+  {
+   "id": "localization-spinal-peripheral-i01",
+   "type": "single",
+   "tag": "判讀規則：分層級、定節段",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖皮節分布，肚臍的高度是？",
+   "options": [
+    "T10",
+    "T4",
+    "L1",
+    "C7",
+    "S1"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。乳頭。",
+    "錯。",
+    "錯。中指。",
+    "錯。足外側。"
+   ],
+   "explain": "考點：C6 拇指、C7 中指、C8 小指。\n**看圖**：左背面、右正面｜上肢 C5 肩外側、**C6 拇指、C7 中指、C8 小指**、T1 前臂內側｜**T4 乳頭、T10 肚臍**｜下肢 L4 小腿內側、**L5 足背、S1 足外側與足底**、**S3–S5 馬鞍區**",
+   "img": [
+    {
+     "src": "figures/localization/h27-3.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-spinal-peripheral-i02",
+   "type": "single",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖的脊髓症候群，前脊髓症候群保留的是？",
+   "options": [
+    "振動與位置覺",
+    "痛覺",
+    "溫度覺",
+    "肌力",
+    "括約肌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。後柱由後脊髓動脈供應。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：脊髓症候群。\n**看圖**：藍＝振動與位置覺喪失、綠＝痛溫覺喪失、紅＝運動喪失｜(A) 橫斷｜(B) **半切**：同側藍＋紅、對側綠｜(C) 中央小病灶：**雙側披肩綠**｜(D) 中央大病灶：薦部保留｜(E) **後柱**：只有藍｜(F) **前脊髓**：綠＋紅、藍保留",
+   "img": [
+    {
+     "src": "figures/localization/b7-10.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-spinal-peripheral-i03",
+   "type": "single",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "自編",
+   "stem": "下圖三種手勢中，「垂腕」來自哪條神經病變？",
+   "options": [
+    "橈神經",
+    "正中神經",
+    "尺神經",
+    "腋神經",
+    "肌皮神經"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。爪形手。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：周邊神經病變。\n**看圖**：(A) **垂腕（橈）**｜(B) 傳教士手（近端正中）｜(C) **尺神經爪形手**｜(D) 猿手（正中＋尺）",
+   "img": [
+    {
+     "src": "figures/localization/b9-8.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-spinal-peripheral-n03",
+   "type": "single",
+   "tag": "神經根病變",
+   "sec": 4,
+   "source": "自編",
+   "stem": "L5 神經根病變的特徵，何者正確？",
+   "options": [
+    "大拇趾伸展與足背屈無力、足內翻也弱、反射正常",
+    "踝反射消失",
+    "足外側麻",
+    "只有感覺異常",
+    "膝反射消失"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。S1。",
+    "錯。S1。",
+    "錯。",
+    "錯。L4。"
+   ],
+   "explain": "考點：腓總神經病變內翻正常。"
+  },
+  {
+   "id": "localization-spinal-peripheral-n04",
+   "type": "single",
+   "tag": "相關脊髓疾病快速指引",
+   "sec": 7,
+   "source": "自編",
+   "stem": "癌症病人背痛夜間痛醒、下肢無力。處置？",
+   "options": [
+    "馬上 MRI＋dexamethasone",
+    "止痛觀察",
+    "X 光",
+    "神經傳導",
+    "腰椎穿刺"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。硬膜外轉移、胸椎最常見。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：癱瘓 > 48 小時預後差。"
+  },
+  {
+   "id": "localization-spinal-peripheral-n05",
+   "type": "single",
+   "tag": "相關脊髓疾病快速指引",
+   "sec": 7,
+   "source": "自編",
+   "stem": "笑氣濫用後走路不穩、反射消失卻有 Babinski。最可能？",
+   "options": [
+    "B12 缺乏亞急性合併退化（後柱＋側柱）",
+    "GBS",
+    "中風",
+    "脊髓癆",
+    "腕隧道"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：脊髓相關疾病。"
+  },
+  {
+   "id": "localization-spinal-peripheral-f01",
+   "type": "flash",
+   "tag": "上下運動神經元與脊髓三大徑路",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "UMN vs LMN？",
+   "back": "**UMN**：痙攣、反射↑、Babinski；**LMN**：萎縮、**肌束顫動**、反射↓；痙攣速度依賴 vs 僵硬與速度無關。"
+  },
+  {
+   "id": "localization-spinal-peripheral-f02",
+   "type": "flash",
+   "tag": "判讀規則：分層級、定節段",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "分層級？",
+   "back": "大腦全對側；腦幹臉同側身體對側；**脊髓運動與痛溫不同側、臉不受影響**；頸髓壓迫可只下肢無力。"
+  },
+  {
+   "id": "localization-spinal-peripheral-f03",
+   "type": "flash",
+   "tag": "脊髓症候群",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "脊髓症候群？",
+   "back": "**半切**：同側無力＋本體、對側痛溫；**前脊髓**：保留振動；**中央**：上肢 > 下肢、披肩；**休克**：所有反射消失；**馬尾**：LMN、不對稱。"
+  },
+  {
+   "id": "localization-spinal-peripheral-f04",
+   "type": "flash",
+   "tag": "神經根病變",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "神經根？",
+   "back": "頸 C7；腰 L5、S1；**壓下一號**；**L5**：大拇趾、足背屈、內翻弱、反射正常；**S1**：蹠屈、踝反射消失。"
+  },
+  {
+   "id": "localization-spinal-peripheral-f05",
+   "type": "flash",
+   "tag": "神經叢與周邊神經",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "周邊神經？",
+   "back": "**橈**：垂腕、鉛；**正中**：腕隧道、夜間；**尺**：小指、肘；**腓總**：垂足、內翻正常；脛神經不垂足。"
+  }
+ ]
+}

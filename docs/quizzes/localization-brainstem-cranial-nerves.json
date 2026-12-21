@@ -1,0 +1,795 @@
+{
+ "id": "localization-brainstem-cranial-nerves",
+ "note": "localization-brainstem-cranial-nerves",
+ "title": "Localization (二)：腦幹與腦神經",
+ "version": 1,
+ "questions": [
+  {
+   "id": "localization-brainstem-cranial-nerves-fc1",
+   "type": "single",
+   "tag": "腦幹解剖與定位原則",
+   "sec": 1,
+   "source": "FC 101 年",
+   "stem": "下列有關椎基底動脈系統的敘述，何者錯誤？",
+   "options": [
+    "椎動脈起源於主動脈弓",
+    "PCA 缺血性中風會造成視野缺損",
+    "中腦的血流主要來自基底動脈",
+    "後交通動脈連接內頸動脈系統與 PCA"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。椎動脈來自鎖骨下動脈。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：後循環。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc2",
+   "type": "single",
+   "tag": "腦幹解剖與定位原則",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "75 歲男性多次中風、高血壓、糖尿病，沒有明顯無力，但口齒不清、吞嚥困難、情緒失禁、兩側深部肌腱反射增強。何者最正確？",
+   "options": [
+    "可能是假性延髓麻痺",
+    "可能是糖尿病神經病變，與中風無關",
+    "可能是急性左側大腦半球梗塞，與過去中風無關",
+    "除中風外沒有其他疾病會造成此症狀"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。雙側皮質延髓徑。",
+    "錯。",
+    "錯。",
+    "錯。MS、ALS、腦瘤也會。"
+   ],
+   "explain": "考點：情緒失禁。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc3",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "76 歲婦人突然頭暈、口齒不清、聲音沙啞、右臉及左側肢體麻木、步態不穩、嘔吐，病灶最可能在？",
+   "options": [
+    "中腦",
+    "橋腦",
+    "延腦",
+    "小腦"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。外側延腦。",
+    "錯。"
+   ],
+   "explain": "考點：臉與肢體麻木不同側＋聲音沙啞。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc4",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "65 歲高血壓男性飯後突然頭暈、步態不穩，講話不清、吞嚥困難、右側作嘔反射消失、左側痛覺遲鈍。最可能哪條血管阻塞？",
+   "options": [
+    "右 PICA",
+    "左 PICA",
+    "右 AICA",
+    "左 AICA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：同側 IX、X，對側身體痛覺。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc5",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 91 年",
+   "stem": "腦梗塞病人出現眩暈、眼震、平衡失調、吞嚥困難、構音不清及單側肢體痛溫覺異常，最可能是哪條血管阻塞？",
+   "options": [
+    "MCA",
+    "ACA",
+    "PCA",
+    "PICA"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：Wallenberg。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc6",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 96 年",
+   "stem": "28 歲左撇子男性頸痛去整脊，20 分鐘後頸痛加劇、左臉麻木、左側肢體笨拙。最可能的診斷？",
+   "options": [
+    "基底動脈栓塞",
+    "頸椎椎間盤突出",
+    "頸動脈狹窄",
+    "椎動脈剝離"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。不會臉麻。",
+    "錯。",
+    "**正確**。整脊後頸痛。"
+   ],
+   "explain": "考點：年輕人椎動脈剝離。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc8",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "60 歲高血壓、糖尿病男性突發肢體無力、說話困難、站不穩、複視、頭暈；右側肢體無力、左側肢體失調、兩眼都無法向外轉。病灶最可能在？",
+   "options": [
+    "視丘",
+    "中腦",
+    "橋腦",
+    "延腦"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。VI 不能外展＋交叉肢體症狀。",
+    "錯。"
+   ],
+   "explain": "考點：下橋腦。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc9",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "中風造成閉鎖症候群，最常見的原因？",
+   "options": [
+    "內頸動脈阻塞",
+    "基底動脈阻塞",
+    "小血管梗塞",
+    "心房顫動造成的心因性栓子"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。雙側橋腦腹側。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：只能眨眼與垂直眼動。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc10",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 93 年",
+   "stem": "病人突發左側肢體癱瘓與右側動眼神經麻痺，病灶最可能在？",
+   "options": [
+    "基底核",
+    "中腦",
+    "延腦",
+    "橋腦"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。Weber。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：同側 III＋對側偏癱。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc11",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 93 年",
+   "stem": "腦梗塞病人有嗜睡、記憶障礙、視幻覺、眼球運動障礙、視野缺損，血管阻塞應位於？",
+   "options": [
+    "基底動脈頂端",
+    "上小腦動脈",
+    "PICA",
+    "延髓動脈"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：中腦、視丘、枕葉。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc12",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "52 歲男性突發右手辨距不良，CT 見左中腦紅核附近小出血；數月後出現軟顎 2–2.5 Hz 節律性向上收縮。MRI 最可能發現？",
+   "options": [
+    "左齒狀核肥大",
+    "右齒狀核肥大",
+    "左下橄欖核肥大",
+    "右下橄欖核肥大"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：Guillain-Mollaret 三角 → 軟顎肌陣攣。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc13",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "急性缺血性中風病人有右臉麻木、右側肢體失調、右側 Horner 及左側肢體痛覺下降，最可能的中風位置？",
+   "options": [
+    "右內側視丘",
+    "左內側中腦",
+    "左外側橋腦",
+    "右外側延腦"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：同側臉＋對側身體痛覺、同側 Horner。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc15",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "FC 114 年",
+   "stem": "基底動脈頂端阻塞，影響較少的結構是？",
+   "options": [
+    "中腦",
+    "橋腦",
+    "視丘",
+    "枕葉"
+   ],
+   "answer": 1,
+   "why": [
+    "受影響。",
+    "**較少（本題答案）**。",
+    "受影響。",
+    "受影響。"
+   ],
+   "explain": "考點：基底動脈頂端。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc16",
+   "type": "single",
+   "tag": "嗅神經與視覺路徑",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "關於腦下垂體腫瘤，何者最不恰當？",
+   "options": [
+    "雙顳側偏盲可能是症狀之一",
+    "可能因壓迫視交叉或侵犯視神經造成視力喪失",
+    "常合併血中泌乳激素低下",
+    "頭痛是常見表現"
+   ],
+   "answer": 2,
+   "why": [
+    "恰當。",
+    "恰當。",
+    "**最不恰當（本題答案）**。泌乳激素升高。",
+    "恰當。"
+   ],
+   "explain": "考點：由下往上壓 → 雙顳側偏盲。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc17",
+   "type": "single",
+   "tag": "嗅神經與視覺路徑",
+   "sec": 3,
+   "source": "FC 92 年",
+   "stem": "造成右側偏盲但黃斑視野保留的病變，是哪條血管阻塞？",
+   "options": [
+    "左 MCA",
+    "右 MCA",
+    "左 PCA",
+    "右 PCA"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。黃斑保留。",
+    "錯。"
+   ],
+   "explain": "考點：右側視野 → 左側病灶。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc19",
+   "type": "single",
+   "tag": "眼球運動與瞳孔",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "下列關於腦神經病變，何者錯誤？",
+   "options": [
+    "類固醇治療有助於 Bell's palsy",
+    "瞳孔反射正常是糖尿病動眼神經病變的特色",
+    "頭部外傷造成複視最常見的是外展神經",
+    "三叉神經痛最少侵犯第一分支"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。外傷最常傷到滑車神經。",
+    "正確。"
+   ],
+   "explain": "考點：腦神經病變。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc20",
+   "type": "single",
+   "tag": "眼球運動與瞳孔",
+   "sec": 4,
+   "source": "FC 100 年",
+   "stem": "60 歲女性一週前開始複視，沒有劇烈頭痛；右眼瞼下垂、直視時右眼向外偏，瞳孔光反射正常；腦脊髓液與腦血管攝影正常。最可能？",
+   "options": [
+    "後交通動脈瘤破裂",
+    "天幕切跡疝脫",
+    "缺血性動眼神經麻痺",
+    "海綿竇症候群"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。瞳孔會放大。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：缺血性動眼神經麻痺不影響瞳孔。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc21",
+   "type": "single",
+   "tag": "三叉神經與顏面神經",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "關於三叉神經痛，何者錯誤？",
+   "options": [
+    "疼痛侷限於單條或多條分支範圍",
+    "常發生於中老年",
+    "成因可能與腦幹附近血管壓迫有關，尤其是下小腦動脈",
+    "carbamazepine 是治療選項之一"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。主要是上小腦動脈。",
+    "正確。"
+   ],
+   "explain": "考點：三叉神經痛。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc22",
+   "type": "single",
+   "tag": "三叉神經與顏面神經",
+   "sec": 5,
+   "source": "FC 102 年",
+   "stem": "關於三叉神經痛，下列何者正確？",
+   "options": [
+    "大部分年輕時發病",
+    "第一分支最容易被侵犯",
+    "可在臉上找到誘發發作的特定點",
+    "疼痛區域常超過三叉神經分布範圍"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。中老年。",
+    "錯。V1 最少。",
+    "**正確**。扳機點。",
+    "錯。"
+   ],
+   "explain": "考點：沒有感覺缺失。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc23",
+   "type": "single",
+   "tag": "三叉神經與顏面神經",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "30 歲男性起床刷牙發現臉歪向左邊，漱口時水從右嘴角流出、右眼無法緊閉，右耳殼與外耳道紅腫、有小水泡且疼痛。何者最適合？",
+   "options": [
+    "可能是皰疹性三叉神經痛",
+    "通常預後良好",
+    "需併用抗病毒藥與 NSAID",
+    "需使用類固醇與抗病毒藥"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。是顏面神經。",
+    "錯。預後較差。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：Ramsay Hunt。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc25",
+   "type": "single",
+   "tag": "三叉神經與顏面神經",
+   "sec": 5,
+   "source": "FC 92 年",
+   "stem": "有關顏面神經麻痺的症狀，何者錯誤？",
+   "options": [
+    "眼皮無法閉合（Bell 現象）",
+    "前額皺紋消失",
+    "笑的時候嘴角歪向病側",
+    "病側舌前 2/3 味覺喪失",
+    "可能與皰疹病毒感染有關"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。嘴角歪向健側。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：周邊型顏面神經麻痺。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc26",
+   "type": "single",
+   "tag": "前庭耳蝸神經",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "下列何者不是神經纖維瘤第一型（NF1）的典型症狀？",
+   "options": [
+    "虹膜 Lisch 結節",
+    "咖啡牛奶斑",
+    "雙側聽神經瘤",
+    "皮膚多發神經纖維瘤"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。NF2。",
+    "是。"
+   ],
+   "explain": "考點：NF1 vs NF2。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-fc27",
+   "type": "single",
+   "tag": "前庭耳蝸神經",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "周邊型眩暈發作時，最可能的臨床徵象？",
+   "options": [
+    "吞嚥困難",
+    "複視",
+    "臉麻",
+    "耳鳴"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：周邊 vs 中樞眩暈。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-n01",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 105 年）右側內側延腦梗塞，會出現？",
+   "options": [
+    "右側舌頭無力＋左側肢體無力",
+    "右臉麻",
+    "右側肢體失調",
+    "右側 Horner",
+    "聲音沙啞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。伸舌偏病灶側。",
+    "錯。外側延腦。",
+    "錯。外側延腦。",
+    "錯。外側延腦。",
+    "錯。外側延腦。"
+   ],
+   "explain": "考點：內側延腦。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-n02",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 102 年）右側外側延腦梗塞，會出現？",
+   "options": [
+    "右臉痛覺下降＋右側肢體失調",
+    "右側肢體痛覺下降",
+    "右側肢體無力",
+    "左側舌頭無力",
+    "左臉痛覺下降"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。身體痛覺在對側。",
+    "錯。外側不影響運動。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：外側延腦。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-n03",
+   "type": "single",
+   "tag": "眼球運動與瞳孔",
+   "sec": 4,
+   "source": "自編",
+   "stem": "（改寫自 FC 111 年）看左邊時右眼不能內收、左眼外展眼震，聚合正常。病灶？",
+   "options": [
+    "右側 MLF",
+    "左側 MLF",
+    "右側 PPRF",
+    "左側 PPRF",
+    "右側動眼神經"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。以不能內收的那一眼命名。",
+    "錯。",
+    "錯。兩眼都不能看向同側。",
+    "錯。",
+    "錯。聚合會異常。"
+   ],
+   "explain": "考點：INO；年輕 → MS。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-n04",
+   "type": "single",
+   "tag": "三叉神經與顏面神經",
+   "sec": 5,
+   "source": "自編",
+   "stem": "（改寫自 FC 101 年）周邊型顏面神經麻痺較不可能出現？",
+   "options": [
+    "患側聽力減低",
+    "聽覺過敏",
+    "味覺障礙",
+    "額頭皺紋減少",
+    "耳後痛"
+   ],
+   "answer": 0,
+   "why": [
+    "**較不可能（本題答案）**。鐙骨肌麻痺 → 聽覺過敏。",
+    "可能。",
+    "可能。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：Bell's palsy。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-i01",
+   "type": "single",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "依下圖延腦切面，外側延腦症候群「沒有」哪項表現？",
+   "options": [
+    "對側偏癱",
+    "同側臉痛溫消失",
+    "同側 Horner",
+    "吞嚥困難、聲音沙啞",
+    "同側共濟失調"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。皮質脊髓徑在內側。",
+    "有。",
+    "有。",
+    "有。疑核。",
+    "有。"
+   ],
+   "explain": "考點：外側＝感覺與交感。\n**看圖**：注意 **Harrison 的切面背側朝下**（和 MRI 方向一致）｜**粉紅＝內側**：錐體、內側蹄系、XII 神經｜**藍綠＝外側**：脊髓視丘徑、**三叉神經脊髓核與徑**、**疑核（IX、X 運動）**、**下行交感徑**、前庭核、下小腦腳",
+   "img": [
+    {
+     "src": "figures/localization/h437-7.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-i02",
+   "type": "single",
+   "tag": "嗅神經與視覺路徑",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依下圖視覺路徑，顳葉 Meyer 環病灶造成？",
+   "options": [
+    "對側上象限盲",
+    "對側下象限盲",
+    "雙顳側偏盲",
+    "單眼失明",
+    "黃斑保留的同側偏盲"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。頂葉。",
+    "錯。視交叉。",
+    "錯。視交叉前。",
+    "錯。PCA。"
+   ],
+   "explain": "考點：視野缺損定位。\n**看圖**：視野圖**黑色＝看不到**，左眼在左、右眼在右（病人看出去的方向）｜上排是單眼病變（中心暗點、弧形暗點、高度性暗點）｜左下：**G 交界性暗點**（視交叉前方）、**H 雙顳側偏盲**（視交叉）、**I 同側偏盲**（視徑以後）、**J 上象限盲**（顳葉視放射）、**K 下象限盲**（頂葉視放射）、**L 黃斑保留的同側偏盲**（枕葉皮質）",
+   "img": [
+    {
+     "src": "figures/localization/h34-1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-i03",
+   "type": "single",
+   "tag": "三叉神經與顏面神經",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖，中樞型（UMN）與周邊型臉部無力的差別？",
+   "options": [
+    "中樞型額頭紋保留",
+    "中樞型整側臉無力",
+    "周邊型額頭紋保留",
+    "兩者相同",
+    "中樞型味覺喪失"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。上半臉雙側皮質支配。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：顏面神經。\n**看圖**：上半臉（紅線）由**兩側**運動皮質支配；下半臉（紫線）只由**對側**支配｜**Lesion A（皮質或內囊，UMN）→ 只有對側下半臉無力**｜**Lesion B（顏面神經，LMN）→ 同側整個臉無力**",
+   "img": [
+    {
+     "src": "figures/localization/b12-13.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-n05",
+   "type": "single",
+   "tag": "眼球運動與瞳孔",
+   "sec": 4,
+   "source": "自編",
+   "stem": "糖尿病病人右眼瞼下垂、眼睛向外下，瞳孔正常。最可能？",
+   "options": [
+    "缺血性動眼神經麻痺",
+    "後交通動脈瘤",
+    "Horner",
+    "滑車神經麻痺",
+    "重症肌無力"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。瞳孔放大＋痛 → 緊急 CTA。",
+    "錯。瞳孔縮小。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：瞳孔纖維在神經表面。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-n06",
+   "type": "single",
+   "tag": "前庭耳蝸神經",
+   "sec": 6,
+   "source": "自編",
+   "stem": "Weber 測試偏向左耳，右耳 Rinne 氣導 > 骨導、左耳骨導 > 氣導。結論？",
+   "options": [
+    "左耳傳導性聽損",
+    "右耳感音性聽損",
+    "左耳感音性聽損",
+    "正常",
+    "右耳傳導性聽損"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：傳導性偏患側；感音性偏健側。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-f01",
+   "type": "flash",
+   "tag": "腦幹解剖與定位原則",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "腦神經核分層？",
+   "back": "**III、IV 中腦**；**V–VIII 橋腦**；**IX–XII 延腦**；內側運動、外側感覺與交感；腦幹 = 同側腦神經＋對側肢體。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-f02",
+   "type": "flash",
+   "tag": "腦幹血管症候群",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "腦幹症候群？",
+   "back": "**Wallenberg**：同側臉、對側身體痛溫、Horner、沙啞、無無力；**內側延腦**：同側 XII＋對側偏癱；**Weber**：同側 III＋對側偏癱；**閉鎖**：基底動脈。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-f03",
+   "type": "flash",
+   "tag": "嗅神經與視覺路徑",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "視野？",
+   "back": "單眼 → 視交叉前；**雙顳側 → 視交叉**；同側偏盲 → 視交叉後；Meyer → 上象限；頂葉 → 下象限；**PCA → 黃斑保留**。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-f04",
+   "type": "flash",
+   "tag": "眼球運動與瞳孔",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "眼動？",
+   "back": "**SO4 LR6**；壓迫性 III → 瞳孔放大；缺血性 → 瞳孔正常；**外傷 → IV**；**ICP → VI**；INO = MLF。"
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves-f05",
+   "type": "flash",
+   "tag": "三叉神經與顏面神經",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "V 與 VII？",
+   "back": "三叉神經痛：**SCA 壓迫**、V1 最少、carbamazepine；**中樞型額頭保留**；Bell：類固醇；**Ramsay Hunt：VZV、類固醇＋抗病毒**。"
+  }
+ ]
+}

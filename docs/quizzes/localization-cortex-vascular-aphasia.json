@@ -1,0 +1,464 @@
+{
+ "id": "localization-cortex-vascular-aphasia",
+ "note": "localization-cortex-vascular-aphasia",
+ "title": "Localization (三)：大腦血管供應區、小洞、視丘與失語",
+ "version": 1,
+ "questions": [
+  {
+   "id": "localization-cortex-vascular-aphasia-fc1",
+   "type": "single",
+   "tag": "Willis 環與各血管供應區",
+   "sec": 1,
+   "source": "FC 114 年",
+   "stem": "前脈絡叢動脈阻塞造成的缺血症狀，下列何者最不常見？",
+   "options": [
+    "半邊視野缺損",
+    "半邊肢體無力",
+    "感覺功能下降",
+    "半邊忽略"
+   ],
+   "answer": 3,
+   "why": [
+    "常見。",
+    "常見。",
+    "常見。",
+    "**最不常見（本題答案）**。沒有皮質徵象。"
+   ],
+   "explain": "考點：前脈絡叢動脈 = 偏盲＋偏癱＋偏身感覺。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc2",
+   "type": "single",
+   "tag": "Willis 環與各血管供應區",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "70 歲男性有高血壓、冠心症，工作時突然左眼幾乎看不見，約 20 分鐘後恢復，若為血管疾病，最可能的病變血管？",
+   "options": [
+    "ACA",
+    "MCA",
+    "PCA",
+    "內頸動脈"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。眼動脈 → 一過性單眼失明。"
+   ],
+   "explain": "考點：amaurosis fugax。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc3",
+   "type": "single",
+   "tag": "皮質血管症候群",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "80 歲患者突發左側無力，左上肢肌力 1 分、左下肢 3 分，兩眼偏向右看，無明顯視野缺損與忽略。病灶最可能在？",
+   "options": [
+    "右額葉",
+    "右頂葉",
+    "內囊與殼核",
+    "右橋腦"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。手重於腳＋眼睛看向病灶側＋無視野缺損與忽略。",
+    "錯。會有忽略。",
+    "錯。臉手腳差不多、不凝視偏向。",
+    "錯。交叉徵象。"
+   ],
+   "explain": "考點：大腦中風眼睛看向病灶側。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc4",
+   "type": "single",
+   "tag": "皮質血管症候群",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "73 歲女性有高血壓與心律不整，突發左下肢無力、全身動作與說話變少，意識正常、語言理解尚可，其他肢體肌力正常。最可能的病變血管？",
+   "options": [
+    "右 ACA",
+    "右 MCA",
+    "右 PCA",
+    "基底動脈"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。下肢為主＋意志缺乏。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：ACA。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc5",
+   "type": "single",
+   "tag": "皮質血管症候群",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "75 歲男性有高血壓、糖尿病，突發右側肢體無力、兩眼偏向左側，合併意識障礙。若為腦梗塞，何者正確？",
+   "options": [
+    "是右側 MCA 區梗塞",
+    "腦水腫在第 1 天最嚴重、3 天後緩解",
+    "是小血管小洞梗塞",
+    "預後不佳、死亡率高"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。左側。",
+    "錯。水腫第 3 天最嚴重。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：大範圍 MCA 梗塞。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc7",
+   "type": "single",
+   "tag": "小洞症候群",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "下列何者最可能是小血管中風？",
+   "options": [
+    "右側無力合併失語",
+    "左側無力合併左側忽略",
+    "右側無力合併雙眼偏向左",
+    "左側無力合併左側肢體共濟失調"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。失語是皮質徵象。",
+    "錯。忽略。",
+    "錯。凝視偏向。",
+    "**正確**。共濟失調偏癱。"
+   ],
+   "explain": "考點：小洞沒有皮質徵象。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc8",
+   "type": "single",
+   "tag": "小洞症候群",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "下列何者最不可能是腦部小血管梗塞的表現？",
+   "options": [
+    "共濟失調偏癱",
+    "單純感覺異常",
+    "半側偏盲",
+    "單純半側肢體無力"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。",
+    "可能。"
+   ],
+   "explain": "考點：偏盲是大血管。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc10",
+   "type": "single",
+   "tag": "小洞症候群",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "70 歲女性有高血壓、糖尿病，早上突然口齒不清、右側肢體無力，意識清楚、語言表達尚可，右側上下肢肌力約 2 分，感覺正常。下列病灶何者最不可能？",
+   "options": [
+    "左內囊",
+    "左放射冠",
+    "左外側視丘",
+    "左橋腦"
+   ],
+   "answer": 2,
+   "why": [
+    "可能。",
+    "可能。",
+    "**最不可能（本題答案）**。外側視丘只影響感覺。",
+    "可能。"
+   ],
+   "explain": "考點：純運動小洞。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc11",
+   "type": "single",
+   "tag": "視丘",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "48 歲男性高血壓多年未規則服藥，工作時突然右臂、右腿、右臉麻木，沒有明顯無力。病灶最可能在？",
+   "options": [
+    "右視丘",
+    "左視丘",
+    "右中央前回",
+    "左中央前回"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。VPL＋VPM。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：純感覺小洞。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc12",
+   "type": "single",
+   "tag": "視丘",
+   "sec": 4,
+   "source": "FC 100 年",
+   "stem": "視丘痛症候群（thalamic pain syndrome）不常伴隨下列何症狀？",
+   "options": [
+    "同側偏盲",
+    "分離性感覺喪失",
+    "偏癱",
+    "半側感覺喪失"
+   ],
+   "answer": 2,
+   "why": [
+    "可伴隨。",
+    "可伴隨。",
+    "**不常伴隨（本題答案）**。",
+    "可伴隨。"
+   ],
+   "explain": "考點：視丘只管感覺。 FC 詳解：視丘只管感覺、不管運動"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc13",
+   "type": "single",
+   "tag": "失語與語言",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "40 歲女性急性失語，測驗時還可以重複簡短字句，最可能的失語類型？",
+   "options": [
+    "傳導性失語",
+    "Wernicke 失語",
+    "純字聾",
+    "跨皮質失語"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。複誦保留。"
+   ],
+   "explain": "考點：跨皮質失語（分水嶺）。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-fc14",
+   "type": "single",
+   "tag": "失語與語言",
+   "sec": 5,
+   "source": "FC 102 年",
+   "stem": "60 歲女性一年半來交談時常找不到適當字詞、以替代字充數，有時發脾氣；日常記憶與生活功能尚可，運動、感覺、平衡、自律神經都正常。最可能？",
+   "options": [
+    "原發性漸進失語症",
+    "路易氏體失智症",
+    "庫賈氏病",
+    "急性左 MCA 阻塞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。認知波動、幻視。",
+    "錯。快速惡化、肌躍。",
+    "錯。突發。"
+   ],
+   "explain": "考點：原發性漸進失語症。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-n01",
+   "type": "single",
+   "tag": "皮質血管症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "（改寫自 FC 91 年）昏迷、大小便失禁、右側癱瘓。原發病灶最可能在？",
+   "options": [
+    "左側額葉（內側）",
+    "右額顳葉",
+    "右頂枕葉",
+    "左側小腦",
+    "右側視丘"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：大小便失禁 → 額葉內側。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-n02",
+   "type": "single",
+   "tag": "小洞症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "（改寫自 FC 105 年）小洞梗塞常見的症狀組合？",
+   "options": [
+    "肢體失調、構音困難",
+    "失語、忽略",
+    "偏盲、失語",
+    "凝視偏向、忽略",
+    "失讀不失寫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。皮質徵象。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：小洞絕對不會有皮質徵象。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-i01",
+   "type": "single",
+   "tag": "Willis 環與各血管供應區",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依下圖血管供應區，對側下肢無力為主、尿失禁、抓握反射，是哪條動脈？",
+   "options": [
+    "ACA",
+    "MCA",
+    "PCA",
+    "前脈絡叢動脈",
+    "基底動脈"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。走內側。",
+    "錯。臉與上肢。",
+    "錯。枕葉。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Willis 環與供應區。\n**看圖**：(A) 冠狀切面、(B) 水平切面｜**藍＝ACA**（內側）、**黃＝MCA**（外側；淡黃上支、中黃下支、深黃深部分支）、**粉紅＝PCA**（枕葉、顳葉下內側）、**紅＝PCA 深部分支**（視丘）、**綠＝前脈絡叢動脈**（內囊後肢下部、視徑附近）",
+   "img": [
+    {
+     "src": "figures/localization/b10-9.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-i02",
+   "type": "single",
+   "tag": "失語與語言",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依下圖失語分類流程，流暢、理解好、複誦最差，是？",
+   "options": [
+    "傳導性失語",
+    "Broca",
+    "Wernicke",
+    "跨皮質運動型",
+    "全失語"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。弓狀束。",
+    "錯。不流暢。",
+    "錯。理解差。",
+    "錯。複誦保留。",
+    "錯。"
+   ],
+   "explain": "考點：流暢？理解？複誦？\n**看圖**：由上往下問三題：**流暢？→ 理解？→ 複誦？**\n- 不流暢：全失語、混合型跨皮質、**Broca**、跨皮質運動型\n- 流暢：**Wernicke**、跨皮質感覺型、**傳導性**、命名不能\n- 右上腦圖：紅＝前方（Broca 區）、藍＝後方（Wernicke 區）、綠＝弓狀束",
+   "img": [
+    {
+     "src": "figures/localization/b19-4.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-n03",
+   "type": "single",
+   "tag": "其他皮質功能",
+   "sec": 6,
+   "source": "自編",
+   "stem": "右側頂葉中風，最可能出現？",
+   "options": [
+    "左側忽略、病覺缺失",
+    "Gerstmann",
+    "失語",
+    "右側忽略",
+    "臉孔失認"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。左角迴。",
+    "錯。優勢側。",
+    "錯。",
+    "錯。雙側梭狀回。"
+   ],
+   "explain": "考點：其他皮質功能。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-n04",
+   "type": "single",
+   "tag": "皮質血管症候群",
+   "sec": 2,
+   "source": "自編",
+   "stem": "雙側 PCA 梗塞，病人否認自己看不見，瞳孔反射正常。稱為？",
+   "options": [
+    "Anton 症候群（皮質盲）",
+    "Balint",
+    "Gerstmann",
+    "Wernicke",
+    "Weber"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。雙側頂葉。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PCA。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-f01",
+   "type": "flash",
+   "tag": "Willis 環與各血管供應區",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "血管供應區？",
+   "back": "**ACA 內側、下肢**；**MCA 外側、臉上肢、語言**；**PCA 枕葉、視丘**；豆紋動脈 → 內囊；前脈絡叢 → 偏癱偏身感覺偏盲、無皮質徵象。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-f02",
+   "type": "flash",
+   "tag": "皮質血管症候群",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "皮質症候群？",
+   "back": "MCA：左 → 失語、右 → 忽略；**ACA：下肢、尿失禁、抓握**；PCA：偏盲、失讀不失寫、皮質盲；**眼睛看向病灶側**。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-f03",
+   "type": "flash",
+   "tag": "小洞症候群",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "小洞？",
+   "back": "**無失語、忽略、偏盲、凝視偏向**；純運動（內囊）、純感覺（視丘）、共濟失調偏癱、構音障礙笨手。"
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia-f04",
+   "type": "flash",
+   "tag": "失語與語言",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "失語？",
+   "back": "**Broca** 不流暢；**Wernicke** 理解差；**傳導性** 複誦最差；**跨皮質 = 複誦保留**；全失語三項都差。"
+  }
+ ]
+}

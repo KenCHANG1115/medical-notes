@@ -1066,6 +1066,39 @@
     "case": 0,
     "flash": 5
    }
+  },
+  {
+   "id": "localization-spinal-peripheral",
+   "note": "localization-spinal-peripheral",
+   "title": "Localization (一)：脊髓、神經根、神經叢與周邊神經",
+   "counts": {
+    "fc": 28,
+    "single": 36,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "localization-brainstem-cranial-nerves",
+   "note": "localization-brainstem-cranial-nerves",
+   "title": "Localization (二)：腦幹與腦神經",
+   "counts": {
+    "fc": 23,
+    "single": 32,
+    "case": 0,
+    "flash": 5
+   }
+  },
+  {
+   "id": "localization-cortex-vascular-aphasia",
+   "note": "localization-cortex-vascular-aphasia",
+   "title": "Localization (三)：大腦血管供應區、小洞、視丘與失語",
+   "counts": {
+    "fc": 12,
+    "single": 18,
+    "case": 0,
+    "flash": 4
+   }
   }
  ]
 }
