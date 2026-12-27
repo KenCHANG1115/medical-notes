@@ -1,0 +1,843 @@
+{
+  "id": "gyn-anatomy-cycle",
+  "title": "Pelvic Anatomy & Menstrual Cycle：骨盆解剖與月經週期",
+  "title_en": "Pelvic Anatomy, Embryology & Menstrual Cycle Physiology",
+  "title_zh": "骨盆解剖、胚胎發育與月經週期生理",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.5 Anatomy and Embryology (p.142–225)；Ch.7 Reproductive Physiology (p.282–315)；Ch.12 Pelvic Pain and Dysmenorrhea (p.604、616–620)；Ch.18 Menopause (p.1024)；Ch.23 PMS／PMDD (p.1208–1209)；Ch.36 Infertility (p.2291)",
+    "Williams Obstetrics 26e - Ch.5 Implantation and Placental Development (p.83–96)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 甲、胚胎解剖學 (p.210–219) 8 題；第三篇 甲、A. 月經週期 (p.414–426) 21 題；乙、G. 其他 (p.528) 1 題，共 30 題"
+  ],
+  "generated": "2026-12-28",
+  "updated": "2026-12-28",
+  "related": [
+    {
+      "id": "endo-gonad-men-net",
+      "name": "Gonad & Others：性腺低下、更年期與多毛症、MEN 與神經內分泌腫瘤"
+    },
+    {
+      "id": "endo-pituitary",
+      "name": "Pituitary：腦垂體低下、腦垂體腫瘤（泌乳素瘤、肢端肥大）與尿崩症"
+    },
+    {
+      "id": "pe-female-genitalia",
+      "name": "Female Genitalia 女性生殖器與骨盆檢查：外陰、窺陰器、雙合診與直腸陰道檢查"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 30 題｜最常考：**two-cell two-gonadotropin**、**減數分裂停在哪一步**、**LH surge 做了什麼**、**黃體素對內膜的作用**、**hCG 與著床窗期**；解剖考**提肛肌的組成**與**陰部神經**\n1. **胚胎**：沒有 AMH → Müllerian 管留下來 → 輸卵管、子宮、上段陰道；下段陰道來自泌尿生殖竇\n2. **骨盆底**：提肛肌像吊床，掛在 **arcus tendineus levator ani** 上；鬆了就脫垂、失禁\n3. **下視丘 → 腦垂體**：**脈衝式** GnRH → FSH、LH\n4. **濾泡期**：LH 叫 **theca** 做雄性素，FSH 叫 **granulosa** 把它變成雌激素 → 內膜**增生**\n5. **排卵**：雌激素高且持續 → 正回饋 → **LH surge** → 完成減數分裂 I、排卵、黃體化\n6. **黃體期**：黃體素 → 內膜**分泌期**，等胚胎；有 **hCG** 就救黃體，沒有就掉 → **月經**"
+        }
+      ]
+    },
+    {
+      "title": "胚胎發育：Müllerian、Wolffian 與泌尿生殖竇　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **女性是「預設路線」**：不需要雌激素，只要**沒有睪固酮、沒有 AMH**\n- **Müllerian（副中腎管）→ 輸卵管、子宮、上段陰道**；上端不融合 = 輸卵管，下端融合 = 子宮與上段陰道\n- **泌尿生殖竇 → 下段陰道**（sinovaginal bulbs，約下 20%）、膀胱、尿道、前庭\n- **Wolffian（中腎管）→ 男性**副睪、輸精管、儲精囊、射精管；女性退化，殘跡是 epoophoron、**Gartner duct cyst**\n- 男性三步：**SRY → 睪丸**；**Sertoli → AMH**（讓 Müllerian 退化）；**Leydig → testosterone**（留住 Wolffian）→ 5α-reductase → **DHT**（外生殖器、前列腺）\n- 陰道板靠 **central desquamation** 打通；沒打通 → **陰道橫向中隔**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "胚胎構造",
+            "女性",
+            "男性"
+          ],
+          "rows": [
+            [
+              "Müllerian 管（副中腎管）",
+              "輸卵管、子宮、上段陰道",
+              "退化（appendix testis）"
+            ],
+            [
+              "Wolffian 管（中腎管）",
+              "退化（epoophoron、Gartner cyst）",
+              "副睪、輸精管、儲精囊、射精管"
+            ],
+            [
+              "泌尿生殖竇",
+              "膀胱、尿道、下段陰道、Skene 腺、Bartholin 腺",
+              "膀胱、尿道、前列腺、Cowper 腺"
+            ],
+            [
+              "生殖結節",
+              "陰蒂",
+              "陰莖（龜頭）"
+            ],
+            [
+              "泌尿生殖褶",
+              "小陰唇",
+              "陰莖腹面（包住尿道）"
+            ],
+            [
+              "陰唇陰囊隆突",
+              "大陰唇",
+              "陰囊"
+            ],
+            [
+              "引帶（gubernaculum）",
+              "近端 → 卵巢韌帶；遠端 → 圓韌帶",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/b5-2.jpg",
+          "label": "Berek Fig. 5-2　子宮與陰道的形成",
+          "caption": "A：兩條副中腎管在泌尿生殖竇後壁相遇並融合；B：sinovaginal bulb 形成下段陰道；C：完成後的子宮、闊韌帶、處女膜與 Gartner cyst 的位置。",
+          "explain": "**【怎麼看】**看三件事：**上面兩條沒融合的是輸卵管**、**中間融合的是子宮與上段陰道**、**最下面從泌尿生殖竇長上來的是下段陰道**。兩個來源在陰道裡接起來，所以接不好就會有橫向中隔。\n**【考點】**副中腎管融合時會拉起兩片腹膜 → **闊韌帶**；Gartner cyst 在陰道側壁，是 Wolffian 管的殘跡。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼子宮異常的病人要順便檢查腎臟？**\n- 輸尿管芽是從 **Wolffian 管**長出來的，而 Wolffian 管又會**誘導** Müllerian 管發育\n- 所以一邊沒長好，另一邊常跟著出問題：**單側腎缺失常合併輸卵管、子宮或陰道異常**\n- 約 10% 新生兒有某種泌尿生殖系統異常\n- 臨床上：發現子宮畸形 → 查腎臟；發現單側腎 → 想到生殖道"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「AMH 會抑制 **Wolffian** 管」→ **錯**，AMH 抑制的是 **Müllerian** 管（FC 107 年）\n- 陰道 **defective canalization** → **橫向**中隔（FC 95 年）；**縱向**中隔是兩側副中腎管**融合**出問題\n- 女性外生殖器的形成**不靠雌激素**，靠的是「沒有睪固酮」（FC 111 年 D 選項）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：子宮陰道畸形的四種成因（Berek）",
+          "text": "- 副中腎管**融合不良** → 雙子宮（didelphys）、雙角子宮\n- 一側副中腎管**發育不全** → 單角子宮、殘角\n- 一側或兩側**部分沒長** → 缺子宮或缺陰道\n- **陰道板沒打通** → 橫向中隔\n- 原發性無月經怎麼鑑別 MRKH、處女膜閉鎖與橫向中隔，會在婦科第 2 篇「青春期與原發性無月經」說明"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.5 p.145–156（泌尿系統 p.145–147、生殖系統 p.147–152、Fig. 5-2 p.151、畸形 p.152–156）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. 胚胎學 p.210–212；其他 p.528"
+        }
+      ]
+    },
+    {
+      "title": "骨盆底肌肉、韌帶與支撐　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **提肛肌（levator ani）= pubococcygeus＋puborectalis＋iliococcygeus**\n- **骨盆膈（pelvic diaphragm）= 提肛肌＋尾骨肌（coccygeus）** → 尾骨肌**不屬於**提肛肌\n- 提肛肌像**吊床**，兩端掛在 **arcus tendineus levator ani（ATLA）**：閉孔內肌筋膜增厚形成，從恥骨到坐骨棘\n- **經陰道生產最容易傷到 pubococcygeus**（模擬生產時被拉長到原本的 3 倍以上）\n- **大便失禁**：骨盆底肌與肛門括約肌的**神經支配受損**\n- **DeLancey 三層支撐**：**I 吊**（主韌帶＋子宮薦韌帶）、**II 掛**（ATFP）、**III 黏**（會陰體、提肛肌）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/b5-7.jpg",
+          "label": "Berek Fig. 5-7C　骨盆膈側面觀",
+          "caption": "從骨盆內側看：前方是恥骨聯合，後方是薦骨；中間橫過的白線是 arcuate tendon（white line）。",
+          "explain": "**【怎麼看】**先找中間那條白線（arcuate tendon）：它貼在閉孔內肌上，從恥骨拉到坐骨棘，提肛肌的纖維就從這裡往下掛。再從前往後數：pubovaginal／puborectal → iliococcygeus → **coccygeus**（最後面，接坐骨棘，不算提肛肌）。\n**【考點】**FC 108 年「吊床兩端的橫木」問的就是這條白線。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "DeLancey",
+            "靠什麼撐",
+            "壞了會怎樣"
+          ],
+          "rows": [
+            [
+              "Level I（頂）",
+              "主韌帶＋子宮薦韌帶",
+              "子宮或陰道頂端脫垂"
+            ],
+            [
+              "Level II（中）",
+              "兩側掛在 arcus tendineus fasciae pelvis（ATFP）與提肛肌筋膜",
+              "前壁脫垂（膀胱膨出）、後壁脫垂"
+            ],
+            [
+              "Level III（底）",
+              "前接尿道、側接提肛肌、後接會陰體",
+              "前壁、後壁下段脫垂"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/b5-23.jpg",
+          "label": "Berek Fig. 5-23　DeLancey 三層支撐",
+          "caption": "由上往下看骨盆：Level I 懸吊頂端，Level II 側向附著，Level III 與會陰體、提肛肌融合。",
+          "explain": "**【怎麼看】**左上小圖是側面位置圖。主圖由下（Level I）往上（Level III）看：Level I 像**繩子把頂端往後上方吊**，Level II 像**兩側拉平的床單**，Level III 是**底部黏住**。\n**【考點】**頂端掉下來 → Level I 壞了 → 手術要重新懸吊頂端。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "韌帶",
+            "從哪到哪",
+            "記住什麼"
+          ],
+          "rows": [
+            [
+              "主韌帶（cardinal）",
+              "子宮頸、上段陰道 → 骨盆側壁",
+              "**主要支撐**；子宮動脈走在裡面，輸尿管從下方穿過"
+            ],
+            [
+              "子宮薦韌帶（uterosacral）",
+              "子宮頸 → 薦骨",
+              "**主要支撐**；主韌帶的後側延伸"
+            ],
+            [
+              "圓韌帶（round）",
+              "子宮角 → 腹股溝管 → 大陰唇",
+              "引帶遺跡；讓子宮前傾，**不是**主要支撐"
+            ],
+            [
+              "卵巢韌帶（ovarian）",
+              "卵巢 → 子宮",
+              "引帶遺跡"
+            ],
+            [
+              "骨盆漏斗韌帶（IP、suspensory）",
+              "卵巢 → 骨盆側壁",
+              "**裡面有卵巢動靜脈**；切除卵巢要結紮它"
+            ],
+            [
+              "闊韌帶（broad）",
+              "子宮 → 骨盆側壁的腹膜褶",
+              "只是腹膜；裡面有輸卵管、血管與輸尿管"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼生產會傷到 pubococcygeus，後來又會脫垂？**\n- pubococcygeus 在最前面、最靠近尿道和陰道，胎頭要從它中間的**泌尿生殖裂孔**擠出來 → 被拉得最長\n- 平常提肛肌以**慢縮肌**為主，持續收縮把裂孔關小；腹壓一增加，**快縮肌**再加一把力（凱格爾運動練的就是這個）\n- 肌肉或神經受傷 → 裂孔變大 → 器官的重量全落在韌帶和筋膜上 → 久了就脫垂"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- ATLA 和 ATFP 不要混：**ATLA 掛肌肉**（提肛肌），**ATFP 掛陰道側壁**\n- 大便失禁選「骨盆底肌**與**肛門括約肌**神經支配**受損」，比單選 pubococcygeus 或陰部神經完整（FC 103 年）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：會陰淺隙、深隙與會陰體",
+          "text": "- **會陰淺隙**：陰蒂、前庭球、Bartholin 腺、球海綿體肌、坐骨海綿體肌、淺會陰橫肌\n- **會陰深隙**：深會陰橫肌、尿道括約肌\n- **會陰體**：陰道與肛門之間的肌腱中心，球海綿體肌、肛門外括約肌、淺會陰橫肌都匯集在這裡 → 會陰切開或撕裂時要修好\n- **Bartholin 腺**開口在處女膜旁（同源男性 Cowper 腺）；**Skene 腺**開口在尿道旁（同源前列腺）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.5 p.163–169（骨盆膈、提肛肌、神經）、p.212–214（DeLancey、會陰體）、p.218–225（韌帶、骨盆底、arcus tendineus）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. 解剖學 p.213–215；考題 p.218–219"
+        }
+      ]
+    },
+    {
+      "title": "血管、輸尿管、淋巴與神經　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **輸尿管走在子宮動脈下面**（bridge over water），位置在**子宮頸外側 2–3 cm**、約坐骨棘高度\n- 輸尿管醫源性傷害約 **75%** 來自婦科手術；最危險的兩步是**結紮骨盆漏斗韌帶**和**結紮子宮動脈**\n- **卵巢動脈**直接來自**腹主動脈**；**子宮動脈**來自**髂內動脈**；兩條在子宮旁吻合\n- **右卵巢靜脈 → 下腔靜脈；左卵巢靜脈 → 左腎靜脈**\n- **淋巴**：**卵巢、輸卵管、子宮體上部 → 主動脈旁**；**子宮頸、上段陰道 → 閉孔、髂內外**；**外陰、下段陰道 → 腹股溝**\n- **陰部神經 S2–S4**：繞過**坐骨棘** → Alcock 管 → **肛門外括約肌**、尿道括約肌、會陰肌肉與外陰感覺"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/b5-25.jpg",
+          "label": "Berek Fig. 5-25　輸尿管的走向與危險位置",
+          "caption": "由上往下看骨盆腔：輸尿管沿骨盆側壁往前走，從子宮動脈下方穿過，最後進入膀胱。",
+          "explain": "**【怎麼看】**跟著黃色的管子走：後方先和**卵巢血管（骨盆漏斗韌帶）**靠在一起 → 沿側壁往下、貼著**子宮薦韌帶**外側 → 從**子宮動脈下面**穿過 → 轉向內側、經過陰道前方進膀胱。\n**【考點】**三個危險點：IP 韌帶、子宮動脈、陰道角。FC 口訣：小橋（子宮動脈）流水（輸尿管）。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/b5-11.jpg",
+          "label": "Berek Fig. 5-11　女性骨盆的淋巴引流",
+          "caption": "綠色為淋巴結；紫色箭頭為引流方向。",
+          "explain": "**【怎麼看】**紫色箭頭分三路：**往下外** → 腹股溝（外陰、下段陰道）；**往兩側** → 子宮旁、閉孔、髂外（子宮頸、上段陰道）；**往上** → 沿骨盆漏斗韌帶到主動脈旁（卵巢、輸卵管、子宮底）。\n**【考點】**淋巴往哪走，癌症就先往哪轉移：外陰癌看腹股溝，子宮頸癌看骨盆淋巴結，卵巢癌還要看主動脈旁。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼卵巢的血管和淋巴都接到那麼高的地方？**\n- 卵巢一開始長在**胸部高度**，後來才由引帶帶進骨盆\n- 血管、淋巴和神經是「**搬家前就接好的管線**」，跟著一起拉下來 → 動脈從腹主動脈來，淋巴回主動脈旁\n- 子宮、陰道本來就在骨盆長大 → 用的是髂內系統\n- 外陰是體表 → 走腹股溝"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 陰部神經檢測（St. Mark 電極）量的是**肛門括約肌**，不是提肛肌（FC 110 年）\n- 傳統說提肛肌也由陰部神經支配；Berek 指出證據支持它由**骨盆內側的 levator ani nerve（S3–S5）**支配\n- FC 講義把「子宮 → 髂外」寫成一句；子宮要**分段記**：上部還會到主動脈旁，下部和子宮頸走骨盆淋巴結"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：髂內動脈分支與腹腔鏡進針",
+          "text": "- **前幹**（內臟）：子宮、陰道、上下膀胱、中直腸、閉孔、內陰動脈\n- **後幹**（肌肉）：髂腰、薦外側、上臀動脈\n- 分支變異很大，手術時不能只靠課本順序\n- 骨盆側枝循環豐富：兩側髂內動脈結紮後仍有成功懷孕的報告，所以可用來控制大量骨盆出血\n- **腹腔鏡**：側邊套管最常傷到**下腹壁動脈**（髂外動脈分支）；肚臍正下方是主動脈末端，**分叉約在 L4–L5**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.5 p.169–172（血管）、p.176–183（淋巴 Table 5-5、陰部神經 Table 5-6）、p.193（輸尿管）、p.219–221（輸尿管傷害、Fig. 5-25）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. 解剖學 p.215–217；考題 p.217"
+        }
+      ]
+    },
+    {
+      "title": "下視丘—腦垂體：GnRH、FSH、LH 與受體　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **GnRH**：10 個胺基酸；**一定要脈衝式**才有效；半衰期只有 **2–4 分鐘**；**同時**管 FSH 和 LH\n- **持續給 GnRH → 受體 down-regulation → FSH、LH 下降**（GnRH agonist 的原理：先衝高、後壓低）\n- 脈衝**快** → 偏 LH；脈衝**慢** → 偏 FSH\n- **FSH、LH、TSH、hCG 的 α 次單元都一樣**，差別在 β；**GnRH 沒有次單元**\n- **受體位置**：類固醇、甲狀腺素 → **細胞核內**；蛋白質激素（FSH、LH、**hCG**、GnRH）→ **細胞膜上**\n- 女性的雄性素來自**卵巢＋腎上腺**，也是雌激素的**前驅物**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 GnRH 要「一下一下」給？**\n- 腦垂體細胞每次被刺激後，要時間把受體補回表面；**間歇**刺激會讓受體變多（up-regulation）\n- 一直按著門鈴不放 → 受體被收進去、變少 → 細胞不理你 → FSH、LH 掉下來\n- 臨床就利用這點：**GnRH agonist** 持續給藥 → 雌激素降到去勢程度 → 治療子宮內膜異位、肌瘤、性早熟\n- **GnRH antagonist** 直接擋住受體 → **沒有一開始的衝高**，24–72 小時內就見效"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「GnRH 只能刺激 LH，不能刺激 FSH」→ **錯**（FC 109 年）\n- 「hCG 的受體在細胞核」→ **錯**，hCG 和 LH 共用**細胞膜上**的 LH／hCG 受體（FC 109 年）\n- 停經後雄性素：隨**年齡**慢慢下降，**不是**停經那一刻才掉；停經後卵巢仍會製造雄性素（FC 111 年此題 C、D 都給分）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：GnRH 神經元從哪裡來？",
+          "text": "- 細胞本體主要在**弓狀核（arcuate nucleus）**，軸突送到正中隆起，經門脈血流到腦垂體前葉\n- 胚胎時從**嗅窩**遷移過來 → 遷移失敗就是 **Kallmann**（嗅覺喪失＋低促性腺性腺低下），見〈Gonad & Others〉\n- 濾泡期：脈衝頻率高、振幅小；黃體期：頻率越來越慢、振幅較大\n- **Prolactin** 平常被 **dopamine** 壓著，見〈Pituitary〉"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.7 p.289–295（GnRH、agonist／antagonist、促性腺激素結構、prolactin）；Ch.18 p.1024（停經與雄性素）；Ch.5 p.148（女性發育不需雌激素）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. 月經週期 p.415；考題 p.419、421、426"
+        }
+      ]
+    },
+    {
+      "title": "濾泡期：two-cell two-gonadotropin 與優勢濾泡　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **LH → theca 細胞 → 雄性素（主要是 androstenedione）**\n- 雄性素擴散到隔壁 → **FSH → granulosa 細胞 → aromatase → 雌激素**\n- **膽固醇 → 黃體素（C21）→ 雄性素（C19）→ 雌激素（C18）**，碳越做越少\n- **Theca 只有 LH 受體**；**granulosa 先有 FSH 受體**，排卵前才被 FSH 誘導出 LH 受體\n- **雌激素＋inhibin B → 負回饋壓 FSH** → 只有 FSH 受體最多的那顆活下來 = **優勢濾泡**\n- **Inhibin B：濾泡期；inhibin A：黃體期**\n- **黃體期固定約 14 天，週期長短由濾泡期決定**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/b7-11.jpg",
+          "label": "Berek Fig. 7-11　Two-cell, two-gonadotropin theory",
+          "caption": "上方大框為 theca 細胞（LH 受體），下方大框為 granulosa 細胞（FSH 受體）。",
+          "explain": "**【怎麼看】**上框：**LH** 接上受體 → 膽固醇做成 androstenedione、testosterone。箭頭往下 = 雄性素擴散到 granulosa。下框：**FSH** 接上受體 → aromatization → estrone、estradiol。\n**【考點】**口訣不用背，記「**L 對 T、F 對 G**」：LH–Theca，FSH–Granulosa。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 FSH 下降，優勢濾泡反而不會死？**\n- 一批濾泡一起長，都在分泌雌激素 → 雌激素和 inhibin B 把 FSH 壓低\n- FSH 變少，大家搶著用；**granulosa 細胞最多、FSH 受體最多**的那顆搶得到，繼續長\n- 它越長，雌激素越多，FSH 就更低 → 其他濾泡更活不下去 → 最後只剩一顆\n- 反過來想 **PCOS**：雄性素長期過多會壓低 FSH → 選不出優勢濾泡 → 不排卵\n- 反過來想**試管嬰兒**：從外面補 FSH，就能讓一整批都活下來"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「theca 受 **FSH** 刺激製造雄性素」→ **錯**，是 **LH**（FC 109 年）\n- 「LH surge 促進 **granulosa** 製造**雄性素**」→ **錯**，做雄性素的是 theca（FC 107 年）\n- 「排卵後黃體化的 granulosa 同時有 FSH 與 LH 受體」→ FC 106 年的**錯誤選項**；黃體靠 **LH** 維持\n- 濾泡期壓低 FSH 的 inhibin 是 **B**，不是 A（FC 109 年）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：濾泡的五個階段",
+          "text": "- **原始（primordial）**：一層**扁平** granulosa，卵母細胞停在減數分裂 I 前期\n- **初級（primary）**：一層**立方** granulosa，出現透明帶\n- **次級（secondary）**：多層 granulosa，**出現 theca 與血管**，FSH、LH 開始管得到\n- **三級（tertiary）**：出現**濾泡腔（antrum）**\n- **排卵前（Graafian）**：> 20 mm\n- 長到次級濾泡之前**不需要促性腺激素**；之後才需要\n- **AMH** 由 granulosa（初級到小腔前濾泡）分泌 → 反映**卵巢庫存量**，之後在不孕篇會用到"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.7 p.299–300（週期長度與荷爾蒙變化）、p.306–312（濾泡發育、two-cell theory、inhibin、AMH）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. 月經週期 p.414–418；考題 p.420、422、425"
+        }
+      ]
+    },
+    {
+      "title": "減數分裂、LH surge 與排卵　★ 7 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **卵細胞停兩次**：**第一次停在減數分裂 I 前期**（胎兒期就停）；**第二次停在減數分裂 II 中期**（排卵時）\n- **LH surge → 完成減數分裂 I**；**受精 → 完成減數分裂 II**\n- **出生前，所有卵原細胞都已變成初級卵母細胞**，出生後不再增加\n- 數量：20 週約 **600–700 萬** → 出生 **100–200 萬** → 青春期約 **30 萬** → 一生只排 **400–500 顆**\n- **正回饋條件**：estradiol **> 200 pg/mL 且持續約 48–50 小時** → LH surge\n- **排卵時間**：LH **開始上升後 34–36 小時**、**高峰後 10–12 小時**\n- **LH surge 做四件事**：重啟減數分裂、granulosa **黃體化**、製造**前列腺素**、**排卵**\n- **Mittelschmerz = 排卵痛**：月經週期中間、突發、單側、輕中度、會自己好"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "時間點",
+            "卵細胞狀態",
+            "誰推動"
+          ],
+          "rows": [
+            [
+              "胎兒約 8 週起",
+              "卵原細胞進入減數分裂 I → **初級卵母細胞**",
+              "—"
+            ],
+            [
+              "出生～排卵前",
+              "**停在減數分裂 I 前期**（diplotene）",
+              "granulosa 送來的抑制物（OMI、cAMP）壓著"
+            ],
+            [
+              "LH surge",
+              "germinal vesicle breakdown → **重啟並完成減數分裂 I** → 次級卵母細胞＋第一極體",
+              "**LH**"
+            ],
+            [
+              "排卵",
+              "**停在減數分裂 II 中期**",
+              "—"
+            ],
+            [
+              "受精",
+              "**完成減數分裂 II** → 排出第二極體",
+              "**精子**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 LH surge 一來，卵子就「醒了」？**\n- 平常 granulosa 透過**縫隙連接（gap junction）**一直送抑制物給卵母細胞，叫它別動\n- LH surge **切斷縫隙連接** → 抑制物進不來 → 細胞核膜破掉（**germinal vesicle breakdown**）→ 減數分裂 I 重新啟動\n- 所以 GVBD 代表「**重新啟動** meiosis I」，不是「完成」\n- 停在第二次中期、等精子來才走完，可以避免沒受精的卵浪費力氣繼續分裂"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「排卵時完成**兩次**減數分裂」→ **錯**，只完成第一次（FC 112 年）\n- **GVBD** → 選「**重新啟動**減數分裂 I」（FC 107 年）\n- 21 歲、月經後兩週突然下腹痛 → **排卵痛**；子宮內膜異位的痛在月經前到月經初期，外孕會有月經過期（FC 106 年）\n- **FC 詳解更正 1**（109 年 hormone X／Y／Z）：FC 寫 hormone Z 是 FSH；促使初級卵母細胞變次級的是 **LH surge**（Berek）。答案仍是 A（X 和 Y 都是 estrogen）\n- **FC 詳解更正 2**（112 年卵細胞題）：B 錯在 18–20 週形成的是**原始濾泡**；C 錯在初級到次級濾泡**不需要 FSH**（Berek）。答案仍是 A"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：排卵是「擠破」還是「慢慢流出」？",
+          "text": "- LH surge 讓濾泡壁的**前列腺素**與**蛋白酶**大增 → 壁變薄 → 表面鼓起一個小點（stigma）→ 卵子慢慢擠出\n- 直接量濾泡內壓力，並沒有爆破現象\n- 排卵痛來自**少量血液**與**濾泡液裡的前列腺素**刺激腹膜\n- 排卵前 granulosa 也開始做一點**黃體素**，它負責引發中期的 **FSH 小高峰**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.7 p.300（荷爾蒙變化）、p.305–308（卵母細胞數量、減數分裂）、p.312–313（LH surge、排卵）；Ch.12 p.604（mittelschmerz）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. 月經週期 p.414、417；考題 p.418–426"
+        }
+      ]
+    },
+    {
+      "title": "黃體期、著床與 hCG　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **黃體**分泌**黃體素**（最多）、雌激素、**inhibin A** → 一起壓低 FSH、LH\n- 黃體靠 **LH** 活著；沒懷孕 → **12–16 天**後退化成白體 → 荷爾蒙下降 → 月經\n- **hCG**：著床後由**滋養層細胞**製造，作用在**黃體的 LH 受體** → **救黃體（luteal rescue）**\n- **hCG 半衰期比 LH 長**（Williams：36 小時 vs 2 小時；FC：2–3 天 vs 20 分鐘）\n- **時間線**：受精在輸卵管**壺部** → 約 3 天後**桑葚胚**進子宮腔 → **囊胚**先從透明帶孵出 → 著床\n- **28 天週期的著床窗期 = 第 20–24 天**（排卵後約 6–10 天）\n- 懷孕約 **5 週**前靠黃體，之後胎盤接手（**luteal–placental shift**）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 hCG 要「假裝」是 LH？**\n- 排卵後黃體素和雌激素升高 → 負回饋把 LH 壓得很低 → 黃體快要沒有靠山\n- 如果胚胎不出聲，黃體 12–16 天就退化 → 內膜剝落 → 胚胎跟著被沖掉\n- 胚胎的滋養層分泌 **hCG**：α 次單元和 LH 相同、能接 LH 受體，而且**醣化多、半衰期長**，所以量少也撐得住\n- 臨床應用：**驗孕驗 hCG**；試管嬰兒用 hCG 代替 LH surge 來觸發排卵；擔心**卵巢過度刺激（OHSS）**時，可改用 GnRH agonist 觸發"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「hCG 半衰期比 LH **短**」→ **錯**（FC 106 年）\n- 著床**窗期**問月經第幾天 → **20–24**；問排卵後第幾天 → 選項裡選 **7–10 天**（FC 95、106 年）\n- 囊胚是在**子宮腔**裡形成，不是在輸卵管峽部與壺部交界（FC 96 年）\n- 週期不是 28 天時，**先往回扣 14 天**找排卵日，再往後加"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.7 p.304（分泌期與著床準備）、p.313–315（黃體、hCG、luteal–placental shift）；Ch.36 p.2291（hCG 與 GnRH agonist 觸發排卵）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.5 p.83（著床窗期）、p.85–86（桑葚胚、著床時間）、p.96（hCG 半衰期）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. 胚胎學 考題 p.211；A. 月經週期 p.417–418、考題 p.425"
+        }
+      ]
+    },
+    {
+      "title": "子宮內膜週期、痛經與經前症候群　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **卵巢濾泡期 = 內膜增生期**（雌激素）；**卵巢黃體期 = 內膜分泌期**（黃體素）\n- **雌激素：讓所有東西都長**（基質、腺體、血管）\n- **黃體素：基質停止分裂，但腺體分泌肝醣、螺旋動脈變長捲曲** → 適合著床\n- **月經**：黃體退化 → 荷爾蒙撤退 → **PGF2α** 讓螺旋動脈痙攣 → 缺血剝落；只掉**功能層**，**基底層**留著再生\n- **超音波**：排卵前（增生期末）= **三條線（triple line）**\n- **原發性痛經**：經血中**前列腺素**多 → 子宮強烈收縮缺血 → 用 **NSAID**\n- **經前症候群**：黃體期出現、月經來就好；**憂鬱、焦慮、易怒、乳房脹痛、頭痛**，**沒有躁症**\n- 正常週期 **21–35 天**、出血 **2–6 天**、量 **20–60 mL**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/b7-9.jpg",
+          "label": "Berek Fig. 7-9　月經週期：荷爾蒙、卵巢與內膜",
+          "caption": "上：LH、FSH、estradiol（E2）、progesterone（P）；中：卵巢濾泡與黃體；下：內膜厚度與腺體。虛線為排卵。",
+          "explain": "**【怎麼看】**依時間從左到右：① 一開始 FSH 稍高，叫醒一批濾泡；② **E2 先升到高峰**，③ 接著 **LH 衝高**（FSH 小高峰），④ 虛線**排卵**；⑤ 之後 **P 上升成主角**，E2 有第二個較矮的峰；⑥ 最後 E2、P 一起掉 → 月經。\n**【考點】**順序是 **E2 高峰 → LH 高峰 → 排卵 → P 高峰**。E2 有**兩個**峰，P 只有**一個**。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "增生期",
+            "分泌期"
+          ],
+          "rows": [
+            [
+              "對應卵巢",
+              "濾泡期",
+              "黃體期"
+            ],
+            [
+              "主角",
+              "雌激素",
+              "黃體素（＋雌激素）"
+            ],
+            [
+              "腺體",
+              "細直 → 變長、彎曲，很多有絲分裂",
+              "彎曲、充滿**肝醣**與分泌物"
+            ],
+            [
+              "基質",
+              "緻密、增生",
+              "停止增生、**水腫**，後期 pseudodecidual"
+            ],
+            [
+              "血管",
+              "開始增生",
+              "**螺旋動脈**變長、捲曲、明顯"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼「只有雌激素、沒有黃體素」很危險？**\n- 雌激素一直踩油門：內膜一直長\n- 黃體素是**煞車＋整理**：減少雌激素受體、停止有絲分裂，讓內膜成熟；它撤退時，內膜才會**整齊地一次剝落**\n- 不排卵（PCOS、青春期、停經前後）→ 沒有黃體 → 沒有黃體素 → 內膜越長越厚、東掉一塊西掉一塊 → **不規則出血**，久了變**內膜增生、內膜癌**\n- 這條邏輯會一路用到 PCOS、不正常子宮出血、內膜癌與更年期荷爾蒙治療"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「黃體素會**抑制血管與腺體**增生」→ FC 108 年的**錯誤選項**；黃體素抑制的是**基質**\n- 「黃體期 = 增生期」→ **錯**（FC 109 年）\n- 痛經婦女經血中較多的是**前列腺素**，不是黃體素或雌激素（FC 106 年）\n- PMS 症狀裡挑不常見的 → **躁症（mania）**（FC 104 年）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：PMS 與 PMDD",
+          "text": "- **PMDD** 是嚴重型，估計佔排卵婦女 3–5%；DSM-5 要求多數週期在經前一週有**至少 5 項**症狀\n- 其中至少一項是：情緒起伏大、易怒、憂鬱、焦慮\n- 要有 **2 個月以上的每日前瞻記錄**，且影響工作或人際\n- 痛經的次發原因（內膜異位、腺肌症）會在婦科第 12 篇說明"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.7 p.299–305（正常週期、Fig. 7-9、內膜變化、PGF2α）；Ch.12 p.616–620（原發性痛經）；Ch.23 p.1208–1209（PMS、PMDD）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. 月經週期 p.415–416；考題 p.420、422–424、426"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 109 年）：濾泡期 hormone X 上升會抑制 FSH；持續高濃度的 hormone Y 引發 LH surge；hormone Z 讓初級卵母細胞變成次級。X、Y、Z 是誰？",
+          "text": "1. 濾泡期誰會上升又壓低 FSH？→ **estrogen** 和 **inhibin B**（inhibin A 是黃體期）\n2. 誰「持續高濃度」會引發 LH surge？→ **estrogen**（> 200 pg/mL、約 48–50 小時）\n3. 初級變次級 = 完成減數分裂 I → 由 **LH surge** 推動 → Z 是 **LH**\n4. X = Y = estrogen → 選 **A**\n5. 重點：同一個雌激素，**低時負回饋、又高又久時正回饋**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 106 年）：21 歲女性，月經來之後兩週突然下腹痛",
+          "text": "1. 先算時間：月經後約兩週 = **排卵日附近**\n2. 逐一對時間：內膜異位 → 月經前到月經初期；外孕 → 月經**過期**；黃體囊腫破裂 → 排卵**後**的黃體期\n3. 時間最吻合 → **排卵痛（mittelschmerz）**\n4. 實際看診仍要**先驗孕**；痛在右下腹要考慮闌尾炎，痛得很厲害或生命徵象不穩要想到扭轉、破裂出血"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：週期固定 35 天的女性想懷孕，問哪一天排卵、哪幾天可能著床",
+          "text": "1. 黃體期固定約 14 天 → 從**下次月經往回扣** 14 天\n2. 35 − 14 = **第 21 天**排卵（不是第 14 天）\n3. 著床窗期 = 排卵後約 6–10 天 → **第 27–31 天**\n4. 所以她在第 14 天驗排卵會是陰性，不代表不排卵\n5. 確認有沒有排卵：**黃體中期**驗黃體素 → 她是約**第 28 天**，不是第 21 天"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.7 p.299–300、p.312–314"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下原頁影像核對；題號為本篇重編。近 11 年（103–113 年）27 題，另收 95、96 年 3 題。"
+        },
+        {
+          "type": "heading",
+          "text": "胚胎（§胚胎發育）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：關於胎兒性器官的分化之敘述，下列何者錯誤？（A 要有 Y 染色體並且有 SRY 基因，胎兒性器官才會發育成睪丸、輸精管、儲精囊與陰莖 B Sertoli 細胞會製造及分泌 AMH（antimüllerian hormone） C AMH 會抑制 Wolffian 管的分化與生長 D Leydig 細胞會製造及分泌 testosterone）（FC 107 年）",
+          "text": "**答：(C)。** AMH 由胎兒睪丸的 Sertoli 細胞分泌，抑制的是 **Müllerian** 管。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：女性陰道發育時如發生 Defective canalization 時可能會有下列何種結果？（A 陰道縱向中隔 B 陰道橫向中隔 C 處女膜閉鎖 D 子宮內膜中隔）（FC 95 年）",
+          "text": "**答：(B)。** 陰道板靠 central desquamation 打通，出錯時形成橫向中隔。"
+        },
+        {
+          "type": "heading",
+          "text": "骨盆底（§骨盆底肌肉）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：若將骨盆底部的 levator ani muscle 比喻為吊床（hammock），下列何種解剖構造所扮演的功能類似吊床兩端的橫木（吊床兩端主要的附著構造）？（A arcus tendineus levator ani（ATLA） B arcus tendineus fascia pelvis（ATFP） C obturator internus muscle D endopelvic fasciae）（FC 108 年）",
+          "text": "**答：(A)。** ATLA 是提肛肌的附著處；ATFP 掛的是陰道側壁。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：婦女骨盆底肌肉中，下列那一群肌肉較易受到經陰道生產時的損傷？（A coccygeus muscle B iliorectalis muscle C pubococcygeus muscle D anal sphincter muscle）（FC 104 年）",
+          "text": "**答：(C)。** 最靠近尿道與陰道，胎頭通過時被拉得最長。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：婦女發生大便失禁最有可能與下列何者有關？（A 恥骨尾骨肌（pubococcygeus muscle）受損 B 骨盆底肌與肛門括約肌神經支配受損 C 會陰神經（pudendal nerve）受損 D 閉孔肌（obturator muscle）受損）（FC 103 年）",
+          "text": "**答：(B)。** 控制排便要靠骨盆底肌與肛門括約肌一起作用。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：下列骨盆底的肌肉群中，那一肌肉不屬於提肛肌（levator ani muscle）？（A pubococcygeus muscle B iliococcygeus muscle C coccygeus muscle D puborectalis muscle）（FC 103 年）",
+          "text": "**答：(C)。** 尾骨肌屬於骨盆膈，但不屬於提肛肌。"
+        },
+        {
+          "type": "heading",
+          "text": "神經（§血管、輸尿管）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：陰部神經電氣學檢測測試 pudendal nerve terminal motor latency，可間接測量陰部神經終端神經完整性、神經肌肉的交接處（neuromuscular junction）及其支配之肌肉。測試時須使用指套電極片如 St. Mark 電極片，經陰道或直腸刺激位於腸骨脊（ischial spine）之陰部神經，並測量何處肌肉之反應？（A 肛門括約肌（anal sphincter） B 尿道括約肌（urethral sphincter） C 逼尿肌（detrusor muscle） D 提肛肌（levator ani muscle））（FC 110 年）",
+          "text": "**答：(A)。** 陰部神經支配肛門括約肌，受損會造成排便失禁。（題幹的「腸骨脊」即坐骨棘。）"
+        },
+        {
+          "type": "heading",
+          "text": "GnRH 與激素（§下視丘）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：雄性素（androgen）及雌激素（estrogen）是影響生育功能的重要激素，下列關於性激素的敘述何者錯誤？（A 雄性素是雌激素的前驅物 B 女性體內的雄性素並非全部由卵巢所分泌的 C 停經婦女體內雄性素仍維持不減 D 女性外生殖器發育是受到雌激素刺激而形成的）（FC 111 年）",
+          "text": "**官方：答 C、D 或 CD 均給分（一律給分處理，不收進小測驗）。** C：雄性素隨年齡逐漸減少，但停經後不會再突然下降，卵巢仍會製造。D：FC 認為外生殖器同時受雌激素與雄性素調控；依 Berek，女性外生殖器的胚胎發育靠的是「沒有睪固酮」。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：激素（hormones）的激發生理功能，必須先作用於受體（receptor）上，關於激素與受體之敘述，下列何者錯誤？（A 類固醇激素（steroid hormones）的受體存在於細胞核中 B 蛋白質性激素（peptide hormones）的受體存在於細胞膜上 C 人類絨毛膜性腺刺激素（hCG）的受體存在於細胞核中 D 甲狀腺激素（thyroid hormone）的受體存在於細胞核中）（FC 109 年）",
+          "text": "**答：(C)。** hCG 作用於 LH／hCG 受體，是細胞膜上的 G protein-coupled receptor。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：關於 GnRH（gonadotropin releasing hormone）之敘述，下列何者錯誤？（A GnRH 無法刺激腦下垂體分泌 FSH，只能刺激腦下垂體分泌 LH B GnRH 的分泌是脈衝性的方式（pulsatile fashion），也就是每隔一段時間才會分泌一次 C GnRH 是含有 10 個胺基酸的蛋白質分子 D GnRH 在體內代謝的半衰期很短，只有 2~4 分鐘）（FC 109 年）",
+          "text": "**答：(A)。** GnRH 同時刺激 LH 和 FSH。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：下列何者不是由 α-subunit 與 β-subunit 組合而成的激素？（A GnRH（gonadotropin releasing hormone） B TSH（thyroid stimulating hormone） C FSH（follicle stimulating hormone） D LH（luteinizing hormone））（FC 106 年）",
+          "text": "**答：(A)。** TSH、FSH、LH、hCG 的 α 相同、β 不同；GnRH 只是 10 個胺基酸的胜肽。"
+        },
+        {
+          "type": "heading",
+          "text": "濾泡期（§濾泡期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：關於性激素（sex hormones）的類固醇合成（steroidogenesis）之敘述，下列何者錯誤？（A 雌激素（estrogens）、雄性素（androgens）與黃體素（progesterone）都是由膽固醇（cholesterol）轉化而來 B 濾泡周圍的卵囊膜細胞（theca cells）製造雄性素（androgens）是經由 FSH 的刺激 C 雌激素（estrogens）是由雄性素（androgens）在芳香環轉化（aromatase）的作用下轉化而來 D 黃體素（progesterone）是含有 21 個碳原子的類固醇，雄性素（androgens）是含有 19 個碳原子的類固醇，而雌激素（estrogens）是含有 18 個碳原子的分子）（FC 109 年）",
+          "text": "**答：(B)。** theca 受 LH 刺激；granulosa 才是受 FSH 刺激。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：當女性處於月經週期的濾泡期（follicular phase），hormone X 的增加會負回饋抑制 FSH 的分泌；持續高濃度的 hormone Y 可誘發 LH surge；hormone Z 促使 primary oocyte 轉變成 secondary oocyte。下列敘述何者正確？（A Hormone X 即是 hormone Y B Hormone Y 即是 hormone Z C Hormone X 即是 hormone Z D Hormone X 是 inhibin-A）（FC 109 年）",
+          "text": "**答：(A)。** X 與 Y 都是 estrogen。濾泡期的 inhibin 是 B，不是 A。FC 詳解寫 Z 是 FSH，依 Berek 應為 **LH**（LH surge 使減數分裂 I 恢復並完成）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：關於卵巢濾泡雙細胞雙性腺刺激素系統（two-cell，two-gonadotropin system）之敘述，下列何者錯誤？（A 濾泡中顆粒細胞（granulosa cells）的細胞膜上有 FSH 受體（receptor） B 顆粒細胞中的芳香環轉化酶（aromatase）活性是受 FSH 的刺激才活化 C 卵巢濾泡在排卵之後，黃體化的顆粒細胞之細胞膜上會同時出現 FSH 受體與 LH 受體 D 卵巢濾泡周圍的卵囊膜細胞（theca cells）只有 LH 受體）（FC 106 年）",
+          "text": "**答：(C)。** FC：黃體化的顆粒細胞只受 LH 刺激，分泌 estrogen、progesterone 和 inhibin。"
+        },
+        {
+          "type": "heading",
+          "text": "減數分裂與排卵（§減數分裂）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：下列關於人類卵細胞的敘述，何者正確？（A 卵原細胞（oogonium）在女嬰出生前就全部成為初級卵母細胞（primary oocyte） B 在懷孕 18~20 週時，初級卵母細胞（primary oocyte）會與顆粒細胞組合成初級濾泡（primary follicle） C 在青春期時，初級濾泡（primary follicle）受到濾泡刺激素（follicle-stimulating hormone, FSH）刺激，發育成二級濾泡（secondary follicle） D 在排卵時，初級卵母細胞（primary oocyte）會完成兩次減數分裂，成為卵子（ovum））（FC 112 年）",
+          "text": "**答：(A)。** B：胎兒期形成的是**原始**濾泡。C：依 Berek，長到次級濾泡之前不需要促性腺激素（FC 的理由是「不限於青春期」）。D：排卵時只完成第一次。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：卵細胞何時完成第二次減數分裂（meiosis II）？（A 性成熟時（puberty） B 月經來潮時（menstruation） C 排卵前（ovulation） D 受精後（fertilization））（FC 109 年）",
+          "text": "**答：(D)。** 排卵時停在第二次減數分裂中期，受精後才完成。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：卵細胞何時完成第一次減數分裂（meiosis I）？（A 性成熟時（puberty） B 黃體化激素潮放（LH surge）時 C 精子進入卵子之時 D 受精後（fertilization））（FC 108 年）",
+          "text": "**答：(B)。** LH surge 解除抑制，減數分裂 I 恢復並完成。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：關於排卵前 LH surge 的生理效應之敘述，下列何者錯誤？（A 可以恢復卵子第一次減數分裂（meiosis I）的進行 B 促進濾泡中顆粒細胞（granulose cells）的黃體化（luteinization） C 促進濾泡中顆粒細胞（granulose cells）製造及分泌前列腺素（prostaglandins） D 促進濾泡中顆粒細胞（granulose cells）製造及分泌雄性素（androgens））（FC 107 年）",
+          "text": "**答：(D)。** 製造雄性素的是 theca 細胞。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：卵子生成過程中，胚泡崩解（germinal vesicle breakdown, GVBD）現象出現，代表減數分裂的那一個階段？（A 重新啟動減數分裂 I（meiosis I） B 完成減數分裂 I（meiosis I） C 完成減數分裂 II（meiosis II） D 完成受精（fertilization））（FC 107 年）",
+          "text": "**答：(A)。** 卵子原本停在減數分裂 I 前期，LH surge 後核膜崩解、重新啟動。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：21 歲女性，月經來之後兩週，突然下腹疼痛，下列何者為最有可能的原因？（A 子宮內膜異位 B 子宮外孕 C 盲腸炎 D 排卵）（FC 106 年）",
+          "text": "**答：(D)。** 時間正好在排卵日；若痛在右下腹仍要與闌尾炎鑑別。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：慢性骨盆腔疼痛的鑑別診斷中 Mittelschmerz 表示：（A 痛經 B 排卵痛 C 發炎痛 D 痔瘡痛）（FC 105 年）",
+          "text": "**答：(B)。** 突發、輕微、單側，多在數小時內緩解，有時持續數天；約 20% 婦女曾經歷。"
+        },
+        {
+          "type": "heading",
+          "text": "黃體期與著床（§黃體期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：關於人類絨毛膜性腺刺激素（human chorionic gonadotropin, hCG）之敘述，下列何者錯誤？（A 作用於黃體細胞的 LH 受體上 B 由已經著床之胚胎的滋養層細胞（trophoblasts）所製造與分泌 C 在體內代謝的半衰期比 LH 短 D 黃體救援（luteal rescue）最主要的激素）（FC 106 年）",
+          "text": "**答：(C)。** hCG 較穩定，半衰期比 LH 長。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：若一位女性的生理月經週期是 28 天，著床窗期（implantation window）最有可能是在月經來潮後的第幾天？（A 12~15 天 B 16~19 天 C 20~24 天 D 25~27 天）（FC 106 年）",
+          "text": "**答：(C)。** 排卵在第 14 天，加 6–10 天。（B 選項 FC 原書印為 6~19 天，疑為漏字，這裡以 16~19 呈現。）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：有關正常人類囊胚（Blastocyst）之敘述，何者錯誤？（A 開始是在輸卵管窄狹部及壺部相接觸發育 B 停留在子宮腔的內分泌中約 72 小時再著床 C 著床前必須由透明帶（Zona pellucida）孵出 D 囊胚著床前已分化成內細胞團（Inner cell mass）及滋胚外層（Trophectoderm））（FC 96 年）",
+          "text": "**答：(A)。** 受精卵在輸卵管發育成桑葚胚，囊胚期已在子宮腔內。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q25：何時是胚胎在子宮內膜著床的時間？（A 排卵後第 7~10 天 B 月經週期的第 16~18 天 C 排卵後第 3~5 天 D 月經週期的第 28~30 天）（FC 95 年）",
+          "text": "**答：(A)。** 排卵後約 5–6 天形成囊胚，之後著床。"
+        },
+        {
+          "type": "heading",
+          "text": "內膜週期（§子宮內膜週期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q26：關於卵巢週期與子宮內膜週期之敘述，下列何者錯誤？（A 卵巢的濾泡期（follicular phase）相當於子宮內膜的增生期（proliferative phase） B 卵巢的黃體期（luteal phase）相當於子宮內膜的增生期（proliferative phase） C 卵巢的黃體期（luteal phase）相當於子宮內膜的分泌期（secretary phase） D 排卵後之黃體化顆粒細胞會製造及分泌黃體素）（FC 109 年）",
+          "text": "**答：(B)。** 黃體期對應的是分泌期。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q27：關於性類固醇激素對子宮內膜作用之敘述，下列何者錯誤？（A 雌激素會刺激子宮內膜基質細胞（stroma cells）的增生 B 黃體素會抑制子宮內膜基質細胞（stroma cells）的增生 C 雌激素會刺激子宮內膜中血管（blood vessels）與腺體（glands）的增生 D 黃體素會抑制子宮內膜中血管（blood vessels）與腺體（glands）的增生）（FC 108 年）",
+          "text": "**答：(D)。** 黃體素抑制基質的有絲分裂，但讓腺體富含肝醣、螺旋動脈更明顯。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-anatomy-cycle/fc-107-us-all.png",
+          "label": "FC 醫學(六)第1冊下 p.423　Q28 的四個選項",
+          "caption": "由左至右依序為 A、B、C、D。",
+          "explain": "**【怎麼看】**找子宮中央的內膜：**C 圖**可見清楚的**三條亮線**（中間是兩側內膜相貼的線，外側兩條是內膜與肌層的交界），中間夾著較暗的內膜 → 增生期末、接近排卵。\n**【考點】**看到三條線 → 增生期末、雌激素作用最強 → 接近排卵。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q28：子宮內膜會受荷爾蒙之影響而於超音波掃描下有所變化，下圖中那個超音波圖形，其內膜之變化顯示患者目前之生理情況，最接近於排卵日？（A 圖 A B 圖 B C 圖 C D 圖 D）（FC 107 年）",
+          "text": "**答：(C)。** 排卵前內膜受雌激素刺激增厚，超音波可見三條線（triple line）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q29：痛經婦女的經血中，下列何者含量較多？（A 前列腺素（prostaglandin） B 黃體素（progesterone） C 血管加壓素（vasopressin） D 動情激素（estrogen））（FC 106 年）",
+          "text": "**答：(A)。** 主要是 PGE2 與 PGF2α，使子宮高頻且不規律地收縮；NSAID 可阻斷。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q30：下列何者不是經前症候群（PMS）常見的症狀？（A 乳房脹痛（mastalgia） B 頭痛（headache） C 躁症（mania） D 心情低落（depression））（FC 104 年）",
+          "text": "**答：(C)。** 情緒症狀以焦慮、易怒、憂鬱為主。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "主題",
+            "速記"
+          ],
+          "rows": [
+            [
+              "Müllerian vs Wolffian",
+              "Müllerian：輸卵管、子宮、上段陰道；AMH 讓它退化。Wolffian：副睪、輸精管；testosterone 留住它"
+            ],
+            [
+              "提肛肌",
+              "pubococcygeus＋puborectalis＋iliococcygeus；尾骨肌不算；掛在 ATLA"
+            ],
+            [
+              "DeLancey",
+              "I 主韌帶＋子宮薦韌帶；II ATFP；III 會陰體"
+            ],
+            [
+              "輸尿管",
+              "子宮動脈下方、子宮頸外 2–3 cm；危險點：IP 韌帶、子宮動脈"
+            ],
+            [
+              "淋巴",
+              "卵巢、子宮底 → 主動脈旁；子宮頸 → 骨盆；外陰 → 腹股溝"
+            ],
+            [
+              "陰部神經",
+              "S2–S4、繞過坐骨棘、肛門外括約肌"
+            ],
+            [
+              "GnRH",
+              "10 胺基酸、脈衝式、半衰期 2–4 分鐘；持續給 → 受抑制"
+            ],
+            [
+              "Two-cell",
+              "LH–theca–雄性素；FSH–granulosa–aromatase–雌激素"
+            ],
+            [
+              "Inhibin",
+              "B 濾泡期；A 黃體期"
+            ],
+            [
+              "減數分裂",
+              "I 前期停（胎兒）→ LH surge 完成 I → 停在 II 中期 → 受精完成 II"
+            ],
+            [
+              "LH surge",
+              "E2 > 200 pg/mL 約 48–50 小時；開始後 34–36 小時排卵"
+            ],
+            [
+              "黃體",
+              "固定約 14 天；靠 LH；hCG 救援"
+            ],
+            [
+              "著床窗期",
+              "28 天週期的第 20–24 天"
+            ],
+            [
+              "內膜",
+              "雌激素 → 增生期；黃體素 → 分泌期（抑制基質，不抑制腺體與血管）"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

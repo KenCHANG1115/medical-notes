@@ -700,6 +700,18 @@
       ]
     },
     {
+      "name": "婦產科",
+      "diseases": [
+        {
+          "heading": "婦科：基礎與月經"
+        },
+        {
+          "id": "gyn-anatomy-cycle",
+          "name": "Pelvic Anatomy & Menstrual Cycle：骨盆解剖與月經週期"
+        }
+      ]
+    },
+    {
       "name": "值班守則",
       "diseases": [
         {

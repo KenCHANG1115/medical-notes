@@ -804,6 +804,17 @@
    }
   },
   {
+   "id": "skin-soft-tissue-bone-joint",
+   "note": "skin-soft-tissue-bone-joint",
+   "title": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)",
+   "counts": {
+    "fc": 11,
+    "single": 15,
+    "case": 1,
+    "flash": 5
+   }
+  },
+  {
    "id": "hiv-fundamentals-diagnosis",
    "note": "hiv-fundamentals-diagnosis",
    "title": "HIV/AIDS (一)：基礎與診斷",
@@ -837,47 +848,14 @@
    }
   },
   {
-   "id": "fever-exposure-zoonoses",
-   "note": "fever-exposure-zoonoses",
-   "title": "Fever and Exposure History (發燒與暴露史：人畜共通、蟲媒與旅遊感染)",
+   "id": "sexually-transmitted-infections",
+   "note": "sexually-transmitted-infections",
+   "title": "Sexually Transmitted Infections (性傳染病)",
    "counts": {
-    "fc": 27,
-    "single": 32,
-    "case": 1,
-    "flash": 6
-   }
-  },
-  {
-   "id": "antibiotics-infection-control",
-   "note": "antibiotics-infection-control",
-   "title": "Antibiotics and Infection Control (抗生素與感染管制)",
-   "counts": {
-    "fc": 20,
-    "single": 25,
-    "case": 1,
-    "flash": 5
-   }
-  },
-  {
-   "id": "pathogens-bacteria-fungi",
-   "note": "pathogens-bacteria-fungi",
-   "title": "Pathogens: Bacteria and Fungi (病原體各論：從臨床線索認菌)",
-   "counts": {
-    "fc": 8,
+    "fc": 6,
     "single": 12,
     "case": 1,
     "flash": 4
-   }
-  },
-  {
-   "id": "skin-soft-tissue-bone-joint",
-   "note": "skin-soft-tissue-bone-joint",
-   "title": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)",
-   "counts": {
-    "fc": 11,
-    "single": 15,
-    "case": 1,
-    "flash": 5
    }
   },
   {
@@ -892,14 +870,36 @@
    }
   },
   {
-   "id": "sexually-transmitted-infections",
-   "note": "sexually-transmitted-infections",
-   "title": "Sexually Transmitted Infections (性傳染病)",
+   "id": "fever-exposure-zoonoses",
+   "note": "fever-exposure-zoonoses",
+   "title": "Fever and Exposure History (發燒與暴露史：人畜共通、蟲媒與旅遊感染)",
    "counts": {
-    "fc": 6,
+    "fc": 27,
+    "single": 32,
+    "case": 1,
+    "flash": 6
+   }
+  },
+  {
+   "id": "pathogens-bacteria-fungi",
+   "note": "pathogens-bacteria-fungi",
+   "title": "Pathogens: Bacteria and Fungi (病原體各論：從臨床線索認菌)",
+   "counts": {
+    "fc": 8,
     "single": 12,
     "case": 1,
     "flash": 4
+   }
+  },
+  {
+   "id": "antibiotics-infection-control",
+   "note": "antibiotics-infection-control",
+   "title": "Antibiotics and Infection Control (抗生素與感染管制)",
+   "counts": {
+    "fc": 20,
+    "single": 25,
+    "case": 1,
+    "flash": 5
    }
   },
   {
@@ -1387,34 +1387,23 @@
    }
   },
   {
-   "id": "confusion-decreased-consciousness",
-   "note": "confusion-decreased-consciousness",
-   "title": "Confusion / Decreased Level of Consciousness (意識不清)",
+   "id": "gyn-anatomy-cycle",
+   "note": "gyn-anatomy-cycle",
+   "title": "Pelvic Anatomy & Menstrual Cycle：骨盆解剖與月經週期",
    "counts": {
-    "fc": 0,
-    "single": 11,
-    "case": 0,
-    "flash": 4
+    "fc": 29,
+    "single": 37,
+    "case": 1,
+    "flash": 7
    }
   },
   {
-   "id": "oncall-potassium-disorders",
-   "note": "oncall-potassium-disorders",
-   "title": "On Call: Potassium Disorders (值班鉀離子異常處置)",
+   "id": "oncall-hypotension",
+   "note": "oncall-hypotension",
+   "title": "On Call: 低血壓與休克（血壓掉了）",
    "counts": {
     "fc": 0,
-    "single": 10,
-    "case": 0,
-    "flash": 3
-   }
-  },
-  {
-   "id": "oncall-fever",
-   "note": "oncall-fever",
-   "title": "On Call: 發燒（住院病人發燒、敗血症、嗜中性球低下發燒）",
-   "counts": {
-    "fc": 0,
-    "single": 9,
+    "single": 8,
     "case": 0,
     "flash": 3
    }
@@ -1431,56 +1420,12 @@
    }
   },
   {
-   "id": "oncall-hypotension",
-   "note": "oncall-hypotension",
-   "title": "On Call: 低血壓與休克（血壓掉了）",
-   "counts": {
-    "fc": 0,
-    "single": 8,
-    "case": 0,
-    "flash": 3
-   }
-  },
-  {
    "id": "oncall-chest-pain",
    "note": "oncall-chest-pain",
    "title": "On Call: 胸痛（先抓會致命的五個）",
    "counts": {
     "fc": 0,
     "single": 8,
-    "case": 0,
-    "flash": 3
-   }
-  },
-  {
-   "id": "oncall-glucose",
-   "note": "oncall-glucose",
-   "title": "On Call: 血糖異常（低血糖、住院高血糖、DKA／HHS）",
-   "counts": {
-    "fc": 0,
-    "single": 9,
-    "case": 0,
-    "flash": 3
-   }
-  },
-  {
-   "id": "oncall-seizure",
-   "note": "oncall-seizure",
-   "title": "On Call: 抽搐（正在抽、抽完了、癲癇重積）",
-   "counts": {
-    "fc": 0,
-    "single": 9,
-    "case": 0,
-    "flash": 3
-   }
-  },
-  {
-   "id": "oncall-gi-bleeding",
-   "note": "oncall-gi-bleeding",
-   "title": "On Call: 腸胃道出血（吐血、黑便、血便）",
-   "counts": {
-    "fc": 0,
-    "single": 7,
     "case": 0,
     "flash": 3
    }
@@ -1508,9 +1453,42 @@
    }
   },
   {
-   "id": "oncall-oliguria",
-   "note": "oncall-oliguria",
-   "title": "On Call: 尿少（少尿、無尿、肌酸酐上升）",
+   "id": "confusion-decreased-consciousness",
+   "note": "confusion-decreased-consciousness",
+   "title": "Confusion / Decreased Level of Consciousness (意識不清)",
+   "counts": {
+    "fc": 0,
+    "single": 11,
+    "case": 0,
+    "flash": 4
+   }
+  },
+  {
+   "id": "oncall-seizure",
+   "note": "oncall-seizure",
+   "title": "On Call: 抽搐（正在抽、抽完了、癲癇重積）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-stroke-weakness",
+   "note": "oncall-stroke-weakness",
+   "title": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-dizziness",
+   "note": "oncall-dizziness",
+   "title": "On Call: 頭暈與眩暈（先排除危險的，再分周邊與中樞）",
    "counts": {
     "fc": 0,
     "single": 8,
@@ -1519,12 +1497,34 @@
    }
   },
   {
-   "id": "oncall-fall",
-   "note": "oncall-fall",
-   "title": "On Call: 病人跌倒（受傷評估、為什麼跌、預防再跌）",
+   "id": "oncall-insomnia-agitation",
+   "note": "oncall-insomnia-agitation",
+   "title": "On Call: 失眠與躁動（要安眠藥、病人很躁動）",
    "counts": {
     "fc": 0,
-    "single": 6,
+    "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-fever",
+   "note": "oncall-fever",
+   "title": "On Call: 發燒（住院病人發燒、敗血症、嗜中性球低下發燒）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-potassium-disorders",
+   "note": "oncall-potassium-disorders",
+   "title": "On Call: Potassium Disorders (值班鉀離子異常處置)",
+   "counts": {
+    "fc": 0,
+    "single": 10,
     "case": 0,
     "flash": 3
    }
@@ -1541,12 +1541,34 @@
    }
   },
   {
-   "id": "oncall-transfusion-reaction",
-   "note": "oncall-transfusion-reaction",
-   "title": "On Call: 輸血反應（輸血中發燒、喘、低血壓、起疹）",
+   "id": "oncall-glucose",
+   "note": "oncall-glucose",
+   "title": "On Call: 血糖異常（低血糖、住院高血糖、DKA／HHS）",
+   "counts": {
+    "fc": 0,
+    "single": 9,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-oliguria",
+   "note": "oncall-oliguria",
+   "title": "On Call: 尿少（少尿、無尿、肌酸酐上升）",
    "counts": {
     "fc": 0,
     "single": 8,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-gi-bleeding",
+   "note": "oncall-gi-bleeding",
+   "title": "On Call: 腸胃道出血（吐血、黑便、血便）",
+   "counts": {
+    "fc": 0,
+    "single": 7,
     "case": 0,
     "flash": 3
    }
@@ -1558,28 +1580,6 @@
    "counts": {
     "fc": 0,
     "single": 7,
-    "case": 0,
-    "flash": 3
-   }
-  },
-  {
-   "id": "oncall-pain",
-   "note": "oncall-pain",
-   "title": "On Call: 疼痛控制（新的痛先找原因，再選止痛藥）",
-   "counts": {
-    "fc": 0,
-    "single": 7,
-    "case": 0,
-    "flash": 3
-   }
-  },
-  {
-   "id": "oncall-insomnia-agitation",
-   "note": "oncall-insomnia-agitation",
-   "title": "On Call: 失眠與躁動（要安眠藥、病人很躁動）",
-   "counts": {
-    "fc": 0,
-    "single": 8,
     "case": 0,
     "flash": 3
    }
@@ -1607,23 +1607,34 @@
    }
   },
   {
-   "id": "oncall-dizziness",
-   "note": "oncall-dizziness",
-   "title": "On Call: 頭暈與眩暈（先排除危險的，再分周邊與中樞）",
+   "id": "oncall-pain",
+   "note": "oncall-pain",
+   "title": "On Call: 疼痛控制（新的痛先找原因，再選止痛藥）",
    "counts": {
     "fc": 0,
-    "single": 8,
+    "single": 7,
     "case": 0,
     "flash": 3
    }
   },
   {
-   "id": "oncall-stroke-weakness",
-   "note": "oncall-stroke-weakness",
-   "title": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）",
+   "id": "oncall-fall",
+   "note": "oncall-fall",
+   "title": "On Call: 病人跌倒（受傷評估、為什麼跌、預防再跌）",
    "counts": {
     "fc": 0,
-    "single": 9,
+    "single": 6,
+    "case": 0,
+    "flash": 3
+   }
+  },
+  {
+   "id": "oncall-transfusion-reaction",
+   "note": "oncall-transfusion-reaction",
+   "title": "On Call: 輸血反應（輸血中發燒、喘、低血壓、起疹）",
+   "counts": {
+    "fc": 0,
+    "single": 8,
     "case": 0,
     "flash": 3
    }
