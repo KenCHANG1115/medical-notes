@@ -1398,6 +1398,17 @@
    }
   },
   {
+   "id": "gyn-puberty-primary-amenorrhea",
+   "note": "gyn-puberty-primary-amenorrhea",
+   "title": "Puberty & Primary Amenorrhea：青春期與原發性無月經",
+   "counts": {
+    "fc": 19,
+    "single": 27,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

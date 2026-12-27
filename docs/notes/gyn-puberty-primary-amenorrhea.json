@@ -1,0 +1,822 @@
+{
+  "id": "gyn-puberty-primary-amenorrhea",
+  "title": "Puberty & Primary Amenorrhea：青春期與原發性無月經",
+  "title_en": "Puberty, Precocious Puberty, CAH, Primary Amenorrhea & DSD",
+  "title_zh": "青春期、性早熟、先天性腎上腺增生、原發性無月經與性發展差異",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.8 Puberty (p.329–401)；Ch.9 Pediatric and Adolescent Gynecology (p.408–417、448)；Ch.34 Amenorrhea (p.2034–2059)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第三篇 甲、B. 青春期 (p.427–432) 6 題；C. 無月經 (p.433–453) 14 題，共 20 題"
+  ],
+  "generated": "2026-12-28",
+  "updated": "2026-12-28",
+  "related": [
+    {
+      "id": "gyn-anatomy-cycle",
+      "name": "Pelvic Anatomy & Menstrual Cycle：骨盆解剖與月經週期"
+    },
+    {
+      "id": "endo-pituitary",
+      "name": "Pituitary：腦垂體低下、腦垂體腫瘤（泌乳素瘤、肢端肥大）與尿崩症"
+    },
+    {
+      "id": "endo-gonad-men-net",
+      "name": "Gonad & Others：性腺低下、更年期與多毛症、MEN 與神經內分泌腫瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 20 題｜最常考：**雄性素不敏感 vs MRKH**、**Turner**、**處女膜閉鎖**、**CAH**\n1. 青春期照順序來：**長高 → 乳房 → 陰毛 → 最快長高 → 初經**\n2. 太早（< 8 歲）→ 分**中樞性**（GnRH 太早開）還是**周邊性**（腺體自己分泌）\n3. 太晚：**13 歲沒有乳房**，或 **15 歲有第二性徵但沒有月經** → 要查\n4. 第一刀看**乳房**：有乳房 = 有過雌激素；沒有 = 沒有雌激素\n5. 有乳房 → 看**子宮**：沒子宮 → **MRKH**（有毛）或 **AIS**（沒毛）；有子宮又週期性腹痛 → **出口堵住**\n6. 沒乳房 → 看 **FSH**：高 → **Turner**（卵巢壞）；低 → **Kallmann**、體質性延遲（上游沒開）"
+        }
+      ]
+    },
+    {
+      "title": "正常青春期：順序與 Tanner 分期　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **順序：加速長高 → 乳芽（thelarche）→ 陰毛（pubarche）→ 長高最快 → 初經（menarche）→ 排卵**\n- **乳芽**通常是**第一個被看到**的變化；全程約 **4.5 年**\n- 女生**初經前**就過了長高最快的時期 → 初經後能長的不多\n- **骨齡**比實際年齡更能反映青春期進度\n- **雌二醇（estradiol）主要來自卵巢**；**陰毛、腋毛靠雄性素**（腎上腺＋卵巢）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-puberty-primary-amenorrhea/b8-2.jpg",
+          "label": "Berek Fig. 8-2　青春期事件順序（女生粉紅、男生藍綠）",
+          "caption": "橫軸為年齡；上方曲線為長高速度，下方色塊為各項發育的時間範圍。",
+          "explain": "**【怎麼看】**只看粉紅色：**Height spurt** 先開始 → **Breast（Bud）** → **Pubic hair（Scant）** → 曲線到最高點 → **Menarche** 出現在曲線**下坡**的地方。\n**【考點】**初經在長高高峰之後。男生的長高高峰比女生晚約 2 年。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tanner",
+            "乳房",
+            "陰毛"
+          ],
+          "rows": [
+            [
+              "I",
+              "摸不到乳房組織",
+              "沒有"
+            ],
+            [
+              "II",
+              "**乳芽**，乳暈開始變大",
+              "沿**大陰唇**出現"
+            ],
+            [
+              "III",
+              "乳房整體長大",
+              "長到**陰阜**"
+            ],
+            [
+              "IV",
+              "**乳暈與乳頭另外凸起**（second mound）",
+              "像成人，但不到大腿內側"
+            ],
+            [
+              "V",
+              "成熟，乳頭在乳房中線以下",
+              "長到大腿內側"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼乳房和陰毛要分開看？**\n- 乳房 = **雌激素**的指標；陰毛 = **雄性素**的指標，兩者來源不同\n- 所以兩者**不同步**就是線索：乳房好、沒有毛 → 雄性素**沒作用**（AIS）\n- 有毛、沒有乳房 → 腎上腺正常，但**卵巢沒有雌激素**（Turner 可以這樣）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 題目問「最先發育」：選項有**長高**又有**乳房**時會有爭議（FC 104 年兩個都給分）；臨床上先**看到**的是乳芽\n- Tanner IV 的特徵是乳暈**第二個隆起**，V 反而變平順"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.8 p.331–337（影響因素、順序、Tanner、骨齡）、p.339（adrenarche、estradiol 來源）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. 青春期 p.427–428；考題 p.431–432"
+        }
+      ]
+    },
+    {
+      "title": "性早熟與青春期前陰道出血　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **性早熟**：**8 歲前**出現第二性徵，或 10 歲前初經（FC）\n- **中樞性（GnRH-dependent）**：最多是**特發性**；要排除**下視丘 hamartoma** 等腦部病變 → 用 **GnRH agonist** 治療\n- **周邊性（GnRH-independent）**：卵巢囊腫、**granulosa cell tumor**、外源性雌激素、**McCune–Albright** → 治病因，**GnRH agonist 無效**\n- **異性性早熟（變男性化）一定是周邊性**，最常見是 **CAH**\n- **原發性甲狀腺低下**：唯一**骨齡落後**的性早熟\n- 青春期前陰道出血：先想**局部原因**——陰道炎、**異物**、外傷／**性侵**、尿道脫垂、**橫紋肌肉瘤（sarcoma botryoides）**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-puberty-primary-amenorrhea/b8-15.jpg",
+          "label": "Berek Fig. 8-15　女孩性早熟的評估流程",
+          "caption": "從 LH、FSH、TSH、T4 開始分流。",
+          "explain": "**【怎麼看】**第一層：**TSH 高、T4 低** → 甲狀腺低下；**LH 很高** → 會分泌性腺激素的腫瘤（hCG 會被當成 LH 測到）。中間 LH、FSH 低或模糊 → 看變化方向：**變女性化**驗 E2，**變男性化**驗 testosterone、DHEAS、17-OHP。\n**【考點】**17-OHP 高 → CAH。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼一直給 GnRH agonist 可以治「GnRH 太早開」？**\n- 腦垂體只認得**脈衝式**的 GnRH；持續給 → 受體減少 → FSH、LH 下降（見第 1 篇）\n- McCune–Albright 是**卵巢自己**在分泌（Gs 蛋白突變，開關關不掉），腦垂體本來就沒參與 → 壓腦垂體沒有用\n- 治療的主要目的是**保住身高**：雌激素會讓骨骺提早關閉；6 歲前發病的女孩效果最確定"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「沒有乳房或陰毛發育就可排除性早熟」→ **錯**（FC 113 年）；**單獨提早初經**、McCune–Albright 都可能先出血\n- 年齡界線：考試用 **8 歲**；Berek 的正式定義較嚴（白人 7 歲、非裔 6 歲），但也說多數兒童內分泌科醫師仍以 8 歲開始檢查\n- McCune–Albright 三聯：**多發性骨纖維發育不良＋邊緣不規則的咖啡牛奶斑＋性早熟**\n- 陰道口葡萄串樣腫塊 → **橫紋肌肉瘤**；甜甜圈樣、會痛的紅色腫塊 → **尿道脫垂**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：不一定要治的「提早發育」",
+          "text": "- **單純乳房早發**（premature thelarche）：多在 2 歲前，沒有其他性徵、骨齡正常 → 觀察\n- **單純陰毛早發**（premature adrenarche）：要排除非典型 CAH；日後 PCOS、胰島素阻抗風險較高\n- **單純提早初經**：出血幾天，可重複發生，多數之後發育正常\n- 看不到出血來源時 → 麻醉下做**陰道鏡（vaginoscopy）**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.8 p.370–381（分類、流程 Fig. 8-15、McCune–Albright、甲狀腺低下）；Ch.9 p.408–417（青春期前出血、異物、橫紋肌肉瘤）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. 青春期 p.428–430"
+        }
+      ]
+    },
+    {
+      "title": "先天性腎上腺增生（CAH）　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **體染色體隱性**；**21-hydroxylase** 缺乏佔絕大多數（FC 95%）\n- 皮質醇做不出來 → **ACTH 上升** → 前驅物往雄性素跑 → **46,XX 女嬰外陰男性化**\n- **子宮、輸卵管、卵巢正常**\n- 篩檢：血中 **17-OHP 升高**\n- 典型患者約 **3/4 會失鹽**：**低血鈉、高血鉀、低血壓** → 新生兒急症\n- 治療：**glucocorticoid**（壓 ACTH）；失鹽者加 **fludrocortisone**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "缺的酵素",
+            "外生殖器",
+            "血壓、電解質",
+            "一句話"
+          ],
+          "rows": [
+            [
+              "**21-hydroxylase**",
+              "46,XX 男性化",
+              "低血壓、低 Na、**高 K**",
+              "最常見；17-OHP 高"
+            ],
+            [
+              "**11β-hydroxylase**",
+              "46,XX 男性化",
+              "**高血壓**、低 K",
+              "DOC 堆積"
+            ],
+            [
+              "**17α-hydroxylase**",
+              "46,XY 也長成女性外觀；沒有第二性徵",
+              "**高血壓**、低 K",
+              "性激素做不出來"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 CAH 女嬰的子宮是正常的？**\n- 外生殖器看**雄性素**：太多 → 陰蒂變大、陰唇融合\n- 子宮、輸卵管看 **AMH**：AMH 只有**睪丸**會做\n- CAH 的女嬰是 46,XX、有卵巢、沒有睪丸 → 沒有 AMH → Müllerian 管正常發育\n- 所以「外觀像男生、裡面有子宮、摸不到睪丸」→ 第一個想 CAH"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「CAH 常合併子宮畸形」→ **錯**（FC 111 年）\n- **1 開頭（11、17）有高血壓**；21 是低血壓。口訣（通用）：第一個數字是 1 → 高血壓；第二個數字是 1 → 男性化（11 兩個都有）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：非典型（late-onset）CAH",
+          "text": "- 青春期後才出現多毛、青春痘、月經不規則 → **很像 PCOS**\n- 所以診斷 PCOS 前要驗 **17-OHP**（第 3 篇會再用到）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.8 p.381–388（CAH）；Ch.34 p.2045（17α-hydroxylase）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. 青春期 p.429；考題 p.431"
+        }
+      ]
+    },
+    {
+      "title": "原發性無月經的第一步：先看乳房，再看子宮",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **定義**：**13 歲**沒有月經也沒有第二性徵；或 **15 歲**有第二性徵但沒有月經\n- 最重要的一步是**確認有沒有子宮**（理學檢查＋超音波；看不清楚用 MRI）\n- **乳房 = 雌激素；子宮 = 沒有 AMH；陰毛 = 雄性素有作用**\n- **沒有乳房 → 驗 FSH**：高 → 做**染色體**；低 → 查**下視丘、腦垂體（MRI）**\n- 有性生活的可能 → 一樣先**驗孕**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "有子宮",
+            "沒有子宮"
+          ],
+          "rows": [
+            [
+              "**有乳房**",
+              "**出口阻塞**（處女膜閉鎖、陰道橫膈）；或續發性無月經的原因",
+              "**MRKH**（46,XX、有毛）；**AIS**（46,XY、沒毛）"
+            ],
+            [
+              "**沒有乳房**",
+              "FSH 高 → **Turner**、46,XX 性腺發育不全；FSH 低 → **Kallmann**、體質性延遲、腦瘤",
+              "46,XY 的 17α-hydroxylase 缺乏、5α-reductase 缺乏（少見）"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-puberty-primary-amenorrhea/b8-7.jpg",
+          "label": "Berek Fig. 8-7　青春期延遲與原發性無月經的評估流程",
+          "caption": "第一層依第二性徵分三路，中間一路再用 FSH、PRL 分流。",
+          "explain": "**【怎麼看】**第一層三個粉紅框就是答案的一半：**左**＝乳房比陰毛多 → **AIS**；**右**＝性徵成熟 → **出口阻塞或 MRKH**；**中**＝性徵不成熟 → 往下看 FSH。\n**【考點】**High FSH → Karyotype；Low FSH → 腦垂體與影像。圖中「Sellar x-ray」是舊做法，現在用 **MRI**（Ch.34）。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-puberty-primary-amenorrhea/b34-2.jpg",
+          "label": "Berek Fig. 34-2　原發性與續發性無月經的成因重疊",
+          "caption": "左圈原發、右圈續發、中間重疊。",
+          "explain": "**【怎麼看】**先記**只在左圈**的：性腺發育不全、Müllerian agenesis、AIS、GnRH 缺乏、橫膈、處女膜閉鎖——都是**一出生就決定**的。只在右圈的：**Sheehan、Asherman**——都是**後天**發生的。\n**【考點】**Kallmann 屬於左圈；PCOS、POI、高泌乳素在中間。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼先看乳房，不先抽血？**\n- 乳房等於一個「已經記錄好的雌激素檢驗」：有乳房 → 卵巢（或睪丸轉換的雌激素）曾經工作\n- 有乳房 → 荷爾蒙大致沒問題 → 問題在**管道** → 看子宮、陰道\n- 沒乳房 → 荷爾蒙沒開 → 問題在**軸** → 用 FSH 分上游、下游\n- 這一刀就把二十幾個診斷切成兩半"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- FC 定義另外寫「16 歲有第二性徵但無初經」（舊標準）；FC 後文與 Berek 都用 **15 歲**\n- 出現週期性腹痛 → 有子宮、有排卵 → 只是**出不來**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.8 p.347、p.350（Fig. 8-7）；Ch.34 p.2036–2037、p.2043（Fig. 34-2）、p.2051、p.2057"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. 青春期 p.429；C. 無月經 p.433–434、p.439–440"
+        }
+      ]
+    },
+    {
+      "title": "有乳房、沒有子宮：MRKH 與 AIS　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **MRKH（Müllerian agenesis）**：**46,XX**、卵巢正常 → **乳房、陰毛都正常**；沒有子宮與上段陰道\n- MRKH 可合併**腎臟、骨骼、聽力、心臟**異常 → **要查腎臟**\n- **AIS（雄性素不敏感）**：**46,XY**、**X-linked 隱性**、雄性素受體壞掉 → **有乳房、沒有陰毛腋毛**\n- AIS 有**睪丸**（腹腔、腹股溝或陰唇）→ 有 AMH → 沒有子宮\n- AIS 的 **testosterone 在男性範圍**；確診靠**染色體**\n- AIS 的睪丸**等青春期發育完再切除**，之後補雌激素"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "MRKH",
+            "完全型 AIS"
+          ],
+          "rows": [
+            [
+              "染色體",
+              "**46,XX**",
+              "**46,XY**"
+            ],
+            [
+              "性腺",
+              "卵巢",
+              "**睪丸**"
+            ],
+            [
+              "乳房",
+              "正常",
+              "正常（乳暈較淡）"
+            ],
+            [
+              "**陰毛、腋毛**",
+              "**正常**",
+              "**稀少或沒有**"
+            ],
+            [
+              "子宮",
+              "沒有",
+              "沒有"
+            ],
+            [
+              "Testosterone",
+              "女性範圍",
+              "**男性範圍或略高**"
+            ],
+            [
+              "遺傳",
+              "多為偶發",
+              "X-linked 隱性"
+            ],
+            [
+              "處置",
+              "陰道擴張器（首選）或手術；查腎臟、骨骼",
+              "青春期後切除睪丸＋補雌激素"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 AIS 的人沒有雄性素作用，卻有乳房？**\n- 睪丸照常製造大量 testosterone，但受體壞了 → 長不出陰毛，外生殖器走女性路線\n- 多出來的 testosterone 被 **aromatase 變成雌激素** → 乳房發育\n- 睪丸同時分泌 **AMH** → Müllerian 管退化 → 沒有子宮、上段陰道\n- 為什麼不急著切睪丸：青春期前惡性風險低，留著可以讓身體**自己完成乳房發育**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 18 歲、有乳房、**沒有腋毛陰毛** → **AIS**，不是 MRKH（FC 113 年）\n- 「AIS 有短小陰莖」→ **錯**，那是**部分型**（PAIS）（FC 113 年）\n- MRKH 可合併**聽覺**異常（FC 112 年），不是嗅覺；**嗅覺**是 Kallmann\n- 女孩有**腹股溝疝氣**又找不到子宮 → 想到 AIS，做染色體"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：MRKH 的治療與生育",
+          "text": "- 先教**漸進式陰道擴張**，多數成功；失敗才考慮 McIndoe、Vecchietti 等手術\n- 卵巢正常 → 可取卵；能否使用代理孕母依各國法律\n- 第二型合併：單側腎、骨盆腎、馬蹄腎、脊椎異常、心臟、聽力"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.34 p.2054–2059（MRKH、AIS、評估與治療）；Ch.8 p.370（AIS）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "C. 無月經 p.434–435；考題 p.440–442"
+        }
+      ]
+    },
+    {
+      "title": "有子宮、出不來：處女膜閉鎖、陰道橫膈與子宮畸形　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **典型**：第二性徵正常＋沒有初經＋**週期性下腹痛** → 血積在裡面（hematocolpos、hematometra）\n- **處女膜閉鎖**：會陰口**鼓出**（Valsalva 時更明顯）→ **十字切開引流**\n- **陰道橫膈**：症狀一樣，但會陰看不到鼓出 → 手術切除\n- **不可以**：用黃體素催經、只用針抽（會變成 pyocolpos）\n- 先天生殖道異常約佔原發性無月經 **20%**；**第二性徵大多正常**（卵巢正常）\n- 有 Müllerian 異常 → **查腎臟與泌尿道**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "子宮畸形",
+            "哪一步出錯",
+            "特徵"
+          ],
+          "rows": [
+            [
+              "無子宮",
+              "沒有發育",
+              "MRKH"
+            ],
+            [
+              "單角子宮",
+              "只長一側",
+              "可有殘角；同側腎臟可能缺"
+            ],
+            [
+              "雙子宮（didelphys）",
+              "**完全沒融合**",
+              "兩個子宮體、兩個子宮頸"
+            ],
+            [
+              "雙角子宮（bicornuate）",
+              "**部分沒融合**",
+              "子宮底**外面凹下去**"
+            ],
+            [
+              "中膈子宮（septate）",
+              "融合了，**中隔沒吸收**",
+              "外觀平整；最常見的子宮畸形"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼出口堵住的女生，內膜異位比較多？**\n- 經血沒有路出去 → 從輸卵管**逆流**到腹腔\n- 血塊與內膜細胞留在腹膜 → 內膜異位、沾黏\n- 所以越早解除阻塞，越能保護生育力\n- 這也是「不能用黃體素催經」的原因：藥會讓內膜剝落，但**門還關著**，只會更痛、積更多血"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 15 歲、性徵正常、週期性腹痛、超音波看到陰道積血 → 最不適當的是**黃體素催經**（FC 109 年）；IVP 反而合理（查腎臟）\n- 「Müllerian 異常者第二性徵大多發育遲緩」→ **錯**（FC 111 年）。**FC 詳解更正**：FC 寫「通常缺乏第二性徵」；Berek 明確寫多數 Müllerian 異常者卵巢正常、**第二性徵正常**。答案不變\n- **多卵巢症**不屬於 Müllerian 異常（FC 111 年）：卵巢不是 Müllerian 管來的"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：怎麼分雙角與中膈子宮？",
+          "text": "- 差別在**子宮底外輪廓**：雙角會凹下去，中膈是平的\n- 子宮輸卵管攝影（HSG）只看得到腔內 → **分不出來**；要靠 3D 超音波或 MRI\n- 這會影響反覆流產的處置（中膈可用子宮鏡切除），婦科第 17 篇再說明"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.34 p.2054（出口阻塞、20%）、p.2057–2058（鑑別與治療）；Ch.8 p.349–352（Müllerian 異常分類）；Ch.9 p.448"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "C. 無月經 p.437；考題 p.443–446、452"
+        }
+      ]
+    },
+    {
+      "title": "沒有乳房：Turner 與 Kallmann　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **Turner（45,X）**：**FSH 高、E2 低**；卵巢變成 **streak gonad**\n- Turner 外觀：**矮**、**蹼狀頸**、盾狀胸、肘外翻、**主動脈窄縮**（最多 30%）、**馬蹄腎**、甲狀腺炎；**智力大多正常**\n- 發生率約 **1/2,500** 女嬰；**有子宮** → 可用捐卵懷孕\n- 懷孕最怕**主動脈剝離、破裂** → 屬於懷孕的**相對禁忌**\n- 有 **Y 染色體**才要切除性腺（**gonadoblastoma**）\n- **生長激素早點給**（可早到 4 歲）；**雌激素約 12–14 歲**才從低劑量開始\n- **Kallmann**：GnRH 神經元沒遷移 → **FSH、LH、E2 都低＋嗅覺喪失**；身高正常、46,XX"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Turner",
+            "Kallmann"
+          ],
+          "rows": [
+            [
+              "壞在哪",
+              "卵巢",
+              "下視丘（GnRH）"
+            ],
+            [
+              "FSH／LH",
+              "**高**",
+              "**低**"
+            ],
+            [
+              "染色體",
+              "**45,X** 或嵌合",
+              "46,XX"
+            ],
+            [
+              "身高",
+              "**矮**",
+              "正常"
+            ],
+            [
+              "特殊線索",
+              "蹼狀頸、心臟、腎臟",
+              "**嗅覺喪失**、唇顎裂、聽力障礙"
+            ],
+            [
+              "想懷孕",
+              "多需**捐卵**",
+              "注射 **gonadotropin** 可誘導排卵"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 Turner 要「生長激素早給、雌激素晚給」？**\n- 矮是因為少了一份 **SHOX** 基因，不是缺生長激素；但給生長激素可以把身高往上推\n- **雌激素會讓骨骺關閉** → 太早給高劑量，身高就停了\n- 所以先衝身高，再用**低劑量雌激素**慢慢啟動青春期，最後加黃體素保護內膜"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 核型圖只有**一條 X、沒有 Y** → **不用**切性腺（FC 108 年）；看到 45,X/**46,XY** 才要切\n- **嵌合型**可能有月經，少數能自然懷孕（FC 108 年）\n- Turner 不會有青春痘增生（FC 106 年）：沒有卵巢雄性素\n- Kallmann 是 **hypo**gonadotropic（FC 103 年），而且是**原發性**無月經\n- **數字以 Berek 為準**：FC 本文寫雌激素 14–15 歲、題目詳解寫 11–12 歲，互相不一致；Berek 寫 **12–14 歲**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Turner 確診後要追蹤什麼？",
+          "text": "- **心臟**：超音波＋心臟 MRI，之後每 3–5 年追蹤\n- **腎臟**超音波；**甲狀腺**功能每年\n- 血壓、血糖、聽力長期追蹤\n- **純性腺發育不全**：身高正常、沒有 Turner 外觀，FSH 高；**46,XY（Swyer）**要切性腺\n- **體質性延遲**：家族史＋骨齡落後＋檢查都正常；女生比男生少見，屬**排除性診斷**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.8 p.354–358（Turner、治療）、p.361–363（Kallmann）；Ch.34 p.2038–2041、p.2047、p.2051–2054"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "C. 無月經 p.437–439；考題 p.445、448、451、453"
+        }
+      ]
+    },
+    {
+      "title": "性發展差異（DSD）：FC 所稱「真性／假性陰陽人」　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 現在用詞是 **DSD（disorders／differences of sex development）**；考題仍可能用舊名\n- **46,XX DSD（舊稱女性假性）**：有卵巢，外觀男性化 → 最常見是 **CAH**\n- **46,XY DSD（舊稱男性假性）**：有睪丸，外觀女性化或不明 → **AIS、5α-reductase 缺乏、雄性素合成障礙**\n- **Ovotesticular DSD（舊稱真性）**：**同時有卵巢與睪丸組織**，可在同一個性腺裡（**ovotestis**）；核型多為 **46,XX**\n- **5α-reductase 缺乏**：46,XY；出生像女生或外陰不明，**青春期變男性化**，**沒有乳房**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "AIS（完全型）",
+            "5α-reductase 缺乏"
+          ],
+          "rows": [
+            [
+              "缺什麼",
+              "受體",
+              "DHT"
+            ],
+            [
+              "乳房",
+              "**有**",
+              "**沒有**"
+            ],
+            [
+              "青春期",
+              "女性化",
+              "**聲音變粗、肌肉增加、陰莖變大**"
+            ],
+            [
+              "Wolffian 構造",
+              "沒有發育",
+              "**有**（只需要 testosterone）"
+            ],
+            [
+              "檢驗",
+              "T 高或正常",
+              "T 正常、**DHT 低、T/DHT 比值高**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼判斷「內在構造」要看性腺，不看外觀？**\n- 三件事各自獨立：**性腺**看 SRY；**子宮**看有沒有 AMH；**外觀**看雄性素（DHT）有沒有作用\n- 有睪丸就有 AMH → 沒子宮；有卵巢就沒有 AMH → 有子宮\n- ovotesticular 患者左右可以不同：**卵巢那一側有輸卵管與子宮角**，睪丸那一側沒有"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「真性不可能有卵巢與睪丸組織混在一起」→ **錯**，那就是 ovotestis（FC 112 年）\n- 「46,XX 假性的卵巢比正常人大」→ **錯**（FC 112 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.34 p.2048（5α-reductase）、p.2056–2057（ovotesticular DSD）；Ch.8 p.385–388（CAH）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "C. 無月經 p.435–436；考題 p.442–443"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 113 年）：18 歲沒有初經，驗孕陰性，有乳房，沒有腋毛與陰毛",
+          "text": "1. 看乳房：**有** → 有雌激素 → 不是 Turner、不是 Kallmann\n2. 看毛：**沒有** → 雄性素沒有作用\n3. 5α-reductase 缺乏會男性化、沒有乳房 → 排除\n4. MRKH 陰毛正常 → 排除\n5. 答案 **AIS**；下一步：確認沒有子宮、驗 testosterone、做**染色體**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 109 年）：15 歲，性徵正常、沒有初經、週期性腹痛，超音波見子宮與陰道擴張積液",
+          "text": "1. 有乳房 → 軸是好的；有子宮 → 不是 MRKH、AIS\n2. 週期性疼痛 → 內膜有在剝落，但**出不來**\n3. 積液同時在子宮**和陰道** → 阻塞點在陰道下方 → **處女膜閉鎖**或低位橫膈\n4. 內診看會陰有沒有鼓出 → 手術打開；順便查腎臟\n5. 催經只會讓血積更多 → 最不適當是**黃體素催經**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：16 歲、身高 162 cm，沒有乳房，有少量陰毛，FSH 68 mIU/mL",
+          "text": "1. 沒有乳房 → 沒有雌激素；FSH 高 → 壞在**卵巢**\n2. 身高正常、沒有 Turner 外觀 → 想到**純性腺發育不全**\n3. 下一步是**染色體**：**46,XX** → 補荷爾蒙；**46,XY（Swyer）** → 有 gonadoblastoma 風險，**要切除性腺**\n4. 兩者都有子宮 → 之後可考慮捐卵懷孕\n5. 陰毛來自腎上腺雄性素，不代表卵巢有功能"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.8 p.357–358；Ch.34 p.2044、p.2051–2057"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下原頁影像核對；題號為本篇重編。103–113 年共 20 題。FC「無月經」章其餘題目（高泌乳素、厭食症、診斷流程等）收在第 3 篇。"
+        },
+        {
+          "type": "heading",
+          "text": "青春期（§正常青春期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：女性毛髮生長，下列何者對男性素（androgen）濃度反應最敏感？（A 眉毛 B 睫毛 C 腳毛 D 陰毛）（FC 109 年）",
+          "text": "**答：(D)。** 陰毛的毛囊對雄性素最敏感，低濃度就會生長。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：青春期少女的雌二醇（estradiol），主要源自：（A 卵巢 B 脂肪 C 肝臟 D 腎上腺）（FC 104 年）",
+          "text": "**答：(A)。** 停經前雌激素主要由卵巢製造；停經後才以周邊轉換為主。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：女孩進入青春期，一般最先開始發育的部位為：（A 陰毛（pubic hair） B 乳房（breast） C 快速生長（height spurt） D 初經（menarche））（FC 104 年）",
+          "text": "**官方：答 B、C 或 BC 均給分（一律給分處理，不收進小測驗）。** 順序是加速長高 → 乳芽 → 陰毛 → 長高最快 → 初經 → 排卵；臨床上最先被注意到的是乳芽。"
+        },
+        {
+          "type": "heading",
+          "text": "性早熟（§性早熟）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：有關青春期之前的陰道出血，下列敘述何者錯誤？（A 出血來源必須同時考慮泌尿道及腸胃道的病因 B 出血若要區別是否為性早熟所致，可以先檢查乳房或恥毛是否有發育，若無發育，則可排除此診斷 C 陰道內發現置入異物，或是外陰部有受傷，均須考量是否為性侵害所造成 D 陰道口發現有紅色易出血凸出腫塊，有可能是尿道口脫垂或是陰道內橫紋肌惡性肉瘤）（FC 113 年）",
+          "text": "**答：(B)。** 單獨提早初經、McCune–Albright 都可能在其他性徵之前先出血，所以不能排除。"
+        },
+        {
+          "type": "heading",
+          "text": "先天性腎上腺增生（§先天性腎上腺增生）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：關於先天性腎上腺增生（congenital adrenal hyperplasia）的診治，下列敘述何者最不適當？（A 患者外陰性別不明（ambiguous genitalia） B 患者常合併子宮畸形 C 檢驗血中 17α- 羥基丙酮（17α-hydroxyprogesterone）濃度有助於診斷 D 治療需補充類固醇（如 hydrocortisone））（FC 111 年）",
+          "text": "**答：(B)。** 沒有睪丸就沒有 AMH，子宮發育正常。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：先天性腎上腺增生症（congenital adrenal hyperplasia, CAH）的遺傳模式為：（A 體染色體顯性遺傳 B 體染色體隱性遺傳 C 性聯遺傳 D 性染色體異常）（FC 105 年）",
+          "text": "**答：(B)。** 各型 CAH 都是體染色體隱性。"
+        },
+        {
+          "type": "heading",
+          "text": "有乳房沒有子宮（§有乳房、沒有子宮）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：有關先天性雄性素不敏感症（congenital androgen insensitivity）診斷，下列敘述何者最不適當？（A 性別染色體為 XY B 因先天缺陷影響正常雄性素受體功能所引起 C 診斷主要依據身體理學檢查、血清睪固酮（testosterone）濃度和染色體核型（karyotype） D 在身體理學檢查中，青春期患者會有乳房發育，短小陰莖，稀疏或缺乏腋毛及陰毛）（FC 113 年）",
+          "text": "**答：(D)。** 完全型外觀完全女性化、沒有陰莖；短小陰莖見於部分型（PAIS）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：18 歲門診患者在青春期一直沒有月經來潮，懷孕試驗為陰性，身體檢查發現有乳房發育，但是沒有腋毛或恥毛生成時，推測可能是下列何種診斷？（A Mayer-Rokitansky-Küster-Hauser syndrome B Androgen insensitivity syndrome C 5α-reductase deficiency syndrome D Kallmann syndrome）（FC 113 年）",
+          "text": "**答：(B)。** 有乳房、沒有毛 → 雄性素沒有作用。MRKH 陰毛正常；5α 缺乏與 Kallmann 沒有乳房。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：Mayer-Rokitansky-Küster-Hauser syndrome 會有陰道子宮發育不全，有些患者還可能伴隨著下列何種器官系統的異常？（A 視覺 B 味覺 C 嗅覺 D 聽覺）（FC 112 年）",
+          "text": "**答：(D)。** 第二型可合併腎臟、骨骼、心臟與聽力異常。嗅覺異常是 Kallmann。"
+        },
+        {
+          "type": "heading",
+          "text": "出口阻塞與子宮畸形（§有子宮、出不來）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：女性胎兒的雙側穆勒氏管（Müllerian ducts）彼此將交會融合，其間的隔層將吸收消失。這過程若發生失誤，所可能發生的先天性異常當中，並不包括下列的那一項？（A 無子宮 B 雙角子宮（bicornuate uterus） C 中膈子宮（septate uteri） D 多卵巢症（supernumerary ovary））（FC 111 年）",
+          "text": "**答：(D)。** 卵巢不是由 Müllerian 管發育而來。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：有關女性生殖道器官先天性異常（Müllerian anomalies），下列敘述何者最不適當？（A 約占原發性閉經（primary amenorrhea）20% 的病例 B 大多數患者第二性徵發育遲緩 C 包含處女膜閉鎖（imperforate hymen）、陰道隔膜（transverse vaginal septum）、子宮頸或陰道無發育（absence of the cervix or vagina） D 可能造成青少女無月經但週期性下腹痛）（FC 111 年）",
+          "text": "**答：(B)。** 卵巢功能正常，所以第二性徵正常（Berek）。FC 詳解寫「通常缺乏第二性徵」與 Berek 不符，答案不變。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：有穆勒氏管（Müllerian ducts）相關異常的女性，應進行下列那個系統的檢查？（A 上消化道 B 下消化道 C 腎臟泌尿道 D 骨盆腔底部支持系統）（FC 111 年）",
+          "text": "**答：(C)。** 生殖道與泌尿道一起發育，常同時異常。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-puberty-primary-amenorrhea/fc-109-q-us.png",
+          "label": "FC 醫學(六)第1冊下 p.445　Q13 附圖",
+          "caption": "下腹超音波；圖中原書已標示子宮與陰道。",
+          "explain": "**【怎麼看】**右邊大片黑色（無回音或低回音）是**撐大的陰道**，左邊和它相連的是**積液的子宮腔**，後方有回音增強 → 裡面是液體（積血）。\n**【考點】**陰道也撐大 → 阻塞點在陰道下端。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：15 歲女性，第二性徵發育正常，但未有初經並有週期性腹痛，超音波如圖所示，下列處置何者最不適當？（A 手術治療 B 黃體素催經（progesterone challenge test） C 腎臟攝影術（intravenous pyelography） D 詳細內診診查（pelvic examination））（FC 109 年）",
+          "text": "**答：(B)。** 出口堵住時催經只會積更多血；應切開引流，並檢查腎臟。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-puberty-primary-amenorrhea/fc-105-q-ct.png",
+          "label": "FC 醫學(六)第1冊下 p.452　Q14 附圖",
+          "caption": "骨盆腔電腦斷層橫切面。",
+          "explain": "**【怎麼看】**兩個充滿液體的腔從左右往中間靠攏，上方中間有一條凹陷與隔開的壁，像**愛心**；往下合成一個大腔。壁是加強顯影的子宮肌層。\n**【考點】**愛心形 = 兩側 Müllerian 管**融合不全**；腔內積液 = 出口阻塞。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：13 歲女性病患，月經未來且下腹痛，故接受電腦斷層檢查，結果如下圖。其最有可能的診斷為何？（A 子宮肌瘤（uterine myoma） B 子宮內膜癌（endometrial cancer） C 輸卵管卵巢膿瘍（tubo-ovarian abscess） D 子宮融合異常合併處女膜未穿孔（uterine fusion abnormality with imperforated hymen））（FC 105 年）",
+          "text": "**答：(D)。** 部分雙角子宮合併處女膜閉鎖，經血積在子宮腔（hematometra）。"
+        },
+        {
+          "type": "heading",
+          "text": "Turner 與 Kallmann（§沒有乳房）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：關於 Turner syndrome，下列敘述何者最適當？（A 約 25,000 名女新生兒中有 1 名 B 患者可能在懷孕期間因主動脈破裂而猝死的風險增加 C 生長激素（growth hormone）治療建議從青春期開始 D 性腺類固醇應該從 9 歲或 10 歲開始）（FC 110 年）",
+          "text": "**答：(B)。** A：約 1/2,500。C：生長激素可早到 4 歲開始。D：雌激素約 12–14 歲開始（Berek）。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-puberty-primary-amenorrhea/fc-108-q-karyotype.png",
+          "label": "FC 醫學(六)第1冊下 p.448　Q16 附圖",
+          "caption": "染色體核型：1–22 對體染色體與性染色體。",
+          "explain": "**【怎麼看】**直接跳到右下角的性染色體：**只有一條 X**，沒有第二條 X，也沒有 Y → **45,X**。\n**【考點】**沒有 Y → 不必切除性腺。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：15 歲就讀國三的女生因為至今仍無初經，由媽媽陪同前來看診。她身高 140 公分，體重 35 公斤。理學檢查發現無第二性徵，有明顯的蹼狀頸（webbed neck）。媽媽回憶女兒小時候因為先天性心臟病有接受過手術，也帶來過去做的染色體檢查報告，如圖所示。關於這名患者的狀況，下列敘述何者正確？（A 抽血驗 FSH/LH/Estradiol 的數值應是三者皆低 B 應建議病患立即手術切除性腺，因有癌變的風險 C 此疾病患者全無子宮發育 D 此疾病患者若為鑲嵌染色體型（mosaicism）仍可能有正常月經）（FC 108 年）",
+          "text": "**答：(D)。** A：FSH、LH 高、E2 低。B：有 Y 才切。C：沒有睪丸就沒有 AMH，子宮正常發育。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：下列何者非為透納氏症候群 Turner syndrome 之特徵？（A 身材短小 B 無月經 C 不孕症 D 青春痘增生）（FC 106 年）",
+          "text": "**答：(D)。** 卵巢衰竭，不會有雄性素過多的表現。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：一位 21 歲女病人因未有初經求診，身高正常，但乳房發育不良且無腋毛及陰毛，內診可見陰道及子宮頸發育完全。此外，病人亦抱怨嗅覺異常，關於此病人，下列敘述何者錯誤？（A 血中 FSH、LH 及 E2 最有可能呈現 hypergonadotropic hypogonadism B 可能合併子宮發育不良 C 可能合併唇顎裂及聽覺障礙 D 若病人尚無生育考量，可補充女性荷爾蒙及黃體素）（FC 103 年）",
+          "text": "**答：(A)。** Kallmann：GnRH 不足 → **hypo**gonadotropic hypogonadism。"
+        },
+        {
+          "type": "heading",
+          "text": "性發展差異（§性發展差異）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：關於假性陰陽人（pseudohermaphroditism），下列何者錯誤？（A 其外生殖器的樣子，與其染色體性別（chromosomal sex）不同 B 男性假性陰陽人（46,XY）常有尿道下裂（hypospadias） C 女性假性陰陽人（46,XX）的卵巢反而比一般正常女性更大 D 發生原因為性荷爾蒙濃度異常或是性荷爾蒙受體異常）（FC 112 年）",
+          "text": "**答：(C)。** 46,XX DSD 多因雄性素過多（如 CAH），卵巢不會更大。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：關於真性陰陽人（true hermaphroditism），下列何者錯誤？（A 同時具有卵巢組織與睪丸組織 B 如果有單側卵巢，則會有該側的單角子宮與輸卵管 C 有 Y 染色體 D 不可能有卵巢組織與睪丸組織混雜在一起的狀況）（FC 112 年）",
+          "text": "**答：(D)。** 兩種組織可在同一性腺內（ovotestis）。C 也不精確：Berek 指出多數是 46,XX，只有部分帶 Y；官方答案仍為 D。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "青春期順序",
+              "長高 → 乳芽 → 陰毛 → 長高最快 → 初經 → 排卵"
+            ],
+            [
+              "原發性無月經",
+              "13 歲沒性徵；15 歲有性徵"
+            ],
+            [
+              "有乳房、沒毛、沒子宮",
+              "AIS：46,XY、T 男性範圍、青春期後切睪丸"
+            ],
+            [
+              "有乳房、有毛、沒子宮",
+              "MRKH：46,XX、查腎臟、骨骼、聽力"
+            ],
+            [
+              "有乳房、有子宮、週期性腹痛",
+              "處女膜閉鎖（鼓出）或橫膈 → 手術，不催經"
+            ],
+            [
+              "沒乳房、FSH 高、矮",
+              "Turner：主動脈、馬蹄腎；有 Y 才切性腺"
+            ],
+            [
+              "沒乳房、FSH 低、聞不到",
+              "Kallmann"
+            ],
+            [
+              "出生像女生、青春期男性化",
+              "5α-reductase 缺乏：T/DHT 高"
+            ],
+            [
+              "女嬰外陰男性化＋低 Na 高 K",
+              "21-hydroxylase 缺乏：17-OHP"
+            ],
+            [
+              "性早熟＋咖啡牛奶斑＋骨病變",
+              "McCune–Albright：GnRH agonist 無效"
+            ],
+            [
+              "性早熟＋骨齡落後",
+              "甲狀腺低下"
+            ],
+            [
+              "葡萄串樣陰道腫塊",
+              "橫紋肌肉瘤"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

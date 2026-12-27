@@ -1,0 +1,771 @@
+{
+ "id": "gyn-puberty-primary-amenorrhea",
+ "note": "gyn-puberty-primary-amenorrhea",
+ "title": "Puberty & Primary Amenorrhea：青春期與原發性無月經",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc1",
+   "type": "single",
+   "tag": "正常青春期",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "女性毛髮生長，下列何者對男性素（androgen）濃度反應最敏感？",
+   "options": [
+    "眉毛",
+    "睫毛",
+    "腳毛",
+    "陰毛"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。低濃度雄性素就會讓陰毛生長。"
+   ],
+   "explain": "考點：陰毛 = 雄性素的指標；乳房 = 雌激素的指標。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc2",
+   "type": "single",
+   "tag": "正常青春期",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "青春期少女的雌二醇（estradiol），主要源自：",
+   "options": [
+    "卵巢",
+    "脂肪",
+    "肝臟",
+    "腎上腺"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。周邊轉換在停經後才是主要來源。",
+    "錯。",
+    "錯。腎上腺主要提供雄性素。"
+   ],
+   "explain": "考點：停經前雌激素來自卵巢。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc4",
+   "type": "single",
+   "tag": "性早熟與青春期前陰道出血",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關青春期之前的陰道出血，下列敘述何者錯誤？",
+   "options": [
+    "出血來源必須同時考慮泌尿道及腸胃道的病因",
+    "出血若要區別是否為性早熟所致，可以先檢查乳房或恥毛是否有發育，若無發育，則可排除此診斷",
+    "陰道內發現置入異物，或是外陰部有受傷，均須考量是否為性侵害所造成",
+    "陰道口發現有紅色易出血凸出腫塊，有可能是尿道口脫垂或是陰道內橫紋肌惡性肉瘤"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。單獨提早初經、McCune–Albright 可先出血。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：青春期前出血要先找局部原因，也不能只憑外觀排除性早熟。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc5",
+   "type": "single",
+   "tag": "先天性腎上腺增生（CAH）",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "關於先天性腎上腺增生（congenital adrenal hyperplasia）的診治，下列敘述何者最不適當？",
+   "options": [
+    "患者外陰性別不明（ambiguous genitalia）",
+    "患者常合併子宮畸形",
+    "檢驗血中 17α- 羥基丙酮（17α-hydroxyprogesterone）濃度有助於診斷",
+    "治療需補充類固醇（如 hydrocortisone）"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。沒有睪丸就沒有 AMH，子宮正常。",
+    "正確。",
+    "正確。壓下 ACTH。"
+   ],
+   "explain": "考點：CAH 影響的是外生殖器，不是內在構造。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc6",
+   "type": "single",
+   "tag": "先天性腎上腺增生（CAH）",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "先天性腎上腺增生症（congenital adrenal hyperplasia, CAH）的遺傳模式為：",
+   "options": [
+    "體染色體顯性遺傳",
+    "體染色體隱性遺傳",
+    "性聯遺傳",
+    "性染色體異常"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CAH 體染色體隱性；AIS 才是 X-linked 隱性。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc7",
+   "type": "single",
+   "tag": "有乳房、沒有子宮",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "有關先天性雄性素不敏感症（congenital androgen insensitivity）診斷，下列敘述何者最不適當？",
+   "options": [
+    "性別染色體為 XY",
+    "因先天缺陷影響正常雄性素受體功能所引起",
+    "診斷主要依據身體理學檢查、血清睪固酮（testosterone）濃度和染色體核型（karyotype）",
+    "在身體理學檢查中，青春期患者會有乳房發育，短小陰莖，稀疏或缺乏腋毛及陰毛"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。短小陰莖是部分型（PAIS）。"
+   ],
+   "explain": "考點：完全型 AIS 外觀完全女性化。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc8",
+   "type": "single",
+   "tag": "有乳房、沒有子宮",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "18 歲門診患者在青春期一直沒有月經來潮，懷孕試驗為陰性，身體檢查發現有乳房發育，但是沒有腋毛或恥毛生成時，推測可能是下列何種診斷？",
+   "options": [
+    "Mayer-Rokitansky-Küster-Hauser syndrome",
+    "Androgen insensitivity syndrome",
+    "5α-reductase deficiency syndrome",
+    "Kallmann syndrome"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。MRKH 陰毛正常。",
+    "**正確**。",
+    "錯。沒有乳房，青春期男性化。",
+    "錯。沒有乳房。"
+   ],
+   "explain": "考點：有乳房、沒有毛 → 雄性素沒有作用。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc9",
+   "type": "single",
+   "tag": "有乳房、沒有子宮",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "Mayer-Rokitansky-Küster-Hauser syndrome 會有陰道子宮發育不全，有些患者還可能伴隨著下列何種器官系統的異常？",
+   "options": [
+    "視覺",
+    "味覺",
+    "嗅覺",
+    "聽覺"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。嗅覺是 Kallmann。",
+    "**正確**。"
+   ],
+   "explain": "考點：MRKH 第二型——腎臟、骨骼、心臟、聽力。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc10",
+   "type": "single",
+   "tag": "有子宮、出不來",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "女性胎兒的雙側穆勒氏管（Müllerian ducts）彼此將交會融合，其間的隔層將吸收消失。這過程若發生失誤，所可能發生的先天性異常當中，並不包括下列的那一項？",
+   "options": [
+    "無子宮",
+    "雙角子宮（bicornuate uterus）",
+    "中膈子宮（septate uteri）",
+    "多卵巢症（supernumerary ovary）"
+   ],
+   "answer": 3,
+   "why": [
+    "屬於。",
+    "屬於。",
+    "屬於。",
+    "**不屬於（本題答案）**。卵巢不是 Müllerian 管來的。"
+   ],
+   "explain": "考點：Müllerian 管 → 輸卵管、子宮、上段陰道。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc11",
+   "type": "single",
+   "tag": "有子宮、出不來",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "有關女性生殖道器官先天性異常（Müllerian anomalies），下列敘述何者最不適當？",
+   "options": [
+    "約占原發性閉經（primary amenorrhea）20% 的病例",
+    "大多數患者第二性徵發育遲緩",
+    "包含處女膜閉鎖（imperforate hymen）、陰道隔膜（transverse vaginal septum）、子宮頸或陰道無發育（absence of the cervix or vagina）",
+    "可能造成青少女無月經但週期性下腹痛"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。卵巢正常 → 第二性徵正常。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：FC 詳解寫「通常缺乏第二性徵」，與 Berek 不符；答案不變。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc12",
+   "type": "single",
+   "tag": "有子宮、出不來",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "有穆勒氏管（Müllerian ducts）相關異常的女性，應進行下列那個系統的檢查？",
+   "options": [
+    "上消化道",
+    "下消化道",
+    "腎臟泌尿道",
+    "骨盆腔底部支持系統"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：發現子宮畸形 → 查腎臟。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc13",
+   "type": "single",
+   "tag": "有子宮、出不來",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "15 歲女性，第二性徵發育正常，但未有初經並有週期性腹痛，超音波如圖所示，下列處置何者最不適當？",
+   "options": [
+    "手術治療",
+    "黃體素催經（progesterone challenge test）",
+    "腎臟攝影術（intravenous pyelography）",
+    "詳細內診診查（pelvic examination）"
+   ],
+   "answer": 1,
+   "why": [
+    "適當。切開引流。",
+    "**最不適當（本題答案）**。門還關著，只會積更多血。",
+    "適當。查合併的腎臟異常。",
+    "適當。看會陰有沒有鼓出。"
+   ],
+   "explain": "考點：性徵正常 + 週期性腹痛 = 出口阻塞。",
+   "img": [
+    {
+     "src": "figures/gyn-puberty-primary-amenorrhea/fc-109-q-us.png",
+     "cap": "下腹超音波（原書標示子宮、陰道）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc14",
+   "type": "single",
+   "tag": "有子宮、出不來",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "13 歲女性病患，月經未來且下腹痛，故接受電腦斷層檢查，結果如下圖。其最有可能的診斷為何？",
+   "options": [
+    "子宮肌瘤（uterine myoma）",
+    "子宮內膜癌（endometrial cancer）",
+    "輸卵管卵巢膿瘍（tubo-ovarian abscess）",
+    "子宮融合異常合併處女膜未穿孔（uterine fusion abnormality with imperforated hymen）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。年齡不符。",
+    "錯。",
+    "**正確**。愛心形的雙角子宮合併積血。"
+   ],
+   "explain": "考點：兩個腔靠攏 = 融合不全；積液 = 出口阻塞。",
+   "img": [
+    {
+     "src": "figures/gyn-puberty-primary-amenorrhea/fc-105-q-ct.png",
+     "cap": "骨盆腔電腦斷層"
+    }
+   ]
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc15",
+   "type": "single",
+   "tag": "沒有乳房",
+   "sec": 7,
+   "source": "FC 110 年",
+   "stem": "關於 Turner syndrome，下列敘述何者最適當？",
+   "options": [
+    "約 25,000 名女新生兒中有 1 名",
+    "患者可能在懷孕期間因主動脈破裂而猝死的風險增加",
+    "生長激素（growth hormone）治療建議從青春期開始",
+    "性腺類固醇應該從 9 歲或 10 歲開始"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。約 1/2,500。",
+    "**正確**。",
+    "錯。可早到 4 歲開始。",
+    "錯。約 12–14 歲（Berek）。"
+   ],
+   "explain": "考點：Turner 懷孕最怕主動脈剝離。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc16",
+   "type": "single",
+   "tag": "沒有乳房",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "15 歲就讀國三的女生因為至今仍無初經，由媽媽陪同前來看診。她身高 140 公分，體重 35 公斤。理學檢查發現無第二性徵，有明顯的蹼狀頸（webbed neck）。媽媽回憶女兒小時候因為先天性心臟病有接受過手術，也帶來過去做的染色體檢查報告，如圖所示。關於這名患者的狀況，下列敘述何者正確？",
+   "options": [
+    "抽血驗 FSH/LH/Estradiol 的數值應是三者皆低",
+    "應建議病患立即手術切除性腺，因有癌變的風險",
+    "此疾病患者全無子宮發育",
+    "此疾病患者若為鑲嵌染色體型（mosaicism）仍可能有正常月經"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。FSH、LH 高，E2 低。",
+    "錯。沒有 Y 不用切。",
+    "錯。子宮正常發育。",
+    "**正確**。"
+   ],
+   "explain": "考點：核型只有一條 X → 45,X。",
+   "img": [
+    {
+     "src": "figures/gyn-puberty-primary-amenorrhea/fc-108-q-karyotype.png",
+     "cap": "染色體核型"
+    }
+   ]
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc17",
+   "type": "single",
+   "tag": "沒有乳房",
+   "sec": 7,
+   "source": "FC 106 年",
+   "stem": "下列何者非為透納氏症候群 Turner syndrome 之特徵？",
+   "options": [
+    "身材短小",
+    "無月經",
+    "不孕症",
+    "青春痘增生"
+   ],
+   "answer": 3,
+   "why": [
+    "是特徵。",
+    "是特徵。",
+    "是特徵。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：卵巢衰竭，不會有雄性素過多的表現。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc18",
+   "type": "single",
+   "tag": "沒有乳房",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "一位 21 歲女病人因未有初經求診，身高正常，但乳房發育不良且無腋毛及陰毛，內診可見陰道及子宮頸發育完全。此外，病人亦抱怨嗅覺異常，關於此病人，下列敘述何者錯誤？",
+   "options": [
+    "血中 FSH、LH 及 E2 最有可能呈現 hypergonadotropic hypogonadism",
+    "可能合併子宮發育不良",
+    "可能合併唇顎裂及聽覺障礙",
+    "若病人尚無生育考量，可補充女性荷爾蒙及黃體素"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。Kallmann 是 **hypo**gonadotropic。",
+    "正確。沒有雌激素，子宮小。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：嗅覺異常 + 沒有性徵 → Kallmann。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc19",
+   "type": "single",
+   "tag": "性發展差異（DSD）",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "關於假性陰陽人（pseudohermaphroditism），下列何者錯誤？",
+   "options": [
+    "其外生殖器的樣子，與其染色體性別（chromosomal sex）不同",
+    "男性假性陰陽人（46,XY）常有尿道下裂（hypospadias）",
+    "女性假性陰陽人（46,XX）的卵巢反而比一般正常女性更大",
+    "發生原因為性荷爾蒙濃度異常或是性荷爾蒙受體異常"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。",
+    "正確。"
+   ],
+   "explain": "考點：46,XX DSD 最常見是 CAH。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-fc20",
+   "type": "single",
+   "tag": "性發展差異（DSD）",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "關於真性陰陽人（true hermaphroditism），下列何者錯誤？",
+   "options": [
+    "同時具有卵巢組織與睪丸組織",
+    "如果有單側卵巢，則會有該側的單角子宮與輸卵管",
+    "有 Y 染色體",
+    "不可能有卵巢組織與睪丸組織混雜在一起的狀況"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "題目視為正確；實際上多數是 46,XX。",
+    "**錯誤（本題答案）**。可在同一性腺內（ovotestis）。"
+   ],
+   "explain": "考點：舊稱真性陰陽人，現稱 ovotesticular DSD。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n01",
+   "type": "single",
+   "tag": "正常青春期",
+   "sec": 1,
+   "source": "自編",
+   "stem": "健康女孩進入青春期，臨床上通常最先「看得到」的變化是？",
+   "options": [
+    "乳芽",
+    "初經",
+    "陰毛長到陰阜",
+    "排卵"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。長高雖先加速，但最先被注意到的是乳芽。",
+    "錯。在長高高峰之後。",
+    "錯。Tanner III。",
+    "錯。最後。"
+   ],
+   "explain": "考點：改寫自 FC 104 年（原題 B、C 都給分）。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n02",
+   "type": "single",
+   "tag": "性早熟與青春期前陰道出血",
+   "sec": 2,
+   "source": "自編",
+   "stem": "4 歲女孩陰道出血、皮膚有邊緣不規則的大片咖啡牛奶斑，X 光有多處骨病變。關於治療，下列何者正確？",
+   "options": [
+    "GnRH agonist 是首選",
+    "GnRH agonist 無效，因為性早熟不依賴 GnRH",
+    "應立即切除子宮",
+    "補充甲狀腺素即可"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。卵巢自己在分泌。",
+    "**正確**。McCune–Albright 是 Gs 蛋白突變。",
+    "錯。",
+    "錯。那是甲狀腺低下。"
+   ],
+   "explain": "考點：中樞性才用 GnRH agonist。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n03",
+   "type": "single",
+   "tag": "先天性腎上腺增生（CAH）",
+   "sec": 3,
+   "source": "自編",
+   "stem": "女嬰外陰不明，出生第 10 天嘔吐、低血壓，Na 122、K 6.8 mEq/L。最有助診斷的檢驗是？",
+   "options": [
+    "17-hydroxyprogesterone",
+    "Prolactin",
+    "AMH",
+    "TSH"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。21-hydroxylase 缺乏合併失鹽。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：男性化 + 低 Na 高 K → 21-OH；高血壓低 K → 11β 或 17α。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n04",
+   "type": "single",
+   "tag": "原發性無月經的第一步",
+   "sec": 4,
+   "source": "自編",
+   "stem": "16 歲、沒有乳房、沒有月經、身高正常，FSH 65 mIU/mL。下一步最重要的檢查是？",
+   "options": [
+    "染色體核型",
+    "腦部 MRI",
+    "黃體素試驗",
+    "子宮鏡"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。FSH 高 → 卵巢問題 → 看有沒有 Y。",
+    "錯。FSH 低才查腦。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：FSH 高 → karyotype；FSH 低 → MRI。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n05",
+   "type": "single",
+   "tag": "有乳房、沒有子宮",
+   "sec": 5,
+   "source": "自編",
+   "stem": "AIS 病人已確診，15 歲，青春期發育進行中。關於睪丸的處理，下列何者最適當？",
+   "options": [
+    "立即切除",
+    "等青春期發育完成後再切除並補雌激素",
+    "終身不需追蹤",
+    "補充 testosterone 即可"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。會失去自然的乳房發育。",
+    "**正確**。青春期前惡性風險低。",
+    "錯。",
+    "錯。受體沒有作用。"
+   ],
+   "explain": "考點：有 Y 的性腺發育不全是「診斷時就切」，AIS 是「青春期後切」。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n06",
+   "type": "single",
+   "tag": "有子宮、出不來",
+   "sec": 6,
+   "source": "自編",
+   "stem": "處女膜閉鎖合併陰道積血，為什麼不建議只用針抽吸？",
+   "options": [
+    "可能造成感染化膿（pyocolpos）",
+    "會造成不孕",
+    "抽不出血",
+    "會傷到卵巢"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。阻塞沒有解除又帶入細菌。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：要把阻塞完全打開（十字切開）。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n07",
+   "type": "single",
+   "tag": "沒有乳房",
+   "sec": 7,
+   "source": "自編",
+   "stem": "Turner 病人核型為 45,X/46,XY。最需要的處置是？",
+   "options": [
+    "切除性腺",
+    "立即給高劑量雌激素",
+    "只要觀察",
+    "切除子宮"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Y 染色體 → gonadoblastoma 風險。",
+    "錯。會讓骨骺早關。",
+    "錯。",
+    "錯。可留作捐卵懷孕。"
+   ],
+   "explain": "考點：有 Y 才切性腺。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-n08",
+   "type": "single",
+   "tag": "性發展差異（DSD）",
+   "sec": 8,
+   "source": "自編",
+   "stem": "出生時被當女孩養育，12 歲後聲音變粗、肌肉增加、沒有乳房，核型 46,XY。最可能是？",
+   "options": [
+    "5α-reductase 缺乏",
+    "完全型 AIS",
+    "MRKH",
+    "Turner"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。testosterone 有作用，但沒有 DHT。",
+    "錯。AIS 有乳房、不會男性化。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：T/DHT 比值升高。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-c01",
+   "type": "case",
+   "tag": "原發性無月經的第一步",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：17 歲沒有初經",
+   "stem": "17 歲高中生沒有月經，乳房 Tanner V，沒有性經驗，沒有腹痛。",
+   "steps": [
+    {
+     "stem": "乳房發育完成，代表什麼？",
+     "options": [
+      "曾有雌激素作用",
+      "一定有子宮",
+      "一定是 46,XX",
+      "一定有排卵"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。AIS 也有乳房。",
+      "錯。"
+     ],
+     "explain": "乳房 = 雌激素的紀錄。"
+    },
+    {
+     "stem": "超音波看不到子宮，陰毛 Tanner V。最可能的診斷？",
+     "options": [
+      "MRKH",
+      "完全型 AIS",
+      "Kallmann",
+      "處女膜閉鎖"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。有毛 → 雄性素有作用。",
+      "錯。沒有陰毛。",
+      "錯。沒有乳房。",
+      "錯。有子宮、會腹痛。"
+     ],
+     "explain": "分 MRKH 與 AIS 最快的方法是看陰毛。"
+    },
+    {
+     "stem": "確認 46,XX 後，還要安排哪一項檢查？",
+     "options": [
+      "腎臟超音波",
+      "大腸鏡",
+      "骨髓檢查",
+      "肺功能"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。MRKH 可合併單側腎、馬蹄腎。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "生殖道與泌尿道一起發育。"
+    },
+    {
+     "stem": "她希望之後能有性生活，第一線處置是？",
+     "options": [
+      "漸進式陰道擴張",
+      "立即手術",
+      "補充雌激素",
+      "GnRH agonist"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。多數成功，失敗才手術。",
+      "錯。",
+      "錯。卵巢正常。",
+      "錯。"
+     ],
+     "explain": "卵巢功能正常，不需補荷爾蒙。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f01",
+   "type": "flash",
+   "tag": "正常青春期",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "女生青春期的順序？",
+   "back": "**加速長高 → 乳芽 → 陰毛 → 長高最快 → 初經 → 排卵**"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f02",
+   "type": "flash",
+   "tag": "性早熟與青春期前陰道出血",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "中樞性 vs 周邊性性早熟的治療？",
+   "back": "**中樞性** → GnRH agonist；**周邊性** → 治病因（囊腫觀察、腫瘤切除、停外源性雌激素）。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f03",
+   "type": "flash",
+   "tag": "先天性腎上腺增生（CAH）",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "21、11β、17α 缺乏的血壓？",
+   "back": "**21：低血壓、高 K**；**11β、17α：高血壓、低 K**。男性化：21、11β。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f04",
+   "type": "flash",
+   "tag": "原發性無月經的第一步",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "原發性無月經的年齡定義？",
+   "back": "**13 歲**沒有第二性徵；**15 歲**有第二性徵。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f05",
+   "type": "flash",
+   "tag": "有乳房、沒有子宮",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "MRKH vs AIS？",
+   "back": "**MRKH**：46,XX、有毛、有卵巢。**AIS**：46,XY、沒毛、有睪丸、T 在男性範圍。兩者都有乳房、沒有子宮。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f06",
+   "type": "flash",
+   "tag": "有子宮、出不來",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "雙角子宮 vs 中膈子宮？",
+   "back": "**雙角**：子宮底外面凹下去（融合不全）。**中膈**：外觀平整（中隔沒吸收），最常見。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f07",
+   "type": "flash",
+   "tag": "沒有乳房",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "Turner vs Kallmann？",
+   "back": "**Turner**：FSH 高、矮、45,X。**Kallmann**：FSH 低、身高正常、聞不到。"
+  },
+  {
+   "id": "gyn-puberty-primary-amenorrhea-f08",
+   "type": "flash",
+   "tag": "性發展差異（DSD）",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "有睪丸的人為什麼沒有子宮？",
+   "back": "Sertoli 細胞分泌 **AMH** → Müllerian 管退化。"
+  }
+ ]
+}

@@ -708,6 +708,10 @@
         {
           "id": "gyn-anatomy-cycle",
           "name": "Pelvic Anatomy & Menstrual Cycle：骨盆解剖與月經週期"
+        },
+        {
+          "id": "gyn-puberty-primary-amenorrhea",
+          "name": "Puberty & Primary Amenorrhea：青春期與原發性無月經"
         }
       ]
     },
