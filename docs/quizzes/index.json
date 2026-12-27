@@ -1409,6 +1409,17 @@
    }
   },
   {
+   "id": "gyn-secondary-amenorrhea-pcos",
+   "note": "gyn-secondary-amenorrhea-pcos",
+   "title": "Secondary Amenorrhea, POI & PCOS：續發性無月經、早發性卵巢功能不全與多囊性卵巢",
+   "counts": {
+    "fc": 31,
+    "single": 39,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

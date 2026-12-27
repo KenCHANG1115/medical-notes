@@ -712,6 +712,10 @@
         {
           "id": "gyn-puberty-primary-amenorrhea",
           "name": "Puberty & Primary Amenorrhea：青春期與原發性無月經"
+        },
+        {
+          "id": "gyn-secondary-amenorrhea-pcos",
+          "name": "Secondary Amenorrhea, POI & PCOS：續發性無月經、早發性卵巢功能不全與多囊性卵巢"
         }
       ]
     },

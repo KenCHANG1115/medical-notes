@@ -1,0 +1,1023 @@
+{
+ "id": "gyn-secondary-amenorrhea-pcos",
+ "note": "gyn-secondary-amenorrhea-pcos",
+ "title": "Secondary Amenorrhea, POI & PCOS：續發性無月經、早發性卵巢功能不全與多囊性卵巢",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc1",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "有關無月經（amenorrhea）的敘述，下列何者錯誤？",
+   "options": [
+    "定義為 2 個月月經沒來",
+    "須要先排除懷孕的可能性",
+    "解剖結構上的異常造成無月經的比例相對較少",
+    "高泌乳血症（hyperprolactinemia）有可能造成無月經"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。FC：> 6 個月；Berek：3 個月或 3 個週期。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：成因以卵巢、下視丘最多，解剖問題最少。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc2",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "關於次發性無月經症（secondary amenorrhea）之敘述，下列何者錯誤？",
+   "options": [
+    "泌乳激素過高血症（hyperprolactinemia）會導致次發性無月經症",
+    "Asherman's syndrome（intrauterine synechia）會導致次發性無月經症",
+    "Kallmann's syndrome 會導致次發性無月經症，常合併嗅覺喪失或障礙",
+    "懷孕是一種次發性無月經症"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Kallmann 是先天，造成原發性。",
+    "正確。"
+   ],
+   "explain": "考點：先天 → 原發性；後天 → 續發性。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc3",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "20 歲女性，第二性徵發育正常，有性經驗，來門診求診，主訴月經週期不規則，上次月經是兩個月前，最先安排什麼檢驗或檢查，可以得到最關鍵的訊息？",
+   "options": [
+    "尿液懷孕試驗",
+    "血液荷爾蒙檢查",
+    "骨盆腔超音波檢查",
+    "子宮鏡"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。驗孕之後再抽。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：月經沒來先驗孕。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc4",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "一個青春期少女，月經從初經開始週期即不正常，最近因二個週期月經不來而求診，最優先的處置是：",
+   "options": [
+    "懷孕試驗",
+    "給予黃體素（progestin）",
+    "觀察",
+    "給予動情激素（estrogen）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒排除懷孕不能先給藥。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：青少女也一樣先驗孕。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc5",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "25 歲何小姐到院初診，身高 156 cm、體重 75 Kg、BMI = 30.8，臉上有許多青春痘，以前曾經發生過 2 次長期而量多的出血，上一次月經是 3 個月前，這 3 個月，都在每月的 15 日前後，有 1 天的微量出血，下列何者為非必要之檢查？",
+   "options": [
+    "測定血中 estradiol（E2）、FSH 及 LH 之濃度",
+    "尿液懷孕試驗",
+    "染色體檢查",
+    "婦產科超音波檢查"
+   ],
+   "answer": 2,
+   "why": [
+    "必要。",
+    "必要。",
+    "**非必要（本題答案）**。以前有月經、外觀正常。",
+    "必要。看卵巢與內膜。"
+   ],
+   "explain": "考點：肥胖 + 青春痘 + 月經少 → PCOS。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc6",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "一位 24 歲女孩因為月經不規則來門診求診，主訴初經為 12 歲來，但是最近 6 個月都沒有月經。體型胖，有多毛症及青春痘，何種診斷最不可能？",
+   "options": [
+    "子宮頸癌",
+    "多囊性卵巢",
+    "早發性卵巢衰竭",
+    "懷孕"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不可能（本題答案）**。子宮頸癌是異常出血，不是停經。",
+    "最像。",
+    "可能。",
+    "可能。一定要排除。"
+   ],
+   "explain": "考點：停經 6 個月 + 多毛 → PCOS。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc7",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "一位 24 歲女孩因為月經不規則來門診求診，主訴初經為 12 歲來，但是最近 6 個月都沒有月經。體型胖，有多毛症及青春痘。為了證明你的臆斷，下列何種檢查最不需要？",
+   "options": [
+    "超音波檢查",
+    "血中荷爾蒙檢查",
+    "懷孕試驗",
+    "子宮鏡檢查"
+   ],
+   "answer": 3,
+   "why": [
+    "需要。",
+    "需要。",
+    "需要。",
+    "**最不需要（本題答案）**。沒有刮宮病史。"
+   ],
+   "explain": "考點：子宮鏡留給懷疑 Asherman 的人。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc8",
+   "type": "single",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關泌乳激素分泌的敘述，下列何者正確？",
+   "options": [
+    "高泌乳激素的成因可能是受到甲狀腺的分泌增加所影響",
+    "泌乳激素分泌主要是由下視丘分泌多巴胺所控制",
+    "一般懷孕過程會造成泌乳激素分泌上升，因此需要持續監測泌乳激素",
+    "當高泌乳激素伴隨腦下垂體腺瘤時，不建議產後授乳"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。是甲狀腺低下（TRH 高）。",
+    "**正確**。",
+    "錯。懷孕上升是生理現象。",
+    "錯。可以授乳。"
+   ],
+   "explain": "考點：dopamine = 煞車。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc9",
+   "type": "single",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "關於泌乳激素（prolactin）血中濃度與臨床症狀關係之敘述，下列何者錯誤？",
+   "options": [
+    "血中濃度為 2~30 ng/mL 時，若無其他機能異常者會正常排卵",
+    "隨著血中濃度逐漸升高，可能造成不排卵、無月經及黃體機能不足",
+    "泌乳激素（prolactin）的血中濃度會有晝夜節律變化，在晚上 10 時至凌晨 2 時達到最低點",
+    "血中濃度為 100 ng/mL 以上時，臨床上會出現無月經"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。睡眠時上升，不是最低。",
+    "正確。"
+   ],
+   "explain": "考點：FC 寫 10 pm–2 am 最高；Berek 寫清晨 5–7 時最高、上午最低。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc10",
+   "type": "single",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "高泌乳激素血症（hyperprolactinemia）出現的症狀，下列何者相關性最小？",
+   "options": [
+    "乳汁分泌",
+    "月經異常",
+    "噁心、嘔吐",
+    "頭痛與視覺障礙"
+   ],
+   "answer": 2,
+   "why": [
+    "相關。",
+    "相關。",
+    "**相關性最小（本題答案）**。噁心是 bromocriptine 的副作用。",
+    "相關。腫瘤壓迫。"
+   ],
+   "explain": "考點：無月經 + 乳漏 + 頭痛、視野缺損。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc11",
+   "type": "single",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "24 歲女性，主訴半年無月經，雙側乳房有白色分泌物，病患主訴無性經驗。下列檢查何者最不適當？",
+   "options": [
+    "TSH（thyroid stimulating hormone）",
+    "prolactin",
+    "詳細的藥物史",
+    "FSH（follicle stimulating hormone）"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。四者中最不直接。"
+   ],
+   "explain": "考點：乳漏 + 無月經 → prolactin、TSH、藥物史。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc12",
+   "type": "single",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "關於高泌乳激素血症（hyperprolactinemia）與泌乳激素腺瘤（prolactin adenoma）之敘述，下列何者錯誤？",
+   "options": [
+    "bromocriptine 是短效的 dopamine-like 藥物，須每日服用",
+    "cabergoline 是長效的 dopamine-like 藥物，每週服用 2 次",
+    "服用 bromocriptine 與 cabergoline，無法有效地縮小腫瘤",
+    "服用 bromocriptine 與 cabergoline，若泌乳激素（prolactin）的血中濃度降至正常範圍內達 2 年以上，可考慮停藥追蹤"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。兩者都能縮小腫瘤。",
+    "正確。"
+   ],
+   "explain": "考點：藥物是首選，連 macroadenoma 也是。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc13",
+   "type": "single",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "腦下垂體泌乳激素瘤（prolactinoma）1.8 公分併視野缺損，下列敘述何者最正確？",
+   "options": [
+    "藥物治療一定有效",
+    "手術切除後不會再發",
+    "術後須定期追蹤",
+    "手術後遺症為 diabetes mellitus"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。約 1 成無反應。",
+    "錯。會復發。",
+    "**正確**。",
+    "錯。是 diabetes insipidus。"
+   ],
+   "explain": "考點：1.8 cm = macroadenoma，要查視野。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc14",
+   "type": "single",
+   "tag": "下視丘與腦垂體",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "25 歲女大學生，主訴半年無月經，病患主訴課業壓力大，外觀體毛細，皮膚偏黃，身高 162 公分，體重 35 公斤，關於此病患，下列敘述何者錯誤？",
+   "options": [
+    "血中 FSH 及 E2 可見 hypogonadotropic hypogonadism",
+    "必要時可照會精神科",
+    "使用 clomiphene citrate 可恢復月經",
+    "增重對於月經恢復有幫忙"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。雌激素太低，clomiphene 沒有東西可擋。",
+    "正確。"
+   ],
+   "explain": "考點：BMI 13 → 神經性厭食症。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc15",
+   "type": "single",
+   "tag": "下視丘與腦垂體",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "關於神經性厭食症（anorexia nervosa）之敘述，下列何者錯誤？",
+   "options": [
+    "拒絕維持體重，對變胖感到恐懼，無月經",
+    "容易產生高血鉀與代謝性酸中毒",
+    "致死率可高達 9%",
+    "常跟不當催吐、過量使用軟便劑以及利尿劑有關"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。是低血鉀；催吐造成鹼中毒。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：吐酸 → 鹼中毒；瀉劑 → 酸中毒；兩者都低血鉀。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc16",
+   "type": "single",
+   "tag": "下視丘與腦垂體",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "35 歲女性，因為月經 1 年沒來前來求診，1 年半前自然產下第三胎，產後未哺餵母乳，至今也仍無月經來潮。進一步問診後，得知生產時因大量出血合併休克曾接受緊急輸血。下列何項檢驗項目最無法幫助確診？",
+   "options": [
+    "LH",
+    "FSH",
+    "Prolactin",
+    "CBC"
+   ],
+   "answer": 3,
+   "why": [
+    "有幫助。",
+    "有幫助。",
+    "有幫助。",
+    "**最無法（本題答案）**。"
+   ],
+   "explain": "考點：產後大出血 + 沒奶水 + 沒月經 → Sheehan。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc17",
+   "type": "single",
+   "tag": "下視丘與腦垂體",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "口服排卵藥 clomiphene citrate，對下列何者一定無效？",
+   "options": [
+    "Hypothalamic-pituitary dysfunction",
+    "Hypothalamic-pituitary failure",
+    "多囊性卵巢症候群",
+    "子宮內膜異位症"
+   ],
+   "answer": 1,
+   "why": [
+    "可能有效。",
+    "**一定無效（本題答案）**。腦垂體無法反應。",
+    "有效。",
+    "不一定無效。"
+   ],
+   "explain": "考點：clomiphene 需要完整的下視丘—腦垂體。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc18",
+   "type": "single",
+   "tag": "早發性卵巢功能不全（POI）",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "37 歲 G0P0 的已婚女性，因為不孕症而求診，自述月經已經 2 年沒來，且驗孕呈陰性反應。抽血檢查發現血中 FSH 濃度為 42 mIU/mL，Estradiol < 20 pg/mL。其母親在 36 歲時即已停經，家中有個哥哥智能不足，應建議下列那一項基因檢查？",
+   "options": [
+    "FMR gene",
+    "SMN1 gene",
+    "CYP21 gene",
+    "PKD1 gene"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Fragile X 前突變。",
+    "錯。脊髓肌肉萎縮。",
+    "錯。CAH。",
+    "錯。多囊腎。"
+   ],
+   "explain": "考點：POI + 男性親屬智能不足 → FMR1。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc19",
+   "type": "single",
+   "tag": "早發性卵巢功能不全（POI）",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "38 歲婦女，主訴不孕症 6 年，FSH：45 mIU/mL，子宮輸卵管攝影正常，半年無月經，先生精液檢查正常，如欲懷孕，此婦女可接受下列何種治療？",
+   "options": [
+    "注射 human chorionic gonadotropin",
+    "人工授精",
+    "接受卵子捐贈",
+    "服用排卵藥"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：FSH 45 → 卵巢沒有反應 → 捐卵。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc20",
+   "type": "single",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "女性出現男性素過高症及多毛病，最常見的原因為：",
+   "options": [
+    "多囊性卵巢症候群",
+    "腎上腺腫瘤",
+    "卵巢腫瘤",
+    "服用男性素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：慢慢來 → PCOS；很快 → 腫瘤。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc21",
+   "type": "single",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "多囊性卵巢症候群（polycystic ovary syndrome, PCOS）是造成排卵功能異常的常見內分泌疾病，根據 2003 年的鹿特丹共識會議，下列何者不是多囊性卵巢症候群的診斷條件？",
+   "options": [
+    "寡經或無月經",
+    "血中雄性素過高或有雄性素過高的臨床表現",
+    "胰島素阻抗",
+    "超音波顯示多囊性卵巢"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。是機轉，不是條件。",
+    "是。"
+   ],
+   "explain": "考點：Rotterdam 3 選 2，並排除其他疾病。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc22",
+   "type": "single",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "關於多囊性卵巢症候群（polycystic ovary syndrome, PCOS）的診斷標準（criteria of diagnosis）之敘述，下列何者不是診斷標準之一？",
+   "options": [
+    "超音波有多囊性卵巢（polycystic ovary, PCO）之影像",
+    "有雄性激素過多（hyperandrogenism）之臨床症狀",
+    "有排卵寡少（oligoovulation）或長期無排卵（chronic anovulation）之情形",
+    "體重過重或肥胖"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：肥胖、胰島素阻抗、LH/FSH 都不在條件內。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc23",
+   "type": "single",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "多囊性卵巢症候群（polycystic ovary syndrome）患者會有雄性素過高的症狀，下列何者不是造成雄性素過高的原因？",
+   "options": [
+    "腎上腺分泌過多的硫酸－脫氫異雄固酮（dehydroepiandrosterone sulfate, DHEAS）",
+    "卵巢分泌過多的睪固酮（testosterone）",
+    "肝臟分泌過多的性激素結合球蛋白（sex hormone-binding globulin, SHBG）",
+    "胰臟分泌過多的胰島素（insulin）"
+   ],
+   "answer": 2,
+   "why": [
+    "是原因。",
+    "是原因。",
+    "**不是（本題答案）**。SHBG 是下降。",
+    "是原因。"
+   ],
+   "explain": "考點：胰島素高 → SHBG 下降 → 游離雄性素上升。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc24",
+   "type": "single",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "一位 23 歲年輕女性，因為青春痘及手腳多毛來求診，發現她的月經也很不規則，每年只有 2~3 次。抽血檢查發現她的 FSH 於正常值邊緣，但 LH 值卻很高，最可能的診斷為何？",
+   "options": [
+    "testicular feminization syndrome",
+    "polycystic ovarian syndrome",
+    "Sheehan syndrome",
+    "ovarian theca cell tumor"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。AIS 沒有子宮、沒有毛。",
+    "**正確**。",
+    "錯。LH、FSH 低。",
+    "錯。"
+   ],
+   "explain": "考點：多毛 + 月經少 + LH 高。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc25",
+   "type": "single",
+   "tag": "PCOS 治療",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "關於多囊性卵巢症候群（polycystic ovary syndrome, PCOS）的治療敘述，下列何者錯誤？",
+   "options": [
+    "使用抗雄性激素藥物來治療痤瘡（青春痘，acne）",
+    "可以單獨使用胰島素敏感劑（如：Metformin）來刺激排卵",
+    "治療以改變生活型態（減肥減重）（=飲食控制＋運動）為主，臨床症狀之治療為輔",
+    "以 clomiphene citrate 來治療不排卵"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。單用效果差，多合併其他藥。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：誘導排卵用 letrozole 或 clomiphene（2023 指引首選 letrozole）。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc26",
+   "type": "single",
+   "tag": "PCOS 治療",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "22 歲尚未有性經驗的女生，因為近一年內體重不斷增加而求診。身高 150 公分，目前體重 80 公斤，過去的一年月經都延遲相當久才來，最長的一次達 3 個月。經腹部超音波量測竇室濾泡數（antral follicle count）為 20，子宮內膜厚度為 15 mm，目前沒有交往對象也尚無生育考量。下列建議何者最不合適？",
+   "options": [
+    "給予排卵藥",
+    "給予黃體素",
+    "建議積極減重和調整生活及飲食習慣",
+    "建議做糖尿病及胰島素抗性篩檢"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不合適（本題答案）**。沒有生育需求。",
+    "合適。內膜 15 mm，要讓它剝落。",
+    "合適。",
+    "合適。"
+   ],
+   "explain": "考點：治療前先問「想不想懷孕」。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc27",
+   "type": "single",
+   "tag": "PCOS 治療",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "一位 24 歲女性月經不規則來門診求診，懷孕試驗呈陰性反應，荷爾蒙檢查發現甲狀腺、泌乳激素正常，但是黃體激素大於濾泡激素 2 倍，超音波發現為多囊性卵巢，要如何治療？",
+   "options": [
+    "服用避孕藥",
+    "給予性腺刺激素（gonadotropin）",
+    "給予皮下注射降血糖藥物",
+    "做子宮擴刮術（D & C）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是誘導排卵。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：沒說要懷孕 → 避孕藥。「黃體激素」指 LH。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc28",
+   "type": "single",
+   "tag": "PCOS 治療",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "關於使用藥物治療罹患多囊性卵巢婦女的描述，下列何者錯誤？",
+   "options": [
+    "單獨使用口服避孕藥就可以改善多毛症（hirsutism），成功機會高達八成",
+    "cyproterone acetate 可降低血雄性荷爾蒙，但有影響肝功能指數和增加罹患肝腫瘤的可能性",
+    "gonadotropin-releasing hormone agonist 及 dexamethasone 均有改善多毛與青春痘的作用",
+    "卵巢部分切除可以改善部分多囊性卵巢婦女的排卵功能"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。FC 50–60%；Berek 接近 2/3。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：避孕藥約 6 個月效果不佳 → 加 spironolactone。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc29",
+   "type": "single",
+   "tag": "PCOS 治療",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "關於多毛症（hirsutism）治療之敘述，下列何者錯誤？",
+   "options": [
+    "使用 medroxyprogesterone acetate 治療",
+    "使用 flutamide 治療",
+    "使用 spironolactone 治療",
+    "使用 cyproterone acetate 治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。不是抗雄性素藥。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：Berek 把 MPA 列為可用藥物，與官方答案不完全一致；考試選 MPA。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc30",
+   "type": "single",
+   "tag": "多毛 vs 男性化",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "王小姐，30 歲，最近發現聲音變粗，陰蒂變大，且愈來愈嚴重。下列疾病何者最不可能？",
+   "options": [
+    "分泌男性素的卵巢腫瘤",
+    "多囊性卵巢囊腫",
+    "腎上腺腫瘤",
+    "庫欣氏症（Cushing syndrome）"
+   ],
+   "answer": 1,
+   "why": [
+    "可能。",
+    "**最不可能（本題答案）**。PCOS 很少男性化。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：聲音變粗、陰蒂變大 = 男性化 → 找腫瘤。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-fc31",
+   "type": "single",
+   "tag": "多毛 vs 男性化",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "王小姐，30 歲，最近發現聲音變粗，陰蒂變大，且愈來愈嚴重。電腦斷層顯示如下圖，抽血檢驗睪固酮（testosterone）為 250 ng/dL，DHEAS 為 800 µg/dL，則診斷最有可能為：",
+   "options": [
+    "分泌男性素的卵巢腫瘤",
+    "多囊性卵巢腫瘤",
+    "腎上腺腫瘤",
+    "庫欣氏症（Cushing syndrome）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。DHEAS 不會這麼高。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：T > 200 → 腫瘤；DHEAS ≥ 800 → 腎上腺。",
+   "img": [
+    {
+     "src": "figures/gyn-secondary-amenorrhea-pcos/fc-107-q-ct.png",
+     "cap": "腹部電腦斷層（箭頭為原書標示）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n01",
+   "type": "single",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "自編",
+   "stem": "32 歲，流產後刮宮，之後 6 個月沒有月經。驗孕陰性，TSH、prolactin、FSH、E2 都正常。最適合的下一步？",
+   "options": [
+    "子宮鏡",
+    "腦部 MRI",
+    "染色體",
+    "clomiphene"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Asherman，可同時診斷與治療。",
+    "錯。荷爾蒙正常。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：荷爾蒙全正常 + 刮宮 → 子宮的問題。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n02",
+   "type": "single",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "自編",
+   "stem": "30 歲，乳漏、停經。Prolactin 60 ng/mL，TSH 25 mIU/L、free T4 低。最適當的處置？",
+   "options": [
+    "補充甲狀腺素後再驗 prolactin",
+    "立即手術",
+    "直接給 cabergoline",
+    "放射治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。TRH 高才是原因。",
+    "錯。",
+    "錯。先治甲狀腺。",
+    "錯。"
+   ],
+   "explain": "考點：TSH 與 prolactin 都高 → 先治甲狀腺。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n03",
+   "type": "single",
+   "tag": "下視丘與腦垂體",
+   "sec": 3,
+   "source": "自編",
+   "stem": "功能性下視丘性無月經最典型的抽血結果是？",
+   "options": [
+    "FSH 低或正常、E2 低",
+    "FSH 高、E2 低",
+    "FSH 正常、E2 正常、LH 高",
+    "FSH 高、E2 高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。上游沒開。",
+    "錯。POI。",
+    "錯。PCOS。",
+    "錯。"
+   ],
+   "explain": "考點：FSH 分上下游；E2 分 PCOS 與下視丘性。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n04",
+   "type": "single",
+   "tag": "早發性卵巢功能不全（POI）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "POI 病人驗出 21-hydroxylase 抗體陽性。最需要注意的風險是？",
+   "options": [
+    "腎上腺功能不全",
+    "內膜癌",
+    "高血壓",
+    "多囊腎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可能發生致命的腎上腺危象。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：POI 可以是多腺體自體免疫的一部分。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n05",
+   "type": "single",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "自編",
+   "stem": "25 歲，月經 3 個月一次、明顯多毛，其他疾病都已排除。依 2023 國際指引，下列何者正確？",
+   "options": [
+    "已可診斷，不必做超音波",
+    "必須做超音波",
+    "必須驗 AMH",
+    "必須證明胰島素阻抗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。已有 2 項。",
+    "錯。",
+    "錯。",
+    "錯。不是條件。"
+   ],
+   "explain": "考點：成人 3 選 2；青少年則兩項（高雄性素、排卵異常）都要有。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n06",
+   "type": "single",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "自編",
+   "stem": "PCOS 病人長期不排卵，為什麼內膜癌風險增加？",
+   "options": [
+    "雌激素持續作用、沒有黃體素",
+    "雄性素直接致癌",
+    "FSH 太高",
+    "SHBG 太高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。內膜只長不剝。",
+    "錯。",
+    "錯。",
+    "錯。SHBG 是低的。"
+   ],
+   "explain": "考點：所以每位不排卵的病人都要有保護內膜的計畫。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n07",
+   "type": "single",
+   "tag": "PCOS 治療",
+   "sec": 6,
+   "source": "自編",
+   "stem": "PCOS 病人想懷孕，已經減重，先生精液正常。依 2023 國際指引，首選的誘導排卵藥是？",
+   "options": [
+    "letrozole",
+    "spironolactone",
+    "複方口服避孕藥",
+    "單用 metformin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。會讓男胎女性化。",
+    "錯。抑制排卵。",
+    "錯。效果較差。"
+   ],
+   "explain": "考點：FC 舊題以 clomiphene 為正確排卵藥，也算對。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-n08",
+   "type": "single",
+   "tag": "多毛 vs 男性化",
+   "sec": 7,
+   "source": "自編",
+   "stem": "28 歲，多毛、月經不規則，慢慢發生。Testosterone 75 ng/dL，早晨濾泡期 17-OHP 900 ng/dL。最需要考慮？",
+   "options": [
+    "非典型先天性腎上腺增生",
+    "腎上腺癌",
+    "Sertoli–Leydig 腫瘤",
+    "Sheehan"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。17-OHP 高，下一步做 ACTH 刺激試驗。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：診斷 PCOS 前要驗 17-OHP。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-c01",
+   "type": "case",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：月經越來越少",
+   "stem": "27 歲，BMI 32，月經 2–4 個月一次已 5 年，臉部多毛、青春痘。上次月經 10 週前。",
+   "steps": [
+    {
+     "stem": "第一個檢查是？",
+     "options": [
+      "驗孕",
+      "骨盆超音波",
+      "MRI",
+      "染色體"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "不管多像 PCOS，都先驗孕。"
+    },
+    {
+     "stem": "驗孕陰性。TSH、prolactin、FSH 正常，testosterone 85 ng/dL、17-OHP 正常。最可能的診斷？",
+     "options": [
+      "PCOS",
+      "POI",
+      "泌乳素瘤",
+      "腎上腺腫瘤"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。排卵少 + 高雄性素，其他已排除。",
+      "錯。FSH 會高。",
+      "錯。",
+      "錯。T 會更高、DHEAS 很高。"
+     ],
+     "explain": "85 只略高於正常上限（80）。"
+    },
+    {
+     "stem": "確診後，還要安排哪一項？",
+     "options": [
+      "75 g OGTT",
+      "腦部 MRI",
+      "骨髓檢查",
+      "大腸鏡"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。約 1/3 的肥胖 PCOS 有葡萄糖耐受不良。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "另外量血壓、驗血脂、問睡眠呼吸中止與憂鬱。"
+    },
+    {
+     "stem": "她目前不想懷孕，最在意青春痘和月經不規則。最適當？",
+     "options": [
+      "減重＋複方口服避孕藥",
+      "letrozole",
+      "gonadotropin",
+      "卵巢切除"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。調經、降雄性素、保護內膜。",
+      "錯。那是排卵藥。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "6 個月後多毛仍不滿意 → 加 spironolactone 並避孕。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f01",
+   "type": "flash",
+   "tag": "續發性無月經",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "續發性無月經驗孕陰性後抽哪三支？",
+   "back": "**TSH、prolactin、FSH**（再評估雌激素夠不夠）。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f02",
+   "type": "flash",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "高泌乳激素先排除哪三件事？",
+   "back": "**懷孕、藥物（抗精神病藥、metoclopramide）、甲狀腺低下**。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f03",
+   "type": "flash",
+   "tag": "高泌乳激素血症與泌乳素瘤",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Prolactinoma 的首選治療？",
+   "back": "**Dopamine agonist**（cabergoline、bromocriptine），macroadenoma 也一樣。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f04",
+   "type": "flash",
+   "tag": "下視丘與腦垂體",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Clomiphene 何時一定無效？",
+   "back": "**腦垂體衰竭**（Sheehan）、沒有雌激素（厭食症）、卵巢衰竭。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f05",
+   "type": "flash",
+   "tag": "早發性卵巢功能不全（POI）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "POI 確診後要查？",
+   "back": "**染色體、FMR1、21-hydroxylase 抗體**（加 TSH）。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f06",
+   "type": "flash",
+   "tag": "PCOS：機轉與診斷",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Rotterdam 三項？",
+   "back": "**排卵少**、**高雄性素**、**多囊性卵巢** → 3 選 2，且排除其他疾病。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f07",
+   "type": "flash",
+   "tag": "PCOS 治療",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "PCOS：想懷孕 vs 不想懷孕？",
+   "back": "**想**：減重＋letrozole（或 clomiphene）。**不想**：減重＋避孕藥。"
+  },
+  {
+   "id": "gyn-secondary-amenorrhea-pcos-f08",
+   "type": "flash",
+   "tag": "多毛 vs 男性化",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "Testosterone 與 DHEAS 怎麼指向腫瘤位置？",
+   "back": "T > 200 → 腫瘤；**DHEAS > 800 → 腎上腺**；DHEAS 正常 → 卵巢。"
+  }
+ ]
+}
