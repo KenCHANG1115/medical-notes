@@ -1,0 +1,783 @@
+{
+  "id": "gyn-endometrial-cancer",
+  "title": "Endometrial Hyperplasia & Cancer：子宮內膜增生、內膜癌與子宮肉瘤",
+  "title_en": "Endometrial Hyperplasia, Endometrial Cancer & Uterine Sarcoma",
+  "title_zh": "子宮內膜增生、子宮內膜癌與子宮肉瘤",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.37 Uterine Cancer (p.2359–2425)；Ch.10 (p.516–519)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 乙、F. 子宮內膜增生 (p.270–274) 8 題；G. 子宮內膜癌 (p.275–289) 23 題，共 31 題",
+    "FIGO staging of endometrial cancer: 2023 (Berek JS et al., J Gynecol Oncol 2023;34:e85, PMC10482588)",
+    "FDA approvals 2024：pembrolizumab、dostarlimab with chemotherapy for endometrial carcinoma"
+  ],
+  "generated": "2026-12-28",
+  "updated": "2026-12-28",
+  "related": [
+    {
+      "id": "gyn-aub-fibroids",
+      "name": "AUB & Uterine Fibroids：不正常子宮出血、內膜息肉與子宮肌瘤"
+    },
+    {
+      "id": "gyn-secondary-amenorrhea-pcos",
+      "name": "Secondary Amenorrhea, POI & PCOS：續發性無月經、早發性卵巢功能不全與多囊性卵巢"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 31 題｜最常考：**Type I vs II**、**誰要做內膜切片**、**危險因子**、**分期**\n1. 內膜長期只有**雌激素、沒有黃體素** → **增生** → **異型增生（atypia）** → **Type I 內膜癌**\n2. 所以危險因子都在問：**雌激素多了多久？黃體素少了多久？**\n3. 最早的症狀就是**不正常出血** → **內膜切片**才能確診\n4. **沒有 atypia → 黃體素**；**有 atypia → 切子宮**（想生才用黃體素）\n5. **Type II** 不走這條路：**年長、瘦、萎縮的內膜、p53**，預後差\n6. 內膜癌是**手術分期**：先看**肌層侵犯有沒有過一半**，再看子宮頸、外圍、遠處\n7. **肉瘤**另外記：和雌激素無關，除了**低惡性內膜間質肉瘤**"
+        }
+      ]
+    },
+    {
+      "title": "子宮內膜增生：有沒有 atypia　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 定義：**腺體變多**，腺體／基質比上升\n- 變成癌的機率（沒治療）：**simple 1%、complex 3%、simple atypical 8%、complex atypical 29%**\n- 決定治療的只有一件事：**有沒有 atypia**\n- **沒有 atypia → 黃體素**（口服或 LNG 避孕器）\n- **有 atypia → 子宮切除**；想保留生育才用高劑量黃體素，每 3–6 個月再切片\n- 有 atypia 的人，**約 25–43% 切下來的子宮裡已經有癌**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "類型",
+            "停經前",
+            "停經後"
+          ],
+          "rows": [
+            [
+              "**沒有 atypia**",
+              "**黃體素**，效果好",
+              "黃體素；持續超過 9 個月 → 子宮切除（FC）"
+            ],
+            [
+              "**有 atypia，不再生育**",
+              "**子宮切除**",
+              "**子宮切除**"
+            ],
+            [
+              "**有 atypia，想生育**",
+              "**高劑量黃體素**＋定期切片；生完再切除",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-endometrial-cancer/b37-1.jpg",
+          "label": "Berek Fig. 37-1　複雜性異型增生",
+          "caption": "上：低倍；下：高倍。",
+          "explain": "**【怎麼看】**上圖腺體**又多又擠**，形狀彎曲，但腺體之間**還看得到一點基質**。下圖細胞核**變大、排列亂**，這就是 atypia。\n**【考點】**腺體之間還有基質 → 增生；完全沒有基質、腺體背對背（back-to-back）→ 癌。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-endometrial-cancer/b10-18.jpg",
+          "label": "Berek Fig. 10-18　內膜增生的處理流程",
+          "caption": "左：想保留子宮；右：不保留。Provera = medroxyprogesterone。",
+          "explain": "**【怎麼看】**第一步先**取樣排除癌**。右邊不保留子宮 → 直接**切除**。左邊想保留 → **黃體素 → 3–6 個月後再切片** → 還是 atypia 就加高劑量 → 仍不好 → 切除。\n**【考點】**黃體素治療一定要配**重複切片**，不能只看有沒有出血。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼黃體素可以讓增生倒退？**\n- 雌激素叫內膜「長」，黃體素叫內膜「成熟、停止分裂」，還會減少雌激素受體\n- 停藥時整片剝落 → 把過厚的內膜清掉\n- 有 atypia 時細胞已經有基因改變 → 不一定聽黃體素的話，又可能已經藏著癌 → 所以首選切除"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 48 歲、atypical complex hyperplasia → **子宮切除**，不是黃體素（FC 103 年）\n- 「長期服用**黃體素**會造成內膜增生」→ **錯**（FC 108 年）\n- 新名詞 **EIN（endometrial intraepithelial neoplasia）** ＝ 取代 atypical hyperplasia"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2363–2368（Table 37-2、Fig. 37-1、黃體素治療）；Ch.10 p.516–519（EIN、Fig. 10-18）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "F. 子宮內膜增生 p.270；考題 p.271–274"
+        }
+      ]
+    },
+    {
+      "title": "誰要做內膜切片：從出血到確診　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **停經後出血**：詢問病史 → 內診 → **陰道超音波** → **內膜取樣**\n- 停經後內膜 **> 4–5 mm** 要取樣（Berek 用 > 4 mm，FC 用 > 5 mm）；停經前 **> 15 mm** 要懷疑（FC）\n- **第一步取樣：門診內膜抽吸切片**，準確率 90–98%\n- **看得最完整：子宮鏡或 D&C**；用在切片不夠、狹窄、切片正常但又出血\n- **< 40–45 歲也要切**：**肥胖、慢性不排卵、藥物無效、tamoxifen、Lynch、抹片有 AGC**\n- **抹片不能診斷內膜癌**：只有 30–50% 會異常\n- 一般人**不用篩檢**內膜癌"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼超音波不能確診？**\n- 超音波只告訴你「厚不厚」；增生、息肉、癌都會變厚\n- 治療完全不同（黃體素 vs 切子宮）→ 一定要看到**細胞**\n- 停經後很薄（≤ 4 mm）的價值是**排除**：幾乎不會是癌"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 34 歲、96 公斤、內膜 3.2 cm、荷爾蒙治療無效 → **內膜切片**，不可以再加荷爾蒙（FC 105 年）\n- 50 歲有肌瘤**又**內膜 2.5 cm → **子宮鏡＋切片**，不可以把出血推給肌瘤（FC 103 年）\n- 「最能**正確診斷**」→ 選 **D&C 或子宮鏡**（FC 106 年）；「第一步」→ 門診切片\n- 老年人子宮頸狹窄 → 不出血，變成**子宮積血、積膿**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2366–2373（篩檢、停經後出血原因、診斷）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "F. 子宮內膜增生 p.270–274；G. 子宮內膜癌 p.275–276"
+        }
+      ]
+    },
+    {
+      "title": "內膜癌的危險因子：無對抗的雌激素　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 已開發國家**最常見的女性生殖道癌**；平均 60 歲；大多**第一期**就診斷\n- **肥胖**（超重 > 50 磅約 **10 倍**）、**糖尿病**（2.8 倍）、高血壓\n- **未生育**（2–3 倍）、**晚停經**（2.4 倍）、早初經、**PCOS／慢性不排卵**\n- **單獨用雌激素**（4–8 倍）、**tamoxifen**（2–3 倍）、顆粒細胞瘤\n- **Lynch syndrome**：一生 **40–60%** → 35–40 歲起每年檢查；生完可預防性切除子宮＋卵巢\n- **保護**：**多產、口服避孕藥、吸菸**（FC 110 年）、黃體素"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼胖的人會得內膜癌？**\n- 脂肪組織有 **aromatase** → 把腎上腺的雄性素變成**雌酮（estrone）**\n- 胖的人 SHBG 低 → 游離雌激素更多；又容易**不排卵** → 沒有黃體素\n- 停經後卵巢停工，但脂肪繼續製造雌激素 → 內膜一直被刺激"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看起來像、其實相反",
+            "對內膜癌"
+          ],
+          "rows": [
+            [
+              "口服避孕藥（含黃體素）",
+              "**保護**"
+            ],
+            [
+              "單獨雌激素",
+              "**危險**"
+            ],
+            [
+              "雌激素＋黃體素（每月 ≥ 10 天）",
+              "接近一般人"
+            ],
+            [
+              "吸菸",
+              "**保護**（但對子宮頸癌是危險因子）"
+            ],
+            [
+              "Tamoxifen",
+              "乳房保護、**內膜危險**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「經產婦、多產次」**不是**危險因子（FC 109、113 年）\n- 病人曾吃口服避孕藥 3–5 年 → **不是**危險因子（FC 106 年）\n- 吃 tamoxifen 的人**不需要常規篩檢**，但**一出血就切片**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2361–2363（Table 37-1）、p.2366–2369（篩檢、Lynch）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "G. 子宮內膜癌 p.275；考題 p.281–287"
+        }
+      ]
+    },
+    {
+      "title": "Type I 與 Type II、四個分子型　★ 7 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **Type I（約 80%）**：**endometrioid grade 1–2**、**雌激素有關**、較年輕、較胖、由**增生**來、**PTEN／KRAS／MSI**、**預後好**\n- **Type II（10–20%）**：**serous、clear cell、grade 3**、**與雌激素無關**、年長、瘦、由**萎縮內膜**來、**p53／HER2**、**預後差**\n- 兩型都以**不正常出血**表現\n- Serous 就算只在息肉裡，也可能已經擴散 → 手術像**卵巢癌**（加做大網膜）\n- Type I 較常**同時有卵巢癌**（FC 111 年）\n- 四個分子型：**POLE 突變最好**、**p53 異常最差**，MMRd 與 NSMP 在中間"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "**Type I**",
+            "**Type II**"
+          ],
+          "rows": [
+            [
+              "病人",
+              "較年輕、肥胖",
+              "較年長、瘦"
+            ],
+            [
+              "雌激素",
+              "**有關**",
+              "無關"
+            ],
+            [
+              "前驅病變",
+              "**atypical hyperplasia**",
+              "萎縮內膜上的 EIC"
+            ],
+            [
+              "組織",
+              "endometrioid G1–2",
+              "**serous、clear cell**、G3"
+            ],
+            [
+              "基因",
+              "**PTEN**、KRAS、MSI",
+              "**p53**、HER2"
+            ],
+            [
+              "診斷時",
+              "70% 還在子宮",
+              "1/3 以上已擴散"
+            ],
+            [
+              "預後",
+              "**好**（5 年 > 85%）",
+              "**差**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-endometrial-cancer/b37-4.jpg",
+          "label": "Berek Fig. 37-4　Serous carcinoma（Type II）",
+          "caption": "H&E 染色。",
+          "explain": "**【怎麼看】**一根一根的**乳突（papillae）**，中間是細細的血管軸，外面包著很醜的細胞。長得像**卵巢 serous 癌**，常有 psammoma bodies。\n**【考點】**Serous、clear cell 一律當作高惡性度，不再分 grade。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-endometrial-cancer/b37-2.jpg",
+          "label": "Berek Fig. 37-2　分化良好的 endometrioid 腺癌（Type I）",
+          "caption": "H&E 染色。",
+          "explain": "**【怎麼看】**腺體**背對背（back-to-back）**，中間**沒有基質**，但還看得出是一個一個腺體 → 分化好。\n**【考點】**Grade 看「實心部分」：**≤ 5% = G1、6–50% = G2、> 50% = G3**。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "分子型",
+            "重點",
+            "預後"
+          ],
+          "rows": [
+            [
+              "**POLEmut**",
+              "DNA 聚合酶突變、突變非常多、免疫細胞多",
+              "**最好**"
+            ],
+            [
+              "**MMRd**",
+              "錯配修復缺失；想到 **Lynch**；適合免疫檢查點抑制劑",
+              "中間"
+            ],
+            [
+              "**NSMP**",
+              "以上都沒有",
+              "中間"
+            ],
+            [
+              "**p53abn**",
+              "多為 serous",
+              "**最差**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 PTEN 對 Type I、p53 對 Type II？**\n- PTEN 是 PI3K 路徑的煞車：壞掉後細胞**對生長訊號過度反應**，正好配合雌激素的長期刺激 → 慢慢從增生走到癌\n- p53 是修 DNA 的守門員：壞掉後染色體大亂 → **不需要雌激素、一出現就很兇**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「Type II 的前驅病變常為 atypical hyperplasia」→ **錯**（FC 112 年）\n- 「Type I 的基因表現多與 p53 有關」→ **錯**（FC 113 年）\n- **Squamous differentiation** 和 Type II **無關**（FC 104 年）：它常出現在 endometrioid\n- 所有內膜癌都應檢查 **MMR 蛋白**，找出 Lynch（Berek）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2362、p.2373–2383（病理）、p.2394–2396（分子變化）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "G. 子宮內膜癌 p.275–277；考題 p.280–289"
+        }
+      ]
+    },
+    {
+      "title": "影像與 FIGO 分期　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **手術病理分期**；MRI 是術前評估肌層侵犯**最好的影像**\n- **I：只在子宮體**　**IA < 1/2 肌層**　**IB ≥ 1/2 肌層**\n- **II：子宮頸基質**（只有子宮頸腺體 → 仍是 I 期）\n- **III：IIIA 漿膜／附屬器**、**IIIB 陰道／子宮旁**、**IIIC1 骨盆淋巴結**、**IIIC2 主動脈旁淋巴結**\n- **IV：IVA 膀胱／腸黏膜**、**IVB 遠處（含腹股溝淋巴結、腹腔內）**\n- **腹水細胞學陽性不影響分期**\n- 大多數病人診斷時是**第一期**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **FIGO 2023 新分期**：除了範圍，也看**組織型、LVSI、分子型**（考題目前用 2008／2009 版）\n- **IA1**：非侵襲型，只在息肉或內膜；**IA2**：< 1/2 肌層；**IA3**：低惡性度，子宮＋單側卵巢\n- **IB**：非侵襲型 ≥ 1/2；**IC**：侵襲型但只在息肉或內膜\n- **IIA** 子宮頸基質；**IIB** 大量 LVSI；**IIC 侵襲型只要有肌層侵犯**\n- 分子型會改期別：**POLEmut → IAm**（局限在子宮）；**p53abn 有肌層侵犯 → IICm**\n- 侵襲型 = G3 endometrioid、serous、clear cell、carcinosarcoma 等"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼以「肌層一半」為界？**\n- 子宮肌層**外半部**的淋巴管和血管比較多\n- 沒有侵犯 → 骨盆淋巴結轉移約 1%；侵犯到外 1/3 → 約 **25%**\n- 所以過一半 → 淋巴結和遠處轉移風險跳升 → 影響要不要清淋巴結、要不要放療"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「侵犯深層肌層、淋巴結陰性」→ 仍是 **Stage I（IB）**（FC 106 年）；深層肌層不等於 II 期\n- 「肌層 < 1/2，其他都沒有」→ **IA**（FC 105 年）\n- 不影響分期的是**腹水細胞學**（FC 112 年）\n- T2 影像：正常內膜亮、junctional zone 黑、外肌層灰；**停經後子宮腔被中高訊號塞滿** → 內膜癌"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2383–2387（術前評估、Table 37-6）、p.2391–2393（肌層侵犯、腹水細胞學）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "G. 子宮內膜癌 p.276–277；考題 p.282–288"
+        },
+        {
+          "type": "source",
+          "book": "Berek JS et al. FIGO staging of endometrial cancer: 2023",
+          "pages": "J Gynecol Oncol 2023;34:e85（PMC10482588）"
+        }
+      ]
+    },
+    {
+      "title": "內膜癌的治療與預後　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 標準：**全子宮＋雙側輸卵管卵巢切除＋淋巴結評估＋腹腔沖洗細胞學**\n- **腹腔鏡／機器手臂與開腹預後相同**，恢復較快\n- 淋巴結：低風險可做**前哨淋巴結（ICG）**；高風險要完整評估\n- **Type II**：再加**大網膜切除**、腹膜切片\n- 輔助：**IA G1–2 且沒有肌層侵犯 → 觀察**；**IB 或 G3、II 期 → 放療**；**III、IV 期 → 化療（carboplatin＋paclitaxel）**\n- **想生育**：只限 **IA、G1 endometrioid、沒有肌層侵犯** → 高劑量黃體素＋定期切片\n- 最重要的預後因子是**期別**；再來是**組織型、grade、肌層深度**、年齡、LVSI、> 2 cm"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **免疫治療成為晚期第一線的一部分**（2024 年 FDA）\n- **Pembrolizumab**（2024-06）、**dostarlimab**（2024-08 擴大）都可**加上 carboplatin＋paclitaxel**，用在原發晚期或復發的內膜癌\n- **不限 dMMR**，但 **dMMR 好處最大**（pembrolizumab 的 PFS 風險比：dMMR 0.30、pMMR 0.60）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼連卵巢也要一起切？**\n- 卵巢是**常見的轉移處**，也可能**同時有另一個卵巢癌**\n- 卵巢還會製造雌激素，刺激殘留的癌細胞\n- 年輕、早期、低風險的人可以個別討論保留卵巢"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- Grade 1 是**好**預後，不是復發危險因子（FC 112 年）\n- 69 歲、G3、懷疑深層侵犯 → 要含**骨盆＋主動脈旁淋巴結＋腹腔沖洗**，不能只切子宮和卵巢（FC 104 年）\n- 「黃體素是目前內膜癌的標準治療」→ **錯**（FC 112 年）\n- 復發只在陰道、以前沒做過放療 → **放療**，可救回很多人"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：5 年存活率",
+          "text": "- **I 期**：約 85%（Berek 87%）\n- **II 期**：約 80%（Berek 76%）\n- **III 期**：約 57%（Berek 59%）\n- **IV 期**：約 20%（Berek 18%）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2365（保留生育）、p.2387–2396（預後因子、手術）、p.2414–2416（復發治療、Table 37-12）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "G. 子宮內膜癌 p.277–279；考題 p.282、288"
+        },
+        {
+          "type": "source",
+          "book": "FDA Approvals 2024",
+          "pages": "Pembrolizumab with chemotherapy（2024-06-17）；dostarlimab-gxly with chemotherapy（2024-08-01）"
+        }
+      ]
+    },
+    {
+      "title": "子宮肉瘤　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 少見（子宮惡性腫瘤的 **3%**，FC 寫 3–9%），但很兇；容易**血行轉移到肺**\n- **平滑肌肉瘤（LMS，約 60%）**：看 **atypia、分裂 > 10/10 HPF、凝固性壞死**\n- **內膜間質肉瘤（ESS，約 20%）**：**低惡性度 ER/PR 陽性 → 黃體素或 aromatase inhibitor 有效**\n- 危險因子：骨盆放療、tamoxifen、Li-Fraumeni\n- **停經後子宮快速變大＋痛** → 要懷疑\n- **LMS 分期看大小**：**IA ≤ 5 cm、IB > 5 cm**\n- **Carcinosarcoma** 現在歸為**高惡性度內膜癌**，不是肉瘤"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "**LMS**",
+            "**低惡性度 ESS**",
+            "**高惡性度／未分化**"
+          ],
+          "rows": [
+            [
+              "手術",
+              "全子宮，不可粉碎",
+              "全子宮＋**雙側卵巢**",
+              "全子宮＋雙側卵巢"
+            ],
+            [
+              "停經前卵巢",
+              "**可保留**",
+              "**要切**（雌激素會刺激）",
+              "切"
+            ],
+            [
+              "淋巴結",
+              "**不用常規清**",
+              "不用常規清",
+              "個別決定"
+            ],
+            [
+              "荷爾蒙",
+              "無效",
+              "**有效**",
+              "無效"
+            ],
+            [
+              "預後",
+              "差（約 47%）",
+              "**好（5 年 > 90%）**，但很晚復發",
+              "最差"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-endometrial-cancer/b37-7.jpg",
+          "label": "Berek Fig. 37-7　平滑肌肉瘤",
+          "caption": "H&E 染色，高倍。",
+          "explain": "**【怎麼看】**長梭形細胞一束一束交錯，像平滑肌；但細胞核**又大又黑、大小不一**，還有很多**分裂相**。\n**【考點】**良性肌瘤也是梭形細胞，差別在 **atypia＋分裂＋凝固性壞死**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 LMS 不清淋巴結，內膜癌卻要？**\n- 癌（carcinoma）從上皮來 → 喜歡走**淋巴**\n- 肉瘤（sarcoma）從間質來 → 喜歡走**血管** → 先到**肺**\n- 早期 LMS 淋巴結轉移 < 5%，清了也不會活更久"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 對高劑量黃體素反應最好 → **低惡性度內膜間質肉瘤**（FC 110 年）\n- 初期可省略淋巴結清除 → **LMS**（FC 107 年）；Berek 認為低惡性度 ESS 也不必常規清，但官方答案仍是 LMS\n- 「肉瘤分期比照內膜癌」是**舊制**，2009 年起 LMS、ESS 有自己的分期（FC 103 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2417–2425（分類、分期 Table 37-16、37-17、ESS、LMS、Fig. 37-7）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "G. 子宮內膜癌 11. 子宮惡性肉瘤 p.279–280；考題 p.284、286、289"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 105 年）：34 歲，152 cm、96 kg，沒有性經驗，月經數月一次、量多，荷爾蒙治療無效，Hb 5.5，內膜 3.2 cm",
+          "text": "1. BMI 約 41、月經數月一次 → **長年不排卵** → 只有雌激素\n2. 內膜 3.2 cm、荷爾蒙沒效 → 可能是**增生或內膜癌**\n3. 年輕不是理由：**5% 的內膜癌 < 40 歲**\n4. 所以要**內膜切片**；沒有性經驗也要做（可在麻醉下）\n5. 同時處理貧血：Hb 5.5 → 輸血"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 106 年）：58 歲停經後出血，切片為內膜癌；手術後病理侵犯深層肌層、淋巴結陰性。第幾期？",
+          "text": "1. 先問：**有沒有超出子宮體？** 沒有子宮頸基質、沒有淋巴結 → **I 期**\n2. 再問：肌層**過一半了嗎？** 深層 → **IB**\n3. 選項只有 I、IIa、IIb、III → **Stage I**\n4. 下一步：IB → 考慮**放療**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：72 歲、BMI 21，停經 20 年，少量出血；超音波內膜 5 mm，切片 serous carcinoma",
+          "text": "1. 瘦、年長、萎縮背景 → **Type II**\n2. 基因想 **p53**；和雌激素無關\n3. 內膜只有 5 mm 也可能已經擴散到腹腔 → 術前照 CT\n4. 手術：子宮＋卵巢輸卵管＋淋巴結＋**大網膜＋腹膜切片**\n5. 只要有肌層侵犯，FIGO 2023 → **IIC** → 需要化療"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.37 p.2362、p.2368、p.2378–2380、p.2386–2387"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下原頁影像核對；題號為本篇重編。子宮內膜增生 8 題、子宮內膜癌與肉瘤 23 題，共 31 題。Q31 官方答案有兩個，不收進小測驗。"
+        },
+        {
+          "type": "heading",
+          "text": "內膜增生（§子宮內膜增生）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：關於子宮內膜癌，下列敘述何者最正確？（A 子宮內膜複雜性增生會增加癌症的發生率 B 黃體素治療是目前子宮內膜癌標準治療 C 子宮內膜癌患者接受腹腔鏡分期手術治療後，預後較傳統手術好 D 臨床上病人因子宮異常出血利用子宮鏡檢查是標準流程）（FC 112 年）",
+          "text": "**答：(A)。** 標準治療是手術；腹腔鏡和開腹預後相同；第一線檢查是陰道超音波。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：關於導致子宮內膜過度增生之敘述，下列何者最不可能？（A 長期無排卵（chronic anovulation） B 長期服用黃體素 C 長期服用 tamoxifen D 肥胖且無月經（amenorrhea）的婦女）（FC 108 年）",
+          "text": "**答：(B)。** 黃體素是治療增生的藥。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：一位 48 歲婦女，主訴不正常子宮出血，子宮內膜搔刮手術報告為 atypical complex hyperplasia，下列何者為最適當之治療？（A 子宮切除 B 黃體素給予 C 雌激素給予 D 子宮鏡指引下，再次切除病灶）（FC 103 年）",
+          "text": "**答：(A)。** 惡性機率約 29%，又沒有生育需求。"
+        },
+        {
+          "type": "heading",
+          "text": "內膜切片（§誰要做內膜切片）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：58 歲女性，主訴最近三天有陰道少量鮮紅色出血，在 51 歲時已經停經。下列處理何者最適當？（A 建議切除子宮（hysterectomy），以排除子宮內膜癌（endo-metrial cancer）的可能 B 詳問病史、做內診、安排超音波檢查，並建議子宮內膜採樣（endometrial tissue sampling） C 給予雌激素（estrogen）荷爾蒙補充 D 建議減重即可，因為肥胖婦女會有較多雌激素（estrogen）產生）（FC 109 年）",
+          "text": "**答：(B)。** 停經後出血約 10% 是內膜癌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：已經生育過的 54 歲婦女，因為停經後出血，如果臨床懷疑有子宮內膜病變的可能，下列何處置最能正確診斷病灶？（A 陰道及子宮頸抹片（Pap smear） B 經陰道超音波（transvaginal ultrasound） C 門診子宮內膜吸取取樣（office endometrial aspiration biopsy） D 子宮頸擴張及刮搔術或子宮鏡（dilation and curettage or hysteroscopy））（FC 106 年）",
+          "text": "**答：(D)。** 題目問「最能正確診斷」。門診抽吸是第一步，但可能漏掉局部病灶。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：34 歲女性，身高 152 公分，體重 96 公斤，未曾有過性經驗，因陰道出血半年前來求診，據她敘述出血量時多時少，曾看過幾家醫院和診所，並接受荷爾蒙治療，未見效。初經 11 歲，頭幾年月經規則且正常，往後體重逐漸增加，月經不規則，常數月來一次，每次經量多，經期長。經檢查血壓 90/60 mmHg，脈搏 90 下／min，體溫 37℃，臉色蒼白，Hb 5.5 g/dL，腹部超音波顯示子宮稍大，子宮內膜增厚不規則約 3.2 cm，雙側附屬物未看到，欲內診（骨盆腔檢查）時，發現處女膜完整，此時下列處置何者為佳？（A 給予高劑量雌激素（estrogen）以達止血效果 B 給予高劑量黃體素（progesterone）以達止血效果 C 建議接受子宮內膜切片 D 給予 GnRH agonist 以達止血效果）（FC 105 年）",
+          "text": "**答：(C)。** 肥胖＋慢性不排卵＋藥物無效 → 不論年齡都要取樣。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：承上題，下列何者是較不可能之診斷？（A 子宮內膜增生（endometrial hyperplasia） B 子宮內膜異位症（endometriosis） C 子宮內膜癌（endometrial cancer） D 子宮黏膜下肌瘤（submucous myoma）或息肉（polyp））（FC 105 年）",
+          "text": "**答：(B)。** 內膜異位長在子宮外（或肌層），不會讓內膜變厚。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：一位 50 歲女性，懷孕 3 次，生產 2 次，自然流產 1 次，因陰道異常出血至門診就診。以前她的月經規則，週期約 30 天，每次持續 5~6 天，經量適中，經期間僅輕微腹部悶痛；但最近半年來，她的月經變得紊亂，週期 15 至 22 天不等，而且一次持續 7~10 天，量多且有血塊。她否認懷孕，也沒有其他內科病史或開刀史。內診發現子宮頸平滑，子宮呈現不規則增大，觸壓時不會疼痛，兩側附屬物無明顯異常。超音波顯示子宮肌瘤且內膜厚度達 2.5 公分。則下一步最適當的處置為何？（A 腹部電腦斷層檢查 B 子宮切除（hysterectomy） C 安排子宮鏡檢查，必要時子宮內膜切片（endometrial biopsy） D 開立荷爾蒙製劑止血）（FC 103 年）",
+          "text": "**答：(C)。** 內膜 2.5 cm 遠超過 1.5 cm，先取得組織。"
+        },
+        {
+          "type": "heading",
+          "text": "危險因子（§內膜癌的危險因子）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：下列何者不是子宮內膜癌（endometrial carcinoma）的危險因子？（A 肥胖 B 使用 tamoxifen 治療乳癌 C 單獨使用 estrogen 來治療停經後症候群 D 經產婦）（FC 113 年）",
+          "text": "**答：(D)。** 懷孕期間黃體素很高，是保護。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：已經生育過的 56 歲婦女，非常焦慮其是否會有子宮內膜癌的風險，下列情形何者風險較低？（A 停經過晚（late menopause） B 有家族 Lynch II syndrome C 吸菸（smoking） D 糖尿病（diabetes mellitus））（FC 110 年）",
+          "text": "**答：(C)。** 吸菸會降低體內雌激素作用；但對其他癌症都有害。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：下列何者不是子宮內膜癌的危險因子？（A 肥胖，糖尿病和高血壓 B 很晚才停經 C 多產次 D 長期單獨使用雌激素（estrogen））（FC 109 年）",
+          "text": "**答：(C)。** 未生育才是危險因子。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：35 歲女性，下列何種情況比較有可能得子宮內膜癌？（A 使用口服避孕藥的性工作者 B 有多囊性卵巢症及糖尿病的已婚婦女 C 規則月經的運動選手 D 裝有子宮內避孕器的婦女）（FC 108 年）",
+          "text": "**答：(B)。** PCOS 不排卵＋糖尿病。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：子宮內膜腺癌病患求診，身高 160 公分，體重 82 公斤，經詳細追蹤其病史，發現初經年齡為 10 歲，停經年齡為 55 歲，結婚初期曾因不想生育，服用過口服避孕藥有 3~5 年，後抹片異常經診斷為 cervical intraepithelial neoplasia 2（CIN 2），曾接受局部治療。病患之子宮內膜癌的高危險因子中，不包括下列何者？（A 肥胖 B 初經早 C 停經晚 D 服用口服避孕藥）（FC 106 年）",
+          "text": "**答：(D)。** 避孕藥含黃體素 → 保護。"
+        },
+        {
+          "type": "heading",
+          "text": "Type I 與 Type II（§Type I 與 Type II）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：子宮內膜癌依照組織學型態可以區分為 Type I 及 Type II，下列敘述何者正確？（A Type I 病人多是與多囊性卵巢囊腫疾病無關 B Type I 病人大多預後較差 C Type I 病人的基因表現多與 p53 有關 D Type I 病人臨床的表徵以異常出血為多）（FC 113 年）",
+          "text": "**答：(D)。** Type I 與 PCOS 有關、預後好、PTEN。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：子宮內膜癌（endometrial cancer）大致分成 type I 和 type II，下列有關兩者的描述何者錯誤？（A type I 多為 endometrioid type B type I 預後較好 C type II 的 precursor lesion 常為 atypical hyperplasia D type II 通常分化較差）（FC 112 年）",
+          "text": "**答：(C)。** Atypical hyperplasia 是 Type I 的前驅病變。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：子宮內膜癌，通常可分為兩種型態，type I 與 type II，有關此兩種型態腫瘤的敘述，下列何者不恰當？（A type I 一般與荷爾蒙有關，而 type II 與荷爾蒙較無直接相關 B type I 發生的年紀一般較輕，而 type II 發生的族群年紀較大 C type II 較 type I 容易同時併發原發性的卵巢上皮癌 D PTEN 突變（mutation）可在 type I 中常見到，而 HER2/neu 則常在 type II 中發現）（FC 111 年）",
+          "text": "**答：(C)。** Type I 才較常合併卵巢癌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：有關 type I 及 type II 之子宮內膜癌，下列敘述何者錯誤？（A type I 子宮內膜癌的細胞型態主要為 endometrioid adenocarcinoma，type II 子宮內膜癌的細胞型態則包含 serous carcinoma，clear cell carcinoma B 大多數子宮內膜癌病患之腫瘤細胞型態為 type I C 血液中高雌激素濃度（hyperestrogenism）與 type I 子宮內膜癌較相關，為其重要之危險因子 D type I 子宮內膜癌之預後較 type II 差，且腫瘤較易侵犯到子宮以外的器官）（FC 111 年）",
+          "text": "**答：(D)。** 相反，Type II 較差。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：有關子宮內膜癌之敘述，下列何項正確？（A 相對於第一型（type I）子宮內膜癌病人，第二型（type II）子宮內膜癌病人有較好的預後 B 第二型（type II）子宮內膜癌與 Lynch syndrome 有相關 C 大部分第二型（type II）子宮內膜癌病人具有遺傳性的 PTEN 基因突變 D 大部分的子宮內膜癌可歸類為第一型（type I））（FC 110 年）",
+          "text": "**答：(D)。** 約 80% 是 Type I。Lynch 主要是 endometrioid（FC 詳解：兩型都有部分相關）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：對於第二型子宮內膜癌（type II endometrial cancer）的特徵之敘述，下列何者較適當？①常與雌激素過度刺激無關 ②多為 low grade endometrioid type 的病理形態 ③多為停經以後的年長女性 ④預後通常比第一型子宮內膜癌差 ⑤常與子宮內膜增生有關（endometrial hyperplasia）（A ①②③⑤ B ①③④ C ②⑤ D ②③⑤）（FC 107 年）",
+          "text": "**答：(B)。** ②⑤ 是 Type I。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：第二類型的子宮內膜腺癌與下列何者無關？（A p53 mutation B poorly differentiated（grade 3） C deep myometrial invasion D squamous differentiation）（FC 104 年）",
+          "text": "**答：(D)。** 鱗狀分化常見於 endometrioid（Type I）。"
+        },
+        {
+          "type": "heading",
+          "text": "影像與分期（§影像與 FIGO 分期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：依據 2008 International Federation of Gynecology and Obstetrics（FIGO）手術分期方式，下列何項不會影響子宮內膜癌手術後之期別？（A no or less than half myometrium invasion B positive peritoneal cytology C positive pelvic lymph nodes D bladder invasion）（FC 112 年）",
+          "text": "**答：(B)。** 2008 年起腹水細胞學要另外記錄，但不改期別。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-endometrial-cancer/fc-109-q-mri.png",
+          "label": "FC 醫學(六)第1冊下 p.285　Q22 附圖",
+          "caption": "骨盆 MRI，T2WI 矢狀切面；箭頭為原書標示。",
+          "explain": "**【怎麼看】**前方**最亮的是膀胱**。膀胱後上方的梨形是子宮；**子宮腔裡塞滿中等灰亮的組織**，外圍黑色的是肌層，箭頭指在子宮底部。\n**【考點】**病灶在**子宮體的腔內**，不在下方子宮頸 → 80 歲 → 內膜癌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：80 歲女性，下腹部磁振造影檢查（T2WI）呈現如圖，箭號所指之敘述何者最正確？（A 子宮頸癌 B 卵巢癌 C 陰道癌 D 子宮內膜癌）（FC 109 年）",
+          "text": "**答：(D)。** 80 歲的內膜應該很薄。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：58 歲停經後出血的婦女，經子宮內膜切片診斷為子宮內膜癌，接受了全子宮切除、雙側卵巢輸卵管切除、骨盆腔及主動脈旁淋巴結摘除手術，病理報告發現癌細胞侵犯深層子宮肌肉層，淋巴結沒有癌細胞轉移，依據目前國際婦產科聯盟（international federation of gynecology and obstetrics, FIGO）這位患者的腫瘤分期應為：（A Stage I B Stage IIa C Stage IIb D Stage III）（FC 106 年）",
+          "text": "**答：(A)。** IB。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-endometrial-cancer/fc-106-q-mri.png",
+          "label": "FC 醫學(六)第1冊下 p.287　Q24 附圖",
+          "caption": "骨盆 MRI，T2WI 矢狀切面。",
+          "explain": "**【怎麼看】**畫面中央一大團**橢圓形、中高訊號**，把子宮腔撐開；它前上方一顆**黑色圓球**是肌瘤（T2 低訊號）。\n**【考點】**同一張圖有兩個病灶：會造成停經後出血的是**腔內那一團**，不是黑色肌瘤。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：已停經的 56 歲女性病患，主訴不正常陰道出血，磁振造影檢查（T2WI）如下圖。其診斷為何？（A 子宮肌瘤（uterine myoma） B 子宮內膜癌（endometrial cancer） C 子宮頸癌（cervical cancer） D 子宮腔內積血（hematometra））（FC 106 年）",
+          "text": "**答：(B)。** 內膜不正常變厚；另外有一顆低訊號肌瘤。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q25：在已開發國家大多數的子宮內膜癌診斷時，都是第幾期？（A 第一期 B 第二期 C 第三期 D 第四期）（FC 105 年）",
+          "text": "**答：(A)。** 一出血就來看 → 早期發現。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q26：50 歲女性，診斷為子宮內膜癌，接受手術，術後病理報告發現癌細胞在子宮肌肉層的侵犯少於 1/2，其他部分的病理標本，包含子宮頸、兩側卵巢輸卵管、骨盆腔淋巴結等都沒有發現癌細胞，則依據 FIGO（International Federation of Gynecology and Obstetrics）子宮內膜癌分期法，是屬於第幾期？（A stage Ia B stage Ib C stage Ic D stage IIa）（FC 105 年）",
+          "text": "**答：(A)。** 2008 版沒有 IC 和 IIA。"
+        },
+        {
+          "type": "heading",
+          "text": "治療與預後（§內膜癌的治療）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q27：下列何者不是子宮內膜癌復發的高危險因子？（A 子宮肌肉層侵犯深度＞ 1/2 B 細胞分化程度為 grade 1 C 有淋巴血管侵襲（lymph-vascular space invasion） D 骨盆淋巴結轉移（pelvic lymph node metastasis））（FC 112 年）",
+          "text": "**答：(B)。** Grade 1 是分化良好。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q28：一名 69 歲停經後女性，因陰道出血接受子宮內膜搔刮手術，病理報告顯示為類子宮內膜腺癌、細胞分化為第 3 級（grade 3），骨盆腔核磁共振檢查（MRI）發現疑有子宮深層肌肉層侵犯，下列敘述何者正確？（A 患者宜接受剖腹探查手術，並切除子宮及雙側卵巢輸卵管 B 患者宜接受剖腹探查手術，並切除子宮及雙側卵巢輸卵管，骨盆腔及主動脈旁淋巴結摘除，腹膜腔灌洗細胞學檢查 C 抽菸，肥胖，多產次為這個疾病的危險因子 D 患者疾病為第一型子宮內膜癌，常常和 p53 的基因突變有關）（FC 104 年）",
+          "text": "**答：(B)。** 高風險 → 完整分期手術。"
+        },
+        {
+          "type": "heading",
+          "text": "肉瘤（§子宮肉瘤）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q29：下列那種子宮肉瘤，因為對賀爾蒙的反應最好，可以考慮在手術治療後，用高劑量黃體素治療？（A 子宮肌肉瘤（uterine leiomyosarcoma） B 低惡性子宮內膜間質肉瘤（low-grade endometrial stromal sarcoma） C 癌肉瘤（carcinosarcoma） D 未分化子宮內膜間質肉瘤（undifferentiated endometrial stromal sarcoma））（FC 110 年）",
+          "text": "**答：(B)。** 大多 ER、PR 陽性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q30：骨盆腔或後腹腔（pelvic or retroperitoneal space）的淋巴結廓清術或取樣（lymph node dissection or sampling），在婦女生殖道癌症的手術，通常都要常規（routine）執行。下列何種腫瘤在初期時，例如 FIGO stage I and II，一般可省略淋巴結廓清術或取樣？（A 子宮平滑肌肉瘤（uterine leiomyosarcoma） B 子宮內膜基質癌（endometrial stromal cancer） C 子宮癌肉瘤（uterine carcinosarcoma） D 卵巢癌（ovarian cancer））（FC 107 年）",
+          "text": "**答：(A)。** 早期 LMS 淋巴轉移 < 5%。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q31：下列關於子宮惡性肉瘤（uterine sarcoma）之敘述，何者正確？（A 約占所有子宮惡性腫瘤的 40% B 病人通常沒有明顯臨床症狀 C 分期（stage）比照子宮內膜癌 D 復發時採用化學治療效果良好）（FC 103 年）",
+          "text": "**官方：答 B、C 均給分（不收進小測驗）。** B：常沒有特異症狀，只有 30–40% 出血（FC）。C：這是舊制，2009 年起 LMS 與 ESS 已有自己的分期。A：約 3%（FC 3–9%）。D：復發時各種治療效果都有限。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "增生＋沒有 atypia",
+              "**黃體素**"
+            ],
+            [
+              "增生＋atypia＋不生了",
+              "**子宮切除**"
+            ],
+            [
+              "停經後出血",
+              "超音波 → **內膜取樣**"
+            ],
+            [
+              "年輕＋肥胖＋不排卵＋出血",
+              "也要**切片**"
+            ],
+            [
+              "抹片 atypical glandular cells（AGC）",
+              "子宮頸＋**內膜**都要查"
+            ],
+            [
+              "內膜癌＋年輕＋家族大腸癌",
+              "**Lynch**（MMR 蛋白）"
+            ],
+            [
+              "瘦＋年長＋serous＋p53",
+              "**Type II**"
+            ],
+            [
+              "胖＋PCOS＋PTEN",
+              "**Type I**"
+            ],
+            [
+              "肌層 < 1/2／≥ 1/2",
+              "**IA／IB**"
+            ],
+            [
+              "子宮頸基質",
+              "**II**"
+            ],
+            [
+              "骨盆／主動脈旁淋巴結",
+              "**IIIC1／IIIC2**"
+            ],
+            [
+              "腹水細胞學陽性",
+              "**不改期別**"
+            ],
+            [
+              "預後最好／最差的分子型",
+              "**POLE／p53**"
+            ],
+            [
+              "肉瘤＋黃體素有效",
+              "**低惡性度 ESS**"
+            ],
+            [
+              "LMS > 5 cm",
+              "**IB**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

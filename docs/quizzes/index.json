@@ -1431,6 +1431,17 @@
    }
   },
   {
+   "id": "gyn-endometrial-cancer",
+   "note": "gyn-endometrial-cancer",
+   "title": "Endometrial Hyperplasia & Cancer：子宮內膜增生、內膜癌與子宮肉瘤",
+   "counts": {
+    "fc": 30,
+    "single": 38,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

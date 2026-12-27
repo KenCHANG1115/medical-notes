@@ -723,6 +723,10 @@
         {
           "id": "gyn-aub-fibroids",
           "name": "AUB & Uterine Fibroids：不正常子宮出血、內膜息肉與子宮肌瘤"
+        },
+        {
+          "id": "gyn-endometrial-cancer",
+          "name": "Endometrial Hyperplasia & Cancer：子宮內膜增生、內膜癌與子宮肉瘤"
         }
       ]
     },

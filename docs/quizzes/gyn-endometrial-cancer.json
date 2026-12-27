@@ -1,0 +1,1007 @@
+{
+ "id": "gyn-endometrial-cancer",
+ "note": "gyn-endometrial-cancer",
+ "title": "Endometrial Hyperplasia & Cancer：子宮內膜增生、內膜癌與子宮肉瘤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-endometrial-cancer-fc1",
+   "type": "single",
+   "tag": "子宮內膜增生",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "關於子宮內膜癌，下列敘述何者最正確？",
+   "options": [
+    "子宮內膜複雜性增生會增加癌症的發生率",
+    "黃體素治療是目前子宮內膜癌標準治療",
+    "子宮內膜癌患者接受腹腔鏡分期手術治療後，預後較傳統手術好",
+    "臨床上病人因子宮異常出血利用子宮鏡檢查是標準流程"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。標準是手術。",
+    "錯。預後相同，恢復較快。",
+    "錯。第一線是陰道超音波。"
+   ],
+   "explain": "考點：complex 3%，complex atypical 29%。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc2",
+   "type": "single",
+   "tag": "子宮內膜增生",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "關於導致子宮內膜過度增生之敘述，下列何者最不可能？",
+   "options": [
+    "長期無排卵（chronic anovulation）",
+    "長期服用黃體素",
+    "長期服用 tamoxifen",
+    "肥胖且無月經（amenorrhea）的婦女"
+   ],
+   "answer": 1,
+   "why": [
+    "可能。沒有黃體素。",
+    "**最不可能（本題答案）**。黃體素是治療。",
+    "可能。在內膜像雌激素。",
+    "可能。脂肪製造雌激素又不排卵。"
+   ],
+   "explain": "考點：增生 = 雌激素沒有黃體素對抗。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc3",
+   "type": "single",
+   "tag": "子宮內膜增生",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "一位 48 歲婦女，主訴不正常子宮出血，子宮內膜搔刮手術報告為 atypical complex hyperplasia，下列何者為最適當之治療？",
+   "options": [
+    "子宮切除",
+    "黃體素給予",
+    "雌激素給予",
+    "子宮鏡指引下，再次切除病灶"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。想保留生育才用。",
+    "錯。會更嚴重。",
+    "錯。"
+   ],
+   "explain": "考點：有 atypia、不生了 → 切除。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc4",
+   "type": "single",
+   "tag": "誰要做內膜切片",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "58 歲女性，主訴最近三天有陰道少量鮮紅色出血，在 51 歲時已經停經。下列處理何者最適當？",
+   "options": [
+    "建議切除子宮（hysterectomy），以排除子宮內膜癌（endo-metrial cancer）的可能",
+    "詳問病史、做內診、安排超音波檢查，並建議子宮內膜採樣（endometrial tissue sampling）",
+    "給予雌激素（estrogen）荷爾蒙補充",
+    "建議減重即可，因為肥胖婦女會有較多雌激素（estrogen）產生"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。還沒有診斷。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：停經後出血一次也要查。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc5",
+   "type": "single",
+   "tag": "誰要做內膜切片",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "已經生育過的 54 歲婦女，因為停經後出血，如果臨床懷疑有子宮內膜病變的可能，下列何處置最能正確診斷病灶？",
+   "options": [
+    "陰道及子宮頸抹片（Pap smear）",
+    "經陰道超音波（transvaginal ultrasound）",
+    "門診子宮內膜吸取取樣（office endometrial aspiration biopsy）",
+    "子宮頸擴張及刮搔術或子宮鏡（dilation and curettage or hysteroscopy）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。只有 30–50% 會異常。",
+    "錯。只能看厚度。",
+    "較差。可能漏掉局部病灶。",
+    "**正確**。"
+   ],
+   "explain": "考點：「第一步」是門診切片；「最能正確診斷」是 D&C／子宮鏡。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc6",
+   "type": "single",
+   "tag": "誰要做內膜切片",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "34 歲女性，身高 152 公分，體重 96 公斤，未曾有過性經驗，因陰道出血半年前來求診，據她敘述出血量時多時少，曾看過幾家醫院和診所，並接受荷爾蒙治療，未見效。初經 11 歲，頭幾年月經規則且正常，往後體重逐漸增加，月經不規則，常數月來一次，每次經量多，經期長。經檢查血壓 90/60 mmHg，脈搏 90 下／min，體溫 37℃，臉色蒼白，Hb 5.5 g/dL，腹部超音波顯示子宮稍大，子宮內膜增厚不規則約 3.2 cm，雙側附屬物未看到，欲內診（骨盆腔檢查）時，發現處女膜完整，此時下列處置何者為佳？",
+   "options": [
+    "給予高劑量雌激素（estrogen）以達止血效果",
+    "給予高劑量黃體素（progesterone）以達止血效果",
+    "建議接受子宮內膜切片",
+    "給予 GnRH agonist 以達止血效果"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。之前荷爾蒙已無效。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：肥胖 + 不排卵 + 藥物無效 → 不論年齡都切片。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc7",
+   "type": "single",
+   "tag": "誰要做內膜切片",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "34 歲女性，身高 152 公分、體重 96 公斤，月經常數月來一次、量多，荷爾蒙治療無效；Hb 5.5 g/dL，超音波子宮稍大、內膜增厚不規則約 3.2 cm。下列何者是較不可能之診斷？",
+   "options": [
+    "子宮內膜增生（endometrial hyperplasia）",
+    "子宮內膜異位症（endometriosis）",
+    "子宮內膜癌（endometrial cancer）",
+    "子宮黏膜下肌瘤（submucous myoma）或息肉（polyp）"
+   ],
+   "answer": 1,
+   "why": [
+    "可能。",
+    "**較不可能（本題答案）**。不會讓內膜變厚。",
+    "可能。",
+    "可能。"
+   ],
+   "explain": "考點：題幹 = 34 歲、96 公斤、長期不排卵、內膜 3.2 cm。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc8",
+   "type": "single",
+   "tag": "誰要做內膜切片",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "一位 50 歲女性，懷孕 3 次，生產 2 次，自然流產 1 次，因陰道異常出血至門診就診。以前她的月經規則，週期約 30 天，每次持續 5~6 天，經量適中，經期間僅輕微腹部悶痛；但最近半年來，她的月經變得紊亂，週期 15 至 22 天不等，而且一次持續 7~10 天，量多且有血塊。她否認懷孕，也沒有其他內科病史或開刀史。內診發現子宮頸平滑，子宮呈現不規則增大，觸壓時不會疼痛，兩側附屬物無明顯異常。超音波顯示子宮肌瘤且內膜厚度達 2.5 公分。則下一步最適當的處置為何？",
+   "options": [
+    "腹部電腦斷層檢查",
+    "子宮切除（hysterectomy）",
+    "安排子宮鏡檢查，必要時子宮內膜切片（endometrial biopsy）",
+    "開立荷爾蒙製劑止血"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。要先有病理診斷。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：有肌瘤也不能放過 2.5 cm 的內膜。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc9",
+   "type": "single",
+   "tag": "內膜癌的危險因子",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "下列何者不是子宮內膜癌（endometrial carcinoma）的危險因子？",
+   "options": [
+    "肥胖",
+    "使用 tamoxifen 治療乳癌",
+    "單獨使用 estrogen 來治療停經後症候群",
+    "經產婦"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。4–8 倍。",
+    "**不是（本題答案）**。生產是保護。"
+   ],
+   "explain": "考點：未生育才是危險因子。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc10",
+   "type": "single",
+   "tag": "內膜癌的危險因子",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "已經生育過的 56 歲婦女，非常焦慮其是否會有子宮內膜癌的風險，下列情形何者風險較低？",
+   "options": [
+    "停經過晚（late menopause）",
+    "有家族 Lynch II syndrome",
+    "吸菸（smoking）",
+    "糖尿病（diabetes mellitus）"
+   ],
+   "answer": 2,
+   "why": [
+    "風險高。",
+    "風險高。40–60%。",
+    "**風險較低（本題答案）**。",
+    "風險高。"
+   ],
+   "explain": "考點：吸菸降低內膜癌，但增加子宮頸癌。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc11",
+   "type": "single",
+   "tag": "內膜癌的危險因子",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "下列何者不是子宮內膜癌的危險因子？",
+   "options": [
+    "肥胖，糖尿病和高血壓",
+    "很晚才停經",
+    "多產次",
+    "長期單獨使用雌激素（estrogen）"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。",
+    "是。"
+   ],
+   "explain": "考點：多產保護。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc12",
+   "type": "single",
+   "tag": "內膜癌的危險因子",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "35 歲女性，下列何種情況比較有可能得子宮內膜癌？",
+   "options": [
+    "使用口服避孕藥的性工作者",
+    "有多囊性卵巢症及糖尿病的已婚婦女",
+    "規則月經的運動選手",
+    "裝有子宮內避孕器的婦女"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。避孕藥保護。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：PCOS + 糖尿病。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc13",
+   "type": "single",
+   "tag": "內膜癌的危險因子",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "子宮內膜腺癌病患求診，身高 160 公分，體重 82 公斤，經詳細追蹤其病史，發現初經年齡為 10 歲，停經年齡為 55 歲，結婚初期曾因不想生育，服用過口服避孕藥有 3~5 年，後抹片異常經診斷為 cervical intraepithelial neoplasia 2（CIN 2），曾接受局部治療。病患之子宮內膜癌的高危險因子中，不包括下列何者？",
+   "options": [
+    "肥胖",
+    "初經早",
+    "停經晚",
+    "服用口服避孕藥"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不包括（本題答案）**。避孕藥保護。"
+   ],
+   "explain": "考點：CIN 是 HPV 造成的，和內膜癌無關。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc14",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "子宮內膜癌依照組織學型態可以區分為 Type I 及 Type II，下列敘述何者正確？",
+   "options": [
+    "Type I 病人多是與多囊性卵巢囊腫疾病無關",
+    "Type I 病人大多預後較差",
+    "Type I 病人的基因表現多與 p53 有關",
+    "Type I 病人臨床的表徵以異常出血為多"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。有關。",
+    "錯。較好。",
+    "錯。那是 Type II。",
+    "**正確**。"
+   ],
+   "explain": "考點：Type I = 雌激素、PTEN、預後好。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc15",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "子宮內膜癌（endometrial cancer）大致分成 type I 和 type II，下列有關兩者的描述何者錯誤？",
+   "options": [
+    "type I 多為 endometrioid type",
+    "type I 預後較好",
+    "type II 的 precursor lesion 常為 atypical hyperplasia",
+    "type II 通常分化較差"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。那是 Type I。",
+    "正確。"
+   ],
+   "explain": "考點：Type II 從萎縮內膜來。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc16",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "子宮內膜癌，通常可分為兩種型態，type I 與 type II，有關此兩種型態腫瘤的敘述，下列何者不恰當？",
+   "options": [
+    "type I 一般與荷爾蒙有關，而 type II 與荷爾蒙較無直接相關",
+    "type I 發生的年紀一般較輕，而 type II 發生的族群年紀較大",
+    "type II 較 type I 容易同時併發原發性的卵巢上皮癌",
+    "PTEN 突變（mutation）可在 type I 中常見到，而 HER2/neu 則常在 type II 中發現"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**不恰當（本題答案）**。相反。",
+    "正確。"
+   ],
+   "explain": "考點：年輕 Type I 病人要注意同時有卵巢癌。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc17",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "有關 type I 及 type II 之子宮內膜癌，下列敘述何者錯誤？",
+   "options": [
+    "type I 子宮內膜癌的細胞型態主要為 endometrioid adenocarcinoma，type II 子宮內膜癌的細胞型態則包含 serous carcinoma，clear cell carcinoma",
+    "大多數子宮內膜癌病患之腫瘤細胞型態為 type I",
+    "血液中高雌激素濃度（hyperestrogenism）與 type I 子宮內膜癌較相關，為其重要之危險因子",
+    "type I 子宮內膜癌之預後較 type II 差，且腫瘤較易侵犯到子宮以外的器官"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。Type II 才差。"
+   ],
+   "explain": "考點：Type II 1/3 以上已擴散。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc18",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "有關子宮內膜癌之敘述，下列何項正確？",
+   "options": [
+    "相對於第一型（type I）子宮內膜癌病人，第二型（type II）子宮內膜癌病人有較好的預後",
+    "第二型（type II）子宮內膜癌與 Lynch syndrome 有相關",
+    "大部分第二型（type II）子宮內膜癌病人具有遺傳性的 PTEN 基因突變",
+    "大部分的子宮內膜癌可歸類為第一型（type I）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。較差。",
+    "較不正確。Lynch 主要是 endometrioid。",
+    "錯。PTEN 是 Type I。",
+    "**正確**。約 80%。"
+   ],
+   "explain": "考點：大部分是 Type I。 FC 詳解：兩型都有部分相關）。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc19",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "對於第二型子宮內膜癌（type II endometrial cancer）的特徵之敘述，下列何者較適當？①常與雌激素過度刺激無關 ②多為 low grade endometrioid type 的病理形態 ③多為停經以後的年長女性 ④預後通常比第一型子宮內膜癌差 ⑤常與子宮內膜增生有關（endometrial hyperplasia）",
+   "options": [
+    "①②③⑤",
+    "①③④",
+    "②⑤",
+    "②③⑤"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：②⑤ 是 Type I 的特徵。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc20",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "第二類型的子宮內膜腺癌與下列何者無關？",
+   "options": [
+    "p53 mutation",
+    "poorly differentiated（grade 3）",
+    "deep myometrial invasion",
+    "squamous differentiation"
+   ],
+   "answer": 3,
+   "why": [
+    "有關。",
+    "有關。",
+    "有關。",
+    "**無關（本題答案）**。"
+   ],
+   "explain": "考點：鱗狀分化見於 endometrioid。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc21",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "依據 2008 International Federation of Gynecology and Obstetrics（FIGO）手術分期方式，下列何項不會影響子宮內膜癌手術後之期別？",
+   "options": [
+    "no or less than half myometrium invasion",
+    "positive peritoneal cytology",
+    "positive pelvic lymph nodes",
+    "bladder invasion"
+   ],
+   "answer": 1,
+   "why": [
+    "會。IA。",
+    "**不會（本題答案）**。",
+    "會。IIIC1。",
+    "會。IVA。"
+   ],
+   "explain": "考點：細胞學要記錄但不改期別。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc22",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "80 歲女性，下腹部磁振造影檢查（T2WI）呈現如圖，箭號所指之敘述何者最正確？",
+   "options": [
+    "子宮頸癌",
+    "卵巢癌",
+    "陰道癌",
+    "子宮內膜癌"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。病灶在子宮體。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：停經後子宮腔被中高訊號塞滿 → 內膜癌。",
+   "img": [
+    {
+     "src": "figures/gyn-endometrial-cancer/fc-109-q-mri.png",
+     "cap": "骨盆 MRI，T2WI 矢狀切面（箭頭為原書標示）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc23",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "58 歲停經後出血的婦女，經子宮內膜切片診斷為子宮內膜癌，接受了全子宮切除、雙側卵巢輸卵管切除、骨盆腔及主動脈旁淋巴結摘除手術，病理報告發現癌細胞侵犯深層子宮肌肉層，淋巴結沒有癌細胞轉移，依據目前國際婦產科聯盟（international federation of gynecology and obstetrics, FIGO）這位患者的腫瘤分期應為：",
+   "options": [
+    "Stage I",
+    "Stage IIa",
+    "Stage IIb",
+    "Stage III"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。IB。",
+    "錯。沒有子宮頸侵犯。",
+    "錯。",
+    "錯。淋巴結陰性。"
+   ],
+   "explain": "考點：深層肌層仍是 I 期。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc24",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "已停經的 56 歲女性病患，主訴不正常陰道出血，磁振造影檢查（T2WI）如下圖。其診斷為何？",
+   "options": [
+    "子宮肌瘤（uterine myoma）",
+    "子宮內膜癌（endometrial cancer）",
+    "子宮頸癌（cervical cancer）",
+    "子宮腔內積血（hematometra）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。肌瘤是黑色圓球。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腔內那一團是內膜癌；另有一顆肌瘤。",
+   "img": [
+    {
+     "src": "figures/gyn-endometrial-cancer/fc-106-q-mri.png",
+     "cap": "骨盆 MRI，T2WI 矢狀切面"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc25",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "在已開發國家大多數的子宮內膜癌診斷時，都是第幾期？",
+   "options": [
+    "第一期",
+    "第二期",
+    "第三期",
+    "第四期"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 7 成。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：出血讓病人早就醫。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc26",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "50 歲女性，診斷為子宮內膜癌，接受手術，術後病理報告發現癌細胞在子宮肌肉層的侵犯少於 1/2，其他部分的病理標本，包含子宮頸、兩側卵巢輸卵管、骨盆腔淋巴結等都沒有發現癌細胞，則依據 FIGO（International Federation of Gynecology and Obstetrics）子宮內膜癌分期法，是屬於第幾期？",
+   "options": [
+    "stage Ia",
+    "stage Ib",
+    "stage Ic",
+    "stage IIa"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。< 1/2。",
+    "錯。≥ 1/2 才是。",
+    "錯。2008 版沒有。",
+    "錯。"
+   ],
+   "explain": "考點：IA < 1/2，IB ≥ 1/2。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc27",
+   "type": "single",
+   "tag": "內膜癌的治療與預後",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "下列何者不是子宮內膜癌復發的高危險因子？",
+   "options": [
+    "子宮肌肉層侵犯深度＞ 1/2",
+    "細胞分化程度為 grade 1",
+    "有淋巴血管侵襲（lymph-vascular space invasion）",
+    "骨盆淋巴結轉移（pelvic lymph node metastasis）"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。分化良好。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：grade 3 才是高危險。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc28",
+   "type": "single",
+   "tag": "內膜癌的治療與預後",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "一名 69 歲停經後女性，因陰道出血接受子宮內膜搔刮手術，病理報告顯示為類子宮內膜腺癌、細胞分化為第 3 級（grade 3），骨盆腔核磁共振檢查（MRI）發現疑有子宮深層肌肉層侵犯，下列敘述何者正確？",
+   "options": [
+    "患者宜接受剖腹探查手術，並切除子宮及雙側卵巢輸卵管",
+    "患者宜接受剖腹探查手術，並切除子宮及雙側卵巢輸卵管，骨盆腔及主動脈旁淋巴結摘除，腹膜腔灌洗細胞學檢查",
+    "抽菸，肥胖，多產次為這個疾病的危險因子",
+    "患者疾病為第一型子宮內膜癌，常常和 p53 的基因突變有關"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。分期不完整。",
+    "**正確**。",
+    "錯。多產是保護。",
+    "錯。p53 是 Type II。"
+   ],
+   "explain": "考點：G3 + 深層侵犯 → 完整分期。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc29",
+   "type": "single",
+   "tag": "子宮肉瘤",
+   "sec": 7,
+   "source": "FC 110 年",
+   "stem": "下列那種子宮肉瘤，因為對賀爾蒙的反應最好，可以考慮在手術治療後，用高劑量黃體素治療？",
+   "options": [
+    "子宮肌肉瘤（uterine leiomyosarcoma）",
+    "低惡性子宮內膜間質肉瘤（low-grade endometrial stromal sarcoma）",
+    "癌肉瘤（carcinosarcoma）",
+    "未分化子宮內膜間質肉瘤（undifferentiated endometrial stromal sarcoma）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。ER、PR 陽性。",
+    "錯。算高惡性度內膜癌。",
+    "錯。"
+   ],
+   "explain": "考點：低惡性度 ESS 5 年存活 > 90%。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-fc30",
+   "type": "single",
+   "tag": "子宮肉瘤",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "骨盆腔或後腹腔（pelvic or retroperitoneal space）的淋巴結廓清術或取樣（lymph node dissection or sampling），在婦女生殖道癌症的手術，通常都要常規（routine）執行。下列何種腫瘤在初期時，例如 FIGO stage I and II，一般可省略淋巴結廓清術或取樣？",
+   "options": [
+    "子宮平滑肌肉瘤（uterine leiomyosarcoma）",
+    "子宮內膜基質癌（endometrial stromal cancer）",
+    "子宮癌肉瘤（uterine carcinosarcoma）",
+    "卵巢癌（ovarian cancer）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。< 5%。",
+    "官方答案不是這個（Berek 認為低惡性度也不必常規做）。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肉瘤走血管，先到肺。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n01",
+   "type": "single",
+   "tag": "子宮內膜增生",
+   "sec": 1,
+   "source": "自編",
+   "stem": "29 歲未生育，想懷孕，切片 atypical hyperplasia。最合適？",
+   "options": [
+    "高劑量黃體素並定期再切片",
+    "子宮切除",
+    "觀察一年",
+    "單獨雌激素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。會失去生育。",
+    "錯。29% 會變癌。",
+    "錯。"
+   ],
+   "explain": "考點：想生 → 黃體素，但一定要追蹤切片。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n02",
+   "type": "single",
+   "tag": "誰要做內膜切片",
+   "sec": 2,
+   "source": "自編",
+   "stem": "停經後婦女門診內膜切片正常，但兩個月後又出血。下一步？",
+   "options": [
+    "子宮鏡檢查加切片",
+    "不用處理",
+    "子宮頸抹片即可",
+    "開雌激素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可能漏掉息肉或局部病灶。",
+    "錯。",
+    "錯。抹片不可靠。",
+    "錯。"
+   ],
+   "explain": "考點：持續出血 → 再取樣。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n03",
+   "type": "single",
+   "tag": "內膜癌的危險因子",
+   "sec": 3,
+   "source": "自編",
+   "stem": "停經後荷爾蒙治療時，為什麼有子宮的人一定要加黃體素？",
+   "options": [
+    "避免內膜增生與癌",
+    "預防骨鬆",
+    "預防乳癌",
+    "減少血栓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是雌激素的作用。",
+    "錯。加黃體素乳癌風險反而較高。",
+    "錯。"
+   ],
+   "explain": "考點：無對抗雌激素 4–8 倍。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n04",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "自編",
+   "stem": "內膜癌組織 MLH1／PMS2 蛋白消失。最先要排除哪個情況，才做生殖細胞基因檢測？",
+   "options": [
+    "MLH1 promoter 甲基化",
+    "TP53 突變",
+    "HPV 感染",
+    "BRCA 突變"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。甲基化 = 偶發，不是 Lynch。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：MLH1 消失最常是甲基化。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n05",
+   "type": "single",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下列哪個分子型預後最好？",
+   "options": [
+    "POLE 突變",
+    "p53 異常",
+    "MMR 缺失",
+    "NSMP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。最差。",
+    "錯。中間。",
+    "錯。中間。"
+   ],
+   "explain": "考點：POLE 最好、p53 最差。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n06",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "自編",
+   "stem": "病理：內膜癌侵犯子宮頸腺體，但沒有侵犯基質，肌層 1/3。FIGO 2009 幾期？",
+   "options": [
+    "IA",
+    "II",
+    "IIIB",
+    "IB"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。只有腺體不算 II 期。",
+    "錯。要侵犯基質。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：II 期看的是子宮頸**基質**。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n07",
+   "type": "single",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "自編",
+   "stem": "依 FIGO 2023，serous carcinoma 侵犯肌層 10%，局限在子宮。幾期？",
+   "options": [
+    "IIC",
+    "IA2",
+    "IB",
+    "IIIA1"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。侵襲型只要有肌層侵犯。",
+    "錯。那是非侵襲型。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：2023 版把組織型放進分期。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-n08",
+   "type": "single",
+   "tag": "子宮肉瘤",
+   "sec": 7,
+   "source": "自編",
+   "stem": "46 歲停經前，病理診斷低惡性度內膜間質肉瘤。卵巢應該？",
+   "options": [
+    "切除",
+    "保留，因為肉瘤與荷爾蒙無關",
+    "只切一側",
+    "切除後補充雌激素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。雌激素會刺激殘留腫瘤。",
+    "錯。那是 LMS 可以保留。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：LMS 可保留卵巢，低惡性度 ESS 要切。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-c01",
+   "type": "case",
+   "tag": "內膜癌的治療與預後",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：停經後出血",
+   "stem": "61 歲，BMI 36，第二型糖尿病，未生育。停經 9 年，兩週內三次少量出血。",
+   "steps": [
+    {
+     "stem": "第一步檢查？",
+     "options": [
+      "陰道超音波與內膜取樣",
+      "子宮頸抹片正常就好",
+      "開黃體素止血",
+      "半年後追蹤"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "肥胖 + 糖尿病 + 未生育 → 高風險。"
+    },
+    {
+     "stem": "內膜 14 mm，切片：endometrioid adenocarcinoma, grade 1。最好的術前影像？",
+     "options": [
+      "骨盆 MRI",
+      "頭部 CT",
+      "子宮輸卵管攝影",
+      "骨密度"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。看肌層侵犯。",
+      "錯。",
+      "錯。可能把癌細胞推進腹腔。",
+      "錯。"
+     ],
+     "explain": "MRI 看肌層、子宮頸。"
+    },
+    {
+     "stem": "標準治療？",
+     "options": [
+      "全子宮 + 雙側輸卵管卵巢切除 + 淋巴結評估",
+      "只給黃體素",
+      "只做放療",
+      "只切子宮、保留卵巢"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。已停經，沒有理由保留。"
+     ],
+     "explain": "微創手術預後和開腹相同。"
+    },
+    {
+     "stem": "病理：肌層侵犯 60%，子宮頸、淋巴結、卵巢都陰性。FIGO 2009 幾期？下一步？",
+     "options": [
+      "IB，考慮放療",
+      "IA，觀察",
+      "II，化療",
+      "IIIC，化療"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。超過一半。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "≥ 1/2 → IB。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometrial-cancer-f01",
+   "type": "flash",
+   "tag": "子宮內膜增生",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "四種增生變成癌的機率？",
+   "back": "simple **1%**、complex **3%**、simple atypical **8%**、complex atypical **29%**"
+  },
+  {
+   "id": "gyn-endometrial-cancer-f02",
+   "type": "flash",
+   "tag": "子宮內膜增生",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "增生的治療看什麼？",
+   "back": "有沒有 **atypia**：沒有 → **黃體素**；有 → **子宮切除**（想生才用黃體素）。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-f03",
+   "type": "flash",
+   "tag": "內膜癌的危險因子",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "內膜癌的保護因子？",
+   "back": "**多產、口服避孕藥、吸菸**（FC）、黃體素。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-f04",
+   "type": "flash",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Type I vs II 的基因？",
+   "back": "I：**PTEN**、KRAS、MSI；II：**p53**、HER2。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-f05",
+   "type": "flash",
+   "tag": "影像與 FIGO 分期",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "FIGO 2009：IA、IB、II、IIIC1？",
+   "back": "**< 1/2 肌層**、**≥ 1/2 肌層**、**子宮頸基質**、**骨盆淋巴結**。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-f06",
+   "type": "flash",
+   "tag": "Type I 與 Type II、四個分子型",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Grade 怎麼分？",
+   "back": "實心部分 **≤ 5%**、**6–50%**、**> 50%**。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-f07",
+   "type": "flash",
+   "tag": "子宮肉瘤",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "哪種子宮肉瘤對黃體素有效？",
+   "back": "**低惡性度內膜間質肉瘤**。"
+  },
+  {
+   "id": "gyn-endometrial-cancer-f08",
+   "type": "flash",
+   "tag": "子宮肉瘤",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "LMS 的 IA／IB？",
+   "back": "**5 cm** 為界。"
+  }
+ ]
+}
