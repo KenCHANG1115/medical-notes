@@ -1442,6 +1442,17 @@
    }
   },
   {
+   "id": "gyn-hpv-cin",
+   "note": "gyn-hpv-cin",
+   "title": "HPV, Screening & CIN：人類乳突病毒、子宮頸篩檢、陰道鏡與癌前病變",
+   "counts": {
+    "fc": 18,
+    "single": 26,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

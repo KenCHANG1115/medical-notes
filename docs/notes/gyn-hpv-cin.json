@@ -1,0 +1,636 @@
+{
+  "id": "gyn-hpv-cin",
+  "title": "HPV, Screening & CIN：人類乳突病毒、子宮頸篩檢、陰道鏡與癌前病變",
+  "title_en": "HPV & Vaccine, Cervical Cancer Screening, Colposcopy & Cervical Intraepithelial Neoplasia",
+  "title_zh": "人類乳突病毒與疫苗、子宮頸癌篩檢、陰道鏡與子宮頸癌前病變",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.16 Intraepithelial Disease of the Cervix, Vagina, and Vulva (p.910–945)；Ch.38 (p.2447–2449)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 乙、H. HPV 與疫苗 (p.290–297) 12 題；I. 子宮頸癌前病變 (p.298–303) 5 題；丙、F. 陰道鏡 (p.388–390) 2 題，共 19 題",
+    "2019 ASCCP Risk-Based Management Consensus Guidelines (J Low Genit Tract Dis 2020;24:102–131, PMC7147428)",
+    "衛生福利部國民健康署：擴大癌症篩檢（2025-01-27）、公費 HPV 疫苗擴大接種（2025-08-12）",
+    "American Cancer Society 子宮頸癌篩檢指引更新 (2025-12)"
+  ],
+  "generated": "2026-12-28",
+  "updated": "2026-12-28",
+  "related": [
+    {
+      "id": "gyn-endometrial-cancer",
+      "name": "Endometrial Hyperplasia & Cancer：子宮內膜增生、內膜癌與子宮肉瘤"
+    },
+    {
+      "id": "gyn-anatomy-cycle",
+      "name": "Pelvic Anatomy & Menstrual Cycle：骨盆解剖與月經週期"
+    },
+    {
+      "id": "sexually-transmitted-infections",
+      "name": "Sexually Transmitted Infections (性傳染病)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 19 題｜最常考：**HPV 型別與 E6／E7**、**抹片異常的下一步**、**CIN 要不要治療**\n1. HPV 感染很常見 → **大部分 1–2 年內自己清掉**\n2. **高危險型持續感染**（16、18）→ E6 破壞 p53、E7 破壞 Rb → **CIN**\n3. CIN 長在**轉化區**，從基底往上長：**1/3 → 2/3 → 全層**\n4. 篩檢（**抹片、HPV 檢測**）只是**懷疑** → **陰道鏡＋切片**才是診斷\n5. 切片 **CIN 1 → 追蹤**；**CIN 2、3 → 錐狀切除**\n6. 口訣式流程：**抹片 → 陰道鏡切片 → 錐切**，不要跳步，也不要直接切子宮"
+        }
+      ]
+    },
+    {
+      "title": "HPV：型別、感染與致癌機轉　★ 9 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **最常見的性傳染感染**；約 **80%** 女性一生感染過，**大多自行清除**\n- **高危險型**：**16、18**、31、33、35、39、45、51、52、56、58、59、68\n- **低危險型**：**6、11** → **90% 的菜花（尖形濕疣）**\n- **16＋18 = 70% 子宮頸癌**；**16 最多**；**18 和腺癌最相關**\n- HPV 是**環形雙股 DNA 病毒**；DNA **嵌入宿主**後 E6、E7 大量製造\n- **E6 → 分解 p53**；**E7 → 抑制 Rb**\n- **Koilocytosis**（核周圍空泡、核大深染）＝ **HPV 感染**\n- 從感染到癌通常要**十年以上**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-hpv-cin/b16-6.jpg",
+          "label": "Berek Fig. 16-6　CIN 1 與 koilocytosis",
+          "caption": "子宮頸切片，H&E 染色；下方是基底層。",
+          "explain": "**【怎麼看】**上半部的細胞**核周圍有一圈透明空泡**，核又大又深、形狀皺 → koilocyte。下方基底層排列還正常，越往上仍有分化 → 只有輕度病變。\n**【考點】**看到 koilocytosis → 直接答 **HPV**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼高危險型會致癌，低危險型只長菜花？**\n- 病毒需要宿主細胞一直分裂，才能複製自己 → 用 E6、E7 解除煞車\n- **高危險型**的 E6、E7 結合力強，又會**嵌入染色體** → 控制 E6、E7 的 E2 基因被切斷 → **停不下來**\n- p53（發現壞 DNA 就停）和 Rb（控制進入 S 期）**同時失效** → 突變一直累積\n- 低危險型不嵌入 → 細胞只是增生 → 疣\n- 常見記法：**6、7 對 P、R**（數字和字母都照順序：E6–p53、E7–Rb）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「子宮頸癌最常見的是第 18 型」→ **錯**，是 **16 型**（FC 103 年）\n- 「6、11 是高危險型」→ **錯**（FC 105、108 年）\n- **L1、L2** 是外殼蛋白（疫苗用 L1）；致癌的是 **E6、E7**（FC 113 年）\n- 「大部分感染者會產生病變」→ **錯**（FC 106 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.16 p.921–922（型別、koilocytosis、E6／E7、清除時間 9–15 個月）；Ch.38 p.2448"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "H. 人類乳突病毒 p.290–291；考題 p.293–297"
+        }
+      ]
+    },
+    {
+      "title": "HPV 疫苗　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 用 **L1 外殼蛋白**做的類病毒顆粒，**沒有 DNA → 不會感染**\n- **九價**：6、11、16、18、**31、33、45、52、58**；四價：6、11、16、18；二價：16、18\n- **15 歲以下 2 劑**（間隔 6–12 個月）；**15 歲以上或免疫低下 3 劑**（0、1–2、6 月）\n- **性行為前打最好**；但有性經驗、HPV 陽性、曾有 CIN **仍可以打**\n- **預防性**：不能治療已經有的感染或病變\n- **打完仍要做篩檢**；打之前**不用**先驗 HPV\n- **懷孕不建議打**（中途懷孕就停，產後補完）；**哺乳可以**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **台灣公費疫苗擴大到男生**（國健署）\n- 114 年 9 月起：113 年入學的**全體國中生（男女）**，校園接種\n- 公費**九價**，**2 劑**，間隔 6 個月以上\n- FC 仍寫「提供國中**女生**免費接種」"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼得過 HPV 還可以打疫苗？**\n- 疫苗產生抗體，擋的是**還沒進細胞**的病毒\n- 你可能只得過其中一型 → 其他型仍有保護\n- 但對**已經在細胞裡**的那一型沒有用 → 所以越早打越好\n- 已有子宮頸癌 → 重點是治療，不是疫苗（FC 105 年）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「打完疫苗就不用抹片」→ **錯**（FC 106、112 年）：疫苗沒有涵蓋全部高危險型，也可能打之前就感染了\n- FC 105 年詳解寫核准 9–26 歲，同本講義寫九價為 **9–45 歲男女**；不影響答案"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2448–2449（疫苗效果）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "H. 人類乳突病毒疫苗 p.291–293；考題 p.296"
+        },
+        {
+          "type": "source",
+          "book": "衛生福利部國民健康署",
+          "pages": "「男孩女孩齊接種 HPV遠離我」2025-08-12（mohw.gov.tw/cp-16-83470-1.html）"
+        }
+      ]
+    },
+    {
+      "title": "子宮頸癌篩檢",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 兩種工具：**抹片（細胞學）**＝看細胞；**HPV 檢測**＝看病毒\n- **HPV 檢測：敏感度高、專一度低**；抹片相反（單次敏感度約 **50%**）\n- **台灣公費**：**25–29 歲每 3 年 1 次抹片**；**30 歲以上每年 1 次**（建議至少每 3 年 1 次）\n- **台灣公費 HPV 檢測**：**35、45、65 歲**當年各 1 次\n- 兩者都陰性 → 五年內癌前病變極少，可 **5 年一次**\n- **子宮切除（良性原因、含子宮頸）** 且沒有 CIN 2 以上病史 → 可停止篩檢\n- **HIV、免疫低下**要更密"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **篩檢正從抹片轉向 HPV 檢測**\n- **台灣 114 年起**：抹片下修到 **25 歲**、新增 **35／45／65 歲 HPV 檢測**；FC 仍寫「30 歲以上每年、小於 30 歲自費」\n- **美國癌症學會（2025-12 更新）**：**25 歲開始**，**每 5 年一次 HPV 檢測**為首選，到 65 歲；可**自行採檢**\n- Berek 引用 2012 年版：21–29 歲每 3 年抹片；30–65 歲每 5 年合併檢測或每 3 年抹片"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼年輕人不用 HPV 檢測當篩檢？**\n- 二十幾歲 HPV 陽性率最高，但**大多會自己清掉**\n- 驗出來 → 一堆人做不必要的陰道鏡、錐切 → 錐切會增加**早產**\n- 30 歲以後還陽性 → 比較可能是**持續感染** → 這時驗才有價值"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.16 p.923–928（抹片準確度、Table 16-3）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "H. HPV testing p.291；I. 子宮頸癌前病變 p.298"
+        },
+        {
+          "type": "source",
+          "book": "衛生福利部國民健康署",
+          "pages": "「擴大癌症篩檢 健康台灣迎新年」2025-01-27（mohw.gov.tw/cp-16-81302-1.html）"
+        },
+        {
+          "type": "source",
+          "book": "American Cancer Society",
+          "pages": "子宮頸癌篩檢指引更新，2025-12"
+        }
+      ]
+    },
+    {
+      "title": "轉化區與 CIN 分級　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 外子宮頸 = **鱗狀上皮**；內子宮頸 = **柱狀上皮**；交界 = **鱗柱交界（SCJ）**\n- 雌激素（青春期、懷孕、避孕藥）→ 柱狀上皮外翻 → 碰到酸 → **鱗狀化生** → 新 SCJ\n- **新舊 SCJ 之間 = 轉化區（transformation zone）→ CIN 最常發生的地方**\n- **CIN 1：下 1/3**；**CIN 2：到 2/3**；**CIN 3：全層**，**沒有穿過基底膜**\n- 細胞學 ↔ 組織學：**LSIL ↔ CIN 1**；**HSIL ↔ CIN 2、3**\n- **CIN 1：60–80% 在 2 年內自行消退** → 是感染的表現，不是真的癌前病變\n- **CIN 2 約 20% 變 CIS、5% 變侵襲癌**（Berek）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-hpv-cin/b16-2.jpg",
+          "label": "Berek Fig. 16-2　子宮頸與轉化區",
+          "caption": "從陰道往上看子宮頸口。",
+          "explain": "**【怎麼看】**正中央黑洞是**子宮頸外口**，周圍放射狀的是**柱狀上皮**；往外遇到 **active SCJ**；最外圈是 **original SCJ**；兩圈之間就是**轉化區**。\n**【考點】**抹片一定要刷到**轉化區**，錐切也要把整個轉化區切掉。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-hpv-cin/b16-1.jpg",
+          "label": "Berek Fig. 16-1　CIN 1 → 2 → 3",
+          "caption": "左到右越來越嚴重；下方是基底膜。",
+          "explain": "**【怎麼看】**看深色不成熟細胞**從底部往上佔了幾分之幾**：左邊只有底部，右邊**整層都是**。底下那條線（基底膜）一直是完整的。\n**【考點】**穿過基底膜 → 就不是 CIN，是**侵襲癌**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼停經後陰道鏡常常「看不完整」？**\n- 停經後雌激素少 → SCJ **縮回子宮頸管裡** → 從外面看不到\n- 看不到 SCJ = **unsatisfactory（不充分）** → 不能確定裡面沒有更嚴重的病變\n- 所以要加做**子宮內頸搔刮（ECC）**或**錐狀切除**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「CIN 1 在 2 年內消退約 30%」→ **錯**，約 **60–80%**（FC 113 年）\n- **LSIL、HSIL 是抹片結果**，**CIN 是切片結果**；處置完全不同"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.16 p.913–924（SCJ、化生、Bethesda 分類）、p.936–937（消退與進展）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "I. 子宮頸癌前病變 p.298–299；考題 p.294、301"
+        }
+      ]
+    },
+    {
+      "title": "抹片異常的下一步　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **ASC-US**：**驗 HPV**（首選）、或**重複抹片**、或**陰道鏡**；**不可以直接錐切**\n- **LSIL** → **陰道鏡**（FC：也可 3–6 個月追蹤抹片）\n- **ASC-H** → **陰道鏡**，不用先驗 HPV\n- **HSIL** → **陰道鏡＋切片**；高度懷疑可直接**錐狀切除**（診斷兼治療）\n- **AGC（腺細胞異常）** → **陰道鏡＋ECC＋（≥ 35 歲或有風險）內膜切片**\n- **切片比抹片輕很多** → 可能沒切到 → 錐切或再切片"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "抹片",
+            "下一步",
+            "CIN 2/3 的機率（Berek）"
+          ],
+          "rows": [
+            [
+              "**ASC-US**",
+              "HPV 檢測 → 陽性才陰道鏡",
+              "3–5%（ALTS 研究較高）"
+            ],
+            [
+              "**LSIL**",
+              "陰道鏡",
+              "約 20–25%"
+            ],
+            [
+              "**ASC-H**",
+              "陰道鏡",
+              "高"
+            ],
+            [
+              "**HSIL**",
+              "**陰道鏡切片**（或錐切）",
+              "約 2/3"
+            ],
+            [
+              "**AGC**",
+              "陰道鏡＋ECC＋內膜",
+              "也要想到內膜癌"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **2019 ASCCP：不再只看這次抹片，改看「現在有 CIN 3 以上的風險」**\n- **≥ 4% → 陰道鏡**；< 4% → 追蹤（1 年或 3 年）\n- **25–59%**：陰道鏡或直接錐切都可以；**≥ 60% → 直接錐切**（≥ 25 歲、沒有懷孕）\n- 例：**HPV 16 陽性＋HSIL → 直接治療**；**HPV 16／18 陽性，即使抹片正常也要陰道鏡**\n- **HPV 陰性的 ASC-US → 3 年後再篩**\n- FC 的「3–6 個月追蹤抹片」是舊做法；考題答案不變"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 ASC-US 最好先驗 HPV？**\n- ASC-US 意思是「怪怪的，但不知道是不是」，大多只是發炎或萎縮\n- 沒有高危險型 HPV → 幾乎不會是 CIN 2／3 → 不用做陰道鏡\n- 有 HPV → 才值得檢查；這樣可以**少做一半的陰道鏡**，又抓到約 90% 的 CIN 2／3\n- LSIL 有 8 成以上 HPV 陽性 → 驗了也分不出來 → 直接陰道鏡"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 42 歲 ASC-US：不能「不管它、3 年後再說」，也不能立刻手術（FC 110 年）\n- 35 歲 ASC-US：最不恰當是**立即錐切**（FC 109 年）\n- 48 歲 HSIL → **陰道鏡下切片**，不是半年後再抹片（FC 105 年）\n- 不要從**抹片**直接跳到**子宮切除**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.16 p.928–929（ASC、LSIL、HSIL 處理）、p.935（細胞與切片不一致）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "I. 子宮頸癌前病變 p.299；考題 p.295、302–303"
+        },
+        {
+          "type": "source",
+          "book": "2019 ASCCP Risk-Based Management Consensus Guidelines",
+          "pages": "J Low Genit Tract Dis 2020;24:102–131（PMC7147428）"
+        }
+      ]
+    },
+    {
+      "title": "陰道鏡：怎麼看、哪裡最可疑　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 步驟：生理食鹽水清潔 → **3–5% 醋酸** → 看轉化區 → **最異常處切片** → 必要時 ECC\n- **醋酸**：核多、蛋白多的細胞**變白（acetowhite）**\n- **Schiller／Lugol 碘液**：正常鱗狀上皮有**肝醣 → 變深褐**；**異常處不染色**\n- **看得到整個 SCJ = satisfactory**；看不到 → ECC 或錐切\n- 異常血管：**點狀（punctation）、鑲嵌（mosaic）** → 多為**高度 CIN**\n- **非典型血管**（形狀走向亂、逗點狀）、**表面不規則、潰瘍、壞死變色** → **侵襲癌**\n- 沒有絕對禁忌；**懷孕可以做陰道鏡和切片，但禁止 ECC**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-hpv-cin/b16-11.jpg",
+          "label": "Berek Fig. 16-11　鑲嵌（mosaic）與點狀（punctation）",
+          "caption": "上：塗醋酸後的子宮頸；下：示意圖。",
+          "explain": "**【怎麼看】**上圖左上方白色區塊裡，紅色細線**圍成一格一格**，像磁磚 → **mosaic**；旁邊細小的**紅點** → **punctation**。下圖說明：血管被一團一團的 CIN 往旁邊推，從上面看就像格線。\n**【考點】**在**邊界清楚的白色上皮**裡看到這些 → 高度 CIN → 切這裡。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-hpv-cin/b16-15.jpg",
+          "label": "Berek Fig. 16-15　CIN 3 的陰道鏡表現",
+          "caption": "圖中英文為原書標示。",
+          "explain": "**【怎麼看】** **Cuffed gland openings**：腺體開口外圍一圈厚白邊；**Rag sign**：上皮像破布一樣一碰就掉；**Irregular mosaic**：格子大小不一。\n**【考點】**這三個都是 **CIN 3** 的徵象。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-hpv-cin/b16-9.jpg",
+          "label": "Berek Fig. 16-9　點狀血管的成因",
+          "caption": "側面示意圖。",
+          "explain": "**【怎麼看】**每個柱狀絨毛中間有一條**直直往上的微血管**。化生上皮蓋過去後血管本來會消失；若變成 CIN，血管**留著、頂到表面** → 從上面看就是一個**紅點**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼醋酸讓病變變白，碘液卻讓正常變黑？**\n- **醋酸**讓細胞核裡的蛋白質凝固 → 核越多越密，光線透不過 → **越白**\n- **碘**染的是**肝醣** → 成熟的正常鱗狀上皮才有肝醣 → **深褐**\n- CIN 細胞核大、沒時間存肝醣 → **醋酸白、碘不染**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **醋酸變白不一定是侵襲癌**：化生、發炎、癒合都會（FC 111 年）\n- **子宮頸外翻（ectropion）是正常生理**，不是侵襲癌的表現（FC 104 年）\n- **Leukoplakia** 是**塗醋酸之前**就看得到的白斑 → 要切片"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.16 p.929–935（陰道鏡項目與所見、Fig. 16-9、16-11、16-14、16-15）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "F. 陰道鏡 p.388–390；考題 p.390"
+        }
+      ]
+    },
+    {
+      "title": "CIN 的治療　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **CIN 1** → **追蹤**（12 個月合併檢測）；**持續 ≥ 2 年**才考慮治療\n- **CIN 2、CIN 3（≥ 25 歲）** → **治療**，首選 **LEEP／錐狀切除**\n- **破壞法**（冷凍、雷射）**沒有檢體** → 只能用在看得到整個病灶、確定沒有侵襲、ECC 陰性\n- **切除法**（LEEP、冷刀）**有檢體** → 診斷兼治療\n- **錐切適應症**：**抹片和切片不符、陰道鏡看不全、ECC 陽性、懷疑微侵襲、AIS**\n- **子宮切除是最後手段**：復發的 CIN 2／3、合併其他子宮疾病\n- **AIS** → 先錐切確診；生完的人 → **子宮切除**\n- **懷孕** → **追蹤，產後 6 週再評估**；只有懷疑侵襲癌才切"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "**破壞法**",
+            "**切除法**"
+          ],
+          "rows": [
+            [
+              "例子",
+              "冷凍、CO₂ 雷射、電燒",
+              "**LEEP**、冷刀錐切"
+            ],
+            [
+              "檢體",
+              "**沒有**",
+              "**有**，可看邊緣"
+            ],
+            [
+              "適合",
+              "小、外側、看得全",
+              "**CIN 2／3、AIS、看不全**"
+            ],
+            [
+              "缺點",
+              "可能漏掉侵襲癌",
+              "**之後懷孕早產風險**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **2019 ASCCP 的治療與追蹤**\n- **CIN 3 一定要治療**；**CIN 2** 若很擔心之後懷孕，可以每 6 個月陰道鏡＋HPV 檢測觀察\n- **< 25 歲的 CIN 2 → 優先觀察**\n- 治療後 **6 個月驗 HPV** → 每年一次連續 3 次陰性 → 每 3 年一次，**至少 25 年**\n- FC 寫「治療後一年內每 3 個月抹片」"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 CIN 2 就要治療，CIN 1 卻不用？**\n- CIN 1 是病毒**還在正常複製**，免疫多半清得掉\n- CIN 2／3 是病毒 DNA **已經嵌入** → 停不下來；CIN 3 不治療，30 年內最多約 3 成變侵襲癌（ASCCP）\n- 而錐切只切掉轉化區、保留子宮 → 代價不大\n- 但年輕人的 CIN 2 也常自己好，錐切又會早產 → 所以 < 25 歲先看"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 40 歲 CIN 2 → **錐狀切除**，不是追蹤、不是疫苗、不是切子宮（FC 109 年）\n- **懷疑侵襲癌**時**不能用冷凍或雷射**\n- 錐切併發症：出血、**子宮頸狹窄**、**子宮頸閉鎖不全 → 早產**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.16 p.936–945（CIN 1、CIN 2／3、AIS、冷凍、LEEP、錐切、子宮切除）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "I. 子宮頸癌前病變 p.299–300；考題 p.302"
+        },
+        {
+          "type": "source",
+          "book": "2019 ASCCP Risk-Based Management Consensus Guidelines",
+          "pages": "同上（PMC7147428）：Section E、I、J"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 109 年）：35 歲，抹片 ASC-US，下列處置何者最不恰當？",
+          "text": "1. ASC-US = **不確定** → 還沒有診斷\n2. 可以做的都是「再確認」：**HPV、重複抹片、陰道鏡**\n3. **錐切是治療** → 要先有切片 CIN 2 以上\n4. 所以最不恰當 = **立即錐切**\n5. 現在的做法：先驗 HPV；陰性 → 3 年後再篩"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 109 年）：40 歲，切片 CIN 2，下一步？",
+          "text": "1. 這次是**切片**，不是抹片 → 已經有診斷\n2. CIN 2 → ≥ 25 歲 → **要治療**\n3. 治療要**保留子宮、又有檢體** → **錐狀切除**\n4. 疫苗不能治療現有病變；子宮切除太多\n5. 術後 6 個月驗 HPV，長期追蹤"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：29 歲、懷孕 14 週，抹片 HSIL",
+          "text": "1. HSIL → 懷孕也要做**陰道鏡**\n2. 目的只有一個：**有沒有侵襲癌？** 可疑處可以切片\n3. **不可以做 ECC**\n4. 切片 CIN 3、沒有侵襲 → **不治療**，懷孕中定期陰道鏡追蹤\n5. **產後 6 週**重新評估；很多會自己變輕"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.16 p.928–929、p.936–939"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "I. 子宮頸癌前病變 p.300（孕期處理）"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下原頁影像核對；題號為本篇重編。HPV 12 題、子宮頸癌前病變 5 題、陰道鏡 2 題，共 19 題。FC 把 112 年「子宮頸癌前病變」同一題放在 p.294 和 p.301，只收一次。Q15 官方答案有兩個，不收進小測驗。"
+        },
+        {
+          "type": "heading",
+          "text": "HPV（§HPV：型別、感染與致癌機轉）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：外陰生殖器尖形濕疣（genital warts），最常導因於下列何種病毒的感染？（A HPV 16, 18 B HPV 52, 58 C HPV 6, 11 D HPV 31, 45）（FC 113 年）",
+          "text": "**答：(C)。** 6、11 造成約 90% 的菜花。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：下列何者是盛行率（prevalence rate）最高的婦女生殖道傳染病？（A 人類乳突病毒（human papillomavirus, HPV）感染 B 單純性疱疹病毒（herpes simplex virus, HSV）感染 C 人類免疫缺乏病毒（human immunodeficiency virus, HIV）感染 D 梅毒（syphilis））（FC 113 年）",
+          "text": "**答：(A)。** 一生感染率約 70–80%。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：感染人類乳突病毒（HPV）會導致子宮頸癌，機轉是因為 HPV 的病毒蛋白會經由和腫瘤抑制基因之相互作用而影響了細胞的生長和分化，下列何者是引發此致癌機轉的 HPV 病毒蛋白？（A E1、E2 B E4、E5 C E6、E7 D L1、L2）（FC 113 年）",
+          "text": "**答：(C)。** E6–p53，E7–Rb。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：有關人類乳突病毒（HPV）的敘述，下列何者錯誤？（A 病理切片上，koilocytosis 是 HPV 感染的特徵 B 第 6 及第 11 型屬高危險型 C 第 16 型是子宮頸癌與癌前病變最常見的型別 D HPV 的 E6 與 E7 屬致癌蛋白）（FC 108 年）",
+          "text": "**答：(B)。** 6、11 是低危險型。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：下列何者為最常見的子宮頸癌的人類乳突病毒型？（A 16、18 B 6、11 C 45、56 D 31、33）（FC 107 年）",
+          "text": "**答：(A)。** 共佔 70%。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：有關人類乳突病毒（human papilloma virus, HPV）的敘述，下列何者最正確？（A 有性經驗的女性，約有 20% 曾被感染 B 大部分被 HPV 感染的人都會產生生殖器官疣、子宮頸上皮病變及癌症 C 高危險 HPV 有多型，其中最常引致子宮頸癌的是第 16 型 D HPV 疫苗可有效預防子宮頸癌，施打之後就不需要抹片檢查）（FC 106 年）",
+          "text": "**答：(C)。** A 約 80%；B 大多自行清除；D 仍要篩檢。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：下列何者不是人類乳突病毒（HPV）的主要高危險型病毒？（A HPV 16 B HPV 18 C HPV 11 D HPV 52）（FC 105 年）",
+          "text": "**答：(C)。** 11 是低危險型。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：子宮頸抹片報告敘述有 koilocytosis，表示最可能有何感染？（A 披衣菌（Chlamydia） B 陰道滴蟲（Trichomonas） C 人類乳突病毒（HPV） D 淋菌（gonococcus））（FC 103 年）",
+          "text": "**答：(C)。** 核周圍空泡＋核大深染。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：關於人類乳突病毒和子宮頸癌的關係，下列敘述何者錯誤？（A 約 70% 子宮頸癌病人之腫瘤內可以驗出第 16 型或第 18 型人類乳突病毒 B 子宮頸癌最常見的人類乳突病毒為第 18 型 C 人類乳突病毒透過其 E6 protein、E7 protein 和子宮頸上皮細胞之 p53 protein、Rb protein 分別作用，而引起細胞增生進而癌化 D 人類乳突病毒為環形 DNA 病毒）（FC 103 年）",
+          "text": "**答：(B)。** 最常見的是 16 型；18 型和腺癌最相關。"
+        },
+        {
+          "type": "heading",
+          "text": "疫苗（§HPV 疫苗）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：下列何者不適合接受人類乳突病毒疫苗？（A 25 歲曾有 5 個性伴侶上班族 B 12 歲未有性經驗國小女生 C 46 歲子宮頸癌患者 D 23 歲抹片曾有輕度子宮頸上皮內贅瘤（CIN 1）研究生）（FC 105 年）",
+          "text": "**答：(C)。** 已經有癌 → 應接受正規治療。"
+        },
+        {
+          "type": "heading",
+          "text": "CIN（§轉化區與 CIN 分級）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：關於子宮頸內皮贅瘤（cervical intraepithelial neoplasia, CIN）及人類乳突病毒（HPV）的敘述，下列何者錯誤？（A CIN 1 在 2 年內消退為正常的機率大約在 30% B 子宮頸錐狀切片手術可以治療 CIN 3 或 adenocarcinoma in situ C CIN 2、CIN 3 和 invasive cervical cancer 中最常見的人類乳突病毒是 16 型 D 大部分人類乳突病毒感染是暫時性感染，會在 1 年左右消失）（FC 113 年）",
+          "text": "**答：(A)。** CIN 1 約 60–80% 在 2 年內消退。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：關於子宮頸癌前病變，下列敘述何者錯誤？（A cervical intraepithelial neoplasia（CIN）最常見發生在子宮頸 squamocolumnar junction B 大部分 CIN1 子宮頸癌前病變不治療也會自行痊癒 C 人類乳突病毒感染為子宮頸癌前病變最重要的危險因子 D 施打子宮頸癌疫苗後，可以不用再做子宮頸抹片檢查）（FC 112 年）",
+          "text": "**答：(D)。** 疫苗沒有涵蓋全部型別，仍要篩檢。"
+        },
+        {
+          "type": "heading",
+          "text": "抹片異常（§抹片異常的下一步）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：42 歲女性，子宮頸抹片報告的診斷是 atypical squamous cells of undetermined significance（ASC-US），接下來何種處置較為適當？（A 應立即接受手術 B 可以置之不理，3 年後再追蹤抹片 C 應接受陰道鏡檢查或 3~6 個月後追蹤抹片 D 可能是暫時性 HPV 感染，可以維持 1 年一次抹片）（FC 110 年）",
+          "text": "**答：(C)。** FC：3–6 個月抹片、HPV 檢測或陰道鏡。現在首選先驗 HPV；確定 HPV 陰性才可以 3 年後再篩。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：35 歲女性，抹片檢查結果為子宮頸非典型鱗狀細胞（ASC-US），下列處置何者最不恰當？（A 6 個月追蹤一次抹片，連續兩次正常抹片後，回歸年度篩檢 B 立刻進行陰道鏡檢查 C 檢測高危險型人類乳突病毒 D 立即安排子宮頸錐狀切除（conization））（FC 109 年）",
+          "text": "**答：(D)。** 錐切要先有切片證實 CIN 2 以上。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：40 歲病患，因子宮頸抹片結果為高危險鱗狀上皮內細胞病變（HSIL），下一步診療何者正確？（A 追蹤 B 陰道鏡檢查及子宮頸切片 C 子宮頸錐狀切除 D 子宮切除）（FC 106 年）",
+          "text": "**官方：答 B、C 均給分（不收進小測驗）。** 可以先陰道鏡切片再治療，也可以直接錐切，診斷兼治療。2019 ASCCP 也這樣建議（風險 25–59% 兩者皆可，≥ 60% 優先直接錐切）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：48 歲婦女，做抹片檢查，報告為 high-grade squamous intraepithelial lesion（HSIL），下一步處置何者最適當？（A 半年抹片追蹤一次 B 考慮 HPV 檢查並施打 HPV 疫苗 C 建議陰道鏡下切片檢查 D 安排 fractional D & C 檢查）（FC 105 年）",
+          "text": "**答：(C)。** 先取得病理診斷。"
+        },
+        {
+          "type": "heading",
+          "text": "陰道鏡（§陰道鏡）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：下列何者不是子宮頸陰道鏡檢查下侵犯性病灶的特徵？（A 異常網狀血管 B 不規則表面合併上皮潰爛 C 醋酸塗抹後上皮白化 D 因血管增生或表皮壞死造成的顏色改變）（FC 111 年）",
+          "text": "**答：(C)。** 醋酸變白在發炎、化生、癒合也會出現。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：陰道鏡檢（colposcopy）在某些情況下會懷疑有侵襲性癌的可能，下列何者不包括在內？（A 不正常的血管分支 B 子宮頸外翻 C 顏色的改變 D 不規則表面）（FC 104 年）",
+          "text": "**答：(B)。** 外翻是雌激素造成的正常現象。"
+        },
+        {
+          "type": "heading",
+          "text": "治療（§CIN 的治療）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：40 歲的病患，子宮頸切片是 cervical intraepithelial neoplasia 2（CIN 2）時，下一步處置何者最適當？（A 半年抹片追蹤一次 B 全子宮切除 C 施打 HPV 疫苗 D 子宮頸錐狀切除（conization））（FC 109 年）",
+          "text": "**答：(D)。** CIN 2 以上、≥ 25 歲 → 治療。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "HPV 6、11",
+              "**菜花**"
+            ],
+            [
+              "HPV 16／18",
+              "**最多／腺癌**"
+            ],
+            [
+              "E6／E7",
+              "**p53／Rb**"
+            ],
+            [
+              "Koilocytosis",
+              "**HPV**"
+            ],
+            [
+              "抹片 ASC-US",
+              "**HPV 檢測**"
+            ],
+            [
+              "抹片 ASC-H、HSIL",
+              "**陰道鏡切片**"
+            ],
+            [
+              "抹片 AGC",
+              "陰道鏡＋ECC＋**內膜切片**"
+            ],
+            [
+              "切片 CIN 1",
+              "**追蹤**"
+            ],
+            [
+              "切片 CIN 2、3",
+              "**LEEP／錐切**"
+            ],
+            [
+              "切片 AIS、生完了",
+              "錐切確診 → **子宮切除**"
+            ],
+            [
+              "抹片重、切片輕",
+              "**錐切**"
+            ],
+            [
+              "看不到 SCJ",
+              "ECC 或錐切"
+            ],
+            [
+              "punctation、mosaic",
+              "高度 CIN"
+            ],
+            [
+              "atypical vessels、潰瘍",
+              "**侵襲癌**"
+            ],
+            [
+              "懷孕＋CIN 3",
+              "追蹤，**產後 6 週**再評估；**不可 ECC**"
+            ],
+            [
+              "錐切後懷孕",
+              "**早產**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
