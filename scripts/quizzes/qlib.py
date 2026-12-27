@@ -279,6 +279,7 @@ class Builder:
         idx['quizzes'].sort(key=lambda x: order.get(x['note'], 9999))
         with open(IP, 'w', encoding='utf-8') as f:
             json.dump(idx, f, ensure_ascii=False, indent=1); f.write('\n')
+        import build_quiz_map; build_quiz_map.main()
         skipped = [k for k, q in self.parsed.items() if not q['ok']]
         print(f"saved {self.note_id}: {len(self.Q)} items", idx['quizzes'][[x['id'] for x in idx['quizzes']].index(self.note_id)]['counts'],
               'skipped FC (一律給分/unparsed):', skipped)

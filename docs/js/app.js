@@ -35,6 +35,7 @@
         sb: () => supabaseClient, user: () => userName, promptUserName, esc, renderInline,
         notesIndex: () => notesIndex, loadNote: (id, jumpTo) => window.loadNote(id, jumpTo),
         setRoute: h => { lastRoute = h; setView('quiz'); },
+        depts: () => depts, curDept: () => navDept, showDept, toc: () => tocData, splitName, currentHash,
       });
     }
     if (window.MNSearch) {
