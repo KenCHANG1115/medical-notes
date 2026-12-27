@@ -716,6 +716,13 @@
         {
           "id": "gyn-secondary-amenorrhea-pcos",
           "name": "Secondary Amenorrhea, POI & PCOS：續發性無月經、早發性卵巢功能不全與多囊性卵巢"
+        },
+        {
+          "heading": "婦科：子宮與子宮頸"
+        },
+        {
+          "id": "gyn-aub-fibroids",
+          "name": "AUB & Uterine Fibroids：不正常子宮出血、內膜息肉與子宮肌瘤"
         }
       ]
     },

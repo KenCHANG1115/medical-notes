@@ -1420,6 +1420,17 @@
    }
   },
   {
+   "id": "gyn-aub-fibroids",
+   "note": "gyn-aub-fibroids",
+   "title": "AUB & Uterine Fibroids：不正常子宮出血、內膜息肉與子宮肌瘤",
+   "counts": {
+    "fc": 18,
+    "single": 26,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

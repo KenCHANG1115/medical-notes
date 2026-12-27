@@ -1,0 +1,755 @@
+{
+ "id": "gyn-aub-fibroids",
+ "note": "gyn-aub-fibroids",
+ "title": "AUB & Uterine Fibroids：不正常子宮出血、內膜息肉與子宮肌瘤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-aub-fibroids-fc1",
+   "type": "single",
+   "tag": "不正常子宮出血（AUB）",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "關於青春期之陰道異常出血，下列敘述何者錯誤？",
+   "options": [
+    "月經來潮之間隔在 21~45 天算是正常的",
+    "初經來潮後的第一年，月經間隔超過三個月仍可算是正常的",
+    "除了不排卵之外，鑑別診斷的項目包括懷孕相關之出血及使用避孕藥物造成之出血",
+    "異常出血也有可能是披衣菌等造成性傳染疾病所導致"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。超過 90 天就要評估。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：青少年 21–45 天正常；初經第一年也不例外。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc2",
+   "type": "single",
+   "tag": "不正常子宮出血（AUB）",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "不正常子宮出血（abnormal uterine bleeding）可能的原因，通常不包括下列何項？",
+   "options": [
+    "懷孕（pregnancy）",
+    "甲狀腺功能失調（thyroid dysfunction）",
+    "輸卵管積水（hydrosalpinx）",
+    "子宮內膜腫瘤（endometrial tumors）"
+   ],
+   "answer": 2,
+   "why": [
+    "是原因。要先排除。",
+    "是原因。屬於 O。",
+    "**不是（本題答案）**。通常沒有症狀。",
+    "是原因。屬於 M。"
+   ],
+   "explain": "考點：PALM-COEIN。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc3",
+   "type": "single",
+   "tag": "子宮內膜息肉與避孕器異位",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "下列有關子宮內膜息肉（endometrial polyp）的敘述，何者錯誤？",
+   "options": [
+    "子宮內膜息肉形成與使用 tamoxifen 有關",
+    "大部分的子宮內膜息肉是沒有症狀的",
+    "子宮內膜息肉常見的症狀是不規則子宮出血",
+    "子宮內膜息肉不會造成經痛"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。可以造成經痛。"
+   ],
+   "explain": "考點：息肉多半無症狀；有症狀時最常見是不規則出血。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc4",
+   "type": "single",
+   "tag": "子宮內膜息肉與避孕器異位",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "一位 26 歲生過三胎之年輕婦女因不正常陰道出血而就醫，其婦科史有裝置子宮避孕器三年。理學檢查經陰道診視發現子宮頸表面平滑，血液自子宮頸口處流出，子宮頸口未見有子宮避孕器之尾巴線；觸診發現子宮大小正常且無觸壓痛之情形。經陰道超音波掃描子宮之情形如下圖，箭頭所指之最適合診斷為：",
+   "options": [
+    "子宮內膜增殖（endometrial hyperplasia）",
+    "子宮內膜息肉（endometrial polyp）",
+    "子宮腔內血腫（hematometra）",
+    "子宮內避孕器（intrauterine device）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。息肉是一團，不是直線。",
+    "錯。血塊沒有銳利直線。",
+    "**正確**。直線 + 聲影。"
+   ],
+   "explain": "考點：看不到尾線 → 先用超音波找避孕器。",
+   "img": [
+    {
+     "src": "figures/gyn-aub-fibroids/fc-105-q-iud.png",
+     "cap": "經陰道超音波（箭頭為原書標示）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-aub-fibroids-fc5",
+   "type": "single",
+   "tag": "子宮肌瘤：成因與危險因子",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "有關子宮肌瘤的敘述，下列何者錯誤？",
+   "options": [
+    "口服避孕藥與子宮肌瘤的產生有密不可分的關係",
+    "有子宮肌瘤的病人，一等親罹患子宮肌瘤的機會比較高",
+    "生長快速的子宮肌瘤，在停經前的婦女，未必就是惡性肉瘤（sarcoma）",
+    "黏膜下的肌瘤（submucosal myoma）較會影響生育"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。沒有明確關係。",
+    "正確。約 2.5 倍。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：避孕藥不增加肌瘤。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc6",
+   "type": "single",
+   "tag": "子宮肌瘤：成因與危險因子",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "有關子宮肌瘤，下列敘述何者最不適當？",
+   "options": [
+    "子宮肌瘤會癌化成平滑肌肉癌（leiomyosarcoma）",
+    "子宮肌瘤是平滑肌細胞的單株（monoclonal）腫瘤，有些有染色體異常",
+    "雌激素和黃體素可以促進肌瘤生長",
+    "由平滑肌細胞和纖維母細胞（fibroblasts）分泌的生長因子，蛋白質或多肽（polypeptides），主要通過增加細胞外基質（extracellular matrix）來刺激肌瘤生長"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。兩者基因不同，各自發生。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：因「肌瘤」手術者約 0.05–0.07% 病理是肉瘤，但不是肌瘤變的。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc7",
+   "type": "single",
+   "tag": "子宮肌瘤：成因與危險因子",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "有關子宮肌瘤，下列敘述何者最不適當？",
+   "options": [
+    "多產婦容易長子宮肌瘤",
+    "吸菸減少了子宮肌瘤的發生率",
+    "大部分停經後荷爾蒙療法不會刺激肌瘤生長",
+    "性傳染病不會增加子宮肌瘤發生率"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。多產是保護因子。",
+    "正確（Berek）。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：月經週期越多，風險越高。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc8",
+   "type": "single",
+   "tag": "肌瘤的位置決定症狀",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "關於子宮肌瘤的敘述，下列何者最正確？",
+   "options": [
+    "服用口服避孕藥的時間越長，子宮肌瘤的發生率越高",
+    "子宮肌瘤明顯地提高經痛的發生率",
+    "停經前女性子宮肌瘤快速長大（1 年內長大相當於懷孕 6 週大小），顯著地增加子宮惡性肉瘤的可能性",
+    "切除 intramural myoma 並不會提高受孕率"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。沒有關係。",
+    "錯。只有些微增加。",
+    "錯。停經前長很快幾乎不是肉瘤。",
+    "**正確**。"
+   ],
+   "explain": "考點：黏膜下切了有幫助；肌層內、漿膜下沒有。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc9",
+   "type": "single",
+   "tag": "肌瘤的位置決定症狀",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "生育年齡婦女發現骨盆腔腫塊，下列敘述何者最不適當？",
+   "options": [
+    "先確定有無懷孕",
+    "子宮肌瘤是最常見的良性子宮腫瘤，大部分會引起症狀",
+    "這個年齡層常見的卵巢瘤通常是良性的",
+    "最常見的卵巢腫瘤是畸胎瘤或子宮內膜異位瘤"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**最不適當（本題答案）**。約 2/3 沒有症狀。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：骨盆腔腫塊也要先驗孕。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc10",
+   "type": "single",
+   "tag": "肌瘤的位置決定症狀",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "下列有關子宮平滑肌瘤（uterine leiomyoma）的敘述，何者錯誤？",
+   "options": [
+    "子宮平滑肌瘤是最常見的良性婦科腫瘤",
+    "漿膜下子宮平滑肌瘤（subserosal uterine leiomyoma）常常造成經血量增多（hypermenorrhea）的症狀",
+    "gonadotropin-releasing hormone（GnRH）agonist 類藥物可使用於子宮平滑肌瘤治療",
+    "移除黏膜下子宮平滑肌瘤（submucosal uterine leiomyoma）可增加受孕率"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。經血多的是黏膜下。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：越靠近內膜越會出血。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc11",
+   "type": "single",
+   "tag": "肌瘤的影像診斷",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "45 歲女性病人到醫院做健康檢查，腹部 X 光片顯示骨盆腔病變如圖示；進一步進行經陰道超音波檢查，結果發現異常如圖示。最可能的診斷為何？",
+   "options": [
+    "骨盆腔發炎性疾病（pelvic inflammatory disease）",
+    "子宮內避孕器（intrauterine contraceptive device）",
+    "子宮類纖維瘤（uterine fibroid or leiomyoma）",
+    "子宮內膜癌（endometrial carcinoma）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。避孕器是一條直線。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：子宮內顆粒狀鈣化 → 肌瘤。",
+   "img": [
+    {
+     "src": "figures/gyn-aub-fibroids/fc-113-q-calc.png",
+     "cap": "骨盆 X 光與經陰道超音波（箭頭為原書標示）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-aub-fibroids-fc12",
+   "type": "single",
+   "tag": "肌瘤的影像診斷",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "一位 65 歲女性病患，無症狀。腹部 X 光片意外發現一個高度鈣化的陰影（如左圖）。超音波檢查如右圖。其診斷為何：",
+   "options": [
+    "子宮肌瘤（uterine myoma）",
+    "卵巢癌（ovarian cancer）",
+    "子宮頸癌（cervical cancer）",
+    "輸卵管卵巢膿瘍（tubo-ovarian abscess）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：爆米花樣鈣化 → 退化的肌瘤，無症狀不用治療。",
+   "img": [
+    {
+     "src": "figures/gyn-aub-fibroids/fc-105-q-popcorn.png",
+     "cap": "腹部 X 光與超音波"
+    }
+   ]
+  },
+  {
+   "id": "gyn-aub-fibroids-fc13",
+   "type": "single",
+   "tag": "肌瘤的影像診斷",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "一位 30 歲未婚女性月經規則，但經血量多及有血塊，有性經驗，至婦產科門診就醫，發現血紅素為 8 g/dL，超音波掃描及子宮鏡檢查如下圖，最可能的診斷是下列何者？",
+   "options": [
+    "子宮內膜息肉（endometrial polyp）",
+    "子宮內膜癌（endometrial cancer）",
+    "子宮漿膜下肌瘤（subserosal myoma）",
+    "子宮黏膜下肌瘤（submucosal myoma）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。息肉高回音、柔軟。",
+    "錯。年輕、表面平滑。",
+    "錯。漿膜下在外面。",
+    "**正確**。"
+   ],
+   "explain": "考點：週期規則但量多 + 貧血 → 腔內肌瘤。",
+   "img": [
+    {
+     "src": "figures/gyn-aub-fibroids/fc-104-q-submucosal.png",
+     "cap": "經陰道超音波與子宮鏡"
+    }
+   ]
+  },
+  {
+   "id": "gyn-aub-fibroids-fc14",
+   "type": "single",
+   "tag": "肌瘤與不孕、懷孕",
+   "sec": 7,
+   "source": "FC 113 年",
+   "stem": "下列有關子宮平滑肌瘤（uterine leiomyoma）的敘述，何者錯誤？",
+   "options": [
+    "漿膜下子宮平滑肌瘤（subserosal uterine leiomyoma）是造成不孕很常見的原因",
+    "子宮動脈栓塞（uterine artery embolization）可用於治療子宮平滑肌瘤",
+    "懷孕中發生子宮平滑肌瘤變性（red degeneration）多半不需要手術處理",
+    "黏膜下子宮平滑肌瘤（submucosal uterine leiomyoma）常常造成經血量增多（hypermenorrhea）的症狀"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。漿膜下不影響生育。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：不孕只跟「子宮腔有沒有變形」有關。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc15",
+   "type": "single",
+   "tag": "肌瘤與不孕、懷孕",
+   "sec": 7,
+   "source": "FC 110 年",
+   "stem": "子宮肌瘤與懷孕的關係，下列敘述何者較不適當？",
+   "options": [
+    "大部分的子宮肌瘤在懷孕期間不會變大",
+    "子宮肌瘤在懷孕期間，經常導致不好的預後（outcome）",
+    "子宮肌瘤手術後採取陰道生產時，其發生子宮破裂的機率為 0.47%",
+    "子宮黏膜下肌瘤會降低生育率（fertility rates）"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。約 7 成不變大。",
+    "**較不適當（本題答案）**。很少造成不良結果。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：0.47% 和剖腹產後試產差不多。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc16",
+   "type": "single",
+   "tag": "肌瘤的治療",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "46 歲病人育有兩子，近年來因為經血過多，多次到醫院急診室接受輸血治療，其超音波檢查發現有一個 2 公分的 type 1 子宮內膜下肌瘤，下列臨床建議何者最適宜？",
+   "options": [
+    "因接近更年期，考量繼續保守治療及鐵劑補充",
+    "因育有兩子可建議作全子宮切除",
+    "可以執行子宮腔鏡子宮肌瘤切除手術改善貧血問題",
+    "可以執行腹腔鏡式子宮肌瘤切除手術改善貧血問題"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。已經要輸血。",
+    "錯。2 cm 不需要先切子宮。",
+    "**正確**。",
+    "錯。要從外面切穿肌層。"
+   ],
+   "explain": "考點：0、1 型 → 子宮鏡。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc17",
+   "type": "single",
+   "tag": "肌瘤的治療",
+   "sec": 8,
+   "source": "FC 111 年",
+   "stem": "40 歲女性，月經經血量多導致貧血，經檢查發現患有子宮肌瘤，關於此病患的藥物治療選擇，下列何種藥物使用，比較不符合常規的治療？",
+   "options": [
+    "Gonadotropin-Releasing Hormone Agonist",
+    "Progesterone-Releasing Intrauterine Device",
+    "Tranexamic Acid",
+    "Danazole"
+   ],
+   "answer": 3,
+   "why": [
+    "常規。",
+    "常規。",
+    "常規。",
+    "**不符合（本題答案）**。有雄性化副作用。"
+   ],
+   "explain": "考點：danazol 現在很少用。"
+  },
+  {
+   "id": "gyn-aub-fibroids-fc18",
+   "type": "single",
+   "tag": "肌瘤的治療",
+   "sec": 8,
+   "source": "FC 111 年",
+   "stem": "根據 FIGO 子宮肌瘤分類系統，何種類型最適合用子宮鏡切除？",
+   "options": [
+    "Type 0",
+    "Type 1",
+    "Type 2",
+    "Type 3"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。整顆在腔內。",
+    "可以，但不是最適合。",
+    "較難，可能分次。",
+    "不適合。不在腔內。"
+   ],
+   "explain": "考點：型別數字越小，越靠近子宮腔。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n01",
+   "type": "single",
+   "tag": "不正常子宮出血（AUB）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "13 歲，初經就大量出血、需輸血，平常容易流鼻血。最需要檢查？",
+   "options": [
+    "von Willebrand 因子",
+    "內膜切片",
+    "腦部 MRI",
+    "CA-125"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。青少年內膜癌極少。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：初經就大量出血 → 凝血疾病。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n02",
+   "type": "single",
+   "tag": "AUB 的評估與治療（含停經後出血）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "下列哪一位最需要做內膜切片？",
+   "options": [
+    "48 歲，月經不規則大量出血",
+    "16 歲，月經不規則",
+    "25 歲，剛開始吃避孕藥點狀出血",
+    "30 歲，月經規則、量正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。> 45 歲的不排卵出血。",
+    "錯。",
+    "錯。前 3 個月常見。",
+    "錯。"
+   ],
+   "explain": "考點：年齡、肥胖、長期不排卵、治療無效。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n03",
+   "type": "single",
+   "tag": "AUB 的評估與治療（含停經後出血）",
+   "sec": 2,
+   "source": "自編",
+   "stem": "60 歲停經後出血一次，陰道超音波內膜厚度 8 mm。下一步？",
+   "options": [
+    "內膜切片",
+    "三個月後再追蹤",
+    "開立雌激素",
+    "直接子宮切除"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。> 4 mm 要取樣。",
+    "錯。",
+    "錯。",
+    "錯。還沒有診斷。"
+   ],
+   "explain": "考點：停經後出血約 10% 是內膜癌。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n04",
+   "type": "single",
+   "tag": "子宮內膜息肉與避孕器異位",
+   "sec": 3,
+   "source": "自編",
+   "stem": "乳癌病人服用 tamoxifen，出現停經後出血。為什麼要特別小心？",
+   "options": [
+    "tamoxifen 在內膜有類雌激素作用",
+    "tamoxifen 造成血小板低下",
+    "tamoxifen 抑制黃體素",
+    "乳癌一定轉移到子宮"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：息肉、增生、內膜癌都會增加。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n05",
+   "type": "single",
+   "tag": "肌瘤的位置決定症狀",
+   "sec": 5,
+   "source": "自編",
+   "stem": "30 歲，血色素 7.5，超音波只有一顆 4 cm 的 type 6 肌瘤。最合理的想法？",
+   "options": [
+    "要找其他出血原因",
+    "貧血就是這顆肌瘤造成",
+    "立即子宮切除",
+    "做子宮鏡切除肌瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。6 型在外側，離內膜很遠。",
+    "錯。",
+    "錯。",
+    "錯。子宮鏡碰不到。"
+   ],
+   "explain": "考點：位置決定症狀。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n06",
+   "type": "single",
+   "tag": "肌瘤與不孕、懷孕",
+   "sec": 7,
+   "source": "自編",
+   "stem": "懷孕 20 週，有 7 cm 肌瘤，突然局部劇痛、低燒，胎兒心跳正常。首選處置？",
+   "options": [
+    "休息與止痛",
+    "立即肌瘤切除",
+    "子宮動脈栓塞",
+    "GnRH agonist"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。紅色變性。",
+    "錯。出血風險高。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：變性多可自行緩解。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n07",
+   "type": "single",
+   "tag": "肌瘤的治療",
+   "sec": 8,
+   "source": "自編",
+   "stem": "32 歲計畫懷孕，有多顆肌瘤。下列哪一項最不建議？",
+   "options": [
+    "子宮動脈栓塞",
+    "肌瘤切除",
+    "先評估子宮腔有沒有變形",
+    "子宮腔正常就先試著懷孕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。可能傷卵巢功能、增加流產。",
+    "錯。可以考慮。",
+    "錯。應該做。",
+    "錯。合理。"
+   ],
+   "explain": "考點：UAE、HIFU 不建議給想懷孕的人。"
+  },
+  {
+   "id": "gyn-aub-fibroids-n08",
+   "type": "single",
+   "tag": "肌瘤的治療",
+   "sec": 8,
+   "source": "自編",
+   "stem": "GnRH agonist 用於肌瘤，下列敘述何者正確？",
+   "options": [
+    "停藥後肌瘤會長回來",
+    "可以永久根治",
+    "會增加骨密度",
+    "會增加經血量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。4–6 個月回到原來大小。",
+    "錯。",
+    "錯。會骨質流失。",
+    "錯。會停經。"
+   ],
+   "explain": "考點：它是「橋」，不是終點。"
+  },
+  {
+   "id": "gyn-aub-fibroids-c01",
+   "type": "case",
+   "tag": "肌瘤的治療",
+   "sec": 8,
+   "source": "自編題組",
+   "title": "題組：經血越來越多",
+   "stem": "38 歲，未生育、想懷孕。近一年經血很多、有血塊，週期規則。Hb 8.2 g/dL。",
+   "steps": [
+    {
+     "stem": "第一步？",
+     "options": [
+      "驗孕與超音波",
+      "子宮切除",
+      "UAE",
+      "染色體"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "驗孕、CBC、陰道超音波。"
+    },
+    {
+     "stem": "超音波：子宮腔內 2.5 cm 低回音腫塊，八成凸進腔內。這是 FIGO 幾型？",
+     "options": [
+      "1 型",
+      "4 型",
+      "6 型",
+      "8 型"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。< 50% 在肌層。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "0 型是全部在腔內、有蒂。"
+    },
+    {
+     "stem": "最適當的治療？",
+     "options": [
+      "子宮鏡肌瘤切除",
+      "內膜燒灼",
+      "子宮切除",
+      "HIFU"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。止血又改善生育力。",
+      "錯。燒掉就不能懷孕。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "黏膜下肌瘤切除可以改善懷孕率。"
+    },
+    {
+     "stem": "手術要排到兩個月後，她很喘。術前最合理的準備？",
+     "options": [
+      "補鐵，必要時加 GnRH agonist",
+      "ulipristal acetate",
+      "不處理",
+      "輸血小板"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。停經後血色素會回升。",
+      "錯。EMA 2020 年起不可用於術前等待期（肝損傷）。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "靜脈鐵劑上升比口服快。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-aub-fibroids-f01",
+   "type": "flash",
+   "tag": "不正常子宮出血（AUB）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "PALM-COEIN？",
+   "back": "**P**olyp、**A**denomyosis、**L**eiomyoma、**M**alignancy／**C**oagulopathy、**O**vulatory、**E**ndometrial、**I**atrogenic、**N**ot otherwise classified"
+  },
+  {
+   "id": "gyn-aub-fibroids-f02",
+   "type": "flash",
+   "tag": "不正常子宮出血（AUB）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "正常月經的數字？",
+   "back": "**24–38 天**、**≤ 8 天**、**5–80 mL**；青少年 21–45 天。"
+  },
+  {
+   "id": "gyn-aub-fibroids-f03",
+   "type": "flash",
+   "tag": "AUB 的評估與治療（含停經後出血）",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "停經後出血：最常見原因？最怕什麼？",
+   "back": "最常見**萎縮**；最怕**內膜癌**（約 10%）→ 內膜 > 4 mm 取樣。"
+  },
+  {
+   "id": "gyn-aub-fibroids-f04",
+   "type": "flash",
+   "tag": "子宮內膜息肉與避孕器異位",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "息肉 vs 黏膜下肌瘤（超音波）？",
+   "back": "息肉**高回音**；肌瘤**低回音**。"
+  },
+  {
+   "id": "gyn-aub-fibroids-f05",
+   "type": "flash",
+   "tag": "子宮肌瘤：成因與危險因子",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "肌瘤的保護因子？",
+   "back": "**多產**、運動、吸菸（Berek）；避孕藥沒有關係。"
+  },
+  {
+   "id": "gyn-aub-fibroids-f06",
+   "type": "flash",
+   "tag": "肌瘤的位置決定症狀",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "FIGO 0、1、2、7 型？",
+   "back": "**0** 腔內有蒂；**1** < 50% 在肌層；**2** ≥ 50% 在肌層；**7** 漿膜外有蒂。"
+  },
+  {
+   "id": "gyn-aub-fibroids-f07",
+   "type": "flash",
+   "tag": "肌瘤與不孕、懷孕",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "哪種肌瘤影響生育？",
+   "back": "**黏膜下**（讓子宮腔變形）→ 切除有幫助。"
+  },
+  {
+   "id": "gyn-aub-fibroids-f08",
+   "type": "flash",
+   "tag": "肌瘤的治療",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "UAE 不適合誰？",
+   "back": "**想懷孕**、活動性感染、懷疑惡性、腎功能不良、顯影劑過敏。"
+  }
+ ]
+}
