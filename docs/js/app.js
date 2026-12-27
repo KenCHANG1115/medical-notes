@@ -6,6 +6,9 @@
   let supabaseClient = null;
   let userName = '';
   let tocScrollHandler = null;
+  let tocData = {};      // docs/search/toc.json: { note id: [[section title, [h3, ...]], ...] }
+  let depts = [];        // [{ name, items }] in display order; items = notes and { heading } labels
+  let navDept = '';      // department listed in the sidebar
   const IMAGE_BUCKET = 'note-images';
 
   const SUPABASE_URL = 'https://firvfvkadexbdrsfuzpk.supabase.co';
@@ -22,15 +25,30 @@
       if (resp.ok) notesIndex = await resp.json();
       else notesIndex = { specialties: [] };
     } catch { notesIndex = { specialties: [] }; }
+    try {
+      const resp = await fetch('search/toc.json', { cache: 'no-cache' });
+      if (resp.ok) tocData = await resp.json();
+    } catch {}
+    depts = buildDepts();
     if (window.MNQuiz) {
       await window.MNQuiz.init({
         sb: () => supabaseClient, user: () => userName, promptUserName, esc, renderInline,
         notesIndex: () => notesIndex, loadNote: (id, jumpTo) => window.loadNote(id, jumpTo),
-        setRoute: h => { lastRoute = h; },
+        setRoute: h => { lastRoute = h; setView('quiz'); },
+      });
+    }
+    if (window.MNSearch) {
+      window.MNSearch.init({
+        esc, toc: () => tocData, loadNote: (...a) => window.loadNote(...a),
+        notes: () => {
+          const seen = new Set(), out = [];
+          for (const d of depts) for (const n of d.items)
+            if (n.id && !seen.has(n.id)) { seen.add(n.id); out.push({ id: n.id, name: n.name, dept: d.name }); }
+          return out;
+        },
       });
     }
     buildSidebar();
-    buildWelcome();
     setupRouting();
     setupMobileMenu();
     setupHighlightToolbar();
@@ -68,150 +86,275 @@
     });
   }
 
-  // ── Sidebar & Welcome ──
-  // Top-level categories in the sidebar and welcome page; each maps to a list of groups in index.json.
+  // ── Departments, sidebar & home page ──
+  // Each specialty is one department; all physical-exam groups together are one department.
   const CATEGORIES = [
-    { key: 'specialties', title: '疾病筆記', prefix: '' },
-    { key: 'physicalExam', title: '理學檢查', prefix: 'pe-' },
-    { key: 'zhaoAnatomy', title: '老趙解剖學', prefix: 'za-' },
+    { key: 'specialties' },
+    { key: 'physicalExam', merge: '理學檢查' },
+    { key: 'zhaoAnatomy', merge: '老趙解剖學' },
   ];
 
-  function countNotes(spec) {
-    return spec.diseases.filter(d => !d.heading).length;
+  function buildDepts() {
+    const out = [];
+    for (const cat of CATEGORIES) {
+      const groups = notesIndex[cat.key] || [];
+      if (!cat.merge) { for (const g of groups) out.push({ name: g.name, items: g.diseases }); continue; }
+      const items = [];
+      for (const g of groups) {
+        if (g.name !== cat.merge) items.push({ heading: g.name });
+        items.push(...g.diseases);
+      }
+      if (items.length) out.push({ name: cat.merge, items });
+    }
+    return out;
+  }
+
+  const getDept = name => depts.find(d => d.name === name);
+  const deptHas = (d, id) => !!d && d.items.some(n => n.id === id);
+  const countNotes = d => d.items.filter(n => n.id).length;
+
+  // 「Hypertension (一)：定義…」→ series label, title and detail, so lists can be scanned by title.
+  function splitName(name) {
+    let label = '', rest = name.replace(/^On Call:\s*/, '');
+    const m = rest.match(/^(.*?\([一二三四五六七八九十]+\))\s*：?\s*(.+)$/);
+    if (m) { label = m[1]; rest = m[2]; }
+    // 「Thrombosis (血栓：易栓症…)」: the detail is inside the brackets.
+    const b = rest.match(/^([^：（]*?\([^：()]+)：(.+)\)$/);
+    if (b) return { label, title: b[1] + ')', detail: b[2] };
+    const i = rest.search(/：|——|（(?![一二三四五六七八九十]）)/);
+    if (i < 1) return { label, title: rest, detail: '' };
+    let detail = rest.slice(i).replace(/^(：|——|（)/, '');
+    if (rest[i] === '（') detail = detail.replace(/）$/, '');
+    return { label, title: rest.slice(0, i), detail };
+  }
+
+  // 「…　★ 5 題」→ the star count is shown smaller.
+  function secTitleHtml(title) {
+    const m = title.match(/^(.*?)\s*(★.*)$/);
+    return m ? `${esc(m[1])} <span class="sec-star">${esc(m[2])}</span>` : esc(title);
+  }
+
+  function setView(v) {
+    document.body.dataset.view = v;
+    document.body.classList.remove('toc-open');
+    document.getElementById('sidebar').classList.remove('open');
   }
 
   function buildSidebar() {
-    const nav = document.getElementById('navContent');
-    let html = window.MNQuiz
-      ? '<div class="nav-tools"><a class="nav-tool" onclick="location.hash=\'quiz\'">📝 讀後小測驗</a><a class="nav-tool" onclick="location.hash=\'wrongbook\'">❌ 錯題本</a></div>'
-      : '';
-    for (const cat of CATEGORIES) {
-      const groups = notesIndex[cat.key] || [];
-      html += `<div class="nav-category">${cat.title}</div>`;
-      if (!groups.length) {
-        html += '<p class="nav-empty">尚無筆記</p>';
-        continue;
-      }
-      for (const spec of groups) {
-        const specId = cat.prefix + slugify(spec.name);
-        html += '<div class="nav-section">';
-        html += `<div class="nav-specialty" data-spec="${specId}" onclick="toggleSpec(this)">`;
-        html += `<span class="arrow">&#9654;</span>${spec.name} (${countNotes(spec)})`;
-        html += '</div>';
-        html += `<div class="nav-diseases" id="diseases-${specId}">`;
-        // Entries with a `heading` field are subgroup labels within a specialty, not notes.
-        for (const d of spec.diseases)
-          html += d.heading
-            ? `<div class="nav-subgroup">${d.heading}</div>`
-            : `<a class="nav-disease" data-id="${d.id}" onclick="loadNote('${d.id}')">${d.name}</a>`;
-        html += '</div></div>';
-      }
-    }
-    nav.innerHTML = html;
+    let html = '<div class="nav-tools"><button type="button" class="nav-search" onclick="MNSearch.open()">搜尋<kbd>Ctrl K</kbd></button></div>';
+    if (window.MNQuiz)
+      html += '<div class="nav-tools"><a class="nav-tool" href="#quiz">📝 讀後小測驗</a><a class="nav-tool" href="#wrongbook">❌ 錯題本</a></div>';
+    html += '<div class="nav-dept"><select id="navDept" aria-label="選擇科別">' +
+      depts.map(d => `<option value="${escAttr(d.name)}">${esc(d.name)}（${countNotes(d)}）</option>`).join('') +
+      '</select></div><div id="navList"></div>';
+    document.getElementById('navContent').innerHTML = html;
+    document.getElementById('navDept').addEventListener('change', e => showDept(e.target.value));
+    let saved = '';
+    try { saved = localStorage.getItem('mn-dept') || ''; } catch {}
+    if (depts.length) showDept(getDept(saved) ? saved : depts[0].name);
   }
 
-  function buildWelcome() {
-    const wrap = document.getElementById('specialtyGrid');
-    let html = '';
-    for (const cat of CATEGORIES) {
-      const groups = notesIndex[cat.key] || [];
-      html += `<h2 class="welcome-category">${cat.title}</h2>`;
-      if (!groups.length) {
-        html += '<p class="welcome-empty">尚無筆記</p>';
-        continue;
-      }
-      html += '<div class="specialty-grid">';
-      for (const spec of groups) {
-        html += `<div class="specialty-card" onclick="expandSpecialty('${cat.prefix + slugify(spec.name)}')">`;
-        html += `<h3>${spec.name}</h3><span class="count">${countNotes(spec)} topics</span></div>`;
-      }
-      html += '</div>';
-    }
-    wrap.innerHTML = html;
+  // List one department in the sidebar and remember it for the home page.
+  function showDept(name) {
+    const d = getDept(name);
+    if (!d) return;
+    navDept = name;
+    try { localStorage.setItem('mn-dept', name); } catch {}
+    document.getElementById('navDept').value = name;
+    document.getElementById('navList').innerHTML = d.items.map(n => {
+      if (n.heading) return `<div class="nav-subgroup">${esc(n.heading)}</div>`;
+      const p = splitName(n.name);
+      return `<a class="nav-disease" data-id="${n.id}" href="#${n.id}" title="${escAttr(n.name)}">` +
+        `${p.label ? `<span class="nav-label">${esc(p.label)}</span> ` : ''}${esc(p.title)}</a>`;
+    }).join('');
+    markActiveNote();
   }
 
+  function markActiveNote() {
+    document.querySelectorAll('.nav-disease').forEach(el => {
+      const on = document.body.dataset.view === 'note' && el.dataset.id === shownNote;
+      el.classList.toggle('active', on);
+      if (on) el.scrollIntoView({ block: 'nearest' });
+    });
+  }
+
+  function showHome(name) {
+    const d = getDept(name) || getDept(navDept) || depts[0];
+    const page = document.getElementById('welcomePage');
+    if (window.MNQuiz) window.MNQuiz.hide();
+    document.getElementById('notePage').style.display = 'none';
+    page.style.display = 'block';
+    setView('home');
+    if (!d) { page.innerHTML = '<p class="home-empty">目錄載入失敗，請重新整理頁面。</p>'; return; }
+    showDept(d.name);
+
+    let html = '<div class="home-top"><h1>Medical Notes</h1>';
+    if (window.MNQuiz) html += '<div class="home-links"><a href="#quiz">📝 讀後小測驗</a><a href="#wrongbook">❌ 錯題本</a></div>';
+    html += '</div><button type="button" class="home-search" onclick="MNSearch.open()"><span>搜尋疾病、段落或內文</span><kbd>Ctrl K</kbd></button>';
+    html += '<nav class="home-tabs" aria-label="科別">' + depts.map(x =>
+      `<a href="#dept/${encodeURIComponent(x.name)}"${x === d ? ' class="active" aria-current="page"' : ''}>${esc(x.name)}<span>${countNotes(x)}</span></a>`).join('') + '</nav>';
+
+    const groups = [];
+    for (const n of d.items) {
+      if (n.heading || !groups.length) groups.push({ heading: n.heading || '', notes: [] });
+      if (n.id) groups[groups.length - 1].notes.push(n);
+    }
+    html += '<div class="home-groups">' + groups.map(g =>
+      `<section class="home-group"><h2>${esc(g.heading)}</h2><div class="home-notes">${g.notes.map(homeNoteHtml).join('')}</div></section>`).join('') + '</div>';
+    page.innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  function homeNoteHtml(n) {
+    const p = splitName(n.name), secs = tocData[n.id] || [];
+    let html = `<div class="home-note"><div class="home-row"><a class="home-name" href="#${n.id}">` +
+      `${p.label ? `<span class="home-label">${esc(p.label)}</span>` : ''}<span class="home-title">${esc(p.title)}</span>` +
+      `${p.detail ? `<span class="home-detail">${esc(p.detail)}</span>` : ''}</a>`;
+    if (secs.length) {
+      html += `<button type="button" class="home-more" aria-expanded="false" onclick="toggleSecs(this)">${secs.length} 段</button></div>`;
+      html += '<div class="home-secs" hidden>' + secs.map(([title], i) => `<a href="#${n.id}/sec-${i}">${secTitleHtml(title)}</a>`).join('') + '</div></div>';
+    } else html += '</div></div>';
+    return html;
+  }
+
+  window.toggleSecs = function(btn) {
+    const box = btn.closest('.home-note').querySelector('.home-secs');
+    box.hidden = !box.hidden;
+    btn.setAttribute('aria-expanded', String(!box.hidden));
+  };
+
+  // Routes: '' and 'dept/<name>' = home; 'quiz…' / 'wrongbook' = quiz.js; '<note id>' or '<note id>/sec-N[-h-M]' = note.
   // lastRoute = the hash this page is already showing (or loading); hashchange for it is ignored,
   // so a hash we set ourselves doesn't trigger a second load.
   let lastRoute = '';
+  let shownNote = '';    // id of the note on screen (or loading)
   function route(hash) {
     if (window.MNQuiz && (hash === 'quiz' || hash === 'wrongbook' || hash.startsWith('quiz/'))) {
       lastRoute = hash;
+      setView('quiz');
       window.MNQuiz.route(hash);
-    } else loadNote(hash);
+    } else if (!hash || hash.startsWith('dept/')) {
+      lastRoute = hash;
+      showHome(hash.slice(5));
+    } else {
+      const m = hash.match(/^(.+?)\/(sec-\d+(?:-h-\d+)?)$/);
+      if (m) loadNote(m[1], m[2]); else loadNote(hash);
+    }
+  }
+
+  function currentHash() {
+    try { return decodeURIComponent(window.location.hash.slice(1)); } catch { return ''; }
   }
 
   function setupRouting() {
-    const hash = decodeURIComponent(window.location.hash.slice(1));
-    if (hash) route(hash);
+    route(currentHash());
     window.addEventListener('hashchange', () => {
-      const id = decodeURIComponent(window.location.hash.slice(1));
-      if (id && id !== lastRoute) route(id);
+      const h = currentHash();
+      if (h !== lastRoute) route(h);
     });
   }
 
   function setupMobileMenu() {
-    document.getElementById('menuToggle').addEventListener('click', () =>
-      document.getElementById('sidebar').classList.toggle('open'));
-    document.getElementById('mainContent').addEventListener('click', () =>
-      document.getElementById('sidebar').classList.remove('open'));
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.body.classList.remove('toc-open');
+      document.getElementById('sidebar').classList.toggle('open');
+    });
+    document.getElementById('tocToggle').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.remove('open');
+      document.body.classList.toggle('toc-open');
+    });
+    document.getElementById('mainContent').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.remove('open');
+      document.body.classList.remove('toc-open');
+    });
   }
 
-  window.toggleSpec = function(el) {
-    const specId = el.dataset.spec;
-    el.classList.toggle('expanded');
-    document.getElementById('diseases-' + specId).classList.toggle('show');
-  };
-
-  window.expandSpecialty = function(specId) {
-    const el = document.querySelector(`.nav-specialty[data-spec="${specId}"]`);
-    if (el && !el.classList.contains('expanded')) {
-      el.classList.add('expanded');
-      document.getElementById('diseases-' + specId).classList.add('show');
-    }
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  };
-
   // ── Note Loading & Rendering ──
-  // jumpTo: optional element id (e.g. 'sec-3') to scroll to after rendering — used by the quiz 「回到筆記」 link.
-  window.loadNote = async function(noteId, jumpTo) {
-    lastRoute = noteId;
-    if (decodeURIComponent(window.location.hash.slice(1)) !== noteId) window.location.hash = noteId;
+  // jumpTo: optional element id ('sec-3', 'sec-3-h-1') to scroll to — used by links, search and the quiz 「回到筆記」 link.
+  // phrase: optional text inside that section to scroll to and mark (search results).
+  window.loadNote = async function(noteId, jumpTo, phrase) {
+    const hash = noteId + (jumpTo ? '/' + jumpTo : '');
+    lastRoute = hash;
+    if (currentHash() !== hash) window.location.hash = hash;
+
+    const ready = document.body.dataset.view === 'note' && shownNote === noteId && currentNote && currentNote.id === noteId;
+    if (ready) {
+      document.body.classList.remove('toc-open');
+      if (jumpTo) jumpInNote(jumpTo, phrase); else window.scrollTo(0, 0);
+      return;
+    }
+
     if (window.MNQuiz) window.MNQuiz.hide();
     document.getElementById('welcomePage').style.display = 'none';
     const notePage = document.getElementById('notePage');
     notePage.style.display = 'block';
     notePage.innerHTML = '<p style="color:var(--text-muted);padding:2rem;">Loading...</p>';
-
-    document.querySelectorAll('.nav-disease.active').forEach(el => el.classList.remove('active'));
-    const navEl = document.querySelector(`.nav-disease[data-id="${noteId}"]`);
-    if (navEl) {
-      navEl.classList.add('active');
-      const specEl = navEl.closest('.nav-section').querySelector('.nav-specialty');
-      if (specEl && !specEl.classList.contains('expanded')) {
-        specEl.classList.add('expanded');
-        specEl.nextElementSibling.classList.add('show');
-      }
+    document.getElementById('noteToc').innerHTML = '';
+    document.getElementById('annotationPanel').innerHTML = '';
+    currentNote = null;
+    shownNote = noteId;
+    setView('note');
+    if (!deptHas(getDept(navDept), noteId)) {
+      const d = depts.find(x => deptHas(x, noteId));
+      if (d) showDept(d.name);
     }
+    markActiveNote();
+    window.scrollTo(0, 0);
 
+    // A newer click may replace this note while it is loading.
+    const stale = () => shownNote !== noteId || document.body.dataset.view !== 'note';
     try {
       const resp = await fetch(`notes/${noteId}.json`, { cache: 'no-cache' });
       if (!resp.ok) throw new Error('Not found');
-      currentNote = await resp.json();
+      const note = await resp.json();
+      if (stale()) return;
+      currentNote = note;
       renderNote(currentNote);
+      if (jumpTo) jumpInNote(jumpTo);
       await restoreHighlights();
+      if (stale()) return;
       await loadAndShowAnnotations();
+      if (stale()) return;
+      if (phrase) jumpInNote(jumpTo, phrase);
     } catch {
-      notePage.innerHTML = '<p style="color:var(--text-muted);padding:2rem;">Note not found.</p>';
-    }
-
-    document.getElementById('sidebar').classList.remove('open');
-    window.scrollTo(0, 0);
-    if (jumpTo) {
-      window.tocJump(jumpTo);
-      const el = document.getElementById(jumpTo);
-      if (el) { el.classList.add('jump-flash'); setTimeout(() => el.classList.remove('jump-flash'), 1800); }
+      if (!stale()) notePage.innerHTML = '<p style="color:var(--text-muted);padding:2rem;">Note not found.</p>';
     }
   };
+
+  function jumpInNote(jumpTo, phrase) {
+    window.tocJump(jumpTo);
+    const el = document.getElementById(jumpTo);
+    if (!el) return;
+    if (phrase && showPhrase(el, phrase)) return;
+    el.classList.add('jump-flash');
+    setTimeout(() => el.classList.remove('jump-flash'), 1800);
+  }
+
+  // Scroll to the first occurrence of phrase in a section, opening the collapsible it is in.
+  // The mark uses the CSS Custom Highlight API, so the note's DOM (and saved highlights) stay untouched.
+  function showPhrase(root, phrase) {
+    const { flat, pieces } = flattenText(root);
+    const hay = flat.toLowerCase(), h2 = root.querySelector('h2');
+    let i = hay.indexOf(phrase, h2 ? h2.textContent.length : 0);
+    if (i === -1) i = hay.indexOf(phrase);
+    if (i === -1) return false;
+    const at = off => {
+      const p = pieces.filter(x => x.start <= off).pop();
+      return [p.node, Math.min(off - p.start, p.node.textContent.length)];
+    };
+    const range = document.createRange();
+    range.setStart(...at(i));
+    const [endNode, endOff] = at(i + phrase.length - 1);
+    range.setEnd(endNode, Math.min(endOff + 1, endNode.textContent.length));
+    for (let d = range.startContainer.parentElement.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;
+    window.scrollTo(0, range.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.3);
+    if (window.CSS && CSS.highlights && window.Highlight) {
+      CSS.highlights.set('mn-found', new Highlight(range));
+      clearTimeout(showPhrase.timer);
+      showPhrase.timer = setTimeout(() => CSS.highlights.delete('mn-found'), 6000);
+    }
+    return true;
+  }
 
   function renderNote(note) {
     const page = document.getElementById('notePage');
@@ -225,8 +368,6 @@
     if (note.sections && note.sections[0] && /^讀前說明/.test(note.sections[0].title)) html += legendHtml(note);
     if (window.MNQuiz) html += window.MNQuiz.noteButton(note.id);
     html += '</div>';
-
-    html += buildToc(note);
 
     note.sections.forEach((sec, idx) => {
       html += `<div class="note-section" data-sec="${idx}" id="sec-${idx}">`;
@@ -247,18 +388,24 @@
       html += '</div>';
     }
     page.innerHTML = html;
+    buildToc(note);
     setupTocIds();
-    setupScrollSpy(note);
+    setupScrollSpy();
     setupDropZones();
     loadNoteImages(note.id);
   }
 
+  // Section directory in the right column (a drawer on narrow screens). Sub-headings show under the current section.
   function buildToc(note) {
-    let sectionsHtml = '';
+    let html = '<h3>段落</h3>';
     note.sections.forEach((sec, idx) => {
-      sectionsHtml += `<a class="toc-link" data-sec="${idx}" onclick="tocJump('sec-${idx}',event)">${esc(sec.title)}</a>`;
+      html += `<a class="toc-link" data-sec="${idx}" href="#${note.id}/sec-${idx}" onclick="tocJump('sec-${idx}',event)">${secTitleHtml(sec.title)}</a>`;
+      const heads = (Array.isArray(sec.content) ? sec.content : []).filter(b => b && b.type === 'heading');
+      if (heads.length)
+        html += `<div class="toc-sub" data-sec="${idx}">` + heads.map((h, k) =>
+          `<a class="toc-sublink" data-target="sec-${idx}-h-${k}" href="#${note.id}/sec-${idx}-h-${k}" onclick="tocJump('sec-${idx}-h-${k}',event)">${esc(h.text)}</a>`).join('') + '</div>';
     });
-    return `<nav class="note-toc" id="noteToc"><div class="toc-sections">${sectionsHtml}</div><div class="toc-sub" id="tocSub"></div></nav>`;
+    document.getElementById('noteToc').innerHTML = html;
   }
 
   function setupTocIds() {
@@ -271,58 +418,66 @@
     });
   }
 
-  function setupScrollSpy(note) {
-    const sections = document.querySelectorAll('.note-section');
-    const tocLinks = document.querySelectorAll('.toc-link');
-    if (!tocLinks.length) return;
+  // Space kept above a jump target (the menu button covers the top on phones).
+  function jumpOffset() { return window.innerWidth <= 768 ? 64 : 20; }
 
-    if (tocScrollHandler) window.removeEventListener('scroll', tocScrollHandler);
-    let lastActive = -1;
-    tocScrollHandler = function() {
-      const tocH = document.getElementById('noteToc');
-      const offset = tocH ? tocH.offsetHeight + 16 : 60;
-      let activeIdx = 0;
-      for (let i = sections.length - 1; i >= 0; i--) {
-        if (sections[i].getBoundingClientRect().top <= offset) { activeIdx = i; break; }
-      }
-      if (activeIdx === lastActive) return;
-      lastActive = activeIdx;
-      tocLinks.forEach(l => l.classList.remove('active'));
-      const active = tocLinks[activeIdx];
-      if (active) {
-        active.classList.add('active');
-        active.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-      }
-      updateSubHeadings(note, activeIdx);
-    };
-    window.addEventListener('scroll', tocScrollHandler, { passive: true });
-    tocLinks[0].classList.add('active');
-    updateSubHeadings(note, 0);
+  let tocKey = '';       // 'section|sub-heading' currently marked in the directory
+  // A jump marks its own target until the reader scrolls: a short last section, or a search phrase
+  // placed mid-screen, would otherwise be reported as the section above it.
+  let spyLocked = false;
+  for (const ev of ['wheel', 'touchmove', 'keydown', 'pointerdown'])
+    window.addEventListener(ev, () => { spyLocked = false; }, { passive: true, capture: true });
+
+  function setTocActive(secIdx, subId) {
+    const key = secIdx + '|' + (subId || '');
+    if (key === tocKey) return;
+    tocKey = key;
+    const toc = document.getElementById('noteToc');
+    toc.querySelectorAll('.toc-link').forEach(l => l.classList.toggle('active', Number(l.dataset.sec) === secIdx));
+    toc.querySelectorAll('.toc-sub').forEach(s => s.classList.toggle('show', Number(s.dataset.sec) === secIdx));
+    toc.querySelectorAll('.toc-sublink').forEach(l => l.classList.toggle('active', l.dataset.target === subId));
+    const el = toc.querySelector('.toc-sublink.active') || toc.querySelector('.toc-link.active');
+    const panel = document.getElementById('rightPanel');
+    if (!el || !panel.clientHeight) return;
+    const r = el.getBoundingClientRect(), p = panel.getBoundingClientRect();
+    if (r.top < p.top + 40 || r.bottom > p.bottom - 40) panel.scrollTop += r.top - p.top - p.height / 3;
   }
 
-  function updateSubHeadings(note, secIdx) {
-    const sub = document.getElementById('tocSub');
-    if (!sub) return;
-    const sec = note.sections[secIdx];
-    if (!sec) { sub.innerHTML = ''; return; }
-    const headings = (Array.isArray(sec.content) ? sec.content : []).filter(b => b && b.type === 'heading');
-    if (!headings.length) { sub.innerHTML = ''; return; }
-    let html = '';
-    headings.forEach((h, hIdx) => {
-      html += `<a class="toc-sublink" onclick="tocJump('sec-${secIdx}-h-${hIdx}',event)">${esc(h.text)}</a>`;
-    });
-    sub.innerHTML = html;
+  function setupScrollSpy() {
+    const sections = [...document.querySelectorAll('.note-section')];
+    if (tocScrollHandler) window.removeEventListener('scroll', tocScrollHandler);
+    tocKey = '';
+    spyLocked = false;
+    if (!sections.length) return;
+    tocScrollHandler = function() {
+      if (spyLocked || document.body.dataset.view !== 'note') return;
+      const offset = jumpOffset() + 12;
+      const passed = els => els.filter(el => el.getBoundingClientRect().top <= offset).pop();
+      const sec = passed(sections) || sections[0];
+      const sub = passed([...sec.querySelectorAll('h3[id]')]);
+      setTocActive(Number(sec.dataset.sec), sub ? sub.id : '');
+    };
+    window.addEventListener('scroll', tocScrollHandler, { passive: true });
+    setTocActive(0, '');
   }
 
   window.tocJump = function(id, e) {
-    if (e) e.preventDefault();
+    if (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let the browser open a new tab
+      e.preventDefault();
+    }
     const el = document.getElementById(id);
     if (!el) return;
-    const tocH = document.getElementById('noteToc');
-    const offset = tocH ? tocH.offsetHeight + 8 : 0;
-    const top = el.getBoundingClientRect().top + window.scrollY - offset;
-    window.scrollTo(0, top);
-    window.dispatchEvent(new Event('scroll'));
+    document.body.classList.remove('toc-open');
+    window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - jumpOffset());
+    spyLocked = true;
+    const m = id.match(/^sec-(\d+)(-h-\d+)?$/);
+    if (m) setTocActive(Number(m[1]), m[2] ? id : '');
+    // Keep the address shareable without adding a Back step for every jump.
+    if (currentNote && currentNote.id === shownNote) {
+      lastRoute = shownNote + '/' + id;
+      history.replaceState(null, '', '#' + lastRoute);
+    }
   };
 
   function renderContent(content) {
@@ -438,10 +593,6 @@
     const d = document.createElement('div');
     d.textContent = String(str);
     return d.innerHTML;
-  }
-
-  function slugify(text) {
-    return text.replace(/[^\w一-鿿]+/g, '-').replace(/^-|-$/g, '');
   }
 
   // ── Image Upload System ──
@@ -947,16 +1098,9 @@
   }
 
   async function loadAndShowAnnotations() {
-    let panel = document.getElementById('annotationPanel');
-    if (!panel) {
-      panel = document.createElement('div');
-      panel.id = 'annotationPanel';
-      panel.className = 'annotation-panel';
-      document.body.appendChild(panel);
-    }
-
+    const panel = document.getElementById('annotationPanel');
     if (!supabaseClient || !currentNote) {
-      panel.innerHTML = '<h3>Notes</h3><p style="font-size:0.78rem;color:var(--text-muted);">Select text and click the note button to add annotations.</p>';
+      panel.innerHTML = '';
       return;
     }
 
@@ -966,10 +1110,10 @@
         .eq('note_id', currentNote.id)
         .order('created_at', { ascending: true });
 
-      let html = '<h3>Notes (' + (data ? data.length : 0) + ')</h3>';
-      if (!data || !data.length) {
-        html += '<p style="font-size:0.78rem;color:var(--text-muted);">Select text, then click the note button (speech bubble) to add annotations.</p>';
-      } else {
+      // Nothing is shown until the note has annotations.
+      let html = '';
+      if (data && data.length) {
+        html = `<h3>註解（${data.length}）</h3>`;
         for (const ann of data) {
           html += `<div class="ann-card" data-sec="${ann.section_idx}" data-anchor="${esc(ann.anchor_text.slice(0, 200))}" onclick="scrollToAnchor(this)">`;
           if (userName === ann.user_name) {
@@ -983,7 +1127,7 @@
       }
       panel.innerHTML = html;
     } catch {
-      panel.innerHTML = '<h3>Notes</h3><p style="font-size:0.78rem;color:var(--text-muted);">Could not load annotations.</p>';
+      panel.innerHTML = '<h3>註解</h3><p style="font-size:0.78rem;color:var(--text-muted);">註解載入失敗，重新整理頁面可再試一次。</p>';
     }
   }
 
@@ -1004,9 +1148,8 @@
     let target = findIn(sec) || findIn(document.getElementById('notePage')) || sec;
     if (!target) return;
 
-    const tocH = document.getElementById('noteToc');
-    const offset = tocH ? tocH.offsetHeight + 12 : 0;
-    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+    document.body.classList.remove('toc-open');
+    const top = target.getBoundingClientRect().top + window.scrollY - jumpOffset() - 12;
     window.scrollTo(0, top);
     window.dispatchEvent(new Event('scroll'));
 

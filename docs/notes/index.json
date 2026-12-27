@@ -4,12 +4,18 @@
       "name": "心臟內科",
       "diseases": [
         {
+          "heading": "高血壓"
+        },
+        {
           "id": "hypertension",
           "name": "Hypertension (一)：定義、量測、評估與次發性高血壓"
         },
         {
           "id": "hypertension-treatment-aorta",
           "name": "Hypertension (二)：治療、特殊族群、高血壓危象與主動脈疾病"
+        },
+        {
+          "heading": "心電圖與心律不整"
         },
         {
           "id": "ecg-arrhythmias",
@@ -28,6 +34,9 @@
           "name": "ECG (四)：心室性心律不整與猝死"
         },
         {
+          "heading": "冠心症"
+        },
+        {
           "id": "ihd-stable",
           "name": "冠心症 (一)：冠狀動脈疾病與穩定型心絞痛"
         },
@@ -38,6 +47,9 @@
         {
           "id": "ihd-stemi",
           "name": "冠心症 (三)：ST 上升心肌梗塞與併發症"
+        },
+        {
+          "heading": "心臟衰竭"
         },
         {
           "id": "hf-diagnosis",
@@ -52,6 +64,9 @@
           "name": "Heart Failure (三)：HFpEF、急性失代償與心因性休克"
         },
         {
+          "heading": "心肌症"
+        },
+        {
           "id": "cmp-hcm",
           "name": "Cardiomyopathy (一)：分類與肥厚型心肌症"
         },
@@ -62,6 +77,9 @@
         {
           "id": "cmp-rcm-amyloid",
           "name": "Cardiomyopathy (三)：限制型心肌症與類澱粉沉積"
+        },
+        {
+          "heading": "瓣膜疾病"
         },
         {
           "id": "valve-exam-murmur",
@@ -78,6 +96,9 @@
         {
           "id": "valve-right-prosthetic",
           "name": "Valvular Heart Disease (四)：右側瓣膜、混合瓣膜病與人工瓣膜"
+        },
+        {
+          "heading": "心內膜與心包膜"
         },
         {
           "id": "infective-endocarditis",
@@ -176,6 +197,9 @@
       "name": "新陳代謝科",
       "diseases": [
         {
+          "heading": "糖尿病與血脂"
+        },
+        {
           "id": "diabetes-mellitus",
           "name": "Diabetes (一)：診斷、分類與致病機轉"
         },
@@ -192,8 +216,14 @@
           "name": "Dyslipidemia (高血脂)"
         },
         {
+          "heading": "腦垂體"
+        },
+        {
           "id": "endo-pituitary",
           "name": "Pituitary：腦垂體低下、腦垂體腫瘤（泌乳素瘤、肢端肥大）與尿崩症"
+        },
+        {
+          "heading": "甲狀腺"
         },
         {
           "id": "thyroid-function-thyrotoxicosis",
@@ -206,6 +236,9 @@
         {
           "id": "thyroid-nodules-cancer",
           "name": "Thyroid (三)：甲狀腺結節與甲狀腺癌"
+        },
+        {
+          "heading": "腎上腺、骨鈣與性腺"
         },
         {
           "id": "endo-adrenal",
@@ -225,6 +258,9 @@
       "name": "肝膽腸胃內科",
       "diseases": [
         {
+          "heading": "肝炎與肝功能"
+        },
+        {
           "id": "hepatitis-acute-viral",
           "name": "Viral Hepatitis (一)：急性病毒性肝炎與血清學判讀"
         },
@@ -241,6 +277,9 @@
           "name": "Liver Function Tests & Jaundice (肝功能異常與黃疸)"
         },
         {
+          "heading": "肝硬化與肝腫瘤"
+        },
+        {
           "id": "cirrhosis-portal-htn-varices",
           "name": "Cirrhosis (一)：總論、門脈高壓與靜脈曲張"
         },
@@ -253,12 +292,18 @@
           "name": "Liver Tumors & HCC (肝腫瘤與肝癌)"
         },
         {
+          "heading": "膽道與胰臟"
+        },
+        {
           "id": "biliary-liver-abscess",
           "name": "Biliary Disease & Liver Abscess (膽道疾病與肝膿瘍)"
         },
         {
           "id": "pancreas-diseases",
           "name": "Pancreatic Disease (胰臟疾病：急慢性胰臟炎與胰臟癌)"
+        },
+        {
+          "heading": "食道、胃與出血"
         },
         {
           "id": "esophagus-peptic-ulcer",
@@ -271,6 +316,9 @@
         {
           "id": "gi-bleeding",
           "name": "GI Bleeding (腸胃道出血)"
+        },
+        {
+          "heading": "小腸與大腸"
         },
         {
           "id": "diarrhea",
@@ -294,12 +342,18 @@
       "name": "腎臟內科",
       "diseases": [
         {
+          "heading": "腎絲球疾病"
+        },
+        {
           "id": "nephritic-syndrome",
           "name": "Nephritic Syndrome (腎炎症候群)"
         },
         {
           "id": "nephrotic-syndrome",
           "name": "Nephrotic Syndrome (腎病症候群)"
+        },
+        {
+          "heading": "急性與慢性腎病"
         },
         {
           "id": "acute-kidney-injury",
@@ -316,6 +370,9 @@
         {
           "id": "dialysis-transplantation",
           "name": "Dialysis and Kidney Transplantation (透析與腎移植)"
+        },
+        {
+          "heading": "酸鹼與電解質"
         },
         {
           "id": "acid-base-disorders",
@@ -335,6 +392,9 @@
       "name": "感染科",
       "diseases": [
         {
+          "heading": "各部位感染"
+        },
+        {
           "id": "urinary-tract-infection",
           "name": "Urinary Tract Infection (泌尿道感染)"
         },
@@ -345,6 +405,13 @@
         {
           "id": "infective-endocarditis",
           "name": "Infective Endocarditis (感染性心內膜炎)"
+        },
+        {
+          "id": "skin-soft-tissue-bone-joint",
+          "name": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)"
+        },
+        {
+          "heading": "HIV"
         },
         {
           "id": "hiv-fundamentals-diagnosis",
@@ -359,28 +426,30 @@
           "name": "HIV/AIDS (三)：ART 治療與預防"
         },
         {
-          "id": "fever-exposure-zoonoses",
-          "name": "Fever and Exposure History (發燒與暴露史：人畜共通、蟲媒與旅遊感染)"
+          "heading": "性傳染病與病毒"
         },
         {
-          "id": "antibiotics-infection-control",
-          "name": "Antibiotics and Infection Control (抗生素與感染管制)"
-        },
-        {
-          "id": "pathogens-bacteria-fungi",
-          "name": "Pathogens: Bacteria and Fungi (病原體各論：從臨床線索認菌)"
-        },
-        {
-          "id": "skin-soft-tissue-bone-joint",
-          "name": "Skin, Soft Tissue, Bone and Joint Infections (軟組織、骨與關節感染)"
+          "id": "sexually-transmitted-infections",
+          "name": "Sexually Transmitted Infections (性傳染病)"
         },
         {
           "id": "viral-infections-antivirals",
           "name": "Viral Infections and Antivirals (病毒感染與抗病毒藥)"
         },
         {
-          "id": "sexually-transmitted-infections",
-          "name": "Sexually Transmitted Infections (性傳染病)"
+          "heading": "病原體、暴露史與抗生素"
+        },
+        {
+          "id": "fever-exposure-zoonoses",
+          "name": "Fever and Exposure History (發燒與暴露史：人畜共通、蟲媒與旅遊感染)"
+        },
+        {
+          "id": "pathogens-bacteria-fungi",
+          "name": "Pathogens: Bacteria and Fungi (病原體各論：從臨床線索認菌)"
+        },
+        {
+          "id": "antibiotics-infection-control",
+          "name": "Antibiotics and Infection Control (抗生素與感染管制)"
         }
       ]
     },
@@ -634,40 +703,19 @@
       "name": "值班守則",
       "diseases": [
         {
-          "id": "confusion-decreased-consciousness",
-          "name": "Confusion / Decreased Level of Consciousness (意識不清)"
-        },
-        {
-          "id": "oncall-potassium-disorders",
-          "name": "On Call: Potassium Disorders (值班鉀離子異常處置)"
-        },
-        {
-          "id": "oncall-fever",
-          "name": "On Call: 發燒（住院病人發燒、敗血症、嗜中性球低下發燒）"
-        },
-        {
-          "id": "oncall-dyspnea-hypoxemia",
-          "name": "On Call: 喘與血氧下降（呼吸急促、SpO₂ 掉）"
+          "heading": "心肺與血壓"
         },
         {
           "id": "oncall-hypotension",
           "name": "On Call: 低血壓與休克（血壓掉了）"
         },
         {
+          "id": "oncall-dyspnea-hypoxemia",
+          "name": "On Call: 喘與血氧下降（呼吸急促、SpO₂ 掉）"
+        },
+        {
           "id": "oncall-chest-pain",
           "name": "On Call: 胸痛（先抓會致命的五個）"
-        },
-        {
-          "id": "oncall-glucose",
-          "name": "On Call: 血糖異常（低血糖、住院高血糖、DKA／HHS）"
-        },
-        {
-          "id": "oncall-seizure",
-          "name": "On Call: 抽搐（正在抽、抽完了、癲癇重積）"
-        },
-        {
-          "id": "oncall-gi-bleeding",
-          "name": "On Call: 腸胃道出血（吐血、黑便、血便）"
         },
         {
           "id": "oncall-arrhythmia",
@@ -678,32 +726,61 @@
           "name": "On Call: 血壓很高（嚴重高血壓 vs 高血壓急症）"
         },
         {
-          "id": "oncall-oliguria",
-          "name": "On Call: 尿少（少尿、無尿、肌酸酐上升）"
+          "heading": "意識與神經"
         },
         {
-          "id": "oncall-fall",
-          "name": "On Call: 病人跌倒（受傷評估、為什麼跌、預防再跌）"
+          "id": "confusion-decreased-consciousness",
+          "name": "Confusion / Decreased Level of Consciousness (意識不清)"
+        },
+        {
+          "id": "oncall-seizure",
+          "name": "On Call: 抽搐（正在抽、抽完了、癲癇重積）"
+        },
+        {
+          "id": "oncall-stroke-weakness",
+          "name": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）"
+        },
+        {
+          "id": "oncall-dizziness",
+          "name": "On Call: 頭暈與眩暈（先排除危險的，再分周邊與中樞）"
+        },
+        {
+          "id": "oncall-insomnia-agitation",
+          "name": "On Call: 失眠與躁動（要安眠藥、病人很躁動）"
+        },
+        {
+          "heading": "發燒、電解質、血糖與尿量"
+        },
+        {
+          "id": "oncall-fever",
+          "name": "On Call: 發燒（住院病人發燒、敗血症、嗜中性球低下發燒）"
+        },
+        {
+          "id": "oncall-potassium-disorders",
+          "name": "On Call: Potassium Disorders (值班鉀離子異常處置)"
         },
         {
           "id": "oncall-hyponatremia",
           "name": "On Call: 低血鈉（Na 118 怎麼辦）"
         },
         {
-          "id": "oncall-transfusion-reaction",
-          "name": "On Call: 輸血反應（輸血中發燒、喘、低血壓、起疹）"
+          "id": "oncall-glucose",
+          "name": "On Call: 血糖異常（低血糖、住院高血糖、DKA／HHS）"
+        },
+        {
+          "id": "oncall-oliguria",
+          "name": "On Call: 尿少（少尿、無尿、肌酸酐上升）"
+        },
+        {
+          "heading": "腸胃"
+        },
+        {
+          "id": "oncall-gi-bleeding",
+          "name": "On Call: 腸胃道出血（吐血、黑便、血便）"
         },
         {
           "id": "oncall-abdominal-pain",
           "name": "On Call: 腹痛（住院病人新的腹痛）"
-        },
-        {
-          "id": "oncall-pain",
-          "name": "On Call: 疼痛控制（新的痛先找原因，再選止痛藥）"
-        },
-        {
-          "id": "oncall-insomnia-agitation",
-          "name": "On Call: 失眠與躁動（要安眠藥、病人很躁動）"
         },
         {
           "id": "oncall-nausea-vomiting",
@@ -714,83 +791,64 @@
           "name": "On Call: 便秘與腹瀉（住院病人的排便問題）"
         },
         {
-          "id": "oncall-dizziness",
-          "name": "On Call: 頭暈與眩暈（先排除危險的，再分周邊與中樞）"
+          "heading": "疼痛、跌倒與輸血"
         },
         {
-          "id": "oncall-stroke-weakness",
-          "name": "On Call: 新的無力或口齒不清（院內中風、顱內壓上升）"
+          "id": "oncall-pain",
+          "name": "On Call: 疼痛控制（新的痛先找原因，再選止痛藥）"
+        },
+        {
+          "id": "oncall-fall",
+          "name": "On Call: 病人跌倒（受傷評估、為什麼跌、預防再跌）"
+        },
+        {
+          "id": "oncall-transfusion-reaction",
+          "name": "On Call: 輸血反應（輸血中發燒、喘、低血壓、起疹）"
         }
       ]
     }
   ],
   "physicalExam": [
     {
-      "name": "一般評估與生命徵象",
+      "name": "理學檢查",
       "diseases": [
+        {
+          "heading": "一般與頭頸"
+        },
         {
           "id": "pe-general-vitals",
           "name": "General Survey & Vital Signs 一般外觀、生命徵象與疼痛評估：血壓量測、脈搏、呼吸、體溫"
-        }
-      ]
-    },
-    {
-      "name": "頭頸",
-      "diseases": [
+        },
         {
           "id": "pe-head-neck",
           "name": "Head & Neck (頭頸部、甲狀腺與淋巴結理學檢查)"
-        }
-      ]
-    },
-    {
-      "name": "胸部",
-      "diseases": [
+        },
+        {
+          "heading": "胸部與心血管"
+        },
         {
           "id": "pe-thorax-lungs",
           "name": "Thorax & Lungs (胸廓與肺部理學檢查)"
-        }
-      ]
-    },
-    {
-      "name": "心血管",
-      "diseases": [
+        },
         {
           "id": "pe-cardiovascular",
           "name": "Cardiovascular (心臟理學檢查)"
-        }
-      ]
-    },
-    {
-      "name": "周邊血管",
-      "diseases": [
+        },
         {
           "id": "pe-peripheral-vascular",
           "name": "Peripheral Vascular (周邊血管理學檢查)"
-        }
-      ]
-    },
-    {
-      "name": "乳房與腋下",
-      "diseases": [
+        },
         {
           "id": "pe-breast-axilla",
           "name": "Breasts & Axillae 乳房與腋下理學檢查：四個姿勢視診、垂直條帶觸診、腫塊描述與腋下淋巴結"
-        }
-      ]
-    },
-    {
-      "name": "腹部",
-      "diseases": [
+        },
+        {
+          "heading": "腹部與泌尿生殖"
+        },
         {
           "id": "pe-abdomen",
           "name": "Abdomen 腹部理學檢查：視聽叩觸、肝脾腎、腹水與急腹症徵象"
-        }
-      ]
-    },
-    {
-      "name": "泌尿生殖與肛門直腸",
-      "diseases": [
+        },
         {
           "id": "pe-male-gu-anorectal",
           "name": "Male GU & Anorectal 男性生殖器、鼠蹊疝氣與肛門直腸前列腺理學檢查"
@@ -798,12 +856,10 @@
         {
           "id": "pe-female-genitalia",
           "name": "Female Genitalia 女性生殖器與骨盆檢查：外陰、窺陰器、雙合診與直腸陰道檢查"
-        }
-      ]
-    },
-    {
-      "name": "骨骼肌肉",
-      "diseases": [
+        },
+        {
+          "heading": "骨骼肌肉"
+        },
         {
           "id": "pe-msk-upper",
           "name": "MSK (一) 上肢：肩、肘、腕與手理學檢查"
@@ -815,12 +871,10 @@
         {
           "id": "pe-msk-lower",
           "name": "MSK (三) 膝、踝與足：韌帶、半月板、積水與足部理學檢查"
-        }
-      ]
-    },
-    {
-      "name": "神經",
-      "diseases": [
+        },
+        {
+          "heading": "神經"
+        },
         {
           "id": "pe-neuro-cn",
           "name": "Neuro (一) 意識、認知與腦神經：GCS、昏迷評估與 CN I–XII"

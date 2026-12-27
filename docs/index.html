@@ -4,29 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Medical Notes</title>
-  <link rel="stylesheet" href="css/style.css?v=22">
+  <link rel="stylesheet" href="css/style.css?v=23">
 </head>
-<body>
-  <button class="menu-toggle" id="menuToggle">&#9776;</button>
+<body data-view="home">
+  <button class="menu-toggle" id="menuToggle" aria-label="筆記目錄">&#9776;</button>
+  <button class="toc-toggle" id="tocToggle">段落</button>
   <div class="app">
     <nav class="sidebar" id="sidebar">
       <div class="sidebar-header">
-        <h1>Medical Notes</h1>
-        <p>Harrison's 22e + First Choice</p>
+        <h1><a href="#">Medical Notes</a></h1>
+        <a class="nav-home" href="#">← 回首頁</a>
       </div>
       <div id="navContent">
         <p style="padding:1.25rem;color:var(--text-muted);font-size:0.85rem;">Loading...</p>
       </div>
     </nav>
     <main class="main" id="mainContent">
-      <div class="welcome" id="welcomePage">
-        <h1>Medical Notes</h1>
-        <p>Choose a specialty from the sidebar, or browse all topics below.</p>
-        <div id="specialtyGrid"></div>
-      </div>
+      <div class="home" id="welcomePage"></div>
       <div id="notePage" style="display:none;"></div>
       <div id="quizPage" style="display:none;"></div>
     </main>
+    <aside class="right-panel" id="rightPanel">
+      <nav id="noteToc" aria-label="段落目錄"></nav>
+      <div id="annotationPanel"></div>
+    </aside>
   </div>
   <div id="highlightToolbar" style="display:none;position:fixed;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:4px;box-shadow:0 2px 8px rgba(0,0,0,0.12);z-index:100;">
     <button class="hl-btn" data-color="yellow" style="width:24px;height:24px;border-radius:50%;border:1px solid #ccc;background:var(--bg-highlight-yellow);cursor:pointer;margin:2px;" title="Yellow"></button>
@@ -39,6 +40,7 @@
   </div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
   <script src="js/quiz.js?v=1"></script>
-  <script src="js/app.js?v=22"></script>
+  <script src="js/search.js?v=1"></script>
+  <script src="js/app.js?v=23"></script>
 </body>
 </html>
