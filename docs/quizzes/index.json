@@ -1497,6 +1497,17 @@
    }
   },
   {
+   "id": "gyn-endometriosis",
+   "note": "gyn-endometriosis",
+   "title": "Endometriosis & Adenomyosis：子宮內膜異位症與子宮腺肌症",
+   "counts": {
+    "fc": 21,
+    "single": 30,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

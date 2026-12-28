@@ -753,6 +753,10 @@
         {
           "id": "gyn-infections",
           "name": "Vaginitis, Cervicitis & PID：陰道炎、子宮頸炎與骨盆腔發炎"
+        },
+        {
+          "id": "gyn-endometriosis",
+          "name": "Endometriosis & Adenomyosis：子宮內膜異位症與子宮腺肌症"
         }
       ]
     },

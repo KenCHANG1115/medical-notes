@@ -1,0 +1,843 @@
+{
+ "id": "gyn-endometriosis",
+ "note": "gyn-endometriosis",
+ "title": "Endometriosis & Adenomyosis：子宮內膜異位症與子宮腺肌症",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-endometriosis-fc1",
+   "type": "single",
+   "tag": "定義、部位與成因",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "關於子宮內膜異位症（endometriosis）致病機制之敘述，下列何者錯誤？",
+   "options": [
+    "卵巢的巧克力囊腫（ovarian endometrioma, chocolate cyst）與月經逆流有關",
+    "與局部免疫機能缺失有關",
+    "與雌激素刺激有關",
+    "長期無排卵（chronic anovulation）會加重子宮內膜異位症之症狀與病程"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。雌激素依賴。",
+    "**錯誤（本題答案）**。月經多、密才是風險。"
+   ],
+   "explain": "考點：經血逆流＋免疫＋雌激素。"
+  },
+  {
+   "id": "gyn-endometriosis-fc2",
+   "type": "single",
+   "tag": "定義、部位與成因",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "20 歲苗勒氏管不發育（müllerian agenesis）的女性患者接受腹腔鏡闌尾切除時，外科醫師在骨盆腔發現疑似子宮內膜異位症的病灶，下列何項敘述能合理解釋此情況？",
+   "options": [
+    "不可能發生子宮內膜異位症，因為沒有子宮的緣故",
+    "常常伴隨子宮內膜異位症，因為經血無法排出（menstrual outflow obstruction）的緣故",
+    "可能會有子宮內膜異位症，因為經血逆流（retrograde menstruation）的緣故",
+    "可能會有子宮內膜異位症，因為體腔上皮異常化生（coelomic metaplasia）的緣故"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。沒子宮也可能有。",
+    "錯。沒有子宮就沒有經血。",
+    "錯。沒有經血可逆流。",
+    "**正確**。"
+   ],
+   "explain": "考點：沒有子宮 → 化生。"
+  },
+  {
+   "id": "gyn-endometriosis-fc3",
+   "type": "single",
+   "tag": "定義、部位與成因",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "一位 48 歲母親，15 年前罹患卵巢子宮內膜異位症曾接受手術治療，現在她的 24 歲大女兒也有相同疾病，她很擔心 22 歲二女兒也會有相同疾病。子宮內膜異位症可能屬於下列那一種遺傳模式？",
+   "options": [
+    "autosomal recessive with variable penetrance",
+    "polygenetic multifactorial",
+    "spontaneous mutations",
+    "no evidence of genetic inheritance"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。一等親風險較高。"
+   ],
+   "explain": "考點：多基因、多因子。"
+  },
+  {
+   "id": "gyn-endometriosis-fc4",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "43 歲女性，G2P2，主訴平時月經來有經痛情形、經血量正常，近日未有不正常分泌物，CA125 為 67 U/mL，超音波檢查發現右側卵巢一均質低迴音之 5 公分囊腫；下列何者為最可能之診斷？",
+   "options": [
+    "輸卵管卵巢膿瘍（tubo-ovarian abscess）",
+    "卵巢之子宮內膜異位囊腫（endometrioma of ovary）",
+    "卵巢畸胎瘤（teratoma of ovary）",
+    "輸卵管之子宮外孕（tubal pregnancy）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。沒有發燒。",
+    "**正確**。",
+    "錯。會有脂肪的高回音。",
+    "錯。"
+   ],
+   "explain": "考點：均質低迴音＋經痛＋CA-125 輕度上升。"
+  },
+  {
+   "id": "gyn-endometriosis-fc5",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "下列何者是腹骨盆腔子宮內膜異位症的確診方法？",
+   "options": [
+    "腹腔鏡檢查",
+    "臨床症狀",
+    "婦科超音波",
+    "核磁共振"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只能懷疑。",
+    "錯。看不到表淺病灶。",
+    "錯。"
+   ],
+   "explain": "考點：問「確診」→ 腹腔鏡。"
+  },
+  {
+   "id": "gyn-endometriosis-fc6",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "一個 30 歲無性經驗女性來到門診，她主訴經痛已持續 5 年，長期使用止痛藥緩解症狀，此外她並無經血過多或頻尿之現象。她的經期剛結束，經安排婦科超音波檢查發現左側卵巢有一直徑約 8×7 公分的卵巢囊腫（如圖），下列何者為最可能的診斷？",
+   "options": [
+    "卵巢濾泡囊腫（ovarian follicular cyst）",
+    "卵巢子宮內膜異位瘤（ovarian endometrioma）",
+    "卵巢纖維瘤（ovarian fibroma）",
+    "卵巢癌（ovarian cancer）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。會是全黑。",
+    "**正確**。",
+    "錯。是實質腫瘤。",
+    "錯。沒有實質部分。"
+   ],
+   "explain": "考點：毛玻璃狀。",
+   "img": [
+    {
+     "src": "figures/gyn-endometriosis/fc-111-q-us.png",
+     "cap": "FC 111 年題目影像（彩色版）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometriosis-fc7",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "35 歲女性病患，主訴下腹痛，磁振造影檢查發現骨盆腔有囊狀病灶（星號），在 T2 加權影像（左圖）呈稍低訊號，T1 加權影像（右圖）呈高訊號。其診斷為何？",
+   "options": [
+    "巧克力囊腫（chocolate cyst）",
+    "卵巢癌（ovarian cancer）",
+    "輸卵管卵巢膿瘍（tubo-ovarian abscess）",
+    "畸胎瘤（teratoma）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。脂肪在壓脂後會變暗。"
+   ],
+   "explain": "考點：T1 亮、T2 偏暗 = 舊血。",
+   "img": [
+    {
+     "src": "figures/gyn-endometriosis/fc-110-q-mri.png",
+     "cap": "FC 110 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometriosis-fc8",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "31 歲女性，長期為經痛所苦，疑似子宮內膜異位症（endometriosis），下列何者為確定診斷的方式？",
+   "options": [
+    "超音波影像",
+    "理學檢查（內診）判定",
+    "測血中 CA-125 值高",
+    "腹腔鏡下切片"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。CA-125 不能診斷。",
+    "**正確**。"
+   ],
+   "explain": "考點：確定診斷靠組織。"
+  },
+  {
+   "id": "gyn-endometriosis-fc9",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "32 歲女性，主訴近年來經痛越來越嚴重，並有性交疼痛及非經期的腹痛。超音波的檢查如圖所示。下列何者對於確認診斷最有幫助？",
+   "options": [
+    "腹腔鏡",
+    "比較經期中與非經期的血中 CA-125 濃度",
+    "詳細的病史及理學檢查",
+    "子宮輸卵管攝影"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不能診斷。",
+    "錯。只能懷疑。",
+    "錯。看輸卵管通不通。"
+   ],
+   "explain": "考點：問「確認」→ 腹腔鏡。",
+   "img": [
+    {
+     "src": "figures/gyn-endometriosis/fc-107-q-us.png",
+     "cap": "FC 107 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometriosis-fc10",
+   "type": "single",
+   "tag": "考題練習與速查表",
+   "sec": 9,
+   "source": "FC 108 年",
+   "stem": "有關子宮內膜異位症的敘述，下列何者錯誤？",
+   "options": [
+    "可能引起骨盆疼痛或不孕",
+    "診斷主要靠組織切片，切片若未發現子宮內膜異位組織，也不能排除子宮內膜異位症",
+    "美國生殖醫學會（ASRM）將子宮內膜異位，依疼痛的嚴重程度分為第一期到第四期",
+    "子宮內膜異位症與卵巢癌有關"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。依手術所見，不是疼痛。",
+    "正確。Endometrioid、clear cell。"
+   ],
+   "explain": "考點：ASRM 分期和疼痛無關。"
+  },
+  {
+   "id": "gyn-endometriosis-fc11",
+   "type": "single",
+   "tag": "考題練習與速查表",
+   "sec": 9,
+   "source": "FC 106 年",
+   "stem": "根據 American Society for Reproductive Medicine Revised Classification of Endometriosis，若病患手術中評估之 score 為 28 分，其子宮內膜異位嚴重度為那一個 stage？",
+   "options": [
+    "Stage I",
+    "Stage II",
+    "Stage III",
+    "Stage IV"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。1–5 分。",
+    "錯。6–15 分。",
+    "**正確**。16–40 分。",
+    "錯。> 40 分。"
+   ],
+   "explain": "考點：5、15、40 三個切點。"
+  },
+  {
+   "id": "gyn-endometriosis-fc12",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "下列有關子宮內膜異位症藥物治療的敘述，何者錯誤？",
+   "options": [
+    "progestins 類藥物的副作用會造成體重增加及不規則子宮出血",
+    "持續使用口服避孕藥（oral contraceptives）會增加子宮內膜癌和卵巢癌之風險",
+    "danazol 藥物的副作用主要是多毛症和聲音低沉",
+    "長期使用 gonadotropin-releasing hormone（GnRH）agonists 會增加骨質疏鬆症之風險"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。是降低。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：避孕藥保護內膜和卵巢。"
+  },
+  {
+   "id": "gyn-endometriosis-fc13",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "22 歲女性，診斷為子宮內膜異位，經 2 個月 danazol 藥物治療後，抱怨體重上升，熱潮紅及聲音變低沈。她詢問是否應繼續服藥，最適當的回答是：",
+   "options": [
+    "danazol 是最有效的藥物，繼續觀察",
+    "可能不是藥物引起，可繼續觀察",
+    "配合女性荷爾蒙使用，症狀即可改善",
+    "還有其他有效藥物，應考慮換藥"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。是典型副作用。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：聲音變低可能不可逆 → 換藥。"
+  },
+  {
+   "id": "gyn-endometriosis-fc14",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "關於治療子宮內膜異位症（endometriosis）的藥物之敘述，下列何者錯誤？",
+   "options": [
+    "以 danazol 治療，效果佳且幾乎沒有副作用",
+    "以 GnRH analogue（GnRHa）治療，容易出現熱潮紅及骨質流失情形",
+    "以口服避孕藥治療，效果不錯且服藥容易",
+    "以高劑量黃體素治療，可以改善痛經與月經血量過多"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。副作用很多。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：danazol 的雄性素副作用。"
+  },
+  {
+   "id": "gyn-endometriosis-fc15",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "治療子宮內膜異位症的藥物，下列何者最不適合？",
+   "options": [
+    "黃體素拮抗劑",
+    "黃體素",
+    "選擇性雌激素接受器調節劑",
+    "前列腺素"
+   ],
+   "answer": 3,
+   "why": [
+    "可用。例如 mifepristone。",
+    "可用。",
+    "曾被研究，但效果沒有證實。",
+    "**最不適合（本題答案）**。會加重疼痛。"
+   ],
+   "explain": "考點：NSAID 就是在減少前列腺素。"
+  },
+  {
+   "id": "gyn-endometriosis-fc16",
+   "type": "single",
+   "tag": "手術與術後復發",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "關於子宮內膜異位瘤（endometrioma）術後復發的敘述，下列何者錯誤？",
+   "options": [
+    "術後 2 年的復發率 4~25%",
+    "術後使用口服避孕藥可以減少復發率",
+    "術後 5 年的復發率大於 40%",
+    "右側骨盆有子宮內膜異位者，復發率較高"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。約 40–50%。",
+    "**錯誤（本題答案）**。"
+   ],
+   "explain": "考點：年輕、期別高、殘留 → 易復發。"
+  },
+  {
+   "id": "gyn-endometriosis-fc17",
+   "type": "single",
+   "tag": "手術與術後復發",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "關於腹腔鏡在卵巢子宮內膜異位（endometriosis）的手術，下列敘述何者最不適當？",
+   "options": [
+    "子宮內膜異位瘤（endometrioma）常沾黏至骨盆側壁",
+    "excisional surgery 增加復發機率",
+    "腹腔鏡手術可能會傷到輸尿管（ureter）",
+    "excisional surgery 增加病人後續懷孕機會"
+   ],
+   "answer": 1,
+   "why": [
+    "適當。",
+    "**最不適當（本題答案）**。是減少復發。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：剝除優於抽吸燒灼。"
+  },
+  {
+   "id": "gyn-endometriosis-fc18",
+   "type": "single",
+   "tag": "手術與術後復發",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "一位 34 歲女性，G0（gravida），已嘗試懷孕 3 年都未能成功受孕。她有多年骨盆腔疼痛及嚴重的性交疼痛（dyspareunia）。骨盆腔檢查發現 nodular and tender uterosacral ligament，子宮後傾（retroverted）但大小正常，以及右側附屬物腫塊。陰道超音波發現一個 6 公分的右側卵巢腫瘤。抽血檢查方面，CA 125 指數上升。接下來最適當的處置為下列何者？",
+   "options": [
+    "促性腺激素釋放荷爾蒙類似體（GnRH agonist）",
+    "診斷性腹腔鏡手術（diagnostic laparoscopy）",
+    "腹腔鏡卵巢囊腫切除術（laparoscopy with cystectomy）",
+    "腹腔鏡右側卵巢切除術（laparoscopy and right oophorectomy）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。用藥期間不能懷孕。",
+    "錯。看到就該處理。",
+    "**正確**。",
+    "錯。要保留卵巢。"
+   ],
+   "explain": "考點：想懷孕＋疼痛＋6 公分 → 剝除。"
+  },
+  {
+   "id": "gyn-endometriosis-fc19",
+   "type": "single",
+   "tag": "內膜異位症與不孕",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "32 歲陳太太，主訴痛經，性交疼痛且不孕已四年，腹腔鏡下發現如下圖所示，下列何者正確？",
+   "options": [
+    "為良性腫瘤，手術後不易復發",
+    "術後用短療程（short protocol）刺激排卵，比長療程受孕率佳",
+    "施行人工授精（IUI）受孕率比試管嬰兒受孕（IVF）率佳",
+    "施行 IVF 著床率比其他原因不孕者低"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。容易復發。",
+    "錯。",
+    "錯。IVF 較高。",
+    "**正確**。"
+   ],
+   "explain": "考點：內膜異位影響卵、胚胎和著床。",
+   "img": [
+    {
+     "src": "figures/gyn-endometriosis/fc-105-q-lap.png",
+     "cap": "FC 105 年題目影像（彩色版）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometriosis-fc20",
+   "type": "single",
+   "tag": "內膜異位症與不孕",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "一位 38 歲女性因不孕 5 年，接受腹腔鏡手術，手術診斷為中度子宮內膜異位症（stage Ⅲ），經手術處理後，何者為最佳處置？",
+   "options": [
+    "danazol",
+    "cyclic oral contraceptive pills",
+    "GnRH agonist",
+    "積極懷孕"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。不能懷孕。",
+    "錯。那是避孕。",
+    "錯。不能懷孕。",
+    "**正確**。"
+   ],
+   "explain": "考點：術後 6–12 個月最容易懷孕。"
+  },
+  {
+   "id": "gyn-endometriosis-fc21",
+   "type": "single",
+   "tag": "子宮腺肌症（adenomyosis）",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "關於子宮腺肌症（adenomyosis）之敘述，下列何者錯誤？",
+   "options": [
+    "子宮內膜腺體組織直接侵入子宮的肌層",
+    "子宮腺肌症的症狀主要是痛經與月經過多",
+    "使用促排卵藥治療時，子宮腺肌症會萎縮變小",
+    "以 aromatase inhibitors 治療可以使之縮小"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。雌激素上升 → 變大。",
+    "正確。"
+   ],
+   "explain": "考點：腺肌症也是雌激素依賴。"
+  },
+  {
+   "id": "gyn-endometriosis-n01",
+   "type": "single",
+   "tag": "定義、部位與成因",
+   "sec": 1,
+   "source": "自編",
+   "stem": "青少女處女膜閉鎖，合併嚴重內膜異位症。最能解釋的學說？",
+   "options": [
+    "經血逆流",
+    "體腔上皮化生",
+    "血液散播",
+    "醫源性種植"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。流不出來 → 逆流更多。",
+    "錯。那是解釋沒有子宮的人。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：有子宮但阻塞 → 逆流。"
+  },
+  {
+   "id": "gyn-endometriosis-n02",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "自編",
+   "stem": "25 歲，進行性經痛，超音波正常，不想懷孕。依 ESHRE 2022，最適當的第一步？",
+   "options": [
+    "先用避孕藥或黃體素治療",
+    "一定要先腹腔鏡確診",
+    "驗 CA-125 決定",
+    "告訴病人沒有內膜異位症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。現在不是必要。",
+    "錯。不能用來診斷。",
+    "錯。影像正常不能排除。"
+   ],
+   "explain": "考點：臨床懷疑就可以先治療。"
+  },
+  {
+   "id": "gyn-endometriosis-n03",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "自編",
+   "stem": "畸胎瘤和巧克力囊腫在 T1 都可能很亮。怎麼分？",
+   "options": [
+    "加做壓脂：變暗的是畸胎瘤",
+    "看 CA-125",
+    "看病人年齡",
+    "看囊腫大小"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血不會被壓暗。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：脂肪會被壓脂壓暗。"
+  },
+  {
+   "id": "gyn-endometriosis-n04",
+   "type": "single",
+   "tag": "分期（rASRM）與卵巢癌",
+   "sec": 3,
+   "source": "自編",
+   "stem": "預測內膜異位症手術後「自然懷孕」的機會，最適合用？",
+   "options": [
+    "EFI",
+    "rASRM 分期",
+    "CA-125",
+    "疼痛分數"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。和懷孕率相關性差。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：EFI 看年齡、不孕多久、懷孕史、輸卵管功能。"
+  },
+  {
+   "id": "gyn-endometriosis-n05",
+   "type": "single",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "GnRH agonist 加上 add-back therapy 的主要目的？",
+   "options": [
+    "減少骨質流失和熱潮紅",
+    "讓病灶更快消失",
+    "恢復排卵",
+    "預防懷孕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：雌激素停在「骨頭夠、病灶不夠」。"
+  },
+  {
+   "id": "gyn-endometriosis-n06",
+   "type": "single",
+   "tag": "手術與術後復發",
+   "sec": 5,
+   "source": "自編",
+   "stem": "32 歲，左側 5 公分巧克力囊腫剛剝除，兩年內不想懷孕。下一步？",
+   "options": [
+    "避孕藥或 LNG-IUS 至少 18–24 個月",
+    "不用藥，等復發再治療",
+    "每月驗 CA-125",
+    "切除子宮"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。5 年約 40% 復發。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：不懷孕 → 術後長期荷爾蒙。"
+  },
+  {
+   "id": "gyn-endometriosis-n07",
+   "type": "single",
+   "tag": "內膜異位症與不孕",
+   "sec": 6,
+   "source": "自編",
+   "stem": "36 歲不孕，3 公分巧克力囊腫、不痛，準備做 IVF。依 ESHRE 2022？",
+   "options": [
+    "不必常規先開刀",
+    "一定要先剝除",
+    "先用 GnRH agonist 6 個月",
+    "先切除患側卵巢"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。會降低卵巢庫存。",
+    "錯。延長使用不建議。",
+    "錯。"
+   ],
+   "explain": "考點：IVF 前不常規開巧克力囊腫。"
+  },
+  {
+   "id": "gyn-endometriosis-n08",
+   "type": "single",
+   "tag": "子宮腺肌症（adenomyosis）",
+   "sec": 7,
+   "source": "自編",
+   "stem": "45 歲，G3P3，經痛和經血過多，子宮均勻變大、軟、有壓痛、可移動。最可能？",
+   "options": [
+    "腺肌症",
+    "子宮肌瘤",
+    "內膜癌",
+    "內膜異位症沾黏"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。肌瘤不規則、硬。",
+    "錯。",
+    "錯。沾黏時子宮固定。"
+   ],
+   "explain": "考點：均勻、軟、痛。"
+  },
+  {
+   "id": "gyn-endometriosis-n09",
+   "type": "single",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "自編",
+   "stem": "28 歲，每次月經來就右側氣胸。最可能的原因？",
+   "options": [
+    "胸腔內膜異位",
+    "肺癌",
+    "氣喘",
+    "肺結核"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：和月經同步的症狀 → 想異位內膜。"
+  },
+  {
+   "id": "gyn-endometriosis-c01",
+   "type": "case",
+   "tag": "內膜異位症與不孕",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：痛，又想懷孕",
+   "stem": "33 歲，G0，不孕兩年，經痛、深部性交痛。內診子宮後傾固定、子宮薦韌帶有結節。",
+   "steps": [
+    {
+     "stem": "第一個影像檢查？",
+     "options": [
+      "陰道超音波",
+      "CT",
+      "子宮輸卵管攝影",
+      "PET"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。有輻射，幫助小。",
+      "錯。不能診斷內膜異位。",
+      "錯。"
+     ],
+     "explain": "超音波看巧克力囊腫和深部結節。"
+    },
+    {
+     "stem": "右卵巢 6 公分毛玻璃囊腫，疼痛嚴重。最適當？",
+     "options": [
+      "腹腔鏡囊腫剝除",
+      "抽吸囊液",
+      "右側卵巢切除",
+      "避孕藥 6 個月"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。很快復發。",
+      "錯。要保留卵巢。",
+      "錯。她想懷孕。"
+     ],
+     "explain": "止痛又保留生育。"
+    },
+    {
+     "stem": "手術評分 45 分。第幾期？",
+     "options": [
+      "第 IV 期",
+      "第 III 期",
+      "第 II 期",
+      "第 I 期"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。16–40。",
+      "錯。6–15。",
+      "錯。1–5。"
+     ],
+     "explain": "> 40 = 第 IV 期。"
+    },
+    {
+     "stem": "術後她想盡快懷孕。最適當？",
+     "options": [
+      "積極懷孕，評估是否早點做 IVF",
+      "GnRH agonist 6 個月",
+      "Danazol",
+      "LNG-IUS"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "要懷孕就不要抑制排卵。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endometriosis-f01",
+   "type": "flash",
+   "tag": "定義、部位與成因",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "病灶最常在哪三處？",
+   "back": "**卵巢、子宮直腸凹陷、子宮薦韌帶**。"
+  },
+  {
+   "id": "gyn-endometriosis-f02",
+   "type": "flash",
+   "tag": "定義、部位與成因",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "深部內膜異位的定義？",
+   "back": "深入腹膜下 **≥ 5 mm**。"
+  },
+  {
+   "id": "gyn-endometriosis-f03",
+   "type": "flash",
+   "tag": "症狀、檢查與影像",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "巧克力囊腫的超音波和 MRI？",
+   "back": "**毛玻璃**；**T1 亮、T2 偏暗**。"
+  },
+  {
+   "id": "gyn-endometriosis-f04",
+   "type": "flash",
+   "tag": "分期（rASRM）與卵巢癌",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "rASRM 四期的分數？",
+   "back": "**1–5、6–15、16–40、> 40**。"
+  },
+  {
+   "id": "gyn-endometriosis-f05",
+   "type": "flash",
+   "tag": "分期（rASRM）與卵巢癌",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "和內膜異位有關的卵巢癌？",
+   "back": "**Endometrioid、clear cell**。"
+  },
+  {
+   "id": "gyn-endometriosis-f06",
+   "type": "flash",
+   "tag": "藥物治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Danazol 的不可逆副作用？",
+   "back": "**聲音變低**。"
+  },
+  {
+   "id": "gyn-endometriosis-f07",
+   "type": "flash",
+   "tag": "內膜異位症與不孕",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "藥物抑制排卵可以增加懷孕嗎？",
+   "back": "**不行**。"
+  },
+  {
+   "id": "gyn-endometriosis-f08",
+   "type": "flash",
+   "tag": "子宮腺肌症（adenomyosis）",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "腺肌症確診靠什麼？",
+   "back": "**病理**（子宮切除後）。"
+  }
+ ]
+}
