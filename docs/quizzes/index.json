@@ -1618,6 +1618,17 @@
    }
   },
   {
+   "id": "ob-labor-induction",
+   "note": "ob-labor-induction",
+   "title": "Normal Labor, Perineal Laceration & Induction：正常生產、會陰裂傷與引產",
+   "counts": {
+    "fc": 20,
+    "single": 29,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

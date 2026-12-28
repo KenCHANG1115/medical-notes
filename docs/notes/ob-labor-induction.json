@@ -1,0 +1,963 @@
+{
+  "id": "ob-labor-induction",
+  "title": "Normal Labor, Perineal Laceration & Induction：正常生產、會陰裂傷與引產",
+  "title_en": "Normal Labor and Delivery, Perineal Lacerations, Labor Induction and Postterm Pregnancy",
+  "title_zh": "骨盆與胎位、產程、生產動作、會陰裂傷分級、Bishop score、引產與過期妊娠",
+  "specialty": "婦產科",
+  "sources": [
+    "Williams Obstetrics 26e - Ch.2 (p.27–29)；Ch.21 (p.400–401)；Ch.22 Normal Labor (p.417–432)；Ch.23 (p.434–437)；Ch.26 Induction and Augmentation of Labor (p.486–495)；Ch.27 Vaginal Delivery (p.497–514)；Ch.46 Postterm Pregnancy (p.815–821)",
+    "First Choice 醫學(六) 第1冊上 2025 - 第一篇 乙、A (p.98–110) 14 題；乙、B (p.111–121) 3 題；乙、F (p.144–148) 3 題",
+    "Grobman WA, et al. Labor Induction versus Expectant Management in Low-Risk Nulliparous Women. N Engl J Med 2018;379:513–523, doi:10.1056/NEJMoa1800566（PubMed 摘要）"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "ob-fetal-monitoring",
+      "name": "胎兒評估與胎心音監視"
+    },
+    {
+      "id": "ob-preterm-twins",
+      "name": "早產、破水、安胎與雙胞胎"
+    },
+    {
+      "id": "ob-fetal-health",
+      "name": "胎兒健康"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 20 題｜最常考：**會陰裂傷分級**、**Bishop score**、**胎位和 station**\n1. 生產看三件事：**力量**（收縮）、**胎兒**（大小、姿勢）、**產道**（骨盆）\n2. 先看頭在哪：**station 0 = 坐骨棘**；再看**枕骨**朝哪邊\n3. 真產痛 = 規則收縮＋**子宮頸有變化**\n4. 第一產程到**開全**，第二產程到**胎兒出來**，第三產程到**胎盤出來**\n5. 出來後看會陰：**括約肌 = 3 度**，**直腸黏膜 = 4 度**\n6. 要引產先算 **Bishop**：不成熟 → 先**催熟**；成熟 → **oxytocin**\n7. **42 週**一定要生；**41 週**起就要監測或引產"
+        }
+      ]
+    },
+    {
+      "title": "骨盆、胎位與 station　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "骨盆型",
+            "入口形狀",
+            "好不好生"
+          ],
+          "rows": [
+            [
+              "**女型 gynecoid**",
+              "圓形，最常見（約一半）",
+              "**好生**"
+            ],
+            [
+              "**男型 android**",
+              "**心形**，前面窄",
+              "**最難**：側壁往內收、**坐骨棘突出**、**恥骨弓窄**"
+            ],
+            [
+              "類人猿型 anthropoid",
+              "前後長的橢圓",
+              "可以，容易枕後位"
+            ],
+            [
+              "扁平型 platypelloid",
+              "左右寬、前後短，最少見",
+              "難"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-labor-induction/w2-16.jpg",
+          "label": "Williams Fig. 2-16　四種骨盆型",
+          "caption": "藍線：入口最寬的地方。P 是後半，A 是前半。",
+          "explain": "**【怎麼看】**先看下排小圖的**形狀**：圓、扁、長、心形。再看藍線：男型的藍線很**靠後面**，前半變成尖的。\n**【考點】**男型**每一層都窄**，出口橫徑也小 → 「出口橫徑 > 10 cm」是錯的。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "骨盆徑",
+            "重點"
+          ],
+          "rows": [
+            [
+              "**對角徑（diagonal）**",
+              "**唯一**能用手量到的入口前後徑；正常 > 11.5 cm"
+            ],
+            [
+              "**產科徑（obstetrical）**",
+              "入口**最窄**處；= 對角徑 **− 1.5～2 cm**；正常 > 10 cm"
+            ],
+            [
+              "**兩側坐骨棘之間**",
+              "整個骨盆**最窄**，約 10 cm"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "名詞",
+            "意思"
+          ],
+          "rows": [
+            [
+              "**Lie**",
+              "胎兒和媽媽是直的還是橫的"
+            ],
+            [
+              "**Presentation**",
+              "哪個部位在最前面：頭 96%、臀 3–4%"
+            ],
+            [
+              "**Position**",
+              "**參考點**在媽媽的左／右、前／後。頭頂位看**枕骨 O**，臉位看**下巴 M**，臀位看**薦骨 S**"
+            ],
+            [
+              "**Station**",
+              "最低點和**坐骨棘**的距離：−5 到 +5 公分"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-labor-induction/w22-2.jpg",
+          "label": "Williams Fig. 22-2　枕骨的位置",
+          "caption": "A：左枕前（LOA）。B：左枕後（LOP）。C：右枕橫（ROT）。下排從下往上看，淡藍色的恥骨聯合在上面，所以媽媽的左邊在圖的右邊。",
+          "explain": "**【怎麼看】**下排的**大菱形**是**前囟門**，枕骨在它的**對面**。B 的菱形在左上（右前）→ 枕骨在右下 → 媽媽的**左後** → **LOP**。上排看臉：臉朝前面就是**枕後位**。\n**【考點】**先找前囟門，再往對面找枕骨。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Leopold 四步",
+            "摸什麼",
+            "回答什麼"
+          ],
+          "rows": [
+            [
+              "1",
+              "**子宮底**",
+              "上面是頭還是屁股"
+            ],
+            [
+              "2",
+              "**兩側**",
+              "**背**在哪邊"
+            ],
+            [
+              "3",
+              "**恥骨上方**",
+              "哪個部位在下面、固定了沒"
+            ],
+            [
+              "4",
+              "**往骨盆深處**",
+              "頭下降多少、彎不彎"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 station 用坐骨棘當 0？**\n- 坐骨棘在骨盆**中間**，內診摸得到\n- 頭最低點到坐骨棘時，最寬的地方通常已**過入口** → 就是 **engaged**\n- 例外：頭皮水腫或頭骨變形很厲害 → 頭皮到了 0，頭其實還沒進去"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 肥胖孕婦看胎位 → **超音波**，不是 Leopold（FC 104 年）\n- Station 0 是 **ischial spine**，不是 iliac spine（FC 112 年）\n- 舊制 −3 到 +3，新制 **−5 到 +5**（1 格 = 1 公分）；Bishop 表用的是舊制"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.2 p.27–29（Fig. 2-14～2-16）；Ch.22 p.418–420、427（Fig. 22-2、22-3）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、A p.98–101；考題 p.104–106、110"
+        }
+      ]
+    },
+    {
+      "title": "產程：真假產痛與各期　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "真產痛",
+            "假產痛"
+          ],
+          "rows": [
+            [
+              "間隔",
+              "**規則**，越來越密",
+              "不規則"
+            ],
+            [
+              "強度",
+              "**越來越強**",
+              "不變"
+            ],
+            [
+              "位置",
+              "**下背**開始，傳到肚子",
+              "主要在下腹"
+            ],
+            [
+              "**子宮頸**",
+              "**變薄、打開**",
+              "**沒變化**"
+            ],
+            [
+              "鎮靜劑",
+              "停不了",
+              "會停"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "期別",
+            "從哪到哪",
+            "初產",
+            "經產"
+          ],
+          "rows": [
+            [
+              "第一產程・潛伏期",
+              "規則收縮 → 開始快速打開",
+              "**> 20 小時**算太久",
+              "**> 14 小時**算太久"
+            ],
+            [
+              "第一產程・活動期",
+              "快速打開 → **開全 10 cm**",
+              "至少 1.2 cm／小時（舊）",
+              "至少 1.5 cm／小時（舊）"
+            ],
+            [
+              "**第二產程**",
+              "開全 → **胎兒出來**",
+              "平均約 50 分鐘",
+              "平均約 20 分鐘"
+            ],
+            [
+              "**第三產程**",
+              "胎兒出來 → **胎盤出來**",
+              "多在 30 分鐘內",
+              "一樣"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-labor-induction/w22-9.jpg",
+          "label": "Williams Fig. 22-9　初產婦的子宮頸擴張曲線（Friedman）",
+          "caption": "橫軸：小時。縱軸：子宮頸開幾公分。",
+          "explain": "**【怎麼看】**綠色很平（潛伏期，8 小時才開不到 1 公分）；黃色突然變陡（活動期）；橘色是第二產程。\n**【考點】**平的時候慢是**正常**的，不要急著說難產。"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**活動期從幾公分開始？舊 3–4 公分，新 6 公分**\n- 舊（Friedman，FC 內文）：3–4 公分後就該每小時開 1.2（初產）或 1.5（經產）公分\n- 新資料：正常產婦從 4 到 5 公分可以花 **6 小時以上** → 美國共識改成 **6 公分前不診斷活動期停滯**\n- 第二產程：舊算法初產 **2 小時**（有減痛 3 小時）；新算法**用力**至少初產 **3 小時**、經產 **2 小時**才說停滯\n- **考試**：題目給 1.2、2 小時這些數字，就用**舊標準**作答"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "整體分娩（parturition）四期",
+            "發生什麼"
+          ],
+          "rows": [
+            [
+              "1 靜止期 quiescence",
+              "佔懷孕 95%；子宮不收縮"
+            ],
+            [
+              "2 活化期 activation",
+              "最後幾週；子宮頸變軟、oxytocin 受體變多"
+            ],
+            [
+              "**3 刺激期 stimulation**",
+              "**三個產程都在這一期**"
+            ],
+            [
+              "4 復舊期 involution",
+              "產後恢復"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 收縮夠不夠：**Montevideo units ≥ 200**\n- 算法：10 分鐘內每次收縮的**（最高壓 − 基礎壓）加起來**\n- 要用**子宮內壓力導管**才算得出來；外面綁的只看得到次數"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼一定要看子宮頸，不能只看痛？**\n- 產痛的定義是**收縮有效果**，效果就是子宮頸打開\n- 只痛、子宮頸沒變 → 收縮沒有用 → 還不是產程\n- 太早當成產程 → 會誤判成「停滯」→ 多開不必要的刀"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「產程屬於活化期」→ **錯**，是**刺激期**（FC 113 年）\n- 假產痛從上腹痛到下腹、真產痛從下腹開始 → **錯**，真產痛從**下背**開始（FC 108 年）\n- 初產、沒麻醉，第二產程超過 **2 小時** → 過久（FC 104 年）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.21 p.400–401（Fig. 21-3）；Ch.22 p.424–426（Fig. 22-9）；Ch.23 p.434–437（Table 23-2、Fig. 23-1）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、B p.111–112；考題 p.116、120–121"
+        }
+      ]
+    },
+    {
+      "title": "胎兒怎麼轉出來，胎盤怎麼出來",
+      "content": [
+        {
+          "type": "figure",
+          "src": "figures/ob-labor-induction/w22-4.jpg",
+          "label": "Williams Fig. 22-4　生產的主要動作",
+          "caption": "左排由上到下是 1–4，右排是 5–8。小圖是從下面看到的頭。",
+          "explain": "**【怎麼看】**看小圖的縫線：1 是**橫的**，到 4 變成**直的** → 這就是**內轉**。5 頭往上抬起來。6 頭出來後又轉回側面，因為**肩膀**在裡面轉。\n**【考點】**順序：**進入 → 下降 → 屈曲 → 內轉 → 伸展 → 外轉 → 娩出**。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "動作",
+            "為什麼"
+          ],
+          "rows": [
+            [
+              "**屈曲**",
+              "下巴貼胸 → 換成**最短的徑**通過"
+            ],
+            [
+              "**內轉**",
+              "入口**左右寬**、出口**前後寬** → 頭要轉 90 度"
+            ],
+            [
+              "**伸展**",
+              "枕骨卡在恥骨下，頭以它當支點**往上抬**"
+            ],
+            [
+              "**外轉**",
+              "頭跟著肩膀轉；先出**前肩**，再出**後肩**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "第三產程",
+            "重點"
+          ],
+          "rows": [
+            [
+              "剪臍帶",
+              "有活力的足月兒：**等 30–60 秒**再剪 → 寶寶鐵較夠、較少貧血"
+            ],
+            [
+              "胎盤剝離的樣子",
+              "**一陣血**、**臍帶變長**、子宮變圓變硬、往上升"
+            ],
+            [
+              "預防出血",
+              "**Oxytocin**（稀釋滴注或肌肉注射）；**不要快速靜脈推**，會低血壓"
+            ],
+            [
+              "還沒剝離",
+              "**不要硬拉臍帶** → 會**子宮外翻**"
+            ],
+            [
+              "大出血，胎盤出不來",
+              "**徒手取胎盤**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼胎盤會自己掉下來？**\n- 胎兒出來 → 子宮突然變小\n- 胎盤**不會縮** → 和子宮壁大小不合 → 被剝開"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.22 p.420–422（Fig. 22-4）；Ch.27 p.500、505–508"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、B p.113"
+        }
+      ]
+    },
+    {
+      "title": "會陰裂傷與會陰切開　★ 6 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "級別",
+            "傷到哪裡"
+          ],
+          "rows": [
+            [
+              "**1 度**",
+              "只有**皮膚或陰道黏膜**"
+            ],
+            [
+              "**2 度**",
+              "**會陰肌肉**；括約肌完整"
+            ],
+            [
+              "**3a**",
+              "肛門**外**括約肌 **< 50%**"
+            ],
+            [
+              "**3b**",
+              "肛門**外**括約肌 **> 50%**"
+            ],
+            [
+              "**3c**",
+              "**外＋內**括約肌都斷"
+            ],
+            [
+              "**4 度**",
+              "再加上**直腸黏膜**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-labor-induction/w27-9.jpg",
+          "label": "Williams Fig. 27-9　會陰裂傷分級",
+          "caption": "示意圖。上排：1 度、2 度、4 度。下排：3a、3b、3c。",
+          "explain": "**【怎麼看】**往下找**紅黑色的圓形斷面**，那是**括約肌**：下排開始看得到 → 3 度。再找中間的**倒 V 形裂口**通到直腸：上排最右 → **4 度**。\n**【考點】**會陰體傷到不等於 3 度；要看**括約肌**。"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 3、4 度合稱**產科肛門括約肌損傷（OASIS）**\n- 風險：**初產、器械生產、正中切開、枕後位、大寶寶**\n- 4 度的縫法：**由裡到外** → **直腸黏膜 → 內括約肌 → 外括約肌 → 會陰**\n- 縫完：**單次預防性抗生素**、**軟便劑**；**不灌腸、不塞劑**\n- 沒癒合或感染 → **直腸陰道瘻管**：陰道**排氣、有糞便**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "會陰切開",
+            "正中",
+            "中外側"
+          ],
+          "rows": [
+            [
+              "出血、痛",
+              "少",
+              "多一點"
+            ],
+            [
+              "縫合",
+              "容易",
+              "較難"
+            ],
+            [
+              "延伸到肛門",
+              "**容易**（變 3、4 度）",
+              "**比較不會**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼現在不常規切會陰？**\n- 常規切 → **嚴重裂傷反而比較多**\n- 只在需要時切：**胎兒窘迫要快、肩難產、器械生產**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 4 度裂傷會變成瘻管？**\n- 直腸和陰道之間只隔**薄薄一層**\n- 縫合處感染 → 裂開 → 兩邊相通\n- 所以要軟便，不讓硬便撐開傷口"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「3a 是小於 **1/3** 的外括約肌」→ **錯，是 50%**（FC 112 年）\n- 皮膚、黏膜、會陰體、**肛門括約肌** → 3 度，不是 4 度（FC 109 年）\n- 瘻管看漏什麼：**糞便、氣體 = 直腸**；**尿一直漏 = 膀胱**（FC 107 年）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.27 p.508–513（Fig. 27-9、27-13）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、A p.101；乙、B p.114；考題 p.102、106–110"
+        }
+      ]
+    },
+    {
+      "title": "Bishop score 與引產　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "分數",
+            "開幾公分",
+            "變薄 %",
+            "Station",
+            "軟硬",
+            "位置"
+          ],
+          "rows": [
+            [
+              "**0**",
+              "沒開",
+              "0–30",
+              "−3",
+              "硬",
+              "後"
+            ],
+            [
+              "**1**",
+              "1–2",
+              "40–50",
+              "−2",
+              "中",
+              "中"
+            ],
+            [
+              "**2**",
+              "3–4",
+              "60–70",
+              "**−1、0**",
+              "**軟**",
+              "**前**"
+            ],
+            [
+              "**3**",
+              "≥ 5",
+              "≥ 80",
+              "+1、+2",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 五項：**開口、薄度、station、軟硬、位置**\n- **不包括**：生過幾胎、待產多久、胎兒大小\n- 滿分 **13**；**> 8** 引產容易成功；**≤ 6** 不成熟（FC 用 ≤ 4）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "子宮頸",
+            "做法"
+          ],
+          "rows": [
+            [
+              "**不成熟**",
+              "先**催熟**：PGE2（dinoprostone）、PGE1（misoprostol）、**Foley 球囊**"
+            ],
+            [
+              "**成熟**",
+              "**Oxytocin ± 人工破水**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "方法",
+            "要注意"
+          ],
+          "rows": [
+            [
+              "**Oxytocin**",
+              "收縮太密、**低血鈉（水中毒）**、快速推會低血壓"
+            ],
+            [
+              "**Misoprostol**",
+              "陰道 **25 µg**；收縮太密比較多"
+            ],
+            [
+              "**Dinoprostone 陰道塞劑**",
+              "出問題可以**拉出來**；拿掉 30 分鐘後才用 oxytocin"
+            ],
+            [
+              "**Foley 球囊**",
+              "收縮太密**最少**"
+            ],
+            [
+              "**人工破水**",
+              "頭要**固定**，不然**臍帶脫垂**；久了會感染"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "可以引產",
+            "不能引產"
+          ],
+          "rows": [
+            [
+              "過期、破水沒陣痛、子癇前症、羊水過少、糖尿病、胎死腹中",
+              "**前置胎盤、前置血管**、橫位、臍帶脫垂、**活動性皰疹**、**傳統直切口剖腹**、子宮頸癌"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **收縮太密（tachysystole）**：10 分鐘 **> 5 次**\n- 胎心音跟著變壞 → **停 oxytocin 或拿掉塞劑** → 側躺、輸液 → 還不行給 **terbutaline**\n- **剖腹過**的人：足月催熟**不用 prostaglandin** → 怕**子宮破裂**\n- **39 週**低風險初產婦選擇引產：剖腹率**沒有增加**，反而少一點（18.6% 比 22.2%）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 oxytocin 會低血鈉？**\n- 長得像**抗利尿激素** → 腎臟把水留下來\n- 高劑量＋大量**低張點滴** → 水中毒 → 頭痛、抽搐\n- 預防：用**等張**點滴，濃度調高、水量減少"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼子宮頸硬的時候，直接打 oxytocin 沒用？**\n- Oxytocin 只讓**子宮肌肉**收縮\n- 子宮頸主要是**膠原蛋白** → 要靠 prostaglandin 或球囊先讓它變軟"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 算分題照表加：前 2＋中 1＋40–50% 1＋3–4 公分 2＋(−1) 2 = **8**（FC 107 年）\n- 全部最差 = **0** 分，不是 5 分（FC 106 年）\n- **生產次數**、**待產時間**都不在 Bishop 裡（FC 107、110 年）\n- FC 把「前胎剖腹」整個列為引產禁忌；Williams：**低位橫切**可以用 oxytocin，只是破裂風險較高"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.26 p.486–494（Table 26-1、26-2、26-3、26-5）"
+        },
+        {
+          "type": "source",
+          "book": "Grobman WA, et al.（ARRIVE）",
+          "pages": "N Engl J Med 2018;379:513–523，doi:10.1056/NEJMoa1800566（PubMed 摘要）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、A p.101；乙、F p.144–146；考題 p.106、108–109"
+        }
+      ]
+    },
+    {
+      "title": "過期妊娠　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "週數",
+            "名稱",
+            "做什麼"
+          ],
+          "rows": [
+            [
+              "39–40 週＋6 天",
+              "足月",
+              "等，或商量引產"
+            ],
+            [
+              "**41 週**",
+              "晚足月",
+              "**每週 1–2 次胎兒監測，或引產**"
+            ],
+            [
+              "**≥ 42 週**",
+              "**過期**",
+              "**引產**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 先確定**週數對不對**：第一孕期 **CRL** 最準\n- 最常見的「過期」原因是**算錯週數**\n- 胎兒：**死胎、羊水過少、吸入胎便、大寶寶、肩難產**\n- 媽媽：**裂傷、產後出血、剖腹、子癇前症**\n- 過熟症：**皮膚皺、脫皮、瘦長、指甲長、胎便染色**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼過期會羊水少、胎便多？**\n- 胎盤老化 → 胎兒血流先給腦 → 腎臟血少 → **尿少** → **羊水少**\n- 腸子成熟，又受壓迫刺激 → **排胎便**\n- 水少 → 胎便**變濃稠** → 吸進去更危險；臍帶也容易被壓"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 過期妊娠**不會**增加**植入性胎盤**（FC 112 年）\n- 最容易看到濃稠胎便 → **> 42 週**（FC 108 年）\n- **38 週＋生長遲滯＋AFI 3.2** → **住院引產**，NST 正常也一樣（FC 106 年）\n- 子宮頸還沒開 → 先催熟，不是不能引產"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.46 p.815–821（Table 46-1、46-2、Fig. 46-5）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、F p.144；考題 p.147–148"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 106 年）：28 歲 G1P0，38 週，生長遲滯。NST 有反應，AFI 3.2，預估 1900 公克，子宮頸未開，沒破水",
+          "text": "1. 38 週 → 已經**足月**，早產風險小\n2. 1900 公克 → 真的很小；**AFI < 5** → 羊水過少\n3. 沒破水 → 羊水少是**胎盤功能差**造成的\n4. NST 正常只代表**現在**還好，不代表可以再等\n5. 留在裡面的風險 > 生出來 → **住院引產**\n6. 子宮頸沒開 → 先**催熟**，全程監測胎心音"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 107 年）：子宮頸向前、中等硬度、變薄 40–50%、開 3–4 公分、station −1",
+          "text": "1. 五項一個一個來，不要漏：**開、薄、頭、軟、位**\n2. 開 3–4 → 2；薄 40–50 → 1；頭 −1 → 2\n3. 中等硬 → 1；向前 → 2\n4. 總分 **8** → 接近成熟\n5. 需要引產 → 可以考慮直接用 **oxytocin ± 人工破水**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：初產，足月，oxytocin 引產中。10 分鐘收縮 7 次，胎心音反覆晚期減速",
+          "text": "1. 10 分鐘 > 5 次 → **收縮太密**\n2. 收縮時胎盤沒有血 → 中間沒時間恢復 → **缺氧** → 晚期減速\n3. 第一步：**停 oxytocin**（半衰期 3–5 分鐘，很快就退）\n4. 同時：**左側躺**、**輸液**、內診看是不是快生了\n5. 沒改善 → **terbutaline**\n6. 還是不好 → 看產程：開全、頭低 → 器械；否則**剖腹**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.24 p.459（terbutaline）；Ch.26 p.488–494；Ch.46 p.818–820"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "考題 p.108、148"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊上原頁影像核對；題號為本篇重編。來源：乙、A 生產評估 14 題、乙、B 正常分娩 3 題、乙、F 過期與催生 3 題。乙、A 的剖腹、TOLAC、臀位、複合位 6 題，和乙、B 的難產、產鉗、真空吸引 10 題，放在第 12 篇。第 12 題原題附病人照片，這裡不放，題幹已足夠作答。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "骨盆與胎位（§骨盆、胎位與 station）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：陰道內診時評估胎兒 station 為 0 的基準點是下列何者？（A ischial spine B iliac spine C pubic symphysis D acetabulum）（FC 112 年）",
+          "text": "**答：(A)。** 坐骨棘。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：關於 android 型骨盆的敘述，下列何者錯誤？（A 會聚的側壁（convergent sidewalls） B 明顯的坐骨棘（ischial spines） C 狹窄的恥骨弓（pubic arch） D 骨盆出口的橫徑（transverse diameter of pelvic outlet）＞ 10 cm）（FC 111 年）",
+          "text": "**答：(D)。** 男型的出口也窄。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：關於胎頭對於母親骨盆腔的相關位置如附圖，下列何者正確？（A LOA B LOP C ROA D ROP）（FC 110 年）",
+          "text": "**答：(B)。** 前囟門在右前 → 枕骨在左後。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-labor-induction/fc-q9.jpg",
+          "label": "第 3 題附圖（FC 原圖）",
+          "caption": "下面小圖：恥骨在上，深色菱形是前囟門。",
+          "explain": "**【怎麼看】**臉朝前 → 枕骨在後面。菱形在左上（媽媽的右前）→ 對面就是**左後**。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：對肥胖孕婦，判斷胎位，何者最實用？（A Leopold 檢查技巧 B X 光檢查 C 超音波檢查 D 核磁共振檢查）（FC 104 年）",
+          "text": "**答：(C)。** 肚皮厚，手摸不準。"
+        },
+        {
+          "type": "heading",
+          "text": "產程（§產程：真假產痛與各期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：有關整體分娩（parturition）和產程（clinical stages of labor）的敘述，下列何者錯誤？（A 第一產程指的是子宮收縮合併子宮頸擴張至子宮頸開全 B 第二產程指的是子宮頸開全到胎兒娩出 C 整體分娩始於孕後的靜止期（quiescence） D 產程屬於整體分娩的活動期（activation phase））（FC 113 年）",
+          "text": "**答：(D)。** 產程屬於刺激期（stimulation）。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：有關假產痛（false labor pain）和真產痛（true labor pain）的敘述，下列何者為錯誤？（A 假產痛通常先由上腹開始疼痛再逐漸痛到下腹，真產痛則通常由下腹開始疼痛 B 假產痛的疼痛頻率通常不規則，真產痛則通常是規則的疼痛 C 假產痛子宮頸沒擴張，真產痛子宮頸則會逐漸擴張 D 假產痛通常會持續數天，真產痛預期一天內小孩會生下來）（FC 108 年）",
+          "text": "**答：(A)。** 真產痛從下背開始。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：對正常初產婦而言，在無麻醉狀況下第二產程如果超過多少小時即可算過久？（A 1 小時 B 2 小時 C 3 小時 D 4 小時）（FC 104 年）",
+          "text": "**答：(B)。** 舊標準；有減痛分娩是 3 小時。"
+        },
+        {
+          "type": "heading",
+          "text": "會陰裂傷（§會陰裂傷與會陰切開）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：有關會陰裂傷分級，下列敘述何者錯誤？（A 第 1 度僅傷及 vaginal epithelium 或 perineal skin B 第 2 度傷及 perineal muscles，但 anal sphincter complex 是完整的 C 第 3 度裂傷可分為 3a, 3b, 3c，其中 3a 裂傷是指小於 1/3 的 external anal sphincter 有撕裂 D 第 4 度裂傷係指裂傷範圍包括 perineal body、anal sphincter complex 和 anorectal mucosa）（FC 112 年）",
+          "text": "**答：(C)。** 3a 是小於 50%。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：某產婦於陰道分娩後發現會陰部有裂傷，此傷口涵蓋了皮膚、陰道黏膜、會陰體（perineal body）、肛門括約肌（anal sphincter）。這屬於第幾度裂傷？（A 第一度 B 第二度 C 第三度 D 第四度）（FC 109 年）",
+          "text": "**答：(C)。** 到括約肌，沒到直腸。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：產婦生產會陰部裂傷（perineal laceration）共分四度，第四度裂傷最為嚴重。第四度裂傷代表深度到達下列何種解剖位置？（A 陰道黏膜層（vaginal mucosa） B 外層肛門括約肌（external anal sphincter） C 內層肛門括約肌（internal anal sphincter） D 直腸黏膜層（rectal mucosa））（FC 108 年）",
+          "text": "**答：(D)。** 直腸黏膜。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：37 歲孕婦，G1P0，妊娠 39 週，生產後如圖所示，下列四者中最可能的診斷為何？（A first-degree laceration B second-degree laceration C third-degree laceration D fourth-degree laceration）（FC 105 年）",
+          "text": "**答：(D)。** 中間的裂口通到直腸。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-labor-induction/fc-q18.jpg",
+          "label": "第 11、13 題附圖（FC 原圖）",
+          "caption": "兩個圓形斷面是斷掉的括約肌。",
+          "explain": "**【怎麼看】**兩側括約肌都斷；中間倒 V 形是**直腸黏膜**的裂口，針線正在縫這裡。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：25 歲婦女，有兩胎經陰道生產的產科史，第二胎由於巨嬰及產程遲滯藉由產鉗娩出，生產時有會陰四度撕裂傷但立即做修補手術，術後卻發生會陰傷口感染的情況。會陰傷口感染改善後，患者常覺得有黃色屎狀分泌物經由陰道排出，而且放屁時無法控制，常會感覺有氣體由陰道排出之情形。理學檢查施行陰道肛門指診時，發現如圖所示之情形，依據圖示此患者最適合之診斷為：（A 膀胱陰道瘻管（vesicovaginal fistula） B 尿道陰道瘻管（urethrovaginal fistula） C 直腸陰道瘻管（rectovaginal fistula） D 子宮膀胱瘻管（uterovesical fistula））（FC 107 年）",
+          "text": "**答：(C)。** 漏糞便和氣體。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：承第 11 題，正在縫合的組織為何？（A vaginal mucosa B vaginal submucosa C anal sphincter D rectal mucosa）（FC 105 年）",
+          "text": "**答：(D)。** 4 度由最裡面的直腸黏膜開始縫。"
+        },
+        {
+          "type": "heading",
+          "text": "Bishop score（§Bishop score 與引產）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：子宮頸之成熟度（cervical favorability）往往與產程進展有密切關連，1964 年 Dr. Bishop 提出 Bishop scoring system 進行評估，內容共有五項指標，除子宮頸擴張（dilatation）外，尚有四項，下列何項不屬之？（A 子宮頸薄度（effacement） B 子宮頸軟硬度（consistency） C 待產時間長短（labour course length） D 胎頭高低（station））（FC 110 年）",
+          "text": "**答：(C)。** 第五項是子宮頸位置。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：如果子宮頸位置向前（anterior），其硬度中等（medium），薄度（effacement）40~50%，開口 3~4 公分，胎頭位於 -1，其 Bishop score 是多少？（A 4 B 6 C 8 D 10）（FC 107 年）",
+          "text": "**答：(C)。** 2＋1＋1＋2＋2。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：下列何者不是 Bishop score 的評分項目之一？（A 生產次數（parity） B 子宮頸擴張程度（dilatation） C 子宮頸軟化程度（effacement） D 胎頭於骨盆的位置（station））（FC 107 年）",
+          "text": "**答：(A)。** 生過幾胎不算分。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：30 歲孕婦，妊娠 42 週，欲予引產，根據 Bishop score 評分其子宮頸成熟度，若子宮頸閉合，Effacement 10%，Station：-3，子宮頸硬度為堅硬（firm），並且子宮頸位於後方。Bishop score 為幾分？（A 0 B 3 C 6 D 9）（FC 106 年）",
+          "text": "**答：(A)。** 每項都是 0。"
+        },
+        {
+          "type": "heading",
+          "text": "過期妊娠（§過期妊娠）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：有關過期妊娠（postterm pregnancy）對母體產生的風險（maternal risks），下列何者較不可能出現？（A 子癇前症（preeclampsia） B 病態附著的胎盤（morbidly adherent placenta） C 產後出血（postpartum hemorrhage） D 會陰裂傷（perineal lacerations））（FC 112 年）",
+          "text": "**答：(B)。** 植入性胎盤和以前的子宮手術有關。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：下列那個妊娠週數，最易觀察到胎兒有濃稠胎糞（meconium）排出的情況？（A 小於 24 週 B 大於 42 週 C 小於 37 週 D 介於 38~41 週之間）（FC 108 年）",
+          "text": "**答：(B)。** 胎便多，羊水又少。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：28 歲 G1P0 孕婦，妊娠 28 週時，經診斷為子宮內胎兒生長遲滯（intrauterine fetel growth restriction, IUGR），爾後即於門診接受規律性產前檢查。目前妊娠 38 週，產前檢查安排之胎心率監測呈現良好反（reactive），無規律性子宮收縮；超音波檢查羊水指數（amniotic fluid index）3.2 cm，預估胎兒體重 1,900 公克，陰道內診子宮頸未開，破水測試（nitrazine test）呈現陰性反應。此時的最適當處置為：（A 安排產前檢查門診追蹤觀察 B 進一步安排臍動脈都卜勒測量檢查（umbilical arterial Doppler velocimetry） C 進一步安排催產素激發試驗（oxytocin challenge test） D 安排住院引產）（FC 106 年）",
+          "text": "**答：(D)。** 足月＋生長遲滯＋羊水過少 → 生。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "Station 0",
+              "**坐骨棘**"
+            ],
+            [
+              "能用手量的骨盆徑",
+              "**對角徑**"
+            ],
+            [
+              "心形入口、坐骨棘突出",
+              "**男型骨盆**"
+            ],
+            [
+              "臉朝前",
+              "**枕後位**"
+            ],
+            [
+              "規則痛＋子宮頸變化",
+              "**真產痛**"
+            ],
+            [
+              "三個產程屬於",
+              "**第 3 期（刺激期）**"
+            ],
+            [
+              "Montevideo ≥ 200",
+              "**收縮夠了**"
+            ],
+            [
+              "生產動作順序",
+              "**進入、下降、屈曲、內轉、伸展、外轉、娩出**"
+            ],
+            [
+              "臍帶變長、一陣血",
+              "**胎盤剝離了**"
+            ],
+            [
+              "括約肌／直腸黏膜",
+              "**3 度／4 度**"
+            ],
+            [
+              "3a 和 3b 的分界",
+              "**外括約肌 50%**"
+            ],
+            [
+              "陰道排氣",
+              "**直腸陰道瘻管**"
+            ],
+            [
+              "Bishop 五項",
+              "**開、薄、頭、軟、位**"
+            ],
+            [
+              "子宮頸不成熟",
+              "**先催熟**"
+            ],
+            [
+              "10 分鐘 > 5 次收縮",
+              "**停 oxytocin**"
+            ],
+            [
+              "剖腹過要引產",
+              "**不用 prostaglandin**"
+            ],
+            [
+              "≥ 42 週",
+              "**引產**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

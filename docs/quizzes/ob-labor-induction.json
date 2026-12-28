@@ -1,0 +1,833 @@
+{
+ "id": "ob-labor-induction",
+ "note": "ob-labor-induction",
+ "title": "Normal Labor, Perineal Laceration & Induction：正常生產、會陰裂傷與引產",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-labor-induction-fc1",
+   "type": "single",
+   "tag": "骨盆、胎位與 station",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "陰道內診時評估胎兒 station 為 0 的基準點是下列何者？",
+   "options": [
+    "ischial spine",
+    "iliac spine",
+    "pubic symphysis",
+    "acetabulum"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是髂骨。",
+    "錯。",
+    "錯。那是髖臼。"
+   ],
+   "explain": "考點：坐骨棘 = 0。"
+  },
+  {
+   "id": "ob-labor-induction-fc2",
+   "type": "single",
+   "tag": "骨盆、胎位與 station",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "關於 android 型骨盆的敘述，下列何者錯誤？",
+   "options": [
+    "會聚的側壁（convergent sidewalls）",
+    "明顯的坐骨棘（ischial spines）",
+    "狹窄的恥骨弓（pubic arch）",
+    "骨盆出口的橫徑（transverse diameter of pelvic outlet）＞ 10 cm"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。出口也窄。"
+   ],
+   "explain": "考點：男型每一層都窄。"
+  },
+  {
+   "id": "ob-labor-induction-fc3",
+   "type": "single",
+   "tag": "骨盆、胎位與 station",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "關於胎頭對於母親骨盆腔的相關位置如附圖，下列何者正確？",
+   "options": [
+    "LOA",
+    "LOP",
+    "ROA",
+    "ROP"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。枕骨不在前面。",
+    "**正確**。",
+    "錯。",
+    "錯。枕骨在左邊。"
+   ],
+   "explain": "考點：前囟門的對面是枕骨。",
+   "img": [
+    {
+     "src": "figures/ob-labor-induction/fc-q9.jpg",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-labor-induction-fc4",
+   "type": "single",
+   "tag": "骨盆、胎位與 station",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "對肥胖孕婦，判斷胎位，何者最實用？",
+   "options": [
+    "Leopold 檢查技巧",
+    "X 光檢查",
+    "超音波檢查",
+    "核磁共振檢查"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。肚皮厚摸不準。",
+    "錯。有輻射。",
+    "**正確**。",
+    "錯。太貴太慢。"
+   ],
+   "explain": "考點：肥胖 → 超音波。"
+  },
+  {
+   "id": "ob-labor-induction-fc5",
+   "type": "single",
+   "tag": "產程：真假產痛與各期",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "有關整體分娩（parturition）和產程（clinical stages of labor）的敘述，下列何者錯誤？",
+   "options": [
+    "第一產程指的是子宮收縮合併子宮頸擴張至子宮頸開全",
+    "第二產程指的是子宮頸開全到胎兒娩出",
+    "整體分娩始於孕後的靜止期（quiescence）",
+    "產程屬於整體分娩的活動期（activation phase）"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。是刺激期。"
+   ],
+   "explain": "考點：三個產程都在第 3 期。"
+  },
+  {
+   "id": "ob-labor-induction-fc6",
+   "type": "single",
+   "tag": "產程：真假產痛與各期",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "有關假產痛（false labor pain）和真產痛（true labor pain）的敘述，下列何者為錯誤？",
+   "options": [
+    "假產痛通常先由上腹開始疼痛再逐漸痛到下腹，真產痛則通常由下腹開始疼痛",
+    "假產痛的疼痛頻率通常不規則，真產痛則通常是規則的疼痛",
+    "假產痛子宮頸沒擴張，真產痛子宮頸則會逐漸擴張",
+    "假產痛通常會持續數天，真產痛預期一天內小孩會生下來"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。真產痛從下背開始。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：真產痛 = 規則＋子宮頸變化。"
+  },
+  {
+   "id": "ob-labor-induction-fc7",
+   "type": "single",
+   "tag": "產程：真假產痛與各期",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "對正常初產婦而言，在無麻醉狀況下第二產程如果超過多少小時即可算過久？",
+   "options": [
+    "1 小時",
+    "2 小時",
+    "3 小時",
+    "4 小時"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。有減痛分娩才用 3 小時。",
+    "錯。"
+   ],
+   "explain": "考點：舊標準初產 2 小時。"
+  },
+  {
+   "id": "ob-labor-induction-fc8",
+   "type": "single",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "有關會陰裂傷分級，下列敘述何者錯誤？",
+   "options": [
+    "第 1 度僅傷及 vaginal epithelium 或 perineal skin",
+    "第 2 度傷及 perineal muscles，但 anal sphincter complex 是完整的",
+    "第 3 度裂傷可分為 3a, 3b, 3c，其中 3a 裂傷是指小於 1/3 的 external anal sphincter 有撕裂",
+    "第 4 度裂傷係指裂傷範圍包括 perineal body、anal sphincter complex 和 anorectal mucosa"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。是小於 50%。",
+    "正確。"
+   ],
+   "explain": "考點：3a < 50%，3b > 50%，3c 加內括約肌。"
+  },
+  {
+   "id": "ob-labor-induction-fc9",
+   "type": "single",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "某產婦於陰道分娩後發現會陰部有裂傷，此傷口涵蓋了皮膚、陰道黏膜、會陰體（perineal body）、肛門括約肌（anal sphincter）。這屬於第幾度裂傷？",
+   "options": [
+    "第一度",
+    "第二度",
+    "第三度",
+    "第四度"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。括約肌還完整才是。",
+    "**正確**。",
+    "錯。直腸黏膜沒破。"
+   ],
+   "explain": "考點：括約肌 = 3 度。"
+  },
+  {
+   "id": "ob-labor-induction-fc10",
+   "type": "single",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "產婦生產會陰部裂傷（perineal laceration）共分四度，第四度裂傷最為嚴重。第四度裂傷代表深度到達下列何種解剖位置？",
+   "options": [
+    "陰道黏膜層（vaginal mucosa）",
+    "外層肛門括約肌（external anal sphincter）",
+    "內層肛門括約肌（internal anal sphincter）",
+    "直腸黏膜層（rectal mucosa）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。1 度。",
+    "錯。3 度。",
+    "錯。3c。",
+    "**正確**。"
+   ],
+   "explain": "考點：直腸黏膜 = 4 度。"
+  },
+  {
+   "id": "ob-labor-induction-fc11",
+   "type": "single",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "37 歲孕婦，G1P0，妊娠 39 週，生產後如圖所示，下列四者中最可能的診斷為何？",
+   "options": [
+    "first-degree laceration",
+    "second-degree laceration",
+    "third-degree laceration",
+    "fourth-degree laceration"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。直腸也破了。",
+    "**正確**。"
+   ],
+   "explain": "考點：看到通直腸的裂口。",
+   "img": [
+    {
+     "src": "figures/ob-labor-induction/fc-q18.jpg",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-labor-induction-fc12",
+   "type": "single",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "25 歲婦女，有兩胎經陰道生產的產科史，第二胎由於巨嬰及產程遲滯藉由產鉗娩出，生產時有會陰四度撕裂傷但立即做修補手術，術後卻發生會陰傷口感染的情況。會陰傷口感染改善後，患者常覺得有黃色屎狀分泌物經由陰道排出，而且放屁時無法控制，常會感覺有氣體由陰道排出之情形。理學檢查施行陰道肛門指診時，發現如圖所示之情形，依據圖示此患者最適合之診斷為：",
+   "options": [
+    "膀胱陰道瘻管（vesicovaginal fistula）",
+    "尿道陰道瘻管（urethrovaginal fistula）",
+    "直腸陰道瘻管（rectovaginal fistula）",
+    "子宮膀胱瘻管（uterovesical fistula）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。會漏尿。",
+    "錯。會漏尿。",
+    "**正確**。糞便和氣體。",
+    "錯。會血尿或漏尿。"
+   ],
+   "explain": "考點：陰道排氣 → 直腸。"
+  },
+  {
+   "id": "ob-labor-induction-fc13",
+   "type": "single",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "承第 11 題，正在縫合的組織為何？",
+   "options": [
+    "vaginal mucosa",
+    "vaginal submucosa",
+    "anal sphincter",
+    "rectal mucosa"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。下一步才縫。",
+    "**正確**。"
+   ],
+   "explain": "考點：由裡到外縫。",
+   "img": [
+    {
+     "src": "figures/ob-labor-induction/fc-q18.jpg",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-labor-induction-fc14",
+   "type": "single",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "子宮頸之成熟度（cervical favorability）往往與產程進展有密切關連，1964 年 Dr. Bishop 提出 Bishop scoring system 進行評估，內容共有五項指標，除子宮頸擴張（dilatation）外，尚有四項，下列何項不屬之？",
+   "options": [
+    "子宮頸薄度（effacement）",
+    "子宮頸軟硬度（consistency）",
+    "待產時間長短（labour course length）",
+    "胎頭高低（station）"
+   ],
+   "answer": 2,
+   "why": [
+    "屬於。",
+    "屬於。",
+    "**不屬於（本題答案）**。",
+    "屬於。"
+   ],
+   "explain": "考點：開、薄、頭、軟、位。"
+  },
+  {
+   "id": "ob-labor-induction-fc15",
+   "type": "single",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "如果子宮頸位置向前（anterior），其硬度中等（medium），薄度（effacement）40~50%，開口 3~4 公分，胎頭位於 -1，其 Bishop score 是多少？",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。2＋1＋1＋2＋2。",
+    "錯。"
+   ],
+   "explain": "考點：照表加。"
+  },
+  {
+   "id": "ob-labor-induction-fc16",
+   "type": "single",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "下列何者不是 Bishop score 的評分項目之一？",
+   "options": [
+    "生產次數（parity）",
+    "子宮頸擴張程度（dilatation）",
+    "子宮頸軟化程度（effacement）",
+    "胎頭於骨盆的位置（station）"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：沒有生產次數。"
+  },
+  {
+   "id": "ob-labor-induction-fc17",
+   "type": "single",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "30 歲孕婦，妊娠 42 週，欲予引產，根據 Bishop score 評分其子宮頸成熟度，若子宮頸閉合，Effacement 10%，Station：-3，子宮頸硬度為堅硬（firm），並且子宮頸位於後方。Bishop score 為幾分？",
+   "options": [
+    "0",
+    "3",
+    "6",
+    "9"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。五項都 0。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：最差是 0 分。"
+  },
+  {
+   "id": "ob-labor-induction-fc18",
+   "type": "single",
+   "tag": "過期妊娠",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "有關過期妊娠（postterm pregnancy）對母體產生的風險（maternal risks），下列何者較不可能出現？",
+   "options": [
+    "子癇前症（preeclampsia）",
+    "病態附著的胎盤（morbidly adherent placenta）",
+    "產後出血（postpartum hemorrhage）",
+    "會陰裂傷（perineal lacerations）"
+   ],
+   "answer": 1,
+   "why": [
+    "會。",
+    "**不會（本題答案）**。",
+    "會。",
+    "會。"
+   ],
+   "explain": "考點：植入性胎盤和子宮手術有關。"
+  },
+  {
+   "id": "ob-labor-induction-fc19",
+   "type": "single",
+   "tag": "過期妊娠",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "下列那個妊娠週數，最易觀察到胎兒有濃稠胎糞（meconium）排出的情況？",
+   "options": [
+    "小於 24 週",
+    "大於 42 週",
+    "小於 37 週",
+    "介於 38~41 週之間"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。會有，但沒那麼多。"
+   ],
+   "explain": "考點：過期 → 胎便濃。"
+  },
+  {
+   "id": "ob-labor-induction-fc20",
+   "type": "single",
+   "tag": "過期妊娠",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "28 歲 G1P0 孕婦，妊娠 28 週時，經診斷為子宮內胎兒生長遲滯（intrauterine fetel growth restriction, IUGR），爾後即於門診接受規律性產前檢查。目前妊娠 38 週，產前檢查安排之胎心率監測呈現良好反（reactive），無規律性子宮收縮；超音波檢查羊水指數（amniotic fluid index）3.2 cm，預估胎兒體重 1,900 公克，陰道內診子宮頸未開，破水測試（nitrazine test）呈現陰性反應。此時的最適當處置為：",
+   "options": [
+    "安排產前檢查門診追蹤觀察",
+    "進一步安排臍動脈都卜勒測量檢查（umbilical arterial Doppler velocimetry）",
+    "進一步安排催產素激發試驗（oxytocin challenge test）",
+    "安排住院引產"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。不能再等。",
+    "錯。結果不改變處置。",
+    "錯。結果不改變處置。",
+    "**正確**。"
+   ],
+   "explain": "考點：足月＋FGR＋羊水少 → 生。"
+  },
+  {
+   "id": "ob-labor-induction-n01",
+   "type": "single",
+   "tag": "骨盆、胎位與 station",
+   "sec": 1,
+   "source": "自編",
+   "stem": "圖中哪一型骨盆，側壁往內收、坐骨棘突出，最難自然產？",
+   "options": [
+    "Android（心形）",
+    "Gynecoid（圓形）",
+    "Anthropoid（前後長）",
+    "四種都一樣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。最好生。",
+    "錯。多半可以生。",
+    "錯。"
+   ],
+   "explain": "考點：心形 = 男型。",
+   "img": [
+    {
+     "src": "figures/ob-labor-induction/w2-16.jpg",
+     "cap": "Williams Fig. 2-16"
+    }
+   ]
+  },
+  {
+   "id": "ob-labor-induction-n02",
+   "type": "single",
+   "tag": "骨盆、胎位與 station",
+   "sec": 1,
+   "source": "自編",
+   "stem": "內診量到對角徑 12 公分。產科徑大約多少？",
+   "options": [
+    "10–10.5 公分",
+    "12 公分",
+    "13.5 公分",
+    "8 公分"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。減 1.5–2。",
+    "錯。要減。",
+    "錯。是減不是加。",
+    "錯。減太多。"
+   ],
+   "explain": "考點：產科徑 = 對角徑 − 1.5～2。"
+  },
+  {
+   "id": "ob-labor-induction-n03",
+   "type": "single",
+   "tag": "產程：真假產痛與各期",
+   "sec": 2,
+   "source": "自編",
+   "stem": "看這條曲線：初產婦 6 小時只從 1.8 開到 2 公分，胎心音正常。最適當？",
+   "options": [
+    "支持、休息、再觀察",
+    "立刻剖腹",
+    "用真空吸引",
+    "用產鉗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。潛伏期本來就慢。",
+    "錯。潛伏期慢不是剖腹理由。",
+    "錯。還沒開全。",
+    "錯。還沒開全。"
+   ],
+   "explain": "考點：初產潛伏期 20 小時內都正常。",
+   "img": [
+    {
+     "src": "figures/ob-labor-induction/w22-9.jpg",
+     "cap": "Williams Fig. 22-9"
+    }
+   ]
+  },
+  {
+   "id": "ob-labor-induction-n04",
+   "type": "single",
+   "tag": "產程：真假產痛與各期",
+   "sec": 2,
+   "source": "自編",
+   "stem": "10 分鐘內 4 次收縮，每次（最高壓 − 基礎壓）是 55、50、50、55 mmHg。收縮夠嗎？",
+   "options": [
+    "夠，210 Montevideo units",
+    "不夠，55",
+    "不夠，4",
+    "無法計算"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。加起來 ≥ 200。",
+    "錯。要加總。",
+    "錯。那是次數。",
+    "錯。"
+   ],
+   "explain": "考點：全部加起來。"
+  },
+  {
+   "id": "ob-labor-induction-n05",
+   "type": "single",
+   "tag": "胎兒怎麼轉出來，胎盤怎麼出來",
+   "sec": 3,
+   "source": "自編",
+   "stem": "看圖的 3 到 4：頭從橫的變直的。這叫？",
+   "options": [
+    "內轉（internal rotation）",
+    "伸展（extension）",
+    "外轉（external rotation）",
+    "屈曲（flexion）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是 5。",
+    "錯。那是 6。",
+    "錯。那是 2。"
+   ],
+   "explain": "考點：出口前後寬，所以要轉。",
+   "img": [
+    {
+     "src": "figures/ob-labor-induction/w22-4.jpg",
+     "cap": "Williams Fig. 22-4"
+    }
+   ]
+  },
+  {
+   "id": "ob-labor-induction-n06",
+   "type": "single",
+   "tag": "胎兒怎麼轉出來，胎盤怎麼出來",
+   "sec": 3,
+   "source": "自編",
+   "stem": "胎兒出來 5 分鐘，胎盤還沒剝離。用力拉臍帶最怕？",
+   "options": [
+    "子宮外翻",
+    "會陰 1 度裂傷",
+    "胎便吸入",
+    "低血鈉"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：等剝離的徵象。"
+  },
+  {
+   "id": "ob-labor-induction-n07",
+   "type": "single",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "自編",
+   "stem": "4 度裂傷縫完後，哪個不該做？",
+   "options": [
+    "灌腸",
+    "軟便劑",
+    "冰敷",
+    "單次預防性抗生素"
+   ],
+   "answer": 0,
+   "why": [
+    "**不該做，正確**。會傷到縫線。",
+    "該做。",
+    "該做。",
+    "可以做。"
+   ],
+   "explain": "考點：軟便，不灌腸。"
+  },
+  {
+   "id": "ob-labor-induction-n08",
+   "type": "single",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "自編",
+   "stem": "41 週引產，Bishop 3 分，以前沒開過刀。第一步？",
+   "options": [
+    "Prostaglandin 或 Foley 球囊催熟",
+    "直接人工破水",
+    "直接剖腹",
+    "等到 43 週"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。頸口沒開，也怕臍帶脫垂。",
+    "錯。",
+    "錯。42 週前要生。"
+   ],
+   "explain": "考點：不成熟先催熟。"
+  },
+  {
+   "id": "ob-labor-induction-n09",
+   "type": "single",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "自編",
+   "stem": "高劑量 oxytocin 加大量 5% 葡萄糖水，產婦頭痛、抽搐，血壓 118/70。最先驗？",
+   "options": [
+    "血鈉",
+    "尿蛋白",
+    "血鎂",
+    "膽汁酸"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。水中毒。",
+    "可以驗，但血壓正常，先想低血鈉。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：oxytocin 像抗利尿激素。"
+  },
+  {
+   "id": "ob-labor-induction-c01",
+   "type": "case",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：引產",
+   "stem": "29 歲初產，41 週 3 天，胎兒頭位，NST 有反應。子宮頸閉合、變薄 20%、硬、偏後，station −3。",
+   "steps": [
+    {
+     "stem": "Bishop 幾分？",
+     "options": [
+      "0",
+      "3",
+      "5",
+      "8"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "每一項都是最低。"
+    },
+    {
+     "stem": "決定引產。先用什麼？",
+     "options": [
+      "Dinoprostone 陰道塞劑",
+      "人工破水",
+      "真空吸引",
+      "硫酸鎂"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。頸口沒開。",
+      "錯。",
+      "錯。會抑制收縮。"
+     ],
+     "explain": "先催熟。"
+    },
+    {
+     "stem": "塞劑放 3 小時後，10 分鐘收縮 7 次，出現晚期減速。第一步？",
+     "options": [
+      "把塞劑拉出來",
+      "加 oxytocin",
+      "再放一個",
+      "不理它"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。更糟。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "塞劑的好處就是可以拿掉。"
+    },
+    {
+     "stem": "收縮和胎心音恢復。隔天 Bishop 9 分，收縮很弱。下一步？",
+     "options": [
+      "Oxytocin，必要時人工破水",
+      "剖腹",
+      "再等一週",
+      "Terbutaline"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。會讓收縮停。"
+     ],
+     "explain": "成熟就用 oxytocin。"
+    }
+   ]
+  },
+  {
+   "id": "ob-labor-induction-f01",
+   "type": "flash",
+   "tag": "骨盆、胎位與 station",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Leopold 四步？",
+   "back": "**子宮底 → 兩側 → 恥骨上 → 骨盆深處**。"
+  },
+  {
+   "id": "ob-labor-induction-f02",
+   "type": "flash",
+   "tag": "產程：真假產痛與各期",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "三個產程各到哪裡？",
+   "back": "**開全 → 胎兒出來 → 胎盤出來**。"
+  },
+  {
+   "id": "ob-labor-induction-f03",
+   "type": "flash",
+   "tag": "胎兒怎麼轉出來，胎盤怎麼出來",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "生產的七個動作？",
+   "back": "**進入、下降、屈曲、內轉、伸展、外轉、娩出**。"
+  },
+  {
+   "id": "ob-labor-induction-f04",
+   "type": "flash",
+   "tag": "胎兒怎麼轉出來，胎盤怎麼出來",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "胎盤剝離的樣子？",
+   "back": "**一陣血、臍帶變長、子宮變圓變硬**。"
+  },
+  {
+   "id": "ob-labor-induction-f05",
+   "type": "flash",
+   "tag": "會陰裂傷與會陰切開",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "3a／3b／3c？",
+   "back": "外括約肌 **< 50%／> 50%／再加內括約肌**。"
+  },
+  {
+   "id": "ob-labor-induction-f06",
+   "type": "flash",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Bishop 五項？",
+   "back": "**開、薄、頭、軟、位**。"
+  },
+  {
+   "id": "ob-labor-induction-f07",
+   "type": "flash",
+   "tag": "Bishop score 與引產",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "剖腹過的人不能用什麼催熟？",
+   "back": "**Prostaglandin**（怕子宮破裂）。"
+  },
+  {
+   "id": "ob-labor-induction-f08",
+   "type": "flash",
+   "tag": "過期妊娠",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "過期是幾週？怎麼辦？",
+   "back": "**≥ 42 週，引產**。"
+  }
+ ]
+}
