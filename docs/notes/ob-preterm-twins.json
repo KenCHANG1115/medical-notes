@@ -1,0 +1,928 @@
+{
+  "id": "ob-preterm-twins",
+  "title": "Preterm Birth, PPROM & Twins：早產、破水、安胎與雙胞胎",
+  "title_en": "Preterm Labor, Prelabor Rupture of Membranes, Tocolysis, Chorioamnionitis and Multifetal Pregnancy",
+  "title_zh": "早產預防與安胎、早期破水、絨毛膜羊膜炎、雙胞胎分類與輸血症候群",
+  "specialty": "婦產科",
+  "sources": [
+    "Williams Obstetrics 26e - Ch.45 Preterm Birth (p.783–807)；Ch.48 Multifetal Pregnancy (p.838–857)；Ch.14 (p.254–256)；Ch.22 (p.426–427)",
+    "First Choice 醫學(六) 第1冊上 2025 - 第一篇 甲、F 早產與早期破水 (p.74–84) 11 題；甲、G 安胎 (p.85–88) 3 題；甲、H 雙胞胎妊娠 (p.89–96) 6 題",
+    "FDA - Makena 撤銷核准 (2023/4/6)：https://www.fda.gov/news-events/press-announcements/fda-commissioner-and-chief-scientist-announce-decision-withdraw-approval-makena",
+    "ACOG Committee Opinion No. 712: Intrapartum Management of Intraamniotic Infection (2017)；Clinical Practice Update: Criteria for Suspected Diagnosis of Intraamniotic Infection. Obstet Gynecol 2024;144:e17–e19"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "ob-abortion-ethics",
+      "name": "Abortion, Law & Ethics：流產、終止妊娠與法律倫理"
+    },
+    {
+      "id": "ob-fetal-monitoring",
+      "name": "Fetal Assessment & CTG：胎兒評估與胎心音監視"
+    },
+    {
+      "id": "ob-genetics-ultrasound",
+      "name": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 20 題｜最常考：**破水怎麼處理**、**雙胞胎輸血症候群**、**安胎藥**\n1. 不到 37 週，肚子痛或流水 → 先問三件事：**幾週？破水了嗎？有沒有感染？**\n2. **有感染 → 不等了**：抗生素＋生產\n3. **沒感染、不到 34 週** → 盡量爭取 **48 小時**，讓類固醇作用\n4. 安胎藥只是**買時間**，不會治好早產\n5. 雙胞胎先看**有幾個胎盤（絨毛膜）**：共用胎盤才會有輸血症候群\n6. 一胎羊水太多、一胎太少 → **TTTS**，26 週前用**雷射**"
+        }
+      ]
+    },
+    {
+      "title": "早產的原因與預防　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "名詞",
+            "定義"
+          ],
+          "rows": [
+            [
+              "**早產**",
+              "**37 週前**出生"
+            ],
+            [
+              "Late preterm",
+              "34 週到 36 週又 6 天，占**七成以上**"
+            ],
+            [
+              "LBW / VLBW / ELBW",
+              "出生體重 < 2500 / < 1500 / < 1000 公克（FC）"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 直接原因：**自發早產陣痛**最多，其次**早期破水**、醫師決定提早生、**多胞胎**\n- 最重要的危險因子：**以前早產過**，再發機會約 **3 倍**\n- 其他：感染、子宮頸短、子宮撐太大（雙胞胎、羊水過多）、抽菸、兩胎間隔太短\n- 子宮頸長度用**陰道超音波**量，16 週以後\n- **子宮頸閉鎖不全**：第二孕期、**不痛**、子宮頸自己開 → 下一胎 **12–14 週環紮**\n- **以前早產過＋子宮頸 < 25 mm＋未滿 24 週** → 可以**環紮**，也可以用陰道黃體素"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "情況",
+            "選擇"
+          ],
+          "rows": [
+            [
+              "第二孕期無痛開指、反覆流產的病史",
+              "**12–14 週預防性環紮**"
+            ],
+            [
+              "以前早產＋這胎子宮頸 < 25 mm（未滿 24 週）",
+              "**環紮**或陰道黃體素"
+            ],
+            [
+              "沒早產過，只是子宮頸短",
+              "**陰道黃體素**；環紮沒有好處"
+            ],
+            [
+              "中期內診就發現子宮頸開了",
+              "緊急環紮（先排除感染、宮縮）"
+            ],
+            [
+              "**宮縮中、破水、出血、感染**",
+              "**不能環紮**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w14-5.jpg",
+          "label": "Williams Fig. 14-5　正常的子宮頸",
+          "caption": "B：陰道超音波。箭頭是內口和外口，小三角是子宮頸管。",
+          "explain": "**【怎麼看】**B 圖從 internal os 到 external os，沿著小三角量，就是**子宮頸長度**。整條閉緊。\n**【考點】**A 圖從肚皮看，不夠準 → 做決定要用 **B 圖的陰道超音波**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w14-6.jpg",
+          "label": "Williams Fig. 14-6　子宮頸變短、漏斗狀",
+          "caption": "羊膜往子宮頸管裡凸出來。",
+          "explain": "**【怎麼看】**內口被撐開，羊膜像**漏斗**往下掉。剩下還閉著的那一小段，才是真正的長度。\n**【考點】**量漏斗**下面**那一段。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼環紮選在 12–14 週？**\n- 太早 → 很多流產是染色體異常，本來就留不住\n- 先做完第一孕期篩檢，確定胎兒沒問題\n- 太晚 → 子宮頸已經開了，成功率變低"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**17-OHPC（Makena）2023 年 4 月已被 FDA 撤銷核准**\n- 確認試驗（PROLONG）發現**不能減少早產**\n- FC 詳解寫「16 週開始合併 17-OHPC」是舊做法；現在談黃體素，指的是**陰道黃體素**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 20 週、開 3 公分、羊水流光、沒發燒 → FC 答**子宮頸閉鎖不全**；下一胎 **12–16 週環紮**（FC 104 年）\n- 22 週、以前 33 週早產、超音波子宮頸不到 1 公分 → **環紮**（FC 113 年）\n- **臥床**不能預防早產，還會增加血栓"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：FC 的子宮頸長度＋fFN 預測表",
+          "text": "- **> 3 公分**：早產風險低，不用管 fFN\n- **< 2 公分**：風險高，不用管 fFN\n- **2–3 公分**：加驗 **fFN**，**≥ 50 ng/mL** 是陽性 → 風險高\n- fFN 的價值在**陰性**：陰性 → 近期不太會生\n- ACOG 不建議用 fFN 篩檢**沒有症狀**的人"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.45 p.783–797；Ch.14 p.254–256（Fig. 14-5、14-6）；Ch.11 p.205–206"
+        },
+        {
+          "type": "source",
+          "book": "FDA",
+          "pages": "2023/4/6 撤銷 Makena（hydroxyprogesterone caproate）核准的公告"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "甲、F p.74–76；考題 p.80、83"
+        }
+      ]
+    },
+    {
+      "title": "早產陣痛與安胎　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 診斷早產陣痛：**規則宮縮＋子宮頸有變化**，或一來就已經開 **≥ 2 公分**\n- 只有宮縮、子宮頸沒變 → 早產**收縮**，不是早產陣痛\n- 安胎的目的：爭取 **48 小時** → 打類固醇、轉院\n- 過了 **34 週**，一般就不安胎了"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "24–34 週要生了，給什麼",
+            "劑量",
+            "為了什麼"
+          ],
+          "rows": [
+            [
+              "**類固醇**",
+              "**Betamethasone 12 mg** 肌注，隔 24 小時，共 **2 次**；或 dexamethasone 6 mg 每 12 小時，共 4 次",
+              "**肺成熟**；也減少腦出血、壞死性腸炎"
+            ],
+            [
+              "**硫酸鎂**（< 32 週）",
+              "6 g 靜脈推注，再 2 g/小時",
+              "**保護腦**，減少腦性麻痺"
+            ],
+            [
+              "**GBS 抗生素**",
+              "生產時給",
+              "預防新生兒感染"
+            ],
+            [
+              "安胎藥",
+              "見下表",
+              "買 48 小時"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "安胎藥",
+            "機轉",
+            "不能用在",
+            "副作用"
+          ],
+          "rows": [
+            [
+              "**Nifedipine**",
+              "鈣離子阻斷",
+              "低血壓、心衰竭",
+              "頭痛、低血壓；**和硫酸鎂一起用很危險**"
+            ],
+            [
+              "**Indomethacin**",
+              "擋前列腺素",
+              "**32 週以後**、腎功能差、潰瘍、出血傾向",
+              "**羊水變少、動脈導管提早關閉**"
+            ],
+            [
+              "**Ritodrine／terbutaline**",
+              "**β2 促效劑**",
+              "**心臟病**、控制不好的糖尿病、甲亢",
+              "**肺水腫**、心跳快、**高血糖、低血鉀**"
+            ],
+            [
+              "**Atosiban**",
+              "**擋催產素受體**",
+              "幾乎沒有",
+              "最少；較貴"
+            ],
+            [
+              "硫酸鎂",
+              "和鈣競爭",
+              "重症肌無力",
+              "反射消失、呼吸抑制；**不要連續用超過 5–7 天**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 β2 促效劑會肺水腫、血糖高、血鉀低？**\n- β2 讓身體**留住鹽和水**，心跳又快 → 水積在肺\n- 刺激肝臟放出**葡萄糖**\n- 把**鉀趕進細胞** → 血鉀變低\n- 雙胞胎、同時打類固醇、點滴給太多 → 更危險"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 indomethacin 不能用到 32 週以後？**\n- 胎兒的**動脈導管**靠前列腺素撐開\n- 越接近足月，導管對這種藥越敏感 → 提早關起來 → 右心受不了\n- 胎兒腎臟的血流也變少 → **尿少 → 羊水少**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **Atosiban**：構造像催產素（**oxytocin analogue**），作用是**擋住**它。105 年考機轉，選「催產素類似物」\n- **氣喘**的人用 β2 促效劑不是禁忌，但會胸悶、喘，容易混淆 → FC 選 **atosiban**；**CRP 高 → 加抗生素**（FC 104 年）\n- β2 促效劑的併發症：**肺水腫**；是**高**血糖，不是低血糖。104 年官方 A、D 都給分（收縮壓會上升，但平均血壓下降）\n- 沒破水、沒感染的早產陣痛 → 抗生素**不能**延長懷孕\n- RDS 的危險因子：早產、男嬰、白人；**產前類固醇是保護**（FC 106 年）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：類固醇的細節",
+          "text": "- **24–34 週**、7 天內可能生 → 打一個療程；23 週可以考慮\n- 來不及打完也要打第一針\n- 上次打完超過 **7 天**、還沒滿 34 週 → 可以考慮**再補一次**（rescue）\n- **34 週到 36 週又 6 天**：ACOG 說可以考慮；缺點是**新生兒低血糖**，所以各醫院做法不同"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.45 p.792、802–806（Table 45-9、45-10）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "甲、G p.85–87；考題 p.82、87–88"
+        }
+      ]
+    },
+    {
+      "title": "早期破水（PPROM）　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **PROM**：還沒陣痛就破水；**PPROM**：而且**不到 37 週**\n- 約一半在 **48 小時內**生，約九成在**一週內**生（FC）\n- 診斷先用**無菌鴨嘴**看：後穹窿有一灘水，或水從子宮頸流出來\n- 羊水 **pH 7.0–7.5**（陰道是 4.5–5.5）→ **石蕊試紙變藍**\n- 羊水抹片乾了 → **羊齒狀結晶**\n- **盡量不要用手內診** → 會提早生、增加感染"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "週數",
+            "處理"
+          ],
+          "rows": [
+            [
+              "**≥ 37 週**",
+              "**生**"
+            ],
+            [
+              "**34–36 週**",
+              "生，或和她討論後觀察；最晚到 37 週"
+            ],
+            [
+              "**24–33 週**",
+              "**觀察到 34 週**＋**類固醇**＋**抗生素 7 天**＋GBS 篩檢；**< 32 週**快生時加**硫酸鎂**"
+            ],
+            [
+              "**< 24 週**",
+              "個別討論，預後差"
+            ],
+            [
+              "**任何週數**：感染、胎盤剝離、胎兒窘迫",
+              "**馬上生**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "檢查",
+            "假陽性"
+          ],
+          "rows": [
+            [
+              "Nitrazine（pH）",
+              "**血、精液、細菌性陰道炎**"
+            ],
+            [
+              "Ferning",
+              "子宮頸黏液、手指印"
+            ],
+            [
+              "AmniSure（PAMG-1）、Actim PROM（IGFBP-1）",
+              "較少；仍要配合臨床"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼破水要給抗生素，沒破水的早產陣痛卻不用？**\n- 破水 → 細菌可以從陰道**往上爬** → 抗生素能延長懷孕、減少新生兒感染\n- 沒破水 → 膜還擋著，給抗生素**沒有好處**，孩子長大後腦性麻痺反而較多"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼破水後不太建議安胎？**\n- 宮縮可能就是**感染**的表現 → 壓住它，等於把警報關掉\n- 研究沒有看到寶寶受益，**絨毛膜羊膜炎反而增加**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 112 年：32 週又 5 天破水、沒感染 → 最**不**建議**安胎藥**\n- 103 年：30 週破水、肚子痛、子宮頸沒開 → 官方答案卻是**安胎**，理由是等類固醇作用。看題目給的選項：其他三個更不合理\n- **Amoxicillin-clavulanate 不要用** → 新生兒**壞死性腸炎**增加\n- 抗生素標準：**ampicillin＋erythromycin** 靜脈 48 小時 → 口服 **amoxicillin＋erythromycin** 5 天；可以用 azithromycin 代替 erythromycin"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.45 p.798–802（Table 45-9）；Ch.22 p.426–427"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "甲、F p.76–78；考題 p.80–84"
+        }
+      ]
+    },
+    {
+      "title": "絨毛膜羊膜炎　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 最重要的危險因子：**破水太久**、產程太長\n- 其他：一直內診、GBS、羊水有胎便\n- 懷疑的標準：**體溫 ≥ 39°C**；或 **38.0–38.9°C** 再加一項支持感染的線索（例如**白血球高、胎兒心跳快、子宮頸流膿**）\n- 治療：**抗生素＋生產**，兩件事都要做\n- 抗生素：**ampicillin 2 g 每 6 小時＋gentamicin 5 mg/kg 每天一次**；剖腹產再加 clindamycin 或 metronidazole\n- **不是剖腹產的理由** → 盡量**陰道生產**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼光靠抗生素不夠？**\n- 細菌住在羊水和胎膜裡，那裡**血流少** → 藥到不了\n- 感染的來源不拿掉，就不會好 → 所以要**生出來**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 34 週、破水、**38.6°C**、心跳 102、白血球 19,000 → **先給抗生素**（FC 110 年）。不是安胎、不是立刻剖腹\n- 只有白血球高 → 不能診斷：**懷孕和類固醇**都會讓白血球上升\n- 感染會增加新生兒**敗血症、腦性麻痺**，媽媽**產後出血**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.45 p.801"
+        },
+        {
+          "type": "source",
+          "book": "ACOG",
+          "pages": "Committee Opinion 712（2017）的懷疑標準；2024 年 Clinical Practice Update（144:e17–e19）沿用同樣的溫度"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "甲、F p.78–79；考題 p.81–82"
+        }
+      ]
+    },
+    {
+      "title": "雙胞胎：幾個胎盤、幾個羊膜　★ 1 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "受精後幾天分裂",
+            "結果",
+            "簡稱",
+            "超音波"
+          ],
+          "rows": [
+            [
+              "異卵（兩個卵）",
+              "雙絨毛膜、雙羊膜",
+              "**DCDA**",
+              "**λ 徵象**，膜厚 ≥ 2 mm"
+            ],
+            [
+              "同卵 **0–4 天**",
+              "雙絨毛膜、雙羊膜",
+              "**DCDA**",
+              "**λ 徵象**"
+            ],
+            [
+              "同卵 **4–8 天**（最多）",
+              "**單絨毛膜**、雙羊膜",
+              "**MCDA**",
+              "**T 徵象**，膜很薄"
+            ],
+            [
+              "同卵 **8–12 天**",
+              "單絨毛膜、單羊膜",
+              "**MCMA**",
+              "**中間沒有膜**"
+            ],
+            [
+              "同卵 **13 天以後**",
+              "連體嬰",
+              "",
+              "身體相連"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-1.jpg",
+          "label": "Williams Fig. 48-1　同卵雙胞胎：越晚分開，共用越多",
+          "caption": "A：0–4 天；B：4–8 天；C：8–12 天；D：13 天以後。",
+          "explain": "**【怎麼看】**看最下面一排。A：各有各的房子。B：**同一個胎盤**，中間還有一層薄膜。C：連膜都沒有。D：身體沒分開。\n**【考點】**先形成**絨毛膜**、再形成**羊膜**。分裂越晚，已經做好的東西就越要**共用**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-3.jpg",
+          "label": "Williams Fig. 48-3　λ 徵象（twin peak）→ 雙絨毛膜",
+          "caption": "胎盤組織伸進兩層膜中間。",
+          "explain": "**【怎麼看】**膜和胎盤相接的地方，有一個**三角形**，像 λ。\n**【考點】**三角形是**絨毛膜**塞進去的 → 兩個絨毛膜 → **不會有 TTTS**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-4.jpg",
+          "label": "Williams Fig. 48-4　T 徵象 → 單絨毛膜",
+          "caption": "膜很薄，直直接到胎盤上。",
+          "explain": "**【怎麼看】**膜和胎盤成**直角**，中間沒有三角形，像 T。\n**【考點】**只有兩層羊膜 → **單絨毛膜** → 16 週起每 **2 週**照一次超音波，找 TTTS。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-2.jpg",
+          "label": "Williams Fig. 48-2　第一孕期的雙胞胎",
+          "caption": "A：6 週 DCDA，中間很厚。B：8 週 MCDA，中間很薄。",
+          "explain": "**【怎麼看】**A 圖黃箭頭：兩個孕囊中間是**厚厚一層**。B 圖藍箭頭：只有一條**細線**。\n**【考點】**第一孕期判斷絨毛膜**最準**（約 98%），之後會越來越難。"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 同卵一定**同性別**（極少例外）；**性別不同 → 異卵 → 雙絨毛膜**\n- 同性別、只看到一個胎盤，**不能**確定是同卵（兩個胎盤可能黏在一起）\n- 會增加**異卵**雙胞胎：**年紀大**、媽媽家族史、生過多胎、身材高大、**排卵藥、試管嬰兒**\n- 同卵的機會各地都差不多，約 1/250；人工生殖會稍微增加"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼年紀大比較容易懷雙胞胎？**\n- 卵巢快用完了 → 身體把 **FSH** 調高\n- FSH 高 → 一個月可能**排兩顆卵** → 異卵雙胞胎"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 104 年的圖：中間只有**一條細線** → **MCDA**，是 **4–8 天**分裂，不是 1–3 天\n- 同一題：clomiphene 也會讓**同卵**增加一點，所以「同卵不受影響」是錯的\n- MCDA 的早產風險比 DCDA **高**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.48 p.838–843（Fig. 48-1 到 48-4、Table 48-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "甲、H p.89–90；考題 p.93–94"
+        }
+      ]
+    },
+    {
+      "title": "雙胞胎的併發症　★ 5 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "捐血者（donor）",
+            "受血者（recipient）"
+          ],
+          "rows": [
+            [
+              "血",
+              "**貧血**、血量少",
+              "**紅血球太多**、血量太多"
+            ],
+            [
+              "尿和羊水",
+              "尿少 → **羊水過少**（< 2 公分），被卡在角落（**stuck twin**）",
+              "尿多 → **羊水過多**（> 8 公分）"
+            ],
+            [
+              "體型",
+              "小",
+              "大"
+            ],
+            [
+              "最怕",
+              "生長遲滯、腎功能差",
+              "**心臟衰竭、水腫**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **TTTS 只發生在單絨毛膜**，約占 10–15%\n- 原因：胎盤深處的**動脈接靜脈（AV）**，血只往一個方向流\n- **動脈接動脈（AA）**能平衡 → 有**保護**作用\n- 診斷要兩件事：**單絨毛膜**＋**一邊最深 > 8 公分、一邊 < 2 公分**\n- **體重差多少不是診斷標準**\n- **第 II–IV 期、26 週前** → **胎兒鏡雷射**，把相通的血管燒掉"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Quintero 分期",
+            "看到什麼",
+            "記法"
+          ],
+          "rows": [
+            [
+              "I",
+              "羊水一多一少，捐血者膀胱**還看得到**",
+              "水"
+            ],
+            [
+              "II",
+              "捐血者**膀胱看不到**",
+              "膀胱"
+            ],
+            [
+              "III",
+              "**杜卜勒異常**",
+              "血流"
+            ],
+            [
+              "IV",
+              "**腹水或水腫**",
+              "水腫"
+            ],
+            [
+              "V",
+              "一胎**死亡**",
+              "死亡"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-11.jpg",
+          "label": "Williams Fig. 48-11　TTTS 的血管相通",
+          "caption": "AA 動脈接動脈、AV 動脈接靜脈、VV 靜脈接靜脈。",
+          "explain": "**【怎麼看】**左邊小的是捐血者，被薄膜**包緊**。右邊大的是受血者。黑色箭頭：血在胎盤深處**從左流到右**。\n**【考點】**造成 TTTS 的是 **AV**；AA 反而保護。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-12.jpg",
+          "label": "Williams Fig. 48-12　TTTS 的超音波",
+          "caption": "A：捐血者被膜包住。B：受血者羊水過多。C：第 II 期，膀胱沒有尿。",
+          "explain": "**【怎麼看】**A：胎兒周圍幾乎**沒有黑色**的水。B：一大片黑色，最深超過 10 公分。C：彩色的是膀胱兩旁的動脈，中間**看不到**黑色的膀胱。\n**【考點】**C 沒有膀胱 → **第 II 期**以上 → 雷射。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "其他併發症",
+            "重點"
+          ],
+          "rows": [
+            [
+              "**TAPS**",
+              "一胎貧血、一胎紅血球過多，但**羊水正常**；用 **MCA 流速**診斷：捐 > 1.5 MoM、受 < 1.0 MoM；雷射後也會發生"
+            ],
+            [
+              "**TRAP**",
+              "一胎**沒有心臟**，靠另一胎打血 → 正常那胎**心臟衰竭** → 射頻燒掉臍帶血流"
+            ],
+            [
+              "**選擇性 FGR**",
+              "共用胎盤但分得不平均；看小的那胎**臍動脈**"
+            ],
+            [
+              "**單羊膜**",
+              "**臍帶打結** → 24–28 週起密集監測 → **32–34 週剖腹產**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-7.jpg",
+          "label": "Williams Fig. 48-7　單羊膜雙胞胎：臍帶打結",
+          "caption": "同一個羊膜腔，兩條臍帶纏在一起。",
+          "explain": "**【怎麼看】**一個胎盤伸出**兩條臍帶**，中間扭成一團結。\n**【考點】**中間沒有膜擋著才會這樣 → **MCMA**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼一胎死了，另一胎會受傷？**\n- 單絨毛膜 → 血管相通。死掉的那胎**血壓掉到零**\n- 活的那胎，血**倒灌**過去 → 瞬間低血壓 → **腦缺血**\n- 這發生在死亡的**當下** → 馬上剖腹產也來不及救腦\n- 雙絨毛膜各有胎盤 → 影響小很多"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 單一胎兒死亡，影響另一胎的是：**週數、死因、絨毛膜性**；**和媽媽年齡無關**（FC 109 年）\n- 捐血者是**失血性**貧血，不是溶血（FC 109 年）\n- 「體重差 30% 就能診斷 TTTS」→ 錯（FC 104 年）\n- 20 週、羊水一多一無、臍動脈倒流 → 至少**第 III 期** → **雷射**，比放羊水好（FC 104 年）\n- 第一孕期一胎消失（vanishing twin）→ 另一胎多半沒事，但會讓**唐氏症篩檢和 NIPT 不準**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.48 p.844–853（Fig. 48-7、48-11、48-12）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "甲、H p.90–91；考題 p.92–96"
+        }
+      ]
+    },
+    {
+      "title": "雙胞胎的產檢與生產",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "DCDA",
+            "MCDA",
+            "MCMA"
+          ],
+          "rows": [
+            [
+              "超音波",
+              "每 4 週",
+              "**16 週起每 2 週**",
+              "每 2 週，24–28 週起常住院監測"
+            ],
+            [
+              "沒有併發症時的生產週數",
+              "**38 週**",
+              "**34 到 37 週又 6 天**",
+              "**32–34 週**"
+            ],
+            [
+              "生產方式",
+              "第一胎頭在下 → 可以陰道生",
+              "同左",
+              "**剖腹產**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 媽媽風險增加：**子癇前症**、貧血、妊娠糖尿病、產後出血、肺水腫\n- **低劑量阿斯匹靈**：12–28 週開始，預防子癇前症\n- **臥床、預防性安胎、17-OHPC、預防性環紮**都不能減少雙胞胎早產\n- **頭–頭** → 陰道生；第一胎**不是頭** → 多半剖腹\n- 頭–非頭 → 看醫師經驗，可以剖腹，也可以第二胎**臀位拉出**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/w48-17.jpg",
+          "label": "Williams Fig. 48-17　子宮內轉胎位（internal podalic version）",
+          "caption": "手伸進子宮，抓住第二胎的腳往下拉。",
+          "explain": "**【怎麼看】**第一胎生出來後，手進到子宮抓住第二胎的**兩隻腳**，拉成臀位生出來。\n**【考點】**只用在**雙胞胎的第二胎**。"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.48 p.853–857"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 110 年）：34 週，破水 3 小時，38.6°C，心跳 102，白血球 19,000，頭位",
+          "text": "1. 破水了嗎？→ 測試陽性、羊水少 → **PPROM**\n2. 有感染嗎？→ **發燒**、白血球很高 → 懷疑**絨毛膜羊膜炎**\n3. 感染 → 不能安胎，也不用等類固醇\n4. 要剖腹嗎？→ 胎心音良好、頭位 → **沒有理由**，催生就好\n5. 先做：**抗生素**，接著安排生產"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 104 年）：雙胞胎 20 週，A 532 g 羊水過多，B 417 g 沒有羊水，臍動脈倒流",
+          "text": "1. 一多一少 → **TTTS**；B 是捐血者\n2. 分期：杜卜勒異常 → 至少**第 III 期**\n3. 週數：**26 週前**\n4. 四個選項裡，只有一個解決**原因**（血管相通）→ **雷射**\n5. 放羊水、打通膜、灌水 → 都只是處理**結果**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：29 週，規則宮縮，子宮頸從 1 公分變 3 公分，膜沒破，沒發燒。她有二尖瓣狹窄",
+          "text": "1. 宮縮＋子宮頸有變化 → **真的早產陣痛**\n2. 目標 → 爭取 48 小時：**betamethasone 12 mg 兩針**\n3. < 32 週，快要生 → **硫酸鎂**護腦\n4. 選安胎藥：心臟病 → **不能用 ritodrine**；用了硫酸鎂 → **nifedipine 要小心**\n5. 剩下：**atosiban**，或 **indomethacin**（還沒到 32 週，用 48 小時以內）\n6. 別忘了：**GBS** 篩檢、通知新生兒科、必要時轉院"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.45 p.798–806；Ch.48 p.848–849"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "考題 p.81、96"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊上原頁影像核對；題號為本篇重編。來源：甲、F 早產與破水 11 題、甲、G 安胎 3 題、甲、H 雙胞胎 6 題（其中 5 題也印在「孕期生理」一章，只收在這裡）。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "早產的原因與預防（§早產的原因與預防）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/fc-cervix.png",
+          "label": "FC 113 年第一次 醫學(六) 第 35 題附圖",
+          "caption": "22 週的子宮頸超音波（矢狀面）。",
+          "explain": "**【怎麼看】**左上和中間黑色的是羊水，往子宮頸裡凸。兩個小十字之間，就是**剩下還閉著的長度**，非常短。\n**【考點】**以前早產＋子宮頸極短＋未滿 24 週 → **環紮**。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：一位 31 歲懷孕 22 週 G2P1 的孕婦，來產檢時超音波檢查發現如附圖。她前一胎於懷孕 33 週時自發性早產（spontaneous preterm），依她目前的狀況，下列何者是最適合的處置？（A 子宮頸環紮術（cerclage placement） B 每天給與 aspirin 81 mg C 給與陰道黃體素（vaginal progesterone） D 給與安胎藥物）（FC 113 年）",
+          "text": "**答：(A)。** 早產史＋子宮頸 < 25 mm；這題極短，選環紮。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：30 歲女性，懷孕 20 週，因疑似破水被緊急送到產房，生命徵象穩定，沒有發燒。超音波檢查發現胎兒心跳約每分鐘 120 下，胎位為頭位，但羊水指數（AFI: amnionic fluid index）為 0，內診時，發現子宮頸已擴張為 3 公分，且已明顯變薄，並持續有羊水流出，但沒有出血的情形。最可能的診斷為：（A 前置胎盤 B 胎盤早期剝離 C 子宮頸閉鎖不全 D 絨毛膜羊膜炎（chorioamnionitis））（FC 104 年）",
+          "text": "**答：(C)。** 第二孕期、沒出血、沒發燒、子宮頸自己開。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：承上題，若以後再次懷孕時，應如何避免再次發生同樣情形？（A 在還沒懷孕前，先接受子宮頸環紮手術 B 於懷孕 12~16 週時，接受子宮頸環紮手術 C 無須任何處置，因為上述情形為偶發事件，不會再發生 D 懷孕時，多臥床休息即可，不須任何安胎治療）（FC 104 年）",
+          "text": "**答：(B)。** 現在多寫 12–14 週。"
+        },
+        {
+          "type": "heading",
+          "text": "早產陣痛與安胎（§早產陣痛與安胎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：下列何者並非新生兒呼吸窘迫（neonatal respiratory distress syndrome）的危險因子之一？（A 新生兒性別為男性（male gender） B 母親於產前有使用類固醇藥物（glucocorticoids） C 早產 D 新生兒種族為白人（white race））（FC 106 年）",
+          "text": "**答：(B)。** 產前類固醇是保護因子。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：為避免早產兒於出生後發生玻璃腺樣病（hyaline membrane disease），可於產前給予孕婦下列何種藥物？（A aspirin B glucocorticoids C magnesium sulfate D thyrotropin）（FC 105 年）",
+          "text": "**答：(B)。** 玻璃膜病就是 RDS；硫酸鎂保護的是腦。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：Atosiban 屬於何種機轉的安胎藥物？（A 前列腺素抑制劑（prostaglandin inhibitor） B 鈣通道阻斷劑（calcium-channel blocker） C 催產素類似物（oxytocin analog） D 腎上腺素接受器促效藥（β-adrenergic receptor agonist））（FC 105 年）",
+          "text": "**答：(C)。** 長得像催產素，佔住受體卻不作用。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：下列何者為使用 beta-adrenergic agonist 安胎之可能併發症？（A pulmonary edema B hypoglycemia C deep vein thrombosis D hypertension）（FC 104 年）",
+          "text": "**答：(A) 或 (D) 或 (A)(D)。** 核心答案是肺水腫；收縮壓會上升，所以 D 也給分。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：一位 30 歲之初產婦懷孕 30 週時因下腹痛住院，胎心音監視器顯示胎心跳變異性正常，心跳速度正常，子宮每 4~6 分鐘收縮一次。最近幾年她曾有多次氣喘發作。結婚之後因多囊性卵巢 2 年不孕，經藥物治療（metformin），才得以懷孕。住院抽血檢查發現有輕度白血球數目增加，CRP 值顯著升高，下列何種處理方式最恰當？（A 給予 beta-adrenergic agonist B 給予 beta-adrenergic agonist 及抗生素 C 給予 atosiban（an oxytocin competitive antagonist） D 給予 atosiban（an oxytocin competitive antagonist）及抗生素）（FC 104 年）",
+          "text": "**答：(D)。** 氣喘選副作用少的 atosiban；CRP 高要找感染、給抗生素。"
+        },
+        {
+          "type": "heading",
+          "text": "早期破水（§早期破水）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：32 歲月經 28 天週期規則的單胞胎初孕婦，於妊娠 32 週 5 日因早產性羊膜早破（preterm premature rupture of membranes），未出現羊膜腔內感染（intra-amniotic infection）住院，最不建議下列那一種治療？（A 乙型鏈球菌預防性（group B streptococcal prophylaxis）治療 B 宮縮抑制劑（tocolytics）治療 C 皮質類固醇（corticosteroid）治療 D 抗生素（antimicrobials）治療）（FC 112 年）",
+          "text": "**答：(B)。** 沒有好處，還可能掩蓋感染。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：羊水的酸鹼值（pH）最常介於那個酸鹼值（pH）區段？（A 4.5~5.5 B 5.6~6.5 C 7.0~7.5 D 8.0~8.5）（FC 109 年）",
+          "text": "**答：(C)。** 4.5–5.5 是陰道的 pH。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：33 歲女性，G1P0，目前懷孕 30 週，因突發性大量陰道水樣液體流出及腹部疼痛至產房檢查。孕婦意識清醒，血壓 130/80 mmHg，耳溫 37℃，胎心音每分鐘 130 下，超音波檢查發現羊水指數（AFI: amniotic fluid index）為 2，無前置胎盤，最可能的診斷為：（A 泌尿道感染合併尿失禁 B 早產早期破水 C 胎盤早期剝離 D 陰道感染）（FC 103 年）",
+          "text": "**答：(B)。** 突然大量流水＋羊水指數很低。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：承上題，若內診發現子宮頸未開，下列何者為最佳？（A 立即安排安胎治療 B 若胎位不正，立即安排緊急剖腹產手術 C 順其自然，不作任何處置 D 若為頭位，嘗試自然生產）（FC 103 年）",
+          "text": "**答：(A)。** 30 週、沒感染：爭取類固醇作用的時間。"
+        },
+        {
+          "type": "heading",
+          "text": "絨毛膜羊膜炎（§絨毛膜羊膜炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：下列那一項是導致絨毛膜羊膜炎（chorioamnionitis）最主要的原因？（A 母親抽菸（maternal smoking） B 破水時間延長（prolonged rupture of membranes） C 母體免疫抑制（maternal immunosuppression） D 合併妊娠糖尿病（pregnancy complicated by gestational diabetes））（FC 111 年）",
+          "text": "**答：(B)。** 破水越久，細菌越有時間往上爬。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：32 歲 G1P0 孕婦，妊娠 34 週因規律性下腹陣痛，前來產房就診。孕婦主訴 3 小時前有大量清澈液體自陰道流出。產房檢查胎心搏呈現良好反應（reactive），子宮每 4 分鐘規律收縮；內診檢查子宮頸未開，破水測試呈陽性反應；超音波檢查呈羊水稀少（oligohydramnios）現象，胎兒預估體重 2,560 公克，胎兒呈頭位產式。孕婦體溫 38.6℃，心搏率 102 bpm，血壓 112/68 mmHg。血液檢驗，WBC 19,000/mm³。接下來最適當處置為：（A 給與促胎兒肺成熟劑（betamethasone）治療 B 給與子宮鬆弛劑（tocolytic agents）治療 C 給與抗生素（antibiotics）治療 D 立即剖腹生產）（FC 110 年）",
+          "text": "**答：(C)。** 發燒＋白血球高 → 感染；抗生素後催生。"
+        },
+        {
+          "type": "heading",
+          "text": "雙胞胎的分類（§雙胞胎：幾個胎盤、幾個羊膜）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-preterm-twins/fc-twin.png",
+          "label": "FC 104 年第二次 醫學(六) 第 52 題附圖",
+          "caption": "10 週的雙胞胎超音波。",
+          "explain": "**【怎麼看】**上下各有一個胎兒，中間只有**一條細線**，接到子宮壁的地方**沒有三角形**。\n**【考點】**T 徵象 → **單絨毛膜雙羊膜** → 4–8 天分裂。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：美莉 37 歲，結婚 4 年都沒有避孕，2 年前自然流產過一次，就沒有再懷孕過。美莉與先生一直很想生個小孩，於是來到婦產科求診，先生的精液檢查，數量和活動力都正常，但美莉的月經一直不是很規則，於是醫師先給她 clomiphene 來誘導排卵，從經期的第 5 天開始吃，每天一顆（50 mg）連續 5 天，結果美莉這次順利懷孕了，她 10 週回來做產檢時的超音波顯示如下圖。下列敘述何者正確？（A 此張超音波顯示為同卵雙胞胎，胚胎在受精後第 1 至第 3 天間分裂 B 使用 clomiphene 誘導排卵會使排卵增加，因此異卵雙胞胎的發生率會上升，但同卵雙胞胎的機率不受影響 C 37 歲婦女懷雙胞胎的機率會比 20 歲年輕女性來的高 D 單絨毛膜雙羊膜雙胞胎（monochorionic-diamnionic twins）的早產風險會比雙絨毛膜雙羊膜雙胞胎（dichorionic-diamnionic twins）低）（FC 104 年）",
+          "text": "**答：(C)。** 年紀大 → FSH 高 → 容易排兩顆卵。"
+        },
+        {
+          "type": "heading",
+          "text": "雙胞胎的併發症（§雙胞胎的併發症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：導致雙胞胎輸血症（Twin-Twin Transfusion Syndrome, TTTS）的最主要胎盤血管異常為：（A 帆狀臍帶插入（velamentous cord insertion） B 臍動脈－臍動脈吻合（arterioarterial anastomosis） C 臍靜脈－臍靜脈吻合（venovenous anastomosis） D 臍動脈－臍靜脈吻合（arteriovenous anastomosis））（FC 111 年）",
+          "text": "**答：(D)。** AV 是單行道；AA 有保護作用。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：雙胞胎妊娠合併子宮內單一胎兒死亡（twins with death of one fetus）狀況時；下列何者不是影響存活胎兒罹病狀況（morbidity）發生與否或嚴重度的因素？（A 死胎發生胎兒死亡的懷孕週數 B 導致死胎之胎兒死亡的原因 C 孕婦年齡 D 雙胞胎之絨毛膜性（chorionicity））（FC 109 年）",
+          "text": "**答：(C)。** 最重要的是絨毛膜性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：妊娠 28 週的雙胞胎，常規超音波檢查發現，雙胞胎 A 預估體重 1,200 公克，雙胞胎 B 預估體重 750 公克；雙胞胎 A 為羊水過多（polyhydramnios），雙胞胎 B 則為羊水稀少（oligohydramnios）。關於此一雙胞胎妊娠的超音波影像敘述，下列何者正確？（A 雙胞胎之捐贈者（donor twin）發生羊水過多的機率高於雙胞胎之受贈者（recipient twin） B 雙胞胎之捐贈者往往會發生溶血性貧血症（hemolytic anemia） C 雙胞胎之捐贈者往往會發生紅血球增多症（polycythemia） D 超音波可觀察出雙胞胎之捐贈者與雙胞胎之受贈者之間的表徵（phenotype）差異）（FC 109 年）",
+          "text": "**答：(D)。** 體型、羊水、膀胱都看得出來。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：美莉產檢時超音波發現，此雙胞胎有兩個羊膜腔，但共用一個胎盤，會有發生雙胞胎間輸血症候群（twin-to-twin transfusion syndrome）的風險，關於雙胞胎間輸血症候群（TTTS），下列敘述何者錯誤？（A TTTS 發生原因目前認為和共用胎盤，且兩個胎兒間的血管相通（vascular anastomosis）造成血流不平衡有關 B recipient 的血液容積增加，會造成羊水過多，嚴重時會有心臟衰竭的現象 C donor 的血液供給 recipient，造成 donor 的血液容積下降，胎兒腎臟灌流（renal perfusion）下降，所以尿量變少，會使羊水過少（oligohydramnios），嚴重時超音波下 donor 膀胱會看不到，且常被推擠至一角落（stuck twin） D 美莉的兩個雙胞胎間如果體重差異超過 30%，就可診斷為 TTTS）（FC 104 年）",
+          "text": "**答：(D)。** 看的是羊水，不是體重。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：美莉 20 週產檢時，發現 twin A 預估體重 532 g 且羊水過多，twin B 417 g 且沒有羊水，twin B 的臍動脈杜普勒波形測量已有舒張期逆流情形（reverse end-diastolic flow），美莉和先生希望能積極救兩個胎兒，目前文獻對於早期嚴重性 TTTS，下列那一種治療較佳？（A 利用胎兒鏡做雷射治療（laser ablation of vascular anastomoses） B 將羊水過多的放水（amnioreduction of the recipient） C 將兩個胎兒間的羊膜打通（septostomy） D 灌水到沒有羊水的胎兒內（amnio infusion of the donor））（FC 104 年）",
+          "text": "**答：(A)。** 只有雷射處理得到原因。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "第二孕期無痛開指",
+              "**閉鎖不全 → 下胎 12–14 週環紮**"
+            ],
+            [
+              "早產史＋子宮頸 < 25 mm",
+              "**環紮或陰道黃體素**"
+            ],
+            [
+              "24–34 週快生",
+              "**Betamethasone 12 mg × 2**"
+            ],
+            [
+              "< 32 週快生",
+              "**加硫酸鎂護腦**"
+            ],
+            [
+              "安胎藥＋肺水腫、高血糖、低血鉀",
+              "**β2 促效劑**"
+            ],
+            [
+              "安胎藥＋羊水少、導管關閉",
+              "**Indomethacin**"
+            ],
+            [
+              "心臟病或氣喘要安胎",
+              "**Atosiban**"
+            ],
+            [
+              "試紙變藍、羊齒結晶",
+              "**破水**"
+            ],
+            [
+              "破水 < 34 週、沒感染",
+              "**觀察＋類固醇＋抗生素**"
+            ],
+            [
+              "破水＋發燒",
+              "**抗生素＋生產**"
+            ],
+            [
+              "λ 徵象／T 徵象",
+              "**雙絨毛膜／單絨毛膜**"
+            ],
+            [
+              "4–8 天分裂",
+              "**MCDA**"
+            ],
+            [
+              "羊水一邊 > 8、一邊 < 2 公分",
+              "**TTTS**"
+            ],
+            [
+              "捐血者看不到膀胱",
+              "**第 II 期 → 雷射**"
+            ],
+            [
+              "羊水正常、MCA 流速一高一低",
+              "**TAPS**"
+            ],
+            [
+              "中間沒有膜",
+              "**臍帶打結；32–34 週剖腹**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
