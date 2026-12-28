@@ -1,0 +1,1047 @@
+{
+ "id": "ob-genetics-ultrasound",
+ "note": "ob-genetics-ultrasound",
+ "title": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-genetics-ultrasound-fc1",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "30 歲懷孕 16 週婦女，接受唐氏症母血篩檢，檢測結果唐氏症預估機率為 1：820，母血 α- 胎兒蛋白（AFP）值為中位值（multiples of median, MoM）之 3.8 倍，下一步最合理的做法是：",
+   "options": [
+    "接受羊膜穿刺檢驗胎兒染色體",
+    "接受詳細胎兒超音波檢查",
+    "接受婦女骨盆腔超音波檢查以排除卵巢腫瘤",
+    "重複唐氏症母血篩檢以確認檢驗結果"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。1:820 是低風險。",
+    "**正確**。",
+    "錯。先看胎兒。",
+    "錯。重做不會變準。"
+   ],
+   "explain": "考點：AFP ≥ 2.5 MoM → 找脊柱裂、腹壁缺損。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc2",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "一位 30 歲孕婦妊娠 12 週，產檢時超音波發現胎兒頸部透明帶厚度 3.3 mm，下列敘述何者正確？",
+   "options": [
+    "胎兒預後極差，建議立即終止妊娠",
+    "胎兒可能有染色體異常，以 Down syndrome 最常見",
+    "胎兒患有先天性心臟病的機率高達 15%",
+    "如孕婦懷孕 16 週時羊膜穿刺術的染色體報告正常，則正常產檢即可"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。還沒確診。",
+    "**正確**。",
+    "錯。沒有這麼高。",
+    "錯。還要做詳細超音波和心臟超音波。"
+   ],
+   "explain": "考點：NT ≥ 3 mm = 增厚。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc3",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "28 歲女性懷孕 18 週，接受第二孕期母血唐氏症篩檢，結果顯示胎兒得唐氏症的機率是 1/30，孕婦要求進行人工流產，下列處置何者最適宜？",
+   "options": [
+    "符合優生保健法規定，依照病人要求，安排人工流產",
+    "說明母血唐氏症篩檢為風險評估，建議羊膜穿刺確認胎兒是否為唐氏症",
+    "考量篩檢準確度，應再進行一次母血唐氏症篩檢",
+    "安排高層次超音波，來確認胎兒是否為唐氏症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。還沒確診。",
+    "**正確**。",
+    "錯。還是篩檢。",
+    "錯。超音波不能確診。"
+   ],
+   "explain": "考點：1/30 = 30 個裡面 29 個正常。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc4",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "母血中胎兒游離性基因（cell-free fetal DNA）篩檢，無法檢驗出下列何種胎兒異常？",
+   "options": [
+    "基因單點突變（point mutation）",
+    "染色體三倍體症（trisomy）",
+    "性染色體數目異常",
+    "染色體微小片段缺失（microdeletion）"
+   ],
+   "answer": 0,
+   "why": [
+    "**驗不出（本題答案）**。",
+    "可以驗。最主要的用途。",
+    "可以驗。",
+    "題目當作可以驗；ACOG 目前不建議常規使用。"
+   ],
+   "explain": "考點：NIPT 看的是「數量」。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc5",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "28 歲孕婦，G1P0，無家族病史，目前懷孕 12 週，經與婦產科醫師諮詢後，決定接受第一孕期母血唐氏症篩檢（first-trimester maternal serum Down screen），因而接受抽血檢驗及超音波檢查。下列何者不是第一孕期母血唐氏症篩檢所包含之項目？",
+   "options": [
+    "Human chorionic gonadotropin (hCG) or free β-hCG (free β-subunit hCG)",
+    "Nuchal translucency (NT)",
+    "Unconjugated estriol (uE3)",
+    "Pregnancy-associated plasma protein-A (PAPP-A)"
+   ],
+   "answer": 2,
+   "why": [
+    "有。",
+    "有。",
+    "**沒有（本題答案）**。第二孕期四指標才有。",
+    "有。"
+   ],
+   "explain": "考點：第一孕期 = NT ＋ hCG ＋ PAPP-A。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc6",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "第一孕期唐氏症及其他非整倍體（aneuploidy）染色體異常，最常用的篩檢策略為超音波檢查及母血血清分析，下列檢查何者不屬之？",
+   "options": [
+    "頸部透明帶厚度（nuchal translucency）檢測",
+    "母血胎兒甲型蛋白（maternal serum AFP）",
+    "人類絨毛膜性腺激素（human chorionic gonadotropin）",
+    "懷孕相關蛋白 A（pegnancy-associated protein A）"
+   ],
+   "answer": 1,
+   "why": [
+    "有。",
+    "**沒有（本題答案）**。第二孕期才驗。",
+    "有。",
+    "有。"
+   ],
+   "explain": "考點：AFP、uE3 都是第二孕期。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc7",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "40 歲孕婦，G5P2AA2，再婚後意外懷孕。本次懷孕尚未接受過任何產檢，無家族病史，過去兩胎皆正常。目前妊娠 22 週，至門診接受超音波檢查，由於該孕婦此胎並未接受羊膜穿刺及頸部透明帶母血唐氏症篩檢，對於生出唐氏症寶寶相當焦慮。下列何者不是唐氏症產前超音波之特色指標（sonographic markers）？",
+   "options": [
+    "echogenic bowel",
+    "nuchal skinfold thickening",
+    "short humerus",
+    "short tibia"
+   ],
+   "answer": 3,
+   "why": [
+    "是。腸子和骨頭一樣亮。",
+    "是。≥ 6 mm。",
+    "是。",
+    "**不是（本題答案）**。短的是肱骨和股骨。"
+   ],
+   "explain": "考點：短 humerus、短 femur。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc8",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "41 歲孕婦，G4P2AA1，接受檢查，結果如下圖，正在測量的名稱（雙十字之間）為何？",
+   "options": [
+    "BPD（biparietal diameter）",
+    "CRL（crown-rump length）",
+    "FL（femur length）",
+    "NT（nuchal translucency）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。量頭的寬度。",
+    "錯。十字會在頭頂和屁股。",
+    "錯。沒有長骨。",
+    "**正確**。"
+   ],
+   "explain": "考點：頸後的黑縫。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-104-2-q50.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc9",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "承上題，最常施行上述檢查的妊娠週數為何？",
+   "options": [
+    "11~14 週",
+    "26~28 週",
+    "31~13 週",
+    "36~38 週"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：NT 只在 11–14 週量。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-104-2-q50.jpg",
+     "cap": "承上題的圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc10",
+   "type": "single",
+   "tag": "侵入性診斷",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "關於絨毛膜取樣，下列敘述何者錯誤？",
+   "options": [
+    "夫妻如有家族遺傳性疾病者，選擇絨毛膜取樣，可較早得到診斷",
+    "可經由陰道或腹部執行",
+    "術後總流產率較羊膜穿刺高，但去除自然流產因素後，兩者術後的流產率相當",
+    "懷孕 10 週之前施行絨毛膜穿刺，有較高之準確率及較低之併發症"
+   ],
+   "answer": 3,
+   "why": [
+    "對。",
+    "對。",
+    "對。早期本來就容易流產。",
+    "**錯誤（本題答案）**。會造成肢體缺損。"
+   ],
+   "explain": "考點：CVS 在 10–13 週做。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc11",
+   "type": "single",
+   "tag": "三染色體、透納氏症",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "關於唐氏症（Down syndrome; trisomy 21）敘述，下列何者錯誤？",
+   "options": [
+    "一種致死性三合體症（lethal trisomy）",
+    "75% 發生於減數分裂第一期（meiosis I）",
+    "發生率與母親懷孕年齡有相關",
+    "是最常見智能障礙原因"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。平均可活到 55–60 歲。",
+    "對。",
+    "對。",
+    "對。"
+   ],
+   "explain": "考點：最常見的非致死性三染色體。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc12",
+   "type": "single",
+   "tag": "三染色體、透納氏症",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "Trisomy 13（Patau syndrome）不會合併下列何種異常？",
+   "options": [
+    "唇顎裂（cleft lip/palate）",
+    "臍膨出（omphalocele）",
+    "大頭畸形（macrocephaly）",
+    "橈骨發育不良（radial bone aplasia）"
+   ],
+   "answer": 2,
+   "why": [
+    "會。",
+    "會。",
+    "**不會（本題答案）**。是小頭。",
+    "會。"
+   ],
+   "explain": "考點：前腦無裂、唇顎裂、多指、小頭。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc14",
+   "type": "single",
+   "tag": "單基因病",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "有關脊髓性肌肉萎縮症（spinal muscular atrophy, SMA）的敘述，下列何者正確？",
+   "options": [
+    "大多數患者是由染色體 5q13.2 上 survival motor neuron（SMN1）基因突變所造成",
+    "多數患有此疾病的胎兒在第三孕期時會胎死腹中",
+    "因其發生率低，若孕婦有肌肉無力症狀才建議檢驗",
+    "胎兒患有此疾病，超音波下特徵為股骨（femoral length）過短"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。多數出生後才發病。",
+    "錯。帶因者沒有症狀。",
+    "錯。骨頭是正常的。"
+   ],
+   "explain": "考點：體染色體隱性，SMN1。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc15",
+   "type": "single",
+   "tag": "單基因病",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "關於 X 染色體脆折症（fragile X syndrome）的敘述，下列何者錯誤？",
+   "options": [
+    "發病原因為 FMR1（fragile-X mental retardation）基因發生突變，位於 Xq27",
+    "造成突變的原因為基因出現三核甘酸 CGG 重複（trinucleotide repeat）次數有異常擴增的現象",
+    "CGG 重複（trinucleotide repeat）次數達 44 次即會出現智能障礙等臨床症狀",
+    "2010 年美國婦產科醫學會對於有不明原因智能障礙、發育遲緩、自閉症者或有家族史者，以及卵巢早衰（premature ovarian insufficiency）者，建議產前進行母血篩檢"
+   ],
+   "answer": 2,
+   "why": [
+    "對。",
+    "對。",
+    "**錯誤（本題答案）**。44 次是正常。",
+    "對。"
+   ],
+   "explain": "考點：> 200 次才發病。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc16",
+   "type": "single",
+   "tag": "單基因病",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "一對夫妻，先生 32 歲，太太 30 歲。第一胎小孩為男性，生下來 1 歲以後有發展遲緩現象，基因診斷顯示為 fragile X syndrome。此次懷孕在 20 週時前來就診，下列處理何者最適當？",
+   "options": [
+    "建議終止懷孕",
+    "先以超音波或羊水染色體確定胎兒性別，若為男性，再檢驗 fragile X syndrome 之基因",
+    "告知胎兒神經系統異常機會較常人高，最好接受超音波檢查",
+    "告知胎兒最好接受羊膜腔穿刺，以檢驗 fragile X syndrome 之基因"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。還沒確診。",
+    "錯。女生也會發病。",
+    "錯。超音波看不出來。",
+    "**正確**。"
+   ],
+   "explain": "考點：不分男女，直接驗基因。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc17",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "35 歲孕婦經轉診至門診，G2P0AA1，無家族病史，目前妊娠 22 週。該孕婦於產前超音波檢查時，結果如圖所示，該異常特徵（sign）為何？",
+   "options": [
+    "double bubble sign",
+    "banana sign",
+    "keyhole sign",
+    "lemon sign"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。在肚子。",
+    "**正確**。",
+    "錯。是膀胱。",
+    "錯。Lemon 要看額骨。"
+   ],
+   "explain": "考點：箭頭在後腦 → 小腦。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-107-2-q37.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc18",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "28 歲孕婦，G2P1，妊娠 16 週，接受超音波檢查如圖所示，下列何者為最可能的診斷？",
+   "options": [
+    "anencephaly",
+    "holoprosencephaly",
+    "choroid plexus cyst",
+    "Dandy-Walker malformation"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。頭骨是完整的。",
+    "**正確**。",
+    "錯。囊腫在脈絡叢裡，中線正常。",
+    "錯。問題在後腦。"
+   ],
+   "explain": "考點：沒有中線把前腦分兩半。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-107-1-q26.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc19",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "29 歲孕婦，G3P2，妊娠 18 週，接受超音波檢查，結果如圖所示，圖中箭頭所指之胎兒異常器官名稱與特徵（sign）為何？",
+   "options": [
+    "cerebrum，frog sign",
+    "cerebellum，banana sign",
+    "skull，lemon sign",
+    "ventricle，keyhole sign"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。箭頭不在額骨。",
+    "錯。Keyhole 是膀胱。"
+   ],
+   "explain": "考點：cerebellum 配 banana。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-106-1-q53.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc20",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "承上題，檢查結果最可能合併的畸形為下列何者？",
+   "options": [
+    "Down syndrome",
+    "Trisomy 13",
+    "Trisomy 18",
+    "Neural tube defect"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：banana → 開放性脊柱裂。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-106-1-q53.jpg",
+     "cap": "承上題的圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc21",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "40 歲孕婦，G3P2，妊娠 22 週，接受檢查，結果如圖所示，則檢查之胎兒部位名稱為何？",
+   "options": [
+    "abdomen",
+    "chest",
+    "head",
+    "neck"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：有頭骨、有腦中線。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-105-2-q51.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc22",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "承上題，下列四者中最可能的診斷為何？",
+   "options": [
+    "cystic adenomatoid malformation of lung",
+    "choroid plexus cyst",
+    "cystic hygroma",
+    "multicystic dysplastic kidney"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。在肺。",
+    "**正確**。",
+    "錯。在脖子。",
+    "錯。在腎臟。"
+   ],
+   "explain": "考點：四個選項只有它在腦裡。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-105-2-q51.jpg",
+     "cap": "承上題的圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc23",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "30 歲孕婦，G4P2AA1，妊娠 20 週，接受超音波檢查，結果如下圖，下列四者中最合適的胎兒異常器官名稱與特徵（sign）為何？",
+   "options": [
+    "abdomen，frog sign",
+    "cerebellum，banana sign",
+    "skull，lemon sign",
+    "bladder，keyhole sign"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。這張看不到彎曲的小腦。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：額骨往內凹。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-103-2-q29.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc24",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "承上題，檢查結果最可能合併的畸形為何？",
+   "options": [
+    "Down syndrome",
+    "Turner syndrome",
+    "Patau syndrome",
+    "open spina bifida"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：lemon → 開放性脊柱裂。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-103-2-q29.jpg",
+     "cap": "承上題的圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc25",
+   "type": "single",
+   "tag": "超音波認圖（二）",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "45 歲孕婦，G5P4，妊娠週數不明，接受產科超音波檢查，正在測量標的的名稱（雙十字之間）為何？",
+   "options": [
+    "BPD（biparietal diameter）",
+    "AC（abdominal circumference）",
+    "FL（femur length）",
+    "NT（nuchal translucency）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。頭是橢圓的。",
+    "錯。肚子是圓的。",
+    "**正確**。",
+    "錯。NT 是黑縫。"
+   ],
+   "explain": "考點：一根亮亮的長骨。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-108-2-q32.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc26",
+   "type": "single",
+   "tag": "超音波認圖（二）",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "26 歲孕婦，G5P3A1，妊娠 32 週，接受超音波檢查，結果如圖所示，下列何者為最可能的診斷？",
+   "options": [
+    "anencephaly",
+    "Down syndrome",
+    "cleft lip",
+    "duodenal atresia"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。頭是完整的。",
+    "錯。這張圖不能診斷。",
+    "**正確**。",
+    "錯。要看肚子。"
+   ],
+   "explain": "考點：上唇有裂縫。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-108-1-q26.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc27",
+   "type": "single",
+   "tag": "超音波認圖（二）",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "下列何者為最常造成胎兒子宮內肢體缺損（intrauterine amputation）的原因？",
+   "options": [
+    "羊膜帶症候群（amniotic band syndrome）",
+    "臍帶纏繞（cord entanglement）",
+    "產婦創傷病史（maternal trauma）",
+    "血管阻塞（vascular occlusion）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：帶子勒住手腳。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc28",
+   "type": "single",
+   "tag": "超音波認圖（二）",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "懷孕 20 週婦女，到婦產科門診接受產前檢查，胎兒二維（two-dimentional）超音波檢查發現胎兒腹部有腹壁缺損，初步判斷為 omphalocele。下列處理何者錯誤？",
+   "options": [
+    "建議終止懷孕",
+    "建議使用胎兒三維（three-dimentional）超音波檢查確定診斷",
+    "建議使用 MRI 確定診斷",
+    "告知胎兒染色體異常機會較高，可接受羊膜腔穿刺檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。單獨出現活產存活約 90%。",
+    "合理。",
+    "合理。",
+    "合理。30–50% 有染色體異常。"
+   ],
+   "explain": "考點：先查清楚，不急著終止。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-n01",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "自編",
+   "stem": "四指標：AFP 低、hCG 高、uE3 低、inhibin A 高。最可能？",
+   "options": [
+    "Trisomy 21",
+    "Trisomy 18",
+    "開放性脊柱裂",
+    "腹裂"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。hCG 也會低。",
+    "錯。AFP 會高。",
+    "錯。AFP 會高。"
+   ],
+   "explain": "考點：hCG、inhibin 往上。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-n02",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "自編",
+   "stem": "29 歲，11 週抽 NIPT，兩週後報告「無法判讀」。最適當？",
+   "options": [
+    "遺傳諮詢、詳細超音波，並提供羊膜穿刺",
+    "當作正常，照常產檢",
+    "直接終止懷孕",
+    "改驗母血 hCG 一項就好"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。驗不出來本身就是風險。",
+    "錯。沒有診斷。",
+    "錯。沒有用。"
+   ],
+   "explain": "考點：no-call 的染色體異常風險約可到 4%。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-n03",
+   "type": "single",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "自編",
+   "stem": "40 歲，NIPT：trisomy 21 高風險。她要求馬上終止懷孕。你先說什麼？",
+   "options": [
+    "要用絨毛取樣或羊膜穿刺確認",
+    "NIPT 99% 準，可以直接終止",
+    "再抽一次 NIPT 就能確診",
+    "超音波正常就排除"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。仍有假陽性。",
+    "錯。還是篩檢。",
+    "錯。只有約三分之一有重大異常。"
+   ],
+   "explain": "考點：NIPT 的 DNA 來自胎盤。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-n04",
+   "type": "single",
+   "tag": "侵入性診斷",
+   "sec": 2,
+   "source": "自編",
+   "stem": "絨毛取樣報告：部分細胞是 trisomy，部分正常（鑲嵌）。下一步？",
+   "options": [
+    "羊膜穿刺",
+    "終止懷孕",
+    "不用理會",
+    "再做一次絨毛取樣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。可能只有胎盤異常。",
+    "錯。",
+    "錯。一樣是胎盤。"
+   ],
+   "explain": "考點：侷限性胎盤鑲嵌。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-n05",
+   "type": "single",
+   "tag": "侵入性診斷",
+   "sec": 2,
+   "source": "自編",
+   "stem": "Rh 陰性、未致敏的孕婦做完羊膜穿刺。要給什麼？",
+   "options": [
+    "Anti-D 免疫球蛋白",
+    "類固醇",
+    "硫酸鎂",
+    "輸血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：CVS 後也要給。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-n06",
+   "type": "single",
+   "tag": "三染色體、透納氏症",
+   "sec": 3,
+   "source": "自編",
+   "stem": "這個胎兒最可能是？",
+   "options": [
+    "Trisomy 18",
+    "Trisomy 21",
+    "Trisomy 13",
+    "45,X"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。握拳重疊、搖椅足、脈絡叢囊腫。",
+    "錯。會有短肱骨、十二指腸閉鎖。",
+    "錯。會有前腦無裂、多指。",
+    "錯。會有囊狀水瘤。"
+   ],
+   "explain": "考點：手指重疊 → 18。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/w16-5.jpg",
+     "cap": "Williams Fig. 16-5"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-n07",
+   "type": "single",
+   "tag": "單基因病",
+   "sec": 4,
+   "source": "自編",
+   "stem": "CGG 重複 90 次的女性，最需要注意？",
+   "options": [
+    "小孩可能是全突變；她自己可能卵巢早衰",
+    "她一定有智能障礙",
+    "完全正常，不用諮詢",
+    "只有生男生才有風險"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。前突變不會。",
+    "錯。",
+    "錯。女生也可能發病。"
+   ],
+   "explain": "考點：55–200 是前突變。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-n08",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "箭頭指的特徵（B 圖）代表什麼病？",
+   "options": [
+    "開放性脊柱裂",
+    "前腦無裂畸形",
+    "無腦症",
+    "唐氏症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。會沒有中線。",
+    "錯。會沒有頭骨。",
+    "錯。"
+   ],
+   "explain": "考點：lemon sign。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/w15-9.jpg",
+     "cap": "Williams Fig. 15-9"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-n09",
+   "type": "single",
+   "tag": "超音波認圖（二）",
+   "sec": 6,
+   "source": "自編",
+   "stem": "18 週超音波：肚子外面有一團東西，在臍帶右邊，沒有膜。媽媽 20 歲。關於染色體？",
+   "options": [
+    "和染色體異常無關",
+    "一半以上是 trisomy 18",
+    "最可能是 Turner",
+    "最可能是 trisomy 21"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。這是腹裂。",
+    "錯。那是臍膨出要擔心的。",
+    "錯。",
+    "錯。那是十二指腸閉鎖。"
+   ],
+   "explain": "考點：有膜的才要特別擔心染色體。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/w15-51.jpg",
+     "cap": "Williams Fig. 15-51"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-c01",
+   "type": "case",
+   "tag": "超音波認圖（二）",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：肚子裡兩個泡泡",
+   "stem": "37 歲，G2P1，沒做過唐氏症篩檢。24 週超音波如圖。",
+   "steps": [
+    {
+     "stem": "這是什麼特徵？",
+     "options": [
+      "Double bubble sign",
+      "Keyhole sign",
+      "Lemon sign",
+      "Banana sign"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。在膀胱。",
+      "錯。在額骨。",
+      "錯。在小腦。"
+     ],
+     "explain": "胃和十二指腸。"
+    },
+    {
+     "stem": "最可能的診斷？",
+     "options": [
+      "十二指腸閉鎖",
+      "食道閉鎖",
+      "腹裂",
+      "後尿道瓣膜"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。胃反而小或看不到。",
+      "錯。腸子在肚子外。",
+      "錯。"
+     ],
+     "explain": "兩個泡泡互相連通。"
+    },
+    {
+     "stem": "最要擔心哪個染色體異常？",
+     "options": [
+      "Trisomy 21",
+      "Trisomy 18",
+      "Trisomy 13",
+      "45,X"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。約 30%。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "十二指腸閉鎖 ↔ 唐氏症。"
+    },
+    {
+     "stem": "怎麼確認？",
+     "options": [
+      "羊膜穿刺",
+      "四指標篩檢",
+      "再等一個月",
+      "絨毛取樣加四指標"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。已經看到構造異常，不再篩檢。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "有重大構造異常 → 直接診斷。"
+    }
+   ],
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/w15-48.jpg",
+     "cap": "Williams Fig. 15-48"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-f01",
+   "type": "flash",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "第一孕期唐氏症篩檢包含哪三項？",
+   "back": "**NT、hCG、PAPP-A**。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-f02",
+   "type": "flash",
+   "tag": "唐氏症與染色體數目異常的篩檢",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "AFP 高最先做什麼？",
+   "back": "**詳細超音波**：找脊柱裂、腹壁缺損；確認週數和胎數。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-f03",
+   "type": "flash",
+   "tag": "侵入性診斷",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "絨毛取樣、羊膜穿刺各在幾週做？",
+   "back": "**10–13 週**；**15–20 週**。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-f04",
+   "type": "flash",
+   "tag": "三染色體、透納氏症",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "囊狀水瘤：第一、第二孕期最常見的染色體異常？",
+   "back": "第一孕期 **trisomy 21**；第二孕期 **45,X**。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-f05",
+   "type": "flash",
+   "tag": "單基因病",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Fragile X 的基因和發病次數？",
+   "back": "**FMR1**，CGG **> 200**。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-f06",
+   "type": "flash",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Lemon 和 banana 各是哪個部位？",
+   "back": "Lemon = **額骨**；banana = **小腦**。都是開放性脊柱裂。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-f07",
+   "type": "flash",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "沒有腦中線、單一腦室？",
+   "back": "**前腦無裂畸形** → trisomy 13。"
+  },
+  {
+   "id": "ob-genetics-ultrasound-f08",
+   "type": "flash",
+   "tag": "超音波認圖（二）",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "臍膨出和腹裂差在哪？",
+   "back": "臍膨出：**正中、有膜、要驗染色體**。腹裂：**右邊、沒膜、染色體多正常**。"
+  }
+ ]
+}

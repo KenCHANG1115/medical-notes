@@ -1530,6 +1530,17 @@
    }
   },
   {
+   "id": "ob-genetics-ultrasound",
+   "note": "ob-genetics-ultrasound",
+   "title": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波",
+   "counts": {
+    "fc": 27,
+    "single": 36,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

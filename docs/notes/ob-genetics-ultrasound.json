@@ -1,0 +1,942 @@
+{
+  "id": "ob-genetics-ultrasound",
+  "title": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波",
+  "title_en": "Aneuploidy Screening, CVS & Amniocentesis, Trisomies, SMA, Fragile X and Fetal Anomaly Ultrasound",
+  "title_zh": "唐氏症篩檢、絨毛取樣與羊膜穿刺、單基因病、胎兒超音波認圖",
+  "specialty": "婦產科",
+  "sources": [
+    "Williams Obstetrics 26e - Ch.17 Prenatal Diagnosis (p.333–347)；Ch.16 Genetics (p.310–314、321–322)；Ch.15 Normal and Abnormal Fetal Anatomy (p.275–297)；Ch.6 (p.113)；Ch.10 (p.186)",
+    "First Choice 醫學(六) 第1冊上 2025 - 第一篇 甲、B 產檢 (p.21–41) 28 題",
+    "衛生福利部國民健康署「產前遺傳診斷」：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=197",
+    "衛生福利部新聞稿 2026/6/26：https://mohw.gov.tw/cp-16-87007-1.html"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "ob-prenatal-care",
+      "name": "Prenatal Care：產檢"
+    },
+    {
+      "id": "gyn-puberty-primary-amenorrhea",
+      "name": "Puberty & Primary Amenorrhea：青春期與原發性無月經"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 28 題｜最常考：**唐氏症篩檢**、**lemon／banana sign**、**超音波認圖**\n1. **篩檢**只告訴你機率：第一孕期、四指標、NIPT 都是篩檢\n2. 篩檢高風險 → 要**拿到胎兒的細胞**才算診斷：10–13 週**絨毛**、15–20 週**羊水**\n3. **AFP 高** → 想到「破洞」：神經管、腹壁 → 做**詳細超音波**\n4. 超音波認圖先問：**這是哪個部位？** 再問哪裡不對\n5. **Lemon（額骨凹）＋ banana（小腦彎）→ 開放性脊柱裂**\n6. 診斷確定前，**不建議終止懷孕**"
+        }
+      ]
+    },
+    {
+      "title": "唐氏症與染色體數目異常的篩檢　★ 9 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "篩檢",
+            "時間",
+            "看什麼",
+            "唐氏症偵測率"
+          ],
+          "rows": [
+            [
+              "**第一孕期**",
+              "**11–14 週**",
+              "**NT ＋ hCG（或 free β-hCG）＋ PAPP-A**",
+              "80–84%（FC：90%）"
+            ],
+            [
+              "**四指標**",
+              "**15–20 週**",
+              "**AFP、hCG、uE3、inhibin A**",
+              "80–82%"
+            ],
+            [
+              "**NIPT**",
+              "**10 週後**",
+              "媽媽血中的游離 DNA",
+              "**99%**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "AFP",
+            "hCG",
+            "uE3",
+            "Inhibin A",
+            "PAPP-A"
+          ],
+          "rows": [
+            [
+              "**Trisomy 21**",
+              "↓",
+              "**↑**",
+              "↓",
+              "**↑**",
+              "↓"
+            ],
+            [
+              "Trisomy 18",
+              "↓",
+              "↓",
+              "↓",
+              "不列入",
+              "↓"
+            ],
+            [
+              "開放性神經管缺損",
+              "**↑**",
+              "—",
+              "—",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 篩檢陽性 → **不能直接終止懷孕** → 建議**羊膜穿刺**或絨毛取樣\n- 四指標的切點：**1/270**，約等於 35 歲孕婦的風險\n- **NT ≥ 3 mm** = 增厚 → 染色體異常（最常見 **Down**）、**先天性心臟病**、遺傳症候群\n- NT 厚但染色體正常 → **還是要做詳細超音波和胎兒心臟超音波**\n- **AFP ≥ 2.5 MoM** → **詳細超音波**\n- NIPT 可驗：三染色體、性染色體數目；**驗不出單點突變**\n- NIPT 驗不出結果（no-call）→ 本身就是風險，要做**遺傳諮詢＋羊膜穿刺**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-104-2-q50.jpg",
+          "label": "FC 104 年（二）50、51 題　正在量什麼？",
+          "caption": "兩個十字在頸後、皮膚和軟組織之間。",
+          "explain": "**【怎麼看】**先找頭：左上角圓圓的是頭，臉朝上。沿著**脖子後面**找，有一條**黑色的縫**，十字就夾在縫的上下緣。\n**【考點】**頸後黑縫 → **NT**，在 **11–14 週**量。CRL 的十字會放在頭頂和屁股。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w17-2.jpg",
+          "label": "Williams Fig. 17-2　12 週正常 NT",
+          "caption": "同一張圖也看得到鼻骨。",
+          "explain": "**【怎麼看】**下方兩個「＋」貼在黑縫的**內緣**。上方兩條平行的亮線：上面是皮膚，下面是**鼻骨**。\n**【考點】**唐氏症常**看不到鼻骨**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w17-3.jpg",
+          "label": "Williams Fig. 17-3　第二孕期的唐氏症軟指標",
+          "caption": "A 頸後皮膚增厚；B 心內亮點；C 腎盂擴張；D 腸道亮；E 小指彎；F 拇趾縫大。",
+          "explain": "**【怎麼看】**A 的大括號在**頭的後面**（第二孕期量的是頸後皮膚，≥ 6 mm 算厚）。D 的箭頭指的腸子**和骨頭一樣亮**。F 是大拇趾和二趾分很開。\n**【考點】**軟指標是**正常變異**，單獨一個不能診斷；越多個風險越高。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 NIPT 這麼準，還是只能叫「篩檢」？**\n- 血中的「胎兒 DNA」其實來自**胎盤的滋養層** → 胎盤和胎兒偶爾不一樣（侷限性胎盤鑲嵌）\n- 媽媽自己的染色體異常、腫瘤、消失的雙胞胎，都會造成**假陽性**\n- 年輕孕婦盛行率低 → **陽性預測值低**：25 歲只有約 51%，40 歲約 93%\n- 所以陽性還是要**羊膜穿刺**確認"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 AFP 高要先想到「破洞」？**\n- AFP 是胎兒血裡的主要蛋白，像大人的白蛋白\n- 皮膚完整 → 只漏一點點到羊水\n- **神經管或腹壁沒關好** → 大量漏進羊水 → 再到媽媽血裡\n- 也常見於**週數算錯、多胞胎、胎死腹中** → 超音波一次都看得出來"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 第一孕期篩檢**沒有** AFP、**沒有** uE3 → 這兩個是第二孕期的（FC 108、109 年）\n- 唐氏症風險 1:820 是**低風險**；同一張報告 AFP 3.8 MoM 才是問題（FC 113 年）\n- **短肱骨、短股骨**是軟指標；**短脛骨不是**（FC 107 年）\n- 高層次超音波**不能確診或排除**唐氏症：約三分之一才看得到重大異常\n- 重做一次母血篩檢**不會變準**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：NIPT 什麼時候容易失敗",
+          "text": "- 未滿 **10 週**\n- **肥胖**：BMI ≥ 40 失敗率可超過 10–20%\n- 胎兒本身有三染色體 18 或 13\n- FC 另外列：檢體處理不當、使用抗凝血劑\n- 看到**空的第二個妊娠囊** → 不建議做 NIPT\n- ACOG 目前不建議用它常規篩**微小片段缺失**；FC 110 年的選項把它當成可以驗"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.17 p.333–342（Fig. 17-2 p.337、17-3 p.340、Table 17-3～17-7）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B. p.22–23；考題 p.25–29、32、34、36、40"
+        }
+      ]
+    },
+    {
+      "title": "侵入性診斷：絨毛取樣與羊膜穿刺　★ 1 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "絨毛取樣（CVS）",
+            "羊膜穿刺"
+          ],
+          "rows": [
+            [
+              "時間",
+              "**10–13 週**",
+              "**15–20 週**（FC：16–20）"
+            ],
+            [
+              "途徑",
+              "經**子宮頸**或經**腹部**",
+              "經腹部"
+            ],
+            [
+              "好處",
+              "**早知道**，決定時間多",
+              "細胞是胎兒的，可另驗感染、AFP"
+            ],
+            [
+              "手術造成的流產",
+              "0.1–0.3%",
+              "0.1–0.3%"
+            ],
+            [
+              "限制",
+              "約 2% 有**胎盤鑲嵌**，要再做羊膜穿刺",
+              "結果較晚"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **未滿 10 週做絨毛** → **肢體缺損**\n- **未滿 15 週做羊膜穿刺** → **馬蹄足（clubfoot）**、漏羊水、流產較多\n- 絨毛的「總流產率」較高，是因為**早期本來就會流產**；扣掉後兩者差不多\n- **Rh 陰性**媽媽做完 → 給 **anti-D**\n- 胎兒有構造異常 → 優先做**染色體微陣列（CMA）**，比核型多找到約 6.5%\n- **平衡性轉位** → CMA 看不到，要**核型分析**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w17-5.jpg",
+          "label": "Williams Fig. 17-5　經子宮頸絨毛取樣",
+          "caption": "A 示意圖；B 超音波下的導管。",
+          "explain": "**【怎麼看】**A 圖的管子從**陰道、子宮頸**進去，停在**胎盤**裡，沒有碰到羊水。B 圖箭頭是導管。\n**【考點】**拿的是**胎盤組織** → 有可能和胎兒不一樣。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w17-4.jpg",
+          "label": "Williams Fig. 17-4　羊膜穿刺",
+          "caption": "A 示意圖；B 右上方斜線是針。",
+          "explain": "**【怎麼看】**針從**肚皮**進去，停在黃色的羊水裡，避開胎兒。B 圖全程用超音波看著針尖。\n**【考點】**前 1–2 mL 可能混到**媽媽的細胞**，通常丟掉。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼不能更早做？**\n- 羊膜穿刺：約 16 週**羊膜才和絨毛膜黏在一起** → 太早會把膜頂開，也容易漏水\n- 絨毛取樣：太早做會傷到血管 → 正在長的**手腳缺血**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**台灣補助（115 年 7 月 1 日起）**\n- 產前遺傳診斷每胎 1 次，最高補助由 5,000 元調到 **7,000 元**\n- 對象：**34 歲以上**、本人／配偶／家族有遺傳病、生過異常兒、母血篩檢風險 **> 1/270**、超音波懷疑異常、疑似基因疾病"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「10 週前做絨毛較準、併發症較少」→ **錯**（FC 111 年）\n- FC 內文說經陰道的流產率比經腹部高；Williams：兩條路**一樣安全**\n- FC 把「驗肺成熟度」列為羊膜穿刺的用途；Williams：現在**已不常規做**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.17 p.344–347（Fig. 17-4 p.345、17-5 p.346）"
+        },
+        {
+          "type": "source",
+          "book": "國民健康署「產前遺傳診斷」（更新日 2026/12/28）",
+          "pages": "每案最高減免 7,000 元；服務對象"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B. p.21、24；考題 p.28"
+        }
+      ]
+    },
+    {
+      "title": "三染色體、透納氏症　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "典型樣子",
+            "記法"
+          ],
+          "rows": [
+            [
+              "**Trisomy 21**（Down）",
+              "**十二指腸閉鎖**、心內膜墊缺損、鼻骨不見、頸後厚",
+              "**活得下來**；平均 55–60 歲"
+            ],
+            [
+              "**Trisomy 18**（Edwards）",
+              "**握拳、手指重疊**、搖椅足、草莓頭、**脈絡叢囊腫**、心臟缺損、臍膨出、小下巴",
+              "活產中位數約 8 天"
+            ],
+            [
+              "**Trisomy 13**（Patau）",
+              "**前腦無裂畸形**、**唇顎裂**、小眼、**多指**、小頭、臍膨出",
+              "活產中位數約 5 天；媽媽易**子癲前症**"
+            ],
+            [
+              "**45,X**（Turner）",
+              "第二孕期的**囊狀水瘤**、水腫、**主動脈窄縮**",
+              "和媽媽年齡**無關**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 唐氏症約 **75%** 來自**減數分裂第一期**不分離；媽媽年紀越大越多\n- 唐氏症是**最常見的非致死性**三染色體\n- **囊狀水瘤**：第一孕期最常見 **trisomy 21**；第二孕期最常見 **45,X**\n- 早期流產最常見的單一染色體異常是 **45,X**（約 20%）；最常見的三染色體是 **trisomy 16**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w16-5.jpg",
+          "label": "Williams Fig. 16-5　Trisomy 18",
+          "caption": "A 脈絡叢囊腫＋草莓頭；B 橈骨缺損；C 握拳；D 搖椅足。",
+          "explain": "**【怎麼看】**A 頭的前額尖尖的，像**草莓**，裡面兩側有黑色小囊。C 的手**緊握、手指互相疊**。D 的腳底**往外凸**，像搖椅。\n**【考點】**手指重疊 → **18**；多一根手指 → **13**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w15-30.jpg",
+          "label": "Williams Fig. 15-30　囊狀水瘤",
+          "caption": "A：9 週；B：15 週，合併全身水腫。",
+          "explain": "**【怎麼看】**B 圖圓圓的是頭，**脖子後面**掛著一大包黑色的水，裡面有**一條條隔間**。\n**【考點】**有隔間、延伸到背 → **囊狀水瘤**；只有薄薄一條、沒隔間 → NT 增厚。前者染色體異常風險高 5 倍。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼透納氏症的脖子會鼓起來？**\n- 頭頸的淋巴管**沒接上頸靜脈** → 淋巴液積在脖子\n- 出生後水消了，留下多餘的皮膚 → **蹼狀頸**\n- 同樣的壓迫影響血流 → **主動脈窄縮**、左心發育不全"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「唐氏症是致死性三染色體」→ **錯**（FC 109 年）。FC 詳解說 13、18 也是非致死；Williams：13、18 **嚴重縮短壽命**，5 年存活約 10%\n- Trisomy 13 是**小頭**，不是大頭（FC 108 年）\n- 囊狀水瘤那題（FC 105 年）官方 **C、D 都給分**；題目問第二、三孕期，Williams 支持 **monosomy X**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.16 p.310–314（Fig. 16-5 p.312）；Ch.15 p.285–286（Fig. 15-30）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B 考題 p.31、33、39"
+        }
+      ]
+    },
+    {
+      "title": "單基因病：SMA 與 X 染色體脆折症　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "脊髓性肌肉萎縮症（SMA）",
+            "X 染色體脆折症"
+          ],
+          "rows": [
+            [
+              "遺傳",
+              "**體染色體隱性**",
+              "**X 性聯**（顯性）"
+            ],
+            [
+              "基因",
+              "**SMN1，5q13.2**",
+              "**FMR1，Xq27.3，CGG 重複**"
+            ],
+            [
+              "壞掉的結果",
+              "脊髓前角細胞退化 → 無力、萎縮",
+              "基因被甲基化關掉 → **遺傳性智能障礙最常見原因**"
+            ],
+            [
+              "篩誰",
+              "**所有**孕婦都建議提供",
+              "有家族史、不明智能障礙／自閉症、**早發性卵巢功能不全**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **CGG 重複次數**：< 45 正常；45–54 中間；**55–200 前突變**；**> 200 全突變（發病）**\n- 從前突變擴成全突變 → 幾乎都發生在**媽媽**傳下來的時候\n- 前突變的女性：約 **20%** 有**早發性卵巢功能不全**\n- 前突變的男性：老了可能**手抖、走路不穩、失智**（FXAS）\n- SMA：夫妻都帶因 → 每胎 **1/4** 發病\n- 生過 fragile X 小孩 → 這一胎**直接羊膜穿刺驗 FMR1**，**不分男女**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼不能「先看性別，男生才驗 fragile X」？**\n- 女生有兩條 X，其中一條會隨機關掉\n- 剛好關掉好的那條比較多 → **女生也會發病**，只是通常較輕\n- 而且女生帶著全突變，還會傳給下一代"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 SMA 超音波看不出來？**\n- 壞的是**神經**，骨頭和器官都長得好好的\n- 多數出生後才慢慢沒力 → 產前只能靠**抽血驗帶因**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- CGG **44 次是正常**，不會發病（FC 106 年）\n- SMA 不等有症狀才驗：帶因的媽媽**完全沒有症狀**（FC 112 年）\n- 股骨短 → 想唐氏症、骨骼發育異常，**不是** SMA\n- 用絨毛驗 fragile X：**次數**可信，**甲基化**不一定準"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：台灣的新生兒 SMA 篩檢",
+          "text": "- 115 年 7 月 1 日起，**新生兒公費篩檢**擴增到 22 項，納入 **SMA**\n- 出生滿 48 小時採血 → 早發現，在沒力氣之前就開始治療\n- 孕婦的帶因者篩檢仍是**自費**（本次查到的國健署頁面沒有補助資訊）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.17 p.343；Ch.16 p.321–322"
+        },
+        {
+          "type": "source",
+          "book": "衛生福利部新聞稿 2026/6/26",
+          "pages": "新生兒 SMA 篩檢納公費；產前遺傳診斷補助調升"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B. p.23–24；考題 p.26–27、37–38、41"
+        }
+      ]
+    },
+    {
+      "title": "超音波認圖（一）：腦與脊椎　★ 8 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "診斷"
+          ],
+          "rows": [
+            [
+              "**Lemon sign**：額骨兩側凹進去",
+              "**開放性脊柱裂**"
+            ],
+            [
+              "**Banana sign**：小腦往前彎、包住腦幹",
+              "**開放性脊柱裂**"
+            ],
+            [
+              "Frog sign：眼眶以上沒有頭骨",
+              "**無腦症**"
+            ],
+            [
+              "腦中間**沒有中線**，只有一個大腦室",
+              "**前腦無裂畸形** → trisomy 13"
+            ],
+            [
+              "側腦室裡**圓圓的黑色小囊**",
+              "**脈絡叢囊腫** → 單獨出現多為正常變異"
+            ],
+            [
+              "小腦**兩半分開**、後面一大包水",
+              "Dandy-Walker"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 小腦在**頭的後面** → 後面彎彎的 → **banana**\n- 額骨在**頭的前面** → 前面凹凹的 → **lemon**\n- 兩個 sign 都是在看**頭**，但病在**脊椎**\n- 脈絡叢囊腫：沒有其他異常、篩檢低風險 → **不增加風險**；有其他異常 → 想 **trisomy 18**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w15-9.jpg",
+          "label": "Williams Fig. 15-9　脊髓脊膜膨出",
+          "caption": "A 脊椎的缺口；B lemon sign；C banana sign。",
+          "explain": "**【怎麼看】**B 的箭頭指**額骨**：應該圓圓的，這裡**往內凹**，整個頭像檸檬。C 的箭頭指**小腦**：應該像啞鈴，這裡彎成**一根香蕉**，後面的黑色空間（cisterna magna）不見了。\n**【考點】**A 才是真正的病灶：薦椎的皮膚斷掉。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-103-2-q29.jpg",
+          "label": "FC 103 年（二）29、30 題",
+          "caption": "20 週，頭部橫切。",
+          "explain": "**【怎麼看】**一圈白色的是頭骨，中間橫線是腦中線。看**左邊兩個角**：該圓的地方**削平、凹下去**。\n**【考點】**頭骨變形 → **skull，lemon sign** → 最可能合併 **open spina bifida**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-106-1-q53.jpg",
+          "label": "FC 106 年（一）53、54 題",
+          "caption": "18 週，箭頭指向後腦。",
+          "explain": "**【怎麼看】**箭頭在**右邊、後腦**的位置，指著一條往前彎的弧形組織。\n**【考點】**後腦 → **cerebellum，banana sign** → **neural tube defect**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-107-2-q37.jpg",
+          "label": "FC 107 年（二）37 題",
+          "caption": "22 週；三角形指向小腦。",
+          "explain": "**【怎麼看】**頭在圖中央，兩個白色小三角形在**右側後腦**，指著彎彎的小腦。\n**【考點】**箭頭指小腦 → **banana**；雖然同一個胎兒常常也有 lemon，題目問的是**箭頭指的地方**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-107-1-q26.jpg",
+          "label": "FC 107 年（一）26 題",
+          "caption": "16 週，頭部橫切。",
+          "explain": "**【怎麼看】**圓圓的頭骨是完整的（所以不是無腦症）。左半邊是**一大片相通的黑色**，沒有一條從前到後的中線把它分兩半。\n**【考點】**前腦沒分開 → **holoprosencephaly**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w15-13.jpg",
+          "label": "Williams Fig. 15-13　Alobar 前腦無裂畸形",
+          "caption": "Th：黏在一起的視丘；V：單一腦室；M：外圍的皮質。",
+          "explain": "**【怎麼看】**正中央的視丘**黏成一團**，外面包著一圈黑色的**單一腦室**，沒有中線。\n**【考點】**最嚴重的一型；**三分之二**的 trisomy 13 有這個。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-105-2-q51.jpg",
+          "label": "FC 105 年（二）51、52 題",
+          "caption": "22 週。",
+          "explain": "**【怎麼看】**外面一圈白色頭骨、中間有腦中線 → 這是**頭**。中線下方有一個**圓形、邊緣亮、中間黑**的囊，位置在側腦室。\n**【考點】**頭＋側腦室裡的囊 → **choroid plexus cyst**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w15-7.jpg",
+          "label": "Williams Fig. 15-7　無腦症",
+          "caption": "A、B：11 週；C：14 週。",
+          "explain": "**【怎麼看】**A 的頭沒有圓圓的白色外圈。B 的腦組織**直接泡在羊水裡**，形狀不規則。\n**【考點】**第一孕期就看得到；**一定致死**；因為不會吞羊水 → 後期**羊水過多**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼脊椎有洞，變形的卻是頭？**\n- 脊髓被**黏在**背後的缺口 → 胎兒長大時往下拉\n- 小腦被扯進枕骨大孔 → 後腦變擠 → 小腦被壓成**香蕉**（Chiari II）\n- 額骨**往內凹**（檸檬）也是同一個 Chiari II 的表現"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 選項常把 sign 和器官亂配：**skull–lemon、cerebellum–banana**\n- **Keyhole sign** 是**膀胱**（後尿道瓣膜），**double bubble** 是**十二指腸**，都不在頭\n- 兩個連環題：第一題認圖，第二題幾乎都問「合併什麼」→ **神經管缺損**，不是三染色體"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.15 p.275–279（Fig. 15-7、15-9 p.277、15-13 p.279）；Ch.17 p.342"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B. p.25；考題 p.35–36、38–39、41"
+        }
+      ]
+    },
+    {
+      "title": "超音波認圖（二）：測量、臉、腹壁、四肢　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "縮寫",
+            "量什麼",
+            "長什麼樣"
+          ],
+          "rows": [
+            [
+              "**CRL**",
+              "頭頂到屁股",
+              "整個小胚胎，6–14 週"
+            ],
+            [
+              "**BPD／HC**",
+              "頭的橫徑／頭圍",
+              "橢圓形頭骨，要看到視丘"
+            ],
+            [
+              "**AC**",
+              "腹圍",
+              "圓形，看到胃和臍靜脈"
+            ],
+            [
+              "**FL**",
+              "股骨長",
+              "**一根亮亮的長骨**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "臍膨出（omphalocele）",
+            "腹裂（gastroschisis）"
+          ],
+          "rows": [
+            [
+              "位置",
+              "**正中央**，臍帶從頂端進去",
+              "臍帶的**右邊**"
+            ],
+            [
+              "有沒有膜",
+              "**有**",
+              "**沒有**，腸子直接泡羊水"
+            ],
+            [
+              "裡面",
+              "腸子，可以有**肝臟**",
+              "多半只有腸子"
+            ],
+            [
+              "**染色體異常**",
+              "**30–50%**（18、13）",
+              "**不增加**"
+            ],
+            [
+              "媽媽",
+              "年紀大",
+              "**年輕**，平均約 20 歲"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **臍膨出** → 找其他異常＋做**羊膜穿刺**；單獨出現活產存活約 **90%** → **不必直接終止懷孕**\n- **Double bubble** → **十二指腸閉鎖** → 約 **30%** 是 trisomy 21\n- 子宮內**肢體缺損**最常見的原因 → **羊膜帶症候群**\n- 唇顎裂：約 5–15% 有染色體異常（**18、13**）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-108-2-q32.jpg",
+          "label": "FC 108 年（二）32 題",
+          "caption": "週數不明，兩個十字中間是？",
+          "explain": "**【怎麼看】**兩個十字在**一根亮亮、直直的骨頭**兩端。\n**【考點】**長骨 → **FL**。BPD 和 AC 都是圓的；NT 是黑色的縫。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/fc-108-1-q26.jpg",
+          "label": "FC 108 年（一）26 題",
+          "caption": "32 週，3D 超音波。",
+          "explain": "**【怎麼看】**先找鼻子，再往下看**上唇**：鼻孔下方有**一道裂縫**。額頭和頭都完整。\n**【考點】**頭完整 → 不是無腦症；上唇有縫 → **cleft lip**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w15-52.jpg",
+          "label": "Williams Fig. 15-52　臍膨出",
+          "caption": "肝臟跑到肚子外面。",
+          "explain": "**【怎麼看】**左下是胎兒的肚子，右上那一團邊緣**光滑圓順**（有膜包著），裡面是**肝臟**。\n**【考點】**光滑、有膜 → 臍膨出。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w15-51.jpg",
+          "label": "Williams Fig. 15-51　腹裂",
+          "caption": "A：13 週；B：18 週，箭頭是缺口。",
+          "explain": "**【怎麼看】**肚子外面的東西**凹凸不平，像一串花椰菜**，因為是一圈圈腸子，沒有膜包著。\n**【考點】**不規則、沒有膜 → 腹裂 → 不用擔心染色體，擔心的是**腸子**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-genetics-ultrasound/w15-48.jpg",
+          "label": "Williams Fig. 15-48　十二指腸閉鎖",
+          "caption": "S：胃；D：十二指腸。",
+          "explain": "**【怎麼看】**肚子的橫切面有**兩個相連的黑色泡泡**。\n**【考點】**Double bubble → 驗 **trisomy 21**，也常羊水過多。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼臍膨出要驗染色體，腹裂卻不用？**\n- 臍膨出：胚胎早期**兩側的皺褶沒有合起來** → 整體發育出錯，常有其他器官異常\n- 腹裂：身體都長好了，只是肚臍旁邊**破一個洞** → 局部問題\n- 所以染色體風險差很多"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼羊膜帶會截斷手腳？**\n- 羊膜破了 → 變成一條條**細帶子**漂在羊水裡\n- 纏住手指或腳 → **勒住血流** → 變形，甚至斷掉\n- 也會造成**臉裂**、腦膨出、臍帶受壓"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 看到 omphalocele 就建議終止懷孕 → **錯**（FC 106 年）\n- 「3D 超音波、MRI 可以幫忙確認」→ 對，不是錯的選項"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.15 p.284–285、296–297、301（Fig. 15-48 p.296、15-51、15-52 p.297）；Ch.6 p.113；Ch.17 p.339（Table 17-6）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B 考題 p.33–34、37；彩圖見下冊 p.600"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 113 年）：16 週，唐氏症風險 1:820，AFP 3.8 MoM。下一步？",
+          "text": "1. 一張報告有**兩個答案**，分開看\n2. 唐氏症 1:820 → 比 1:270 低 → **低風險**，不用因此做羊膜穿刺\n3. AFP 3.8 → 超過 2.5 → **異常**\n4. AFP 高 → 想「破洞」：脊柱裂、腹壁缺損；也可能是週數錯、雙胞胎、胎死\n5. 這些用什麼看得到？→ **超音波**\n6. 答案：**詳細胎兒超音波**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 112 年）：18 週，唐氏症機率 1/30，要求人工流產",
+          "text": "1. 1/30 很高嗎？→ 高，超過 1/270\n2. 但 1/30 代表 **30 個裡面有 29 個是正常的**\n3. 所以現在做人工流產 → 很可能失去一個正常的胎兒\n4. 再抽一次血？→ 還是篩檢，沒有用\n5. 高層次超音波？→ 正常也不能排除\n6. 答案：說明這是風險評估，建議**羊膜穿刺**確認"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：19 週超音波，額骨內凹、小腦彎曲、cisterna magna 不見。媽媽 26 歲，NIPT 低風險",
+          "text": "1. 額骨凹 = lemon；小腦彎 = banana → 兩個都指向**開放性脊柱裂**\n2. NIPT 低風險能放心嗎？→ NIPT 只看**染色體數目**，看不到構造\n3. 下一步：仔細看**脊椎**，找缺口的位置和高度\n4. 有重大構造異常 → 直接做**羊膜穿刺＋染色體微陣列**，不再做篩檢\n5. 和小兒神經外科一起諮詢；有些個案可以做**胎兒手術**\n6. 下一胎：懷孕前 1 個月開始每天吃葉酸 **4 mg**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.17 p.333–338；Ch.15 p.276–278；Ch.10 p.186"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B 考題 p.25、27"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊上原頁影像核對；題號為本篇重編。來源：甲、產前時期 B 產檢共 39 題中的 28 題；其餘 8 題在產檢篇，胎兒鏡手術、先天感染放到胎兒健康篇，唐氏症墮胎倫理放到流產與法律倫理篇。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "唐氏症篩檢（§唐氏症與染色體數目異常的篩檢）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：30 歲懷孕 16 週婦女，接受唐氏症母血篩檢，檢測結果唐氏症預估機率為 1：820，母血 α- 胎兒蛋白（AFP）值為中位值（multiples of median, MoM）之 3.8 倍，下一步最合理的做法是：（A 接受羊膜穿刺檢驗胎兒染色體 B 接受詳細胎兒超音波檢查 C 接受婦女骨盆腔超音波檢查以排除卵巢腫瘤 D 重複唐氏症母血篩檢以確認檢驗結果）（FC 113 年）",
+          "text": "**答：(B)。** AFP 高 → 找神經管和腹壁缺損。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：一位 30 歲孕婦妊娠 12 週，產檢時超音波發現胎兒頸部透明帶厚度 3.3 mm，下列敘述何者正確？（A 胎兒預後極差，建議立即終止妊娠 B 胎兒可能有染色體異常，以 Down syndrome 最常見 C 胎兒患有先天性心臟病的機率高達 15% D 如孕婦懷孕 16 週時羊膜穿刺術的染色體報告正常，則正常產檢即可）（FC 113 年）",
+          "text": "**答：(B)。** 染色體正常仍要做詳細超音波和心臟超音波。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：28 歲女性懷孕 18 週，接受第二孕期母血唐氏症篩檢，結果顯示胎兒得唐氏症的機率是 1/30，孕婦要求進行人工流產，下列處置何者最適宜？（A 符合優生保健法規定，依照病人要求，安排人工流產 B 說明母血唐氏症篩檢為風險評估，建議羊膜穿刺確認胎兒是否為唐氏症 C 考量篩檢準確度，應再進行一次母血唐氏症篩檢 D 安排高層次超音波，來確認胎兒是否為唐氏症）（FC 112 年）",
+          "text": "**答：(B)。** 篩檢不是診斷。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：母血中胎兒游離性基因（cell-free fetal DNA）篩檢，無法檢驗出下列何種胎兒異常？（A 基因單點突變（point mutation） B 染色體三倍體症（trisomy） C 性染色體數目異常 D 染色體微小片段缺失（microdeletion））（FC 110 年）",
+          "text": "**答：(A)。** 看的是「數量」，不是單一個字母。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：28 歲孕婦，G1P0，無家族病史，目前懷孕 12 週，經與婦產科醫師諮詢後，決定接受第一孕期母血唐氏症篩檢（first-trimester maternal serum Down screen），因而接受抽血檢驗及超音波檢查。下列何者不是第一孕期母血唐氏症篩檢所包含之項目？（A Human chorionic gonadotropin (hCG) or free β-hCG (free β-subunit hCG) B Nuchal translucency (NT) C Unconjugated estriol (uE3) D Pregnancy-associated plasma protein-A (PAPP-A)）（FC 109 年）",
+          "text": "**答：(C)。** uE3 是第二孕期。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：第一孕期唐氏症及其他非整倍體（aneuploidy）染色體異常，最常用的篩檢策略為超音波檢查及母血血清分析，下列檢查何者不屬之？（A 頸部透明帶厚度（nuchal translucency）檢測 B 母血胎兒甲型蛋白（maternal serum AFP） C 人類絨毛膜性腺激素（human chorionic gonadotropin） D 懷孕相關蛋白 A（pegnancy-associated protein A））（FC 108 年）",
+          "text": "**答：(B)。** AFP 是第二孕期。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：40 歲孕婦，G5P2AA2，再婚後意外懷孕。本次懷孕尚未接受過任何產檢，無家族病史，過去兩胎皆正常。目前妊娠 22 週，至門診接受超音波檢查，由於該孕婦此胎並未接受羊膜穿刺及頸部透明帶母血唐氏症篩檢，對於生出唐氏症寶寶相當焦慮。下列何者不是唐氏症產前超音波之特色指標（sonographic markers）？（A echogenic bowel B nuchal skinfold thickening C short humerus D short tibia）（FC 107 年）",
+          "text": "**答：(D)。** 短肱骨、短股骨才是。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：41 歲孕婦，G4P2AA1，接受檢查，結果如下圖，正在測量的名稱（雙十字之間）為何？（A BPD（biparietal diameter） B CRL（crown-rump length） C FL（femur length） D NT（nuchal translucency））（FC 104 年）",
+          "text": "**答：(D)。** 頸後的黑縫。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：承上題，最常施行上述檢查的妊娠週數為何？（A 11~14 週 B 26~28 週 C 31~13 週 D 36~38 週）（FC 104 年）",
+          "text": "**答：(A)。** CRL 約 45–84 mm。"
+        },
+        {
+          "type": "heading",
+          "text": "侵入性診斷（§侵入性診斷）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：關於絨毛膜取樣，下列敘述何者錯誤？（A 夫妻如有家族遺傳性疾病者，選擇絨毛膜取樣，可較早得到診斷 B 可經由陰道或腹部執行 C 術後總流產率較羊膜穿刺高，但去除自然流產因素後，兩者術後的流產率相當 D 懷孕 10 週之前施行絨毛膜穿刺，有較高之準確率及較低之併發症）（FC 111 年）",
+          "text": "**答：(D)。** 太早做 → 肢體缺損。"
+        },
+        {
+          "type": "heading",
+          "text": "染色體疾病（§三染色體、透納氏症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：關於唐氏症（Down syndrome; trisomy 21）敘述，下列何者錯誤？（A 一種致死性三合體症（lethal trisomy） B 75% 發生於減數分裂第一期（meiosis I） C 發生率與母親懷孕年齡有相關 D 是最常見智能障礙原因）（FC 109 年）",
+          "text": "**答：(A)。** 是最常見的非致死性三染色體。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：Trisomy 13（Patau syndrome）不會合併下列何種異常？（A 唇顎裂（cleft lip/palate） B 臍膨出（omphalocele） C 大頭畸形（macrocephaly） D 橈骨發育不良（radial bone aplasia））（FC 108 年）",
+          "text": "**答：(C)。** 是小頭。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：於第二或是第三孕期的胎兒觀察到有囊狀水瘤（cystic hygroma）時，應懷疑最可能與下列何種染色體異常有相關性？（A triploidy B trisomy 18 C trisomy 21 D monosomy）（FC 105 年）",
+          "text": "**答：(C) 或 (D)。** 官方兩個都給分；第二孕期以 45,X 最多。"
+        },
+        {
+          "type": "heading",
+          "text": "單基因病（§單基因病）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：有關脊髓性肌肉萎縮症（spinal muscular atrophy, SMA）的敘述，下列何者正確？（A 大多數患者是由染色體 5q13.2 上 survival motor neuron（SMN1）基因突變所造成 B 多數患有此疾病的胎兒在第三孕期時會胎死腹中 C 因其發生率低，若孕婦有肌肉無力症狀才建議檢驗 D 胎兒患有此疾病，超音波下特徵為股骨（femoral length）過短）（FC 112 年）",
+          "text": "**答：(A)。** 隱性遺傳，帶因者沒症狀。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：關於 X 染色體脆折症（fragile X syndrome）的敘述，下列何者錯誤？（A 發病原因為 FMR1（fragile-X mental retardation）基因發生突變，位於 Xq27 B 造成突變的原因為基因出現三核甘酸 CGG 重複（trinucleotide repeat）次數有異常擴增的現象 C CGG 重複（trinucleotide repeat）次數達 44 次即會出現智能障礙等臨床症狀 D 2010 年美國婦產科醫學會對於有不明原因智能障礙、發育遲緩、自閉症者或有家族史者，以及卵巢早衰（premature ovarian insufficiency）者，建議產前進行母血篩檢）（FC 106 年）",
+          "text": "**答：(C)。** > 200 才發病。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：一對夫妻，先生 32 歲，太太 30 歲。第一胎小孩為男性，生下來 1 歲以後有發展遲緩現象，基因診斷顯示為 fragile X syndrome。此次懷孕在 20 週時前來就診，下列處理何者最適當？（A 建議終止懷孕 B 先以超音波或羊水染色體確定胎兒性別，若為男性，再檢驗 fragile X syndrome 之基因 C 告知胎兒神經系統異常機會較常人高，最好接受超音波檢查 D 告知胎兒最好接受羊膜腔穿刺，以檢驗 fragile X syndrome 之基因）（FC 104 年）",
+          "text": "**答：(D)。** 女生也會發病，不分性別都驗。"
+        },
+        {
+          "type": "heading",
+          "text": "腦與脊椎認圖（§超音波認圖（一））"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：35 歲孕婦經轉診至門診，G2P0AA1，無家族病史，目前妊娠 22 週。該孕婦於產前超音波檢查時，結果如圖所示，該異常特徵（sign）為何？（A double bubble sign B banana sign C keyhole sign D lemon sign）（FC 107 年）",
+          "text": "**答：(B)。** 箭頭指小腦。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：28 歲孕婦，G2P1，妊娠 16 週，接受超音波檢查如圖所示，下列何者為最可能的診斷？（A anencephaly B holoprosencephaly C choroid plexus cyst D Dandy-Walker malformation）（FC 107 年）",
+          "text": "**答：(B)。** 前腦沒有分開。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：29 歲孕婦，G3P2，妊娠 18 週，接受超音波檢查，結果如圖所示，圖中箭頭所指之胎兒異常器官名稱與特徵（sign）為何？（A cerebrum，frog sign B cerebellum，banana sign C skull，lemon sign D ventricle，keyhole sign）（FC 106 年）",
+          "text": "**答：(B)。** 後腦彎彎的。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：承上題，檢查結果最可能合併的畸形為下列何者？（A Down syndrome B Trisomy 13 C Trisomy 18 D Neural tube defect）（FC 106 年）",
+          "text": "**答：(D)。** Chiari II。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：40 歲孕婦，G3P2，妊娠 22 週，接受檢查，結果如圖所示，則檢查之胎兒部位名稱為何？（A abdomen B chest C head D neck）（FC 105 年）",
+          "text": "**答：(C)。** 有頭骨和腦中線。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：承上題，下列四者中最可能的診斷為何？（A cystic adenomatoid malformation of lung B choroid plexus cyst C cystic hygroma D multicystic dysplastic kidney）（FC 105 年）",
+          "text": "**答：(B)。** 只有它在腦裡。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：30 歲孕婦，G4P2AA1，妊娠 20 週，接受超音波檢查，結果如下圖，下列四者中最合適的胎兒異常器官名稱與特徵（sign）為何？（A abdomen，frog sign B cerebellum，banana sign C skull，lemon sign D bladder，keyhole sign）（FC 103 年）",
+          "text": "**答：(C)。** 額骨往內凹。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：承上題，檢查結果最可能合併的畸形為何？（A Down syndrome B Turner syndrome C Patau syndrome D open spina bifida）（FC 103 年）",
+          "text": "**答：(D)。** Lemon、banana 都指向它。"
+        },
+        {
+          "type": "heading",
+          "text": "測量、臉、腹壁、四肢（§超音波認圖（二））"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q25：45 歲孕婦，G5P4，妊娠週數不明，接受產科超音波檢查，正在測量標的的名稱（雙十字之間）為何？（A BPD（biparietal diameter） B AC（abdominal circumference） C FL（femur length） D NT（nuchal translucency））（FC 108 年）",
+          "text": "**答：(C)。** 一根長骨。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q26：26 歲孕婦，G5P3A1，妊娠 32 週，接受超音波檢查，結果如圖所示，下列何者為最可能的診斷？（A anencephaly B Down syndrome C cleft lip D duodenal atresia）（FC 108 年）",
+          "text": "**答：(C)。** 上唇有裂縫。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q27：下列何者為最常造成胎兒子宮內肢體缺損（intrauterine amputation）的原因？（A 羊膜帶症候群（amniotic band syndrome） B 臍帶纏繞（cord entanglement） C 產婦創傷病史（maternal trauma） D 血管阻塞（vascular occlusion））（FC 106 年）",
+          "text": "**答：(A)。** 羊膜碎成帶子，勒住肢體。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q28：懷孕 20 週婦女，到婦產科門診接受產前檢查，胎兒二維（two-dimentional）超音波檢查發現胎兒腹部有腹壁缺損，初步判斷為 omphalocele。下列處理何者錯誤？（A 建議終止懷孕 B 建議使用胎兒三維（three-dimentional）超音波檢查確定診斷 C 建議使用 MRI 確定診斷 D 告知胎兒染色體異常機會較高，可接受羊膜腔穿刺檢查）（FC 106 年）",
+          "text": "**答：(A)。** 先查清楚有沒有其他異常。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "第一孕期篩檢",
+              "**NT ＋ hCG ＋ PAPP-A**"
+            ],
+            [
+              "四指標：hCG 高、inhibin 高",
+              "**唐氏症**"
+            ],
+            [
+              "三個都低",
+              "**Trisomy 18**"
+            ],
+            [
+              "AFP ≥ 2.5 MoM",
+              "**詳細超音波**"
+            ],
+            [
+              "篩檢高風險",
+              "**羊膜穿刺**，不是終止懷孕"
+            ],
+            [
+              "10 週前做絨毛",
+              "**肢體缺損**"
+            ],
+            [
+              "手指重疊、搖椅足",
+              "**Trisomy 18**"
+            ],
+            [
+              "前腦無裂＋唇顎裂＋多指",
+              "**Trisomy 13**"
+            ],
+            [
+              "第二孕期囊狀水瘤",
+              "**Turner**"
+            ],
+            [
+              "CGG > 200",
+              "**Fragile X**"
+            ],
+            [
+              "SMN1、5q13.2",
+              "**SMA**"
+            ],
+            [
+              "額骨凹／小腦彎",
+              "**Lemon／banana → 開放性脊柱裂**"
+            ],
+            [
+              "沒有腦中線",
+              "**Holoprosencephaly**"
+            ],
+            [
+              "腹壁腫塊有膜",
+              "**Omphalocele → 驗染色體**"
+            ],
+            [
+              "臍帶右邊、沒有膜",
+              "**Gastroschisis → 染色體正常居多**"
+            ],
+            [
+              "Double bubble",
+              "**十二指腸閉鎖 → trisomy 21**"
+            ],
+            [
+              "Keyhole sign",
+              "**後尿道瓣膜**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

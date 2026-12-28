@@ -768,6 +768,10 @@
         {
           "id": "ob-prenatal-care",
           "name": "Prenatal Care：產檢"
+        },
+        {
+          "id": "ob-genetics-ultrasound",
+          "name": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波"
         }
       ]
     },
