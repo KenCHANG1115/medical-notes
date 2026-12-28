@@ -1607,6 +1607,17 @@
    }
   },
   {
+   "id": "ob-medical-emergencies",
+   "note": "ob-medical-emergencies",
+   "title": "Medical Complications & Maternal Resuscitation：孕期內科合併症與孕婦急救",
+   "counts": {
+    "fc": 8,
+    "single": 18,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

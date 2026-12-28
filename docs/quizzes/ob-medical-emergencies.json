@@ -1,0 +1,567 @@
+{
+ "id": "ob-medical-emergencies",
+ "note": "ob-medical-emergencies",
+ "title": "Medical Complications & Maternal Resuscitation：孕期內科合併症與孕婦急救",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-medical-emergencies-fc1",
+   "type": "single",
+   "tag": "孕婦急救",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "關於孕婦在急救的處置與一般成人相較，下列敘述何者最正確？",
+   "options": [
+    "氣管插管時最好選用尺寸較小號的氣管內管",
+    "若使用快速順序氣管內管插管（rapid-sequence intubation），使用誘導藥物的劑量要減半",
+    "若使用電擊去顫（defibrillation），所需的電擊劑量要減半",
+    "若子宮位置高過肚臍，在急救過程中須把子宮推往右側"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。呼吸道會腫。",
+    "錯。不減半。",
+    "錯。和一般成人一樣。",
+    "錯。要推左邊。"
+   ],
+   "explain": "考點：小一號管、子宮推左、電擊不變。"
+  },
+  {
+   "id": "ob-medical-emergencies-fc3",
+   "type": "single",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "有關孕婦併有主動脈狹窄（aortic stenosis）的敘述，下列何者錯誤？",
+   "options": [
+    "懷孕時因為心血管的前負荷（preload）下降，孕婦症狀會變嚴重",
+    "對於沒有症狀的孕婦，不需要做任何治療",
+    "對於有症狀的孕婦，建議以氣球擴張術（balloon valvotomy）治療",
+    "若是嘗試陰道生產時，待產時建議注意輸液量不能過少，生產時建議使用產鉗或真空吸幫助生產"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。這種病怕前負荷突然下降。",
+    "正確。觀察就好。",
+    "**錯誤（本題答案）**。風險高、效果短。",
+    "正確。水不能太少。"
+   ],
+   "explain": "考點：主動脈狹窄要偏濕。"
+  },
+  {
+   "id": "ob-medical-emergencies-fc4",
+   "type": "single",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "承上題，產科醫師發現她懷孕前，如果樓梯爬 3 層就會喘，不過一般生活作息並不會造成困擾。但懷孕後，這些情況變的更厲害，有時走路久一點就會喘，需要停下來休息。檢查曉晴的眼結膜（conjunctiva）是粉紅色的，沒有貧血的跡象，聽診發現有心雜音，產科醫師懷疑有心臟方面的問題，於是安排心臟超音波，發現曉晴有一個心室中膈缺損約 1.6 平方公分。下列給曉晴的諮詢，何者錯誤？",
+   "options": [
+    "根據紐約心臟協會（NYHA）對心臟功能的定義，曉晴懷孕前是屬於第二級（functional class II），但懷孕後已惡化為第三級（functional class III）",
+    "心室中膈缺損是一種先天性心臟病，這種是結構的異常並不會遺傳給胎兒",
+    "大的心室中膈缺損可能會進展為左心室衰竭及肺動脈高壓，當肺動脈阻力（pulmonary vascular resistance）大於系統性血管阻力（systemic vascular resistance），會造成右側到左側的分流（right to left shunt），即 Eisenmenger 症候群，此時母親的死亡率會高達 30~50%",
+    "沒有修補的心室中膈缺損會有感染性心內膜炎（infective endocarditis）的風險，在懷疑有菌血症時，建議給預防性抗生素"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。小孩風險會增加。",
+    "正確。",
+    "題目算正確。現在 AHA 不列入常規預防。"
+   ],
+   "explain": "考點：先天性心臟病會增加小孩的風險。"
+  },
+  {
+   "id": "ob-medical-emergencies-fc5",
+   "type": "single",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "心臟病的孕婦生產，下列何種麻醉方法最佳？",
+   "options": [
+    "局部麻醉",
+    "硬脊膜外麻醉",
+    "腰椎麻醉",
+    "全身麻醉"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。止痛不夠。",
+    "**正確**。慢慢加藥，血壓穩。",
+    "錯。血壓掉太快。",
+    "錯。插管時血壓波動大。"
+   ],
+   "explain": "考點：心臟病生產 → 硬脊膜外。"
+  },
+  {
+   "id": "ob-medical-emergencies-fc6",
+   "type": "single",
+   "tag": "靜脈血栓與肺栓塞",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "25 歲女性無過去病史，懷孕 28 週因下肢疼痛至急診求診，經檢查後發現是下肢靜脈栓塞。針對此病人的治療，下列何者最不適合？",
+   "options": [
+    "warfarin",
+    "unfractionated heparin",
+    "low-molecular-weight heparin",
+    "若 anticoagulation 效果不好，可考慮放置 inferior vena cava filter"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適合（本題答案）**。會過胎盤。",
+    "適合。",
+    "適合。首選。",
+    "可以考慮。"
+   ],
+   "explain": "考點：懷孕用 heparin。"
+  },
+  {
+   "id": "ob-medical-emergencies-fc7",
+   "type": "single",
+   "tag": "肝臟",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "關於妊娠肝內膽汁淤積症（intrahepatic cholestasis of pregnancy, ICP），最直接導致胎兒不良預後的孕婦血清異常為：",
+   "options": [
+    "膽汁酸（bile acids）",
+    "膽紅素（bilirubin）",
+    "鹼性磷酸（alkaline phosphatase）",
+    "丙胺酸轉胺（alanine aminotransferase, ALT）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。懷孕本來就會高。",
+    "錯。和死胎沒有直接關係。"
+   ],
+   "explain": "考點：膽汁酸 ≥ 100 最危險。"
+  },
+  {
+   "id": "ob-medical-emergencies-fc8",
+   "type": "single",
+   "tag": "肝臟",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "妊娠期肝內膽汁淤積症（intrahepatic cholestasis of pregnancy, ICP）導致胎兒不良結局，最主要因素為：",
+   "options": [
+    "孕婦血清膽酸（bile acids）",
+    "孕婦血清直接膽紅素（direct bilirubin）",
+    "孕婦血清膽固醇（cholesterol）",
+    "孕婦血清穀草轉氨酶（AST）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：看膽汁酸。"
+  },
+  {
+   "id": "ob-medical-emergencies-fc9",
+   "type": "single",
+   "tag": "妊娠劇吐",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "下列何者不是妊娠劇吐症（hyperemesis gravidarum）的典型表現？",
+   "options": [
+    "腹痛",
+    "體重減輕",
+    "酮血症（ketonemia）",
+    "低血鉀"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。要找別的病。",
+    "是。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：瘦、脫水、酮體、低血鉀。"
+  },
+  {
+   "id": "ob-medical-emergencies-n01",
+   "type": "single",
+   "tag": "孕婦急救",
+   "sec": 1,
+   "source": "自編",
+   "stem": "30 週孕婦心跳停止，已壓胸 2 分鐘。關於胎兒，最適當？",
+   "options": [
+    "現在就準備剖腹，目標 5 分鐘內生出",
+    "先做胎心音監視 20 分鐘",
+    "先推去開刀房",
+    "等媽媽恢復心跳再說"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。主要是為了救媽媽。",
+    "錯。急救時不監測胎心音。",
+    "錯。原地做。",
+    "錯。會來不及。"
+   ],
+   "explain": "考點：5 分鐘。"
+  },
+  {
+   "id": "ob-medical-emergencies-n02",
+   "type": "single",
+   "tag": "孕婦急救",
+   "sec": 1,
+   "source": "自編",
+   "stem": "子癇前症孕婦正在滴硫酸鎂，突然心跳停止。除了 CPR，還要？",
+   "options": [
+    "停硫酸鎂，給鈣",
+    "加快硫酸鎂",
+    "給 protamine",
+    "給 methylergonovine"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。那是解 heparin。",
+    "錯。會讓血壓更高。"
+   ],
+   "explain": "考點：鎂中毒用鈣。"
+  },
+  {
+   "id": "ob-medical-emergencies-n03",
+   "type": "single",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "自編",
+   "stem": "這張圖的 B，為什麼會發紺？",
+   "options": [
+    "肺血管阻力太高，血由右往左流",
+    "左心室破裂",
+    "肺動脈瓣脫落",
+    "貧血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：艾森門格症候群。",
+   "img": [
+    {
+     "src": "figures/ob-medical-emergencies/w52-5.jpg",
+     "cap": "Williams Fig. 52-5"
+    }
+   ]
+  },
+  {
+   "id": "ob-medical-emergencies-n04",
+   "type": "single",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "自編",
+   "stem": "二尖瓣狹窄，剛生完 10 分鐘突然喘、兩側肺有囉音。最可能的原因？",
+   "options": [
+    "子宮收縮和靜脈回流，血量突然變多",
+    "脫水",
+    "低血糖",
+    "胎盤早期剝離"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。肺水腫。",
+    "錯。相反。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：剛生完最危險。"
+  },
+  {
+   "id": "ob-medical-emergencies-n05",
+   "type": "single",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "自編",
+   "stem": "哪一個最不建議懷孕？",
+   "options": [
+    "肺動脈高壓",
+    "修補好的心房中膈缺損",
+    "輕度二尖瓣脫垂",
+    "輕度肺動脈瓣狹窄"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。WHO 第 4 類。",
+    "錯。第 1 類。",
+    "錯。第 1 類。",
+    "錯。第 1 類。"
+   ],
+   "explain": "考點：肺高壓死亡率高。"
+  },
+  {
+   "id": "ob-medical-emergencies-n06",
+   "type": "single",
+   "tag": "靜脈血栓與肺栓塞",
+   "sec": 3,
+   "source": "自編",
+   "stem": "照這張流程圖，左腳腫的孕婦，壓迫超音波異常。下一步？",
+   "options": [
+    "直接治療",
+    "一定要再照 CTA",
+    "等 D-dimer",
+    "一週後再照"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。治療一樣，不用再照。",
+    "錯。",
+    "錯。會栓到肺。"
+   ],
+   "explain": "考點：腳有血栓就治療。",
+   "img": [
+    {
+     "src": "figures/ob-medical-emergencies/w55-2.jpg",
+     "cap": "Williams Fig. 55-2"
+    }
+   ]
+  },
+  {
+   "id": "ob-medical-emergencies-n07",
+   "type": "single",
+   "tag": "靜脈血栓與肺栓塞",
+   "sec": 3,
+   "source": "自編",
+   "stem": "產後深層靜脈血栓，要餵母奶，想吃口服藥。哪個可以？",
+   "options": [
+    "Warfarin",
+    "Rivaroxaban",
+    "Dabigatran",
+    "都要停止餵奶"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不會累積在母乳。",
+    "錯。餵奶不建議。",
+    "錯。餵奶不建議。",
+    "錯。"
+   ],
+   "explain": "考點：warfarin 懷孕不行、餵奶可以。"
+  },
+  {
+   "id": "ob-medical-emergencies-n08",
+   "type": "single",
+   "tag": "肝臟",
+   "sec": 4,
+   "source": "自編",
+   "stem": "34 週，手掌腳掌癢，只有抓痕。膽汁酸 120 μmol/L。什麼時候生？",
+   "options": [
+    "36 週",
+    "40 週",
+    "今天",
+    "等胎心音異常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。≥ 100。",
+    "錯。死胎風險太高。",
+    "錯。還沒到 36 週，沒有其他急事。",
+    "錯。胎心音測不出來。"
+   ],
+   "explain": "考點：≥ 100 → 36 週。"
+  },
+  {
+   "id": "ob-medical-emergencies-n09",
+   "type": "single",
+   "tag": "肝臟",
+   "sec": 4,
+   "source": "自編",
+   "stem": "哪個最能分出急性脂肪肝和 HELLP？",
+   "options": [
+    "低血糖、纖維蛋白原低",
+    "AST 高",
+    "噁心",
+    "蛋白尿"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。肝做不出東西。",
+    "錯。兩個都高。",
+    "錯。",
+    "錯。兩個都可能有。"
+   ],
+   "explain": "考點：肝衰竭的數字。"
+  },
+  {
+   "id": "ob-medical-emergencies-n10",
+   "type": "single",
+   "tag": "泌乳激素瘤",
+   "sec": 6,
+   "source": "自編",
+   "stem": "巨腺瘤的泌乳激素瘤，現在懷孕 20 週，沒有症狀。怎麼追蹤？",
+   "options": [
+    "定期視野檢查",
+    "每月驗泌乳激素",
+    "每月 MRI",
+    "立刻開刀"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。懷孕本來就高。",
+    "錯。有症狀才照。",
+    "錯。"
+   ],
+   "explain": "考點：看視野。"
+  },
+  {
+   "id": "ob-medical-emergencies-c01",
+   "type": "case",
+   "tag": "妊娠劇吐",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：吐不停的孕婦",
+   "stem": "26 歲，9 週，吐了 4 週，體重掉 7%。尿酮體 3+，鉀 2.8。",
+   "steps": [
+    {
+     "stem": "一定要做的影像？",
+     "options": [
+      "骨盆超音波",
+      "胃鏡",
+      "腹部電腦斷層",
+      "腦部 MRI"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。看葡萄胎、多胞胎。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "胎盤多、hCG 高 → 吐更多。"
+    },
+    {
+     "stem": "打含糖點滴前先給？",
+     "options": [
+      "Thiamine",
+      "維生素 K",
+      "鐵劑",
+      "葉酸"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "預防 Wernicke。"
+    },
+    {
+     "stem": "酸鹼變化最典型？",
+     "options": [
+      "低氯、低鉀的代謝性鹼中毒",
+      "呼吸性酸中毒",
+      "高血鉀酸中毒",
+      "完全正常"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。胃酸吐掉了。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "餓太久會再加酮酸。"
+    },
+    {
+     "stem": "住院後突然右下腹痛、發燒。要想？",
+     "options": [
+      "闌尾炎等其他病",
+      "劇吐的正常表現",
+      "藥物太少",
+      "甲狀腺亢進"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。腹痛不典型。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "腹痛、發燒 → 不是劇吐。"
+    }
+   ]
+  },
+  {
+   "id": "ob-medical-emergencies-f01",
+   "type": "flash",
+   "tag": "孕婦急救",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "孕婦 CPR 和一般人不同的三件事？",
+   "back": "**子宮推左、小一號管、5 分鐘生出胎兒**。"
+  },
+  {
+   "id": "ob-medical-emergencies-f02",
+   "type": "flash",
+   "tag": "孕婦急救",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "壓胸位置？",
+   "back": "**胸骨下半部**，和一般成人一樣。"
+  },
+  {
+   "id": "ob-medical-emergencies-f03",
+   "type": "flash",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "主動脈狹窄／二尖瓣狹窄怎麼給水？",
+   "back": "主動脈**偏濕**，二尖瓣**偏乾**。"
+  },
+  {
+   "id": "ob-medical-emergencies-f04",
+   "type": "flash",
+   "tag": "心臟病",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "圍產期心肌病變的時間？",
+   "back": "**最後一個月到產後 5 個月**。"
+  },
+  {
+   "id": "ob-medical-emergencies-f05",
+   "type": "flash",
+   "tag": "靜脈血栓與肺栓塞",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "懷孕血栓多在哪？",
+   "back": "**左腳**，骨盆和大腿的靜脈。"
+  },
+  {
+   "id": "ob-medical-emergencies-f06",
+   "type": "flash",
+   "tag": "肝臟",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "ICP 用什麼藥？",
+   "back": "**Ursodeoxycholic acid**。"
+  },
+  {
+   "id": "ob-medical-emergencies-f07",
+   "type": "flash",
+   "tag": "妊娠劇吐",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "劇吐打糖水前？",
+   "back": "**先給 thiamine**。"
+  },
+  {
+   "id": "ob-medical-emergencies-f08",
+   "type": "flash",
+   "tag": "泌乳激素瘤",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "懷孕時為什麼不驗泌乳激素？",
+   "back": "**正常懷孕就會很高**。"
+  }
+ ]
+}

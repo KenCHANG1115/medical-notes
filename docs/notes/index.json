@@ -799,6 +799,10 @@
         {
           "id": "ob-diabetes-thyroid",
           "name": "Diabetes, Thyroid & Obesity in Pregnancy：妊娠糖尿病、甲狀腺與肥胖"
+        },
+        {
+          "id": "ob-medical-emergencies",
+          "name": "Medical Complications & Maternal Resuscitation：孕期內科合併症與孕婦急救"
         }
       ]
     },
