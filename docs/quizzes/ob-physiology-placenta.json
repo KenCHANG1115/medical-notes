@@ -1,0 +1,737 @@
+{
+ "id": "ob-physiology-placenta",
+ "note": "ob-physiology-placenta",
+ "title": "Maternal-Fetal Physiology & Placenta：孕期生理與胎盤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-physiology-placenta-fc1",
+   "type": "single",
+   "tag": "胎盤與胎膜怎麼形成",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "早期懷孕之蛻膜（decidua）組織中何種免疫細胞最多，以調控胎盤滋養細胞（cytotrophoblast）之侵襲（invasion）和螺旋動脈重塑（spiral artery remodeling）？",
+   "options": [
+    "巨噬細胞（macrophage）",
+    "嗜中性顆粒白血球（neutrophil）",
+    "樹突狀細胞（dendritic cell）",
+    "自然殺手細胞（natural killer cell）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。約占 20%，第二多。",
+    "錯。",
+    "錯。數量少。",
+    "**正確**。"
+   ],
+   "explain": "考點：蛻膜 NK 細胞約占白血球 70%，幫忙改造血管。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc2",
+   "type": "single",
+   "tag": "胎盤與胎膜怎麼形成",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "關於妊娠組織之抗張強度（tensile strength），下列何組織表現最強？",
+   "options": [
+    "蛻膜（decidua）",
+    "羊膜（amnion）",
+    "絨毛膜（chorion）",
+    "合體滋養層（syncytiotrophoblast layer）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。比羊膜早破。",
+    "**正確**。",
+    "錯。比羊膜早破。",
+    "錯。是細胞層，不負責強度。"
+   ],
+   "explain": "考點：羊膜緻密層有交錯的膠原。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc4",
+   "type": "single",
+   "tag": "胎盤荷爾蒙",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "妊娠 8 週以後，母親血液中之黃體素（progesterone）主要來自下列何種組織分泌？",
+   "options": [
+    "母親卵巢黃體（corpus luteum of maternal ovary）",
+    "母親腎上腺（maternal adrenal gland）",
+    "胎兒腎上腺（fetal adrenal gland）",
+    "胎盤（placenta）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。那是 7 週以前。",
+    "錯。",
+    "錯。提供的是雌激素原料。",
+    "**正確**。"
+   ],
+   "explain": "考點：黃體 → 胎盤交接在 7–9 週。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc5",
+   "type": "single",
+   "tag": "胎盤荷爾蒙",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "在懷孕全程，母親血液中的下列何種荷爾蒙濃度並不會隨著妊娠週數增加而持續增加？",
+   "options": [
+    "雌二醇（estradiol）",
+    "雌三醇（estriol）",
+    "人類絨毛膜刺激激素（human chorionic gonadotropin）",
+    "人類胎盤催乳激素（human placental lactogen）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。一路上升。",
+    "錯。一路上升。",
+    "**正確**。約 9 週前後最高，再下降。",
+    "錯。升到 34–36 週。"
+   ],
+   "explain": "考點：hCG 只有前期高。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc6",
+   "type": "single",
+   "tag": "胎盤荷爾蒙",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "胎盤是內分泌器官，能合成不同的類固醇激素，但胎盤缺乏何種，在合成動情素或黃體素時，其前置物（precursors）必經由胎兒或母親提供？",
+   "options": [
+    "P450 aromatase",
+    "3-β-OH dehydrogenase",
+    "P450c 17 (17-hydroxylation & 17~20 desmolase)",
+    "21α-hydroxylase"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。胎盤有很多。",
+    "錯。胎盤有。",
+    "**正確**。",
+    "錯。不是做這兩種荷爾蒙的關鍵。"
+   ],
+   "explain": "考點：缺 P450c17 → 需要腎上腺的 DHEA-S。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc7",
+   "type": "single",
+   "tag": "胎盤荷爾蒙",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "下列何種情形不會造成懷孕時母親雌激素（estrogen）濃度降低？",
+   "options": [
+    "胎兒死亡（fetal demise）",
+    "胎兒胎盤硫酸酯酶缺乏（fetal-placental sulfatase deficiency）",
+    "唐氏症（Down syndrome）",
+    "胎兒骨髓成紅血細胞增多症（fetal erythroblastosis）"
+   ],
+   "answer": 3,
+   "why": [
+    "會降低。原料斷了。",
+    "會降低。DHEA-S 切不開。",
+    "會降低。Estriol 低。",
+    "**不會降低（本題答案）**。胎盤變大。"
+   ],
+   "explain": "考點：胎兒溶血 → 胎盤肥大 → 雌激素可能上升。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc8",
+   "type": "single",
+   "tag": "血液與凝血",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "懷孕期間血色素（hemoglobin）會生理性降低，主要原因為：",
+   "options": [
+    "孕婦身體的鐵儲存量減少",
+    "母體部分的血液流動到胎盤及胎兒身上",
+    "Reticulocytosis 的速度降低",
+    "血漿的容量（plasma volume）增加"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。那是缺鐵性貧血。",
+    "錯。兩邊的血不混合。",
+    "錯。網狀紅血球稍微增加。",
+    "**正確**。"
+   ],
+   "explain": "考點：稀釋。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc9",
+   "type": "single",
+   "tag": "血液與凝血",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "關於懷孕時期的敘述，下列何者正確？",
+   "options": [
+    "血色素（hemoglobin）上升",
+    "到足月時總血量上升 40%",
+    "紅血球體積（red cell volume）一直到懷孕 20 週後才開始上升",
+    "血比容積上升是由於紅血球體積上升多過於血漿體積而造成"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。下降。",
+    "**正確**。40–45%。",
+    "錯。早期就開始。",
+    "錯。血比容是下降。"
+   ],
+   "explain": "考點：總血量 ↑ 40%。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc10",
+   "type": "single",
+   "tag": "血液與凝血",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "懷孕期間不增加的凝血因子是：",
+   "options": [
+    "factor VII",
+    "factor VIII",
+    "factor IX",
+    "factor XI"
+   ],
+   "answer": 3,
+   "why": [
+    "會增加。",
+    "會增加。",
+    "會增加。",
+    "**不增加（本題答案）**。"
+   ],
+   "explain": "考點：例外是 XI、XIII。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc11",
+   "type": "single",
+   "tag": "心血管、姿勢與外傷",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "關於懷孕時生理上的變化，下列敘述何者最正確？",
+   "options": [
+    "心輸出量會增加",
+    "周邊血管阻力會增加",
+    "橫膈膜位置會下降",
+    "血液容積會減少"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。下降。",
+    "錯。上升約 4 公分。",
+    "錯。增加。"
+   ],
+   "explain": "考點：心輸出量 ↑、阻力 ↓。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc13",
+   "type": "single",
+   "tag": "心血管、姿勢與外傷",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "下列關於孕婦外傷的敘述何者錯誤？",
+   "options": [
+    "拯救胎兒的第一要件是急救及穩定孕婦的生命徵象",
+    "因為懷孕後血量增加，孕婦可能已有相當多的失血量，卻沒有明顯的休克徵象",
+    "若孕婦呈現休克現象，可左側躺以減少下腔靜脈的壓迫，增加回心血量",
+    "因為胎盤充滿含氧血，即使孕婦已經失血休克，胎兒仍不易立即缺氧"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。血量多 40%。",
+    "正確。解除下腔靜脈壓迫。",
+    "**錯誤（本題答案）**。胎盤不存氧。"
+   ],
+   "explain": "考點：媽媽休克 → 胎兒很快缺氧。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc14",
+   "type": "single",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "懷孕期間下列何者的變化視為正常的生理現象？",
+   "options": [
+    "serum creatinine 上升",
+    "thyroid-binding globulin 上升",
+    "hematocrit 上升",
+    "hair loss 增加"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。是下降。",
+    "**正確**。",
+    "錯。是下降。",
+    "錯。懷孕時減少，產後才掉。"
+   ],
+   "explain": "考點：雌激素 → 肝臟多做 TBG。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc15",
+   "type": "single",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "於正常懷孕期間，葡萄糖代謝會產生生理變化，下列何者不是懷孕時的現象？",
+   "options": [
+    "輕微的空腹低血糖",
+    "飯後高血糖更為明顯",
+    "飯後高胰島素血症（hyperinsulinemia）",
+    "飯後升糖激素（glucagon）更不受抑制"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。Glucagon 被壓得更低。"
+   ],
+   "explain": "考點：胰島素高，glucagon 就低。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc16",
+   "type": "single",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "懷孕時陰道以何種菌株為優勢菌株？",
+   "options": [
+    "Streptococcus agalactiae",
+    "Peptostreptococcus",
+    "Lactobacillus acidophilus",
+    "Staphylococcus aureus"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。是 GBS，要篩檢的菌。",
+    "錯。是厭氧菌。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：乳酸桿菌讓陰道維持酸性。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc17",
+   "type": "single",
+   "tag": "胎兒循環、胎兒呼吸與胎母出血",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "就胎兒循環而言，下列何者之循環血液含氧量最高？",
+   "options": [
+    "動脈導管（ductus arteriosus）",
+    "靜脈導管（ductus venosus）",
+    "升主動脈（ascending aorta）",
+    "上腔靜脈（superior vena cava）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。是右心室出來的混合血。",
+    "**正確**。直接接臍靜脈。",
+    "錯。已經混過。",
+    "錯。是上半身用過的血。"
+   ],
+   "explain": "考點：靜脈導管 > 升主動脈 > 動脈導管 > 上腔靜脈。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc18",
+   "type": "single",
+   "tag": "胎兒循環、胎兒呼吸與胎母出血",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "關於胎兒呼吸（respiration）之敘述，下列何者錯誤？",
+   "options": [
+    "胎兒呼吸於吸氣（inspiration）時胸壁會下塌（collapses），腹部膨出（protrudes）",
+    "胎兒呼吸頻率缺氧（hypoxia）時會下降",
+    "胎兒呼吸頻率隨妊娠週數（gestational age）胎兒成熟而降低",
+    "胎兒呼吸頻率不會受母親進食（meal）影響"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。飯後增加。"
+   ],
+   "explain": "考點：反向呼吸、飯後增加、缺氧減少。"
+  },
+  {
+   "id": "ob-physiology-placenta-fc19",
+   "type": "single",
+   "tag": "胎兒循環、胎兒呼吸與胎母出血",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "婦產科醫學中，有一種檢查利用胎兒紅血球含有胎兒血紅素（hemoglobin F），而胎兒血紅素對酸性染劑有較高的抗性（acid elution test），而能夠與母血紅血球做出區別；使得胎兒紅血球被染為紅色，而母血紅血球成為透明如鬼魅般（ghosts）的存在，這樣的檢查被稱作 Kleihauer-Betke test（K-B test），結果如圖所示。這種檢查通常是檢驗何種疾病？",
+   "options": [
+    "雙胞胎輸血症候群（twin-twin transfusion syndrome）",
+    "羊水栓塞（amniotic fluid embolism）",
+    "胎兒母體間出血（fetomaternal hemorrhage）",
+    "胎兒水腫（hydrops fetalis）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。是兩個胎兒之間。",
+    "錯。沒有專用的檢查，靠臨床。",
+    "**正確**。",
+    "錯。是可能的結果，不是檢查目的。"
+   ],
+   "explain": "考點：媽媽血裡數胎兒紅血球。",
+   "img": [
+    {
+     "src": "figures/ob-physiology-placenta/fc-109-q-kb.png",
+     "cap": "FC 109 年題目影像（彩色版）"
+    }
+   ]
+  },
+  {
+   "id": "ob-physiology-placenta-n01",
+   "type": "single",
+   "tag": "胎盤與胎膜怎麼形成",
+   "sec": 1,
+   "source": "自編",
+   "stem": "螺旋動脈改造失敗，血管仍然細又會收縮。最相關的疾病？",
+   "options": [
+    "子癲前症",
+    "妊娠糖尿病",
+    "妊娠劇吐",
+    "前置胎盤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。和胰島素阻抗有關。",
+    "錯。",
+    "錯。是胎盤位置問題。"
+   ],
+   "explain": "考點：改造不好 → 子癲前症、胎兒生長遲滯、早產。"
+  },
+  {
+   "id": "ob-physiology-placenta-n02",
+   "type": "single",
+   "tag": "胎盤與胎膜怎麼形成",
+   "sec": 1,
+   "source": "自編",
+   "stem": "螺旋動脈改造的「第二波」深入肌層，發生在什麼時候？",
+   "options": [
+    "12–16 週",
+    "第 3 週",
+    "24–28 週",
+    "足月"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。才剛著床。",
+    "錯。太晚。",
+    "錯。"
+   ],
+   "explain": "考點：第一波 < 12 週，第二波 12–16 週。"
+  },
+  {
+   "id": "ob-physiology-placenta-n03",
+   "type": "single",
+   "tag": "胎盤荷爾蒙",
+   "sec": 2,
+   "source": "自編",
+   "stem": "6 週孕婦因黃體破裂出血，手術切除黃體。接下來要做什麼？",
+   "options": [
+    "補充黃體素",
+    "不用處理，胎盤已經接手",
+    "補充 hCG 抗體",
+    "補充 hPL"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。7–9 週才交接。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：7 週前切掉黃體會流產。"
+  },
+  {
+   "id": "ob-physiology-placenta-n04",
+   "type": "single",
+   "tag": "血液與凝血",
+   "sec": 3,
+   "source": "自編",
+   "stem": "30 週孕婦 Hb 9.8 g/dL、MCV 74。最適當的解釋？",
+   "options": [
+    "缺鐵性貧血",
+    "正常的生理性貧血",
+    "血漿減少",
+    "胎兒溶血"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。生理性通常不會低於 11，MCV 也正常。",
+    "錯。血漿是增加。",
+    "錯。那是胎兒的問題。"
+   ],
+   "explain": "考點：第三孕期 < 11 → 不是單純稀釋。"
+  },
+  {
+   "id": "ob-physiology-placenta-n05",
+   "type": "single",
+   "tag": "心血管、姿勢與外傷",
+   "sec": 4,
+   "source": "自編",
+   "stem": "34 週孕婦平躺做超音波，突然頭暈、冒冷汗、血壓 80/50。第一步？",
+   "options": [
+    "轉成左側躺",
+    "立刻剖腹產",
+    "給降血壓藥",
+    "抽血驗 D-dimer"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。先解除壓迫。",
+    "錯。她血壓已經低。",
+    "錯。懷孕本來就高。"
+   ],
+   "explain": "考點：仰臥低血壓症候群。"
+  },
+  {
+   "id": "ob-physiology-placenta-n06",
+   "type": "single",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "自編",
+   "stem": "28 週孕婦 creatinine 1.0 mg/dL，檢驗單沒有標紅字。怎麼解讀？",
+   "options": [
+    "不正常，要查腎臟",
+    "正常，不用管",
+    "代表脫水是正常的",
+    "懷孕時本來就會上升"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。檢驗單用的是一般人標準。",
+    "錯。",
+    "錯。是下降。"
+   ],
+   "explain": "考點：孕婦正常約 0.5，≥ 0.9 要查。"
+  },
+  {
+   "id": "ob-physiology-placenta-n07",
+   "type": "single",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "自編",
+   "stem": "10 週孕婦：TSH 稍低、總 T4 高、free T4 正常，沒有症狀。最可能？",
+   "options": [
+    "正常懷孕變化",
+    "Graves 病",
+    "甲狀腺低下",
+    "甲狀腺癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。free T4 會高，也會有症狀。",
+    "錯。TSH 會高。",
+    "錯。"
+   ],
+   "explain": "考點：hCG 推甲狀腺；TBG 讓總 T4 上升。"
+  },
+  {
+   "id": "ob-physiology-placenta-n08",
+   "type": "single",
+   "tag": "胎兒循環、胎兒呼吸與胎母出血",
+   "sec": 6,
+   "source": "自編",
+   "stem": "胎兒出生後第一口氣，肺血管阻力會怎麼變？對卵圓孔的影響？",
+   "options": [
+    "下降；左心房壓力上升，把卵圓孔壓關",
+    "上升；卵圓孔打開",
+    "下降；右心房壓力上升",
+    "不變；靠藥物關閉"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。是左心房。",
+    "錯。"
+   ],
+   "explain": "考點：肺打開 → 血進肺 → 回左心房變多。"
+  },
+  {
+   "id": "ob-physiology-placenta-n09",
+   "type": "single",
+   "tag": "胎兒循環、胎兒呼吸與胎母出血",
+   "sec": 6,
+   "source": "自編",
+   "stem": "Rh 陰性媽媽，K-B test 估計胎兒全血流入 60 mL。需要幾劑 300 µg anti-D？",
+   "options": [
+    "2 劑",
+    "1 劑",
+    "4 劑",
+    "不用打"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只夠 30 mL。",
+    "錯。",
+    "錯。會產生抗體。"
+   ],
+   "explain": "考點：每 30 mL 胎兒全血 1 劑。"
+  },
+  {
+   "id": "ob-physiology-placenta-c01",
+   "type": "case",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：孕婦氣喘發作",
+   "stem": "30 歲，G1P0，30 週，氣喘史。喘了 6 小時，呼吸 30 次/分，兩側哮鳴音。",
+   "steps": [
+    {
+     "stem": "正常 30 週孕婦的 PaCO₂ 大約是？",
+     "options": [
+      "30–32 mmHg",
+      "40 mmHg",
+      "50 mmHg",
+      "20 mmHg"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。是一般人。",
+      "錯。",
+      "錯。太低。"
+     ],
+     "explain": "黃體素讓每口氣變深。"
+    },
+    {
+     "stem": "她的 PaCO₂ 40、pH 7.34。怎麼解讀？",
+     "options": [
+      "已經開始留 CO₂，是嚴重發作",
+      "正常，可以回家",
+      "代謝性鹼中毒",
+      "過度換氣"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。比她的基準高很多。",
+      "錯。",
+      "錯。過度換氣會更低。"
+     ],
+     "explain": "孕婦 PaCO₂ > 35 而且 pH < 7.35 就要小心。"
+    },
+    {
+     "stem": "為什麼她插管時特別容易缺氧？",
+     "options": [
+      "FRC 變小、耗氧變多",
+      "呼吸次數太慢",
+      "Hb 太高",
+      "肺變硬"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。肺的順應性不變。"
+     ],
+     "explain": "存的氧少，用得又快。"
+    },
+    {
+     "stem": "等待處置時，最適合的姿勢？",
+     "options": [
+      "坐起或側躺",
+      "平躺",
+      "頭低腳高",
+      "俯臥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。會壓到下腔靜脈。",
+      "錯。更喘。",
+      "錯。"
+     ],
+     "explain": "避開下腔靜脈壓迫。"
+    }
+   ]
+  },
+  {
+   "id": "ob-physiology-placenta-f01",
+   "type": "flash",
+   "tag": "胎盤與胎膜怎麼形成",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "改造螺旋動脈的是哪種細胞？",
+   "back": "**絨毛外滋養層（extravillous trophoblast）**。"
+  },
+  {
+   "id": "ob-physiology-placenta-f02",
+   "type": "flash",
+   "tag": "胎盤荷爾蒙",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "胎盤缺哪個酵素？後果？",
+   "back": "**P450c17** → 雌激素原料要靠腎上腺的 **DHEA-S**。"
+  },
+  {
+   "id": "ob-physiology-placenta-f03",
+   "type": "flash",
+   "tag": "血液與凝血",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "懷孕不上升的兩個凝血因子？",
+   "back": "**XI、XIII**。"
+  },
+  {
+   "id": "ob-physiology-placenta-f04",
+   "type": "flash",
+   "tag": "血液與凝血",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "孕婦貧血的 Hb 標準？",
+   "back": "第一、三孕期 **< 11**；第二孕期 **< 10.5 g/dL**。"
+  },
+  {
+   "id": "ob-physiology-placenta-f05",
+   "type": "flash",
+   "tag": "心血管、姿勢與外傷",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "懷孕時血壓最低在幾週？",
+   "back": "**24–26 週**。"
+  },
+  {
+   "id": "ob-physiology-placenta-f06",
+   "type": "flash",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "FRC、TV、呼吸次數怎麼變？",
+   "back": "FRC **↓**、TV **↑**、呼吸次數**不變**。"
+  },
+  {
+   "id": "ob-physiology-placenta-f07",
+   "type": "flash",
+   "tag": "胎兒循環、胎兒呼吸與胎母出血",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "胎兒含氧血怎麼走到腦？",
+   "back": "臍靜脈 → **靜脈導管** → 下腔靜脈 → 右心房 → **卵圓孔** → 左心 → 腦。"
+  },
+  {
+   "id": "ob-physiology-placenta-f08",
+   "type": "flash",
+   "tag": "呼吸、腎臟、內分泌與代謝",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "Chadwick、Goodell、Hegar？",
+   "back": "**變藍**、**子宮頸變軟**、**峽部變軟**。"
+  }
+ ]
+}

@@ -757,6 +757,13 @@
         {
           "id": "gyn-endometriosis",
           "name": "Endometriosis & Adenomyosis：子宮內膜異位症與子宮腺肌症"
+        },
+        {
+          "heading": "產科：懷孕與產檢"
+        },
+        {
+          "id": "ob-physiology-placenta",
+          "name": "Maternal-Fetal Physiology & Placenta：孕期生理與胎盤"
         }
       ]
     },

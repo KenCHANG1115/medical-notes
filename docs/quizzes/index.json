@@ -1508,6 +1508,17 @@
    }
   },
   {
+   "id": "ob-physiology-placenta",
+   "note": "ob-physiology-placenta",
+   "title": "Maternal-Fetal Physiology & Placenta：孕期生理與胎盤",
+   "counts": {
+    "fc": 17,
+    "single": 26,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",
