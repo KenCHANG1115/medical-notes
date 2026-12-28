@@ -1,0 +1,589 @@
+{
+ "id": "ob-fetal-health",
+ "note": "ob-fetal-health",
+ "title": "Fetal Health：胎兒健康",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-fetal-health-fc1",
+   "type": "single",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "孕婦感染茲卡病毒（Zika virus）垂直傳播（vertical transmission）給胎兒後導致的先天性茲卡症（congenital Zika syndrome），最嚴重的胎兒異常在下列那個器官系統？",
+   "options": [
+    "腦部",
+    "肺臟",
+    "心臟",
+    "骨骼系統"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。心臟要想德國麻疹。",
+    "錯。"
+   ],
+   "explain": "考點：小頭、腦室擴大、腦鈣化。"
+  },
+  {
+   "id": "ob-fetal-health-fc2",
+   "type": "single",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "懷孕期間，孕婦感染巨細胞病毒（cytomegalovirus, CMV），在此次懷孕的那段時期最容易透過垂直傳播（vertical transmission）途徑導致子宮內胎兒 CMV 感染？",
+   "options": [
+    "早孕期（first trimester）",
+    "中孕期（second trimester）",
+    "晚孕期（third trimester）",
+    "三個孕期有相同的傳播率"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。這時傳染率較低，但最嚴重。",
+    "錯。",
+    "**正確**。40–72%。",
+    "錯。"
+   ],
+   "explain": "考點：越晚越容易傳，越早越嚴重。"
+  },
+  {
+   "id": "ob-fetal-health-fc3",
+   "type": "single",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "FC 110 年",
+   "stem": "懷孕期間，母胎感染症經垂直傳播可引致子宮內胎兒感染（intrauterine fetal infection）導致胎兒缺陷。下列那一項胎兒超音波表徵不符合母胎感染病源的致畸型效應（teratogens effects）？",
+   "options": [
+    "胎兒水腫（hydrops fetalis）－微小病毒（parvovirus B19）",
+    "顱內鈣化（intracranial calcifications）－巨細胞病毒（cytomegalovirus, CMV）",
+    "先天性心臟缺陷（congenital heart defects）－弓形蟲（toxoplasmosis）",
+    "小頭症（microcephaly）－德國麻疹（rubella）"
+   ],
+   "answer": 2,
+   "why": [
+    "配對正確。",
+    "配對正確。",
+    "**配錯（本題答案）**。弓漿蟲是視網膜炎、鈣化、水腦。",
+    "配對正確。"
+   ],
+   "explain": "考點：心臟缺陷 → 德國麻疹。"
+  },
+  {
+   "id": "ob-fetal-health-fc4",
+   "type": "single",
+   "tag": "致畸藥物與媽媽的自體抗體",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "妊娠期合併全身性紅斑性狼瘡（systemic lupus erythematosus, SLE）導致新生兒狼瘡（neonatal lupus syndrome）的最主要相關性自體免疫抗體為：",
+   "options": [
+    "抗 Ro 抗體（Anti-Ro (SS-A)）",
+    "抗血小板抗體（Antiplatelet）",
+    "抗 Sm 抗體（Anti-Sm (Smith)）",
+    "抗磷脂抗體（Antiphospholipid）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。用來診斷 SLE。",
+    "錯。造成流產、血栓。"
+   ],
+   "explain": "考點：anti-Ro → 先天性心臟傳導阻滯。"
+  },
+  {
+   "id": "ob-fetal-health-fc5",
+   "type": "single",
+   "tag": "致畸藥物與媽媽的自體抗體",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "下列何者在懷孕初期絕對不可口服使用？",
+   "options": [
+    "isotretinoin",
+    "fluconazole",
+    "metformin",
+    "phenytoin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。短期低劑量風險低。",
+    "錯。可以用。",
+    "錯。會致畸，但必要時仍可用。"
+   ],
+   "explain": "考點：口服 A 酸絕對禁用。"
+  },
+  {
+   "id": "ob-fetal-health-fc6",
+   "type": "single",
+   "tag": "胎兒水腫與胎兒治療",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "導致胎兒水腫（hydrops fetalis）常見的原因，下列敘述何者錯誤？",
+   "options": [
+    "透納氏症（Turner syndrome）",
+    "巨細胞病毒（cytomegalovirus）感染",
+    "雙胞胎輸血症候群（twin-twin transfusion syndrome）",
+    "無腦症（anencephaly）"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**不會（本題答案）**。會羊水過多。"
+   ],
+   "explain": "考點：心臟、貧血、染色體、感染、雙胞胎輸血。"
+  },
+  {
+   "id": "ob-fetal-health-fc7",
+   "type": "single",
+   "tag": "胎兒水腫與胎兒治療",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "34 歲孕婦，G1P0，本次懷孕接受一般健保給付之產檢項目，產檢結果發現先天性橫膈膜疝氣（congenital diaphragmatic hernia），經與主治醫師討論後，由於橫膈膜疝氣合併肝臟脫疝（liver herniation），且肺部頭部比率（lung-to-head ratio）小於 1.4，而決定進行胎兒鏡氣管阻塞術（fetal endoscopic tracheal occlusion, FETO），手術順利，並於 34 週平安生產，下列何種疾病不宜考慮胎兒鏡手術？",
+   "options": [
+    "雙胞胎輸血症候群（twin-twin transfusion syndrome）",
+    "後尿道瓣膜（posterior urethral valve）",
+    "羊膜帶釋放（amnionic band release）",
+    "薦尾椎畸胎瘤（sacrococcygeal teratoma）"
+   ],
+   "answer": 3,
+   "why": [
+    "適合。用雷射。",
+    "適合。",
+    "適合。",
+    "**不宜（本題答案）**。要開放式手術。"
+   ],
+   "explain": "考點：腫瘤要切除，胎兒鏡做不了。"
+  },
+  {
+   "id": "ob-fetal-health-fc8",
+   "type": "single",
+   "tag": "胎兒水腫與胎兒治療",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "胎兒腹水的嚴重程度與下列何者呈現正相關？",
+   "options": [
+    "胎兒貧血的嚴重程度（degree and severity of anemia）",
+    "胎兒的心輸出量（cardiac output）",
+    "胎兒的低蛋白血症（hypoproteinemia）",
+    "胎兒的門脈高壓症（portal hypertension）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。是貧血造成的結果。",
+    "錯。是貧血造成的結果。"
+   ],
+   "explain": "考點：貧血越重，腹水越多。"
+  },
+  {
+   "id": "ob-fetal-health-fc9",
+   "type": "single",
+   "tag": "胎兒生長遲滯（FGR）",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "幾乎一半的胎兒死亡（fetal death），是由下列那一項懷孕併發症（pregnancy complication）造成的？",
+   "options": [
+    "子癇前症（preeclampsia）",
+    "羊水過少（oligohydramnios）",
+    "胎兒畸形（fetal malformations）",
+    "胎兒生長受限（fetal growth restriction）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：將近一半和 FGR 有關。"
+  },
+  {
+   "id": "ob-fetal-health-fc10",
+   "type": "single",
+   "tag": "胎兒生長遲滯（FGR）",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "胎兒 small for gestational age（SGA）之定義為何？",
+   "options": [
+    "體重小於 10th percentile",
+    "體重小於 20th percentile",
+    "體重小於 30th percentile",
+    "體重小於 40th percentile"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：SGA = 出生體重 < 第 10 百分位。"
+  },
+  {
+   "id": "ob-fetal-health-n01",
+   "type": "single",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "自編",
+   "stem": "幼兒園老師，懷孕 14 週，班上有人得第五病。Parvovirus IgM(+)、IgG(−)。最適當的追蹤？",
+   "options": [
+    "每 2 週超音波，連續 10 週",
+    "不用追蹤",
+    "立刻終止懷孕",
+    "打 parvovirus 疫苗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。看有沒有水腫、MCA 流速。",
+    "錯。IgM(+) 是最近感染。",
+    "錯。多數胎兒沒事。",
+    "錯。沒有疫苗。"
+   ],
+   "explain": "考點：造血被停掉 → 貧血 → 水腫。"
+  },
+  {
+   "id": "ob-fetal-health-n02",
+   "type": "single",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "自編",
+   "stem": "孕婦 CMV IgG(+)、IgM(+)，avidity 高。怎麼解讀？",
+   "options": [
+    "不能說是最近初次感染",
+    "一定是這個月才感染",
+    "從來沒感染過",
+    "胎兒一定已感染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。高 avidity 多半是舊感染。",
+    "錯。那要 avidity 低。",
+    "錯。IgG 是陽性。",
+    "錯。要靠羊水 PCR。"
+   ],
+   "explain": "考點：low = 最近；high = 以前。"
+  },
+  {
+   "id": "ob-fetal-health-n03",
+   "type": "single",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "自編",
+   "stem": "孕婦從沒得過水痘，昨天和水痘病人同住一室，抗體陰性。最適當？",
+   "options": [
+    "打 VariZIG",
+    "打水痘疫苗",
+    "等發病再說",
+    "終止懷孕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。最好 96 小時內。",
+    "錯。活疫苗，懷孕禁打。",
+    "錯。孕婦可能嚴重肺炎。",
+    "錯。"
+   ],
+   "explain": "考點：被動免疫。"
+  },
+  {
+   "id": "ob-fetal-health-n04",
+   "type": "single",
+   "tag": "致畸藥物與媽媽的自體抗體",
+   "sec": 2,
+   "source": "自編",
+   "stem": "慢性高血壓，吃 losartan，發現懷孕 6 週。最適當？",
+   "options": [
+    "停藥換成孕婦可用的降壓藥，不必終止懷孕",
+    "繼續吃到生",
+    "立刻終止懷孕",
+    "換成 enalapril"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。中後期會傷腎。",
+    "錯。第一孕期吃到可以放心。",
+    "錯。ACEI 也不行。"
+   ],
+   "explain": "考點：ACEI／ARB 傷胎兒的腎。"
+  },
+  {
+   "id": "ob-fetal-health-n05",
+   "type": "single",
+   "tag": "致畸藥物與媽媽的自體抗體",
+   "sec": 2,
+   "source": "自編",
+   "stem": "癲癇女性計畫懷孕。哪個藥造成神經管缺損的風險最高？",
+   "options": [
+    "Valproate",
+    "Lamotrigine",
+    "Levetiracetam",
+    "以上都一樣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。約 4%。",
+    "錯。較安全。",
+    "錯。較安全。",
+    "錯。"
+   ],
+   "explain": "考點：能換就先換，並補葉酸。"
+  },
+  {
+   "id": "ob-fetal-health-n06",
+   "type": "single",
+   "tag": "胎兒水腫與胎兒治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "這張圖的紅線代表什麼？",
+   "options": [
+    "1.5 MoM，超過要懷疑胎兒貧血",
+    "正常人的中位數",
+    "胎兒心跳上限",
+    "羊水量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是藍線。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：血越稀，流越快。",
+   "img": [
+    {
+     "src": "figures/ob-fetal-health/w18-1.png",
+     "cap": "Williams Fig. 18-1"
+    }
+   ]
+  },
+  {
+   "id": "ob-fetal-health-n07",
+   "type": "single",
+   "tag": "胎兒水腫與胎兒治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "台灣孕婦 26 週，胎兒全身水腫、胎盤很厚。夫妻 MCV 都是 65。最可能？",
+   "options": [
+    "Hb Bart 胎兒水腫",
+    "β 重型地中海貧血",
+    "ABO 血型不合",
+    "無腦症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。α 基因四個全缺。",
+    "錯。出生後才發病。",
+    "錯。多是 IgM，過不了胎盤。",
+    "錯。不會水腫。"
+   ],
+   "explain": "考點：東南亞最常見的原因。"
+  },
+  {
+   "id": "ob-fetal-health-n08",
+   "type": "single",
+   "tag": "胎兒生長遲滯（FGR）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "哪一個波形最危險？",
+   "options": [
+    "D：血流倒流",
+    "A：正常",
+    "B：阻力上升",
+    "C：舒張末期沒有血流"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。30–32 週就要生。",
+    "錯。",
+    "錯。",
+    "錯。也很嚴重，33–34 週生。"
+   ],
+   "explain": "考點：谷底掉到基準線下面。",
+   "img": [
+    {
+     "src": "figures/ob-fetal-health/w47-7.jpg",
+     "cap": "Williams Fig. 47-7"
+    }
+   ]
+  },
+  {
+   "id": "ob-fetal-health-n09",
+   "type": "single",
+   "tag": "胎兒生長遲滯（FGR）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "34 週，頭圍第 45 百分位、腹圍第 3 百分位。最可能的原因？",
+   "options": [
+    "胎盤功能不良",
+    "胎兒三染色體",
+    "第一孕期感染",
+    "媽媽身材嬌小"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不對稱型。",
+    "錯。通常對稱性變小。",
+    "錯。通常對稱性變小。",
+    "錯。整體等比例小。"
+   ],
+   "explain": "考點：血優先送腦，肚子小。"
+  },
+  {
+   "id": "ob-fetal-health-c01",
+   "type": "case",
+   "tag": "胎兒生長遲滯（FGR）",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：子宮太小",
+   "stem": "30 歲，G1P0，32 週，慢性高血壓。子宮底 27 cm。",
+   "steps": [
+    {
+     "stem": "下一步？",
+     "options": [
+      "超音波評估胎兒大小",
+      "下個月再量",
+      "立刻剖腹產",
+      "驗唐氏症四指標"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。差 5 cm 太多。",
+      "錯。",
+      "錯。週數過了。"
+     ],
+     "explain": "差 ≥ 3 cm 就要做。"
+    },
+    {
+     "stem": "估計體重第 2 百分位。最重要的追蹤工具？",
+     "options": [
+      "臍動脈杜卜勒",
+      "母血 AFP",
+      "子宮動脈攝影",
+      "胎兒 MRI"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "看胎盤的阻力。"
+    },
+    {
+     "stem": "結果：舒張末期沒有血流，沒有倒流。最適當？",
+     "options": [
+      "考慮住院、給類固醇、加強監測",
+      "每月追蹤一次",
+      "臥床加營養補充就好",
+      "吸氧治療兩週"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。沒有效。",
+      "錯。沒有效。"
+     ],
+     "explain": "沒有藥可以治 FGR。"
+    },
+    {
+     "stem": "情況穩定的話，預計幾週生？",
+     "options": [
+      "33–34 週",
+      "30 週",
+      "37 週",
+      "40 週"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。那是倒流。",
+      "錯。那是杜卜勒正常、< 第 3 百分位。",
+      "錯。"
+     ],
+     "explain": "沒有血流 33–34；倒流 30–32。"
+    }
+   ]
+  },
+  {
+   "id": "ob-fetal-health-f01",
+   "type": "flash",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "先天德國麻疹三聯？",
+   "back": "**心臟、白內障、耳聾**。"
+  },
+  {
+   "id": "ob-fetal-health-f02",
+   "type": "flash",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "先天弓漿蟲三聯？",
+   "back": "**脈絡膜視網膜炎、顱內鈣化、水腦**。"
+  },
+  {
+   "id": "ob-fetal-health-f03",
+   "type": "flash",
+   "tag": "先天感染",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "確定胎兒有沒有 CMV？",
+   "back": "**羊水 PCR**：感染後 ≥ 6 週而且滿 21 週。"
+  },
+  {
+   "id": "ob-fetal-health-f04",
+   "type": "flash",
+   "tag": "致畸藥物與媽媽的自體抗體",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "受孕後哪幾週最容易畸形？",
+   "back": "**第 3–8 週**（器官形成期）；前 2 週是全或無。"
+  },
+  {
+   "id": "ob-fetal-health-f05",
+   "type": "flash",
+   "tag": "致畸藥物與媽媽的自體抗體",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "Warfarin 胎兒的樣子？",
+   "back": "**塌鼻、骨骺點狀鈣化**。"
+  },
+  {
+   "id": "ob-fetal-health-f06",
+   "type": "flash",
+   "tag": "胎兒水腫與胎兒治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "胎兒水腫的定義？",
+   "back": "**兩處以上積水**，或一處積水＋全身皮膚水腫。"
+  },
+  {
+   "id": "ob-fetal-health-f07",
+   "type": "flash",
+   "tag": "胎兒水腫與胎兒治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "MCA 流速多少要懷疑貧血？",
+   "back": "**> 1.5 MoM**。"
+  },
+  {
+   "id": "ob-fetal-health-f08",
+   "type": "flash",
+   "tag": "胎兒生長遲滯（FGR）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "FGR 臍動脈：沒有血流、倒流各幾週生？",
+   "back": "**33–34 週**；**30–32 週**。"
+  }
+ ]
+}

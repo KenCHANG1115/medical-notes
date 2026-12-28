@@ -1,0 +1,677 @@
+{
+  "id": "ob-fetal-health",
+  "title": "Fetal Health：胎兒健康",
+  "title_en": "Congenital Infection, Teratogens, Hydrops Fetalis, Fetal Therapy and Fetal Growth Restriction",
+  "title_zh": "先天感染、致畸藥物、胎兒水腫與胎兒治療、生長遲滯",
+  "specialty": "婦產科",
+  "sources": [
+    "Williams Obstetrics 26e - Ch.67 Infectious Diseases (p.1183–1198)；Ch.8 Teratology (p.144–156)；Ch.18 Fetal Disorders (p.352–364)；Ch.19 Fetal Therapy (p.371–375)；Ch.47 Fetal-Growth Disorders (p.825–831)；Ch.7 (p.122)；Ch.35 (p.628)；Ch.62 (p.1110–1113)",
+    "First Choice 醫學(六) 第1冊上 2025 - 第一篇 甲、C 胎兒健康 (p.42–51) 8 題；B 產檢 (p.29–30) 2 題"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "ob-genetics-ultrasound",
+      "name": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波"
+    },
+    {
+      "id": "ob-prenatal-care",
+      "name": "Prenatal Care：產檢"
+    },
+    {
+      "id": "sexually-transmitted-infections",
+      "name": "Sexually Transmitted Infections：性傳染病"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 10 題｜最常考：**先天感染配對**、**胎兒水腫的原因**、**SGA 定義**\n1. 胎兒有問題，先問來源：**感染、藥物、媽媽的抗體、胎盤**\n2. 時間決定結果：**越早感染或用藥越嚴重**；**越晚感染越容易傳給胎兒**\n3. 各種原因走到最後，常見兩個樣子：**水腫**、**長不大**\n4. 水腫 → 先分**免疫性**（Rh）或**非免疫性**（九成），再量 **MCA 血流**看有沒有貧血\n5. 長不大 → 看**臍動脈杜卜勒**，決定**什麼時候生**"
+        }
+      ]
+    },
+    {
+      "title": "先天感染　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "病原",
+            "最有特色的發現",
+            "怎麼處理"
+          ],
+          "rows": [
+            [
+              "**CMV**",
+              "**腦室旁鈣化**、小頭、**聽力受損**、肝脾腫大",
+              "羊水 PCR；美國不常規篩檢"
+            ],
+            [
+              "**弓漿蟲**",
+              "**脈絡膜視網膜炎＋顱內鈣化＋水腦**",
+              "Spiramycin；胎兒已感染改用 pyrimethamine＋sulfadiazine＋folinic acid"
+            ],
+            [
+              "**德國麻疹**",
+              "**心臟**（肺動脈狹窄、中隔缺損）、**白內障**、**耳聾**",
+              "沒有特效藥；靠懷孕前打疫苗"
+            ],
+            [
+              "**Parvovirus B19**",
+              "**貧血 → 胎兒水腫**",
+              "每 2 週超音波，看 **MCA 流速**；嚴重時子宮內輸血"
+            ],
+            [
+              "**Zika**",
+              "**腦部**：小頭、腦室擴大、鈣化；關節攣縮",
+              "沒有特效藥；防蚊、避免性傳染"
+            ],
+            [
+              "**水痘**",
+              "**皮膚疤痕**、**肢體發育不全**、小眼",
+              "沒抗體的接觸者打 VariZIG"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **越晚感染，越容易傳給胎兒**：CMV 第三孕期 **40–72%**，弓漿蟲 36 週約 71%\n- **越早感染，胎兒越嚴重**\n- **德國麻疹是例外**：越早越容易影響胎兒，12 週前約 **90%**，20 週後很少\n- **CMV** 是最常見的先天感染；**初次感染**傳染率高（30–72%），復發只有 0.15–2%\n- **IgG avidity**：**低 = 最近才感染**；**高 = 舊的感染**\n- 確定胎兒有沒有感染 → **羊水 PCR**（CMV：感染後 ≥ 6 週，而且滿 21 週）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w67-1.jpg",
+          "label": "Williams Fig. 67-1　先天性 CMV 感染",
+          "caption": "A 頭：腦室擴大、腦室旁鈣化；B 肚子：腹水、腸道亮。",
+          "explain": "**【怎麼看】**A 圖標 LV 的黑色區域是**變大的側腦室**（1.3 cm，正常 5–9 mm），腦室**邊緣有亮亮的白點**，是鈣化。B 圖星號是**腹水**。\n**【考點】**鈣化**貼著腦室** → CMV。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w67-2.png",
+          "label": "Williams Fig. 67-2　懷疑 CMV 感染時的流程",
+          "caption": "看 IgG、IgM，再看 avidity。",
+          "explain": "**【怎麼看】**從中間三條比較：IgG(+)、IgM(−) 是舊感染；IgG(+)、IgM(+) 要再看 **avidity**，**low** 才是初次感染。\n**【考點】**IgM 陽性**不等於**最近感染，可以持續一年以上。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w67-6.png",
+          "label": "Williams Fig. 67-6　孕婦接觸 parvovirus B19 的流程",
+          "caption": "有最近感染 → 連續追蹤 10 週。",
+          "explain": "**【怎麼看】**IgG(+)、IgM(−) → 已免疫，不用追。IgM(+) → **每 2 週**超音波，連續 **10 週**。\n**【考點】**有水腫或 MCA 流速變快 → 抽臍帶血、**子宮內輸血**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 parvovirus 會讓胎兒水腫？**\n- 病毒專門破壞**正在製造紅血球的細胞**\n- 胎兒正在大量造血 → 一停產就**嚴重貧血**\n- 貧血 → 心臟拚命打 → **心衰竭 → 水腫**\n- 感染過了造血會恢復 → 多數**輸一次血**就夠"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼越晚感染越容易傳、但越早越嚴重？**\n- 越晚，胎盤越大、媽媽和胎兒的隔層越薄 → 病原**容易過去**\n- 越早，器官**正在成形** → 一旦受傷就是畸形"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **弓漿蟲沒有先天性心臟病**；有心臟病的是**德國麻疹**（FC 110 年）\n- 顱內鈣化：CMV 和弓漿蟲都有。CMV 在**腦室旁**；弓漿蟲常合併**水腦、視網膜炎**\n- Zika 最嚴重的是**腦**，不是心臟（FC 112 年）\n- CMV 題問「最容易傳」→ **第三孕期**；問「最嚴重」→ 第一孕期（FC 112 年）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：接觸水痘怎麼辦",
+          "text": "- 先問有沒有得過、打過疫苗；不確定就**驗抗體**（約 7 成其實有）\n- 沒有抗體 → **VariZIG**，最好 **96 小時內**，最晚 10 天內\n- 已經發病 → 口服 acyclovir；有**肺炎**要住院打針劑\n- 生產**前 5 天到後 2 天**媽媽發病 → 新生兒要打 VariZIG，因為來不及拿到媽媽的抗體\n- 水痘疫苗是活疫苗，**懷孕不能打**，產後補打；可以餵母乳"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：怎麼避免弓漿蟲",
+          "text": "- 肉煮熟、蔬果洗乾淨\n- 清貓砂戴手套，或請別人清\n- 懷孕**前**就有 IgG 的健康孕婦，胎兒幾乎沒有風險"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.67 p.1183–1198（Fig. 67-1、67-2 p.1184、67-6 p.1192）；Ch.15 p.275（側腦室正常值）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B、C 考題 p.30、46–47"
+        }
+      ]
+    },
+    {
+      "title": "致畸藥物與媽媽的自體抗體　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "藥物",
+            "胎兒的問題",
+            "記法"
+          ],
+          "rows": [
+            [
+              "**Isotretinoin**",
+              "小耳／無耳、顎裂、**心臟流出道**、胸腺、腦",
+              "**絕對禁用**"
+            ],
+            [
+              "**Valproate**",
+              "**神經管缺損**（約 4%）、智商較低",
+              "抗癲癇藥中風險**最高**"
+            ],
+            [
+              "Phenytoin",
+              "臉中段發育不良、**指甲和末節指骨小**",
+              "Fetal hydantoin syndrome"
+            ],
+            [
+              "**Warfarin**",
+              "**鼻樑塌、骨骺點狀鈣化**",
+              "關鍵 **6–9 週**"
+            ],
+            [
+              "**ACEI／ARB**",
+              "**腎臟**：少尿、羊水過少、肺發育不全",
+              "**中後期**最傷"
+            ],
+            [
+              "**NSAID**",
+              "**動脈導管提早關閉**、羊水過少",
+              "**20 週後**避免"
+            ],
+            [
+              "Lithium",
+              "**Ebstein anomaly**",
+              "絕對風險低"
+            ],
+            [
+              "Tetracycline",
+              "**牙齒變色**",
+              "25 週後"
+            ],
+            [
+              "Methimazole",
+              "頭皮缺損、後鼻孔閉鎖",
+              "第一孕期避免"
+            ],
+            [
+              "**酒精**",
+              "小頭、長不大、臉部特徵",
+              "可預防的發展障礙第一名"
+            ],
+            [
+              "Thalidomide",
+              "**短肢（phocomelia）**",
+              "月經後 34–50 天"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 受孕後 **2 週內**：**全或無**，不是流產就是沒事\n- 受孕後 **3–8 週**：**器官形成期**，最容易畸形\n- 之後：影響**長大和功能**\n- 高血壓孕婦**不用 ACEI／ARB**；不小心在第一孕期吃到 → 停藥，**不必終止懷孕**\n- 癲癇孕婦**不要自己停藥**；較安全的是 **lamotrigine、levetiracetam**\n- **Anti-Ro（SS-A）** → **新生兒狼瘡**：皮疹會消退，**先天性心臟傳導阻滯是永久的**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w7-2.png",
+          "label": "Williams Fig. 7-2　器官形成的時間表",
+          "caption": "粉紅色是器官形成期。",
+          "explain": "**【怎麼看】**由左到右是週數。黃色：著床期；**粉紅色：器官形成期**；綠色：長大期。找一個器官，看它的橫線落在哪幾週。\n**【考點】**神經管和心臟**最早** → 等發現懷孕才停藥，往往已經太晚。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w8-4.jpg",
+          "label": "Williams Fig. 8-4　Warfarin embryopathy",
+          "caption": "胎兒側臉超音波。",
+          "explain": "**【怎麼看】**臉朝左。從額頭往下看，該凸出來的**鼻子又短又塌**。\n**【考點】**塌鼻＋骨骺點狀鈣化 → **warfarin**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 isotretinoin 會同時傷耳朵、臉、心臟、胸腺？**\n- 這些器官都要靠同一群細胞：**神經脊細胞（neural crest）**\n- 維生素 A 類的藥會擋住它們**搬家** → 到不了的地方就長不好"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 anti-Ro 會讓胎兒心跳變慢？**\n- Anti-Ro 是 **IgG** → 會穿過胎盤\n- 攻擊胎兒的**房室結** → 發炎、結疤 → **傳導阻滯**\n- 有抗體的媽媽，胎兒心肌炎只有 2–3%；**前一胎有過就升到約 20%**\n- **Hydroxychloroquine** 可以降低風險"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 題目問「**絕對**不可以」→ **isotretinoin**。Phenytoin 會致畸，但**必要時仍可用**（FC 103 年）\n- 外用 A 酸吸收很少，沒有證據增加畸形；要避免的是**口服**\n- **Anti-Sm** 是診斷 SLE 用的；**抗磷脂抗體**造成的是**流產、血栓**，不是新生兒狼瘡（FC 112 年）\n- Fluconazole：出問題的是**長期高劑量**（每天 400–800 mg）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.8 p.145、148–156（Fig. 8-4 p.156）；Ch.7 p.122（Fig. 7-2）；Ch.62 p.1110、1113"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "C. p.46；考題 p.47–48、51"
+        }
+      ]
+    },
+    {
+      "title": "胎兒水腫與胎兒治療　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "免疫性",
+            "非免疫性"
+          ],
+          "rows": [
+            [
+              "比例",
+              "約 10%",
+              "**約 90%**"
+            ],
+            [
+              "原因",
+              "**Rh（D）**、Kell、c 等抗體 → 溶血",
+              "**心臟、染色體、貧血、感染、雙胞胎輸血**"
+            ],
+            [
+              "第一個檢查",
+              "**Indirect Coombs 陽性**",
+              "Indirect Coombs 陰性"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **定義**：**兩處以上**積水（腹水、肋膜、心包膜），或**一處積水＋全身皮膚水腫**（> 5 mm）\n- 非免疫性的原因：**心血管最多**；染色體以 **Turner** 為代表；感染以 **parvovirus B19** 最多\n- **東南亞**：**α 地中海貧血（Hb Bart）**是最主要原因\n- 多胞胎 → **雙胞胎輸血症候群**\n- 看胎兒有沒有貧血 → **MCA 最大流速 > 1.5 MoM** → 抽臍帶血、準備**子宮內輸血**\n- 胎兒貧血越嚴重 → 腹水越嚴重\n- **Mirror syndrome**：胎兒水腫，**媽媽也跟著水腫、高血壓、蛋白尿**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w18-4.jpg",
+          "label": "Williams Fig. 18-4　胎兒水腫的四種樣子",
+          "caption": "A 頭皮水腫＋腹水；B 肋膜積水；C 心包膜積液；D 腹水＋皮膚水腫。",
+          "explain": "**【怎麼看】**水在超音波是**黑色**。B 圖兩片灰色的肺（L）**泡在黑色的水裡**。C 圖心臟外面一圈黑。D 圖肚子裡的器官**漂在黑色的水中**。\n**【考點】**數一數有幾個地方積水 → **兩處以上**就是水腫。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w18-1.png",
+          "label": "Williams Fig. 18-1　MCA 最大流速和胎兒貧血",
+          "caption": "藍線：中位數；紅線：1.5 MoM。",
+          "explain": "**【怎麼看】**橫軸是週數，縱軸是流速。**紅點（嚴重貧血）多半在紅線上面**，藍點多半在下面。\n**【考點】**超過**紅線（1.5 MoM）** → 懷疑中重度貧血。35 週後偽陽性變多。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w19-6.jpg",
+          "label": "Williams Fig. 19-6　FETO：胎兒鏡氣管阻塞術",
+          "caption": "右上小圖：氣球塞住氣管。",
+          "explain": "**【怎麼看】**細細的胎兒鏡從媽媽肚皮進去，再進**胎兒的嘴巴**，在氣管放一顆小**氣球**。\n**【考點】**治療**嚴重的先天性橫膈疝氣**；26–30 週放，約 **34 週**拿掉。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "方式",
+            "做什麼"
+          ],
+          "rows": [
+            [
+              "**胎兒鏡**",
+              "**雙胞胎輸血（雷射）**、**橫膈疝氣（FETO）**、**羊膜帶鬆解**、**後尿道瓣膜**、脊髓脊膜膨出"
+            ],
+            [
+              "**開放式胎兒手術**",
+              "**薦尾畸胎瘤**、脊髓脊膜膨出、肺部腫塊（CCAM）"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼貧血會變成水腫？**\n- 貧血 → 心臟打更多血 → **心衰竭**，靜脈壓上升\n- 肝脾忙著造血 → 肝臟**白蛋白做得少**、門脈壓力上升\n- 組織缺氧 → 血管**變得會漏**\n- 三件事加在一起 → 水跑到肚子、胸腔、皮膚"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼量腦部的血流，就知道有沒有貧血？**\n- 血變稀 → 流得快\n- 心臟也打得更用力 → 更快\n- 所以 **MCA 流速變快 = 貧血**，不用扎針"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼塞住氣管可以救肺？**\n- 橫膈有洞 → 肝和腸子跑到胸腔 → **肺沒空間長**\n- 胎兒的肺會一直分泌液體；塞住 → 液體把肺**撐大** → 肺長大"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **無腦症不會造成胎兒水腫**（FC 111 年）；它會造成**羊水過多**\n- 腹水和**貧血程度**成正比，不是和白蛋白（FC 105 年）\n- **胎兒鏡**那題（FC 110 年）官方答案是**薦尾畸胎瘤**，Williams 也把它列在**開放式手術**。FC 詳解卻把它寫進胎兒鏡適應症，和自己的答案矛盾，以官方答案為準"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Rh 陰性媽媽怎麼預防",
+          "text": "- 沒有致敏的 D 陰性孕婦：**28 週**打一次 anti-D，**產後 72 小時內**再打一次（寶寶 D 陽性時）\n- 流產、子宮外孕、羊膜穿刺、絨毛取樣、腹部外傷後也要打\n- 標準劑量 300 μg，可以抵 30 mL 胎兒全血\n- 已經有 anti-D 抗體 → 打了沒用，改成追蹤抗體效價和 MCA\n- **ABO 不合**很少在肚子裡溶血：抗體多是 **IgM**，過不了胎盤"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.18 p.353–364（Fig. 18-1 p.356、18-4 p.362）；Ch.19 p.371、375（Fig. 19-6、Table 19-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B 考題 p.29；C. p.43；考題 p.48–49、51"
+        }
+      ]
+    },
+    {
+      "title": "胎兒生長遲滯（FGR）　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "SGA",
+            "FGR"
+          ],
+          "rows": [
+            [
+              "什麼時候說",
+              "**出生後**，看出生體重",
+              "**在肚子裡**，看超音波"
+            ],
+            [
+              "定義",
+              "**< 第 10 百分位**",
+              "**估計體重或腹圍 < 第 10 百分位**"
+            ],
+            [
+              "意思",
+              "個子小，**多數是健康的**",
+              "可能**沒長到該有的大小**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "對稱性",
+            "不對稱性"
+          ],
+          "rows": [
+            [
+              "比例",
+              "20–30%",
+              "**70–80%**"
+            ],
+            [
+              "時間",
+              "第一孕期就開始",
+              "第二孕期以後"
+            ],
+            [
+              "樣子",
+              "頭和肚子**一起小**",
+              "**肚子小、頭正常**"
+            ],
+            [
+              "想到",
+              "**染色體異常、先天感染**",
+              "**胎盤功能不好**：高血壓、子癲前症"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 篩檢：每次產檢量**子宮底高度**；和週數差 **≥ 3 cm** → 超音波\n- 診斷前先確認**週數正確**\n- FGR 最重要的追蹤：**臍動脈杜卜勒**，至少每週一次；體重每 **3 週**量一次\n- 變壞的順序：阻力上升 → **舒張末期沒有血流（AEDF）** → **血流倒流（REDF）**\n- 胎兒死亡中，**將近一半**和 **FGR** 有關"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "臍動脈杜卜勒",
+            "什麼時候生"
+          ],
+          "rows": [
+            [
+              "正常，體重第 3–9 百分位",
+              "**38–39 週**"
+            ],
+            [
+              "正常，體重 **< 第 3 百分位**",
+              "**37 週**"
+            ],
+            [
+              "**舒張末期沒有血流**",
+              "**33–34 週**"
+            ],
+            [
+              "**舒張末期倒流**",
+              "**30–32 週**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w47-7.jpg",
+          "label": "Williams Fig. 47-7　臍動脈杜卜勒",
+          "caption": "A 正常；B 阻力上升；C 舒張末期沒有血流；D 倒流。",
+          "explain": "**【怎麼看】**每座「山」是一次心跳，看**兩座山中間的谷底**。A：谷底**還很高**。B：谷底變低。C：谷底**碰到基準線**。D：谷底**掉到線下面**。\n**【考點】**C → 考慮住院；**D 最危險** → 住院、準備生。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-health/w47-6.png",
+          "label": "Williams Fig. 47-6　FGR 的處理流程",
+          "caption": "分支的關鍵是臍動脈杜卜勒。",
+          "explain": "**【怎麼看】**從上往下，在第三層分成三條：正常、**沒有血流**、**倒流**。越往右，生得越早。\n**【考點】**中間和右邊兩條都要先打**類固醇**促進肺成熟。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼不對稱型的頭不會小？**\n- 胎盤給的不夠 → 胎兒把血**優先送給腦和心臟**\n- 肝臟、肚子分到的少 → 肝醣存不起來 → **腹圍變小**\n- 所以 FGR 的定義也把**腹圍**列進去"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼看「臍動脈」就知道胎盤好不好？**\n- 臍動脈是胎兒把血**送進胎盤**的路\n- 胎盤血管壞掉、塞住 → 阻力變大 → 血**推不進去**\n- 先是舒張期變慢，再來停住，最後**倒流**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- SGA 的切點是 **10**，不是 3 或 5（FC 106 年）\n- 「幾乎一半的胎兒死亡」→ 選 **FGR**，不是子癲前症（FC 111 年）\n- **臥床、補充營養、吸氧、阿斯匹靈、heparin 都治不好** FGR → 唯一能做的是**決定生產時機**\n- 有 FGR **不等於要剖腹產**；胎心音正常可以試陰道產"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：找原因",
+          "text": "- **胎兒**：染色體、構造異常、CMV、弓漿蟲\n- **胎盤**：侷限性胎盤鑲嵌、臍帶帆狀附著\n- **媽媽**：高血壓、子癲前症、腎病、SLE、抗磷脂症候群、抽菸、營養不良\n- **32 週前**就發生 → 詳細超音波，考慮**羊膜穿刺**驗染色體和感染\n- 國人胎兒平均體重（FC）：28 週約 1,000 g、32 週約 1,500 g、34 週約 2,000 g、36 週約 2,500 g"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.47 p.825–831（Fig. 47-6 p.829、47-7 p.830）；Ch.35 p.628"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "C. p.44–46；考題 p.49–50"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 110 年）：哪一個「感染—超音波表現」配錯了？",
+          "text": "1. Parvovirus → 破壞造血 → 貧血 → **水腫**：對\n2. CMV → 腦室旁**鈣化**：對\n3. 德國麻疹 → 小頭、白內障、心臟：小頭**對**\n4. 弓漿蟲 → 記三個：**視網膜炎、鈣化、水腦** → **沒有心臟**\n5. 答案：先天性心臟缺陷－弓形蟲"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 111 年）：哪一個不會造成胎兒水腫？",
+          "text": "1. 想機轉：水腫 = **心衰竭、貧血、低蛋白、淋巴塞住**\n2. Turner → 淋巴接不上 → 會\n3. CMV → 貧血、肝炎、心肌炎 → 會\n4. 雙胞胎輸血 → 受血者血太多 → 心衰竭 → 會\n5. **無腦症** → 心臟、血球、淋巴都正常 → 不會"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：33 週，媽媽血壓 150/95，子宮底 28 cm",
+          "text": "1. 33 週卻只有 28 cm → 差 5 cm → **超音波**\n2. 估計體重第 2 百分位，頭圍正常、**腹圍很小** → **不對稱型 FGR** → 胎盤的問題\n3. 為什麼胎盤不好？→ 高血壓 → 驗**子癲前症**（尿蛋白、血小板、肝腎功能）\n4. 胎兒撐得住嗎？→ 量**臍動脈杜卜勒** → 舒張末期**沒有血流**\n5. 處置：**住院、類固醇**、每天做 NST\n6. 已經 33 週 → 到了 **33–34 週**的時間 → 準備生產"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.67 p.1183–1198；Ch.18 p.360–362；Ch.47 p.829–831"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "B、C 考題 p.30、48"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊上原頁影像核對；題號為本篇重編。來源：甲、產前時期 C 胎兒健康 12 題中的 8 題，加上 B 產檢的 2 題（胎兒鏡手術、先天感染配對）。C 章其餘 4 題：地中海貧血、頭臀徑、癲癇補葉酸在產檢篇，羊水調控在胎兒評估篇。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "先天感染（§先天感染）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：孕婦感染茲卡病毒（Zika virus）垂直傳播（vertical transmission）給胎兒後導致的先天性茲卡症（congenital Zika syndrome），最嚴重的胎兒異常在下列那個器官系統？（A 腦部 B 肺臟 C 心臟 D 骨骼系統）（FC 112 年）",
+          "text": "**答：(A)。** 小頭、腦室擴大、腦鈣化。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：懷孕期間，孕婦感染巨細胞病毒（cytomegalovirus, CMV），在此次懷孕的那段時期最容易透過垂直傳播（vertical transmission）途徑導致子宮內胎兒 CMV 感染？（A 早孕期（first trimester） B 中孕期（second trimester） C 晚孕期（third trimester） D 三個孕期有相同的傳播率）（FC 112 年）",
+          "text": "**答：(C)。** 越晚越容易傳，越早越嚴重。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：懷孕期間，母胎感染症經垂直傳播可引致子宮內胎兒感染（intrauterine fetal infection）導致胎兒缺陷。下列那一項胎兒超音波表徵不符合母胎感染病源的致畸型效應（teratogens effects）？（A 胎兒水腫（hydrops fetalis）－微小病毒（parvovirus B19） B 顱內鈣化（intracranial calcifications）－巨細胞病毒（cytomegalovirus, CMV） C 先天性心臟缺陷（congenital heart defects）－弓形蟲（toxoplasmosis） D 小頭症（microcephaly）－德國麻疹（rubella））（FC 110 年）",
+          "text": "**答：(C)。** 心臟是德國麻疹。"
+        },
+        {
+          "type": "heading",
+          "text": "致畸藥物與自體抗體（§致畸藥物）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：妊娠期合併全身性紅斑性狼瘡（systemic lupus erythematosus, SLE）導致新生兒狼瘡（neonatal lupus syndrome）的最主要相關性自體免疫抗體為：（A 抗 Ro 抗體（Anti-Ro (SS-A)） B 抗血小板抗體（Antiplatelet） C 抗 Sm 抗體（Anti-Sm (Smith)） D 抗磷脂抗體（Antiphospholipid））（FC 112 年）",
+          "text": "**答：(A)。** 最嚴重是永久的心臟傳導阻滯。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：下列何者在懷孕初期絕對不可口服使用？（A isotretinoin B fluconazole C metformin D phenytoin）（FC 103 年）",
+          "text": "**答：(A)。** 擋住神經脊細胞搬家。"
+        },
+        {
+          "type": "heading",
+          "text": "胎兒水腫與胎兒治療（§胎兒水腫）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：導致胎兒水腫（hydrops fetalis）常見的原因，下列敘述何者錯誤？（A 透納氏症（Turner syndrome） B 巨細胞病毒（cytomegalovirus）感染 C 雙胞胎輸血症候群（twin-twin transfusion syndrome） D 無腦症（anencephaly））（FC 111 年）",
+          "text": "**答：(D)。** 無腦症是羊水過多。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：34 歲孕婦，G1P0，本次懷孕接受一般健保給付之產檢項目，產檢結果發現先天性橫膈膜疝氣（congenital diaphragmatic hernia），經與主治醫師討論後，由於橫膈膜疝氣合併肝臟脫疝（liver herniation），且肺部頭部比率（lung-to-head ratio）小於 1.4，而決定進行胎兒鏡氣管阻塞術（fetal endoscopic tracheal occlusion, FETO），手術順利，並於 34 週平安生產，下列何種疾病不宜考慮胎兒鏡手術？（A 雙胞胎輸血症候群（twin-twin transfusion syndrome） B 後尿道瓣膜（posterior urethral valve） C 羊膜帶釋放（amnionic band release） D 薦尾椎畸胎瘤（sacrococcygeal teratoma））（FC 110 年）",
+          "text": "**答：(D)。** 要開放式胎兒手術。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：胎兒腹水的嚴重程度與下列何者呈現正相關？（A 胎兒貧血的嚴重程度（degree and severity of anemia） B 胎兒的心輸出量（cardiac output） C 胎兒的低蛋白血症（hypoproteinemia） D 胎兒的門脈高壓症（portal hypertension））（FC 105 年）",
+          "text": "**答：(A)。** 後面三個都是貧血造成的結果。"
+        },
+        {
+          "type": "heading",
+          "text": "生長遲滯（§胎兒生長遲滯）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：幾乎一半的胎兒死亡（fetal death），是由下列那一項懷孕併發症（pregnancy complication）造成的？（A 子癇前症（preeclampsia） B 羊水過少（oligohydramnios） C 胎兒畸形（fetal malformations） D 胎兒生長受限（fetal growth restriction））（FC 111 年）",
+          "text": "**答：(D)。** 越小風險越高。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：胎兒 small for gestational age（SGA）之定義為何？（A 體重小於 10th percentile B 體重小於 20th percentile C 體重小於 30th percentile D 體重小於 40th percentile）（FC 106 年）",
+          "text": "**答：(A)。** 記 10。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "腦室旁鈣化＋聽力受損",
+              "**CMV**"
+            ],
+            [
+              "視網膜炎＋鈣化＋水腦",
+              "**弓漿蟲**"
+            ],
+            [
+              "白內障＋耳聾＋心臟",
+              "**德國麻疹**"
+            ],
+            [
+              "小孩臉紅疹，孕婦接觸後胎兒水腫",
+              "**Parvovirus B19**"
+            ],
+            [
+              "皮膚疤痕＋肢體短",
+              "**水痘**"
+            ],
+            [
+              "IgG avidity 低",
+              "**最近初次感染**"
+            ],
+            [
+              "小耳、心臟流出道、胸腺",
+              "**Isotretinoin**"
+            ],
+            [
+              "塌鼻＋骨骺點狀鈣化",
+              "**Warfarin**"
+            ],
+            [
+              "羊水過少＋腎衰竭",
+              "**ACEI／ARB**"
+            ],
+            [
+              "胎兒心跳 60、媽媽有 SLE",
+              "**Anti-Ro → 傳導阻滯**"
+            ],
+            [
+              "MCA > 1.5 MoM",
+              "**胎兒貧血 → 子宮內輸血**"
+            ],
+            [
+              "橫膈疝氣放氣球",
+              "**FETO**"
+            ],
+            [
+              "頭正常、肚子小",
+              "**不對稱型 FGR → 胎盤**"
+            ],
+            [
+              "臍動脈舒張末期倒流",
+              "**30–32 週生**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
