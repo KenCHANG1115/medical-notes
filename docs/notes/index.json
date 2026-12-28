@@ -735,6 +735,13 @@
         {
           "id": "gyn-cervical-cancer",
           "name": "Cervical Cancer：子宮頸癌"
+        },
+        {
+          "heading": "婦科：卵巢"
+        },
+        {
+          "id": "gyn-adnexal-mass",
+          "name": "Adnexal Mass, Germ Cell & Sex Cord Tumors：附屬器腫塊、生殖細胞瘤與性索間質瘤"
         }
       ]
     },

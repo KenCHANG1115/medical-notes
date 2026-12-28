@@ -1464,6 +1464,17 @@
    }
   },
   {
+   "id": "gyn-adnexal-mass",
+   "note": "gyn-adnexal-mass",
+   "title": "Adnexal Mass, Germ Cell & Sex Cord Tumors：附屬器腫塊、生殖細胞瘤與性索間質瘤",
+   "counts": {
+    "fc": 33,
+    "single": 41,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

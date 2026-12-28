@@ -1,0 +1,1115 @@
+{
+ "id": "gyn-adnexal-mass",
+ "note": "gyn-adnexal-mass",
+ "title": "Adnexal Mass, Germ Cell & Sex Cord Tumors：附屬器腫塊、生殖細胞瘤與性索間質瘤",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-adnexal-mass-fc1",
+   "type": "single",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "關於骨盆腔腫瘤的處置原則，下列敘述何者最不適當？",
+   "options": [
+    "30 歲婦女發現 5 公分的卵巢囊腫，建議定期超音波追蹤",
+    "30 歲婦女發現 10 公分的卵巢囊腫，建議進行手術處置",
+    "60 歲婦女發現 5 公分的卵巢囊腫，建議定期超音波追蹤",
+    "60 歲婦女發現 10 公分的卵巢囊腫，建議進行手術處置"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。官方認為停經後要更積極評估。",
+    "適當。"
+   ],
+   "explain": "考點：停經後的囊腫。若確定是單純囊腫且 CA-125 正常，現在可以追蹤。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc2",
+   "type": "single",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "一個 7 歲女孩，初經尚未來潮，由媽媽陪同來到門診。主訴肚子脹脹的但不會痛，於別科檢查時發現有卵巢囊腫而轉診。你安排婦科超音波發現單側卵巢有一直徑約 6×6 公分的卵巢囊腫，囊腫為單一腔室（unilocular），內部並無回音或固態組織，腹腔內部並無腹水，另一側卵巢為正常。下列何者為最適當的處理方法？",
+   "options": [
+    "密切觀察（observation）",
+    "卵巢囊腫抽吸（cyst aspiration）",
+    "單側卵巢囊腫切除手術（unilateral oophorocystectomy）",
+    "單側卵巢全切除手術（unilateral oophorectomy）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。會復發。",
+    "錯。太積極。",
+    "錯。太積極。"
+   ],
+   "explain": "考點：單房、無實質、無腹水 → 觀察。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc3",
+   "type": "single",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "52 歲更年期婦女，G2P2，體重 60 公斤，陰道超音波檢查有 3 公分的右側卵巢單純囊腫（simple cyst），血中 CA 125 濃度為 19 IU/mL。她本人不抽煙。直系家屬中無乳癌或卵巢癌的病人。進一步何者為最恰當的處置？",
+   "options": [
+    "做腹部或骨盆腔的電腦斷層檢查",
+    "腹腔鏡手術",
+    "三個月內再做一次陰道超音波",
+    "服用口服避孕藥"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。避孕藥不會加速消退。"
+   ],
+   "explain": "考點：單純囊腫＋CA-125 正常 → 追蹤。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc4",
+   "type": "single",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "46 歲生過四胎之婦女，於第四胎生產時接受輸卵管結紮手術。現因不正常陰道出血而就醫，經陰道診視發現子宮頸表面平滑，血液自子宮頸口處流出，觸診發現子宮大小正常無觸痛之情形。經陰道超音波掃瞄子宮大小正常無內膜增生之情形，然而於子宮附屬物區發現有香腸般水囊狀物，最長部位為 9.5 公分而最寬部位為 3.9 公分，此水囊狀物最適合之診斷為：",
+   "options": [
+    "尿道憩室（urethral diverticulum）",
+    "盲腸炎（appendicitis）",
+    "輸尿管水腫（hydroureter）",
+    "輸卵管水腫（hydrosalpinx）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。在尿道旁，不在附屬器。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：香腸狀水囊。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-105-q-us.png",
+     "cap": "FC 105 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc5",
+   "type": "single",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "一位 16 歲智能不足且無性經驗之女孩，長期有慢性便秘之情形，近日因下腹脹痛及小腹微凸而到院接受診察。經腹部超音波發現腹中有一水囊狀物（如下圖＊處），位於子宮上面。子宮體之矢狀切面大小為 5×4 公分，子宮內膜厚度為 1.4 公分，對此水囊狀物作進一步鑑別診斷之最適合處置為何？",
+   "options": [
+    "電腦斷層掃描或核磁共振造影檢查",
+    "子宮內視鏡檢查及子宮內容物搔刮手術",
+    "經腹部水囊穿刺囊液並送細胞學檢查",
+    "導尿後再次超音波掃描"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。先排除膀胱。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：子宮上方的大水囊先想膀胱。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-104-q-us.png",
+     "cap": "FC 104 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc6",
+   "type": "single",
+   "tag": "卵巢腫瘤四大類",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "Psammoma bodies 最常見於何種卵巢瘤？",
+   "options": [
+    "子宮內膜異位瘤（endometrioma）",
+    "漿液性瘤（serous cystadenoma）",
+    "黏液性瘤（mucinous cystadenoma）",
+    "畸胎瘤（teratoma）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：serous ↔ psammoma。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc7",
+   "type": "single",
+   "tag": "卵巢腫瘤四大類",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "37 歲女性，下腹部電腦斷層檢查呈現如圖，箭號所指之敘述何者最為可能？",
+   "options": [
+    "囊腺瘤（cystadenoma）",
+    "子宮肌瘤（myoma）",
+    "畸胎瘤（teratoma）",
+    "膀胱瘤（bladder tumor）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。肌瘤是實質。",
+    "錯。沒有脂肪和鈣化。",
+    "錯。病灶在膀胱外。"
+   ],
+   "explain": "考點：水樣、薄壁。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-110-q-ct.png",
+     "cap": "FC 110 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc8",
+   "type": "single",
+   "tag": "卵巢腫瘤四大類",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "37 歲女性病人經電腦斷層檢查，發現影像中箭號所指處有結腸肝彎處腫瘤阻塞，合併右側卵巢多囊性腫瘤，下列有關卵巢的診斷何者最恰當？",
+   "options": [
+    "cystadenoma",
+    "Krukenberg tumor",
+    "endometrioma",
+    "dermoid cyst"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：腸癌＋卵巢腫塊 → 轉移。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-113-q-ct.png",
+     "cap": "FC 113 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc9",
+   "type": "single",
+   "tag": "腫瘤標記：一張表",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "下列何者腫瘤與其特定的腫瘤標記（tumor marker）之配對正確？",
+   "options": [
+    "choriocarcinoma；LDH",
+    "yolk sac tumor；β-hCG",
+    "granulosa cell tumor；AMH",
+    "epithelial ovarian cancer；SCC"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。應為 hCG。",
+    "錯。應為 AFP。",
+    "**正確**。",
+    "錯。應為 CA-125。"
+   ],
+   "explain": "考點：granulosa ↔ AMH、inhibin。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc10",
+   "type": "single",
+   "tag": "腫瘤標記：一張表",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "有關卵巢生殖細胞腫瘤及其分泌的標記物質，下列何者錯誤？",
+   "options": [
+    "dysgerminoma：AFP (-), hCG (-)",
+    "immature teratoma：AFP (+), hCG (+)",
+    "choriocarcinoma：AFP (-), hCG (+)",
+    "endodermal sinus tumor：AFP (+), hCG (-)"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。不分泌 hCG。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：兩個都陽性是 embryonal carcinoma。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc11",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "一個 25 歲有過性經驗女性來到急診，她主訴為腹痛併有噁心想吐，她的最後一次月經是 27 天前。手術中發現闌尾為正常，但子宮附件（adnexum）有腫塊，腫塊組織切除後圖像如右，下列何者是最有可能的診斷？",
+   "options": [
+    "輸卵管卵巢膿瘍（tubo-ovarian abscess）",
+    "卵巢子宮內膜異位瘤（ovarian endometrioma）",
+    "輸卵管子宮外孕（tubal pregnancy）",
+    "卵巢畸胎瘤（ovarian teratoma）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。會是咖啡色液體。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：頭髮＋油脂。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-110-q-gross.png",
+     "cap": "FC 110 年題目影像（彩色版）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc12",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "自成熟的卵巢畸胎瘤（mature ovarian teratoma）中長出的惡性腫瘤，其中最常見的是：",
+   "options": [
+    "serous cystadenocarcinoma",
+    "clear cell carcinoma",
+    "squamous cell carcinoma",
+    "mucinous cystadenocarcinoma"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：來自皮膚上皮。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc13",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "有關卵巢畸胎瘤（teratoma）的敘述，下列何者正確？",
+   "options": [
+    "通常發生在青少年期，未成熟畸胎瘤（immature teratoma）若發生在孩童，預後會較差",
+    "成熟畸胎瘤（mature teratoma）是良性腫瘤，但偶而會出現體細胞惡性變化，其中以 adenocarcinoma 最常見",
+    "單純的未成熟畸胎瘤（immature teratoma）沒有適當的血清腫瘤指標，除非是 mixed germ cell tumor 出現",
+    "卵巢未成熟畸胎瘤（immature teratoma）有時會出現腹腔神經膠質瘤病（gliomatosis peritonei），這是惡性度高的轉移病灶，預後差"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。兒童預後較好。",
+    "錯。是鱗狀細胞癌。",
+    "**正確**。",
+    "錯。成熟神經膠，預後好。"
+   ],
+   "explain": "考點：immature teratoma 沒有合適標記。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc14",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "18 歲女性，因急性下腹痛就醫，腹部 X 光影像如圖，最可能的診斷為何？",
+   "options": [
+    "右髂內動脈瘤（right internal iliac artery aneurysm）",
+    "骨盆腔發炎性疾病（pelvic inflammatory disease）",
+    "畸胎瘤（teratoma）",
+    "薦骨骨折（sacral bone fracture）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：骨盆裡有牙齒。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-111-q-xray.png",
+     "cap": "FC 111 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc15",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 108 年",
+   "stem": "21 歲女性因為左下腹痛求診，內診發現左側卵巢腫大，超音波檢查顯示左側卵巢實質腫瘤，而內含物似乎是骨頭及牙齒。這類腫瘤約有多少百分比是雙側性？",
+   "options": [
+    "小於 1%",
+    "2~3%",
+    "10~15%",
+    "50%"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：畸胎瘤約 10–15% 雙側。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc16",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "43 歲女性病人，健檢時發現 CA-199 升高，接受腹部影像檢查，左圖為骨盆處橫切超音波，右圖為 CT 最可能之診斷為何？",
+   "options": [
+    "卵巢癌（ovarian cancer）",
+    "卵巢畸胎瘤（ovarian teratoma）",
+    "子宮內膜異位（endometriosis）",
+    "卵巢濾泡囊腫（ovarian follicular cyst）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：脂肪密度；CA 19-9 也會升高。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-107-q-us-ct.png",
+     "cap": "FC 107 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc17",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "33 歲女性病患因腹痛接受電腦斷層檢查，發現下腹部有一病灶，內有鈣化成分如圖。其診斷為何：",
+   "options": [
+    "子宮肌瘤（uterine myoma）",
+    "卵巢癌（ovarian cancer）",
+    "輸卵管卵巢膿瘍（tubo-ovarian abscess）",
+    "畸胎瘤（teratoma）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：脂肪＋牙齒。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-107-q-ct.png",
+     "cap": "FC 107 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc18",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "廣泛新血管生成（angiogenesis）不會發生在：",
+   "options": [
+    "黃體生成",
+    "胚胎生成",
+    "惡性腫瘤",
+    "皮樣囊腫（dermoid cyst）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。會發生。",
+    "錯。會發生。",
+    "錯。會發生。",
+    "**正確**。良性囊腫。"
+   ],
+   "explain": "考點：皮樣囊腫沒有廣泛血管新生。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc19",
+   "type": "single",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "一位 30 歲女性，因腹痛接受下腹部電腦斷層檢查呈現異常卵巢如下圖，下列敘述何者最正確？",
+   "options": [
+    "畸胎瘤",
+    "子宮肌瘤",
+    "巧克力囊腫",
+    "輸卵管卵巢膿瘍"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肺窗用來分辨脂肪和空氣。",
+   "img": [
+    {
+     "src": "figures/gyn-adnexal-mass/fc-104-q-ct.png",
+     "cap": "FC 104 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-fc20",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "有關卵巢內胚層竇瘤（endodermal sinus tumors）的敘述，下列何者正確？",
+   "options": [
+    "大多數患者屬尚未有初經的兒童",
+    "與上皮性卵巢癌類似，內胚層竇瘤生長緩慢，大多無臨床症狀",
+    "內胚層竇瘤影響單側卵巢，手術時不建議實施對側卵巢切片",
+    "內胚層竇瘤對輔助性化療或治療性化療反應不佳，通常不建議實施"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。約 1/3 初經前。",
+    "錯。長得快、會痛。",
+    "**正確**。",
+    "錯。對化療很敏感。"
+   ],
+   "explain": "考點：EST 100% 單側。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc21",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "Turner syndrome 患者的染色體核型（karyotype）發現有 Y 染色體認為與生殖母細胞瘤（gonadoblastoma）的風險增加有關，下列敘述何者最不適當？",
+   "options": [
+    "屬於不具轉移潛力的良性腫瘤",
+    "此類生殖母細胞瘤可能自具有部分 Y 染色體的性腺中生成",
+    "此類生殖母細胞瘤可能是無性胚胎瘤（dysgerminomas）、胚胎性癌（embryonal carcinomas）或內胚竇層瘤（endodermal sinus tumors）的前兆",
+    "若發現存在 Y 染色體，建議在成年後進行預防性性腺切除，以減低惡性腫瘤的風險"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。發現就切。"
+   ],
+   "explain": "考點：gonadoblastoma 不等成年。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc22",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "有關兒童和青少女出現的卵巢腫瘤，下列敘述何者最不適當？",
+   "options": [
+    "惡性的可能性很低",
+    "生殖細胞腫瘤約占一半以上",
+    "超音波檢查是診斷卵巢腫瘤的有效方法",
+    "上皮細胞腫瘤不常見"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。要認真看待惡性可能。",
+    "適當。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：年輕人的卵巢瘤以生殖細胞瘤為主。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc23",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "下列那一種卵巢癌只有單側生長，不建議做另一側非病灶卵巢的切片取樣？",
+   "options": [
+    "無性胚胎瘤（dysgerminoma）",
+    "卵巢內胚層竇瘤（endodermal sinus tumor）",
+    "漿液性卵巢癌（serous carcinoma）",
+    "混合性生殖細胞腫瘤（mixed germ cell tumor）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。10–15% 雙側。",
+    "**正確**。",
+    "錯。常雙側。",
+    "錯。可能含 dysgerminoma。"
+   ],
+   "explain": "考點：EST 不切對側。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc24",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "有關非上皮性卵巢癌的病理敘述如下：The large round, ovoid, or polygonal cell have abundant, clear, vary-pale-staining cytoplasm, large and irregular nuclei, and prominent nucleoli，為那種腫瘤的診斷？",
+   "options": [
+    "卵巢支持間質細胞瘤（Sertoli-Leydig cell tumor）",
+    "無性胚胎瘤（dysgerminoma）",
+    "成人型卵巢顆粒性細胞瘤（adult-type granulosa cell tumor）",
+    "卵巢內胚層竇瘤（endodermal sinus tumor）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。是咖啡豆核。",
+    "錯。是 Schiller-Duval body。"
+   ],
+   "explain": "考點：大圓細胞、透明細胞質。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc25",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "20 歲懷孕 38 週婦女，G1P0，因胎位不正接受剖腹產手術，手術中意外發現左側有一約 10 公分左右的卵巢腫瘤，右側卵巢外觀正常，術中無腹水，於是行剖腹產後接著行卵巢囊腫摘除術（ovarian cystectomy），術中不慎發生囊腫破裂。術中冰凍切片病理報告為 yolk sac tumor。接下來處置以何者為佳？",
+   "options": [
+    "作完月子後再視當時情況而定",
+    "不宜餵奶並行骨盆腔放射線治療",
+    "保留另一側卵巢及子宮以保留生育能力，並在術後行化學治療",
+    "由於生殖細胞癌預後差，應即刻切除子宮及雙側卵巢輸卵管"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。長得快，不能等。",
+    "錯。",
+    "**正確**。",
+    "錯。預後好，不用全切。"
+   ],
+   "explain": "考點：保留生育＋化療。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc26",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "因為卵巢生殖細胞瘤（germ cell tumors of the ovary）大多都是單側生長，下列那一種最可能會同時發現兩側都有腫瘤？",
+   "options": [
+    "無性胚胎瘤（dysgerminoma）",
+    "卵巢內胚層竇瘤（endodermal sinus tumor）",
+    "卵巢多胚瘤（polyembryoma）",
+    "混合性生殖細胞腫瘤（mixed germ cell tumor）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。100% 單側。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：dysgerminoma 雙側 10–15%。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc27",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "下列何者為雙側發生機率最高的卵巢生殖細胞腫瘤？",
+   "options": [
+    "Dysgerminoma",
+    "Choriocarcinoma",
+    "Yolk sac tumor",
+    "Embryonal carcinoma"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：同一考點重複出。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc28",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 108 年",
+   "stem": "有關混合性卵巢惡性生殖細胞瘤（mixed germ cell malignancies of the ovary），是兩種或多種生殖細胞瘤（germ cell tumor）的混合，最常見那兩種型態的組合？",
+   "options": [
+    "無性胚胎瘤（dysgerminoma）及卵巢內胚層竇瘤（endodermal sinus tumor）",
+    "無性胚胎瘤（dysgerminoma）及卵巢多胚瘤（polyembryoma）",
+    "卵巢多胚瘤（polyembryoma）及不成熟畸胎瘤（immature teratoma）",
+    "卵巢內胚層竇瘤（endodermal sinus tumor）及不成熟畸胎瘤（immature teratoma）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：dysgerminoma 80%、EST 70%。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc29",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "16 歲年輕女性，因下腹疼痛及腹圍增加至門診求診，月經週期約 28 天，最近兩個月有異常出血，超音波顯示左側卵巢複雜性腫瘤，抽血檢查發現 beta-hCG，CA-125 及 LDH 都在正常值，但 AFP 值為 1,236 ng/mL。下列敘述何者正確？",
+   "options": [
+    "患者最可能是上皮性卵巢癌，須子宮及雙側卵巢輸卵管全切除",
+    "患者最可能是卵巢內胚層竇瘤（endodermal sinus tumors），對化學治療很敏感",
+    "此腫瘤對放射線治療很敏感，術後往往要加做放射線合併化學治療",
+    "在年輕女性惡性卵巢腫瘤中很少見"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。敏感的是化療。",
+    "錯。是年輕人常見的惡性卵巢瘤之一。"
+   ],
+   "explain": "考點：只有 AFP 高 → yolk sac。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc30",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "下列有關卵巢 dysgerminoma 的敘述，何者錯誤？",
+   "options": [
+    "最常見的惡性生殖細胞腫瘤（malignant germ cell tumor）",
+    "好發於停經後婦女",
+    "較其他惡性生殖細胞瘤更常見兩側性侵犯",
+    "對放射治療（radiation therapy）非常敏感"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。75% 在 10–30 歲。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：dysgerminoma 是年輕人的腫瘤。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc31",
+   "type": "single",
+   "tag": "性索間質瘤：看荷爾蒙",
+   "sec": 7,
+   "source": "FC 107 年",
+   "stem": "有關卵巢生殖細胞索或間質細胞瘤（ovarian sex cord-stromal tumors）的病理或臨床特徵，下列何者錯誤？",
+   "options": [
+    "Call-Exner bodies 是卵巢支持間質細胞瘤（Sertoli-Leydig cell tumor）的特徵",
+    "咖啡豆溝痕的核仁（coffee-bean grooved nuclei）是卵巢顆粒細胞瘤（granulosa cell tumor）的特徵",
+    "成人型卵巢顆粒細胞瘤（adult-type granulosa cell tumor）可能伴隨有子宮內膜增生或子宮內膜癌的發生",
+    "與男性化有關的腫瘤是卵巢支持間質細胞瘤（Sertoli-Leydig cell tumor）"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。是 granulosa。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：Call-Exner ↔ granulosa。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc32",
+   "type": "single",
+   "tag": "性索間質瘤：看荷爾蒙",
+   "sec": 7,
+   "source": "FC 113 年",
+   "stem": "下列何種卵巢腫瘤會造成體內雄性激素上升，而產生男性化症狀？",
+   "options": [
+    "serous cystadenoma",
+    "Sertoli-Leydig tumor",
+    "ovarian endometrioma",
+    "mature ovarian teratoma"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：男性化 → Sertoli-Leydig。"
+  },
+  {
+   "id": "gyn-adnexal-mass-fc33",
+   "type": "single",
+   "tag": "性索間質瘤：看荷爾蒙",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "關於顆粒細胞腫瘤（granulosa cell tumor）之敘述，下列何者錯誤？",
+   "options": [
+    "會分泌 estrogen，且易在停經後不正常出血",
+    "多為兩側性發生，大約只有 2% 的病例為單側性",
+    "大多數的病例中，在病理切片下可見 granulosa cell 排列成團聚狀（cluster）或是玫瑰花環狀（rosette），像 primordial follicles",
+    "大多數病例是在 stage I 被發現且診斷的"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。只有 2% 雙側。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：granulosa 幾乎都單側。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n01",
+   "type": "single",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "自編",
+   "stem": "葡萄胎病人，超音波看到兩側卵巢都有多個大囊腫。最可能是？",
+   "options": [
+    "Theca lutein cyst",
+    "濾泡囊腫",
+    "巧克力囊腫",
+    "畸胎瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。hCG 太高造成，會自行消退。",
+    "錯。通常單側。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：hCG 高 → 雙側 theca lutein cyst。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n02",
+   "type": "single",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "自編",
+   "stem": "25 歲，5 公分單純囊腫，沒有症狀。她問吃避孕藥會不會消得比較快。怎麼回答？",
+   "options": [
+    "不會更快，追蹤就好",
+    "會，吃三個月",
+    "要立刻抽吸",
+    "要立刻手術"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只能減少新囊腫。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：避孕藥不加速消退。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n03",
+   "type": "single",
+   "tag": "破裂與扭轉",
+   "sec": 2,
+   "source": "自編",
+   "stem": "19 歲，跑步後突然右下腹劇痛、嘔吐；右卵巢 8 公分腫塊，都卜勒還看得到血流。下一步？",
+   "options": [
+    "緊急腹腔鏡",
+    "有血流，回家觀察",
+    "抗生素治療",
+    "兩個月後追蹤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。有血流不能排除扭轉。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：懷疑扭轉就手術。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n04",
+   "type": "single",
+   "tag": "破裂與扭轉",
+   "sec": 2,
+   "source": "自編",
+   "stem": "腹腔鏡看到扭轉的卵巢又黑又腫。年輕病人最適當的做法？",
+   "options": [
+    "轉回來並保留卵巢",
+    "直接切除卵巢",
+    "切除兩側卵巢",
+    "不處理，關腹"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。多數能恢復。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：發黑不等於壞死。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n05",
+   "type": "single",
+   "tag": "卵巢腫瘤四大類",
+   "sec": 3,
+   "source": "自編",
+   "stem": "卵巢切片見戒指細胞。最該找哪裡的原發腫瘤？",
+   "options": [
+    "胃",
+    "甲狀腺",
+    "腎臟",
+    "肺"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Krukenberg → 胃。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n06",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "自編",
+   "stem": "哪一種情況手術後「不」需要化療？",
+   "options": [
+    "IA dysgerminoma",
+    "IA yolk sac tumor",
+    "II 期 dysgerminoma",
+    "III 期混合型生殖細胞瘤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。EST 全部都要。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：例外只有 IA dysgerminoma、IA grade 1 immature teratoma。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n07",
+   "type": "single",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "自編",
+   "stem": "用 BEP 治療中，病人出現乾咳、漸進性喘。最可能是哪個藥？",
+   "options": [
+    "Bleomycin",
+    "Etoposide",
+    "Cisplatin",
+    "都不可能"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。肺纖維化。",
+    "錯。要注意白血病。",
+    "錯。腎、耳、神經。",
+    "錯。"
+   ],
+   "explain": "考點：bleomycin ↔ 肺。"
+  },
+  {
+   "id": "gyn-adnexal-mass-n08",
+   "type": "single",
+   "tag": "性索間質瘤：看荷爾蒙",
+   "sec": 7,
+   "source": "自編",
+   "stem": "卵巢實質腫瘤合併腹水和右側胸水，切除後都消失。最可能是？",
+   "options": [
+    "Fibroma",
+    "Granulosa cell tumor",
+    "Dysgerminoma",
+    "Krukenberg tumor"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Meigs 症候群。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Meigs = fibroma＋腹水＋胸水。"
+  },
+  {
+   "id": "gyn-adnexal-mass-c01",
+   "type": "case",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：17 歲，肚子快速變大",
+   "stem": "17 歲，肚子脹痛三週。超音波：右卵巢 14 公分實質腫瘤。LDH 很高，AFP、hCG 正常。",
+   "steps": [
+    {
+     "stem": "最可能是？",
+     "options": [
+      "Dysgerminoma",
+      "Yolk sac tumor",
+      "Choriocarcinoma",
+      "漿液性囊腺瘤"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。AFP 會高。",
+      "錯。hCG 會高。",
+      "錯。"
+     ],
+     "explain": "LDH 高、AFP 和 hCG 正常。"
+    },
+    {
+     "stem": "若還沒來過月經，手術前要加做哪一項？",
+     "options": [
+      "染色體核型",
+      "大腸鏡",
+      "乳房攝影",
+      "子宮鏡"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "可能長在有 Y 的發育不良性腺。"
+    },
+    {
+     "stem": "核型 46,XX。左卵巢外觀正常。手術怎麼做？",
+     "options": [
+      "右側卵巢輸卵管切除＋分期",
+      "子宮＋兩側卵巢切除",
+      "只抽吸",
+      "先放療"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。要保留生育。",
+      "錯。",
+      "錯。會不孕。"
+     ],
+     "explain": "保留子宮和對側。"
+    },
+    {
+     "stem": "病理分期 IIIC。下一步？",
+     "options": [
+      "BEP",
+      "觀察",
+      "全骨盆放療",
+      "荷爾蒙治療"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。只有 IA 可以觀察。",
+      "錯。有效但會不孕。",
+      "錯。"
+     ],
+     "explain": "晚期也能治好。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-adnexal-mass-f01",
+   "type": "flash",
+   "tag": "附屬器腫塊：觀察還是開刀",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "停經前單純囊腫 ≤ 8 cm、沒症狀？",
+   "back": "**觀察約 2 個月**再照。"
+  },
+  {
+   "id": "gyn-adnexal-mass-f02",
+   "type": "flash",
+   "tag": "破裂與扭轉",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "最常破裂？最常扭轉？",
+   "back": "**黃體囊腫**；**畸胎瘤**。"
+  },
+  {
+   "id": "gyn-adnexal-mass-f03",
+   "type": "flash",
+   "tag": "腫瘤標記：一張表",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "AFP、hCG、LDH 各對應誰？",
+   "back": "**Yolk sac、choriocarcinoma、dysgerminoma**。"
+  },
+  {
+   "id": "gyn-adnexal-mass-f04",
+   "type": "flash",
+   "tag": "畸胎瘤：影像題最愛",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "畸胎瘤變惡性，最常見是什麼癌？",
+   "back": "**鱗狀細胞癌**。"
+  },
+  {
+   "id": "gyn-adnexal-mass-f05",
+   "type": "flash",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "哪個生殖細胞瘤常雙側？哪個絕不切對側？",
+   "back": "**Dysgerminoma**；**yolk sac tumor**。"
+  },
+  {
+   "id": "gyn-adnexal-mass-f06",
+   "type": "flash",
+   "tag": "惡性生殖細胞瘤與性腺母細胞瘤",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "BEP 是哪三個藥？",
+   "back": "**Bleomycin、etoposide、cisplatin**。"
+  },
+  {
+   "id": "gyn-adnexal-mass-f07",
+   "type": "flash",
+   "tag": "性索間質瘤：看荷爾蒙",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "Granulosa cell tumor 的兩個病理特徵？",
+   "back": "**Call-Exner body、咖啡豆核**。"
+  },
+  {
+   "id": "gyn-adnexal-mass-f08",
+   "type": "flash",
+   "tag": "性索間質瘤：看荷爾蒙",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "看到 granulosa cell tumor，還要檢查哪裡？",
+   "back": "**子宮內膜**（切片）。"
+  }
+ ]
+}
