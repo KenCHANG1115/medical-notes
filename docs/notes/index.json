@@ -731,6 +731,10 @@
         {
           "id": "gyn-hpv-cin",
           "name": "HPV, Screening & CIN：人類乳突病毒、子宮頸篩檢、陰道鏡與癌前病變"
+        },
+        {
+          "id": "gyn-cervical-cancer",
+          "name": "Cervical Cancer：子宮頸癌"
         }
       ]
     },

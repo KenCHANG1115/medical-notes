@@ -1453,6 +1453,17 @@
    }
   },
   {
+   "id": "gyn-cervical-cancer",
+   "note": "gyn-cervical-cancer",
+   "title": "Cervical Cancer：子宮頸癌",
+   "counts": {
+    "fc": 25,
+    "single": 33,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",

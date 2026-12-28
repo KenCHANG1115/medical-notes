@@ -1,0 +1,909 @@
+{
+ "id": "gyn-cervical-cancer",
+ "note": "gyn-cervical-cancer",
+ "title": "Cervical Cancer：子宮頸癌",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-cervical-cancer-fc1",
+   "type": "single",
+   "tag": "從哪裡長、怎麼發現、怎麼確診",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "子宮頸癌多是來自那個部位？",
+   "options": [
+    "子宮頸陰道部（portio vaginalis）",
+    "子宮內頸口（internal os）",
+    "子宮內頸（endocervix）",
+    "鱗狀柱狀上皮交接處（squamocolumnar junction）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：SCJ／轉化區。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc2",
+   "type": "single",
+   "tag": "從哪裡長、怎麼發現、怎麼確診",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "一名 52 歲性行為後陰道出血的女性，至門診求診，主訴從來沒有做過抹片，內診時發現子宮頸 12 點鐘方向有一潰瘍傷口易出血，下列何者為最恰當處置？",
+   "options": [
+    "做子宮頸抹片",
+    "陰道荷爾蒙藥膏使用",
+    "子宮頸組織切片",
+    "子宮頸圓錐狀切除"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。有症狀、看得到病灶，抹片可能偽陰性。",
+    "錯。",
+    "**正確**。",
+    "錯。先切片。"
+   ],
+   "explain": "考點：看得到就切片。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc3",
+   "type": "single",
+   "tag": "從哪裡長、怎麼發現、怎麼確診",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "51 歲婦女，因為偶發性右腰痛（colic pain），到泌尿科門診接受腎盂輸尿管的檢查，發現在輸尿管中段有一顯影劑缺損（filling defect），造成右邊輸尿管水腫以及輕微腎水腫。此時醫院廣播，鼓勵四癌篩檢的衛教，所以這位婦女也接受子宮頸抹片的檢查。但是一週後，抹片報告為鱗狀上皮癌（squamous cell carcinoma）。這位婦女接下來的，應優先考慮下列何步驟？",
+   "options": [
+    "抹片可能是偽陽性，可以不管，3 個月後再做一次抹片或人類乳突病毒檢查",
+    "初期的子宮頸癌，要接受全子宮根除性手術治療",
+    "晚期的子宮頸癌，建議去放射腫瘤科接受化療同步的放射線治療",
+    "接受陰道鏡輔助的子宮頸切片檢查或直接子宮頸切片檢查"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。還沒有病理。",
+    "錯。還沒有病理。",
+    "**正確**。"
+   ],
+   "explain": "考點：抹片只是懷疑。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc4",
+   "type": "single",
+   "tag": "從哪裡長、怎麼發現、怎麼確診",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "關於子宮頸小細胞癌（small cell carcinoma）之敘述，下列何者正確？",
+   "options": [
+    "60% 是由肺部小細胞癌轉移過來",
+    "通常要合併 carboplatin 及 paclitaxel 配方的化學治療",
+    "遠端轉移的百分比高於鱗狀上皮癌",
+    "其發生與肥胖或不當使用雌激素有關"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。多為原發。",
+    "錯。用 etoposide＋cisplatin。",
+    "**正確**。",
+    "錯。和 HPV 18 有關。"
+   ],
+   "explain": "考點：神經內分泌癌很早就轉移。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc5",
+   "type": "single",
+   "tag": "影像怎麼看",
+   "sec": 2,
+   "source": "FC 106 年",
+   "stem": "59 歲女性，下腹部磁振造影檢查（T2WI）如圖，有關箭號所指之處，何者敘述最正確？",
+   "options": [
+    "子宮肌瘤",
+    "子宮腺肌病",
+    "子宮內膜息肉",
+    "子宮頸瘤"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。肌瘤在 T2 通常是黑的。",
+    "錯。",
+    "錯。在子宮腔內。",
+    "**正確**。"
+   ],
+   "explain": "考點：黑色基質中的灰白腫瘤。",
+   "img": [
+    {
+     "src": "figures/gyn-cervical-cancer/fc-106-q-mri.png",
+     "cap": "FC 106 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-cervical-cancer-fc6",
+   "type": "single",
+   "tag": "影像怎麼看",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "68 歲女性病患，已停經，主訴不正常陰道出血，磁振造影檢查如下圖。其最可能的診斷為何？",
+   "options": [
+    "子宮肌瘤（uterine myoma）",
+    "子宮內膜癌（endometrial cancer）",
+    "子宮頸癌（cervical cancer）",
+    "子宮內膜息肉（endometrial polyp）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。中心不在子宮腔。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：看腫瘤中心在哪裡。",
+   "img": [
+    {
+     "src": "figures/gyn-cervical-cancer/fc-108-q-mri.png",
+     "cap": "FC 108 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-cervical-cancer-fc7",
+   "type": "single",
+   "tag": "影像怎麼看",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "65 歲女性，下腹部磁振造影檢查呈現如圖，箭號所指最可能為何？",
+   "options": [
+    "子宮肌瘤",
+    "子宮內膜癌",
+    "子宮腺肌症",
+    "子宮頸癌"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：腫瘤堵住出口，上方子宮腔積水。",
+   "img": [
+    {
+     "src": "figures/gyn-cervical-cancer/fc-105-q-mri.png",
+     "cap": "FC 105 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-cervical-cancer-fc8",
+   "type": "single",
+   "tag": "影像怎麼看",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "一位 46 歲女性因陰道出血及解尿困難、尿液滯留而到院就診，經陰道內診發現子宮頸有巨大腫塊，其直徑超過 6 公分，表面呈潰爛之情形，且潰爛物侵犯前陰道壁。潰爛物經切片檢查病理報告為鱗狀上皮癌，患者進一步接受電腦斷層掃描以診視局部侵襲狀況及淋巴結腫大情形，下圖為其電腦斷層影像掃描之一，此電腦斷層影像中箭頭所指為何物？",
+   "options": [
+    "淋巴結",
+    "子宮頸腫塊",
+    "子宮肌瘤",
+    "尿管及尿管球"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。腫塊在後方。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：膀胱出口、光滑、含氣體。",
+   "img": [
+    {
+     "src": "figures/gyn-cervical-cancer/fc-104-q-ct.png",
+     "cap": "FC 104 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-cervical-cancer-fc9",
+   "type": "single",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "有關子宮頸癌的分期，下列敘述何者錯誤？",
+   "options": [
+    "2018 年 FIGO 的新分期也參考影像學的檢查結果",
+    "主要以手術分期為依據",
+    "正子攝影（positron emission tomography）常用於骨盆腔外轉移的偵測",
+    "若有骨盆腔淋巴轉移屬於第三期"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。是臨床分期。",
+    "正確。",
+    "正確。IIIC1。"
+   ],
+   "explain": "考點：內膜癌、卵巢癌才是手術分期。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc10",
+   "type": "single",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "FC 111 年",
+   "stem": "30 歲婦女，已結婚但未生小孩，抹片異常，內診僅發現子宮頸 1 cm 腫瘤，切片檢查結果為侵襲性鱗狀細胞癌（invasive squamous cell carcinoma），基質侵襲深度為 5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。依照 FIGO staging（2018）該病人的子宮頸癌分期為：",
+   "options": [
+    "stage IB1",
+    "stage IIA1",
+    "stage IIB",
+    "stage IIIB"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有陰道侵犯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：看得到、≤ 2 cm → IB1。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc11",
+   "type": "single",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "微侵襲性子宮頸癌（microinvasion）是指基質（stroma）侵犯深度不超過多少 mm？",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。那是 IA2 上限。",
+    "錯。舊版的水平寬度。"
+   ],
+   "explain": "考點：IA1 ≤ 3 mm。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc12",
+   "type": "single",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "王女士，48 歲，過去除自然生產兩次外無特殊疾病史，因陰道大量出血至急診求診，經內診發現子宮頸有一 7 公分腫瘤，切片證實為子宮頸鱗狀上皮癌，腫瘤範圍至下 1/3 陰道後壁，子宮旁組織柔軟無侵犯跡象，胸部 X 光正常，腎盂攝影並無顯示腎盂或輸尿管水腫，電腦斷層未見淋巴結腫大，依據目前國際婦產科聯盟（International Federation of Gynecology and Obstetrics, FIGO）分期，王女士子宮頸癌臨床期別為何？",
+   "options": [
+    "Ib3",
+    "IIa2",
+    "IIb",
+    "IIIa"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。已到陰道。",
+    "錯。IIA 只到上 2/3。",
+    "錯。子宮旁沒有侵犯。",
+    "**正確**。"
+   ],
+   "explain": "考點：先看範圍，再看大小。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc13",
+   "type": "single",
+   "tag": "早期：手術與保留生育",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "30 歲婦女，已結婚但未生小孩，抹片異常，內診發現子宮頸 1 cm 腫瘤，切片檢查結果為侵襲性鱗狀細胞癌（invasive squamous cell carcinoma），基質侵襲深度為 5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。病人詢問可否保留生育能力，你的回答是：",
+   "options": [
+    "不可，不管有無淋巴腺或淋巴血管轉移，須接受子宮根除術（radical hysterectomy）",
+    "不可，不管有無淋巴腺或淋巴血管轉移，須接受放射線治療",
+    "可以，但須無淋巴腺或淋巴血管轉移，可行子宮頸部根除術（radical trachelectomy），保留子宮",
+    "可以，但須無淋巴腺或淋巴血管轉移，可行子宮頸圓錐切片，保留子宮"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。看得到的腫瘤，錐切不夠。"
+   ],
+   "explain": "考點：≤ 2 cm、淋巴結陰性可以保留子宮。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc14",
+   "type": "single",
+   "tag": "早期：手術與保留生育",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "33 歲已婚女性未育有兒女，因異常抹片進一步檢查後，診斷為子宮頸鱗狀上皮細胞癌 IA1 期，病人仍有生育考量，惟考慮影響後續治療，下列臨床建議何者最適當？",
+   "options": [
+    "建議立即懷孕，生產時同時進行子宮切除，避免癌症擴散",
+    "癌症為重大疾病，應立即進行子宮切除",
+    "建議切除子宮，然後以代理孕母孕育下一代",
+    "考量為初期子宮頸癌，建議做子宮頸圓錐狀切除及密集追蹤"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：IA1 淋巴結轉移 < 1%。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc15",
+   "type": "single",
+   "tag": "早期：手術與保留生育",
+   "sec": 4,
+   "source": "FC 103 年",
+   "stem": "陳女士，35 歲，過去除自然生產 2 次外，無特殊疾病史，因性行為後陰道出血至門診就診，經內診發現子宮頸有 1 公分潰瘍易出血傷口，切片證實為子宮頸鱗狀上皮癌，內診並無發現陰道壁、子宮旁結締組織及骨盆腔壁的侵犯，胸部 X 光正常，腎盂攝影並無顯示腎盂或輸尿管水腫，電腦斷層檢查未見淋巴結腫大，關於陳女士接下來的治療，何者最適當？",
+   "options": [
+    "單純性全子宮切除（simple hysterectomy）",
+    "單純性全子宮切除及骨盆腔淋巴結摘除手術",
+    "根除性子宮全切除（radical hysterectomy）及骨盆腔淋巴結摘除手術",
+    "放射線合併化學治療"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "官方答案不是這個。SHAPE 試驗後，低風險者有證據支持。",
+    "**正確**。",
+    "錯。小腫瘤先手術。"
+   ],
+   "explain": "考點：IB1 → 根除性子宮切除＋骨盆淋巴結。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc16",
+   "type": "single",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "FC 113 年",
+   "stem": "關於 IA2–IIA 的早期子宮頸癌接受子宮根除手術後，下列何者不是復發的風險因子？",
+   "options": [
+    "子宮旁組織（parametrial）的顯微侵犯（microinvasion）",
+    "骨盆腔的淋巴轉移",
+    "子宮頸腫瘤細胞的壞死程度",
+    "子宮頸間質的侵犯深度（depth of stromal invasion）"
+   ],
+   "answer": 2,
+   "why": [
+    "是。高風險。",
+    "是。高風險。",
+    "**不是（本題答案）**。",
+    "是。中風險。"
+   ],
+   "explain": "考點：壞死程度不列入。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc17",
+   "type": "single",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "早期子宮頸癌病患（IA2-IIA）接受子宮根除術及骨盆腔淋巴結切除術（radical hysterectomy and pelvic lymphadenectomy），依據病理檢查結果將復發之風險因子分為中度風險因子（intermediate risk factors）及高度風險因子（high risk factors），下列何者屬於高度風險因子？",
+   "options": [
+    "子宮旁組織顯微侵犯（microscopic parametrial involvement）",
+    "大腫瘤（large tumor size）",
+    "子宮頸間質侵犯深度到達外三分之一（stromal invasion to the deep one-third）",
+    "淋巴血管浸潤（lymph-vascular space invasion）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。中風險。",
+    "錯。中風險。",
+    "錯。中風險。"
+   ],
+   "explain": "考點：高風險 = 淋巴結、子宮旁、切緣。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc18",
+   "type": "single",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "39 歲婦女，經診斷為子宮頸鱗狀上皮細胞癌，接受子宮根除術及骨盆腔淋巴結廓清術（radical hysterectomy and bilateral pelvic lymph node dissection），下列何者不屬於復發有關的高風險因子？",
+   "options": [
+    "靠近邊緣，或切端邊緣有腫瘤（positive or close margins）",
+    "大腫瘤（large tumor size）",
+    "淋巴結有轉移（positive lymph nodes）",
+    "顯微鏡檢下有子宮旁結締組織侵犯（microscopic parametrial involvement）"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不屬於（本題答案）**。中風險。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：跑出子宮頸才是高風險。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc19",
+   "type": "single",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "60 歲女性，罹患子宮頸鱗狀上皮細胞癌 Ib 期，接受子宮根除術（radical hysterectomy）及骨盆腔淋巴摘除術（pelvic lymph node dissection），術後恢復情形良好，依據病理報告可以判斷病患之預後。下列何者並非病患重要之預後因子？",
+   "options": [
+    "淋巴有無轉移（status of the lymph node）",
+    "腫瘤體積（size of the primary tumor）",
+    "腫瘤侵犯深度（depth of stromal invasion）",
+    "腫瘤細胞的人類乳突病毒型（HPV types in the tumor cells）"
+   ],
+   "answer": 3,
+   "why": [
+    "是。最重要。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：HPV 型別不影響術後決定。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc20",
+   "type": "single",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "38 歲婦女，經診斷為子宮頸鱗狀上皮癌，接受根除性子宮切除術及骨盆腔淋巴結廓清術（radical hysterectomy and bilateral pelvic lymph node dissection），根據 Berek & Novak’s Gynecology 15 版 2012 年出版教科書的危險因子說明，下列何者非屬復發有關的高風險的因子？",
+   "options": [
+    "靠近邊緣，或切端邊緣有腫瘤（positive or close margins）",
+    "大腫瘤（large tumor size）",
+    "淋巴結有轉移（positive lymph nodes）",
+    "顯微鏡檢下有子宮旁結締組織侵犯（microscopic parametrial involvement）"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不屬於（本題答案）**。中風險。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：同一考點重複出。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc21",
+   "type": "single",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "FC 105 年",
+   "stem": "子宮頸癌病人接受手術後，下列何者不是接受手術後放射線治療的適應症？",
+   "options": [
+    "數個淋巴腺轉移",
+    "侵犯子宮頸旁組織（paracervical tissue）",
+    "positive surgical margins",
+    "子宮頸腫瘤 2 cm"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。門檻是 4 cm。"
+   ],
+   "explain": "考點：高風險任一個就要 CCRT。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc22",
+   "type": "single",
+   "tag": "局部晚期、轉移與放療併發症",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "一位 65 歲女性，子宮頸腫瘤大小約 5 公分，切片證實為鱗狀上皮細胞癌，內診發現骨盆腔組織變硬，攝影檢查顯示輸尿管水腫現象，病人也有坐骨神經痛情形，但一連串之檢查並未發現骨盆腔外轉移之情形，下列何者治療較恰當？",
+   "options": [
+    "radical hysterectomy + pelvic lymph node dissection",
+    "pelvic exenteration",
+    "concurrent chemoradiation therapy（CCRT）",
+    "debulking surgery"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。IIIB 不手術。",
+    "錯。用在中央復發。",
+    "**正確**。",
+    "錯。那是卵巢癌。"
+   ],
+   "explain": "考點：輸尿管水腫 → IIIB。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc23",
+   "type": "single",
+   "tag": "局部晚期、轉移與放療併發症",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "林女士，64 歲，過去除自然生產兩次外無特殊疾病史，因陰道大量出血至急診求診，經內診發現子宮頸有一個 2 公分腫瘤，切片證實為子宮頸鱗狀上皮癌，腫瘤範圍至下 1/3 陰道後壁，左側子宮旁組織有腫瘤侵犯跡象，胸部 X 光正常，腎盂攝影顯示左側腎盂及輸尿管水腫，下列何者為最適當的治療？",
+   "options": [
+    "放射線合併 cisplatin 化學治療",
+    "放射線治療",
+    "使用 topotecan 化學治療",
+    "根除性子宮切除手術合併術後放射線治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。加 cisplatin 存活較好。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：大小只有 2 cm，但腎水腫 → IIIB。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc24",
+   "type": "single",
+   "tag": "局部晚期、轉移與放療併發症",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "一個正在接受手術後放射線治療的病人，發生嘔吐、食慾不佳、腹瀉及輕微腹痛之症狀。下列何者為最有可能之診斷？",
+   "options": [
+    "放射線後膀胱炎（radiation cystitis）",
+    "放射線後腸炎（radiation enteritis）",
+    "放射線後直腸炎（radiation proctitis）",
+    "腸道陰道瘻管（enterovaginal fistula）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。會是頻尿、血尿。",
+    "**正確**。",
+    "錯。會是裡急後重、便血。",
+    "錯。陰道會有糞便。"
+   ],
+   "explain": "考點：急性放射性腸炎。"
+  },
+  {
+   "id": "gyn-cervical-cancer-fc25",
+   "type": "single",
+   "tag": "懷孕時的子宮頸癌",
+   "sec": 7,
+   "source": "FC 111 年",
+   "stem": "關於懷孕期間罹患子宮頸癌之敘述，下列何者正確？",
+   "options": [
+    "懷孕時併有侵襲性子宮頸癌的發生率約 10 萬分之 5",
+    "第一妊娠期進行子宮頸錐狀切除術（conization）的流產率低於 10%",
+    "對於子宮頸錐狀切除術發現侵犯深度（depth of invasion）為 3~5 mm，但併有淋巴血管浸潤（lymph-vascular space invasion）者，不論胎兒週數或肺部成熟狀況，必須終止懷孕立即接受子宮根除手術及骨盆腔淋巴結切除手術（radical hysterectomy and pelvic lymphadenectomy）",
+    "臨床分期是懷孕期間罹患子宮頸癌最重要的預後因子"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。Berek：每萬次懷孕約 1.2 例。",
+    "錯。可達 33%。",
+    "錯。可以等胎兒成熟。",
+    "**正確**。"
+   ],
+   "explain": "考點：分期最重要。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n01",
+   "type": "single",
+   "tag": "從哪裡長、怎麼發現、怎麼確診",
+   "sec": 1,
+   "source": "自編",
+   "stem": "子宮頸小細胞癌最常合併哪一組化療？",
+   "options": [
+    "Etoposide＋cisplatin",
+    "Carboplatin＋paclitaxel",
+    "Methotrexate",
+    "Doxorubicin 單用"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。鱗狀癌轉移時常用。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：和小細胞肺癌相同。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n02",
+   "type": "single",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "自編",
+   "stem": "子宮頸腫瘤 3 cm，局限在子宮頸，MRI 看到骨盆淋巴結轉移。FIGO 2018？",
+   "options": [
+    "IIIC1r",
+    "IB2",
+    "IIB",
+    "IVB"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。有淋巴結就是 IIIC。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：r = 影像、p = 病理。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n03",
+   "type": "single",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "自編",
+   "stem": "哪一項「不」會改變 FIGO 分期？",
+   "options": [
+    "LVSI",
+    "腎水腫",
+    "陰道下 1/3 侵犯",
+    "主動脈旁淋巴結"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。但會影響治療。",
+    "錯。IIIB。",
+    "錯。IIIA。",
+    "錯。IIIC2。"
+   ],
+   "explain": "考點：LVSI 影響治療、不影響分期。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n04",
+   "type": "single",
+   "tag": "早期：手術與保留生育",
+   "sec": 4,
+   "source": "自編",
+   "stem": "IB2 子宮頸癌要做根除性子宮切除。依 LACC 試驗，哪種方式存活較好？",
+   "options": [
+    "開腹",
+    "腹腔鏡",
+    "機器手臂",
+    "三者一樣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：4.5 年存活 96.2% 比 90.6%。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n05",
+   "type": "single",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "自編",
+   "stem": "術後病理：4.5 cm、LVSI（＋）、深 1/3 侵犯；淋巴結、子宮旁、切緣都陰性。下一步？",
+   "options": [
+    "骨盆放療",
+    "觀察",
+    "再次手術",
+    "荷爾蒙治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。三個中風險因子。",
+    "錯。兩個以上就要治療。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Sedlis → 放療。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n06",
+   "type": "single",
+   "tag": "局部晚期、轉移與放療併發症",
+   "sec": 6,
+   "source": "自編",
+   "stem": "放療後復發，合併右腿水腫、坐骨神經痛、右側輸尿管阻塞。代表什麼？",
+   "options": [
+    "已侵犯骨盆壁，不適合 exenteration",
+    "適合立刻 exenteration",
+    "單純靜脈栓塞",
+    "椎間盤突出"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。只適合中央復發。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：三徵 = 骨盆壁侵犯。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n07",
+   "type": "single",
+   "tag": "局部晚期、轉移與放療併發症",
+   "sec": 6,
+   "source": "自編",
+   "stem": "子宮頸癌大量出血、血壓還穩定，未治療過。第一步的局部處置？",
+   "options": [
+    "陰道填塞，並準備緊急放療",
+    "立刻子宮切除",
+    "只輸血觀察",
+    "口服避孕藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：填塞 → 放療；不行再栓塞。"
+  },
+  {
+   "id": "gyn-cervical-cancer-n08",
+   "type": "single",
+   "tag": "懷孕時的子宮頸癌",
+   "sec": 7,
+   "source": "自編",
+   "stem": "懷孕 24 週，錐切證實 IA1、沒有 LVSI、切緣乾淨。最適當？",
+   "options": [
+    "追蹤到足月",
+    "立刻終止懷孕",
+    "立刻放療",
+    "立刻根除性子宮切除"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：IA1 可以等。"
+  },
+  {
+   "id": "gyn-cervical-cancer-c01",
+   "type": "case",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：性行為後出血",
+   "stem": "45 歲，性行為後出血三個月，從沒做過抹片。內診：子宮頸 5 公分菜花狀腫塊，右側子宮旁變硬但還沒到骨盆壁。",
+   "steps": [
+    {
+     "stem": "第一步？",
+     "options": [
+      "直接切片",
+      "抹片",
+      "三個月後追蹤",
+      "錐切"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "看得到病灶就切片。"
+    },
+    {
+     "stem": "切片：鱗狀細胞癌。陰道沒有侵犯、沒有腎水腫、PET 沒有淋巴結。第幾期？",
+     "options": [
+      "IIB",
+      "IB3",
+      "IIIB",
+      "IIA2"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。已到子宮旁。",
+      "錯。還沒到骨盆壁。",
+      "錯。陰道沒有侵犯。"
+     ],
+     "explain": "往旁邊到子宮旁 → IIB。"
+    },
+    {
+     "stem": "主要治療？",
+     "options": [
+      "CCRT＋近接治療",
+      "根除性子宮切除",
+      "單純子宮切除",
+      "只做化療"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "IIB 以上不手術。"
+    },
+    {
+     "stem": "同步化療首選？",
+     "options": [
+      "每週 cisplatin",
+      "Tamoxifen",
+      "5-FU 軟膏",
+      "Methotrexate"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "給藥前要確認腎功能。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-cervical-cancer-f01",
+   "type": "flash",
+   "tag": "從哪裡長、怎麼發現、怎麼確診",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "看得到的子宮頸病灶，下一步？",
+   "back": "**直接切片**，不要只做抹片。"
+  },
+  {
+   "id": "gyn-cervical-cancer-f02",
+   "type": "flash",
+   "tag": "影像怎麼看",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "T2 MRI 上正常子宮頸基質和腫瘤的顏色？",
+   "back": "基質**黑**；腫瘤**灰白**。"
+  },
+  {
+   "id": "gyn-cervical-cancer-f03",
+   "type": "flash",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "IB1、IB2、IB3 的大小？",
+   "back": "**≤ 2、2–4、> 4 cm**。"
+  },
+  {
+   "id": "gyn-cervical-cancer-f04",
+   "type": "flash",
+   "tag": "FIGO 2018 分期",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "IIA、IIB、IIIA、IIIB？",
+   "back": "**陰道上 2/3、子宮旁、陰道下 1/3、骨盆壁或腎水腫**。"
+  },
+  {
+   "id": "gyn-cervical-cancer-f05",
+   "type": "flash",
+   "tag": "早期：手術與保留生育",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "想保留生育：IA1？≤ 2 cm？",
+   "back": "**錐切**；**radical trachelectomy＋淋巴結**。"
+  },
+  {
+   "id": "gyn-cervical-cancer-f06",
+   "type": "flash",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "術後高風險三項？",
+   "back": "**淋巴結、子宮旁、切緣** → 任一個 → **CCRT**。"
+  },
+  {
+   "id": "gyn-cervical-cancer-f07",
+   "type": "flash",
+   "tag": "術後：誰要再加治療",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "術後中風險三項？",
+   "back": "**大小、深度、LVSI** → 兩個以上 → **放療**。"
+  },
+  {
+   "id": "gyn-cervical-cancer-f08",
+   "type": "flash",
+   "tag": "局部晚期、轉移與放療併發症",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "哪些期別直接 CCRT？",
+   "back": "**IB3、IIA2、IIB–IVA**。"
+  }
+ ]
+}

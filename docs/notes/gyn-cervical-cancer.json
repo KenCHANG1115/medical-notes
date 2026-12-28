@@ -1,0 +1,682 @@
+{
+  "id": "gyn-cervical-cancer",
+  "title": "Cervical Cancer：子宮頸癌",
+  "title_en": "Cervical Cancer: Diagnosis, FIGO 2018 Staging, Surgery, Chemoradiation & Pregnancy",
+  "title_zh": "子宮頸癌：診斷、分期、手術、同步放化療與懷孕",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.38 Cervical and Vaginal Cancer (p.2445–2514)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 乙、J. 子宮頸癌 (p.304–319)，25 題",
+    "FIGO Cancer Report 2025：Cancer of the cervix uteri (Int J Gynecol Obstet 2025;171 Suppl 1:87–108, PMC12411820)",
+    "LACC (J Clin Oncol 2024;42:2741)、SHAPE (N Engl J Med 2024;390:819)、KEYNOTE-A18 (Lancet 2024;404:1321)、FDA 2024-01-12"
+  ],
+  "generated": "2026-12-28",
+  "updated": "2026-12-28",
+  "related": [
+    {
+      "id": "gyn-hpv-cin",
+      "name": "HPV, Screening & CIN：人類乳突病毒、子宮頸篩檢、陰道鏡與癌前病變"
+    },
+    {
+      "id": "gyn-endometrial-cancer",
+      "name": "Endometrial Hyperplasia & Cancer：子宮內膜增生、內膜癌與子宮肉瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 25 題｜最常考：**術後高／中風險因子**、**FIGO 2018 分期**、**看 MRI／CT**、**早期能不能保留子宮**\n1. **性行為後出血** → 看子宮頸 → **看得到病灶就直接切片**，不要做抹片\n2. 切片證實癌 → **分期**（臨床＋影像＋病理）\n3. 分期只問四件事：**多深？多大？往下到陰道哪裡？往旁邊到哪裡？**（再加淋巴結）\n4. **≤ 4 cm、沒到子宮旁 → 手術**；**> 4 cm 或到子宮旁以外 → CCRT**\n5. 手術後看標本：**淋巴結、子宮旁、切緣**任一陽性 → **CCRT**\n6. 想生小孩：**IA1 → 錐切**；**IA2–IB1（≤ 2 cm）→ 根除性子宮頸切除**"
+        }
+      ]
+    },
+    {
+      "title": "從哪裡長、怎麼發現、怎麼確診　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 幾乎都有 **HPV**（最多到 99%）；**16 型最多，18 型和腺癌、小細胞癌相關**\n- 長在**鱗柱交界／轉化區**\n- 危險因子：**太早性行為、多重性伴侶、抽菸、多產、免疫低下（HIV）**、低社經\n- **鱗狀細胞癌約 70%**、**腺癌約 25%**（比例上升，抹片較難抓到）\n- 早期常**沒有症狀**；最常見症狀 = **陰道出血，典型是性行為後出血**\n- 晚期：惡臭分泌物、**單側腿腫＋坐骨神經痛＋輸尿管阻塞**（骨盆壁侵犯）\n- **看得到病灶 → 直接切片（punch biopsy）**\n- **看不到病灶、抹片異常 → 陰道鏡下切片＋ECC**；還不確定深度 → **錐切**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-cervical-cancer/b38-2.jpg",
+          "label": "Berek Fig. 38-2　微侵襲鱗狀細胞癌",
+          "caption": "H&E 染色；黑線標示侵犯深度 1.2 mm。",
+          "explain": "**【怎麼看】**上緣是表面上皮；下方粉紅色基質裡有一團一團**像舌頭或小島的癌巢** → 已經**穿過基底膜**。黑線從基底膜量到最深處 = 1.2 mm。\n**【考點】**深度 ≤ 3 mm → **IA1**。要準確量深度，需要**錐切標本**，小切片不夠。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼有症狀的人不能只做抹片？**\n- 抹片是給**沒有症狀的人**篩檢用，只刮到表面脫落的細胞\n- 癌的表面常是壞死、血、發炎 → 刮不到癌細胞；**已經有侵襲癌時，偽陰性可高達 50%**\n- 所以看得到潰瘍還做抹片 → 可能得到「正常」而延誤"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：小細胞神經內分泌癌",
+          "text": "- 少見（約 2%），多為**原發**，不是從肺轉移來；和 HPV 18 有關\n- **很早就遠端轉移**（骨、腦、肝、骨髓），比鱗狀癌多\n- 局部治療單獨做幾乎治不好 → 手術、放療、化療合併\n- 化療用 **etoposide＋cisplatin**，和小細胞肺癌一樣"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 抹片報告「鱗狀細胞癌」→ 下一步是**切片**，不是直接手術或放療（FC 108 年）\n- 12 點鐘方向潰瘍、一碰就出血 → **切片**，不是抹片、不是先錐切（FC 103 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2447–2454（危險因子、評估）、p.2462（腺癌）、p.2467–2468（神經內分泌癌）、p.2512（三徵）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 p.304–305；考題 p.310、314、318–319"
+        }
+      ]
+    },
+    {
+      "title": "影像怎麼看　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **MRI T2** 看局部最清楚：**正常子宮頸基質是黑的（低訊號）**，**腫瘤是灰白的（中高訊號）**\n- 黑色基質環**斷掉** → 子宮旁侵犯\n- 腫瘤堵住子宮頸 → 子宮腔**積水、積血、積膿**（T2 很亮）\n- **PET／CT**：找**淋巴結和骨盆外轉移**最好\n- CT 看到**腎水腫** → 至少 **IIIB**\n- 膀胱裡一顆圓球、裡面有氣體 → **尿管球**，不是腫瘤"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-cervical-cancer/fc-106-q-mri.png",
+          "label": "FC 106 年（二）74 題　MRI T2 矢狀面",
+          "caption": "59 歲女性；箭頭指處為題目所問。",
+          "explain": "**【怎麼看】**左邊是肚子前側。先找子宮體，往下接到子宮頸。箭頭處有一顆**灰白色圓形腫塊**，外面包著一圈**黑色的子宮頸基質**。\n**【考點】**位置在**子宮頸**、訊號比黑色基質高 → **子宮頸癌**。肌瘤在 T2 通常是**黑的**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-cervical-cancer/fc-108-q-mri.png",
+          "label": "FC 108 年（一）73 題　MRI T2 矢狀面",
+          "caption": "68 歲，停經後出血。",
+          "explain": "**【怎麼看】**膀胱後方有一大塊**灰色腫瘤**，中心在**子宮頸的位置**；上方的子宮體被往上推。\n**【考點】**停經後出血先想內膜癌，但要看**中心在哪裡**：在子宮頸 → **子宮頸癌**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-cervical-cancer/fc-105-q-mri.png",
+          "label": "FC 105 年（一）75 題　左 T2、右 T1＋顯影劑",
+          "caption": "65 歲女性。",
+          "explain": "**【怎麼看】**左圖最上方那顆**很亮的橢圓**是**子宮腔積水**；箭頭在它下方的子宮頸，組織不均勻。右圖打顯影劑後，子宮壁均勻變亮，**箭頭處不均勻**。\n**【考點】**腫瘤堵住出口 → 上游積水。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-cervical-cancer/fc-104-q-ct.png",
+          "label": "FC 104 年（一）39 題　CT 矢狀面",
+          "caption": "46 歲，子宮頸巨大腫塊、尿滯留。",
+          "explain": "**【怎麼看】**白色一片是**膀胱裡的顯影劑**；箭頭指的是膀胱下方一顆**邊緣光滑的圓球**，裡面有黑色氣體。後面大片灰色才是腫瘤。\n**【考點】**光滑圓形、在膀胱出口 → **Foley 尿管球**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼子宮頸基質在 T2 是黑的？**\n- T2 上**水多 = 亮**；子宮頸基質是緊密的**膠原纖維**，水很少 → 黑\n- 癌細胞密、水分比纖維多 → 變灰白\n- 所以黑環就是天然的邊界，**黑環完整 = 還沒跑出子宮頸**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2456–2458（影像）、p.2507（pyometra）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 考題與影像 p.314–318"
+        }
+      ]
+    },
+    {
+      "title": "FIGO 2018 分期　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **臨床分期，可加入影像（r）和病理（p）**；**不是手術分期**\n- **IA 看深度**：**IA1 ≤ 3 mm**；**IA2 > 3、≤ 5 mm**（不再看水平寬度）\n- **IB 看大小**：**IB1 ≤ 2 cm**；**IB2 > 2、≤ 4 cm**；**IB3 > 4 cm**\n- **IIA：陰道上 2/3**（IIA1 ≤ 4 cm、IIA2 > 4 cm）；**IIB：子宮旁**\n- **IIIA：陰道下 1/3**；**IIIB：骨盆壁或腎水腫**\n- **IIIC1：骨盆淋巴結**；**IIIC2：主動脈旁淋巴結**\n- **IVA：膀胱／直腸黏膜**（要切片證實）；**IVB：遠端轉移**\n- **LVSI 不影響分期**；不確定時選**較早**的一期"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-cervical-cancer/b38-3.jpg",
+          "label": "Berek Fig. 38-3　FIGO 2018 分期圖",
+          "caption": "綠色 = 腫瘤。",
+          "explain": "**【怎麼看】**一排一排看：第一排只在子宮頸；第二排 **IIA 往下、IIB 往旁邊**；第三排 **IIIA 往下到底、IIIB 往旁邊碰到骨頭**；右邊是淋巴結 **IIIC1（骨盆）、IIIC2（主動脈旁）**。\n**【考點】**記法：**A = 往下（陰道），B = 往旁邊（子宮旁 → 骨盆壁）**。"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **2018 年改了三件事**（之前用 2009 版）\n- **影像和病理可以列入**\n- **IB 多切一刀在 2 cm**（舊版 IB1 是 ≤ 4 cm）；**IA 不再看 7 mm 寬度**\n- **新增 IIIC**：有淋巴結就是第三期\n- 舊題目寫 IB2 時，要先確認是舊版（> 4 cm）還是新版（2–4 cm）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼腎水腫就是 IIIB？**\n- 輸尿管從骨盆壁往內走，**剛好穿過子宮頸旁的組織**\n- 腫瘤往旁邊長到很遠 → 壓住輸尿管 → 尿下不來 → 腎水腫\n- 所以腎水腫 = **旁邊已經侵犯很深**的證據"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **7 cm 但到陰道下 1/3 → IIIA**，不是 IB3（FC 109 年）：先看範圍，再看大小\n- **「主要以手術分期為依據」→ 錯**（FC 112 年）；子宮內膜癌、卵巢癌才是手術分期\n- **同一個病例出了兩次**：1 cm 可見腫瘤、深 5 mm。111 年答案 **IB1**；113 年詳解寫 IA2。IA 的定義是「**只有顯微鏡看得到**」→ 內診看得到就用 **IB1** 比較合理；兩題答案都不受影響\n- 分界點寫法不同：FIGO 2025 用「≤ 3、≤ 5 mm」；Berek 引用「< 3、< 5 mm」"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2454–2458、Table 38-1、Fig. 38-3"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 p.305；考題 p.310–313"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：Cancer of the cervix uteri",
+          "pages": "Table 1（Int J Gynecol Obstet 2025;171(Suppl 1):87–108，doi 10.1002/ijgo.70277）"
+        }
+      ]
+    },
+    {
+      "title": "早期：手術與保留生育　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **IA1、沒有 LVSI** → **單純子宮切除**；想生 → **錐切**（切緣和 ECC 要陰性）\n- **IA1 有 LVSI、IA2** → **改良式根除性子宮切除＋骨盆淋巴結**\n- **IB1、IB2、IIA1** → **根除性子宮切除（radical hysterectomy）＋骨盆淋巴結**\n- 想生小孩、**≤ 2 cm、淋巴結陰性** → **根除性子宮頸切除（radical trachelectomy）**\n- 手術和放療存活率差不多；**年輕人選手術 → 可以保留卵巢**\n- **卵巢可以留**：早期轉移到卵巢不到 1%\n- 最常見慢性併發症：**膀胱無力**（約 3%）；其他：瘻管、淋巴囊腫"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "單純（extrafascial）",
+            "改良根除（type II）",
+            "**根除（type III）**"
+          ],
+          "rows": [
+            [
+              "子宮旁韌帶",
+              "不切",
+              "切內側一半",
+              "**切到骨盆壁**"
+            ],
+            [
+              "子宮動脈",
+              "子宮旁",
+              "**輸尿管處**",
+              "起始處"
+            ],
+            [
+              "陰道",
+              "不切",
+              "切一點",
+              "**上 1/3**"
+            ],
+            [
+              "適用",
+              "IA1",
+              "IA1＋LVSI、IA2",
+              "**IB1–IIA1**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-cervical-cancer/b38-8.jpg",
+          "label": "Berek Fig. 38-8　三種子宮切除的範圍",
+          "caption": "從上往下看骨盆；上方是膀胱，下方是直腸。",
+          "explain": "**【怎麼看】**中間圓圈是子宮頸。三圈虛線由內到外 = **單純 → type II → type III**。越外圈，切掉越多 **cardinal ligament 和 uterosacral ligament**。\n**【考點】**「根除性」指的是把**子宮旁組織**一起拿掉，因為癌往旁邊長。"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **手術觀念的兩個改變**\n- **要開腹**：LACC 試驗，微創（腹腔鏡、機器手臂）根除手術的 4.5 年整體存活 **90.6%**，開腹 **96.2%**\n- **低風險可以切少一點**：SHAPE 試驗，**≤ 2 cm、侵犯淺**的人，單純子宮切除的 3 年骨盆復發 2.5%，根除 2.2%，**不較差**，而且尿滯留少很多\n- 考題仍以「IB1 → 根除性子宮切除」為答案"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 IA1 只要錐切，IA2 卻要拿淋巴結？**\n- 深度 ≤ 3 mm → 還沒碰到較大的淋巴管 → **淋巴結轉移 < 1%**\n- 3–5 mm → **3–8%** 有淋巴結轉移 → 不查淋巴結就會漏掉\n- 有 LVSI = 癌細胞已經在淋巴管裡 → 即使很淺也要當成深的處理"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 33 歲 IA1 想生 → **錐切＋密集追蹤**，不是立刻切子宮（FC 113 年）\n- 30 歲、1 cm、想生 → **根除性子宮頸切除**，單純錐切不夠（FC 113 年）\n- 1 cm、IB1、不考慮生育 → **根除性子宮切除＋淋巴結**，單純切除不夠（FC 103 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2469–2482、Table 38-4、Fig. 38-8；p.2501–2502"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 p.306；考題 p.309、319"
+        },
+        {
+          "type": "source",
+          "book": "LACC trial final analysis",
+          "pages": "Ramirez PT, et al. J Clin Oncol 2024;42:2741–2746（doi 10.1200/JCO.23.02335）"
+        },
+        {
+          "type": "source",
+          "book": "SHAPE trial",
+          "pages": "Plante M, et al. N Engl J Med 2024;390:819–829（doi 10.1056/NEJMoa2308900）"
+        }
+      ]
+    },
+    {
+      "title": "術後：誰要再加治療　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **高風險（Peters）：任一個 → CCRT**\n- → **淋巴結陽性、子宮旁侵犯、切緣陽性**（或很靠近）\n- **中風險（Sedlis）：至少兩個 → 放療**\n- → **腫瘤大（> 4 cm）、基質侵犯深、LVSI**\n- **最重要的預後因子 = 淋巴結**\n- **不是**危險因子：**腫瘤壞死程度、HPV 型別、2 cm 的腫瘤**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "**高風險**",
+            "**中風險**"
+          ],
+          "rows": [
+            [
+              "看什麼",
+              "**跑出子宮頸了嗎？**",
+              "**還在子宮頸，但長得兇嗎？**"
+            ],
+            [
+              "項目",
+              "**淋巴結、子宮旁、切緣**",
+              "**大小、深度、LVSI**"
+            ],
+            [
+              "幾個才算",
+              "**1 個**",
+              "**2 個以上**"
+            ],
+            [
+              "治療",
+              "**CCRT（cisplatin）**",
+              "**放療**（FC：放療或 CCRT）"
+            ],
+            [
+              "3 年復發",
+              "約 40%",
+              "約 30%"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 > 4 cm 一開始就不建議手術？**\n- 4 cm 以上大多會有兩個中風險或一個高風險因子 → **約 80% 術後還要放療**\n- 手術＋放療兩種都做 → 腸、膀胱、淋巴水腫的併發症**加在一起**\n- 所以原則是**只選一種**：小的手術，大的直接 CCRT"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 這個考點 FC 出了 6 次，陷阱都是把「**大腫瘤**」放進高風險 → 它是**中風險**\n- **微小（microscopic）的子宮旁侵犯也算高風險**\n- 「切緣很靠近（close margin）」在 Berek 也列高風險"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2484–2486（預後因子）、p.2493–2494（GOG 92、GOG 109）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 p.306；考題 p.308、311–313、315–316"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：Cancer of the cervix uteri",
+          "pages": "8.1 術後輔助治療：中風險給放療、不加化療；IB3／IIA2 約 80% 需術後放療"
+        }
+      ]
+    },
+    {
+      "title": "局部晚期、轉移與放療併發症　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **IB3、IIA2、IIB–IVA → CCRT**：體外放療＋**每週 cisplatin**＋**近接治療（brachytherapy）**\n- **IVB → 全身治療** ± 緩和放療\n- 復發：先前沒照過 → 放療；照過且**只在中央** → **骨盆腔臟器切除（exenteration）**\n- **單側腿腫＋坐骨神經痛＋輸尿管阻塞 → 已到骨盆壁，不能手術**\n- 大量出血：**陰道塞紗布（Monsel）→ 緊急放療**；不行 → 栓塞\n- 放療**急性**：**腹瀉、腹痛、噁心**、頻尿（照到 20–30 Gy 後）\n- 放療**慢性**（數月到數年）：纖維化、**狹窄、瘻管、出血**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "📌 **局部晚期開始加免疫治療**\n- **KEYNOTE-A18**：高風險局部晚期，CCRT＋**pembrolizumab**；3 年存活 **82.6% 比 74.8%**\n- FDA 2024-01 核准用於 **FIGO 2014 第 III–IVA 期**\n- FC 仍以單純 CCRT 為標準；考題答案不變"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼放療要加 cisplatin？**\n- Cisplatin 讓癌細胞**不能修復**放療打斷的 DNA → 放療更有效（radiosensitizer）\n- 同時也打到骨盆外看不見的小轉移\n- 所以腎功能很重要：**有腎水腫的人要先放支架或腎造瘻**，才能安全給 cisplatin"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 5 cm＋骨盆變硬＋輸尿管水腫 → **IIIB → CCRT**，不是手術（FC 105 年）\n- 腫瘤只有 2 cm，但有**腎水腫、子宮旁侵犯** → 還是 **IIIB → 放療＋cisplatin**（FC 104 年）\n- 放療中**噁心、腹瀉、食慾差** → **放射性腸炎**；直腸炎以裡急後重、便血為主（FC 103 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2494–2496（CCRT 試驗）、p.2499–2504（併發症、各期治療）、p.2508（大出血）、p.2512"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 p.306–307；考題 p.316–317、319"
+        },
+        {
+          "type": "source",
+          "book": "KEYNOTE-A18",
+          "pages": "Lorusso D, et al. Lancet 2024;404:1321–1332（doi 10.1016/S0140-6736(24)01808-7）"
+        },
+        {
+          "type": "source",
+          "book": "FDA",
+          "pages": "FDA approves pembrolizumab with chemoradiotherapy for FIGO 2014 Stage III-IVA cervical cancer（2024-01-12）"
+        }
+      ]
+    },
+    {
+      "title": "懷孕時的子宮頸癌　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 少見：約 **1.2／10,000** 次懷孕\n- **最重要的預後因子 = 臨床分期**；同一期的預後和沒懷孕**差不多**\n- 診斷常延誤：出血被當成安胎問題 → **孕婦出血也要看子宮頸**\n- **第一孕期錐切流產率高（可達 33%）** → 盡量等到第二孕期\n- **IA1 → 可追到足月**；早期且週數大 → 等胎兒成熟，**剖腹產＋根除性子宮切除**\n- **第 II 期以上 → 放療為主**（不能保留胎兒）\n- **可見腫瘤 → 剖腹產**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼不能從陰道生？**\n- 胎頭擠過腫瘤 → **大出血**，癌細胞也可能被推進血管\n- 會陰切開傷口曾有**癌細胞種植**的報告\n- Berek 引用的小型研究中，陰道生產是復發最強的預測因子 → 建議任何分期都認真考慮剖腹產（FC 寫 IA 可以陰道產）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「不論週數，IA2＋LVSI 必須立刻終止懷孕」→ **錯**（FC 111 年）：可以等到胎兒成熟\n- 發生率：FC 詳解寫 1–3%，Berek 是**每萬次懷孕 1.2 例**；兩者分母應該不同。題目 A 選項「10 萬分之 5」一樣不對"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2505–2506"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 p.307–308；考題 p.312"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 109 年）：48 歲，子宮頸 7 公分腫瘤，到陰道後壁下 1/3，子宮旁柔軟，沒有腎水腫。第幾期？",
+          "text": "1. 先看**最遠到哪裡**，不要先看 7 公分\n2. 往旁邊：子宮旁柔軟 → 不是 IIB、IIIB\n3. 往下：**陰道下 1/3** → **IIIA**\n4. 淋巴結、遠端都沒有 → 不用再往上\n5. 答 **IIIA** → 治療：CCRT"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 104 年）：64 歲，2 公分腫瘤，陰道下 1/3、左側子宮旁侵犯、左腎水腫。治療？",
+          "text": "1. 只有 2 公分 → 容易想手術\n2. **腎水腫 → IIIB**\n3. IIB 以上 → **不手術**\n4. 放療單獨 vs 加化療 → **加 cisplatin 存活較好**\n5. 答 **放療＋cisplatin**；給藥前先處理腎水腫、確認腎功能"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：41 歲，IB1 做完根除性子宮切除，病理：腫瘤 1.8 cm、LVSI（＋）、淺層侵犯、淋巴結 1／22 陽性",
+          "text": "1. 先找高風險：**淋巴結陽性 → 有**\n2. 一個就夠 → **CCRT**\n3. 中風險只有 LVSI 一個，不影響決定\n4. 分期：病理證實骨盆淋巴結 → **IIIC1p**\n5. 重點：原本是 IB1，術後病理讓分期改變，因為 2018 版把**病理也列入**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.38 p.2455–2456、p.2484–2485、p.2494"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "J. 子宮頸癌 考題 p.313、317"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下原頁影像核對；題號為本篇重編，共 25 題。4 題影像題的圖在「影像怎麼看」一節。"
+        },
+        {
+          "type": "heading",
+          "text": "診斷（§從哪裡長、怎麼發現、怎麼確診）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：子宮頸癌多是來自那個部位？（A 子宮頸陰道部（portio vaginalis） B 子宮內頸口（internal os） C 子宮內頸（endocervix） D 鱗狀柱狀上皮交接處（squamocolumnar junction））（FC 104 年）",
+          "text": "**答：(D)。** 新舊 SCJ 之間 = 轉化區。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：一名 52 歲性行為後陰道出血的女性，至門診求診，主訴從來沒有做過抹片，內診時發現子宮頸 12 點鐘方向有一潰瘍傷口易出血，下列何者為最恰當處置？（A 做子宮頸抹片 B 陰道荷爾蒙藥膏使用 C 子宮頸組織切片 D 子宮頸圓錐狀切除）（FC 103 年）",
+          "text": "**答：(C)。** 看得到病灶 → 直接切片。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：51 歲婦女，因為偶發性右腰痛（colic pain），到泌尿科門診接受腎盂輸尿管的檢查，發現在輸尿管中段有一顯影劑缺損（filling defect），造成右邊輸尿管水腫以及輕微腎水腫。此時醫院廣播，鼓勵四癌篩檢的衛教，所以這位婦女也接受子宮頸抹片的檢查。但是一週後，抹片報告為鱗狀上皮癌（squamous cell carcinoma）。這位婦女接下來的，應優先考慮下列何步驟？（A 抹片可能是偽陽性，可以不管，3 個月後再做一次抹片或人類乳突病毒檢查 B 初期的子宮頸癌，要接受全子宮根除性手術治療 C 晚期的子宮頸癌，建議去放射腫瘤科接受化療同步的放射線治療 D 接受陰道鏡輔助的子宮頸切片檢查或直接子宮頸切片檢查）（FC 108 年）",
+          "text": "**答：(D)。** 先有病理診斷，才談分期和治療。輸尿管中段的顯影缺損可能是結石，不能直接當成 IIIB。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：關於子宮頸小細胞癌（small cell carcinoma）之敘述，下列何者正確？（A 60% 是由肺部小細胞癌轉移過來 B 通常要合併 carboplatin 及 paclitaxel 配方的化學治療 C 遠端轉移的百分比高於鱗狀上皮癌 D 其發生與肥胖或不當使用雌激素有關）（FC 112 年）",
+          "text": "**答：(C)。** 多為原發；化療用 etoposide＋cisplatin。"
+        },
+        {
+          "type": "heading",
+          "text": "影像（§影像怎麼看）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：59 歲女性，下腹部磁振造影檢查（T2WI）如圖，有關箭號所指之處，何者敘述最正確？（A 子宮肌瘤 B 子宮腺肌病 C 子宮內膜息肉 D 子宮頸瘤）（FC 106 年）",
+          "text": "**答：(D)。** 黑色子宮頸基質中的灰白腫瘤。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：68 歲女性病患，已停經，主訴不正常陰道出血，磁振造影檢查如下圖。其最可能的診斷為何？（A 子宮肌瘤（uterine myoma） B 子宮內膜癌（endometrial cancer） C 子宮頸癌（cervical cancer） D 子宮內膜息肉（endometrial polyp））（FC 108 年）",
+          "text": "**答：(C)。** 腫瘤中心在子宮頸。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：65 歲女性，下腹部磁振造影檢查呈現如圖，箭號所指最可能為何？（A 子宮肌瘤 B 子宮內膜癌 C 子宮腺肌症 D 子宮頸癌）（FC 105 年）",
+          "text": "**答：(D)。** 子宮頸腫瘤＋上方子宮腔積水。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：一位 46 歲女性因陰道出血及解尿困難、尿液滯留而到院就診，經陰道內診發現子宮頸有巨大腫塊，其直徑超過 6 公分，表面呈潰爛之情形，且潰爛物侵犯前陰道壁。潰爛物經切片檢查病理報告為鱗狀上皮癌，患者進一步接受電腦斷層掃描以診視局部侵襲狀況及淋巴結腫大情形，下圖為其電腦斷層影像掃描之一，此電腦斷層影像中箭頭所指為何物？（A 淋巴結 B 子宮頸腫塊 C 子宮肌瘤 D 尿管及尿管球）（FC 104 年）",
+          "text": "**答：(D)。** 膀胱出口的光滑圓球，含氣體。圖見上方。"
+        },
+        {
+          "type": "heading",
+          "text": "分期（§FIGO 2018 分期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：有關子宮頸癌的分期，下列敘述何者錯誤？（A 2018 年 FIGO 的新分期也參考影像學的檢查結果 B 主要以手術分期為依據 C 正子攝影（positron emission tomography）常用於骨盆腔外轉移的偵測 D 若有骨盆腔淋巴轉移屬於第三期）（FC 112 年）",
+          "text": "**答：(B)。** 是臨床分期，可加入影像和病理。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：30 歲婦女，已結婚但未生小孩，抹片異常，內診僅發現子宮頸 1 cm 腫瘤，切片檢查結果為侵襲性鱗狀細胞癌（invasive squamous cell carcinoma），基質侵襲深度為 5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。依照 FIGO staging（2018）該病人的子宮頸癌分期為：（A stage IB1 B stage IIA1 C stage IIB D stage IIIB）（FC 111 年）",
+          "text": "**答：(A)。** 內診看得到、≤ 2 cm、局限子宮頸 → IB1。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：微侵襲性子宮頸癌（microinvasion）是指基質（stroma）侵犯深度不超過多少 mm？（A 1 B 3 C 5 D 7）（FC 110 年）",
+          "text": "**答：(B)。** IA1 ≤ 3 mm。FC 詳解還寫「水平不超過 7 mm」，2018 版已取消。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：王女士，48 歲，過去除自然生產兩次外無特殊疾病史，因陰道大量出血至急診求診，經內診發現子宮頸有一 7 公分腫瘤，切片證實為子宮頸鱗狀上皮癌，腫瘤範圍至下 1/3 陰道後壁，子宮旁組織柔軟無侵犯跡象，胸部 X 光正常，腎盂攝影並無顯示腎盂或輸尿管水腫，電腦斷層未見淋巴結腫大，依據目前國際婦產科聯盟（International Federation of Gynecology and Obstetrics, FIGO）分期，王女士子宮頸癌臨床期別為何？（A Ib3 B IIa2 C IIb D IIIa）（FC 109 年）",
+          "text": "**答：(D)。** 陰道下 1/3 → IIIA。"
+        },
+        {
+          "type": "heading",
+          "text": "早期治療（§早期：手術與保留生育）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：30 歲婦女，已結婚但未生小孩，抹片異常，內診發現子宮頸 1 cm 腫瘤，切片檢查結果為侵襲性鱗狀細胞癌（invasive squamous cell carcinoma），基質侵襲深度為 5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。病人詢問可否保留生育能力，你的回答是：（A 不可，不管有無淋巴腺或淋巴血管轉移，須接受子宮根除術（radical hysterectomy） B 不可，不管有無淋巴腺或淋巴血管轉移，須接受放射線治療 C 可以，但須無淋巴腺或淋巴血管轉移，可行子宮頸部根除術（radical trachelectomy），保留子宮 D 可以，但須無淋巴腺或淋巴血管轉移，可行子宮頸圓錐切片，保留子宮）（FC 113 年）",
+          "text": "**答：(C)。** ≤ 2 cm、淋巴結陰性 → radical trachelectomy＋淋巴結摘除。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：33 歲已婚女性未育有兒女，因異常抹片進一步檢查後，診斷為子宮頸鱗狀上皮細胞癌 IA1 期，病人仍有生育考量，惟考慮影響後續治療，下列臨床建議何者最適當？（A 建議立即懷孕，生產時同時進行子宮切除，避免癌症擴散 B 癌症為重大疾病，應立即進行子宮切除 C 建議切除子宮，然後以代理孕母孕育下一代 D 考量為初期子宮頸癌，建議做子宮頸圓錐狀切除及密集追蹤）（FC 113 年）",
+          "text": "**答：(D)。** IA1、沒有 LVSI、切緣乾淨 → 錐切就夠。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：陳女士，35 歲，過去除自然生產 2 次外，無特殊疾病史，因性行為後陰道出血至門診就診，經內診發現子宮頸有 1 公分潰瘍易出血傷口，切片證實為子宮頸鱗狀上皮癌，內診並無發現陰道壁、子宮旁結締組織及骨盆腔壁的侵犯，胸部 X 光正常，腎盂攝影並無顯示腎盂或輸尿管水腫，電腦斷層檢查未見淋巴結腫大，關於陳女士接下來的治療，何者最適當？（A 單純性全子宮切除（simple hysterectomy） B 單純性全子宮切除及骨盆腔淋巴結摘除手術 C 根除性子宮全切除（radical hysterectomy）及骨盆腔淋巴結摘除手術 D 放射線合併化學治療）（FC 103 年）",
+          "text": "**答：(C)。** IB1。SHAPE 試驗（2024）後，低風險者選 B 也有證據，但官方答案是 C。"
+        },
+        {
+          "type": "heading",
+          "text": "術後（§術後：誰要再加治療）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：關於 IA2–IIA 的早期子宮頸癌接受子宮根除手術後，下列何者不是復發的風險因子？（A 子宮旁組織（parametrial）的顯微侵犯（microinvasion） B 骨盆腔的淋巴轉移 C 子宮頸腫瘤細胞的壞死程度 D 子宮頸間質的侵犯深度（depth of stromal invasion））（FC 113 年）",
+          "text": "**答：(C)。** A、B 高風險；D 中風險。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：早期子宮頸癌病患（IA2-IIA）接受子宮根除術及骨盆腔淋巴結切除術（radical hysterectomy and pelvic lymphadenectomy），依據病理檢查結果將復發之風險因子分為中度風險因子（intermediate risk factors）及高度風險因子（high risk factors），下列何者屬於高度風險因子？（A 子宮旁組織顯微侵犯（microscopic parametrial involvement） B 大腫瘤（large tumor size） C 子宮頸間質侵犯深度到達外三分之一（stromal invasion to the deep one-third） D 淋巴血管浸潤（lymph-vascular space invasion））（FC 112 年）",
+          "text": "**答：(A)。** 其他三個都是中風險。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：39 歲婦女，經診斷為子宮頸鱗狀上皮細胞癌，接受子宮根除術及骨盆腔淋巴結廓清術（radical hysterectomy and bilateral pelvic lymph node dissection），下列何者不屬於復發有關的高風險因子？（A 靠近邊緣，或切端邊緣有腫瘤（positive or close margins） B 大腫瘤（large tumor size） C 淋巴結有轉移（positive lymph nodes） D 顯微鏡檢下有子宮旁結締組織侵犯（microscopic parametrial involvement））（FC 110 年）",
+          "text": "**答：(B)。** 大腫瘤 = 中風險。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：60 歲女性，罹患子宮頸鱗狀上皮細胞癌 Ib 期，接受子宮根除術（radical hysterectomy）及骨盆腔淋巴摘除術（pelvic lymph node dissection），術後恢復情形良好，依據病理報告可以判斷病患之預後。下列何者並非病患重要之預後因子？（A 淋巴有無轉移（status of the lymph node） B 腫瘤體積（size of the primary tumor） C 腫瘤侵犯深度（depth of stromal invasion） D 腫瘤細胞的人類乳突病毒型（HPV types in the tumor cells））（FC 110 年）",
+          "text": "**答：(D)。** HPV 型別不列入。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：38 歲婦女，經診斷為子宮頸鱗狀上皮癌，接受根除性子宮切除術及骨盆腔淋巴結廓清術（radical hysterectomy and bilateral pelvic lymph node dissection），根據 Berek & Novak’s Gynecology 15 版 2012 年出版教科書的危險因子說明，下列何者非屬復發有關的高風險的因子？（A 靠近邊緣，或切端邊緣有腫瘤（positive or close margins） B 大腫瘤（large tumor size） C 淋巴結有轉移（positive lymph nodes） D 顯微鏡檢下有子宮旁結締組織侵犯（microscopic parametrial involvement））（FC 107 年）",
+          "text": "**答：(B)。** 和 110 年幾乎同一題；16 版內容沒有變。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：子宮頸癌病人接受手術後，下列何者不是接受手術後放射線治療的適應症？（A 數個淋巴腺轉移 B 侵犯子宮頸旁組織（paracervical tissue） C positive surgical margins D 子宮頸腫瘤 2 cm）（FC 105 年）",
+          "text": "**答：(D)。** 中風險的大小門檻是 > 4 cm。"
+        },
+        {
+          "type": "heading",
+          "text": "局部晚期與放療（§局部晚期、轉移與放療併發症）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：一位 65 歲女性，子宮頸腫瘤大小約 5 公分，切片證實為鱗狀上皮細胞癌，內診發現骨盆腔組織變硬，攝影檢查顯示輸尿管水腫現象，病人也有坐骨神經痛情形，但一連串之檢查並未發現骨盆腔外轉移之情形，下列何者治療較恰當？（A radical hysterectomy + pelvic lymph node dissection B pelvic exenteration C concurrent chemoradiation therapy（CCRT） D debulking surgery）（FC 105 年）",
+          "text": "**答：(C)。** IIIB → CCRT。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：林女士，64 歲，過去除自然生產兩次外無特殊疾病史，因陰道大量出血至急診求診，經內診發現子宮頸有一個 2 公分腫瘤，切片證實為子宮頸鱗狀上皮癌，腫瘤範圍至下 1/3 陰道後壁，左側子宮旁組織有腫瘤侵犯跡象，胸部 X 光正常，腎盂攝影顯示左側腎盂及輸尿管水腫，下列何者為最適當的治療？（A 放射線合併 cisplatin 化學治療 B 放射線治療 C 使用 topotecan 化學治療 D 根除性子宮切除手術合併術後放射線治療）（FC 104 年）",
+          "text": "**答：(A)。** 腎水腫 → IIIB → CCRT。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：一個正在接受手術後放射線治療的病人，發生嘔吐、食慾不佳、腹瀉及輕微腹痛之症狀。下列何者為最有可能之診斷？（A 放射線後膀胱炎（radiation cystitis） B 放射線後腸炎（radiation enteritis） C 放射線後直腸炎（radiation proctitis） D 腸道陰道瘻管（enterovaginal fistula））（FC 103 年）",
+          "text": "**答：(B)。** 急性腸炎：嘔吐、腹瀉、腹痛。"
+        },
+        {
+          "type": "heading",
+          "text": "懷孕（§懷孕時的子宮頸癌）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q25：關於懷孕期間罹患子宮頸癌之敘述，下列何者正確？（A 懷孕時併有侵襲性子宮頸癌的發生率約 10 萬分之 5 B 第一妊娠期進行子宮頸錐狀切除術（conization）的流產率低於 10% C 對於子宮頸錐狀切除術發現侵犯深度（depth of invasion）為 3~5 mm，但併有淋巴血管浸潤（lymph-vascular space invasion）者，不論胎兒週數或肺部成熟狀況，必須終止懷孕立即接受子宮根除手術及骨盆腔淋巴結切除手術（radical hysterectomy and pelvic lymphadenectomy） D 臨床分期是懷孕期間罹患子宮頸癌最重要的預後因子）（FC 111 年）",
+          "text": "**答：(D)。** B：可達 33%。C：可等胎兒成熟。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "性行為後出血",
+              "**看子宮頸**"
+            ],
+            [
+              "看得到的潰瘍",
+              "**直接切片**"
+            ],
+            [
+              "深度 ≤ 3 mm",
+              "**IA1**"
+            ],
+            [
+              "≤ 2／2–4／> 4 cm",
+              "**IB1／IB2／IB3**"
+            ],
+            [
+              "陰道上 2/3／下 1/3",
+              "**IIA／IIIA**"
+            ],
+            [
+              "子宮旁／骨盆壁、腎水腫",
+              "**IIB／IIIB**"
+            ],
+            [
+              "骨盆／主動脈旁淋巴結",
+              "**IIIC1／IIIC2**"
+            ],
+            [
+              "IA1 想生",
+              "**錐切**"
+            ],
+            [
+              "≤ 2 cm 想生",
+              "**radical trachelectomy**"
+            ],
+            [
+              "IB1–IIA1",
+              "**根除性子宮切除＋淋巴結**"
+            ],
+            [
+              "IB3、IIB 以上",
+              "**CCRT（cisplatin）**"
+            ],
+            [
+              "淋巴結、子宮旁、切緣",
+              "**高風險 → CCRT**"
+            ],
+            [
+              "大小、深度、LVSI",
+              "**中風險 → 兩個 → 放療**"
+            ],
+            [
+              "腿腫＋坐骨神經痛＋輸尿管阻塞",
+              "**骨盆壁，不能切**"
+            ],
+            [
+              "子宮頸小細胞癌",
+              "早轉移；**etoposide＋cisplatin**"
+            ],
+            [
+              "放療中腹瀉、嘔吐",
+              "**放射性腸炎**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
