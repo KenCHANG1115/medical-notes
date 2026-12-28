@@ -795,6 +795,10 @@
         {
           "id": "ob-hypertension",
           "name": "Hypertension in Pregnancy：妊娠高血壓、子癇前症與子癇症"
+        },
+        {
+          "id": "ob-diabetes-thyroid",
+          "name": "Diabetes, Thyroid & Obesity in Pregnancy：妊娠糖尿病、甲狀腺與肥胖"
         }
       ]
     },

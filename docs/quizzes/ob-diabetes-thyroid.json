@@ -1,0 +1,721 @@
+{
+ "id": "ob-diabetes-thyroid",
+ "note": "ob-diabetes-thyroid",
+ "title": "Diabetes, Thyroid & Obesity in Pregnancy：妊娠糖尿病、甲狀腺與肥胖",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-diabetes-thyroid-fc1",
+   "type": "single",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "一位無過去病史，在懷孕時才初次被診斷妊娠糖尿病之孕婦，目前為飲食控制，其空腹血糖值為 95 mg/dL，飯後 2 小時之血糖值為 115 mg/dL，該孕婦屬於 White classification 的那一分類？",
+   "options": [
+    "A1",
+    "A2",
+    "B",
+    "C"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。要用藥才是 A2。",
+    "錯。那是懷孕前就有。",
+    "錯。那是懷孕前就有。"
+   ],
+   "explain": "考點：A1 飲食、A2 用藥。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc2",
+   "type": "single",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "28 歲 G3P1 孕婦，第一胎曾經被診斷為妊娠糖尿病（gestational diabetes mellitus, GDM），胎兒出生體重為 4,280 公克；求診時為妊娠 12 週，體重 50 kg，身高 163 cm。此次懷孕對於妊娠血糖評估的最適當處置為：",
+   "options": [
+    "等同於妊娠糖尿病，立即採取治療方案",
+    "立即安排妊娠糖尿病篩檢",
+    "安排於妊娠 24~28 週常規妊娠糖尿病篩檢",
+    "立即安排胎兒的健康評估"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。還沒驗。",
+    "**正確**。以前得過、生過大寶寶。",
+    "錯。高危險群要更早。",
+    "錯。12 週還太早。"
+   ],
+   "explain": "考點：高危險 → 第一次產檢就驗。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc3",
+   "type": "single",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "小穎目前懷孕 26 週，沒有任何疾病家族史或重大疾病，體重 90 公斤，身高 150 公分，例行產檢時發現 50 克糖水測試（oral glucose challenge test）為 151 mg/dL，經醫師建議下又做了一次三小時的 100 克糖水耐性測試（oral glucose tolerance test），結果分別是空腹 105 mg/dL、1 小時 195 mg/dL、2 小時 170 mg/dL、3 小時 145 mg/dL。下列敘述何者錯誤？",
+   "options": [
+    "根據第 5 次世界工作坊會議（fifth international workshop conference）的標準，小穎已符合妊娠糖尿病的診斷",
+    "兩種測試（50g GCT and 100g OGTT）皆不需要空腹就可以執行",
+    "妊娠糖尿病的產婦在生產後 20 年有超過一半的女性可能發展成糖尿病（overt DM）",
+    "妊娠糖尿病或母親體重過胖的胎兒死產率（unexplained stillbirth rate）都較一般孕婦為高"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。四個都超過。",
+    "**錯誤（本題答案）**。100 g 要空腹。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：50 g 不用空腹；100 g、75 g 要。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc4",
+   "type": "single",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "妊娠糖尿病篩檢在 24 至 28 週執行，50 公克葡萄糖喝後 1 小時血糖值多少（mg/dL）以上，須再做 100 公克葡萄糖耐力測驗（100 g oral glucose tolerance test）？",
+   "options": [
+    "110",
+    "120",
+    "130",
+    "140"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。有些地方用，考試不用。",
+    "**正確**。"
+   ],
+   "explain": "考點：50 g ≥ 140 → 100 g。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc5",
+   "type": "single",
+   "tag": "對媽媽和寶寶的影響",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "依據 The Hyperglycemia and Adverse Pregnancy Outcome Study（HAPO study），母體血糖值越高，與母體及新生兒的預後不佳有關，依上述研究下列何敘述錯誤？",
+   "options": [
+    "出生體重超過 90 個百分位",
+    "剖腹生產（primary cesarean delivery）",
+    "新生兒高血糖（neonatal hyperglycemia）",
+    "臍帶血 C-peptide 值超過 90 個百分位"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。是低血糖。",
+    "正確。代表寶寶胰島素多。"
+   ],
+   "explain": "考點：HAPO 看四個結果。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc6",
+   "type": "single",
+   "tag": "對媽媽和寶寶的影響",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "關於妊娠糖尿病（gestational diabetes）的敘述，下列何者錯誤？",
+   "options": [
+    "除了胰島素（insulin）之外，口服降血糖藥物 metformin 及 glyburide 在懷孕中也可以使用",
+    "妊娠糖尿病對母親的影響包括較容易高血壓及較高的剖腹產率",
+    "妊娠糖尿病對胎兒的影響包括較容易發生巨嬰及新生兒高血糖",
+    "針對妊娠糖尿病高危險族群（例如肥胖，家族糖尿病史等），應於第一次產檢就進行妊娠糖尿病的篩檢"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。第二線。",
+    "正確。",
+    "**錯誤（本題答案）**。是低血糖。",
+    "正確。"
+   ],
+   "explain": "考點：大寶寶、低血糖。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc7",
+   "type": "single",
+   "tag": "對媽媽和寶寶的影響",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "承第 3 題，小穎雖然接受飲食衛教，但因為她實在難以抵擋食物當前的誘惑，所以平時空腹血糖都維持在 110 mg/dL，糖化血色素（HbA1C）是 7.3%，下列的事實何者錯誤？",
+   "options": [
+    "根據 1999 美國糖尿病醫學會（ADA）統計，空腹血糖過高會提高預產期前兩個月的胎兒死亡率（fetal death rate）",
+    "生產時胎兒過大（macrosomia）及肩難產（shoulder dystocia）機會都會增加",
+    "胎兒出生後會因為媽媽本身胰島素過高（hyperinsulinemia）而造成血糖過低（hypoglycemia）的情形",
+    "小穎下胎發生妊娠糖尿病的機會比起一般孕婦高 30~50%"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。是寶寶自己的胰島素。",
+    "正確。"
+   ],
+   "explain": "考點：胰島素過不了胎盤。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc8",
+   "type": "single",
+   "tag": "對媽媽和寶寶的影響",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "下列何種母親的狀況（maternal condition），最可能與胎兒羊水過多（hydramnios）有相關性？",
+   "options": [
+    "李斯特菌病（Listeriosis）",
+    "鐮刀型血球貧血（sickle-cell anemia）",
+    "糖尿病（diabetes）",
+    "紅斑性狼瘡（systemic lupus erythematosus）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。胎兒尿多。",
+    "錯。常是羊水少。"
+   ],
+   "explain": "考點：羊水過多 → 驗血糖。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc9",
+   "type": "single",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "有關患有妊娠糖尿病孕婦的產後追蹤，下列敘述何者最適宜？",
+   "options": [
+    "美國婦產科醫學會（ACOG）建議，在產後 4~12 週時，應再做一次空腹血糖或 75 克口服葡萄糖耐量試驗（OGTT）",
+    "曾患有妊娠糖尿病的孕婦在懷孕後的未來 20 年內罹有糖尿病的機率跟一般正常的孕婦是一樣的",
+    "產後第一次追蹤的血糖值若正常，未來就不用再做任何血糖的檢測",
+    "有妊娠糖尿病的孕婦在未來因心血管疾病住院的風險跟一般孕婦相比是一樣的"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。超過一半會得。",
+    "錯。每 1–3 年再驗。",
+    "錯。比較高。"
+   ],
+   "explain": "考點：產後 4–12 週 OGTT。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc10",
+   "type": "single",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "孕婦患有妊娠糖尿病且需要使用胰島素治療的相關敘述，下列何者最不適宜？",
+   "options": [
+    "胰島素起始劑量是 0.7~1.0 單位/公斤/天",
+    "全部的胰島素都應該選擇長效的劑型，才能減少孕婦的負擔",
+    "飯後血糖值比飯前血糖值更有臨床意義",
+    "每天自我監控血糖值的孕婦產下巨嬰的比率明顯較低"
+   ],
+   "answer": 1,
+   "why": [
+    "適宜。",
+    "**最不適宜（本題答案）**。飯後會壓不住。",
+    "適宜。",
+    "適宜。"
+   ],
+   "explain": "考點：短效＋長效。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc11",
+   "type": "single",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "20 歲林小姐，沒有任何過去病史且第一次懷孕。當懷孕 26 週時被告知有妊娠糖尿病，經過飲食控制後再回來門診追蹤時發現空腹血糖 168 mg/dL，此時醫生應該建議她如何控制接下來孕期的血糖？",
+   "options": [
+    "只需要飲食控制",
+    "只需口服的降血糖藥物",
+    "胰島素和飲食控制",
+    "產檢時追蹤血糖值即可，不用特別控制"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。已經失敗了。",
+    "錯。胰島素是首選。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：空腹 > 95 → 加胰島素。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc12",
+   "type": "single",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "承第 3 題，小穎在醫師建議下適當安排運動及接受營養師的飲食衛教，下列敘述何者正確？",
+   "options": [
+    "根據 2002 美國婦產科醫學會（ACOG）建議，飯前血糖應控制在 110 mg/dL 以下，飯後兩小時 140 mg/dL 以下為佳",
+    "根據 2000 美國糖尿病醫學會（ADA）建議，因小穎 BMI 超過 30，每日建議攝取熱量為體重（kg）乘以 40 大卡再減掉 30 到 33%",
+    "根據小穎的理想體重計算，每日飲食應給予 1,740 大卡",
+    "小穎每日飲食應給予 2,500 大卡"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。是 95 和 120。",
+    "錯。40 大卡太多。",
+    "**正確**。48 公斤 × 36。",
+    "錯。太多。"
+   ],
+   "explain": "考點：用理想體重算。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc13",
+   "type": "single",
+   "tag": "甲狀腺",
+   "sec": 5,
+   "source": "FC 99 年",
+   "stem": "下列那一個指標是篩檢甲狀腺功能（screen for thyroid function）最好的工具？",
+   "options": [
+    "Thyroid stimulating hormone（TSH）",
+    "Free T4",
+    "Total serum T4",
+    "Free T3"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。最敏感。",
+    "錯。TSH 異常後才加驗。",
+    "錯。懷孕本來就高。",
+    "錯。"
+   ],
+   "explain": "考點：TBG 上升 → 總 T4 不準。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc14",
+   "type": "single",
+   "tag": "甲狀腺",
+   "sec": 5,
+   "source": "FC 99 年",
+   "stem": "小英懷孕 18 週，懷孕前就有甲狀腺機能亢進並服用藥物控制。懷孕後自行停藥，也沒再回內科追蹤。在婦產科門診，醫師幫她安排抽血檢查，發現 T3、T4 值都很高，有 Overt thyrotoxicosis，醫師告誡她必須要好好服藥控制，不然會有很多併發症。下列何者不是小英之疾病常見的併發症？",
+   "options": [
+    "早產或死胎（preterm delivery or stillbirth）",
+    "深層靜脈阻塞（deep vein thrombosis）",
+    "心臟衰竭（heart failure）",
+    "子癇前症（preeclampsia）"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：流產、早產、死胎、子癇前症、心衰竭。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc15",
+   "type": "single",
+   "tag": "肥胖",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "下列懷孕的併發症，發生在過胖孕婦（BMI＞30）的機率比正常體重孕婦的發生率，何者增加最多？",
+   "options": [
+    "子癇前症（pre-eclampsia）",
+    "妊娠糖尿病（gestational diabetes）",
+    "死胎（stillbirth）",
+    "產後大出血（postpartum hemorrhage）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。約 3 倍。",
+    "**正確**。約 4 倍。",
+    "錯。約 1.7 倍。",
+    "錯。約 1.3 倍。"
+   ],
+   "explain": "考點：肥胖最會增加妊娠糖尿病。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-fc16",
+   "type": "single",
+   "tag": "肥胖",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "下列何者不是肥胖症（obesity）孕婦容易發生的孕期母胎合併症（complications）？",
+   "options": [
+    "妊娠糖尿病（gestational diabetes mellitus）",
+    "子癇前症（preeclampsia）",
+    "過期妊娠（postterm pregnancy）",
+    "早期破水（preterm rupture of membranes）"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：過期妊娠是，早期破水不是。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-n01",
+   "type": "single",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "自編",
+   "stem": "26 週做 75 g：空腹 94、1 小時 170、2 小時 140。判讀？",
+   "options": [
+    "妊娠糖尿病",
+    "正常",
+    "要再做 100 g",
+    "懷孕前就有的糖尿病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。空腹 ≥ 92，一個就算。",
+    "錯。空腹超過了。",
+    "錯。75 g 就能診斷。",
+    "錯。要空腹 ≥ 126。"
+   ],
+   "explain": "考點：92／180／153，1 個就算。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-n02",
+   "type": "single",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "自編",
+   "stem": "這張 HAPO 的圖，最重要的意思是？",
+   "options": [
+    "血糖越高，大寶寶越多，沒有明顯切點",
+    "血糖超過 140 才有風險",
+    "只有空腹血糖有影響",
+    "血糖和體重無關"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。更低就開始上升。",
+    "錯。三條線都上升。",
+    "錯。"
+   ],
+   "explain": "考點：風險是連續的。",
+   "img": [
+    {
+     "src": "figures/ob-diabetes-thyroid/w60-4.jpg",
+     "cap": "Williams Fig. 60-4"
+    }
+   ]
+  },
+  {
+   "id": "ob-diabetes-thyroid-n03",
+   "type": "single",
+   "tag": "對媽媽和寶寶的影響",
+   "sec": 2,
+   "source": "自編",
+   "stem": "哪位的寶寶最可能有先天性心臟病？",
+   "options": [
+    "受孕時 HbA1c 10%",
+    "28 週診斷妊娠糖尿病",
+    "前胎大寶寶，這胎血糖正常",
+    "產後才發現糖尿病"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。器官形成時血糖就高。",
+    "錯。那時心臟已長好。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：畸形看受孕時的血糖。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-n04",
+   "type": "single",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "自編",
+   "stem": "30 週，飲食控制兩週，空腹 88、飯後 2 小時多次 138。下一步？",
+   "options": [
+    "加胰島素",
+    "繼續飲食就好",
+    "立刻催生",
+    "改驗 HbA1c"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。飯後超過 120。",
+    "錯。飯後沒達標。",
+    "錯。",
+    "錯。懷孕時不準。"
+   ],
+   "explain": "考點：95／140／120。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-n05",
+   "type": "single",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "自編",
+   "stem": "下列哪個降血糖藥幾乎不過胎盤？",
+   "options": [
+    "Insulin",
+    "Metformin",
+    "Glyburide",
+    "三個都會"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。所以是首選。",
+    "錯。胎兒濃度和媽媽差不多。",
+    "錯。約媽媽的三分之二。",
+    "錯。"
+   ],
+   "explain": "考點：胰島素不過胎盤。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-n06",
+   "type": "single",
+   "tag": "懷孕前就有糖尿病",
+   "sec": 4,
+   "source": "自編",
+   "stem": "第一型糖尿病，30 週，早產打 betamethasone 後，噁心、呼吸快，血糖 240。先驗什麼？",
+   "options": [
+    "血中酮體和血液氣體",
+    "甲狀腺功能",
+    "膽汁酸",
+    "羊水 pH"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。怕酮酸中毒。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：類固醇、β2 藥會引發酮酸中毒。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-n07",
+   "type": "single",
+   "tag": "甲狀腺",
+   "sec": 5,
+   "source": "自編",
+   "stem": "看圖：懷孕 10 週左右 TSH 為什麼最低？",
+   "options": [
+    "hCG 刺激甲狀腺",
+    "缺碘",
+    "腦下垂體壞死",
+    "胎兒把 TSH 吃掉"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。hCG 長得像 TSH。",
+    "錯。TSH 會高。",
+    "錯。",
+    "錯。TSH 不過胎盤。"
+   ],
+   "explain": "考點：第一孕期 TSH 低可以正常。",
+   "img": [
+    {
+     "src": "figures/ob-diabetes-thyroid/w61-1.jpg",
+     "cap": "Williams Fig. 61-1"
+    }
+   ]
+  },
+  {
+   "id": "ob-diabetes-thyroid-n08",
+   "type": "single",
+   "tag": "甲狀腺",
+   "sec": 5,
+   "source": "自編",
+   "stem": "Graves 病人，懷孕 6 週，正在吃 methimazole。最適當？",
+   "options": [
+    "換成 PTU",
+    "繼續不變",
+    "放射碘",
+    "停藥不追蹤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。器官形成期避開。",
+    "錯。會致畸。",
+    "錯。絕對禁忌。",
+    "錯。會早產、心衰竭。"
+   ],
+   "explain": "考點：第一孕期用 PTU。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-n09",
+   "type": "single",
+   "tag": "甲狀腺",
+   "sec": 5,
+   "source": "自編",
+   "stem": "甲狀腺風暴，碘要什麼時候給？",
+   "options": [
+    "PTU 之後 1–2 小時",
+    "最先給",
+    "只給碘，不用 PTU",
+    "生產後才給"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。會變成原料。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：先關工廠，再關倉庫。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-c01",
+   "type": "case",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：血糖高的孕婦",
+   "stem": "33 歲，26 週，BMI 32。75 g：空腹 98、1 小時 201、2 小時 165。",
+   "steps": [
+    {
+     "stem": "診斷？",
+     "options": [
+      "妊娠糖尿病",
+      "正常",
+      "第一型糖尿病",
+      "還不能診斷"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。三個都超過。",
+      "錯。",
+      "錯。",
+      "錯。1 個就夠。"
+     ],
+     "explain": "92／180／153。"
+    },
+    {
+     "stem": "先怎麼處理？",
+     "options": [
+      "飲食、運動、一天量 4 次血糖",
+      "馬上催生",
+      "禁食",
+      "只在產檢時抽血"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。會有酮體。",
+      "錯。"
+     ],
+     "explain": "飯後血糖最重要。"
+    },
+    {
+     "stem": "兩週後空腹多在 104。加什麼？",
+     "options": [
+      "胰島素，短效加中長效",
+      "只加長效",
+      "ACEI",
+      "類固醇"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。飯後壓不住。",
+      "錯。",
+      "錯。會更高。"
+     ],
+     "explain": "空腹 > 95。"
+    },
+    {
+     "stem": "寶寶出生 1 小時，發抖、喝奶差。先驗？",
+     "options": [
+      "血糖",
+      "甲狀腺",
+      "膽固醇",
+      "染色體"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。再驗血鈣。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "兩低：低血糖、低血鈣。"
+    }
+   ]
+  },
+  {
+   "id": "ob-diabetes-thyroid-f01",
+   "type": "flash",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "75 g 的三個數字？",
+   "back": "**92／180／153**，1 個就算。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-f02",
+   "type": "flash",
+   "tag": "妊娠糖尿病：篩檢與診斷",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "100 g 的四個數字？",
+   "back": "**95／180／155／140**，2 個才算。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-f03",
+   "type": "flash",
+   "tag": "對媽媽和寶寶的影響",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "新生兒三高兩低？",
+   "back": "高：**呼吸窘迫、紅血球、膽紅素**；低：**血糖、血鈣**。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-f04",
+   "type": "flash",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "控糖目標？",
+   "back": "空腹 **95**、1 小時 **140**、2 小時 **120**。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-f05",
+   "type": "flash",
+   "tag": "治療、生產與產後",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "產後什麼時候驗？",
+   "back": "**4–12 週，75 g OGTT**；之後每 1–3 年。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-f06",
+   "type": "flash",
+   "tag": "甲狀腺",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "甲狀腺風暴給藥順序？",
+   "back": "**PTU → 碘 → propranolol → 類固醇**。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-f07",
+   "type": "flash",
+   "tag": "甲狀腺",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "抗甲狀腺藥＋發燒喉嚨痛？",
+   "back": "**停藥、驗白血球**。"
+  },
+  {
+   "id": "ob-diabetes-thyroid-f08",
+   "type": "flash",
+   "tag": "肥胖",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "肥胖孕婦建議增重？",
+   "back": "**5–9 公斤**。"
+  }
+ ]
+}
