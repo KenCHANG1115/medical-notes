@@ -742,6 +742,10 @@
         {
           "id": "gyn-adnexal-mass",
           "name": "Adnexal Mass, Germ Cell & Sex Cord Tumors：附屬器腫塊、生殖細胞瘤與性索間質瘤"
+        },
+        {
+          "id": "gyn-ovarian-cancer",
+          "name": "Epithelial Ovarian Cancer：上皮性卵巢癌"
         }
       ]
     },

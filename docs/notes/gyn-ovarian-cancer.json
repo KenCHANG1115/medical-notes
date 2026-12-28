@@ -1,0 +1,761 @@
+{
+  "id": "gyn-ovarian-cancer",
+  "title": "Epithelial Ovarian Cancer：上皮性卵巢癌",
+  "title_en": "Epithelial Ovarian, Fallopian Tube & Peritoneal Cancer: BRCA, FIGO Staging, Cytoreduction, Chemotherapy",
+  "title_zh": "上皮性卵巢癌、輸卵管癌與腹膜癌：BRCA、FIGO 分期、減積手術、化療與 PARP 抑制劑",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.39 Ovarian, Fallopian Tube, and Peritoneal Cancer (p.2541–2620)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 乙、B 卵巢上皮細胞腫瘤 (p.229–243) 23 題；丁、其他 (p.407–408) 2 題，共 25 題",
+    "UKCTOCS long-term follow-up, Lancet 2021 (doi 10.1016/S0140-6736(21)00731-5)",
+    "SOLO1/GOG 3004 7-year follow-up, J Clin Oncol 2023 (doi 10.1200/JCO.22.01549)",
+    "ASCO Guideline: PARP Inhibitors in Ovarian Cancer (doi 10.1200/JCO-26-02412)"
+  ],
+  "generated": "2026-12-28",
+  "updated": "2026-12-28",
+  "related": [
+    {
+      "id": "gyn-adnexal-mass",
+      "name": "Adnexal Mass, Germ Cell & Sex Cord Tumors：附屬器腫塊、生殖細胞瘤與性索間質瘤"
+    },
+    {
+      "id": "gyn-endometrial-cancer",
+      "name": "Endometrial Hyperplasia & Cancer：子宮內膜增生、內膜癌與子宮肉瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 25 題｜最常考：**分期手術包含什麼**、**減積手術＋化療**、**危險因子**、**病理型態**\n1. 誰會得？→ **停經後、沒生過、BRCA**；**避孕藥和多產保護**\n2. 從哪來？→ 最多是**高惡性度漿液性癌**，多從**輸卵管繖部**開始\n3. 怎麼跑？→ **細胞掉進腹腔 → 腹膜、網膜種植**，所以發現時多是晚期\n4. 怎麼分期？→ **手術分期**：骨盆內 = II；**骨盆外腹膜或後腹腔淋巴結 = III**；胸水有癌、肝實質 = IV\n5. 怎麼治？→ **能切就先切（減積）**，再 **carboplatin＋paclitaxel**；切不乾淨才先化療\n6. 之後？→ 有 **BRCA** → **PARP 抑制劑維持**；用 **CA-125** 追蹤"
+        }
+      ]
+    },
+    {
+      "title": "病理型態：誰從哪裡來　★ 7 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **95% 的原發卵巢惡性瘤是上皮性**；停經後的卵巢瘤多半來自**上皮**\n- **漿液性（serous）最常見**（75–80%）\n- **高惡性度漿液性癌**：多從**輸卵管繖部**來、**p53 突變**、和 **BRCA** 有關、多半晚期\n- **低惡性度漿液性癌**：從邊緣性瘤來、**KRAS／BRAF**、沒有 p53 突變\n- **Endometrioid、clear cell → 和子宮內膜異位有關**\n- **Endometrioid：15–20% 同時有子宮內膜癌**\n- **Clear cell**：亞洲人較多；**hobnail cell**；不分級，**一律當高惡性度**\n- **Mucinous**：先排除**腸胃道轉移**；和吸菸有關\n- **邊緣性瘤（borderline）**：有乳突、偽多層、輕度異型，但**沒有基質侵犯** → 預後很好\n- **卵巢癌、輸卵管癌、原發性腹膜癌 = 同一種病**，分期和治療都相同"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Type I",
+            "Type II"
+          ],
+          "rows": [
+            [
+              "代表",
+              "低惡性度漿液性、邊緣性",
+              "**高惡性度漿液性**"
+            ],
+            [
+              "來源",
+              "邊緣性瘤一步步變",
+              "**輸卵管繖部**"
+            ],
+            [
+              "基因",
+              "**KRAS、BRAF**",
+              "**p53**、BRCA"
+            ],
+            [
+              "速度",
+              "慢、穩定",
+              "**快、多半晚期**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-ovarian-cancer/b39-1.jpg",
+          "label": "Berek Fig. 39-1　漿液性邊緣性瘤",
+          "caption": "顯微鏡低倍。",
+          "explain": "**【怎麼看】**上方是很多**樹枝狀的小乳突**，表面一圈紫色細胞；下方粉紅色是基質，**紫色細胞沒有鑽進粉紅色裡**，交界清楚。\n**【考點】**乳突多、有異型，但**沒有基質侵犯 → 邊緣性瘤**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-ovarian-cancer/b39-3.jpg",
+          "label": "Berek Fig. 39-3　低惡性度漿液性癌",
+          "caption": "顯微鏡低倍。",
+          "explain": "**【怎麼看】**一團一團的癌細胞**直接埋在粉紅色基質裡 = 侵犯**。圖中**黑紫色、碎裂的硬塊是鈣化**。\n**【考點】**和上一張比：**進到基質就是癌**。鈣化小體 = **psammoma body**，常見於漿液性癌。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-ovarian-cancer/b39-7.jpg",
+          "label": "Berek Fig. 39-7　透明細胞癌",
+          "caption": "顯微鏡高倍。",
+          "explain": "**【怎麼看】**右下很多細胞的**細胞質是空的（透明）**；有些細胞核**又大又深，凸到邊緣**（hobnail）。\n**【考點】**透明細胞癌 ↔ **子宮內膜異位**；**化療反應較差**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼「卵巢癌」其實常常從輸卵管來？**\n- BRCA 帶原者預防性切除時，仔細切片 → 最早的小癌常在**輸卵管繖部**\n- 繖部就在卵巢旁邊 → 癌細胞掉到卵巢和腹膜上長大\n- 所以預防性手術要切**輸卵管＋卵巢**，不能只切卵巢\n- 也解釋了：**結紮、切輸卵管會降低卵巢癌**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **大量 psammoma body 不代表預後差**（FC 109 年）；psammocarcinoma 的預後反而較好\n- **Granulosa cell tumor 不是上皮癌**，是性索間質瘤（FC 107 年）\n- 原發性腹膜癌是**苗勒氏管（Müllerian）**來源，不是 Wolffian（FC 107 年）\n- 輸卵管癌**也會**走淋巴（FC 104 年）\n- **Mucinous 和 BRCA 無關**；BRCA 對應高惡性度漿液性癌（FC 113 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.39 p.2545–2559、Fig. 39-1、39-3、39-7"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. 卵巢上皮細胞腫瘤 p.229–230；考題 p.235、237–239、241、243"
+        }
+      ]
+    },
+    {
+      "title": "危險因子、BRCA 與預防　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "增加風險",
+            "降低風險"
+          ],
+          "rows": [
+            [
+              "年齡大（高峰 **56–60 歲**）",
+              "**口服避孕藥**（≥ 5 年約減半）"
+            ],
+            [
+              "**沒生過、不孕**",
+              "**生產**、哺乳"
+            ],
+            [
+              "初經早、停經晚",
+              "**輸卵管結紮**、子宮切除"
+            ],
+            [
+              "**子宮內膜異位**",
+              "**切除輸卵管＋卵巢**"
+            ],
+            [
+              "**BRCA1／2、Lynch**；家族史",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 終身風險：一般人約 **1.4%**；**BRCA1 約 44%**、**BRCA2 約 17%**（到 80 歲）\n- 約四成 BRCA 相關卵巢癌**沒有家族史** → 所有上皮性卵巢癌（黏液性除外）**都要驗 BRCA**\n- **BRCA1 → 35–40 歲**、**BRCA2 → 40–45 歲**，生完後做**預防性輸卵管卵巢切除（RRSO）**\n- RRSO 之後仍有**很小的腹膜癌風險**\n- **一般人不篩檢**：CA-125 和超音波都**不會降低死亡率**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼生產、避孕藥會保護？**\n- 目前的假說：每次排卵都讓卵巢表面破損、發炎，附近的輸卵管繖部也受刺激\n- 懷孕和避孕藥都**停止排卵** → 傷害次數變少\n- 所以記一句：**排卵越多次，風險越高**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**篩檢：大型試驗的最後結果出來了**\n- Berek 16e 出版時，英國 UKCTOCS 試驗還在等最終結果\n- 2021 年結果：20 萬人、追蹤中位數 16.3 年，**CA-125＋超音波或只做超音波，都沒有明顯減少死亡**\n- 雖然抓到比較多第 I 期，死亡仍沒有減少 → **一般人不建議篩檢**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **避孕藥是保護因子**，連考多次（FC 106、107、110 年）\n- **本身有乳癌**是危險因子（可能帶 BRCA）\n- 內膜癌、乳癌怕**雌激素**；卵巢癌怕**一直排卵**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.39 p.2560–2570"
+        },
+        {
+          "type": "source",
+          "book": "UKCTOCS 長期追蹤，Lancet 2021",
+          "pages": "doi 10.1016/S0140-6736(21)00731-5"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. p.229；考題 p.236、239–240"
+        }
+      ]
+    },
+    {
+      "title": "症狀與診斷：CA-125 怎麼用　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 症狀很模糊：**腹脹、吃一點就飽、骨盆痛、頻尿**，近一年內、每月 > 12 天 → 要懷疑\n- 內診：**實質、不規則、固定**的腫塊；**加上腹水 → 幾乎就是**\n- **CA-125 正常值 < 35 U/mL**：晚期 80–90% 升高，**第 I 期只有約一半**\n- **停經後＋腫塊＋CA-125 > 200 → 96% 是惡性**\n- 停經前**偽陽性很多**：內膜異位、肌瘤、PID、懷孕、月經\n- CA-125 最大用途：**追蹤治療反應和復發**\n- **HE4**：比較不受良性病影響；**ROMA** = CA-125＋HE4＋停經狀態\n- **懷疑早期、侷限的卵巢癌 → 不要做細針或影像導引切片**（怕弄破）→ 直接手術＋冰凍切片\n- 有腸胃症狀 → **胃鏡、大腸鏡**，排除轉移"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "標記",
+            "想到"
+          ],
+          "rows": [
+            [
+              "**CA-125**",
+              "漿液性卵巢癌"
+            ],
+            [
+              "**CEA、CA 19-9**",
+              "**黏液性**；腸胃道、胰臟"
+            ],
+            [
+              "**SCC**",
+              "**鱗狀癌**（子宮頸）——和腺癌無關"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼不能用 CA-125 篩檢？**\n- 它是**腹膜和苗勒氏管上皮被刺激**就會升高的蛋白 → 發炎、內膜異位都會高 → **偽陽性**\n- 第 I 期還沒碰到腹膜 → 一半是正常的 → **偽陰性**\n- 所以適合「已知有癌」的人**自己跟自己比**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 腹水抽到**腺癌**細胞 → **SCC 抗原**最沒意義（FC 103 年）\n- CA-125 正常**不能排除**早期癌\n- 不能切片的例外：**已經晚期、要先化療的人，一定要先有病理**（切片或腹腔鏡）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.39 p.2561、p.2570–2573"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. p.231；考題 p.243"
+        }
+      ]
+    },
+    {
+      "title": "擴散路徑與 FIGO 分期　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **最常、最早：腹膜種植**（細胞脫落）\n- 其次**淋巴**：骨盆、主動脈旁；晚期很常見\n- **血行最少**：診斷時肝、肺實質轉移只有 2–3%\n- **順著腹水往上流** → 右側結腸旁溝 → **右橫膈、肝表面、網膜（omental cake）**\n- 手術分期；**分期是最重要的預後因子**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "期別",
+            "範圍",
+            "細分"
+          ],
+          "rows": [
+            [
+              "**I**",
+              "只在卵巢或輸卵管",
+              "IA 一側；IB 兩側；**IC1 手術中破、IC2 術前已破或表面有腫瘤、IC3 腹水或沖洗液有癌細胞**"
+            ],
+            [
+              "**II**",
+              "**骨盆內**",
+              "IIA 子宮、輸卵管、對側卵巢；IIB 其他骨盆組織（直腸、膀胱表面）"
+            ],
+            [
+              "**IIIA1**",
+              "**只有後腹腔淋巴結**",
+              "(i) ≤ 1 cm；(ii) > 1 cm"
+            ],
+            [
+              "**IIIA2**",
+              "骨盆外腹膜，**顯微鏡才看得到**",
+              ""
+            ],
+            [
+              "**IIIB**",
+              "骨盆外腹膜，看得到",
+              "**≤ 2 cm**"
+            ],
+            [
+              "**IIIC**",
+              "骨盆外腹膜，看得到",
+              "**> 2 cm**；含**肝、脾表面**"
+            ],
+            [
+              "**IVA**",
+              "**胸水有癌細胞**",
+              ""
+            ],
+            [
+              "**IVB**",
+              "**肝、脾實質**、腹腔外器官",
+              "含**腹股溝淋巴結**、腸壁全層、肚臍"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-ovarian-cancer/b39-16.jpg",
+          "label": "Berek Fig. 39-16　各期存活曲線",
+          "caption": "橫軸：年；縱軸：存活率。",
+          "explain": "**【怎麼看】**最上面藍線、紫線是 IA、IB，五年約 **九成**；最下面兩條是 IIIC 和 IV，五年剩**兩成上下**。中間在 III 期開始掉得最快。\n**【考點】**差最多的是**分期** → 最重要的預後因子。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼卵巢癌一發現就常是第 III 期？**\n- 卵巢和繖部**直接泡在腹腔裡**，沒有腹膜包住\n- 癌細胞一脫落就能跟著腹水到處種 → 不用先侵犯血管\n- 骨盆空間大，早期不痛 → 等到腹脹（腹水）才就醫\n- 對比：子宮頸癌要先穿過一層層組織，所以走「旁邊」"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **只有骨盆淋巴結、腹腔沒有其他侵犯 → IIIA1**，不是 IIIC（FC 110 年；舊版才是 IIIC）\n- **網膜 > 2 cm → IIIC**；淋巴結也陽性仍是 IIIC（FC 105 年）\n- **肝表面 = IIIC；肝實質 = IVB**\n- **胸水一定要驗到癌細胞**才算 IVA\n- 卵巢癌、內膜癌是**手術分期**；子宮頸癌是臨床分期"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.39 p.2574–2577（Table 39-2）、p.2619–2620"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. p.232；考題 p.236–237、240–241"
+        }
+      ]
+    },
+    {
+      "title": "手術：分期手術與減積手術　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **分期手術（看起來是早期）** = 直切口＋：\n- ① **腹水或沖洗液細胞學** ② **單純全子宮切除＋兩側卵巢輸卵管** ③ **網膜切除** ④ **骨盆＋主動脈旁淋巴結** ⑤ **多處腹膜切片**（含橫膈）⑥ 闌尾（FC；黏液性尤其要）\n- **不包括：根除性子宮切除、腹股溝淋巴結、骨盆臟器切除**\n- **減積手術（晚期）**：把看得到的**全部切掉**，需要時**切腸子**\n- **Optimal = 每顆殘餘 < 1 cm**；**最好是完全看不到**\n- 可以保留生育：**IA、grade 1–2、非透明細胞** → 只切一側＋完整分期\n- 邊緣性瘤：切掉就好，**不用化療**；年輕人可只切一側或只切囊腫"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-ovarian-cancer/b39-12.jpg",
+          "label": "Berek Fig. 39-12　殘餘腫瘤大小與存活（IIIC 期）",
+          "caption": "橫軸：年；縱軸：存活率。",
+          "explain": "**【怎麼看】**最上面黑線是**完全沒有殘餘**，五年約六成；最下面綠線是**殘餘 > 2 cm**，五年不到兩成。\n**【考點】**同樣是 IIIC，**剩越少、活越久** → 這就是減積手術的理由。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼已經擴散了還要大開刀？**\n- 一般癌症轉移就不切原發，卵巢癌是**例外**\n- 它大多留在**腹腔表面**、很少鑽進器官深處 → 切得到\n- 大腫瘤中心**沒血流、細胞在休眠** → 化療進不去也殺不死\n- 切到只剩小顆 → 血流好、分裂快 → **化療才有效**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 腫瘤黏到小腸、侵犯大腸，肝和橫膈沒事 → **減積（可切部分腸子）＋術後化療**（FC 104、113 年同一題）\n- 這題的期別：FC 104 年詳解寫「至少 IIB」、113 年寫「IIIC」；**題目只要求知道不是 IV**。依 Berek：骨盆內腸道表面 = IIB，骨盆外看得到的腹膜轉移 = IIIB–IIIC，**腸壁全層 = IVB**\n- 「減積不需要切網膜」→ **錯**（FC 105 年）\n- 診所術中發現、只關腹就轉來、生命徵象穩定 → 官方答**立刻減積**（FC 108 年）；實務上通常會先完成影像評估\n- **晚期、淋巴結看起來正常** → 現在**不用**例行清淋巴結（LION 試驗：存活沒差、併發症較多）；**考「分期手術包含什麼」仍要選淋巴結**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.39 p.2577–2588、Fig. 39-12；LION 試驗 p.2582"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. p.233；考題 p.235、238、240、242–243"
+        }
+      ]
+    },
+    {
+      "title": "化療、標靶與副作用　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "期別",
+            "術後"
+          ],
+          "rows": [
+            [
+              "**IA／IB、grade 1**",
+              "**觀察**"
+            ],
+            [
+              "IA／IB、grade 2",
+              "觀察或化療"
+            ],
+            [
+              "**grade 3、IC、透明細胞**",
+              "**化療 3–6 次**"
+            ],
+            [
+              "**II–IV**",
+              "**化療 6 次**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 第一線：**carboplatin＋paclitaxel**，每 3 週一次\n- **術前化療（NACT）**：**預期切不乾淨**，或**手術風險太高** → 先 3 次化療 → 手術（interval debulking）→ 再化療\n- NACT 前**一定要有病理**\n- 復發：停化療後 **> 6 個月 = 對鉑敏感** → 再用鉑；**< 6 個月 = 抗藥** → 換單一藥（liposomal doxorubicin、topotecan 等）\n- **Bevacizumab**：抗血管新生；注意**腸穿孔**、高血壓\n- **PARP 抑制劑**（olaparib、niraparib）：**BRCA** 效果最好"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-ovarian-cancer/b39-10.jpg",
+          "label": "Berek Fig. 39-10　晚期卵巢癌的治療流程",
+          "caption": "從最上面的減積手術開始。",
+          "explain": "**【怎麼看】**左邊：切得好（剩 < 1 cm）→ **化療 6–8 次**。右邊：切不好或先化療 → **化療 3 次 → 再開一次 → 再化療 3–5 次**。兩邊最後匯到「觀察或維持治療」。\n**【考點】**先切或先化療都會用到兩者，差別是**順序**。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "藥",
+            "最有名的副作用"
+          ],
+          "rows": [
+            [
+              "**Paclitaxel**",
+              "**周邊神經病變**、過敏、掉髮"
+            ],
+            [
+              "**Carboplatin**",
+              "**骨髓抑制**（血小板）"
+            ],
+            [
+              "**Cisplatin**",
+              "**腎、耳、神經**、嘔吐"
+            ],
+            [
+              "**Liposomal doxorubicin**",
+              "**手足症候群**"
+            ],
+            [
+              "**Doxorubicin**",
+              "**心臟毒性**"
+            ],
+            [
+              "**Bleomycin**",
+              "**肺纖維化**"
+            ],
+            [
+              "**Cyclophosphamide、ifosfamide**",
+              "**出血性膀胱炎**"
+            ],
+            [
+              "**PARP 抑制劑**",
+              "貧血；少數 **MDS／AML**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 PARP 抑制劑專門殺 BRCA 突變的癌？**\n- DNA 斷一股 → 靠 **PARP** 修；斷兩股 → 靠 **BRCA**（同源重組）修\n- 癌細胞已經**沒有 BRCA**；再把 PARP 擋住 → 兩條路都斷 → 死\n- 正常細胞還有一份好的 BRCA → 活得下來\n- 同理，**鉑類也是破壞 DNA** → BRCA 突變者對鉑也比較敏感"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**PARP 抑制劑已經提前到第一線維持**\n- FC 2025 講義沒寫；Berek 16e 剛收錄第一個試驗（SOLO1）\n- SOLO1 七年追蹤：BRCA 突變、第一線化療有反應者，用 olaparib 兩年 → 七年存活 **67.0% 比 46.5%**（作者註明未達預設的統計門檻）\n- ASCO 指引：**BRCA 突變或 HRD 陽性 → 第一線化療有反應後，用 PARP 抑制劑維持**；**HRD 陰性、早期 → 不建議**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **Carboplatin ↔ 出血性膀胱炎** → 配錯（FC 104 年）；是 cyclophosphamide\n- **手足症候群 → liposomal doxorubicin**（FC 106 年）\n- Neoadjuvant = **手術前**；adjuvant = **手術後**（FC 111 年）\n- 舊組合 cisplatin＋cyclophosphamide 已被取代（FC 108 年）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：HIPEC（腹腔溫熱化療）",
+          "text": "- FC 講義：減積到 optimal 後，手術中用 **cisplatin 100 mg/m²、41–43°C、灌 90 分鐘**\n- 部分研究能延長存活，但不是人人適合，需要有經驗的團隊\n- Berek 16e 的卵巢癌章沒有收錄這項治療"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.39 p.2585、p.2592–2602、p.2607–2612、p.2616"
+        },
+        {
+          "type": "source",
+          "book": "SOLO1 七年追蹤，J Clin Oncol 2023",
+          "pages": "doi 10.1200/JCO.22.01549"
+        },
+        {
+          "type": "source",
+          "book": "ASCO 指引：PARP 抑制劑與卵巢癌",
+          "pages": "doi 10.1200/JCO-26-02412（依摘要）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B. p.233–234；考題 p.236–237、407–408"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 105 年）：32 歲漿液性卵巢癌，右卵巢、骨盆和主動脈旁淋巴結有癌，網膜腫瘤 > 2 cm，肺沒事",
+          "text": "1. 只在卵巢？→ 不是，**網膜在骨盆外** → 至少 III\n2. 網膜腫瘤**看得到、> 2 cm** → **IIIC**\n3. 淋巴結陽性會不會升級？→ 不會，**III 期本來就包含後腹腔淋巴結**\n4. 肺沒有、沒提胸水 → 不是 IV\n5. 治療：**paclitaxel＋鉑類**；不加腹部放療 → 答 C"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 107 年）：60 歲，大量腹水、CA-125 1,020，子宮和卵巢大小正常",
+          "text": "1. 腹水＋CA-125 很高 → 像卵巢癌\n2. 但**卵巢正常** → 想**原發性腹膜癌**\n3. 病理和染色都和漿液性卵巢癌一樣 → 因為都是 **Müllerian** 來源\n4. 所以「Wolffian」→ 錯\n5. 治療和卵巢癌**完全相同**：減積＋carboplatin／paclitaxel"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：72 歲，心衰竭，臥床居多。CT：大量腹水、橫膈和肝表面廣泛腫瘤、右側胸水",
+          "text": "1. 範圍大 → 預期**切不乾淨**；心衰竭、體力差 → **手術風險高**\n2. → **先化療（NACT）**\n3. 先拿病理：**影像導引切片**（已晚期，不用怕弄破）或腹水細胞學\n4. 胸水抽出來驗：有癌細胞 → **IVA**\n5. 3 次後重新評估 → 有反應再做 interval debulking\n6. 所有人都驗 **BRCA** → 決定能不能用 PARP 抑制劑"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.39 p.2558、p.2563–2566、p.2577、p.2585"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "B 考題 p.239–241"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下原頁影像核對；題號為本篇重編。來源：B 卵巢上皮細胞腫瘤 23 題，加上「丁、其他」的化療副作用 2 題，共 25 題。附屬器腫塊、生殖細胞瘤與性索間質瘤在上一篇。"
+        },
+        {
+          "type": "heading",
+          "text": "病理型態（§病理型態）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：關於上皮性卵巢癌的敘述，下列何者正確？（A serous adenocarcinoma 是最常見的細胞型態 B Type I 是因雌激素過度刺激而誘發的癌症 C 大約 25% 的 mucinous adenocarcinoma 有 BRCA 1/2 的 mutation D 對所有的卵巢癌病人而言，化學治療都可以提高存活率）（FC 113 年）",
+          "text": "**答：(A)。** B 是子宮內膜癌的 type I；D：IA grade 1 不用化療。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：關於卵巢上皮癌（epithelial ovarian cancer）的敘述，下列何者最不適當？（A 病理診斷卵巢亦有子宮內膜異位（endometriosis）時，如果亦有卵巢上皮癌的診斷，一般常見的型態為清亮細胞（clear cell）或者類子宮內膜亞型（endometrioid subtype） B 類子宮內膜型（endometrioid type）的卵巢上皮癌，與其他形態卵巢上皮癌比較，有較多的機會同時伴隨子宮內膜癌的發生 C 所有的清亮細胞卵巢上皮癌（clear cell）的細胞分化，都歸類為最差的分化（grade 3） D 漿液性（serous）卵巢上皮癌中，如見到大量沙狀瘤體（psammoma body），代表預後極差）（FC 109 年）",
+          "text": "**答：(D)。** 砂狀瘤體和預後差無關。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：下列何者不是邊緣惡性卵巢腫瘤（borderline tumors）的診斷條件（criteria）？（A 上皮細胞呈現乳突狀構造（papillary formation）及偽多層（pseudostratification） B 細胞核異常（atypia） C 細胞有絲分裂增加 D 可見基質侵犯（stromal invasion））（FC 108 年）",
+          "text": "**答：(D)。** 有基質侵犯就是癌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：下列何者不是上皮性卵巢癌？（A Mucinous adenocarcinoma B Serous adenocarcinoma C Endometrioid adenocarcinoma D Granulosa cell tumor）（FC 107 年）",
+          "text": "**答：(D)。** 性索間質瘤。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：朱女士 60 歲，食慾不振有 1 個月之久，曾到腸胃科求治，因超音波檢查發現大量腹水，血中 CA-125 高達 1,020 U/mL，於是轉至婦科。陰道超音波檢查發現除腹水外，子宮及卵巢屬正常範圍，經一系列檢查，初步診斷為腹膜癌（peritoneal serous papillary carcinoma）。下列敘述何者錯誤？（A 此疾病有 Wolffian carcinoma 的特徵 B 此疾病之組織及免疫化學染色和卵巢癌很類似 C 此疾病之卵巢應無侵犯，或僅侵犯卵巢上皮而未達基質，或侵犯卵巢皮層基質而腫瘤小於 5×5 mm D 卵巢以外的病灶必須大於任何一邊卵巢的表面病灶，並且在上腹部特別是大網膜有廣泛病灶）（FC 107 年）",
+          "text": "**答：(A)。** 是 Müllerian。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：一位 59 歲的婦女下腹疼痛一個月之久，CBC、CA125、CEA 均正常，經超音波及斷層掃描檢查後，結果疑似輸卵管癌，下列敘述何者錯誤？（A 手術剖腹探查時，主要的腫瘤是在子宮旁（adnexa） B 輸卵管的內膜可見被乳突狀型態（papillary pattern）腫瘤細胞所侵犯 C 如果輸卵管有廣泛侵犯，其擴散及轉移途徑與卵巢癌相似 D 經常可以發現在腹膜轉移不會經淋巴腺轉移）（FC 104 年）",
+          "text": "**答：(D)。** 腹膜和淋巴都會。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：停經後婦女的卵巢腫瘤多半來自？（A 卵巢表皮（ovarian epithelium） B 卵巢實質（ovarian stroma） C 卵巢生殖細胞（ovarian germ cell） D 他處轉移而來）（FC 103 年）",
+          "text": "**答：(A)。** 年輕人才是生殖細胞。"
+        },
+        {
+          "type": "heading",
+          "text": "危險因子（§危險因子）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：關於罹患卵巢癌的危險因子，下列敘述何者較相關？（A 多產 B 服用避孕藥超過 5 年 C 不孕 D 曾經接受輸卵管結紮）（FC 110 年）",
+          "text": "**答：(C)。** 其他三項都是保護。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：下列何者不屬於卵巢癌的危險因子？（A 從未生育 B 長期使用避孕藥物 C 一等親有卵巢癌病史 D 本身有乳癌病史）（FC 107 年）",
+          "text": "**答：(B)。** 避孕藥是保護。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：下列何者有助於減少卵巢癌的發生？（A 口服避孕藥 B 素食 C 裝置子宮內避孕器 D 初經早（early menarche））（FC 106 年）",
+          "text": "**答：(A)。** 少排卵。"
+        },
+        {
+          "type": "heading",
+          "text": "診斷與標記（§症狀與診斷）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：李太太，今年 57 歲，過去無特殊內科病史。因腹脹 2 個月、食慾不振來院求診。於急診室發現病人有大量腹水，抽取腹水後發現有腺癌細胞。下列那一項腫瘤指標較不具臨床意義？（A CEA B CA125 C SCC D CA19-9）（FC 103 年）",
+          "text": "**答：(C)。** SCC 對應鱗狀癌。"
+        },
+        {
+          "type": "heading",
+          "text": "擴散與分期（§擴散路徑與 FIGO 分期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：關於卵巢癌的轉移路徑，下列敘述何者正確？（A 早期常見經由血液轉移 B 常經由腹膜轉移 C 末期的卵巢癌較少經由淋巴轉移 D 能經由皮膚轉移）（FC 111 年）",
+          "text": "**答：(B)。** 腹膜 > 淋巴 > 血行。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：關於卵巢上皮癌的分期，雖然卵巢癌並無侵犯到腹腔的其他組織，但是卻有骨盆腔淋巴結的轉移（pelvic lymph node metastases），應該歸類在 2014-FIGO 的那一個期別？（A IIB B IIIC C IIIB D IIIA1）（FC 110 年）",
+          "text": "**答：(D)。** 只有淋巴結 → IIIA1。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：張小姐，32 歲，過去未曾懷孕或特殊疾病史，因漿液性卵巢癌接受全子宮及雙側卵巢輸卵管切除、骨盆腔及主動脈旁淋巴結摘除、網膜切除手術，術後病理報告發現右側卵巢、骨盆腔淋巴結、主動脈旁淋巴結腫瘤侵犯，網膜有大於兩公分的腫瘤轉移，但子宮及左側卵巢皆無腫瘤侵犯，肺部電腦斷層未顯示有腫瘤，下列何者敘述正確？（A 患者為第 IV 期卵巢癌患者 B 患者為第 IIc 期 C 患者術後應接受化學治療，治療藥物以紫杉醇及含鉑化學治療藥物為首選 D 患者術後應接受化學治療，再加上腹部放射治療）（FC 105 年）",
+          "text": "**答：(C)。** 網膜 > 2 cm → IIIC。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：影響卵巢癌最重要的預後因子為：（A 疾病的分期（stage） B 腫瘤的分化（grade） C 病人營養狀態 D 荷爾蒙接受體的多寡）（FC 104 年）",
+          "text": "**答：(A)。** 其次是殘餘腫瘤大小。"
+        },
+        {
+          "type": "heading",
+          "text": "手術（§手術：分期手術與減積手術）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：46 歲陳小姐，G3P2SA1，過去曾接受卵巢巧克力囊腫切除手術，因下腹疼痛到婦科門診就診，超音波發現 15 公分骨盆腔複雜性腫瘤，手術中病理冷凍切片證實為亮細胞卵巢癌（clear cell carcinoma），並發現腫瘤與一段小腸沾黏並有大腸侵犯，肝臟表面及橫膈膜下並沒有腫瘤轉移，有關患者的治療，下列何者正確？（A 患者為第 IV 期卵巢癌 B 應向家屬說明腫瘤已向外擴散，無法再做手術切除，只能靠術後化學治療 C 患者應接受減積手術（包括部分小腸及大腸切除），術後應接受化學治療 D 患者應接受骨盆腔臟器剜除手術（包括膀胱、子宮及直腸全切除））（FC 113 年）",
+          "text": "**答：(C)。** 巧克力囊腫病史 ↔ 透明細胞癌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：醫師值班接到一緊急轉診的病患：一位 60 歲婦女，因卵巢水瘤於診所接受手術，術中發現為一高度懷疑之右側卵巢惡性腫瘤，並已擴散至腹腔中，形成網膜硬塊（omentum cake），但是並無橫膈下或肝臟轉移。該診所未做任何切除手術，將傷口簡單關閉而立刻轉送本院。送至本院時，神智清醒，感覺傷口疼痛，生命徵象穩定，血壓 138/86 mmHg，心搏 86 bpm，傷口只有五針縫合，微滲血。接下來的處置，何者最適當？（A 立刻送至開刀房行剖腹減積手術（debulking surgery） B 暫時給予化學治療 1 次，視病患情況，再行減積手術 C 先行緊急電腦斷層檢查，評估腹內狀況，再行減積手術 D 同步實施化學及放射線治療（concurrent chemo-radiation），待腫瘤減小後再行減積手術）（FC 108 年）",
+          "text": "**答：(A)。** 看起來切得乾淨、狀況穩定 → 先手術。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：關於卵巢癌的敘述，下列何者最不適當？（A 最常見的病理型態是卵巢上皮細胞癌（ovarian epithelial carcinoma） B 低惡性度卵巢癌（borderline adenocarcinoma）預後比黏液性卵巢癌（mucinous adenocarcinoma）預後好 C 卵巢癌減積手術包含子宮卵巢輸卵管全切除，淋巴結清除，網膜切除則不需要 D 理想的卵巢癌減積手術（debulking surgery）是盡量切除原發與轉移的腫瘤）（FC 105 年）",
+          "text": "**答：(C)。** 網膜一定要切。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：卵巢癌的分期手術，不包括下列何者？（A 腹膜切片 B 網膜切除 C 骨盆及大動脈旁淋巴結切除 D 子宮根治性切除）（FC 104 年）",
+          "text": "**答：(D)。** 單純子宮切除就好；根治性是子宮頸癌用的。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：陳小姐，45 歲，過去未曾懷孕或特殊疾病史，因下腹疼痛至門診就診，超音波發現一 7 公分骨盆腔複雜性腫瘤，手術中病理冷凍切片證實為亮細胞卵巢癌（clear cell adenocarcinoma of ovary），並發現腫瘤與一段小腸粘黏並有大腸侵犯，肝臟表面及橫膈膜下並沒有腫瘤轉移，有關患者的治療，下列何者正確？（A 患者為第 IV 期卵巢癌患者 B 應向家屬說明腫瘤已向外擴散，無法再做手術切除，只能靠術後化學治療 C 患者應接受減積手術，可能需包括部分小腸及大腸切除，術後應接受化學治療 D 患者需接受骨盆腔臟器剜除手術（包括膀胱、子宮及直腸全切除，人工肛門及人工膀胱手術））（FC 104 年）",
+          "text": "**答：(C)。** 和 113 年同一考點。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：承上題（57 歲，大量腹水，腹水有腺癌細胞），後經一系列檢查，臨床上高度懷疑是卵巢惡性腫瘤，並進一步安排剖腹探查手術。於術中冷凍切片證實為右側卵巢黏液性惡性腫瘤後，實施婦癌分期手術（surgical staging）。下列何種器官的摘除不包含在此項手術中？（A 雙側卵巢輸卵管 B 雙側骨盆腔淋巴結 C 雙側腹股溝淋巴結 D 腹主動脈旁淋巴結）（FC 103 年）",
+          "text": "**答：(C)。** 腹股溝淋巴結陽性已經是 IVB。"
+        },
+        {
+          "type": "heading",
+          "text": "化療與副作用（§化療、標靶與副作用）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：關於卵巢癌治療，何時會使用 neoadjuvant 化學治療？（A 預期腫瘤無法切除乾淨或手術併發症過高，先進行化學治療 B 腫瘤已經切除乾淨，進行後續化學治療 C 手術後腫瘤無法切除乾淨，進行化學治療 D 腫瘤復發後直接進行化學治療）（FC 111 年）",
+          "text": "**答：(A)。** Neoadjuvant = 手術前。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：目前治療晚期（advanced）上皮性卵巢癌化學療法的第一線藥物為何？（A cisplatin + 5FU B carboplatin + paclitaxel C cisplatin + cyclophosphamide D carboplatin + cyclophosphamide）（FC 108 年）",
+          "text": "**答：(B)。** 療效和 cisplatin 組合相同，但比較不傷腎和神經。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：關於卵巢上皮癌所用的抗癌藥物中，最常引起手足症候群（hand-foot syndrome），是下列那一種化學藥物製劑？（A Taxanes B Topotecan C Liposomal doxorubicin D Gemcitabine）（FC 106 年）",
+          "text": "**答：(C)。** 也見於 capecitabine、5-FU。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q25：化學治療合併的副作用，下列何者關係較不明確？（A doxorubicin 與心臟毒性 B bleomycin 與肺部纖維化 C cisplatin 與腎臟毒性 D carboplatin 與出血性膀胱炎）（FC 104 年）",
+          "text": "**答：(D)。** 出血性膀胱炎是 cyclophosphamide。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "最常見的卵巢癌",
+              "**高惡性度漿液性**；來自輸卵管繖部"
+            ],
+            [
+              "巧克力囊腫＋卵巢癌",
+              "**Clear cell、endometrioid**"
+            ],
+            [
+              "同時有子宮內膜癌",
+              "**Endometrioid**"
+            ],
+            [
+              "有乳突、沒有基質侵犯",
+              "**Borderline**"
+            ],
+            [
+              "腹水、CA-125 高、卵巢正常",
+              "**原發性腹膜癌**"
+            ],
+            [
+              "保護因子",
+              "**避孕藥、生產、結紮**"
+            ],
+            [
+              "BRCA1 帶原者",
+              "**35–40 歲 RRSO**"
+            ],
+            [
+              "只有後腹腔淋巴結",
+              "**IIIA1**"
+            ],
+            [
+              "網膜 > 2 cm、肝表面",
+              "**IIIC**"
+            ],
+            [
+              "胸水有癌／肝實質",
+              "**IVA／IVB**"
+            ],
+            [
+              "最重要預後因子",
+              "**分期**；其次殘餘腫瘤"
+            ],
+            [
+              "分期手術「不」包括",
+              "**根除性子宮切除、腹股溝淋巴結**"
+            ],
+            [
+              "Optimal debulking",
+              "**< 1 cm**；最好完全沒有"
+            ],
+            [
+              "預期切不乾淨",
+              "**先化療（NACT）**"
+            ],
+            [
+              "第一線化療",
+              "**Carboplatin＋paclitaxel**"
+            ],
+            [
+              "BRCA 突變、化療有反應",
+              "**PARP 抑制劑維持**"
+            ],
+            [
+              "手足症候群",
+              "**Liposomal doxorubicin**"
+            ],
+            [
+              "出血性膀胱炎",
+              "**Cyclophosphamide**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
