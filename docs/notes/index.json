@@ -746,6 +746,13 @@
         {
           "id": "gyn-ovarian-cancer",
           "name": "Epithelial Ovarian Cancer：上皮性卵巢癌"
+        },
+        {
+          "heading": "婦科：感染與內膜異位"
+        },
+        {
+          "id": "gyn-infections",
+          "name": "Vaginitis, Cervicitis & PID：陰道炎、子宮頸炎與骨盆腔發炎"
         }
       ]
     },

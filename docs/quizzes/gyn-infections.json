@@ -1,0 +1,683 @@
+{
+ "id": "gyn-infections",
+ "note": "gyn-infections",
+ "title": "Vaginitis, Cervicitis & PID：陰道炎、子宮頸炎與骨盆腔發炎",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-infections-fc1",
+   "type": "single",
+   "tag": "正常陰道與細菌性陰道炎（BV）",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "細菌性陰道炎（bacterial vaginosis）的臨床診斷標準（Amsel Diagnostic Criteria），下列何者最不適當？",
+   "options": [
+    "陰道分泌物的細菌培養",
+    "魚腥樣的臭味",
+    "陰道的酸鹼度超過 4.5",
+    "顯微鏡檢視之下可以看到被細菌黏附的陰道上皮細胞"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適當（本題答案）**。不用培養。",
+    "是標準之一。",
+    "是標準之一。",
+    "是標準之一。Clue cell。"
+   ],
+   "explain": "考點：Amsel 4 項中 3 項。"
+  },
+  {
+   "id": "gyn-infections-fc2",
+   "type": "single",
+   "tag": "正常陰道與細菌性陰道炎（BV）",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "對於細菌性陰道炎（bacterial vaginosis），下列何種治療較為有效？",
+   "options": [
+    "metronidazole / clindamycin",
+    "penicillin G",
+    "gentamicin",
+    "amoxicillin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。對厭氧菌無效。",
+    "錯。"
+   ],
+   "explain": "考點：BV 要殺厭氧菌。"
+  },
+  {
+   "id": "gyn-infections-fc3",
+   "type": "single",
+   "tag": "正常陰道與細菌性陰道炎（BV）",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "下列何者最常引起細菌性陰道炎（bacterial vaginosis）？",
+   "options": [
+    "乳酸菌（lactobacilli）",
+    "陰道加德納菌（Gardnerella vaginalis）",
+    "乙型鏈球菌（group B Streptococcus）",
+    "披衣菌（Chlamydia trachomatis）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。乳酸菌是好菌。",
+    "**正確**。",
+    "錯。",
+    "錯。造成子宮頸炎。"
+   ],
+   "explain": "考點：Gardnerella ↔ BV。"
+  },
+  {
+   "id": "gyn-infections-fc4",
+   "type": "single",
+   "tag": "正常陰道與細菌性陰道炎（BV）",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "關於細菌性陰道炎（bacterial vaginosis）的敘述，下列何者最適當？",
+   "options": [
+    "需氧菌（aerobes）過度增生的結果",
+    "陰道乳酸菌（lactobacilli）過度生長",
+    "是陰道炎中最常見的一種",
+    "跟性行為沒有關係"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。是厭氧菌。",
+    "錯。乳酸菌變少。",
+    "**正確**。",
+    "錯。有關。"
+   ],
+   "explain": "考點：BV 最常見。"
+  },
+  {
+   "id": "gyn-infections-fc5",
+   "type": "single",
+   "tag": "念珠菌、滴蟲與萎縮性陰道炎",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "複雜性外陰陰道念珠菌（complicated vulvovaginal candidiasis）感染，通常不具有下列那一個特徵？",
+   "options": [
+    "反覆出現不適的症狀",
+    "症狀嚴重",
+    "大多為白色念珠菌（Candida albicans）感染",
+    "免疫功能不全"
+   ],
+   "answer": 2,
+   "why": [
+    "是特徵。",
+    "是特徵。",
+    "**不是（本題答案）**。較多是非白色念珠菌。",
+    "是特徵。"
+   ],
+   "explain": "考點：複雜性 = 反覆、嚴重、非白色、免疫不全。"
+  },
+  {
+   "id": "gyn-infections-fc6",
+   "type": "single",
+   "tag": "念珠菌、滴蟲與萎縮性陰道炎",
+   "sec": 2,
+   "source": "FC 107 年",
+   "stem": "40 歲女性，主訴陰道有量多惡臭的膿狀分泌物，檢查時發現陰道充血，子宮頸呈現如圖所示，下列敘述何者錯誤？",
+   "options": [
+    "最可能是披衣菌感染",
+    "陰道 pH 值通常大於 5",
+    "常伴隨陰部搔癢",
+    "Whiff test 可能成陽性"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。是滴蟲。",
+    "正確。",
+    "正確。",
+    "正確。常合併 BV。"
+   ],
+   "explain": "考點：草莓狀子宮頸 → 滴蟲。",
+   "img": [
+    {
+     "src": "figures/gyn-infections/fc-107-q-cervix.png",
+     "cap": "FC 107 年題目影像（彩色版）"
+    }
+   ]
+  },
+  {
+   "id": "gyn-infections-fc7",
+   "type": "single",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "有關骨盆腔發炎（pelvic inflammatory disease）門診病人的治療，下列何者為較不適宜的治療選項？",
+   "options": [
+    "doxycycline",
+    "azithromycin",
+    "cephalosporin",
+    "clotrimazole"
+   ],
+   "answer": 3,
+   "why": [
+    "適宜。",
+    "適宜。不能用 doxycycline 時的替代。",
+    "適宜。",
+    "**不適宜（本題答案）**。是抗黴菌藥。"
+   ],
+   "explain": "考點：PID 要蓋披衣菌、淋病、厭氧菌。"
+  },
+  {
+   "id": "gyn-infections-fc8",
+   "type": "single",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "FC 112 年",
+   "stem": "下列何者不是骨盆腔發炎（pelvic inflammatory disease）常見的症狀？",
+   "options": [
+    "骨盆腔疼痛（pelvic pain）",
+    "發燒（fever）",
+    "子宮頸位移痛（cervix lifting pain）",
+    "血尿（hematuria）"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。想泌尿道。"
+   ],
+   "explain": "考點：PID 三徵。"
+  },
+  {
+   "id": "gyn-infections-fc9",
+   "type": "single",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "關於骨盆腔發炎的敘述，下列何者最不適當？",
+   "options": [
+    "不一定有明顯的症狀",
+    "感染的病菌，經常是由內子宮頸往子宮內膜以及輸卵管上行性感染造成",
+    "經常是多種病菌混合感染",
+    "確診後皆要住院接受抗生素治療"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。多數可門診。"
+   ],
+   "explain": "考點：住院有條件。"
+  },
+  {
+   "id": "gyn-infections-fc10",
+   "type": "single",
+   "tag": "輸卵管卵巢膿瘍（TOA）",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "26 歲女性病人，因下腹痛及發燒接受電腦斷層檢查（如附圖）。最可能之診斷為何？",
+   "options": [
+    "巧克力囊腫（chocolate cyst）",
+    "卵巢癌（ovarian cancer）",
+    "畸胎瘤（teratoma）",
+    "輸卵管卵巢膿瘍（tubo-ovarian abscess）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。通常不發燒。",
+    "錯。",
+    "錯。沒有脂肪、鈣化。",
+    "**正確**。"
+   ],
+   "explain": "考點：擴張、壁顯影的管狀構造＋發燒。",
+   "img": [
+    {
+     "src": "figures/gyn-infections/fc-112-q-ct.png",
+     "cap": "FC 112 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-infections-fc11",
+   "type": "single",
+   "tag": "輸卵管卵巢膿瘍（TOA）",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "28 歲女性主訴發燒和下腹疼痛，電腦斷層檢查呈現如圖，箭號所指之敘述何者最正確？",
+   "options": [
+    "子宮內膜炎",
+    "輸卵管卵巢膿瘍",
+    "子宮（輸卵管）外孕",
+    "子宮頸癌"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。病灶在子宮外。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：彎曲厚壁的管子，兩側都有。",
+   "img": [
+    {
+     "src": "figures/gyn-infections/fc-107-q-ct.png",
+     "cap": "FC 107 年題目影像"
+    }
+   ]
+  },
+  {
+   "id": "gyn-infections-fc12",
+   "type": "single",
+   "tag": "外陰潰瘍、梅毒、尖形濕疣與 HIV",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "外陰部反覆發作的多處疼痛性潰瘍，最可能的診斷是下列何者？",
+   "options": [
+    "梅毒（syphilis）",
+    "單純性疱疹（herpes simplex）",
+    "帶狀疱疹（herpes zoster）",
+    "花柳性淋巴肉芽腫（lymphogranuloma venereum）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。單一、不痛。",
+    "**正確**。",
+    "錯。單側、很少反覆。",
+    "錯。以淋巴結為主。"
+   ],
+   "explain": "考點：反覆、多處、痛 → HSV。"
+  },
+  {
+   "id": "gyn-infections-fc13",
+   "type": "single",
+   "tag": "外陰潰瘍、梅毒、尖形濕疣與 HIV",
+   "sec": 6,
+   "source": "FC 111 年",
+   "stem": "梅毒（syphilis）最常使用的治療藥物為下列何者？",
+   "options": [
+    "penicillin G",
+    "interferon",
+    "azithromycin",
+    "doxycycline"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。青黴素過敏時的替代。"
+   ],
+   "explain": "考點：梅毒 → penicillin G。"
+  },
+  {
+   "id": "gyn-infections-fc14",
+   "type": "single",
+   "tag": "外陰潰瘍、梅毒、尖形濕疣與 HIV",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "25 歲女性，主訴外陰部疼痛三天，檢查發現外陰部有成群的小水泡及表淺性潰瘍，下列何者是最有可能的診斷？",
+   "options": [
+    "梅毒（syphilis）",
+    "疱疹（herpes）",
+    "軟性下疳（chancroid）",
+    "病毒疣（genital warts）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。1–3 個、深。",
+    "錯。是突起的疣。"
+   ],
+   "explain": "考點：成群小水泡。"
+  },
+  {
+   "id": "gyn-infections-fc15",
+   "type": "single",
+   "tag": "外陰潰瘍、梅毒、尖形濕疣與 HIV",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "下列何者不是診斷 Human Immunodeficiency Virus（HIV）感染的檢測方法？",
+   "options": [
+    "Enzyme-linked immunosorbent assay（ELISA）test",
+    "rapid HIV test",
+    "Southern blot",
+    "Western blot"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。驗 DNA。",
+    "是。舊的確認檢驗。"
+   ],
+   "explain": "考點：Southern = DNA、Western = 蛋白。"
+  },
+  {
+   "id": "gyn-infections-n01",
+   "type": "single",
+   "tag": "正常陰道與細菌性陰道炎（BV）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "BV 病人玻片上「不」常看到哪一項？",
+   "options": [
+    "大量白血球",
+    "Clue cell",
+    "乳酸桿菌減少",
+    "黏滿細菌的上皮細胞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。BV 沒有明顯發炎。",
+    "錯。常見。",
+    "錯。常見。",
+    "錯。那就是 clue cell。"
+   ],
+   "explain": "考點：有大量白血球要想滴蟲或子宮頸炎。"
+  },
+  {
+   "id": "gyn-infections-n02",
+   "type": "single",
+   "tag": "正常陰道與細菌性陰道炎（BV）",
+   "sec": 1,
+   "source": "自編",
+   "stem": "有症狀的 BV 一年復發四次，固定男伴侶。依 ACOG 2025 更新，可以多做什麼？",
+   "options": [
+    "考慮同時治療男伴侶（口服＋外用）",
+    "改用 penicillin",
+    "每天陰道灌洗",
+    "切除子宮頸"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。灌洗是危險因子。",
+    "錯。"
+   ],
+   "explain": "考點：伴侶治療把 12 週復發從 63% 降到 35%。"
+  },
+  {
+   "id": "gyn-infections-n03",
+   "type": "single",
+   "tag": "念珠菌、滴蟲與萎縮性陰道炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "懷孕 10 週，外陰很癢，乳酪狀分泌物，pH 4.0，玻片有菌絲。最適當的治療？",
+   "options": [
+    "陰道用 clotrimazole 7 天",
+    "口服 fluconazole 150 mg",
+    "口服 metronidazole",
+    "口服 doxycycline"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。懷孕不用口服 fluconazole。",
+    "錯。那是 BV、滴蟲。",
+    "錯。"
+   ],
+   "explain": "考點：懷孕只用陰道 azole。"
+  },
+  {
+   "id": "gyn-infections-n04",
+   "type": "single",
+   "tag": "念珠菌、滴蟲與萎縮性陰道炎",
+   "sec": 2,
+   "source": "自編",
+   "stem": "陰道 pH 4.0。以下哪個診斷最可能？",
+   "options": [
+    "念珠菌感染",
+    "滴蟲",
+    "BV",
+    "萎縮性陰道炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。pH > 5。",
+    "錯。pH > 4.5。",
+    "錯。pH > 4.5。"
+   ],
+   "explain": "考點：pH 正常 → 念珠菌。"
+  },
+  {
+   "id": "gyn-infections-n05",
+   "type": "single",
+   "tag": "子宮頸炎",
+   "sec": 3,
+   "source": "自編",
+   "stem": "沒懷孕的 24 歲女性，子宮頸 NAAT 只有披衣菌陽性。CDC 2021 首選？",
+   "options": [
+    "Doxycycline 7 天",
+    "Ceftriaxone 單次",
+    "Metronidazole 7 天",
+    "Ciprofloxacin 單次"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是淋病。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：披衣菌首選 doxycycline；懷孕用 azithromycin。"
+  },
+  {
+   "id": "gyn-infections-n06",
+   "type": "single",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下列哪一位 PID 病人必須住院？",
+   "options": [
+    "懷孕 8 週",
+    "體溫 37.8°C、吃得下",
+    "披衣菌陽性",
+    "裝有子宮內避孕器"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。輕到中度可門診。",
+    "錯。",
+    "錯。不用住院，也不用馬上拿掉。"
+   ],
+   "explain": "考點：懷孕、TOA、嘔吐、口服失敗、外科急症。"
+  },
+  {
+   "id": "gyn-infections-n07",
+   "type": "single",
+   "tag": "輸卵管卵巢膿瘍（TOA）",
+   "sec": 5,
+   "source": "自編",
+   "stem": "TOA 病人，靜脈抗生素 72 小時後仍發燒，血壓穩定。下一步？",
+   "options": [
+    "影像導引引流",
+    "改口服抗生素出院",
+    "再觀察兩週",
+    "立刻切除子宮和兩側附屬器"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。破裂或敗血症才緊急手術。"
+   ],
+   "explain": "考點：72 小時沒好 → 引流。"
+  },
+  {
+   "id": "gyn-infections-n08",
+   "type": "single",
+   "tag": "外陰潰瘍、梅毒、尖形濕疣與 HIV",
+   "sec": 6,
+   "source": "自編",
+   "stem": "梅毒病人打完 benzathine penicillin G 6 小時後發燒、頭痛、肌肉痛，沒有喘或蕁麻疹。最可能是？",
+   "options": [
+    "Jarisch-Herxheimer 反應",
+    "過敏性休克",
+    "治療失敗",
+    "敗血症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。支持治療就好。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：24 小時內、自行消退。"
+  },
+  {
+   "id": "gyn-infections-c01",
+   "type": "case",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：下腹痛三天",
+   "stem": "23 歲，下腹痛三天、分泌物變多。體溫 38.0°C，子宮頸搖動痛、兩側附屬器壓痛。",
+   "steps": [
+    {
+     "stem": "第一個要做的檢驗？",
+     "options": [
+      "驗孕",
+      "CA-125",
+      "大腸鏡",
+      "骨盆 MRI"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "育齡下腹痛先排除子宮外孕。"
+    },
+    {
+     "stem": "驗孕陰性，超音波沒有腫塊，沒有嘔吐。怎麼處置？",
+     "options": [
+      "門診治療，72 小時內回診",
+      "等 NAAT 結果再治療",
+      "一定要住院",
+      "只給止痛藥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。不能等。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "輕到中度可以門診。"
+    },
+    {
+     "stem": "處方？",
+     "options": [
+      "Ceftriaxone 肌注＋doxycycline＋metronidazole",
+      "單次 metronidazole 2 g",
+      "Fluconazole 150 mg",
+      "單用 ciprofloxacin"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。那是滴蟲。",
+      "錯。",
+      "錯。淋病抗藥。"
+     ],
+     "explain": "14 天。"
+    },
+    {
+     "stem": "三天後仍發燒，超音波見右附屬器 6 公分複雜腫塊。診斷和處置？",
+     "options": [
+      "TOA，住院靜脈抗生素",
+      "畸胎瘤，門診追蹤",
+      "黃體囊腫，觀察",
+      "繼續原來口服藥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "TOA 一定住院。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-infections-f01",
+   "type": "flash",
+   "tag": "正常陰道與細菌性陰道炎（BV）",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Amsel 四項？",
+   "back": "**灰白分泌物、pH > 4.5、whiff（＋）、clue cell**；3 項就診斷。"
+  },
+  {
+   "id": "gyn-infections-f02",
+   "type": "flash",
+   "tag": "念珠菌、滴蟲與萎縮性陰道炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "哪一種陰道炎 pH 正常？",
+   "back": "**念珠菌**。"
+  },
+  {
+   "id": "gyn-infections-f03",
+   "type": "flash",
+   "tag": "念珠菌、滴蟲與萎縮性陰道炎",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "哪一種陰道炎伴侶一定要治療？",
+   "back": "**滴蟲**。"
+  },
+  {
+   "id": "gyn-infections-f04",
+   "type": "flash",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PID 的最低治療門檻？",
+   "back": "**下腹痛＋搖動痛、子宮壓痛、附屬器壓痛任一項**。"
+  },
+  {
+   "id": "gyn-infections-f05",
+   "type": "flash",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PID 門診三種藥？",
+   "back": "**Ceftriaxone、doxycycline、metronidazole**。"
+  },
+  {
+   "id": "gyn-infections-f06",
+   "type": "flash",
+   "tag": "骨盆腔發炎（PID）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "PID 三個長期後遺症？",
+   "back": "**不孕、子宮外孕、慢性骨盆痛**。"
+  },
+  {
+   "id": "gyn-infections-f07",
+   "type": "flash",
+   "tag": "外陰潰瘍、梅毒、尖形濕疣與 HIV",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "痛的潰瘍？不痛的潰瘍？",
+   "back": "痛：**HSV、軟性下疳**；不痛：**梅毒**、LGV。"
+  },
+  {
+   "id": "gyn-infections-f08",
+   "type": "flash",
+   "tag": "外陰潰瘍、梅毒、尖形濕疣與 HIV",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "Condyloma lata 和 acuminata？",
+   "back": "Lata = **二期梅毒**；acuminata = **HPV 6、11**。"
+  }
+ ]
+}

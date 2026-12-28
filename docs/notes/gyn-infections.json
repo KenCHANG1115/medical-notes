@@ -1,0 +1,703 @@
+{
+  "id": "gyn-infections",
+  "title": "Vaginitis, Cervicitis & PID：陰道炎、子宮頸炎與骨盆腔發炎",
+  "title_en": "Bacterial Vaginosis, Candidiasis, Trichomoniasis, Cervicitis, PID, Tubo-ovarian Abscess & Genital Ulcers",
+  "title_zh": "細菌性陰道炎、念珠菌、滴蟲、子宮頸炎、骨盆腔發炎、輸卵管卵巢膿瘍與外陰潰瘍",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.15 Genitourinary Infections and Sexually Transmitted Diseases (p.880–903)；Ch.10 (p.496)；Ch.12 (p.607–609)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 丙、A 婦科感染症 (p.340–353) 15 題",
+    "CDC STI Treatment Guidelines 2021（PID、滴蟲、念珠菌、淋病、披衣菌處方）",
+    "Vodstrcil LA et al. N Engl J Med 2025;392:947 (doi 10.1056/NEJMoa2405404)；ACOG Clinical Practice Update 2025（BV 伴侶治療）"
+  ],
+  "generated": "2026-12-28",
+  "updated": "2026-12-28",
+  "related": [
+    {
+      "id": "sexually-transmitted-infections",
+      "name": "Sexually Transmitted Infections (性傳染病)"
+    },
+    {
+      "id": "gyn-adnexal-mass",
+      "name": "Adnexal Mass, Germ Cell & Sex Cord Tumors：附屬器腫塊、生殖細胞瘤與性索間質瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 15 題｜最常考：**細菌性陰道炎（BV）**、**PID 要不要住院**、**輸卵管卵巢膿瘍的 CT**、**潰瘍痛不痛**\n1. 只有分泌物、癢 → **陰道炎**：看 **pH、KOH、玻片**\n2. pH 正常 → **念珠菌**；pH 高＋魚腥味＋clue cell → **BV**；pH 高＋會動的蟲 → **滴蟲**\n3. 子宮頸流膿、一碰就出血 → **子宮頸炎**：驗**披衣菌、淋病**\n4. **下腹痛＋子宮頸搖動痛** → **PID**：先治療，不等報告；**多數可以門診治療**\n5. PID＋**腫塊** → **輸卵管卵巢膿瘍（TOA）**：住院、抗生素、72 小時沒好就引流\n6. 外陰潰瘍 → 先問痛不痛：**痛、成群水泡 → 疱疹；不痛、硬 → 梅毒**"
+        }
+      ]
+    },
+    {
+      "title": "正常陰道與細菌性陰道炎（BV）　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 正常：**乳酸桿菌**把肝醣變乳酸 → **pH < 4.5**（3.5–4.5）\n- **BV = 最常見的陰道炎**；**乳酸桿菌減少、厭氧菌變多**（*Gardnerella*、*Prevotella* 等）\n- 和**頻繁性行為、陰道灌洗**有關\n- 多半沒症狀；**灰白、稀薄、魚腥味**；**不太癢、不紅**\n- **Amsel 標準，4 項中 3 項**：① 灰白均勻分泌物 ② **pH > 4.5** ③ **whiff test（＋）**（加 10% KOH 有魚腥味）④ **clue cell**（> 20%）\n- **不用細菌培養**\n- 治療：**metronidazole** 500 mg 每天兩次、7 天；或 **clindamycin**；口服或陰道用都可以\n- 後果：**早產、早期破水、PID、術後感染**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 BV 不做培養？**\n- BV 不是「一隻外來的菌」，是**菌叢失衡**\n- *Gardnerella* 在正常人也培養得到 → 長出來沒有意義\n- 要看的是**結果**：酸度沒了（pH 高）、厭氧菌產生胺（魚腥味）、細菌黏滿細胞（clue cell）\n- 也因為沒有真正的發炎 → **白血球很少、不太癢**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**男伴侶要不要治療？答案變了**\n- Berek 16e、CDC 2021：**不建議**治療男伴侶\n- 2025 年試驗：男伴侶同時用**口服 metronidazole＋外用 clindamycin 藥膏** 7 天 → 12 週復發 **35% 比 63%**\n- ACOG 2025 年 12 月更新：**反覆發作、有症狀**的 BV，**應考慮同時治療男伴侶**\n- 只試驗過固定的男伴侶；第一次發作、同性伴侶 → 和病人討論後決定"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- BV 是**厭氧菌**過度生長，不是需氧菌；乳酸桿菌是**變少**（FC 111 年）\n- 「和性行為無關」→ **錯**（FC 111 年）\n- Metronidazole 對厭氧菌有效，又**不太傷乳酸桿菌** → 首選"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.15 p.882–884"
+        },
+        {
+          "type": "source",
+          "book": "Vodstrcil LA 等，N Engl J Med 2025",
+          "pages": "doi 10.1056/NEJMoa2405404"
+        },
+        {
+          "type": "source",
+          "book": "ACOG Clinical Practice Update 2025",
+          "pages": "Concurrent Sexual Partner Therapy to Prevent Bacterial Vaginosis Recurrence（doi 10.1097/AOG.0000000000006102）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. 婦科感染症 p.340；考題 p.348、351"
+        }
+      ]
+    },
+    {
+      "title": "念珠菌、滴蟲與萎縮性陰道炎　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "BV",
+            "念珠菌",
+            "滴蟲"
+          ],
+          "rows": [
+            [
+              "最明顯的症狀",
+              "魚腥味",
+              "**很癢**",
+              "大量臭膿、癢"
+            ],
+            [
+              "分泌物",
+              "灰白、稀",
+              "**白色乳酪塊**",
+              "**黃綠、泡沫**"
+            ],
+            [
+              "pH",
+              "> 4.5",
+              "**正常（≤ 4.5）**",
+              "**> 5**"
+            ],
+            [
+              "Whiff",
+              "**（＋）**",
+              "（－）",
+              "可能（＋）"
+            ],
+            [
+              "玻片",
+              "**Clue cell**",
+              "**菌絲、芽生酵母**",
+              "**會動的滴蟲**、白血球多"
+            ],
+            [
+              "子宮頸",
+              "正常",
+              "正常",
+              "**草莓狀**"
+            ],
+            [
+              "治療",
+              "Metronidazole",
+              "**Azole**",
+              "Metronidazole **口服**"
+            ],
+            [
+              "性伴侶",
+              "見上一節",
+              "不用",
+              "**一定要**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **念珠菌危險因子**：**抗生素、糖尿病、懷孕、免疫抑制**\n- 治療：**fluconazole 150 mg 單次**，或陰道用 clotrimazole；**懷孕只能用陰道 azole 7 天**\n- **複雜性** = 反覆、嚴重、**非白色念珠菌**、免疫不全 → 療程拉長\n- **滴蟲 = 最常見的非病毒性性傳染病** → 一起驗其他性病；**陰道凝膠無效，要口服**\n- **萎縮性陰道炎**：停經後乾、性交痛、出血；**pH > 4.5**、**parabasal cell 多** → **局部雌激素**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infections/fc-107-q-cervix.png",
+          "label": "FC 107 年（一）41 題　子宮頸（彩色版）",
+          "caption": "40 歲，大量惡臭膿狀分泌物。",
+          "explain": "**【怎麼看】**中間的裂口是子宮頸口。表面有**一點一點的紅斑**，像草莓的籽。\n**【考點】**草莓狀子宮頸 → **滴蟲**。不是披衣菌（披衣菌是子宮頸口流膿、易出血）。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼念珠菌的 pH 是正常的？**\n- 念珠菌**可以和乳酸桿菌共存**，不需要先把酸度破壞\n- 它是**雌激素多、肝醣多**時長得好 → 懷孕、糖尿病、育齡\n- 吃抗生素會殺掉競爭的細菌 → 念珠菌變多\n- 所以 **pH 是第一個分岔**：正常 → 念珠菌；高 → BV 或滴蟲"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**CDC 2021 改了兩件事**\n- **女性滴蟲**：首選改為 **metronidazole 500 mg、每天兩次、7 天**（FC 和 Berek 16e 把單次 2 g 並列）；男性仍可單次 2 g\n- **反覆性念珠菌**：定義改為**一年 ≥ 3 次**（FC 和 Berek 寫 ≥ 4 次）；誘導 3 劑後，**每週一次、6 個月**不變"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **複雜性念珠菌「大多是白色念珠菌」→ 錯**（FC 112 年）\n- 滴蟲**常合併 BV** → whiff test 可以陽性（FC 107 年）\n- 沒看到菌絲、也沒培養出來 → **不要一直給抗黴菌藥**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.15 p.885–891（Table 15-1）"
+        },
+        {
+          "type": "source",
+          "book": "CDC STI Treatment Guidelines 2021",
+          "pages": "Trichomoniasis；Vulvovaginal Candidiasis"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. p.341–342；考題 p.350、353"
+        }
+      ]
+    },
+    {
+      "title": "子宮頸炎",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 最常見病原：**披衣菌**，其次**淋病**；約一半找不到\n- 看到兩件事就診斷：**子宮頸口黃綠膿**＋**棉棒一碰就出血**\n- 大多**沒症狀**；可有性交後出血\n- 驗 **NAAT**（披衣菌、淋病），也驗**滴蟲、BV**\n- **一定要排除 PID**：有沒有下腹痛、搖動痛？\n- **性伴侶一起治療**，期間禁慾"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "病原",
+            "CDC 2021 首選",
+            "FC 講義（舊）"
+          ],
+          "rows": [
+            [
+              "**披衣菌**",
+              "**Doxycycline 100 mg 每天兩次、7 天**；懷孕 → azithromycin 1 g",
+              "Azithromycin 1 g 或 doxycycline"
+            ],
+            [
+              "**淋病**",
+              "**Ceftriaxone 500 mg 肌注一次**（≥ 150 kg 用 1 g）",
+              "Ceftriaxone 250 mg"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼披衣菌、淋病會造成子宮頸炎，不是陰道炎？**\n- 它們**只感染柱狀上皮** → 子宮頸管、尿道、輸卵管\n- 成年陰道是厚的**鱗狀上皮** → 進不去\n- 所以取樣要拿子宮頸管或陰道拭子做 NAAT，只看陰道分泌物玻片會漏掉"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 淋病**不能用 fluoroquinolone**（抗藥性）\n- 沒排除披衣菌就要**一起蓋** → ceftriaxone＋doxycycline\n- 細節見感染科「性傳染病」那一篇"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.15 p.891–893"
+        },
+        {
+          "type": "source",
+          "book": "CDC STI Treatment Guidelines 2021",
+          "pages": "Chlamydial Infections；Gonococcal Infections"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. p.342–343"
+        }
+      ]
+    },
+    {
+      "title": "骨盆腔發炎（PID）　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **上行感染**：子宮頸 → 內膜 → 輸卵管 → 腹膜；**多種菌混合**（披衣菌、淋病、厭氧菌、腸內菌）\n- **下腹痛＋下面任一項 → 就治療**：**子宮頸搖動痛、子宮壓痛、附屬器壓痛**\n- 加分項：體溫 > 38.3°C、膿樣分泌物、玻片白血球多、CRP／ESR 高、驗到淋病或披衣菌\n- 可以**沒什麼症狀**；**血尿不是 PID 的表現**\n- **第一步先驗孕**（排除子宮外孕）\n- 後遺症：**不孕、子宮外孕、慢性骨盆痛、復發**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "要住院",
+            "可以門診"
+          ],
+          "rows": [
+            [
+              "**不能排除外科急症**（闌尾炎）",
+              "輕到中度"
+            ],
+            [
+              "**TOA**",
+              "吃得下藥"
+            ],
+            [
+              "**懷孕**",
+              "能回診"
+            ],
+            [
+              "**嚴重：高燒、噁心嘔吐**",
+              ""
+            ],
+            [
+              "**口服失敗或無法配合**",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "CDC 2021 處方",
+            "療程"
+          ],
+          "rows": [
+            [
+              "**門診**",
+              "**Ceftriaxone 500 mg 肌注一次＋doxycycline 100 mg 每天兩次＋metronidazole 500 mg 每天兩次**",
+              "14 天"
+            ],
+            [
+              "**住院**",
+              "**Ceftriaxone 1 g 每天＋doxycycline＋metronidazole**；或 cefoxitin／cefotetan＋doxycycline",
+              "改善 24–48 小時後改口服，共 14 天"
+            ],
+            [
+              "替代",
+              "**Clindamycin＋gentamicin**",
+              "共 14 天"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infections/b15-1.jpg",
+          "label": "Berek Fig. 15-1　PID 的上行路徑",
+          "caption": "子宮正面切面。",
+          "explain": "**【怎麼看】**跟著藍色箭頭：**陰道 → 子宮頸 → 內膜 → 輸卵管 → 從繖部掉進腹腔**。\n**【考點】**哪一段發炎就叫什麼：內膜炎、輸卵管炎、腹膜炎、**肝周圍炎（Fitz-Hugh–Curtis）**，全部都是 PID。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼症狀輕也要馬上治療？**\n- 傷害的不是當下的痛，是**輸卵管內的纖毛被破壞、沾黏**\n- → 受精卵走不動 → **子宮外孕**；完全塞住 → **不孕**\n- 越晚治療，後遺症越多；抗生素的壞處很小\n- 所以 CDC 故意把門檻放低：**寧可多治，不要漏掉**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**Metronidazole 變成固定加上去**\n- FC 講義寫「± metronidazole」、ceftriaxone 250 mg；Berek 16e 門診表格也沒有常規加\n- CDC 2021：**門診處方固定三種藥**，ceftriaxone 改 **500 mg**\n- 理由：厭氧菌會破壞輸卵管，又常合併 BV"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **「確診後都要住院」→ 錯**（FC 110 年）；70–90% 可以門診治療\n- **Clotrimazole 是抗黴菌藥**，和 PID 無關（FC 113 年）\n- **裝著子宮內避孕器得 PID → 不用馬上拿掉**；48–72 小時沒改善再考慮\n- 60 天內的性伴侶都要檢查和治療\n- **72 小時沒改善** → 重新評估：住院、找 TOA、懷疑其他診斷"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.15 p.893–897（Fig. 15-1、Table 15-4、15-5）；Ch.12 p.607"
+        },
+        {
+          "type": "source",
+          "book": "CDC STI Treatment Guidelines 2021",
+          "pages": "Pelvic Inflammatory Disease"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. p.343–345；考題 p.347、349、352"
+        }
+      ]
+    },
+    {
+      "title": "輸卵管卵巢膿瘍（TOA）　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- PID 的最後階段：**輸卵管、卵巢、腸子黏成一團膿**\n- **發燒＋下腹痛＋附屬器腫塊**\n- 影像**首選超音波**；考題多給 **CT**：**厚壁、會顯影的管狀或多房囊**，裡面是低密度的膿；常兩側\n- **一定住院**，靜脈抗生素 → 約 **75%** 只靠抗生素就好\n- **72 小時沒好 → 影像導引引流**（成功率可到 90%）\n- **馬上手術：破裂、敗血症**\n- 停經後少見；要**排除合併的惡性腫瘤**，但不必因此一律開刀"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infections/fc-107-q-ct.png",
+          "label": "FC 107 年（二）74 題　CT 兩個切面",
+          "caption": "28 歲，發燒、下腹痛；箭頭為病灶。",
+          "explain": "**【怎麼看】**右圖箭頭：一條**彎來彎去的管子，管壁很亮（顯影）、裡面是暗的**，外面還有一圈亮邊。左圖箭頭：另一側也有一顆暗的囊。\n**【考點】**彎曲、厚壁、會顯影的管子＋發燒 → **輸卵管積膿／TOA**，而且兩側都有。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infections/fc-112-q-ct.png",
+          "label": "FC 112 年（二）72 題　CT 三個連續切面",
+          "caption": "26 歲，下腹痛及發燒。",
+          "explain": "**【怎麼看】**看畫面**上方中間偏右、子宮前方**：兩三個**緊貼的圓形暗區，邊緣一圈亮**。連著看三張，它們是**同一條管子被切成幾段**。\n**【考點】**「很多小囊」其實是**擴張的輸卵管**；加上發燒 → TOA。沒有脂肪、鈣化 → 不是畸胎瘤。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infections/b10-8.jpg",
+          "label": "Berek Fig. 10-8　TOA 的陰道超音波",
+          "caption": "左側附屬器。",
+          "explain": "**【怎麼看】**腫塊裡**灰灰的、不均勻**，不是乾淨的全黑 → 裡面是膿和碎屑；邊界不清。\n**【考點】**和單純囊腫（全黑、薄壁）對比。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 72 小時沒好就要引流？**\n- 膿瘍外面有**一層厚壁**，裡面**沒有血流** → 抗生素進不去\n- 約 75% 單靠抗生素會好；3 天還沒反應 → 要把膿放出來\n- 拖到**破裂** → 革蘭陰性菌內毒素進血流 → 休克 → 這時就要**緊急開刀**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：停經後的 TOA 和癌症",
+          "text": "- 以前認為停經後 TOA 常藏著癌症，建議積極手術\n- 2019 年回溯研究：停經後 39 人中 **1 人（2.6%）** 有骨盆惡性腫瘤；2020 年系統性回顧也說風險**比以前報告的低**\n- 所以：**要想到、要追蹤**，但對抗生素有反應的可以先保守治療"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 發燒 → TOA；沒發燒、磨砂玻璃狀 → 巧克力囊腫；有脂肪、牙齒 → 畸胎瘤\n- FC 寫「< 5 cm、停經前、對抗生素有反應」才單用抗生素；Berek 以 **72 小時的反應**為準"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.15 p.896–897；Ch.12 p.608–609；Ch.10 p.496（Fig. 10-8）"
+        },
+        {
+          "type": "source",
+          "book": "Yagur Y 等，Menopause 2019；Gil Y 等，J Gynecol Obstet Hum Reprod 2020",
+          "pages": "doi 10.1097/GME.0000000000001317；doi 10.1016/j.jogoh.2020.101789"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. p.344–345；考題 p.350、353"
+        }
+      ]
+    },
+    {
+      "title": "外陰潰瘍、梅毒、尖形濕疣與 HIV　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "疱疹（HSV）",
+            "梅毒一期",
+            "軟性下疳",
+            "LGV"
+          ],
+          "rows": [
+            [
+              "痛",
+              "**很痛**",
+              "**不痛**",
+              "**非常痛**",
+              "不痛"
+            ],
+            [
+              "數目",
+              "**成群小水泡 → 淺潰瘍**",
+              "**單一、硬、底部乾淨**",
+              "1–3 個、深、邊緣不整",
+              "小、常沒注意到"
+            ],
+            [
+              "淋巴結",
+              "痛",
+              "不痛",
+              "**痛、化膿**",
+              "**大、化膿（bubo）**"
+            ],
+            [
+              "病原",
+              "HSV-2 較多",
+              "*T. pallidum*",
+              "*H. ducreyi*",
+              "披衣菌 L1–L3"
+            ],
+            [
+              "治療",
+              "**Acyclovir**",
+              "**Benzathine penicillin G**",
+              "Azithromycin、ceftriaxone",
+              "Doxycycline"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **反覆發作、多處、痛 → 疱疹**；病毒躲在**薦神經節**，藥物不能根除\n- **所有生殖器潰瘍都要驗梅毒**，也建議驗 HIV\n- **梅毒早期：benzathine penicillin G 240 萬單位肌注一次**；青黴素過敏（沒懷孕）→ doxycycline 14 天\n- 注射後 24 小時內發燒、頭痛 → **Jarisch-Herxheimer 反應**，不是過敏\n- **尖形濕疣（condyloma acuminata）：HPV 6、11**；冷凍、imiquimod、podophyllin；**懷孕避免 imiquimod、podophyllin**\n- **HIV 診斷**：ELISA、快篩 → 確認；**Southern blot 驗的是 DNA，不是 HIV 檢驗**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infections/b15-2.jpg",
+          "label": "Berek Fig. 15-2　三種潰瘍的比較（示意圖）",
+          "caption": "A 軟性下疳、B 疱疹、C 梅毒；上排是皮膚切面，下排是位置。",
+          "explain": "**【怎麼看】**看上排的「洞」：**A 又深又不規則、邊緣往裡面挖**；**B 很淺、好幾個**；**C 邊緣整齊、直直下去**。\n**【考點】**A **痛、深、髒**；B **痛、淺、多**；C **不痛、硬、乾淨**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼不痛的潰瘍反而更要小心？**\n- 不痛 → 病人不來看，幾週後**自己好了** → 以為沒事\n- 梅毒其實已經跑到全身 → 二期、三期、神經梅毒，懷孕還會傳給胎兒\n- 所以只要有潰瘍，不管像不像，**都抽梅毒血清**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **扁平濕疣（condyloma lata）是二期梅毒**；**尖形濕疣（acuminata）是 HPV**\n- 帶狀疱疹：單側、沿神經、通常只有一次 → 和反覆疱疹不同（FC 112 年）\n- FC 講義寫 HIV「CD4 < 350 才開始用藥」是舊的；現在**所有確診者都要治療**（Berek 16e）\n- 檢驗流程、梅毒血清判讀 → 見感染科「性傳染病」和 HIV 那幾篇"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.15 p.897–903（Fig. 15-2、Table 15-6）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A. p.345–347；考題 p.349、351–352"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 107 年）：40 歲，大量惡臭膿狀分泌物，陰道充血，子宮頸有紅點",
+          "text": "1. 陰道充血、有膿 → **有發炎** → 不像單純 BV\n2. 臭、量多、**草莓狀子宮頸** → **滴蟲**\n3. 推 pH：滴蟲 → **> 5**；常合併 BV → **whiff 可以陽性**；會癢\n4. 披衣菌感染的是**子宮頸管**，不會有這些紅點 → 錯的是 A\n5. 治療：**口服 metronidazole 7 天＋治療伴侶＋驗其他性病**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 107 年）：28 歲，發燒、下腹痛，CT 兩側骨盆有彎曲的厚壁管狀構造",
+          "text": "1. 年輕＋發燒＋下腹痛 → PID、闌尾炎\n2. CT 有**腫塊**，而且是**管子** → 輸卵管積膿 → **TOA**\n3. 子宮外孕？→ 先驗孕；而且不會兩側、少發燒\n4. 住院、靜脈抗生素：ceftriaxone＋doxycycline＋metronidazole\n5. **72 小時**沒退燒 → 引流"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：22 歲，下腹痛兩天、性交後出血，體溫 37.6°C，子宮頸搖動痛，驗孕陰性，吃得下，沒有腫塊",
+          "text": "1. 下腹痛＋**搖動痛** → 已達 PID 治療門檻，不用等發燒\n2. 住院條件：沒懷孕、沒嘔吐、沒高燒、沒 TOA → **門診**\n3. 採 NAAT（淋病、披衣菌），也驗 HIV、梅毒\n4. **Ceftriaxone 500 mg 肌注＋doxycycline＋metronidazole 14 天**\n5. **72 小時內回診**\n6. 60 天內的性伴侶 → 檢查＋治療"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak's Gynecology 16e",
+          "pages": "Ch.15 p.885–886、p.894–897"
+        },
+        {
+          "type": "source",
+          "book": "CDC STI Treatment Guidelines 2021",
+          "pages": "Pelvic Inflammatory Disease"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "A 考題 p.353"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下原頁影像核對；題號為本篇重編。來源：丙、一般婦科學 A 婦科感染症 15 題。梅毒血清、HIV 治療的細節在感染科各篇。"
+        },
+        {
+          "type": "heading",
+          "text": "細菌性陰道炎（§正常陰道與細菌性陰道炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：細菌性陰道炎（bacterial vaginosis）的臨床診斷標準（Amsel Diagnostic Criteria），下列何者最不適當？（A 陰道分泌物的細菌培養 B 魚腥樣的臭味 C 陰道的酸鹼度超過 4.5 D 顯微鏡檢視之下可以看到被細菌黏附的陰道上皮細胞）（FC 113 年）",
+          "text": "**答：(A)。** 不用培養。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：對於細菌性陰道炎（bacterial vaginosis），下列何種治療較為有效？（A metronidazole / clindamycin B penicillin G C gentamicin D amoxicillin）（FC 113 年）",
+          "text": "**答：(A)。** 要能殺厭氧菌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：下列何者最常引起細菌性陰道炎（bacterial vaginosis）？（A 乳酸菌（lactobacilli） B 陰道加德納菌（Gardnerella vaginalis） C 乙型鏈球菌（group B Streptococcus） D 披衣菌（Chlamydia trachomatis））（FC 111 年）",
+          "text": "**答：(B)。** 其實是多種厭氧菌一起。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：關於細菌性陰道炎（bacterial vaginosis）的敘述，下列何者最適當？（A 需氧菌（aerobes）過度增生的結果 B 陰道乳酸菌（lactobacilli）過度生長 C 是陰道炎中最常見的一種 D 跟性行為沒有關係）（FC 111 年）",
+          "text": "**答：(C)。** 厭氧菌增加、乳酸菌減少。"
+        },
+        {
+          "type": "heading",
+          "text": "念珠菌與滴蟲（§念珠菌、滴蟲與萎縮性陰道炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：複雜性外陰陰道念珠菌（complicated vulvovaginal candidiasis）感染，通常不具有下列那一個特徵？（A 反覆出現不適的症狀 B 症狀嚴重 C 大多為白色念珠菌（Candida albicans）感染 D 免疫功能不全）（FC 112 年）",
+          "text": "**答：(C)。** 複雜性較多是非白色念珠菌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：40 歲女性，主訴陰道有量多惡臭的膿狀分泌物，檢查時發現陰道充血，子宮頸呈現如圖所示，下列敘述何者錯誤？（A 最可能是披衣菌感染 B 陰道 pH 值通常大於 5 C 常伴隨陰部搔癢 D Whiff test 可能成陽性）（FC 107 年）",
+          "text": "**答：(A)。** 草莓狀子宮頸 = 滴蟲。圖見上方。"
+        },
+        {
+          "type": "heading",
+          "text": "骨盆腔發炎（§骨盆腔發炎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：有關骨盆腔發炎（pelvic inflammatory disease）門診病人的治療，下列何者為較不適宜的治療選項？（A doxycycline B azithromycin C cephalosporin D clotrimazole）（FC 113 年）",
+          "text": "**答：(D)。** 抗黴菌藥。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：下列何者不是骨盆腔發炎（pelvic inflammatory disease）常見的症狀？（A 骨盆腔疼痛（pelvic pain） B 發燒（fever） C 子宮頸位移痛（cervix lifting pain） D 血尿（hematuria））（FC 112 年）",
+          "text": "**答：(D)。** 血尿想泌尿道。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：關於骨盆腔發炎的敘述，下列何者最不適當？（A 不一定有明顯的症狀 B 感染的病菌，經常是由內子宮頸往子宮內膜以及輸卵管上行性感染造成 C 經常是多種病菌混合感染 D 確診後皆要住院接受抗生素治療）（FC 110 年）",
+          "text": "**答：(D)。** 多數可門診治療。"
+        },
+        {
+          "type": "heading",
+          "text": "輸卵管卵巢膿瘍（§輸卵管卵巢膿瘍）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：26 歲女性病人，因下腹痛及發燒接受電腦斷層檢查（如附圖）。最可能之診斷為何？（A 巧克力囊腫（chocolate cyst） B 卵巢癌（ovarian cancer） C 畸胎瘤（teratoma） D 輸卵管卵巢膿瘍（tubo-ovarian abscess））（FC 112 年）",
+          "text": "**答：(D)。** 擴張、壁顯影的管狀構造＋發燒。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：28 歲女性主訴發燒和下腹疼痛，電腦斷層檢查呈現如圖，箭號所指之敘述何者最正確？（A 子宮內膜炎 B 輸卵管卵巢膿瘍 C 子宮（輸卵管）外孕 D 子宮頸癌）（FC 107 年）",
+          "text": "**答：(B)。** 兩側都有。圖見上方。"
+        },
+        {
+          "type": "heading",
+          "text": "潰瘍、梅毒與 HIV（§外陰潰瘍、梅毒、尖形濕疣與 HIV）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：外陰部反覆發作的多處疼痛性潰瘍，最可能的診斷是下列何者？（A 梅毒（syphilis） B 單純性疱疹（herpes simplex） C 帶狀疱疹（herpes zoster） D 花柳性淋巴肉芽腫（lymphogranuloma venereum））（FC 112 年）",
+          "text": "**答：(B)。** 反覆＋多處＋痛。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：梅毒（syphilis）最常使用的治療藥物為下列何者？（A penicillin G B interferon C azithromycin D doxycycline）（FC 111 年）",
+          "text": "**答：(A)。** 各期都是首選。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：25 歲女性，主訴外陰部疼痛三天，檢查發現外陰部有成群的小水泡及表淺性潰瘍，下列何者是最有可能的診斷？（A 梅毒（syphilis） B 疱疹（herpes） C 軟性下疳（chancroid） D 病毒疣（genital warts））（FC 110 年）",
+          "text": "**答：(B)。** 成群小水泡。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：下列何者不是診斷 Human Immunodeficiency Virus（HIV）感染的檢測方法？（A Enzyme-linked immunosorbent assay（ELISA）test B rapid HIV test C Southern blot D Western blot）（FC 110 年）",
+          "text": "**答：(C)。** Southern 驗 DNA；Western 驗蛋白。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "魚腥味、clue cell、pH > 4.5",
+              "**BV → metronidazole**"
+            ],
+            [
+              "乳酪塊、很癢、pH 正常",
+              "**念珠菌 → azole**"
+            ],
+            [
+              "黃綠臭膿、草莓狀子宮頸",
+              "**滴蟲 → 口服 metronidazole＋伴侶**"
+            ],
+            [
+              "停經後乾、parabasal cell",
+              "**萎縮性 → 局部雌激素**"
+            ],
+            [
+              "子宮頸流膿、易出血",
+              "**披衣菌、淋病**"
+            ],
+            [
+              "下腹痛＋搖動痛",
+              "**PID → 馬上治療**"
+            ],
+            [
+              "PID 門診處方",
+              "**Ceftriaxone＋doxycycline＋metronidazole**"
+            ],
+            [
+              "PID 要住院",
+              "**懷孕、TOA、嘔吐、口服失敗、不能排除外科**"
+            ],
+            [
+              "發燒＋彎曲厚壁的管子",
+              "**TOA**"
+            ],
+            [
+              "TOA 72 小時沒好",
+              "**引流**"
+            ],
+            [
+              "PID＋右上腹痛",
+              "**Fitz-Hugh–Curtis**"
+            ],
+            [
+              "成群水泡、反覆、痛",
+              "**HSV → acyclovir**"
+            ],
+            [
+              "單一、不痛、硬",
+              "**梅毒 → benzathine penicillin G**"
+            ],
+            [
+              "痛、深、淋巴結化膿",
+              "**軟性下疳**"
+            ],
+            [
+              "HPV 6、11",
+              "**尖形濕疣**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

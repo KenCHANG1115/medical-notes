@@ -1486,6 +1486,17 @@
    }
   },
   {
+   "id": "gyn-infections",
+   "note": "gyn-infections",
+   "title": "Vaginitis, Cervicitis & PID：陰道炎、子宮頸炎與骨盆腔發炎",
+   "counts": {
+    "fc": 15,
+    "single": 23,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",
