@@ -1534,8 +1534,8 @@
    "note": "ob-genetics-ultrasound",
    "title": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波",
    "counts": {
-    "fc": 27,
-    "single": 36,
+    "fc": 29,
+    "single": 38,
     "case": 1,
     "flash": 8
    }
@@ -1547,6 +1547,17 @@
    "counts": {
     "fc": 10,
     "single": 19,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
+   "id": "ob-fetal-monitoring",
+   "note": "ob-fetal-monitoring",
+   "title": "Fetal Assessment & CTG：胎兒評估與胎心音監視",
+   "counts": {
+    "fc": 31,
+    "single": 41,
     "case": 1,
     "flash": 8
    }

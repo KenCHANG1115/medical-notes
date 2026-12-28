@@ -1,0 +1,1045 @@
+{
+  "id": "ob-fetal-monitoring",
+  "title": "Fetal Assessment & CTG：胎兒評估與胎心音監視",
+  "title_en": "Nonstress Test, Contraction Stress Test, Biophysical Profile, Amnionic Fluid, Doppler and Intrapartum Fetal Heart Rate Monitoring",
+  "title_zh": "NST、宮縮壓力試驗、BPP、羊水量、杜卜勒、胎心音三類判讀",
+  "specialty": "婦產科",
+  "sources": [
+    "Williams Obstetrics 26e - Ch.20 Antepartum Fetal Assessment (p.386–392)；Ch.24 Intrapartum Assessment (p.448–463)；Ch.14 Obstetrical Imaging (p.256–263)；Ch.47 (p.829–830)",
+    "First Choice 醫學(六) 第1冊上 2025 - 第一篇 甲、D 產前胎兒評估 (p.52–65) 21 題；乙、D 產程胎心音監測 (p.130–137) 10 題；甲、C (p.48) 1 題",
+    "ACOG Clinical Practice Guideline No. 10: Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management. Obstet Gynecol 2025 年 10 月"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "ob-fetal-health",
+      "name": "Fetal Health：胎兒健康"
+    },
+    {
+      "id": "ob-genetics-ultrasound",
+      "name": "Prenatal Diagnosis & Fetal Ultrasound：產前遺傳診斷與胎兒超音波"
+    },
+    {
+      "id": "ob-prenatal-care",
+      "name": "Prenatal Care：產檢"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 32 題｜最常考：**看圖認胎心音**、**臍動脈杜卜勒**、**BPP 計分**\n1. 所有檢查都在問同一件事：**胎兒有沒有缺氧？**\n2. 還沒陣痛：先做 **NST**；不夠放心 → 加超音波變成 **BPP**\n3. **羊水少** → 代表胎盤已經不好**一段時間**了\n4. 懷疑**長不大** → 看**臍動脈杜卜勒**\n5. 進入產程 → 看**胎心音減速**和宮縮的關係：早發＝頭、遲發＝胎盤、變異＝臍帶\n6. 最後分三類：第一類放心、第二類找原因、**第三類準備生**"
+        }
+      ]
+    },
+    {
+      "title": "NST 與宮縮壓力試驗　★ 6 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "NST（無壓力試驗）",
+            "CST／OCT（宮縮壓力試驗）"
+          ],
+          "rows": [
+            [
+              "看什麼",
+              "胎動時心跳**有沒有加速**",
+              "宮縮時心跳**有沒有遲發性減速**"
+            ],
+            [
+              "宮縮",
+              "不需要",
+              "**10 分鐘 3 次**，每次 ≥ 40 秒"
+            ],
+            [
+              "怎麼做",
+              "只要聽",
+              "**Oxytocin** 或**刺激乳頭**"
+            ],
+            [
+              "正常叫做",
+              "**Reactive**",
+              "**Negative**"
+            ],
+            [
+              "不正常叫做",
+              "**Nonreactive**",
+              "**Positive**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **Reactive**：**20 分鐘內 ≥ 2 次加速**，每次 **≥ 15 bpm、≥ 15 秒**\n- 未滿 32 週標準放寬：≥ 10 bpm、≥ 10 秒\n- 要說 **nonreactive**，至少要看滿 **40 分鐘**，因為胎兒可能在睡覺\n- **CST positive**：**≥ 50%** 的宮縮後面有**遲發性減速**\n- CST 不能做：**不能自然產的人**（例如前置胎盤）\n- 正常結果 → 接下來 **1 週內**胎死腹中的機會很低"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w20-6.png",
+          "label": "Williams Fig. 20-6　Reactive NST",
+          "caption": "黑線是胎兒心跳，紫線是媽媽心跳。",
+          "explain": "**【怎麼看】**箭頭的地方，黑線**往上鼓起來**一段再回到基準線。這張有三次。\n**【考點】**20 分鐘內 ≥ 2 次 → **reactive**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-104-32.jpg",
+          "label": "FC 104 年（一）32、33 題",
+          "caption": "上排：胎兒心跳；下排：FM 是胎動。",
+          "explain": "**【怎麼看】**先看下排：**沒有宮縮的山**，只有標 FM 的小尖刺 → 所以是 **NST**。再看上排箭頭：胎動時心跳**往上**鼓 → **加速**。\n**【考點】**加速 ≥ 2 次 → **reactive**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-109-32.jpg",
+          "label": "FC 109 年（一）32 題",
+          "caption": "42 週，下排一樣有 FM。",
+          "explain": "**【怎麼看】**下排有三次胎動，但上排的線**幾乎是平的**，胎動時沒有往上鼓。\n**【考點】**有胎動卻沒有加速 → **nonreactive**。沒有宮縮，所以不能叫早發或遲發性減速。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-104-28.jpg",
+          "label": "FC 104 年（一）28、29 題",
+          "caption": "41 週，OCT。",
+          "explain": "**【怎麼看】**下排有**規則的宮縮**，每一座山對上去看：上排心跳**沒有往下掉**。\n**【考點】**有宮縮 → **contraction stress test**；沒有遲發性減速 → **negative**，是**好結果**。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "CST 結果",
+            "意思"
+          ],
+          "rows": [
+            [
+              "**Negative**",
+              "沒有遲發性減速，也沒有明顯的變異性減速 → 正常"
+            ],
+            [
+              "**Positive**",
+              "**≥ 50%** 宮縮後有遲發性減速 → 不正常"
+            ],
+            [
+              "Equivocal-suspicious",
+              "偶爾有遲發性減速，或有明顯的變異性減速"
+            ],
+            [
+              "Equivocal-hyperstimulatory",
+              "宮縮太密（< 2 分鐘一次）或太長（> 90 秒）時才減速"
+            ],
+            [
+              "Unsatisfactory",
+              "10 分鐘不到 3 次宮縮，或圖看不清楚"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼心跳會加速，反而是好事？**\n- 胎兒一動 → 腦幹送出訊號 → 心跳**短暫變快**\n- 要有反應，腦和神經都要**有足夠的氧**\n- 缺氧、酸中毒 → 加速**變少、消失** → 所以「會加速」＝這一刻沒有酸中毒"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼要用宮縮來「壓」胎兒？**\n- 子宮收縮 → 把血管壓扁 → 胎盤**短暫沒血**\n- 胎盤好的胎兒有存量，撐得過去 → 心跳不變\n- 胎盤差的撐不住 → 宮縮**過後**心跳往下掉 → **遲發性減速**\n- 所以 NST 測的是**胎兒**，CST 測的是**胎盤**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **CST 的 negative 是正常**，positive 才是壞的；NST 用 reactive／nonreactive。兩組字**不能混用**（FC 104 年）\n- **Nonreactive 不等於缺氧**：最常見是胎兒在睡覺。可以用**聲音刺激**叫醒他，或加做 BPP\n- 看圖先看**下排**：有規則的山＝宮縮 → CST；只有 FM 小刺 → NST"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：NST 多久做一次",
+          "text": "- 穩定的慢性病（糖尿病、慢性高血壓、狼瘡）→ 每週一次\n- 離足月還早的子癲前症 → 有人每天做\n- 高危險妊娠多半從 **32–34 週**開始\n- NST 時偶爾有**短短的（< 30 秒）變異性減速** → 不代表有事；**20 分鐘內 ≥ 3 次** → 剖腹產機會增加"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.20 p.386–389、392（Fig. 20-6、Table 20-1）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "D. p.52–53；考題 p.59、61、64–65"
+        }
+      ]
+    },
+    {
+      "title": "生物物理評估 BPP　★ 6 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "五個項目",
+            "2 分",
+            "0 分"
+          ],
+          "rows": [
+            [
+              "**NST**",
+              "20–40 分鐘 ≥ 2 次加速",
+              "0–1 次"
+            ],
+            [
+              "**呼吸**",
+              "30 分鐘內 ≥ 1 次，**持續 ≥ 30 秒**",
+              "不到 30 秒"
+            ],
+            [
+              "**胎動**",
+              "身體或手腳動 **≥ 3 次**",
+              "< 3 次"
+            ],
+            [
+              "**張力**",
+              "手腳**伸直再彎回來** ≥ 1 次",
+              "沒有"
+            ],
+            [
+              "**羊水量**",
+              "有一個 **2 × 2 公分**以上的水池",
+              "最深的水池 **≤ 2 公分**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 每項**只有 2 分或 0 分，沒有 1 分**；滿分 10\n- **臍帶血流不在裡面**\n- 五項裡只有**羊水量**反映**慢性**的問題，其他四項看的是**現在**\n- **Modified BPP** = **NST ＋ 羊水量**：又快又準"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "分數",
+            "意思",
+            "怎麼辦"
+          ],
+          "rows": [
+            [
+              "**10**；8（羊水正常）",
+              "正常",
+              "**每週**重做"
+            ],
+            [
+              "**8（羊水少）**",
+              "懷疑**慢性**缺氧",
+              "**≥ 36 週 → 生**"
+            ],
+            [
+              "**6（羊水正常）**",
+              "不確定",
+              "**≥ 37 週 → 生**；< 37 週 → **24 小時後重做**"
+            ],
+            [
+              "**6（羊水少）**",
+              "可能缺氧",
+              "**36–37 週 → 生**"
+            ],
+            [
+              "**4**",
+              "很可能缺氧",
+              "**≥ 32 週 → 生**；< 32 週個別考慮"
+            ],
+            [
+              "**0–2**",
+              "幾乎確定缺氧",
+              "**生**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w20-10.png",
+          "label": "Williams Fig. 20-10　BPP 分數和臍靜脈血 pH",
+          "caption": "橫軸由左到右，分數越來越低。",
+          "explain": "**【怎麼看】**10 分和 8 分的點**一樣高**（pH 約 7.37）。從 6 分開始往下掉，0 分剩約 7.07。\n**【考點】**8 分和 10 分**都算正常**；6 分在交界，所以要重做。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼羊水少，分數再高也要小心？**\n- 胎兒缺氧時，血先給**腦和心臟**，腎臟分到的少\n- 腎臟沒血 → **尿少** → 羊水慢慢變少\n- 這要花一段時間 → 羊水少 = **已經缺氧好一陣子**\n- 所以一樣 8 分，扣在羊水的比扣在別項的嚴重"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼要看滿 30 分鐘才能給 0 分？**\n- 胎兒的呼吸和胎動是**一陣一陣**的\n- 剛好睡著時看 5 分鐘，會誤以為他不動"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 羊水最深 1 公分 → **0 分**，不是 1 分（FC 110 年）\n- 呼吸做了五次、每次都超過 30 秒 → 還是 **2 分**，不會更高（FC 109 年）\n- **4 分還「隔日再評估」→ 錯**（FC 111 年）。4 分已經很可能缺氧，不能再等一天\n- 切點的週數各家略有不同：FC 用 36 週，Williams 26 版的 6 分（羊水正常）用 **37 週**，考題兩種都不衝突\n- 過了預產期 2 天、NST reactive、羊水 3.6 公分 → 兩項都正常 → **門診追蹤**，不用引產（FC 108 年）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.20 p.389–391（Table 20-2、20-3、Fig. 20-10）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "D. p.54–55；考題 p.57–60"
+        }
+      ]
+    },
+    {
+      "title": "羊水量　★ 1 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "羊水過少",
+            "正常",
+            "羊水過多"
+          ],
+          "rows": [
+            [
+              "**最深的水池（DVP）**",
+              "**< 2 公分**",
+              "2–8 公分",
+              "**> 8 公分**"
+            ],
+            [
+              "**AFI（四格相加）**",
+              "**< 5 公分**",
+              "5–24 公分",
+              "**≥ 25 公分**"
+            ],
+            [
+              "常見原因",
+              "**破水**、胎盤功能不良、**腎臟／尿路異常**、ACEI、NSAID",
+              "",
+              "**多數找不到原因**、**糖尿病**、胎兒**不會吞**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "一天進出多少（足月附近）",
+            "方向",
+            "約多少 mL"
+          ],
+          "rows": [
+            [
+              "**胎兒尿尿**",
+              "**進**",
+              "**1000**"
+            ],
+            [
+              "胎兒**肺**分泌液體",
+              "進",
+              "350"
+            ],
+            [
+              "胎兒**吞羊水**",
+              "**出**",
+              "**750**"
+            ],
+            [
+              "從胎盤表面的胎兒血管吸收（intramembranous）",
+              "出",
+              "400"
+            ],
+            [
+              "穿過羊膜到媽媽（transmembranous）",
+              "出",
+              "很少"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 第二孕期以後，羊水主要是**胎兒的尿**\n- **尿不出來 → 羊水過少**；**吞不下去 → 羊水過多**\n- 雙胞胎：**每個羊膜囊各自量 DVP**，不用 AFI\n- 用 **DVP** 比 AFI 少做很多不必要的引產，結果一樣好\n- 單純羊水過少 → 建議 **36–37 週多**生"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w14-7.png",
+          "label": "Williams Fig. 14-7　AFI 隨週數的變化",
+          "caption": "黃色：羊水過少；藍色：羊水過多。",
+          "explain": "**【怎麼看】**中間那條是平均值，大約 12–15 公分，**足月後往下掉**。黃色區在 5 公分以下，藍色區在 25 公分以上。\n**【考點】**切點記 **5 和 25**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w14-8.jpg",
+          "label": "Williams Fig. 14-8　嚴重羊水過多",
+          "caption": "一個水池就超過 15 公分。",
+          "explain": "**【怎麼看】**中間一大片黑色是羊水，虛線量的是**從上到下的深度**。右邊圓圓的是手腳的橫切面。\n**【考點】**DVP > 8 公分就是過多，≥ 12 公分是嚴重。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼腎臟沒長好，18 週前羊水還是正常？**\n- 早期羊水是從媽媽和胎兒的**血漿滲出來**的，胎兒皮膚也還沒角質化\n- 第二孕期以後才靠**尿**\n- 所以兩側腎臟沒長的胎兒，**18 週後**羊水才明顯變少"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- FC 111 年問「除了尿以外最多的是哪個」→ 官方**一律給分**。題目沒說是「進」還是「出」：只看產生 → **肺**；進出都算 → **吞嚥**\n- 越嚴重的羊水過多，越可能有胎兒異常；**輕度多半沒事**\n- **NSAID** 會讓羊水變少，也會讓動脈導管提早關"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：羊水過多的處理",
+          "text": "- 分級（AFI）：輕度 25–29.9、中度 30–34.9、重度 ≥ 35 公分\n- 找原因：詳細超音波、**糖尿病**、感染、胎兒貧血\n- 胎兒不會吞的例子：**無腦症**、**食道閉鎖、十二指腸閉鎖**\n- 重度又喘或早產宮縮 → **抽羊水**（amnioreduction），一次約 1000–2000 mL\n- 併發症：早產、**胎盤早剝**（水突然流掉）、產後子宮收縮不好而出血"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.14 p.256–261（Table 14-8 到 14-10、Fig. 14-7、14-8）；Ch.20 p.391"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "C. p.42；考題 p.48"
+        }
+      ]
+    },
+    {
+      "title": "杜卜勒超音波　★ 9 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "量哪條",
+            "回答什麼問題",
+            "不正常是"
+          ],
+          "rows": [
+            [
+              "**臍動脈**",
+              "**胎盤**好不好（FGR 必看）",
+              "S/D **變高** → 沒有血流 → 倒流"
+            ],
+            [
+              "**中大腦動脈（MCA）**",
+              "胎兒**貧血**嗎？有沒有**保腦**？",
+              "流速 **> 1.5 MoM**＝貧血"
+            ],
+            [
+              "靜脈導管（DV）",
+              "胎兒**心臟**撐不撐得住",
+              "a 波消失或倒流，是**晚期**變化"
+            ],
+            [
+              "子宮動脈",
+              "媽媽會不會子癲前症、FGR",
+              "阻力高、有 notch；**不常規做**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **S/D** = 收縮期最高 ÷ 舒張末期；胎盤越好 → D 越高 → **S/D 越小**\n- 正常：20 週後 ≤ 4、**30 週後 < 3**、**足月約 2**\n- 變壞的順序：S/D 上升 → **舒張末期沒有血流（AEDF）** → **倒流（REDF）**\n- **倒流 = 胎兒窘迫**，胎盤小動脈已經塞掉 **70% 以上**\n- 臍動脈杜卜勒只對**生長遲滯**有幫助，**正常孕婦不用做**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w14-10.png",
+          "label": "Williams Fig. 14-10　S/D、RI、PI 怎麼算",
+          "caption": "S：收縮期最高；D：舒張末期。",
+          "explain": "**【怎麼看】**山頂是 **S**，谷底是 **D**。D 越低，三個數字都**越大**。\n**【考點】**D 變成 0 → S/D 算不出來 → 就叫 **absent end-diastolic flow**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-105-47.jpg",
+          "label": "FC 105 年（二）47、48 題",
+          "caption": "38 週，S/D = 2.5。",
+          "explain": "**【怎麼看】**看下半部的波形：山和山之間的谷底，**還離基準線很遠**，整條都是滿的。\n**【考點】**谷底高 → 舒張期一直有血流 → **正常的臍動脈**；S/D 2.5 < 3 → **normal**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-109-56.jpg",
+          "label": "FC 109 年（一）56、57 題",
+          "caption": "38 週。",
+          "explain": "**【怎麼看】**黃線是基準線。每座山過後，波形**掉到線的下面**，形成一個個小小的倒影。\n**【考點】**線下面有東西 → **reversed end-diastolic velocity**。Positive／negative 是 CST 的用語，不能選。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-107-53.jpg",
+          "label": "FC 107 年（二）53、54 題",
+          "caption": "36 週，血壓 180/110。",
+          "explain": "**【怎麼看】**白線上面六座山，**白線下面也有六個小坡** → 倒流。\n**【考點】**臍**動脈**才有一跳一跳的山；臍靜脈是平平的。倒流 → **胎兒窘迫**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-113-36.jpg",
+          "label": "FC 113 年（二）36 題",
+          "caption": "32 週，彩色杜卜勒。",
+          "explain": "**【怎麼看】**外圈是**橢圓形的頭骨**，中間橘色血管圍成一圈，是腦底的 **circle of Willis**。取樣的小框放在往外側伸出去的那一條。\n**【考點】**在頭裡面 → **中大腦動脈**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w14-11.jpg",
+          "label": "Williams Fig. 14-11　MCA 杜卜勒",
+          "caption": "32 週，胎兒嚴重貧血。",
+          "explain": "**【怎麼看】**A 圖是取樣的位置，血流正好**迎面而來**，量得最準。B 圖山峰**又高又尖**，超過 70 cm/秒。\n**【考點】**這題考的是**流速**（貧血），和臍動脈看**谷底**不一樣。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼正常的臍動脈，舒張期也一直有血流？**\n- 正常胎盤像一塊很鬆的海綿 → 阻力低 → 心臟休息時血**還是流得進去**\n- 週數越大，海綿越鬆 → S/D 越小\n- 胎盤血管塞掉 → 海綿變硬 → 舒張期血推不進去 → 最後**彈回來**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼缺氧的胎兒，腦的血流反而變多？**\n- 氧不夠 → 腦血管**打開**，優先保住腦 → **brain sparing**\n- MCA 阻力變低、臍動脈阻力變高 → 兩個相除（**CPR**）**< 1** → 不好的徵兆\n- 名字叫「保腦」，其實代表**已經在缺氧**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- S/D 選項 2、6、8、10 → 正常選 **2**（FC 106 年）\n- 「S/D 大於 95 百分位」「AEDF」「REDF」都**不正常**，只有「**小於 3**」正常（FC 111 年）\n- 什麼時候生：FC 內文寫 AEDF ≥ 34 週、REDF ≥ 32 週；Williams：AEDF **33–34 週**、REDF **30–32 週**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.14 p.261–263（Fig. 14-10、14-11）；Ch.20 p.391–392；Ch.47 p.829–830"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "D. p.53–54；考題 p.56–57、60–63；彩圖見下冊 p.600"
+        }
+      ]
+    },
+    {
+      "title": "胎心音判讀：基準線、變異性、減速　★ 8 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "減速",
+            "和宮縮的關係",
+            "形狀",
+            "原因",
+            "嚴重嗎"
+          ],
+          "rows": [
+            [
+              "**早發性（early）**",
+              "**同時**：谷底對山頂",
+              "慢慢下、慢慢上",
+              "**胎頭受壓**",
+              "良性"
+            ],
+            [
+              "**遲發性（late）**",
+              "**晚一拍**：谷底在山頂之後",
+              "慢慢下、慢慢上",
+              "**胎盤功能不足**",
+              "要處理"
+            ],
+            [
+              "**變異性（variable）**",
+              "**不一定**",
+              "**突然掉**，V 或 U 形",
+              "**臍帶受壓**",
+              "看有沒有一直來"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "名詞",
+            "正常",
+            "不正常"
+          ],
+          "rows": [
+            [
+              "**基準線**",
+              "**110–160**",
+              "> 160 過快；< 110 過慢"
+            ],
+            [
+              "**變異性**",
+              "**6–25 bpm**（moderate）",
+              "0：absent；≤ 5：minimal；> 25：marked"
+            ],
+            [
+              "**加速**",
+              "≥ 15 bpm、≥ 15 秒",
+              "有加速 → 現在幾乎沒有酸中毒"
+            ],
+            [
+              "**Prolonged**",
+              "",
+              "掉 ≥ 15 bpm，持續 **2–10 分鐘**"
+            ],
+            [
+              "**Recurrent**",
+              "",
+              "20 分鐘內 **≥ 50%** 的宮縮都有減速"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 看圖順序：**基準線 → 變異性 → 加速 → 減速 → 宮縮**\n- 慢慢掉（**≥ 30 秒**到谷底）＝早發或遲發；突然掉（**< 30 秒**）＝變異\n- **變異性減少**是胎兒有危險**最可靠**的單一徵象；遲發性減速**加上**變異性變差最危險\n- 胎兒心跳過快最常見的原因：**媽媽發燒**\n- **Sinusoidal**：像正弦波，每分鐘 **3–5 次**，持續 **≥ 20 分鐘** → **胎兒嚴重貧血**\n- 產程中**最常見**的減速是**變異性減速**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w24-6.png",
+          "label": "Williams Fig. 24-6　早發性減速",
+          "caption": "紅色的山是宮縮。",
+          "explain": "**【怎麼看】**兩條虛線：心跳**開始掉**對到宮縮開始，**回來**對到宮縮結束。谷底正對山頂，像**照鏡子**。\n**【考點】**Early → **head compression** → 不用處理。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w24-7.png",
+          "label": "Williams Fig. 24-7　遲發性減速",
+          "caption": "跟上一張比：整個往右移。",
+          "explain": "**【怎麼看】**形狀一樣平滑，但谷底落在**山頂的右邊**，宮縮結束了心跳才回來。\n**【考點】**Late → **uteroplacental insufficiency**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w24-8.png",
+          "label": "Williams Fig. 24-8　變異性減速",
+          "caption": "三條線代表三次宮縮，每次掉的時間不同。",
+          "explain": "**【怎麼看】**線幾乎是**垂直往下掉**，到谷底不到 30 秒，邊緣有鋸齒。每次開始的時間都不一樣。\n**【考點】**Variable → **cord compression**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-107-51.jpg",
+          "label": "FC 107 年（一）51、52 題",
+          "caption": "40 週待產。",
+          "explain": "**【怎麼看】**下排右邊的宮縮山頂在 60 左右，往上對：山頂**過後**，心跳才掉到最低，谷底在山頂**右邊**。曲線平滑、淺淺的。\n**【考點】**晚一拍 → **late deceleration** → **uteroplacental insufficiency**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-105-53.jpg",
+          "label": "FC 105 年（一）53、54 題",
+          "caption": "41 週待產。",
+          "explain": "**【怎麼看】**心跳從 130 **直直掉到 50–60**，又直直回來，像兩個尖尖的 **V**。\n**【考點】**V 形、突然 → **variable** → **cord compression**。不要因為剛好對到宮縮就選 early，**先看形狀**。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/fc-103-31.jpg",
+          "label": "FC 103 年（二）31 題",
+          "caption": "38 週待產。",
+          "explain": "**【怎麼看】**沒有大的上下，只有**一格一格規則的小波浪**，高度都差不多，像鋸子的邊。\n**【考點】**規則的波浪 → **sinusoid pattern** → 想胎兒貧血。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w24-5.png",
+          "label": "Williams Fig. 24-5　變異性的四種程度和正弦波",
+          "caption": "1 absent、2 minimal、3 moderate、4 marked、5 sinusoidal。",
+          "explain": "**【怎麼看】**從 1 看到 4，線越來越「毛」。**3 是正常**。5 是平滑規則的波，**不算變異性**。\n**【考點】**1 最危險；5 是另一種，單獨就是第三類。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-fetal-monitoring/w24-10.png",
+          "label": "Williams Fig. 24-10　為什麼變異性減速兩邊會「聳肩」",
+          "caption": "從左到右是一次宮縮。",
+          "explain": "**【怎麼看】**宮縮剛開始只壓到**臍靜脈** → 心跳先**變快**（左肩）。壓更緊，**臍動脈**也閉住 → 血壓上升 → 心跳**掉下去**。放鬆時反過來（右肩）。\n**【考點】**靜脈壁薄，**先被壓扁**。"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼遲發性減速會晚一拍？**\n- 宮縮把胎盤的血擋住 → 胎兒的氧**慢慢用完**，需要時間\n- 降到某個程度 → 化學感受器才啟動 → 心跳變慢\n- 等到有反應，宮縮已經過了山頂\n- 胎兒原本的氧越低 → 晚的時間越**短**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼頭被壓會讓心跳變慢，卻不用擔心？**\n- 頭受壓 → 刺激**迷走神經** → 心跳跟著宮縮慢下來\n- 和缺氧**無關** → 宮縮一停就恢復"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **硬脊膜外麻醉**後，最典型的是媽媽**低血壓** → **遲發性**減速。但 FC 106 年問的是「變異性減速的原因」→ 還是**臍帶受壓**\n- Sinusoidal 是**胎兒**貧血，不是媽媽貧血（FC 104 年）\n- 變異性變差不一定是缺氧：**睡覺、硫酸鎂、嗎啡類止痛藥**也會\n- 嗎啡類藥物也會造成像正弦波的圖 → 先看有沒有打過藥\n- FC 內文把 sinusoidal 寫成持續 ≥ 10 分鐘；NICHD 定義是 **≥ 20 分鐘**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.24 p.448–454（Table 24-1、Fig. 24-5 到 24-10）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、D 產程胎心音監測 p.130–137"
+        }
+      ]
+    },
+    {
+      "title": "胎心音三類與處置　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "類別",
+            "條件",
+            "怎麼辦"
+          ],
+          "rows": [
+            [
+              "**第一類**（正常）",
+              "**全部**符合：基準線 110–160、變異性 moderate、**沒有**遲發或變異性減速（有沒有早發、加速都可以）",
+              "照常觀察"
+            ],
+            [
+              "**第二類**（不確定）",
+              "**不是一也不是三**，例如：心跳過快、變異性 minimal 或 **marked**、prolonged、反覆減速**但還有變異性**",
+              "找原因、子宮內復甦、再看"
+            ],
+            [
+              "**第三類**（異常）",
+              "**變異性 absent**，加上下面任一個：**反覆遲發**、**反覆變異**、**心跳過慢**；或單獨 **sinusoidal**",
+              "立刻復甦，沒改善就**馬上生**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 第三類的門票是「**變異性消失**」；只有 **sinusoidal** 不需要這張門票\n- **早發性減速**永遠不會變成第三類的條件\n- **子宮內復甦**：**側躺**、**輸液**、**停 oxytocin**、量血壓；內診排除**臍帶脫垂**\n- 宮縮太密（**10 分鐘 > 5 次**，tachysystole）→ 停藥，沒改善打 **terbutaline** 0.25 mg\n- 反覆**變異性**減速 → 可以做**羊水灌注**（amnioinfusion）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**2025 年 ACOG 更新：不再常規給氧**\n- 第二、三類胎心音，媽媽**沒有缺氧**就**不建議**常規給氧（強烈建議、高品質證據）\n- FC 和 Williams 26 版的復甦步驟還寫著給氧 → 舊題照原答案，臨床以新版為準\n- 三類的定義**沒有改**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼「變異性」比「減速」更重要？**\n- 減速只告訴你**剛剛被壓了一下**\n- 變異性是交感和副交感**互相拉扯**的結果 → 代表**腦幹還清醒**\n- 氧不夠、酸中毒 → 腦幹被壓抑 → 線變平\n- 所以：有減速但線還是毛的 → 還撐得住；**有減速又變平 → 撐不住了**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼要側躺、停 oxytocin？**\n- 平躺時子宮壓住**下腔靜脈** → 回心血少 → 胎盤血也少；側躺就解開\n- 宮縮時胎盤沒血 → 宮縮少一點，胎盤就有時間**補充氧氣**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- FC 113 年：**marked variability** 不是第三類 → 答案對。但 FC 詳解說它是第一類 → **不對**，NICHD 和 ACOG 都放在**第二類**\n- 選項把「早發性減速＋變異性消失」混進來 → 它**不是**第三類（FC 107 年）\n- 第三類不是一看到就剖腹：先復甦，同時準備；快生了可以用**產鉗或真空吸引**\n- FC 寫 30 分鐘沒改善就剖腹；ACOG 2025 沒有定死時間，說的是**沒改善就儘快生**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：間歇聽診多久一次",
+          "text": "- **低風險**：第一產程活動期每 **30** 分鐘、第二產程每 **15** 分鐘\n- **高風險**：第一產程活動期每 **15** 分鐘、第二產程每 **5** 分鐘\n- 低風險孕婦間歇聽診和連續監測**都可以**\n- 第二類很常見，產程中約 **84%** 的人出現過；第三類只有約 0.1%\n- 第二類沒把握 → **刺激胎頭**：有加速 → 幾乎沒有酸中毒"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.24 p.455–459、461、463（Table 24-2、24-3、24-5）"
+        },
+        {
+          "type": "source",
+          "book": "ACOG Clinical Practice Guideline No. 10（2025 年 10 月）",
+          "pages": "Box 1–3；給氧、第三類處置的建議"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、D. p.130–131；考題 p.132–133"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 105 年）：41 週待產，心跳從 130 直直掉到 50，又直直回來",
+          "text": "1. 先看**形狀**：直直掉（V 形），不到 30 秒 → 不是 early，也不是 late\n2. 突然掉 → 只剩 **variable**\n3. 原因：什麼東西會「一壓就掉、一放就好」？→ **臍帶**\n4. 答案：**variable decelerations → cord compression**\n5. 臨床下一步：換姿勢、**內診排除臍帶脫垂**；一直來就考慮羊水灌注"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 111 年）：BPP 的處置，哪一個錯？",
+          "text": "1. 6 分＋羊水少 → 已經有慢性問題 → 生：對\n2. 6 分＋羊水正常、足月 → 沒有理由再等 → 生：對\n3. **4 分** → 很可能缺氧 → 還等到**隔天**？→ **錯**\n4. 2 分 → 幾乎確定缺氧 → 生：對\n5. 答案：得分 4 分隔日再評估"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：41 週引產，打 oxytocin 2 小時後，每次宮縮後心跳都慢慢往下掉",
+          "text": "1. 慢慢掉、在宮縮**之後** → **遲發性減速**，而且每次都有 → recurrent\n2. 看變異性：還有約 8 bpm → moderate → 所以是**第二類**，不是第三類\n3. 為什麼胎盤突然不夠？→ 數宮縮：**10 分鐘 7 次** → tachysystole → 沒時間補氧\n4. 處置：**停 oxytocin**、側躺、輸液、量血壓；還是太密 → terbutaline\n5. 20 分鐘後宮縮變 4 次、減速消失 → 繼續待產\n6. 如果沒改善，而且**線變平** → 變成**第三類** → 準備馬上生"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.20 p.390；Ch.24 p.452–459"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "考題 p.57、135"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊上原頁影像核對；題號為本篇重編。來源：甲、D 產前胎兒評估 23 題中的 21 題、乙、D 產程胎心音監測 10 題、甲、C 羊水調控 1 題。甲、D 另外兩題是無腦症認圖，放在產前遺傳診斷與胎兒超音波篇。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "NST 與宮縮壓力試驗（§NST）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：胎心無壓力試驗（non-stress test）20 分鐘檢查結果，有二次胎心加速大於基線胎心搏（baseline）15 bpm（beat per minute）以上，且持續 15 秒以上，可以判讀為：（A 正常反應（reactive） B 不正常反應（nonreactive） C 爭議性（equivocal） D 無法判讀（unsatisfactory））（FC 107 年）",
+          "text": "**答：(A)。** 20 分鐘、2 次、15 bpm、15 秒。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：35 歲孕婦，G2P1，妊娠 42 週，催生前接受 NST 檢查（nonstress test），結果如圖所示：其判讀為何？（提示：FM 為胎動）（A Early deceleration B Late deceleration C Reactive D Nonreactive）（FC 109 年）",
+          "text": "**答：(D)。** 有胎動，沒有加速。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：一位 31 歲孕婦，G3P2，妊娠 40 週，接受胎兒監視器檢查，結果如下圖。下列四者中最可能的檢查名稱與箭頭所指現象為何？（提示：F.M. 為胎動）（A nonstress test; acceleration B nipple stimulation test; early deceleration C contraction stress test; late deceleration D acoustic stimulation test; early deceleration）（FC 104 年）",
+          "text": "**答：(A)。** 沒有宮縮，心跳往上。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：承上題，下列四者中最可能的檢查結果為何？（A positive B negative C reactive D nonreactive）（FC 104 年）",
+          "text": "**答：(C)。** NST 用 reactive／nonreactive。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：一位 25 歲孕婦，G5P0AA4，妊娠 41 週，接受 OCT（oxytocin challenge test 催產素挑釁試驗），結果如下圖，此檢查屬於下列何者？（A nonstress test B nipple stimulation test C contraction stress test D Doppler flow velocity test）（FC 104 年）",
+          "text": "**答：(C)。** 用 oxytocin 引起宮縮，就是 CST。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：承上題，下列四者中最可能的檢查結果為何？（A positive B negative C equivocal-suspicious D unsatisfactory）（FC 104 年）",
+          "text": "**答：(B)。** 宮縮夠多，沒有遲發性減速 → 正常。"
+        },
+        {
+          "type": "heading",
+          "text": "生物物理評估（§生物物理評估）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：利用產前超音波評估胎兒狀況（fetal well-being），在日常門診十分普遍，除了估計胎兒大小及胎兒心跳外，常可利用生物物理指標（biophysical profile）進行有效監測，下列何項超音波指標不包括在 biophysical profile 內？（A 羊水量（amniotic fluid volume） B 胎兒呼吸運動（fetal breathing） C 臍帶血流變化（umbilical velocimetry） D 胎兒活動性（fetal movement）及胎兒張力（fetal tone））（FC 110 年）",
+          "text": "**答：(C)。** 五項沒有杜卜勒。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：30 歲女性，G1P0，妊娠 36 週，胎兒呼吸次數於 30 分鐘超音波監視下有五次，每次持續 30 秒以上，依胎兒生物生理計分法（biophysical profile），於胎兒呼吸分項下得分為何？（A 0 B 1 C 2 D 3）（FC 109 年）",
+          "text": "**答：(C)。** 達標就是 2 分。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：32 歲女性，G3P2，妊娠 32 週，超音波掃瞄下，羊水最大垂直徑只有 1 公分，依胎兒生物生理計分法（biophysical profile），於羊水量分項下得分為何？（A 3 B 2 C 1 D 0）（FC 110 年）",
+          "text": "**答：(D)。** ≤ 2 公分就是 0 分。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：胎兒生理評估（biophysical profile）包含無壓力測試（nonstress test）、胎兒呼吸（fetal breathing）、胎兒張力（fetal tone）、胎動（fetal movement）、羊水量（amnionic fluid volume）五項指標，下列敘述何者錯誤？（A 得分 6 分，且羊水量過少者建議生產 B 得分 6 分，羊水量正常且週數大於 36 週建議生產 C 得分 4 分，應該隔日再次評估，若小於等於 6 分建議生產 D 得分 2 分者建議生產）（FC 111 年）",
+          "text": "**答：(C)。** 4 分很可能缺氧，不能等到隔天。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：一位 38 歲孕婦妊娠 35 週產檢時發現有妊娠高血壓，做胎兒生理評估（fetal biophysical profile）檢查為 10 分，臨床上應如何處置？（A 繼續觀察，每週做一次胎兒生理評估檢查 B 繼續觀察，每天做一次胎兒生理評估檢查 C 準備催生引產（induction），避免早產及可能發生胎兒窘迫（fetal distress） D 安排當日剖腹生產，避免胎兒窘迫）（FC 111 年）",
+          "text": "**答：(A)。** 10 分 → 每週重做。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：36 歲 G2P1 孕婦，接受規律產前檢查，並無妊娠相關合併症，主訴已超過預產期 2 天，自覺胎動頻次稍為減少至門診求診。安排胎心搏監測呈現良好反應（reactive），無規律性子宮收縮；超音波檢查最大羊水池垂直深度（maximum vertical pocket depth）3.6 cm，預估胎兒體重 3,600 公克，陰道內診子宮頸未開，破水測試呈現陰性反應。此時的最適當處置為：（A 安排產前檢查門診追蹤觀察 B 安排住院引產 C 安排剖腹生產 D 給予抗生素治療）（FC 108 年）",
+          "text": "**答：(A)。** NST 和羊水都正常。"
+        },
+        {
+          "type": "heading",
+          "text": "羊水量（§羊水量）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：胎兒羊水（amnionic fluid）體積的調控除胎兒尿液（fetal urination）外，以下列何者最多？（A 胎兒吞嚥（fetal swallowing） B 胎兒肺部分泌（fetal lung fluid secretion） C 胎盤表面經膜內胎兒血管流入（intramembranous flow across fetal vessels on the placental surface） D 母體循環經羊膜流入（transmembranous flow across amnionic membrane））（FC 111 年）",
+          "text": "**答：一律給分。** 吞嚥 750 mL（出）、肺 350 mL（進），題目沒說清楚是哪一種。"
+        },
+        {
+          "type": "heading",
+          "text": "杜卜勒超音波（§杜卜勒超音波）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：22 歲孕婦，G4P1SA2，妊娠 32 週，接受杜卜勒（Doppler）超音波檢查，結果如圖所示，檢查名稱為何？（A 臍動脈血流杜卜勒超音波 B 胎兒下腔靜脈血流杜卜勒超音波 C 胎兒中大腦動脈血流杜卜勒超音波 D 胎兒下行主動脈血流杜卜勒超音波）（FC 113 年）",
+          "text": "**答：(C)。** 在頭骨裡面。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：關於以超音波杜卜勒（Doppler）檢查足月胎兒臍動脈的血流速度測量（umbilical artery Doppler velocimetry）之敘述，下列何者屬正常？（A 臍動脈的血流速度測量收縮－舒張值比率（systolic-diastolic [S/D] ratio）大於該妊娠週數之 95th percentile B 臍動脈的血流速度測量收縮－舒張值比率（systolic-diastolic [S/D] ratio）小於 3 C 臍動脈的血流速度測量顯示終端血管舒張時血流消失（absent end-diastolic flow） D 臍動脈的血流速度測量顯示終端血管舒張時血流逆行（reversed end-diastolic flow））（FC 111 年）",
+          "text": "**答：(B)。** 30 週後 < 3。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：27 歲女性，G2P1，妊娠 40 週，胎兒超音波臍動脈血流速度波形縮舒比（systolic-diastolic ratio, S/D ratio），下列何者為正常？（A 2 B 6 C 8 D 10）（FC 106 年）",
+          "text": "**答：(A)。** 足月約 2。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：21 歲孕婦，G1P0，妊娠 38 週，接受杜卜勒超音波檢查，結果如圖所示，其檢查名稱為下列何者？（A 臍動脈血流速度波形 B 胎兒上行主動脈血流速度波形 C 胎兒主動脈彎血流速度波形 D 胎兒降主動脈血流速度波形）（FC 105 年）",
+          "text": "**答：(A)。** 取樣點在一團紅藍交錯的臍帶上。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：承上題，S/D ratio 為 2.5，檢查結果為何？（A absent end diastolic velocity B reversed end diastolic velocity C non-reactive D normal）（FC 105 年）",
+          "text": "**答：(D)。** < 3，而且舒張期有血流。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：24 歲孕婦，G3P0，妊娠 38 週，接受胎兒杜卜勒超音波檢查，結果如圖所示，檢查名稱為何？（A 臍動脈血流速度波形 B 臍靜脈血流速度波形 C 胎兒中大腦動脈血流速度波形 D 胎兒下行主動脈血流速度波形）（FC 109 年）",
+          "text": "**答：(A)。** 一跳一跳 → 動脈。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：承上題，最可能的檢查結果為下列何者？（A Absence of end-diastolic velocity B Reversed end-diastolic velocity C Positive D Negative）（FC 109 年）",
+          "text": "**答：(B)。** 波形掉到基準線下面。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：37 歲孕婦，G1P0，妊娠 36 週，血壓 180/110 mmHg，接受下列超音波檢查，如圖所示。則該檢查是：（A 臍動脈血流速度波形 B 臍靜脈血流速度波形 C 胎心音加壓性試驗 D 胎動檢查）（FC 107 年）",
+          "text": "**答：(A)。** 有收縮、舒張的山。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：承上題，正確的判讀為下列何者？（A 胎兒腦波反應 B 胎兒睡眠反應 C 胎兒正常 D 胎兒窘迫）（FC 107 年）",
+          "text": "**答：(D)。** 舒張末期倒流。"
+        },
+        {
+          "type": "heading",
+          "text": "胎心音判讀（§胎心音判讀）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：許多可能造成胎兒心搏過速（tachycardia）的原因中，最常見的為下列何者？（A 藥物造成（drug-induced） B 甲狀腺風暴（thyroid storm） C 母親發燒（maternal fever） D 胎兒心律不整（fetal cardiac arrhythmia））（FC 113 年）",
+          "text": "**答：(C)。** 先量媽媽的體溫。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：33 歲孕婦，G2P0SA1，妊娠 40 週，入院待產中接受胎兒監視器檢查，結果如圖所示，其判讀為何？（A early deceleration B late deceleration C variable decelerations D sinusoid pattern）（FC 107 年）",
+          "text": "**答：(B)。** 谷底在宮縮山頂之後。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q25：承上題，下列四者中最可能的臨床意義為何？（A Cord compression B Head compression C Utero-placental insufficiency D Respiration）（FC 107 年）",
+          "text": "**答：(C)。** Late → 胎盤。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q26：32 歲孕婦，G5P4，妊娠 41 週，待產中接受胎兒監視器檢查，結果如下圖：其判讀為何？（A early deceleration B late deceleration C variable decelerations D sinusoid pattern）（FC 105 年）",
+          "text": "**答：(C)。** 尖尖的 V。圖見上方。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q27：承上題，下列四者中最可能之臨床意義為何？（A cord compression B head compression C utero-placental insufficiency D respiration）（FC 105 年）",
+          "text": "**答：(A)。** Variable → 臍帶。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q28：下列何者為最常造成胎兒心跳呈現變異型減速（variable decelerations）的硬脊膜外麻醉原因？（A 胎兒缺氧 B 胎兒酸血症 C 臍帶受壓迫（cord compression） D 胎頭受壓迫（head compression））（FC 106 年）",
+          "text": "**答：(C)。** 看到 variable 就想臍帶。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q29：胎兒監視器可協助臨床醫師追蹤及觀察胎兒心跳（fetal heart rate pattern）與母親子宮收縮（uterine contraction）的狀況。當臨床上發現胎兒心跳呈現正弦波狀（sinusoidal fetal heart rate）時，最可能與下列何種臨床情況有關係？（A 母親有發燒的情形 B 母親有貧血的情形 C 胎兒有貧血的情形 D 胎頭受到壓迫）（FC 104 年）",
+          "text": "**答：(C)。** 胎兒嚴重貧血。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q30：39 歲孕婦，G3P1，妊娠 38 週，入院待產中接受胎兒監視器檢查，結果如下圖：其判讀為何？（A early deceleration B variable decelerations C late deceleration D sinusoid pattern）（FC 103 年）",
+          "text": "**答：(D)。** 規則的小波浪。FC 書上這題的選項代號印錯位，這裡已改回四個選項。圖見上方。"
+        },
+        {
+          "type": "heading",
+          "text": "三類與處置（§胎心音三類）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q31：下列何者不屬於待產時的胎心音監測分類 category III-abnormal？（A marked baseline variability B sinusoidal pattern C recurrent late decelerations D recurrent variable decelerations）（FC 113 年）",
+          "text": "**答：(A)。** 屬於第二類。C、D 要加上變異性消失才算第三類。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q32：根據 2013 年美國婦產科醫學會（ACOG）的建議，將胎心音監測準則依嚴重程度分為三級，下列何者不是第三級胎心音（category III）異常？（A 早發性心搏減速（early variable deceleration）及心搏間變異消失（absent baseline fetal heart rate variability） B 反覆的變異性心搏減速（recurrent variable deceleration）及心搏間變異消失（absent baseline fetal heart rate variability） C 反覆的遲發性心搏減速（recurrent late deceleration）及心搏間變異消失（absent baseline fetal heart rate variability） D 正弦曲線胎心率（sinusoidal fetal heart rate））（FC 107 年）",
+          "text": "**答：(A)。** 早發性減速不在第三類的條件裡。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "20 分鐘 2 次加速",
+              "**Reactive NST**"
+            ],
+            [
+              "下排有規則宮縮，心跳不掉",
+              "**CST negative（正常）**"
+            ],
+            [
+              "≥ 50% 宮縮後遲發性減速",
+              "**CST positive**"
+            ],
+            [
+              "BPP 五項",
+              "**NST、呼吸、胎動、張力、羊水**"
+            ],
+            [
+              "BPP 4 分、34 週",
+              "**生**"
+            ],
+            [
+              "DVP < 2 或 AFI < 5",
+              "**羊水過少**"
+            ],
+            [
+              "AFI ≥ 25",
+              "**羊水過多** → 驗糖尿病、看胎兒會不會吞"
+            ],
+            [
+              "足月 S/D 約 2",
+              "**正常**"
+            ],
+            [
+              "杜卜勒波形掉到線下",
+              "**REDF → 胎兒窘迫**"
+            ],
+            [
+              "MCA 流速快",
+              "**胎兒貧血**"
+            ],
+            [
+              "減速像照鏡子",
+              "**Early → 頭**"
+            ],
+            [
+              "減速晚一拍",
+              "**Late → 胎盤**"
+            ],
+            [
+              "V 形突然掉",
+              "**Variable → 臍帶**"
+            ],
+            [
+              "正弦波",
+              "**胎兒嚴重貧血 → 第三類**"
+            ],
+            [
+              "胎兒心跳 180",
+              "**先量媽媽體溫**"
+            ],
+            [
+              "變異性消失＋反覆減速",
+              "**第三類 → 復甦，沒改善就生**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

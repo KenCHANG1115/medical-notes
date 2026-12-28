@@ -571,6 +571,62 @@
    ]
   },
   {
+   "id": "ob-genetics-ultrasound-fc29",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "36 歲孕婦，G5P2SA1AA1，妊娠 16 週，接受超音波檢查，結果如圖所示：則胎兒異常器官名稱與特徵（sign）為何？",
+   "options": [
+    "head，frog sign",
+    "cerebellum，banana sign",
+    "pons，lemon sign",
+    "ventricle，keyhole sign"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。要彎彎的小腦。",
+    "錯。Lemon 是額骨。",
+    "錯。Keyhole 是膀胱。"
+   ],
+   "explain": "考點：兩個眼眶上面沒有頭骨。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-110-56.jpg",
+     "cap": "題目附圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-genetics-ultrasound-fc30",
+   "type": "single",
+   "tag": "超音波認圖（一）",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "承上題，最可能的診斷為下列何者？",
+   "options": [
+    "Down syndrome",
+    "trisomy 18",
+    "trisomy 13",
+    "anencephaly"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：frog sign → 無腦症。",
+   "img": [
+    {
+     "src": "figures/ob-genetics-ultrasound/fc-110-56.jpg",
+     "cap": "承上題的圖"
+    }
+   ]
+  },
+  {
    "id": "ob-genetics-ultrasound-fc25",
    "type": "single",
    "tag": "超音波認圖（二）",
