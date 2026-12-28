@@ -1519,6 +1519,17 @@
    }
   },
   {
+   "id": "ob-prenatal-care",
+   "note": "ob-prenatal-care",
+   "title": "Prenatal Care：產檢",
+   "counts": {
+    "fc": 15,
+    "single": 24,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",
