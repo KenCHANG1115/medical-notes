@@ -1,0 +1,765 @@
+{
+ "id": "ob-hypertension",
+ "note": "ob-hypertension",
+ "title": "Hypertension in Pregnancy：妊娠高血壓、子癇前症與子癇症",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-hypertension-fc1",
+   "type": "single",
+   "tag": "分類與診斷",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "下列何者不是重度子癇前症（preeclampsia）的症狀？",
+   "options": [
+    "血壓＞160/110 mmHg",
+    "24 小時尿液中尿蛋白 100 mg",
+    "肝功能異常",
+    "胎兒生長遲滯（fetal growth restriction）"
+   ],
+   "answer": 1,
+   "why": [
+    "是。嚴重高血壓。",
+    "**不是（本題答案）**。< 300 mg 算正常。",
+    "是。",
+    "是。病重時會看到。"
+   ],
+   "explain": "考點：蛋白尿 ≥ 300 mg／24 小時。"
+  },
+  {
+   "id": "ob-hypertension-fc2",
+   "type": "single",
+   "tag": "分類與診斷",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "下列何者非子癇前症（pre-eclampsia）典型的臨床徵候？",
+   "options": [
+    "妊娠高血壓",
+    "蛋白尿",
+    "血糖上升",
+    "下肢水腫"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。那是妊娠糖尿病。",
+    "是。常見但不算診斷標準。"
+   ],
+   "explain": "考點：血壓、蛋白尿、水腫。"
+  },
+  {
+   "id": "ob-hypertension-fc3",
+   "type": "single",
+   "tag": "分類與診斷",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "一位 35 歲懷孕 28 週婦女，因血壓過高至急診就診，經評估後懷疑是子癇前症（pre-eclampsia）。下列何者不是此病之臨床表現？",
+   "options": [
+    "高血壓（hypertension）",
+    "蛋白尿（proteinuria）",
+    "寡尿（oliguria）",
+    "癲癇（seizure）"
+   ],
+   "answer": 3,
+   "why": [
+    "是。",
+    "是。",
+    "是。",
+    "**不是（本題答案）**。抽搐就叫子癇症。"
+   ],
+   "explain": "考點：子癇前症＋抽搐 = 子癇症。"
+  },
+  {
+   "id": "ob-hypertension-fc4",
+   "type": "single",
+   "tag": "分類與診斷",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "一位 39 歲的初產婦，目前妊娠 39 週，懷孕過程中的血壓都介於 100~120/60~70 mmHg 之間。今天產檢時發現血壓 150/100 mmHg，但並無合併頭痛，視覺模糊，噁心，嘔吐或腹痛的情形。這位產婦來到產房之後血壓再測量為 160/90 mmHg，血比容（hematocrit）為 34.0%，血小板數 160,000/mL，肝功能指數 GOT：22，GPT：15，尿液檢查並無蛋白尿情形，胎兒監視器並未發現胎兒窘迫的情況。這位產婦最可能符合下列那個診斷？",
+   "options": [
+    "子癇前症（preeclampsia）",
+    "慢性高血壓（chronic hypertension）",
+    "慢性高血壓合併子癇前症（chronic hypertension with superimposed）",
+    "妊娠高血壓（gestational hypertension）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。沒有蛋白尿或器官受傷。",
+    "錯。之前血壓正常。",
+    "錯。之前血壓正常。",
+    "**正確**。"
+   ],
+   "explain": "考點：只有血壓高 → 妊娠高血壓。"
+  },
+  {
+   "id": "ob-hypertension-fc5",
+   "type": "single",
+   "tag": "為什麼會發生",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "嚴重子癇前症孕婦相較於正常孕婦，下列何者不是其特點？",
+   "options": [
+    "高血容量（hypervolemia）",
+    "血液濃縮（hemoconcentration）",
+    "血管收縮（vasospasm）",
+    "血管內皮損傷（endothelial damage）"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。血漿漏掉，血量變少。",
+    "是。",
+    "是。",
+    "是。源頭。"
+   ],
+   "explain": "考點：低血容量、血液濃縮。"
+  },
+  {
+   "id": "ob-hypertension-fc6",
+   "type": "single",
+   "tag": "為什麼會發生",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "子癇前症症候群的疾病特徵為系統性血管內皮損傷，其後續變化不包括下列何者？",
+   "options": [
+    "血管痙攣",
+    "血漿外洩",
+    "血栓性病變",
+    "充血性病變"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**不會（本題答案）**。"
+   ],
+   "explain": "考點：痙攣、外漏、血栓。"
+  },
+  {
+   "id": "ob-hypertension-fc7",
+   "type": "single",
+   "tag": "HELLP 症候群",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "下列何者不是孕婦發生 HELLP 症候群的典型表現？",
+   "options": [
+    "溶血性貧血（hemolytic anemia）",
+    "肝功能異常",
+    "低血小板數",
+    "高血糖"
+   ],
+   "answer": 3,
+   "why": [
+    "是。H。",
+    "是。EL。",
+    "是。LP。",
+    "**不是（本題答案）**。"
+   ],
+   "explain": "考點：HELLP 三個字母。"
+  },
+  {
+   "id": "ob-hypertension-fc8",
+   "type": "single",
+   "tag": "什麼時候生",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "孕婦妊娠 30 週發生重度子癇前症，依病情因素必須終止繼續懷孕時，通常會給與孕婦肌肉注射類固醇而延後 48 小時生產，但如發生下列何種情形時，則建議立即生產？",
+   "options": [
+    "無法控制的高血壓急症",
+    "早期破水",
+    "羊水過少",
+    "肝功能高於正常值上限的兩倍"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。等下去會腦出血。",
+    "錯。可以等 48 小時。",
+    "錯。可以等 48 小時。",
+    "錯。可以先觀察。"
+   ],
+   "explain": "考點：壓不下來的血壓 → 不等。"
+  },
+  {
+   "id": "ob-hypertension-fc9",
+   "type": "single",
+   "tag": "什麼時候生",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "32 歲 G1P0 孕婦，妊娠 29 週被診斷為子癇前症（preeclampsia），現妊娠 35 週主訴近 3 天來常感頭暈前來求診。理學檢查，血壓 172/116 mmHg，體重較兩週前增加 3 kg，尿蛋白 3+；超音波檢查預估胎兒體重 1,900 公克，有不規則子宮收縮。此時的最佳處置為：",
+   "options": [
+    "積極治療高血壓並安排門診追蹤",
+    "積極進行胎兒健康評估並安排門診追蹤",
+    "同時治療高血壓及進行胎兒健康評估並安排門診追蹤",
+    "建議立即住院接受治療"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。不能門診追蹤。",
+    "錯。不能門診追蹤。",
+    "錯。不能門診追蹤。",
+    "**正確**。"
+   ],
+   "explain": "考點：≥ 160/110 → 住院；≥ 34 週 → 生。"
+  },
+  {
+   "id": "ob-hypertension-fc10",
+   "type": "single",
+   "tag": "什麼時候生",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "34 歲 G2P1 孕婦，妊娠 25 週被診斷為子癇前症（preeclampsia），現妊娠 31 週主訴近 3 天來常感呼吸急促（shortness of breath），且無法平躺，經基層診所轉診至醫院急診。理學檢查血壓 158/96 mmHg，體重較 2 週前增加 4 kg，尿蛋白 4+。此時的最優先處置為：",
+   "options": [
+    "胸部聽診及胸部 X 光（chest X-ray）檢查",
+    "給予安胎治療",
+    "給予利尿劑治療",
+    "安排剖腹生產"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。先確定原因。",
+    "錯。會更喘。",
+    "錯。還沒確定是肺水腫。",
+    "錯。先穩定媽媽。"
+   ],
+   "explain": "考點：喘＋不能平躺 → 找肺水腫。"
+  },
+  {
+   "id": "ob-hypertension-fc11",
+   "type": "single",
+   "tag": "什麼時候生",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "妊娠合併肺水腫（pulmonary edema complicating pregnancy）是懷孕期間相當危急的併發症。下列何者不是發生妊娠合併肺水腫的危險因子？",
+   "options": [
+    "妊娠糖尿病（gestational diabetes mellitus）",
+    "子癇前症（preeclampsia）",
+    "敗血症（sepsis syndrome）",
+    "子宮收縮抑制劑（beta-mimetics tocolytic agents）"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。",
+    "是。血管會漏。",
+    "是。血管會漏。",
+    "是。水分留在體內。"
+   ],
+   "explain": "考點：β2 安胎藥、敗血症、子癇前症。"
+  },
+  {
+   "id": "ob-hypertension-fc12",
+   "type": "single",
+   "tag": "硫酸鎂與子癇症",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "一位診斷為嚴重型子癇前症的孕婦採用硫酸鎂（magnesium sulfate）溶液預防痙攣，其肝功能異常（較正常值上升 3 倍），腎功能正常且尿量每小時多達 50 毫升，下列處置何者最適當？",
+   "options": [
+    "初始劑量（loading dose）4 克應減半",
+    "維持劑量（maintenance dose）每小時 2 克應減半",
+    "使用至生產後 24 小時後停止",
+    "鎂離子在治療濃度下具心毒性"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。起始劑量從不減。",
+    "錯。腎功能正常就不減。",
+    "**正確**。",
+    "錯。濃度很高才會。"
+   ],
+   "explain": "考點：鎂走腎臟，看腎功能。"
+  },
+  {
+   "id": "ob-hypertension-fc13",
+   "type": "single",
+   "tag": "硫酸鎂與子癇症",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "27 歲 G1P0 懷孕 38 週孕婦，因下腹部疼痛合併子宮收縮前來求診，到院時血壓 160/110 mmHg，尿蛋白 4+，血清穀草轉氨 AST 308 U/L，血小板數 60,000/uL，經診斷為重度子癇前症。醫師建議此位孕婦住院並給予硫酸鎂（magnesium sulfate, MgSO4）治療。對此一疾病，給予硫酸鎂處方的主要目的是：",
+   "options": [
+    "預防痙攣",
+    "控制高血壓",
+    "抑制子宮收縮",
+    "保護胎兒中樞神經"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。它不是降壓藥。",
+    "錯。",
+    "錯。38 週不需要。"
+   ],
+   "explain": "考點：硫酸鎂 = 防抽搐。"
+  },
+  {
+   "id": "ob-hypertension-fc14",
+   "type": "single",
+   "tag": "硫酸鎂與子癇症",
+   "sec": 5,
+   "source": "FC 103 年",
+   "stem": "臨床上，常給予子癇前症的患者硫酸鎂（MgSO4）來預防抽搐（seizure attack）。此時血液中最適當的鎂離子治療濃度為多少 mEq/L？",
+   "options": [
+    "2~3.9 mEq/L",
+    "4~7 mEq/L",
+    "7.1~10 mEq/L",
+    "大於 10 mEq/L"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。太低，沒有效。",
+    "**正確**。",
+    "錯。快要中毒。",
+    "錯。反射消失、呼吸變弱。"
+   ],
+   "explain": "考點：4–7 mEq/L = 4.8–8.4 mg/dL。"
+  },
+  {
+   "id": "ob-hypertension-fc15",
+   "type": "single",
+   "tag": "降血壓藥與慢性高血壓",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "懷孕期間的高血壓用藥最不建議使用下列何者？",
+   "options": [
+    "腎上腺素受體阻斷劑（adrenergic-receptor blocking agents）",
+    "血管擴張劑（vasodilators）",
+    "鈣離子通道阻斷劑（calcium-channel blocking agents）",
+    "血管張力素轉化抑制劑（angiotensin-converting enzyme inhibitors）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。Labetalol 可以用。",
+    "錯。Hydralazine 可以用。",
+    "錯。Nifedipine 可以用。",
+    "**正確**。"
+   ],
+   "explain": "考點：ACEI、ARB 傷胎兒腎臟。"
+  },
+  {
+   "id": "ob-hypertension-fc16",
+   "type": "single",
+   "tag": "降血壓藥與慢性高血壓",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "關於慢性高血壓孕婦併發子癇前症（pre-eclampsia），下列敘述何者錯誤？",
+   "options": [
+    "在有慢性高血壓的孕婦中，大約有 20~30% 的孕婦會發生子癇前症",
+    "慢性高血壓孕婦併發子癇前症的週數，約有 50% 發生在 37 週之前",
+    "有慢性高血壓的孕婦之前血壓能控制在 130/85 mmHg 左右，若近期血壓使用先前藥物仍然不能控制在 140/90 mmHg 以下時，建議安排生產",
+    "若有慢性高血壓的孕婦在懷孕前沒有腎臟疾病，懷孕後肌酸酐（creatinine）若大於 1.1 mg/dL 則可診斷為子癇前症"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。先調藥。",
+    "正確。"
+   ],
+   "explain": "考點：血壓變差先調藥、找併發的子癇前症。"
+  },
+  {
+   "id": "ob-hypertension-fc17",
+   "type": "single",
+   "tag": "降血壓藥與慢性高血壓",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "有關子癇前症（preeclampsia），下列敘述何者錯誤？",
+   "options": [
+    "過去血壓正常的婦女，懷孕 20 週後收縮壓高於 140 mmHg 或舒張壓高於 90 mmHg 且合併有蛋白尿，即可診斷為 preeclampsia",
+    "preeclampsia 會增加腦出血（cerebral hemorrhage）、肺水腫（pulmonary edema）及凝血功能異常（coagulopathy）的危險。當收縮壓高於 160 mmHg 時就應積極控制血壓預防腦出血",
+    "magnesium sulfate 常用於預防 seizure 的發生，在插管全身麻醉使用非去極化肌肉鬆弛劑（如：rocuronium）應減少其劑量",
+    "生產後可以照一般常規使用 methylergonovine 來促進子宮收縮"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。會加強肌肉鬆弛。",
+    "**錯誤（本題答案）**。血壓會飆高。"
+   ],
+   "explain": "考點：高血壓不用 methylergonovine。"
+  },
+  {
+   "id": "ob-hypertension-n01",
+   "type": "single",
+   "tag": "分類與診斷",
+   "sec": 1,
+   "source": "自編",
+   "stem": "29 週，血壓 148/96，沒有蛋白尿，血小板 8 萬。診斷？",
+   "options": [
+    "子癇前症，有嚴重表徵",
+    "妊娠高血壓",
+    "慢性高血壓",
+    "正常懷孕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血小板 < 10 萬就算。",
+    "錯。已經有器官受傷。",
+    "錯。20 週前沒有高。",
+    "錯。"
+   ],
+   "explain": "考點：沒有蛋白尿也能診斷。"
+  },
+  {
+   "id": "ob-hypertension-n02",
+   "type": "single",
+   "tag": "為什麼會發生",
+   "sec": 2,
+   "source": "自編",
+   "stem": "這張圖右邊的血管，代表什麼問題？",
+   "options": [
+    "滋養細胞侵入不足，螺旋動脈沒打開",
+    "胎盤長太深",
+    "臍動脈逆流",
+    "子宮肌瘤壓迫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。所以胎盤缺血。",
+    "錯。那是植入性胎盤。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：第一階段是胎盤的問題。",
+   "img": [
+    {
+     "src": "figures/ob-hypertension/w40-3.jpg",
+     "cap": "Williams Fig. 40-3"
+    }
+   ]
+  },
+  {
+   "id": "ob-hypertension-n03",
+   "type": "single",
+   "tag": "HELLP 症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "35 週，右上腹痛、想吐。血壓 138/88，血小板 5.5 萬，AST 320，LDH 高，血糖 95，凝血正常。最可能？",
+   "options": [
+    "HELLP",
+    "急性妊娠脂肪肝",
+    "急性膽囊炎",
+    "妊娠膽汁鬱積"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血壓不一定很高。",
+    "錯。血糖、凝血會不正常。",
+    "錯。不會血小板低、溶血。",
+    "錯。主要是癢。"
+   ],
+   "explain": "考點：右上腹痛要驗血小板。"
+  },
+  {
+   "id": "ob-hypertension-n04",
+   "type": "single",
+   "tag": "HELLP 症候群",
+   "sec": 3,
+   "source": "自編",
+   "stem": "HELLP 病人給類固醇，主要目的是？",
+   "options": [
+    "幫胎兒肺成熟",
+    "讓血小板回升",
+    "停止溶血",
+    "降低血壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。試驗證明沒有效。",
+    "錯。",
+    "錯。還會升高。"
+   ],
+   "explain": "考點：類固醇不治療 HELLP。"
+  },
+  {
+   "id": "ob-hypertension-n05",
+   "type": "single",
+   "tag": "什麼時候生",
+   "sec": 4,
+   "source": "自編",
+   "stem": "33 週重度子癇前症，發現胎兒生長遲滯、羊水偏少，血壓控制得住，沒有症狀。最適當？",
+   "options": [
+    "打類固醇，等 48 小時再生",
+    "立刻剖腹產",
+    "出院，每週追蹤",
+    "等到 37 週"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有急迫狀況。",
+    "錯。有嚴重表徵要住院。",
+    "錯。最晚到 34 週。"
+   ],
+   "explain": "考點：生長遲滯、羊水少 → 可以等類固醇。"
+  },
+  {
+   "id": "ob-hypertension-n06",
+   "type": "single",
+   "tag": "硫酸鎂與子癇症",
+   "sec": 5,
+   "source": "自編",
+   "stem": "硫酸鎂滴注中，膝反射消失，呼吸每分鐘 8 次。下一步？",
+   "options": [
+    "停藥，給 calcium gluconate",
+    "減慢滴速，繼續觀察",
+    "給 diazepam",
+    "給 furosemide"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。準備插管。",
+    "錯。已經中毒。",
+    "錯。呼吸更差。",
+    "錯。來不及。"
+   ],
+   "explain": "考點：鎂中毒的解藥是鈣。"
+  },
+  {
+   "id": "ob-hypertension-n07",
+   "type": "single",
+   "tag": "硫酸鎂與子癇症",
+   "sec": 5,
+   "source": "自編",
+   "stem": "子癇症發作後，胎心音如圖。最適當？",
+   "options": [
+    "先穩定媽媽，繼續觀察",
+    "立刻緊急剖腹",
+    "用真空吸引",
+    "給 oxytocin"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。多在 10 分鐘內恢復。",
+    "錯。媽媽還不穩。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：抽搐後心跳慢，多半會回來。",
+   "img": [
+    {
+     "src": "figures/ob-hypertension/w41-5.jpg",
+     "cap": "Williams Fig. 41-5"
+    }
+   ]
+  },
+  {
+   "id": "ob-hypertension-n08",
+   "type": "single",
+   "tag": "降血壓藥與慢性高血壓",
+   "sec": 6,
+   "source": "自編",
+   "stem": "氣喘病人，36 週，血壓 176/114。最不適合？",
+   "options": [
+    "Labetalol",
+    "Hydralazine",
+    "Nifedipine 口服",
+    "硫酸鎂"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適合**。會引發氣喘。",
+    "可以。",
+    "可以。",
+    "可以。用來防抽搐。"
+   ],
+   "explain": "考點：labetalol 有 β 阻斷。"
+  },
+  {
+   "id": "ob-hypertension-n09",
+   "type": "single",
+   "tag": "降血壓藥與慢性高血壓",
+   "sec": 6,
+   "source": "自編",
+   "stem": "慢性高血壓，懷孕 10 週，沒吃藥，血壓多次 146/94。依現在的建議？",
+   "options": [
+    "開始用 labetalol 或 nifedipine",
+    "到 160/110 再治療",
+    "用 ACEI",
+    "建議終止懷孕"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。門檻是 140/90。",
+    "錯。這是以前的做法。",
+    "錯。傷胎兒。",
+    "錯。"
+   ],
+   "explain": "考點：CHAP 試驗後改成 140/90。"
+  },
+  {
+   "id": "ob-hypertension-n10",
+   "type": "single",
+   "tag": "預防與產後",
+   "sec": 7,
+   "source": "自編",
+   "stem": "哪位最應該吃低劑量阿斯匹靈？",
+   "options": [
+    "慢性高血壓，懷孕 12 週",
+    "25 歲第二胎，沒有病史",
+    "34 週剛診斷子癇前症",
+    "36 週妊娠高血壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。高風險有一項就吃。",
+    "錯。沒有危險因子。",
+    "錯。已經發病，沒有用。",
+    "錯。太晚。"
+   ],
+   "explain": "考點：12–28 週開始，16 週前最好。"
+  },
+  {
+   "id": "ob-hypertension-c01",
+   "type": "case",
+   "tag": "什麼時候生",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：頭痛的孕婦",
+   "stem": "34 歲，第一胎，35 週。頭痛兩天、看東西有閃光。血壓 172/112，尿蛋白 3+。沒有氣喘。",
+   "steps": [
+    {
+     "stem": "診斷？",
+     "options": [
+      "子癇前症，有嚴重表徵",
+      "妊娠高血壓",
+      "偏頭痛",
+      "慢性高血壓"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。血壓和症狀都符合。",
+      "錯。有蛋白尿和症狀。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "頭痛、閃光是快要抽搐的警訊。"
+    },
+    {
+     "stem": "先給哪兩種藥？",
+     "options": [
+      "硫酸鎂＋labetalol",
+      "Furosemide＋ACEI",
+      "阿斯匹靈＋類固醇",
+      "只給止痛藥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "防抽搐＋防腦出血。"
+    },
+    {
+     "stem": "肌酸酐 1.6 mg/dL。硫酸鎂怎麼給？",
+     "options": [
+      "第一劑照給，維持劑量減少",
+      "第一劑減半，維持不變",
+      "不能用",
+      "全部照常，不用監測"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。並追蹤濃度。",
+      "錯。剛好相反。",
+      "錯。可以用。",
+      "錯。會中毒。"
+     ],
+     "explain": "鎂從腎臟排出。"
+    },
+    {
+     "stem": "血壓降到 150/95，胎心音正常。接著？",
+     "options": [
+      "催生",
+      "等到 37 週",
+      "出院",
+      "一律剖腹"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。已超過 34 週。",
+      "錯。有嚴重表徵。",
+      "錯。",
+      "錯。沒有產科理由。"
+     ],
+     "explain": "根治是生產。"
+    }
+   ]
+  },
+  {
+   "id": "ob-hypertension-f01",
+   "type": "flash",
+   "tag": "分類與診斷",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "嚴重表徵的六項？",
+   "back": "**血壓 160/110、血小板、腎、肝、肺水腫、腦和眼**。"
+  },
+  {
+   "id": "ob-hypertension-f02",
+   "type": "flash",
+   "tag": "為什麼會發生",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "內皮受傷的三個後果？",
+   "back": "**痙攣、外漏、血栓**。"
+  },
+  {
+   "id": "ob-hypertension-f03",
+   "type": "flash",
+   "tag": "HELLP 症候群",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "HELLP 和脂肪肝怎麼分？",
+   "back": "脂肪肝：**低血糖、凝血壞掉**。"
+  },
+  {
+   "id": "ob-hypertension-f04",
+   "type": "flash",
+   "tag": "什麼時候生",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "沒有／有嚴重表徵，幾週生？",
+   "back": "**37 週／34 週**。"
+  },
+  {
+   "id": "ob-hypertension-f05",
+   "type": "flash",
+   "tag": "硫酸鎂與子癇症",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "硫酸鎂劑量？",
+   "back": "**4–6 g，再每小時 2 g，到產後 24 小時**。"
+  },
+  {
+   "id": "ob-hypertension-f06",
+   "type": "flash",
+   "tag": "硫酸鎂與子癇症",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "鎂中毒第一個警訊？",
+   "back": "**膝反射消失**。"
+  },
+  {
+   "id": "ob-hypertension-f07",
+   "type": "flash",
+   "tag": "降血壓藥與慢性高血壓",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "急性降壓三個藥？",
+   "back": "**Labetalol、hydralazine、口服 nifedipine**。"
+  },
+  {
+   "id": "ob-hypertension-f08",
+   "type": "flash",
+   "tag": "預防與產後",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "阿斯匹靈什麼時候開始？",
+   "back": "**12–28 週，最好 16 週前**。"
+  }
+ ]
+}

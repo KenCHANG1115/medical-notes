@@ -1585,6 +1585,17 @@
    }
   },
   {
+   "id": "ob-hypertension",
+   "note": "ob-hypertension",
+   "title": "Hypertension in Pregnancy：妊娠高血壓、子癇前症與子癇症",
+   "counts": {
+    "fc": 17,
+    "single": 27,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",
