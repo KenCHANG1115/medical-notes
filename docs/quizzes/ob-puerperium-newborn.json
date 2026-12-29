@@ -1,0 +1,651 @@
+{
+ "id": "ob-puerperium-newborn",
+ "note": "ob-puerperium-newborn",
+ "title": "Puerperium, Lactation & Newborn：產褥期、哺乳與新生兒",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-puerperium-newborn-fc1",
+   "type": "single",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "產後噴乳反射（milk ejection）是因何者引起？",
+   "options": [
+    "泌乳素（prolactin）",
+    "催產素（oxytocin）",
+    "前列腺素（prostaglandin）",
+    "多巴胺（dopamine）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。這是製造奶水。",
+    "**正確**。",
+    "錯。",
+    "錯。會抑制泌乳素。"
+   ],
+   "explain": "考點：prolactin 製造、oxytocin 噴出。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc2",
+   "type": "single",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "母乳缺乏下列何種維他命？",
+   "options": [
+    "Vit.A",
+    "Vit.D",
+    "Vit.E",
+    "Vit.K"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "偏少，但不是最缺。",
+    "錯。",
+    "**正確**。幾乎沒有。"
+   ],
+   "explain": "考點：出生後打維生素 K。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc3",
+   "type": "single",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "下列何者並非產後哺乳之禁忌症？",
+   "options": [
+    "產婦正在接受化學治療",
+    "B",
+    "型肝炎病毒（hepatitis C virus）感染 C 人類免疫缺陷病毒（human immunodeficiency virus）感染",
+    "未治療之開放性肺結核菌（pulmonary tuberculosis）感染"
+   ],
+   "answer": 1,
+   "why": [
+    "是禁忌。",
+    "**不是禁忌（本題答案）**。",
+    "考試當作禁忌。",
+    "是禁忌。"
+   ],
+   "explain": "考點：C 肝可以餵。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc4",
+   "type": "single",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "下列何種疾病最不適合哺餵母乳？",
+   "options": [
+    "B 型肝炎",
+    "巨細胞病毒感染",
+    "愛滋病",
+    "生殖器皰疹"
+   ],
+   "answer": 2,
+   "why": [
+    "可以餵。寶寶打 HBIG 和疫苗。",
+    "足月兒可以餵。",
+    "**正確**。",
+    "可以餵。乳房上有才不行。"
+   ],
+   "explain": "考點：HIV 會經母乳傳染。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc5",
+   "type": "single",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "有關產褥熱（puerperal fever）的敘述，下列何者錯誤？",
+   "options": [
+    "定義為產後體溫超過攝氏 38 度",
+    "自然生產產後第一天發生的產褥熱，原因超過一半為骨盆腔細菌感染",
+    "超過攝氏 39 度且伴隨 spiking fever，多半為 A 型鏈球菌感染造成",
+    "脹奶可為產褥熱的原因之一"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。只有約 20%。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：自然產第一天發燒多半不是骨盆感染。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc6",
+   "type": "single",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "有關產後發生子宮感染（uterine infection），下列那一項是最可能的風險因子（risk factor）？",
+   "options": [
+    "生產方式（route of delivery）",
+    "使用子宮內胎心音監視器（use of internal fetal monitors）",
+    "人工破水（artificial rupture of membranes）",
+    "乙型鏈球菌定植（group B streptococcus colonization）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "影響比較小。",
+    "影響比較小。",
+    "主要影響新生兒。"
+   ],
+   "explain": "考點：剖腹是最大危險因子。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc7",
+   "type": "single",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "小珊在兩天前經陰道分娩一名女嬰，過程順利、陰道裂傷二度，惡露量中等，她活動自如且開始嘗試哺乳；沒想到今天開始間歇性地有高燒情形（攝氏 39 度），病房護士請你過去評估她的情形。下列敘述何者正確？",
+   "options": [
+    "產褥熱（puerperal fever）通常發生在產後 24 小時內，跟支氣管塌陷（atelectasia）相關最大",
+    "在過去由於預防性抗生素不普遍及無菌技術難以維持，因生殖道感染（genital tract infection）造成的產褥熱，在剖腹產孕婦比自然產更常見",
+    "產褥熱的發生與種族跟社經地位相關不大",
+    "子宮內膜炎（postpartum metritis）造成的產褥熱在臨床上的診斷主要是以細菌培養為主，發燒只能作為參考"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。產褥熱是 24 小時以後。",
+    "**正確**。",
+    "錯。社經地位低的人比較多。",
+    "錯。靠臨床。"
+   ],
+   "explain": "考點：剖腹比自然產常見。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc8",
+   "type": "single",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "導致產科敗血症（sepsis syndrome in obstetrics）的病原菌（pathogens）中，最罕見的為：",
+   "options": [
+    "大腸桿菌（Escherichia coli）",
+    "糞腸球菌（Enterococcus faecalis）",
+    "肺炎克雷伯菌（Klebsiella pneumoniae）",
+    "李斯特菌（Listeria monocytogenes）"
+   ],
+   "answer": 3,
+   "why": [
+    "常見。",
+    "常見。",
+    "常見。",
+    "**最罕見（本題答案）**。"
+   ],
+   "explain": "考點：腸道菌才是常見。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc9",
+   "type": "single",
+   "tag": "乳腺炎與乳房膿瘍",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "關於產後發燒的敘述，下列何者錯誤？",
+   "options": [
+    "產褥熱定義為產後期測得體溫在 38℃ 以上",
+    "乳腺炎大部分是兩側同時感染",
+    "產後持續性發燒最常見的原因是生殖道感染",
+    "乳腺炎最常見的細菌是 Staphylococcus aureus"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。多為單側。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：乳腺炎是單側。"
+  },
+  {
+   "id": "ob-puerperium-newborn-fc10",
+   "type": "single",
+   "tag": "新生兒",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "一位新生兒出生後有一巨大的頭皮血腫塊，臨床醫師安排電腦斷層以確定其病因，檢查發現該血腫塊侷限於左側頂骨（parietal bone）的範圍（如圖），而三個月後再追蹤的電腦斷層也見到吸收後的血腫塊出現鈣化，其最可能診斷是：",
+   "options": [
+    "Caput succedaneum",
+    "Subgaleal hematoma",
+    "Cephalohematoma",
+    "Subdural hematoma"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。那是水腫，會過骨縫。",
+    "錯。會過骨縫。",
+    "**正確**。",
+    "錯。那在頭骨裡面。"
+   ],
+   "explain": "考點：不過骨縫 = 骨膜下。",
+   "img": [
+    {
+     "src": "figures/ob-puerperium-newborn/fc-cepha.jpg",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-puerperium-newborn-fc11",
+   "type": "single",
+   "tag": "新生兒",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "下列何者並非新生兒呼吸窘迫（neonatal respiratory distress syndrome）的危險因子之一？",
+   "options": [
+    "新生兒性別為男性（male gender）",
+    "母親於產前有使用類固醇藥物（glucocorticoids）",
+    "早產",
+    "新生兒種族為白人（white race）"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。有保護作用。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：產前類固醇預防 RDS。"
+  },
+  {
+   "id": "ob-puerperium-newborn-n01",
+   "type": "single",
+   "tag": "產褥期：身體怎麼恢復",
+   "sec": 1,
+   "source": "自編",
+   "stem": "產後第 12 天，惡露是黃白色、量少，沒有臭味，沒有發燒。這是？",
+   "options": [
+    "正常的 lochia alba",
+    "子宮內膜炎",
+    "胎盤殘留",
+    "復舊不良"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有發燒和壓痛。",
+    "錯。沒有大量出血。",
+    "錯。"
+   ],
+   "explain": "考點：紅 → 粉褐 → 黃白。"
+  },
+  {
+   "id": "ob-puerperium-newborn-n02",
+   "type": "single",
+   "tag": "產褥期：身體怎麼恢復",
+   "sec": 1,
+   "source": "自編",
+   "stem": "產後 5 週，沒有餵奶，月經還沒來。她問現在會不會懷孕？",
+   "options": [
+    "會，排卵可能比月經早",
+    "不會，月經來了才會",
+    "不會，產後 3 個月內都安全",
+    "只有餵奶的人才會"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。相反。"
+   ],
+   "explain": "考點：排卵先於月經。"
+  },
+  {
+   "id": "ob-puerperium-newborn-n03",
+   "type": "single",
+   "tag": "產褥期：身體怎麼恢復",
+   "sec": 1,
+   "source": "自編",
+   "stem": "產後第 5 天，容易哭、情緒起伏大，但能照顧寶寶，沒有傷害自己的念頭。最適當？",
+   "options": [
+    "安慰、支持，追蹤是否好轉",
+    "馬上住精神科病房",
+    "禁止餵奶",
+    "開始鋰鹽"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。產後 blues。",
+    "錯。沒有危險徵象。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：blues 第 10 天前會好。"
+  },
+  {
+   "id": "ob-puerperium-newborn-n04",
+   "type": "single",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "自編",
+   "stem": "圖中標 M 的細胞收縮，會發生什麼事？由誰控制？",
+   "options": [
+    "奶水擠進乳管；oxytocin",
+    "製造乳糖；prolactin",
+    "抑制泌乳；dopamine",
+    "乳管長大；progesterone"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是腺泡裡的細胞。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：肌上皮細胞 = 噴乳。",
+   "img": [
+    {
+     "src": "figures/ob-puerperium-newborn/w36-6.jpg",
+     "cap": "Williams Fig. 36-6"
+    }
+   ]
+  },
+  {
+   "id": "ob-puerperium-newborn-n05",
+   "type": "single",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "自編",
+   "stem": "HBsAg 陽性的媽媽想餵母乳。寶寶出生後應該？",
+   "options": [
+    "打 HBIG 和 B 肝疫苗，可以餵",
+    "只能喝配方奶",
+    "等寶寶 6 個月抗體陽性才餵",
+    "媽媽先吃藥 6 個月才能餵"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：B 肝不是禁忌。"
+  },
+  {
+   "id": "ob-puerperium-newborn-n06",
+   "type": "single",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "自編",
+   "stem": "剖腹後第 3 天，38.7℃，子宮壓痛。第一選擇的抗生素？",
+   "options": [
+    "Clindamycin ＋ gentamicin",
+    "Cefazolin 單一劑",
+    "口服 dicloxacillin",
+    "等培養報告再決定"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。蓋厭氧菌和陰性菌。",
+    "錯。這是預防用。",
+    "錯。這是治乳腺炎。",
+    "錯。不要等。"
+   ],
+   "explain": "考點：剖腹後子宮感染的標準用藥。"
+  },
+  {
+   "id": "ob-puerperium-newborn-n07",
+   "type": "single",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "自編",
+   "stem": "剖腹後子宮內膜炎，抗生素第 6 天，仍發燒，但人看起來不錯。CT 如圖，箭頭處血管變粗、裡面是暗的。診斷？",
+   "options": [
+    "感染性卵巢靜脈栓塞",
+    "闌尾炎",
+    "腎盂腎炎",
+    "子宮破裂"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：人很好卻一直燒。",
+   "img": [
+    {
+     "src": "figures/ob-puerperium-newborn/w37-7.jpg",
+     "cap": "Williams Fig. 37-7"
+    }
+   ]
+  },
+  {
+   "id": "ob-puerperium-newborn-n08",
+   "type": "single",
+   "tag": "乳腺炎與乳房膿瘍",
+   "sec": 4,
+   "source": "自編",
+   "stem": "乳腺炎吃 dicloxacillin 3 天，仍發燒，摸到有波動的硬塊，超音波如圖。下一步？",
+   "options": [
+    "超音波引導抽吸或引流",
+    "停止餵奶，繼續同樣的藥",
+    "改冰敷就好",
+    "乳房切除"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。膿要排出來；停餵會更塞。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：48–72 小時沒好 → 找膿瘍。",
+   "img": [
+    {
+     "src": "figures/ob-puerperium-newborn/w37-8.jpg",
+     "cap": "Williams Fig. 37-8B"
+    }
+   ]
+  },
+  {
+   "id": "ob-puerperium-newborn-n09",
+   "type": "single",
+   "tag": "新生兒",
+   "sec": 5,
+   "source": "自編",
+   "stem": "新生兒出生 1 分鐘：心跳 90、呼吸慢而不規則、四肢有點彎、刺激會皺眉、身體粉紅但手腳藍。Apgar 幾分？",
+   "options": [
+    "5 分",
+    "3 分",
+    "7 分",
+    "9 分"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。五項都是 1 分。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：每項 1 分，共 5 分。"
+  },
+  {
+   "id": "ob-puerperium-newborn-n10",
+   "type": "single",
+   "tag": "新生兒",
+   "sec": 6,
+   "source": "自編",
+   "stem": "真空吸引後 3 小時，頭皮腫塊跨過骨縫，越來越大。心跳 185，臉色蒼白。最可能？",
+   "options": [
+    "帽狀腱膜下出血",
+    "Caput succedaneum",
+    "Cephalohematoma",
+    "正常塑形"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。要馬上急救。",
+    "錯。水腫不會休克。",
+    "錯。不過骨縫。",
+    "錯。"
+   ],
+   "explain": "考點：過骨縫＋變大＋休克。",
+   "img": [
+    {
+     "src": "figures/ob-puerperium-newborn/w33-2.jpg",
+     "cap": "Williams Fig. 33-2"
+    }
+   ]
+  },
+  {
+   "id": "ob-puerperium-newborn-c01",
+   "type": "case",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "自編題組",
+   "title": "題組：剖腹產後發燒",
+   "stem": "29 歲，破水 20 小時、產程停滯後剖腹。術後第 2 天 38.8℃，HR 112，下腹痛。",
+   "steps": [
+    {
+     "stem": "最可能的原因？",
+     "options": [
+      "子宮感染",
+      "乳腺炎",
+      "脹奶",
+      "Listeria 感染"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。破水久＋剖腹。",
+      "錯。太早。",
+      "錯。很少到這麼高，也不會下腹痛。",
+      "錯。很少見。"
+     ],
+     "explain": "剖腹＋第 2 天。"
+    },
+    {
+     "stem": "哪個身體檢查最有幫助？",
+     "options": [
+      "子宮壓痛",
+      "頸部僵硬",
+      "眼底",
+      "膝反射"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "發燒＋子宮壓痛就能診斷。"
+    },
+    {
+     "stem": "用藥 36 小時後退燒。什麼時候可以停藥？",
+     "options": [
+      "退燒滿 24 小時就停，不用接口服",
+      "一定要再吃口服 14 天",
+      "等白血球正常",
+      "等惡露結束"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。沒有額外好處。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "退燒 24 小時。"
+    },
+    {
+     "stem": "如果 72 小時還沒退燒？",
+     "options": [
+      "做 CT 找膿瘍或血栓",
+      "停藥觀察",
+      "直接切除子宮",
+      "換成口服藥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "找沒處理到的源頭。"
+    }
+   ]
+  },
+  {
+   "id": "ob-puerperium-newborn-f01",
+   "type": "flash",
+   "tag": "產褥期：身體怎麼恢復",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Lochia 的順序？",
+   "back": "**Rubra（紅）→ serosa（粉褐）→ alba（黃白）**。"
+  },
+  {
+   "id": "ob-puerperium-newborn-f02",
+   "type": "flash",
+   "tag": "產褥期：身體怎麼恢復",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Blues 什麼時候會好？",
+   "back": "產後**第 10 天前**。"
+  },
+  {
+   "id": "ob-puerperium-newborn-f03",
+   "type": "flash",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "製乳和噴乳各是誰？",
+   "back": "**Prolactin** 製乳；**oxytocin** 噴乳。"
+  },
+  {
+   "id": "ob-puerperium-newborn-f04",
+   "type": "flash",
+   "tag": "哺乳",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "考試中不能餵母乳的有誰？",
+   "back": "**HIV、HTLV、未治療結核、化療、乳房皰疹、寶寶半乳糖血症**。"
+  },
+  {
+   "id": "ob-puerperium-newborn-f05",
+   "type": "flash",
+   "tag": "產褥熱與子宮感染",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "產後子宮感染最大的危險因子？",
+   "back": "**剖腹**。"
+  },
+  {
+   "id": "ob-puerperium-newborn-f06",
+   "type": "flash",
+   "tag": "乳腺炎與乳房膿瘍",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "乳腺炎要不要停餵？",
+   "back": "**不停**；抗生素＋繼續餵。"
+  },
+  {
+   "id": "ob-puerperium-newborn-f07",
+   "type": "flash",
+   "tag": "新生兒",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "通氣有效後，心跳多少要壓胸？",
+   "back": "**< 60**；壓胸和通氣 **3：1**。"
+  },
+  {
+   "id": "ob-puerperium-newborn-f08",
+   "type": "flash",
+   "tag": "新生兒",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "不過骨縫的是哪一個？",
+   "back": "**Cephalohematoma**（骨膜下）。"
+  }
+ ]
+}
