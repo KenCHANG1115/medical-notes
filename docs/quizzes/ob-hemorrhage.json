@@ -1,0 +1,871 @@
+{
+ "id": "ob-hemorrhage",
+ "note": "ob-hemorrhage",
+ "title": "Obstetrical Hemorrhage：產前出血與產後出血",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-hemorrhage-fc1",
+   "type": "single",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "有關胎盤早期剝離的臨床診斷，下列敘述何者錯誤？",
+   "options": [
+    "無痛性的陰道大量出血",
+    "胎心音減速",
+    "子宮明顯觸痛（uterine tenderness）",
+    "不到四分之一的產婦在超音波下，可見胎盤後方血塊"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。早剝會痛；不痛的是前置胎盤。",
+    "正確。",
+    "正確。",
+    "正確。敏感度約 24%。"
+   ],
+   "explain": "考點：早剝會痛。"
+  },
+  {
+   "id": "ob-hemorrhage-fc2",
+   "type": "single",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "FC 108 年",
+   "stem": "下列那一種狀況發生胎盤早期剝離（placental abruption）的風險最高？",
+   "options": [
+    "前一胎發生胎盤早期剝離",
+    "合併子癇前症（preeclampsia）",
+    "絨毛膜羊膜炎（chorioamnionitis）",
+    "胎膜早破（premature rupture of membranes）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。倍數最高。",
+    "會增加，約 2–4 倍。",
+    "會增加，約 3 倍。",
+    "會增加，約 2–5 倍。"
+   ],
+   "explain": "考點：前次早剝風險最高。"
+  },
+  {
+   "id": "ob-hemorrhage-fc3",
+   "type": "single",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "27 歲初產婦，懷孕 35 週，至產房就診，主訴陰道出血與腹痛，血壓 96/58 mmHg，無尿蛋白反應，腹部超音波無特殊發現，因胎心監視器（tococardiography）呈現延遲性胎心減速（late deceleration）現象，緊急施予剖腹生產，手術中發現，子宮表面呈藍色變化（Couvelaire uterus），同時合併子宮收縮不良及產後出血，是何種產科急症？",
+   "options": [
+    "胎盤剝離（placental abruption）",
+    "植入性胎盤（placenta accreta）",
+    "子宮破裂（uterine rupture）",
+    "不明原因凝血功能異常（idiopathic coagulation disorder）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是胎盤黏太緊，不會讓子宮變藍。",
+    "錯。沒有破口。",
+    "錯。凝血異常是早剝的結果。"
+   ],
+   "explain": "考點：Couvelaire = 早剝。"
+  },
+  {
+   "id": "ob-hemorrhage-fc4",
+   "type": "single",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "胎盤早期剝離（placental abruption）潛在較常見的合併症是下列何者？",
+   "options": [
+    "子宮內翻",
+    "凝血障礙",
+    "產褥感染",
+    "子宮乏力"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "會發生，但凝血障礙更典型。"
+   ],
+   "explain": "考點：早剝 → DIC。"
+  },
+  {
+   "id": "ob-hemorrhage-fc5",
+   "type": "single",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "下列何者為最易造成胎盤早期剝離（placental abruption）的原因？",
+   "options": [
+    "高血壓（hypertension）",
+    "子宮肌瘤（leiomyoma）",
+    "血栓形成（thrombophilia）",
+    "抽菸（cigarette smoking）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "會增加，但不是最常見。",
+    "證據不足。",
+    "會增加，但不是最常見。"
+   ],
+   "explain": "考點：最常合併高血壓。"
+  },
+  {
+   "id": "ob-hemorrhage-fc6",
+   "type": "single",
+   "tag": "前置胎盤",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "一位 34 歲，懷孕 36 週婦女，因陰道大量出血前來求診，血壓 90/60 mmHg，脈搏 120/min，體溫 37℃，超音波顯示胎盤位於子宮頸位置。下列處置何者為佳？",
+   "options": [
+    "給予安胎藥",
+    "催生終止妊娠",
+    "指診檢查子宮張開及病變程度",
+    "剖腹生產"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。已經不穩定。",
+    "錯。出口被擋住。",
+    "錯。會大出血。",
+    "**正確**。"
+   ],
+   "explain": "考點：不穩定的前置胎盤 → 剖腹。"
+  },
+  {
+   "id": "ob-hemorrhage-fc7",
+   "type": "single",
+   "tag": "前置胎盤",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "承上題（34 歲，懷孕 36 週，陰道大量出血，超音波顯示胎盤位於子宮頸位置），病人最可能之診斷為何？",
+   "options": [
+    "胎盤早期剝離",
+    "前置胎盤",
+    "子宮破裂",
+    "早產徵兆"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：胎盤在子宮頸 = 前置。"
+  },
+  {
+   "id": "ob-hemorrhage-fc8",
+   "type": "single",
+   "tag": "前置胎盤",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "承上題（34 歲，懷孕 36 週，前置胎盤出血），此時胎兒監測器（fetal monitor）呈現子宮收縮情況，下列何者為最常見？",
+   "options": [
+    "子宮持續收縮（tetanus contraction）",
+    "子宮規則收縮",
+    "子宮無收縮",
+    "子宮偶發性收縮"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。這是早剝。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：持續收縮才想早剝。"
+  },
+  {
+   "id": "ob-hemorrhage-fc9",
+   "type": "single",
+   "tag": "帆狀臍帶、前置血管與植入性胎盤",
+   "sec": 3,
+   "source": "FC 104 年",
+   "stem": "下圖不正常胎盤是屬於何者？",
+   "options": [
+    "velamentous insertion",
+    "false knots of cord",
+    "furcate insertion",
+    "marginal insertion"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是血管打折的突起。",
+    "錯。血管在插入前就散開，但不是走在膜上。",
+    "錯。那是插在邊緣。"
+   ],
+   "explain": "考點：插在膜上 = velamentous。",
+   "img": [
+    {
+     "src": "figures/ob-hemorrhage/fc-velamentous.jpg",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-hemorrhage-fc10",
+   "type": "single",
+   "tag": "帆狀臍帶、前置血管與植入性胎盤",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "33 歲女性，G2P1，前胎因胎位不正接受剖腹產；此次懷孕，於妊娠 35 週時發現陰道大量出血，接受緊急剖腹產，於術中發現前置胎盤併植入性胎盤，接受子宮全切除術。相較於術前已確診並計畫接受剖腹產併子宮全切除之病患，此產婦手術中發生，下列何種併發症的機會較高？",
+   "options": [
+    "膀胱損傷（bladder injury）",
+    "腸損傷（bowel injury）",
+    "靜脈血管栓塞（venous thromboembolism）",
+    "羊水栓塞（amniotic fluid embolism）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "比較少。",
+    "不是最主要的差別。",
+    "不是最主要的差別。"
+   ],
+   "explain": "考點：植入性胎盤常靠近膀胱。"
+  },
+  {
+   "id": "ob-hemorrhage-fc11",
+   "type": "single",
+   "tag": "產後出血：定義與 4T",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "一位 36 歲 G3P2 之經產婦，懷孕 38 週住院待產，自訴一小時前開始規則宮縮，住院時子宮頸擴張約 7 公分，一小時後產下一名女嬰，下列何者是這位產婦最可能發生之風險？",
+   "options": [
+    "神經受傷（nerve injury）",
+    "子宮收縮無力（uterine atony）",
+    "滯留性胎盤（retained placenta）",
+    "膀胱功能異常（bladder dysfunction）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：急產 → 收縮無力。"
+  },
+  {
+   "id": "ob-hemorrhage-fc12",
+   "type": "single",
+   "tag": "產後出血：定義與 4T",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "根據 2017 年 American College of Obstetricians and Gynecologists（ACOG），產後大出血的定義為：",
+   "options": [
+    "產後出血超過 500 mL",
+    "產後出血超過 1,000 mL",
+    "血比容（hematocrit）掉 3%",
+    "心跳增加 20 bpm 以上"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。這是舊的自然產標準。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：1000 mL。"
+  },
+  {
+   "id": "ob-hemorrhage-fc13",
+   "type": "single",
+   "tag": "產後出血：定義與 4T",
+   "sec": 4,
+   "source": "FC 111 年",
+   "stem": "有關誘發產後大出血的子宮相關因素（uterine factor），下列敘述何者錯誤？",
+   "options": [
+    "多胞胎或羊水過多造成子宮過度擴張（uterine overdistention）",
+    "產程遲滯",
+    "雙角子宮",
+    "鹵化劑（halogenated agents）等吸入性麻醉藥物誘發"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。",
+    "正確。"
+   ],
+   "explain": "考點：撐太大、太累、被放鬆。"
+  },
+  {
+   "id": "ob-hemorrhage-fc14",
+   "type": "single",
+   "tag": "產後出血：定義與 4T",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "下列何者為產後子宮收縮無力最常見的原因（uterine atony）？",
+   "options": [
+    "多胞胎（multiple fetuses）",
+    "前置胎盤（placenta previa）",
+    "胎盤早期剝離（placental abruption）",
+    "母體肥胖（obesity）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：撐太大。"
+  },
+  {
+   "id": "ob-hemorrhage-fc15",
+   "type": "single",
+   "tag": "產後出血：定義與 4T",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "造成產後出血的原因，下列何者最常見？",
+   "options": [
+    "子宮收縮不佳（atony）",
+    "羊水栓塞（amniotic fluid embolism）",
+    "胎盤滯留（retained placenta）",
+    "生殖道撕裂傷（injury to birth canal）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。很少見。",
+    "錯。約 10%。",
+    "錯。約 20%。"
+   ],
+   "explain": "考點：Tone 70%。"
+  },
+  {
+   "id": "ob-hemorrhage-fc16",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "一位 34 歲女性，在生產結束後 18 小時開始大量出血，迅速被轉送至附近的醫學中心緊急處置。關於產後出血，下列何者最正確？",
+   "options": [
+    "此病人屬於次發性產後出血",
+    "血液中血紅素的數值若沒有下降，顯示出血量一定很少",
+    "oxytocin 為無張力性子宮（uterine atony）的第一線用藥",
+    "超音波檢查對於此病人並無幫助"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。24 小時內是原發。",
+    "錯。一開始不會掉。",
+    "**正確**。",
+    "錯。可以看有沒有殘留。"
+   ],
+   "explain": "考點：第一線 oxytocin。"
+  },
+  {
+   "id": "ob-hemorrhage-fc17",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "關於產後出血的敘述，下列何者最正確？",
+   "options": [
+    "造成產後出血最常見的原因是子宮內翻（uterine inversion）",
+    "因應懷孕的生理變化，低血壓是產後出血最早出現的徵兆",
+    "急診治療的第一步驟是立即會診婦產科找出產後出血原因",
+    "麥角生物鹼（ergot alkaloids）會升高血壓，不適用於子癲前症病人的產後出血"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。是收縮不良。",
+    "錯。血壓很晚才掉。",
+    "錯。先穩定生命徵象。",
+    "**正確**。"
+   ],
+   "explain": "考點：高血壓不用 ergot。"
+  },
+  {
+   "id": "ob-hemorrhage-fc19",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "有關 misoprostol 之敘述，下列何者正確？",
+   "options": [
+    "Misoprostol 為 E2 前列腺素（prostaglandin）",
+    "Misoprostol 比催產素（oxytocin）更能有效預防產後大出血",
+    "用於預防產後大出血的劑量為單次口服 600 μg",
+    "最有效之給予方式為肌肉注射"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。是 E1。",
+    "錯。比不上。",
+    "**正確**。",
+    "錯。沒有肌注劑型。"
+   ],
+   "explain": "考點：口服 600 μg 一次。"
+  },
+  {
+   "id": "ob-hemorrhage-fc20",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "胎兒娩出後，胎盤無法自行娩出，並出現子宮大出血狀況，應優先採取下列那一項處置方式？",
+   "options": [
+    "以紗布填塞子宮及陰道",
+    "等待胎盤自行子宮剝離",
+    "子宮按摩並用人工剝離胎盤",
+    "以胎盤鉗夾取出子宮內胎盤"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。胎盤還在裡面。",
+    "錯。大出血不能等。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：出血＋胎盤不出來 → 徒手剝離。"
+  },
+  {
+   "id": "ob-hemorrhage-fc21",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "有關治療產後大量出血之血管內栓塞術的敘述，下列何者最正確？",
+   "options": [
+    "血管內栓塞術是唯一的治療方法",
+    "栓塞的目標是止血並盡量保存子宮",
+    "栓塞兩側子宮靜脈對止血的效果最好",
+    "栓塞兩側子宮動脈的後遺症是會造成卵巢壞死"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。塞動脈。",
+    "錯。卵巢壞死不是典型後遺症。"
+   ],
+   "explain": "考點：止血＋保留子宮。"
+  },
+  {
+   "id": "ob-hemorrhage-fc22",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "孕婦因大量出血而導致急性呼吸窘迫症候群時，下列處置何者最能增加組織的血氧量？",
+   "options": [
+    "輸血",
+    "分娩",
+    "增加動脈氧分壓至 200 mmHg",
+    "置入肺動脈導管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。多出來的氧很少。",
+    "錯。只是監測。"
+   ],
+   "explain": "考點：氧靠 Hb 帶。"
+  },
+  {
+   "id": "ob-hemorrhage-fc23",
+   "type": "single",
+   "tag": "羊水栓塞與子宮外翻",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "下列那一種狀況與羊水栓塞症（amniotic fluid embolism）的發生最無相關？",
+   "options": [
+    "急產（rapid labor）",
+    "羊水胎便染色（meconium-stained amniotic fluid）",
+    "子宮靜脈裂傷（tears into uterine veins）",
+    "早產（preterm delivery）"
+   ],
+   "answer": 3,
+   "why": [
+    "有關。",
+    "有關。",
+    "有關。",
+    "**最無關（本題答案）**。"
+   ],
+   "explain": "考點：早產不是 AFE 的條件。"
+  },
+  {
+   "id": "ob-hemorrhage-n01",
+   "type": "single",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "自編",
+   "stem": "圖中左側紫色那一塊的情況，病人最可能怎麼表現？",
+   "options": [
+    "腹痛、子宮硬，但看不到多少出血",
+    "不痛的大量鮮血",
+    "破水後馬上出血，媽媽很穩定",
+    "發燒、分泌物有臭味"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血關在胎盤後面。",
+    "錯。那是前置胎盤。",
+    "錯。那是前置血管。",
+    "錯。那是感染。"
+   ],
+   "explain": "考點：隱藏型早剝，血量會被低估。",
+   "img": [
+    {
+     "src": "figures/ob-hemorrhage/w43-1.jpg",
+     "cap": "Williams Fig. 43-1"
+    }
+   ]
+  },
+  {
+   "id": "ob-hemorrhage-n02",
+   "type": "single",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "自編",
+   "stem": "38 週，嚴重胎盤早剝，胎兒已經死亡。母親輸血後血壓穩定，子宮頸開 4 公分。生產方式？",
+   "options": [
+    "陰道產",
+    "立刻剖腹",
+    "安胎到 39 週",
+    "先切除子宮"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。避免在凝血異常時開刀。",
+    "錯。胎兒已經死亡，母親也穩定。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：胎死＋母親穩定 → 陰道產。"
+  },
+  {
+   "id": "ob-hemorrhage-n03",
+   "type": "single",
+   "tag": "前置胎盤",
+   "sec": 2,
+   "source": "自編",
+   "stem": "20 週超音波發現胎盤蓋住子宮頸內口，沒有出血，沒剖腹過。最適當？",
+   "options": [
+    "約 32 週再追蹤位置",
+    "現在安排 36 週剖腹，不用再追蹤",
+    "終止妊娠",
+    "每週內診一次"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。很多會離開內口。",
+    "錯。太早定案。",
+    "錯。",
+    "錯。不可以內診。"
+   ],
+   "explain": "考點：中期前置要追蹤。",
+   "img": [
+    {
+     "src": "figures/ob-hemorrhage/w43-9.jpg",
+     "cap": "Williams Fig. 43-9"
+    }
+   ]
+  },
+  {
+   "id": "ob-hemorrhage-n04",
+   "type": "single",
+   "tag": "帆狀臍帶、前置血管與植入性胎盤",
+   "sec": 3,
+   "source": "自編",
+   "stem": "試管嬰兒，37 週，人工破水後馬上流出鮮血約 80 mL，胎心音隨即掉到 60。母親血壓 118/72，肚子不痛。最可能？",
+   "options": [
+    "前置血管破裂",
+    "胎盤早剝",
+    "前置胎盤",
+    "羊水栓塞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。流的是胎兒的血。",
+    "錯。不痛。",
+    "錯。母體出血，胎兒通常不會馬上變差。",
+    "錯。母親很穩定。"
+   ],
+   "explain": "考點：破水＋出血＋胎心音掉。"
+  },
+  {
+   "id": "ob-hemorrhage-n05",
+   "type": "single",
+   "tag": "帆狀臍帶、前置血管與植入性胎盤",
+   "sec": 3,
+   "source": "自編",
+   "stem": "剖腹過 3 次，這胎胎盤在前壁，蓋住內口。超音波看到胎盤裡很多黑洞，血管伸向膀胱。最好的計畫？",
+   "options": [
+    "34–35 週多，在有輸血和外科支援的醫院剖腹加子宮切除",
+    "等到 40 週自然產",
+    "剖腹後用力把胎盤拉乾淨",
+    "陰道產後再徒手剝胎盤"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。前置胎盤不能自然產。",
+    "錯。會大出血。",
+    "錯。"
+   ],
+   "explain": "考點：植入性胎盤要事先計畫。",
+   "img": [
+    {
+     "src": "figures/ob-hemorrhage/w43-10.jpg",
+     "cap": "Williams Fig. 43-10（植入深度示意）"
+    }
+   ]
+  },
+  {
+   "id": "ob-hemorrhage-n06",
+   "type": "single",
+   "tag": "產後出血：定義與 4T",
+   "sec": 4,
+   "source": "自編",
+   "stem": "產鉗生產後，胎盤完整，子宮很硬、在肚臍下，但還是一直流鮮血。下一步？",
+   "options": [
+    "仔細檢查子宮頸和陰道的裂傷",
+    "加 carboprost",
+    "放子宮球囊",
+    "等 1 小時再看"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。子宮硬 → 不是收縮不良。",
+    "錯。子宮已經收縮好了。",
+    "錯。出血不在子宮裡。",
+    "錯。"
+   ],
+   "explain": "考點：子宮硬＋鮮血 → 裂傷。"
+  },
+  {
+   "id": "ob-hemorrhage-n07",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "自編",
+   "stem": "子癇前症產婦，產後子宮鬆軟，oxytocin 用了還在流。沒有氣喘。哪個藥不能用？",
+   "options": [
+    "Methylergonovine",
+    "Misoprostol",
+    "Tranexamic acid",
+    "提高 oxytocin 滴注量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。血壓會飆高。",
+    "可以用。",
+    "可以用，盡快給。",
+    "可以用。"
+   ],
+   "explain": "考點：高血壓不用 ergot。"
+  },
+  {
+   "id": "ob-hemorrhage-n08",
+   "type": "single",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "自編",
+   "stem": "產後出血，什麼時候給 TXA 最有好處？",
+   "options": [
+    "生產後 3 小時內",
+    "出血停止後",
+    "生產後第 2 天",
+    "等 oxytocin 失敗 24 小時後"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。越早越好。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TXA 1 g，3 小時內。"
+  },
+  {
+   "id": "ob-hemorrhage-n09",
+   "type": "single",
+   "tag": "羊水栓塞與子宮外翻",
+   "sec": 6,
+   "source": "自編",
+   "stem": "胎盤還沒剝離時用力拉臍帶，突然大出血，陰道有一團圓形組織，肚子摸不到子宮底。先做什麼？",
+   "options": [
+    "馬上把子宮連胎盤一起推回去",
+    "先給 oxytocin 讓子宮收縮",
+    "先把胎盤剝乾淨",
+    "做超音波等報告"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。縮緊就推不回去。",
+    "錯。會流更多血。",
+    "錯。不能等。"
+   ],
+   "explain": "考點：外翻先推回去，再收縮。",
+   "img": [
+    {
+     "src": "figures/ob-hemorrhage/w42-6.jpg",
+     "cap": "Williams Fig. 42-6"
+    }
+   ]
+  },
+  {
+   "id": "ob-hemorrhage-c01",
+   "type": "case",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：產後大出血",
+   "stem": "34 歲，雙胞胎，37 週陰道產。產後 20 分鐘出血 1200 mL，子宮軟。BP 108/70，HR 124。有氣喘。",
+   "steps": [
+    {
+     "stem": "最可能的原因？",
+     "options": [
+      "子宮收縮不良",
+      "子宮頸裂傷",
+      "羊水栓塞",
+      "子宮內膜炎"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。子宮軟＋撐太大。",
+      "錯。子宮應該是硬的。",
+      "錯。沒有呼吸衰竭。",
+      "錯。太早了。"
+     ],
+     "explain": "先摸子宮。"
+    },
+    {
+     "stem": "血壓還正常，代表什麼？",
+     "options": [
+      "還是可能失血很多，心跳已經變快",
+      "沒有休克風險",
+      "可以不用備血",
+      "出血量一定算錯了"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "血壓最晚掉。"
+    },
+    {
+     "stem": "按摩和 oxytocin 後還在流。第二線避開哪一個？",
+     "options": [
+      "Carboprost",
+      "Misoprostol",
+      "Methylergonovine",
+      "Tranexamic acid"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。會支氣管收縮。",
+      "氣喘可以用。",
+      "這個人沒有高血壓，可以用。",
+      "可以用。"
+     ],
+     "explain": "氣喘避開 carboprost。"
+    },
+    {
+     "stem": "藥都用了還在流，生命徵象穩定，想再生育。下一步？",
+     "options": [
+      "子宮內球囊",
+      "立刻切除子宮",
+      "停止輸液觀察",
+      "栓塞子宮靜脈"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。最後手段。",
+      "錯。",
+      "錯。栓塞的是動脈。"
+     ],
+     "explain": "由簡單到侵入。"
+    }
+   ]
+  },
+  {
+   "id": "ob-hemorrhage-f01",
+   "type": "flash",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "早剝和前置怎麼分？",
+   "back": "早剝**會痛、子宮硬**；前置**不痛、子宮軟**。"
+  },
+  {
+   "id": "ob-hemorrhage-f02",
+   "type": "flash",
+   "tag": "胎盤早期剝離",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "早剝最重要的併發症？",
+   "back": "**DIC**。"
+  },
+  {
+   "id": "ob-hemorrhage-f03",
+   "type": "flash",
+   "tag": "前置胎盤",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "前置胎盤確認前不可以做什麼？",
+   "back": "**內診**。"
+  },
+  {
+   "id": "ob-hemorrhage-f04",
+   "type": "flash",
+   "tag": "帆狀臍帶、前置血管與植入性胎盤",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "Accreta、increta、percreta？",
+   "back": "**貼著、鑽進、穿過**肌肉層。"
+  },
+  {
+   "id": "ob-hemorrhage-f05",
+   "type": "flash",
+   "tag": "產後出血：定義與 4T",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "產後出血的 4T？",
+   "back": "**Tone、Trauma、Tissue、Thrombin**；最多是 Tone。"
+  },
+  {
+   "id": "ob-hemorrhage-f06",
+   "type": "flash",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "高血壓不能用哪個？氣喘不能用哪個？",
+   "back": "高血壓：**ergot**；氣喘：**carboprost**。"
+  },
+  {
+   "id": "ob-hemorrhage-f07",
+   "type": "flash",
+   "tag": "產後出血的處置與用藥",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "胎盤不出來又大出血？",
+   "back": "**徒手剝離胎盤**。"
+  },
+  {
+   "id": "ob-hemorrhage-f08",
+   "type": "flash",
+   "tag": "羊水栓塞與子宮外翻",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "羊水栓塞三件事？",
+   "back": "**低血壓、呼吸衰竭、DIC**，突然一起出現。"
+  }
+ ]
+}

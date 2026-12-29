@@ -1640,6 +1640,17 @@
    }
   },
   {
+   "id": "ob-hemorrhage",
+   "note": "ob-hemorrhage",
+   "title": "Obstetrical Hemorrhage：產前出血與產後出血",
+   "counts": {
+    "fc": 22,
+    "single": 31,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "oncall-hypotension",
    "note": "oncall-hypotension",
    "title": "On Call: 低血壓與休克（血壓掉了）",
