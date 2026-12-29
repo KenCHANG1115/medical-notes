@@ -1519,6 +1519,17 @@
    }
   },
   {
+   "id": "gyn-gtd",
+   "note": "gyn-gtd",
+   "title": "Gestational Trophoblastic Disease：葡萄胎、絨毛膜癌與 GTN",
+   "counts": {
+    "fc": 15,
+    "single": 25,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "ob-physiology-placenta",
    "note": "ob-physiology-placenta",
    "title": "Maternal-Fetal Physiology & Placenta：孕期生理與胎盤",

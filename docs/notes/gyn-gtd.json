@@ -1,0 +1,873 @@
+{
+  "id": "gyn-gtd",
+  "title": "Gestational Trophoblastic Disease：葡萄胎、絨毛膜癌與 GTN",
+  "title_en": "Complete and Partial Hydatidiform Mole, Invasive Mole, Choriocarcinoma, PSTT, ETT, hCG Surveillance, FIGO Staging, WHO Score and EMA-CO",
+  "title_zh": "妊娠滋養層疾病、葡萄胎、侵襲性葡萄胎、絨毛膜癌、hCG 追蹤、FIGO 分期、WHO 分數",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.41 Gestational Trophoblastic Disease (p.2756–2788)",
+    "Williams Obstetrics 26e - Ch.13 Gestational Trophoblastic Disease (p.235–243)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 乙、M 妊娠滋養層疾病 (p.327–337) 15 題",
+    "Ngan HYS et al. Diagnosis and management of gestational trophoblastic disease: 2025 update. Int J Gynaecol Obstet 2025;171(Suppl 1):78–86. https://doi.org/10.1002/ijgo.70275 (via PubMed)",
+    "Albright BB et al. Obstet Gynecol 2020;135:12–23. https://doi.org/10.1097/AOG.0000000000003566 (via PubMed)"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "gyn-acute-pelvic-pain",
+      "name": "急性骨盆痛與子宮外孕"
+    },
+    {
+      "id": "gyn-adnexal-mass",
+      "name": "附屬器腫塊與生殖細胞瘤"
+    },
+    {
+      "id": "gyn-hn-melanoma-sarcoma",
+      "name": "婦癌、頭頸癌、黑色素瘤與肉瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 15 題｜最常考：**完全 vs 部分葡萄胎**、**高危險群用什麼藥**\n1. 胎盤的**滋養層**長太多 = GTD；滋養層會做 **hCG**，所以全程看 **hCG**\n2. 驗孕陽性＋陰道出血＋子宮**太大**＋hCG **太高**＋超音波**暴風雪** → **葡萄胎**\n3. 第一步都是**吸刮（suction curettage）**，不是切子宮，也不是化療\n4. 吸完每週抽 hCG → **降不下來或又升** = **GTN**（惡性）\n5. GTN 先**分期＋算分數**：**≤ 6 分單一藥，≥ 7 分 EMA-CO**\n6. 例外：**PSTT、ETT** 不怕化療 → **切子宮**"
+        }
+      ]
+    },
+    {
+      "title": "分類與兩種葡萄胎　★ 5 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "有哪些",
+            "記法"
+          ],
+          "rows": [
+            [
+              "良性",
+              "**完全**葡萄胎、**部分**葡萄胎",
+              "可以變惡性，所以要追蹤"
+            ],
+            [
+              "**惡性（GTN）**",
+              "**侵襲性葡萄胎**（invasive mole）",
+              "有絨毛，往子宮肌肉鑽"
+            ],
+            [
+              "",
+              "**絨毛膜癌**（choriocarcinoma）",
+              "**沒有絨毛**，早早走血路"
+            ],
+            [
+              "",
+              "**PSTT、ETT**",
+              "中間型滋養層；**hCG 低、怕刀不怕藥**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-gtd/w13-2.jpg",
+          "label": "Williams Fig. 13-2　兩種葡萄胎怎麼來",
+          "caption": "藍色是爸爸的染色體，紅色是媽媽的。",
+          "explain": "**【怎麼看】**\n- **A 完全**：卵子裡**沒有**媽媽的染色體，一隻精子進去後**自己複製** → 46,XX，**全部來自爸爸**\n- **B 部分**：正常卵子＋**兩隻精子** → 69 條，**一份媽媽、兩份爸爸**\n\n**【考點】**完全 = **雙套、全父系**；部分 = **三套、多一份父系**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "完全（complete）",
+            "部分（partial）"
+          ],
+          "rows": [
+            [
+              "染色體",
+              "**46,XX**（約 85–90%），少數 46,XY",
+              "**69,XXY** 或 69,XXX，少數 69,XYY"
+            ],
+            [
+              "來源",
+              "**全部父系**",
+              "兩份父系＋一份母系"
+            ],
+            [
+              "胎兒組織",
+              "**沒有**",
+              "**有**"
+            ],
+            [
+              "絨毛水腫、滋養層增生",
+              "**到處都是**",
+              "**局部**"
+            ],
+            [
+              "p57 染色",
+              "**陰性**",
+              "陽性"
+            ],
+            [
+              "hCG",
+              "**很高**，常 > 100,000",
+              "正常或稍高"
+            ],
+            [
+              "子宮大小",
+              "**比週數大**",
+              "一樣或**比較小**"
+            ],
+            [
+              "Theca lutein cyst",
+              "25–30%",
+              "很少"
+            ],
+            [
+              "一開始像",
+              "葡萄胎",
+              "**流產**"
+            ],
+            [
+              "變成 GTN",
+              "**15–20%**",
+              "約 **1–5%**"
+            ],
+            [
+              "誰比較常見",
+              "少（約 1/1,500–1,945）",
+              "**多**（約 1/700）"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-gtd/w13-1.jpg",
+          "label": "Williams Fig. 13-1　完全葡萄胎",
+          "caption": "A 是吸出來的組織，B 是顯微鏡。",
+          "explain": "**【怎麼看】**\n- A：一顆顆**透明小水泡**，像一串葡萄\n- B：黑色星號是**水腫、中間空掉的絨毛**，裡面沒有血管；黃色星號是**亂長的滋養層**\n\n**【考點】**沒有胎兒、水泡到處都是 → **完全**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-gtd/b41-3.jpg",
+          "label": "Berek Fig. 41-3　部分葡萄胎",
+          "caption": "絨毛大小差很多。",
+          "explain": "**【怎麼看】**\n- 有的絨毛很大、有的很小\n- 絨毛邊緣**凹凸像扇貝**（scalloping）\n- 絨毛中間有小圈的滋養層被包進去（**stromal inclusion**）\n\n**【考點】**扇貝邊＋包涵體＋胎兒組織 → **部分**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼完全葡萄胎沒有胎兒？**\n- 爸爸的基因偏向長**胎盤**，媽媽的基因偏向長**胎兒**\n- 完全葡萄胎**沒有媽媽的份** → 只長胎盤\n- p57 蛋白是**媽媽那份**做的 → 所以染色**陰性**"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**危險因子**\n- **年齡兩端**：太年輕（< 20）或**年紀大**（> 35，40 歲以上更高）\n- **以前有過葡萄胎**：一次後約 **1%**，兩次後約 **16–28%**\n- 亞洲比歐美多"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「部分葡萄胎比較容易變惡性」→ **錯**，是**完全**的（FC 113 年）\n- **侵襲性葡萄胎算惡性**，不是良性（FC 106 年）\n- **不是**每個 GTD 的 hCG 都很高：部分葡萄胎、PSTT 可以不高（FC 111 年）\n- 發生率大約 **1/1,000**，不是 1/10,000（FC 103 年）\n- 卵巢的**非妊娠性**絨毛膜癌是生殖細胞瘤，見婦科第 8 篇"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：台灣的發生率，課本數字不一樣",
+          "text": "- Berek 寫台灣約 **1/125**；FC 寫約 **0.1%**\n- FIGO 2025：美國 < 1/1,000，印尼約 11.5/1,000\n- 早期的數字多來自**大醫院**，會偏高\n- 考試記：**約 1/1,000，亞洲較高**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.41 p.2758–2763、2787–2788（Table 41-1、Fig. 41-3）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.13 p.235–237（Table 13-2、Fig. 13-1、13-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、M p.327–328；考題 p.331、335–337"
+        }
+      ]
+    },
+    {
+      "title": "症狀與診斷　★ 3 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 最常見的症狀：**懷孕早期陰道出血**\n- 其他：子宮**比週數大**、**劇吐**、貧血\n- **20 週以前就有子癇前症** → 想到葡萄胎\n- 診斷：**hCG 太高**＋超音波；最後靠**病理**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "hCG 太高會怎樣",
+            "為什麼"
+          ],
+          "rows": [
+            [
+              "**甲狀腺亢進**",
+              "hCG 長得像 **TSH**"
+            ],
+            [
+              "**Theca lutein cyst**",
+              "hCG 長得像 **LH** → 刺激卵巢；吸完會自己消"
+            ],
+            [
+              "**妊娠劇吐**",
+              "和 hCG 高有關"
+            ],
+            [
+              "驗尿假陰性",
+              "太多了，試劑飽和 = **hook effect** → 稀釋或改抽血"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-gtd/w13-4.jpg",
+          "label": "Williams Fig. 13-4　葡萄胎的超音波",
+          "caption": "A 完全葡萄胎，B 部分葡萄胎。",
+          "explain": "**【怎麼看】**\n- **A**：整個子宮腔塞滿亮亮的組織，中間很多**小黑洞**，**沒有胎兒、沒有羊膜囊** → **snowstorm**\n- **B**：右邊箭頭有**胎頭**，左邊的胎盤又厚又多洞\n\n**【考點】**有沒有**胎兒**，是分兩種最快的方法"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-gtd/w13-3.jpg",
+          "label": "Williams Fig. 13-3　Theca lutein cyst",
+          "caption": "右卵巢，長 12.3 公分。",
+          "explain": "**【怎麼看】**一顆大卵巢被**細細的隔**分成很多格，像**輪輻**，裡面都是清水\n\n**【考點】**常是**兩側**；**不用切**。突然劇痛 → 想**扭轉**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼現在很少看到典型症狀？**\n- 以前到第 2 孕期才發現，**97%** 有出血\n- 現在早早就做超音波：出血約 **46%**，子癇前症和甲亢都很少\n- 考試仍選「最常見是**陰道出血**」"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- LMP 6 週，子宮卻像 12 週，hCG 400,000 → 不是雙胞胎；雙胞胎會看到**兩個胎囊**（FC 113 年）\n- 早期部分葡萄胎很像**不完全流產** → 流產的組織要**送病理**\n- **陰道的藍紫色腫塊不要切片**：可能是轉移，會大出血"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.41 p.2764–2769"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.13 p.237–239（Fig. 13-3、13-4）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、M p.327–328；考題 p.332–333、336"
+        }
+      ]
+    },
+    {
+      "title": "葡萄胎的處理與追蹤　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "階段",
+            "做什麼"
+          ],
+          "rows": [
+            [
+              "術前",
+              "血球、**hCG**、甲狀腺、肝腎功能、**血型備血**、胸部 X 光"
+            ],
+            [
+              "甲亢明顯",
+              "麻醉前先給 **β-blocker**，避免甲狀腺風暴"
+            ],
+            [
+              "**主要治療**",
+              "**吸刮（suction curettage）**，**子宮多大都一樣**；配合 oxytocin"
+            ],
+            [
+              "不想再生",
+              "可以考慮**切子宮**、保留卵巢；**還是要追 hCG**"
+            ],
+            [
+              "**Rh 陰性**",
+              "打 **anti-D**"
+            ],
+            [
+              "不建議",
+              "催生、切開子宮取出、常規預防性化療"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**吸完之後怎麼追（考試版）**\n- **每週**抽 hCG → 直到**連續 3 次正常**\n- 再**每月**抽，共 **6 個月**\n- 這段時間要**避孕**：**口服避孕藥可以用**；**IUD 要等 hCG 正常**才放"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**FIGO 2025：追蹤時間縮短了**\n- **部分**葡萄胎：hCG 正常後 **1 個月再驗一次**，正常就結束\n- **完全**葡萄胎：hCG 正常後每月驗，共 **6 個月**（和考試一樣）\n- 理由：hCG 自己降到正常後，再變 GTN 的機會很小：完全 **0.35%**、部分 **0.03%**（2020 年統合分析）\n- FC 寫兩種都 6 個月 → 考試照 FC"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "容易變成 GTN 的葡萄胎",
+            ""
+          ],
+          "rows": [
+            [
+              "hCG",
+              "**> 100,000**"
+            ],
+            [
+              "子宮",
+              "**明顯比週數大**"
+            ],
+            [
+              "Theca lutein cyst",
+              "**> 6 cm**"
+            ],
+            [
+              "年齡",
+              "**> 40 歲**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼一定要避孕？**\n- 唯一的警報是 **hCG 上升**\n- 如果又懷孕，hCG 也會升 → **分不出**是懷孕還是變惡性"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 hCG 正常前不能放 IUD？**\n- 子宮肌肉可能已經被滋養層**鑽薄**\n- 放進去容易**穿孔**、出血、感染"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**下一次懷孕**\n- 生育能力和一般人**差不多**；再得葡萄胎約 **1%**\n- 早期先做**超音波**確認；生完 **6 週**再驗一次 hCG"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 完全葡萄胎比較會變惡性，但標準還是**吸刮**，不是切子宮（FC 104 年）\n- 已經生 3 個、hCG 35,000、無胎兒有囊泡 → 答案仍是 **D&C**（FC 104 年）\n- 切了子宮**不能防止轉移** → 還是要追 hCG"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.41 p.2769–2773、2787–2788"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.13 p.239–240（Table 13-3）"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70275，經 PubMed 取得）",
+          "pages": "78–86"
+        },
+        {
+          "type": "source",
+          "book": "Albright BB 等，Obstet Gynecol 2020;135:12–23（doi 10.1097/AOG.0000000000003566，經 PubMed 取得）",
+          "pages": "12–23"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、M p.329；考題 p.336–337"
+        }
+      ]
+    },
+    {
+      "title": "GTN：怎麼診斷、分期、算分數　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "葡萄胎後 GTN 的診斷",
+            "標準"
+          ],
+          "rows": [
+            [
+              "**持平**",
+              "3 週內量 4 次（第 1、7、14、21 天），變化在 **±10%** 內"
+            ],
+            [
+              "**上升**",
+              "2 週內量 3 次（第 1、7、14 天），**上升 > 10%**"
+            ],
+            [
+              "病理",
+              "看到**絨毛膜癌**"
+            ],
+            [
+              "超過 6 個月還測得到",
+              "FC 和 Williams 有列；**FIGO 新版已拿掉**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- GTN 靠 **hCG** 診斷，**不用等切片**\n- 葡萄胎後約 **一半**以上；也可以在**流產、外孕、足月產**之後\n- **任何懷孕後**一直不正常出血、咳血、或年輕女性不明原因腦出血 → **驗 hCG**\n- 絨毛膜癌轉移：**肺 80%** > **陰道 30%** > 骨盆 20% > **肝、腦各 10%**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "FIGO 分期",
+            "到哪裡"
+          ],
+          "rows": [
+            [
+              "**I**",
+              "只在**子宮**"
+            ],
+            [
+              "**II**",
+              "**生殖器官**：陰道、附屬器、闊韌帶"
+            ],
+            [
+              "**III**",
+              "**肺**"
+            ],
+            [
+              "**IV**",
+              "**其他所有遠處**：腦、肝、腎、腸"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "WHO／FIGO 分數",
+            "0",
+            "1",
+            "2",
+            "4"
+          ],
+          "rows": [
+            [
+              "年齡",
+              "< 40",
+              "**≥ 40**",
+              "",
+              ""
+            ],
+            [
+              "前一次懷孕",
+              "葡萄胎",
+              "流產",
+              "**足月**",
+              ""
+            ],
+            [
+              "隔幾個月",
+              "< 4",
+              "4–6",
+              "7–12",
+              "**> 12**"
+            ],
+            [
+              "治療前 hCG",
+              "< 1,000",
+              "1,000–10,000",
+              "10,000–100,000",
+              "**> 100,000**"
+            ],
+            [
+              "最大腫瘤",
+              "< 3 cm",
+              "3–4 cm",
+              "≥ 5 cm",
+              ""
+            ],
+            [
+              "轉移在哪",
+              "**肺**",
+              "脾、腎",
+              "**腸胃**",
+              "**腦、肝**"
+            ],
+            [
+              "轉移幾個",
+              "0",
+              "1–4",
+              "5–8",
+              "> 8"
+            ],
+            [
+              "化療失敗過",
+              "",
+              "",
+              "1 種藥",
+              "≥ 2 種藥"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**總分 0–6 = 低危險；≥ 7 = 高危險**\n- 第 I 期多半低危險；第 **IV 期**一律當**高危險**\n- PSTT、ETT **不用**這張分數表"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼前一次是足月產，反而比葡萄胎高分？**\n- 葡萄胎後大家都在追 hCG → **發現得早**\n- 足月產後沒有人想到 → **發現得晚**，而且多半已經是**絨毛膜癌**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：檢查做到哪裡",
+          "text": "- 基本：骨盆超音波＋**胸部 X 光**（算肺轉移數目用 X 光）\n- FIGO 2025：用 CT 的話，**≥ 1 cm** 才算進分數；肺有 ≥ 1 cm 的病灶 → 加做**腦、腹、骨盆**影像\n- 懷疑腦轉移但影像看不到 → 比**腦脊髓液和血清的 hCG**：正常時血清遠高於腦脊髓液，超過 **60 倍**；**低於 60 倍**才懷疑腦轉移\n- hCG 一直低低的、病人很好 → 先驗**尿**：血有尿沒有 → **假陽性**（異嗜性抗體）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 肺轉移是第 **III** 期，**不加分**；腸轉移是第 **IV** 期、2 分 → 預後**不一樣**（FC 109 年）\n- CSF：血清 = **1：100**，比 1：60 **還少** → 腦轉移機會**小**（FC 109 年）\n- 高危險定義是 **≥ 7**；104 年選項只有「5–7」和「≥ 8」→ 官方答案 **≥ 8**\n- FC 表格 hCG 第一格印「< 10」，應該是 **< 10³（1,000）**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.41 p.2773–2777"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.13 p.240–242（Table 13-4、13-5）"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70275，經 PubMed 取得）",
+          "pages": "78–86"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、M p.329–330；考題 p.333–334、337"
+        }
+      ]
+    },
+    {
+      "title": "GTN 的治療　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "病人",
+            "治療"
+          ],
+          "rows": [
+            [
+              "**低危險（≤ 6 分）**，想生",
+              "**單一藥**：**methotrexate** 或 **actinomycin-D**"
+            ],
+            [
+              "低危險，不想生",
+              "可切子宮，**還是要加單一藥**"
+            ],
+            [
+              "單一藥無效",
+              "換另一種單一藥 → 再不行用多種藥"
+            ],
+            [
+              "**高危險（≥ 7 分）或第 IV 期**",
+              "一開始就用**多種藥：EMA-CO**"
+            ],
+            [
+              "**PSTT、ETT**",
+              "第 I 期：**切子宮**；有轉移：手術＋多種藥"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **EMA-CO** = **E**toposide、**M**ethotrexate、**A**ctinomycin-D、**C**yclophosphamide、vincristine（**O**ncovin）\n- 打到 hCG 正常後**再多打幾次**：低危險約 2–3 次，高危險至少 3 次\n- 就算有轉移也**常常治得好**：低危險接近 **100%**，高危險約 **90%**\n- 治完追 hCG：Berek、Williams、FIGO **12 個月**（FC 寫 18 個月）；期間**避孕**\n- 化療後**可以正常懷孕**，畸形沒有增加"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 GTN 連轉移都治得好？**\n- 滋養層長得**非常快** → 對打擊細胞分裂的藥**很敏感**\n- 有 **hCG** 這個很準的指標 → 殘留一點點都知道\n- PSTT、ETT 長得**慢** → 藥效差 → 靠**手術**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "轉移部位",
+            "特別注意"
+          ],
+          "rows": [
+            [
+              "**腦**",
+              "容易**出血**；化療＋（考試）**放射線**；有出血或壓迫 → 開顱"
+            ],
+            [
+              "**肝**",
+              "會破裂大出血；必要時栓塞或手術"
+            ],
+            [
+              "**陰道**",
+              "**不要切片**；出血先**塞紗布**，再考慮栓塞"
+            ],
+            [
+              "肺",
+              "化療為主；X 光上的疤可以一直在"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**腦轉移要不要照全腦？新舊說法不同**\n- 考題（107 年，NETDC）：**化療＋腦部放射線**\n- FIGO 2025：重點是**化療**（提高 methotrexate 劑量，有的中心加打脊髓腔）；全腦放射線**沒有證據提高治癒率**，又有長期毒性，歐洲和國際新指引**不建議**；可考慮**立體定位**放射線\n- 多種藥都無效時，可用**免疫治療**（pembrolizumab）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 對化療反應**最差**的是 **PSTT**，不是有轉移的（FC 108 年）\n- 高危險群**一開始就用**多種藥，不是先試 methotrexate（FC 109 年）\n- 分期靠**臨床**，不是手術病理；不用先開刀才化療（FC 106 年）\n- 第 III 期緩解率超過 **95%**（FC 詳解），不是 50%"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.41 p.2777–2788（Table 41-4）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.13 p.242–243"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70275，經 PubMed 取得）",
+          "pages": "78–86"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、M p.330–331；考題 p.333–336"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 113 年）：LMP 6 週，大量出血、噁心嚴重；BP 140/90，子宮像 12 週，子宮頸口沒開；hCG 400,000，超音波暴風雪、沒有胎兒",
+          "text": "1. 驗孕陽性＋出血 → 流產、外孕、葡萄胎\n2. 子宮**比週數大** → 流產和外孕都不會\n3. hCG 400,000，6 週不該這麼高 → 葡萄胎或雙胞胎\n4. 超音波**沒有胎兒、很多小黑洞** → 不是雙胞胎 → **完全葡萄胎**\n5. 血壓 140/90 在 20 週前 → 也支持葡萄胎；要查**甲狀腺、血球、蛋白尿**\n6. 處理：穩定後**吸刮**，送病理，每週追 hCG"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 109 年）：下面哪個對？腸轉移和肺轉移預後一樣／高危險群先用 methotrexate／CSF：血清 hCG 1：100 表示腦轉移機會小",
+          "text": "1. 腸 = 第 **IV** 期、2 分；肺 = 第 **III** 期、0 分 → 不一樣\n2. 高危險 = **≥ 7 分** → 直接 **EMA-CO**\n3. 腦裡沒有腫瘤 → 腦脊髓液的 hCG 應該**很少**\n4. 界線是 **1：60**；1：100 比它更少 → **不像腦轉移**\n5. → 第三個對"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：32 歲，足月產後 5 個月還一直出血，這週開始咳血。胸部 X 光兩側多個圓形結節。之前沒驗過孕",
+          "text": "1. 別急著想肺癌或肺結核 → 年輕、產後、**出血＋咳血**\n2. 先驗 **hCG**：125,000 → **GTN**，產後最可能是**絨毛膜癌**\n3. 肺轉移 → 至少第 **III** 期；加做**腦、腹部**影像\n4. 算分：足月 2＋5 個月 1＋hCG > 100,000 4 = 已經 **7 分** → 高危險\n5. → 不用等切片，轉到有經驗的中心打 **EMA-CO**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.41 p.2764–2785"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "考題 p.332–334"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下乙、M 原頁影像核對，共 15 題；題號為本篇重編。官方答案都沒有更動。第 10 題（分數）的正確界線是 ≥ 7，選項中最接近的是「≥ 8」。第 13 題的腦部放射線現在有爭議，見〈GTN 的治療〉段落。另有一題 GTN 高危險因子（多種藥）收在血液腫瘤科〈婦癌、頭頸癌、黑色素瘤與肉瘤〉。"
+        },
+        {
+          "type": "heading",
+          "text": "分類與兩種葡萄胎（§分類與兩種葡萄胎）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：關於 partial hydatidiform mole 的敘述，下列何者錯誤？（A 染色體以三倍體（triploid）表現，多出的一套來自父親 B 相較於 complete hydatidiform mole，更容易進展成侵襲性癌症 C 病理特徵可以看到胎兒組織 D 相較於 complete hydatidiform mole，通常 β-hCG level 較低）（FC 113 年）",
+          "text": "**答：(B)。** 完全的才容易變惡性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：以病理組織來分，葡萄胎可區分為完全性與部分性葡萄胎（complete/partial mole）兩大類。下列何者為部分性葡萄胎（partial mole）最可能的染色體型態（karyotype）？（A 45, XO B 46, XY C 46, XX D 69, XXY）（FC 106 年）",
+          "text": "**答：(D)。** 部分 = 三套。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：關於妊娠滋養細胞腫瘤（gestational trophoblastic disease）的敘述，下列何者最不適當？（A 一般分為良性的葡萄胎及侵襲性葡萄胎（hydatidiform mole and invasive mole）和惡性的胎盤處滋養細胞腫瘤及絨毛腺癌（placental-site trophoblastic tumor and choriocarcinoma） B 葡萄胎（complete hydatidiform mole）最常見的染色體型態（karyotype）是 46,XX、但是也可見到少數的 46,XY karyotype C 部分葡萄胎（partial hydatidiform mole）的典型特徵，包括明顯的間質滋養細胞包含體（stromal trophoblastic inclusions），明顯的絨毛扇形樣（villous scalloping），以及可以見到胎兒組織 D 對於第一期胎盤處滋養細胞腫瘤（stage I placental-site trophoblastic tumor）的治療，應該做全子宮切除，才是適當的處理方式）（FC 106 年）",
+          "text": "**答：(A)。** 侵襲性葡萄胎是惡性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：關於妊娠滋養細胞疾病（gestational trophoblastic disease-GTD；gestational trophoblastic tumor-GTT；gestational trophoblastic neoplasm-GTN），下列何者敘述婦癌醫師較有一致的看法？（A GTT 或 GTN 中要依手術病理之期別後，開始化學治療 B 轉移到肺部為第三期，治療後之緩解率將近 50% C 均對單劑化學藥物的治療有反應 D 葡萄胎（complete hydatidiform mole）比部分葡萄胎（partial hydatidiform mole）少見）（FC 106 年）",
+          "text": "**答：(D)。** 部分葡萄胎約 1/700，完全約 1/1,500 以下。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：有關妊娠滋養層細胞疾病（gestational trophoblastic disease）的敘述，下列何者正確？（A 發生率為每 10,000 次正常懷孕中有一個發生 B 患者的 beta-hCG 值通常比預期中還低 C 部分性葡萄胎（partial mole）多為三套染色體，在治療過後常有惡性變化 D 完全性葡萄胎（complete mole）多為雙套染色體，所有染色體皆來自父系）（FC 103 年）",
+          "text": "**答：(D)。** 雙套、全父系。"
+        },
+        {
+          "type": "heading",
+          "text": "症狀與診斷（§症狀與診斷）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：25 歲女性因最近一天內出現大量陰道出血而來到急診就診，這位女性自述：最近一週出現嚴重噁心感、最後一次月經開始日為 6 週前、自行驗孕尿液懷孕試驗呈陽性反應，到急診時，其血壓為 140/90 mmHg、心跳每分鐘 120 下，身體理學檢查發現其子宮大小約為懷孕 12 週、子宮頸長度正常且子宮頸口關閉未開，抽血檢驗發現血清 β-人類絨毛膜刺激激素（β-hCG）值為 400,000 mIU/mL，骨盆腔超音波檢查發現如圖所示：在子宮腔內充滿雜回音性的（mixed echogenic）組織且伴隨很多的低回音性的囊狀間隙（anechoic cystic spaces）、似暴風雪狀（snowstorm appearance）、看不到羊膜囊或胎兒發育。下列何者為最正確的診斷？（A 早期懷孕流產（early pregnancy loss） B 子宮外孕（ectopic pregnancy） C 妊娠滋養層細胞疾病（gestational trophoblastic disease） D 雙胞胎妊娠（twin pregnancy））（FC 113 年）",
+          "text": "**答：(C)。** 子宮太大＋hCG 太高＋暴風雪。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-gtd/fc-113-us.png",
+          "label": "第 6 題附圖（FC 原圖）",
+          "caption": "經陰道超音波，整個畫面都是子宮腔。",
+          "explain": "**【怎麼看】**子宮腔塞滿灰白組織，裡面一堆**小黑洞**，找不到胎囊和胎兒 = **葡萄胎**。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：關於 gestational trophoblastic disease（GTD）的敘述，下列何者錯誤？（A GTD 是一種胎盤內細胞滋養層不正常增生的疾病 B GTD 的病人血中 human chorionic gonadotropin（hCG）都會異常上升 C gestational trophoblastic neoplasia（GTN）化療治癒後仍有機會正常懷孕 D gestational trophoblastic neoplasia（GTN）在低風險未轉移前，使用化療反應率不錯（high remission rate））（FC 111 年）",
+          "text": "**答：(B)。** 部分葡萄胎的 hCG 可以正常。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：常見的滋養層細胞疾病（gestational trophoblastic disease）的臨床表現是：（A 咳嗽 B 陰道出血 C 腹痛 D 血栓）（FC 104 年）",
+          "text": "**答：(B)。** 最常見是陰道出血。"
+        },
+        {
+          "type": "heading",
+          "text": "GTN 診斷與分數（§GTN：怎麼診斷、分期、算分數）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：Choriocarcinoma 轉移部位最常見在何處？（A 肺 B 陰道 C 腦部 D 骨盆）（FC 111 年）",
+          "text": "**答：(A)。** 肺 80%，陰道 30%。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：對持續性妊娠滋養層細胞腫瘤（persistent gestational trophoblastic tumor）在選擇化學治療時所採用的 WHO prognostic scoring system，所謂高度危險是指 score：（A ＜ 2 B 2–4 C 5–7 D ≧ 8）（FC 104 年）",
+          "text": "**答：(D)。** 定義是 ≥ 7；選最接近的 ≥ 8。"
+        },
+        {
+          "type": "heading",
+          "text": "GTN 治療（§GTN 的治療）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：有關絨毛膜癌（choriocarcinoma）之敘述，下列何者正確？（A 治療時依據病理組織中具備幾個危險因素而定 B 單一轉移而言，腸道轉移之預後與肺臟轉移同級 C 若屬高危險群，應該一開始就用 methotrexate 或 actinomycin-D D 脊髓液和血清比（CSF：serum）之 hCG 比值為 1：100 時，表示腦部轉移之機會小）（FC 109 年）",
+          "text": "**答：(D)。** 低於 1：60 → 不像腦轉移。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：下列那一種妊娠滋養細胞腫瘤（gestational trophoblastic neoplasia, GTN），對化療的反應最差？（A 絨毛腺癌（choriocarcinoma） B 胎盤處滋養細胞腫瘤（placental-site trophoblastic tumor） C 侵襲性（invasive）GTN D 轉移性（metastatic）GTN）（FC 108 年）",
+          "text": "**答：(B)。** PSTT 靠手術。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：妊娠滋養細胞疾病（gestational trophoblastic disease）轉移到腦的治療，在沒有出血及壓迫性症狀的狀況下，下列何者是 NETDC（New England Trophoblastic Disease Center [Dana-Farber Cancer Institute]）所建議的優先治療方法？（A 全腦放射線治療（whole-brain radiation） B 立體定位放射線手術治療（stereotactic radiosurgery） C 開顱手術（craniotomy） D 結合化療及放射線治療（combination of chemotherapy and brain irradiation））（FC 107 年）",
+          "text": "**答：(D)。** 化療＋放射線；有出血才開顱。"
+        },
+        {
+          "type": "heading",
+          "text": "葡萄胎處理（§葡萄胎的處理與追蹤）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：一位 33 歲女性 G4P3，因為陰道出血至急診室求醫，病人自述根據月經週期，目前妊娠 12 週，檢查後血壓 110/70 mmHg，心率 88 下／分鐘，血紅素：9.6 g/dL，β-hCG：35,000 mIU/mL。超音波發現子宮內無胎兒但有囊泡狀物，最佳的治療是：（A 子宮切除（hysterectomy） B 子宮擴刮術（dilation & curettage） C 化學治療 D 放射線治療）（FC 104 年）",
+          "text": "**答：(B)。** 葡萄胎先吸刮。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：有關葡萄胎（hydatidiform mole）的敘述，下列何者錯誤？（A 在超音波檢查下，常見子宮腔內呈暴風雪（snow storm）樣影像 B 母親年齡較大懷孕是危險因子 C 患者有時會有嚴重噁心、嘔吐現象，血液中 hCG 值很高 D 完全性葡萄胎因轉為絨毛膜癌機會很高，治療應以全子宮切除手術為佳）（FC 104 年）",
+          "text": "**答：(D)。** 標準是吸刮＋追 hCG。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "子宮比週數大＋hCG 超高＋暴風雪",
+              "**完全葡萄胎**"
+            ],
+            [
+              "20 週前子癇前症",
+              "**葡萄胎**"
+            ],
+            [
+              "46,XX 全父系、p57 陰性",
+              "**完全**"
+            ],
+            [
+              "69,XXY、有胎兒、扇貝邊",
+              "**部分**"
+            ],
+            [
+              "葡萄胎第一步",
+              "**吸刮**，Rh 陰性打 anti-D"
+            ],
+            [
+              "追蹤期間",
+              "**避孕**；口服藥可以，IUD 等 hCG 正常"
+            ],
+            [
+              "hCG 3 週持平或 2 週上升",
+              "**GTN**"
+            ],
+            [
+              "沒有絨毛的滋養層",
+              "**絨毛膜癌**"
+            ],
+            [
+              "最常轉移到",
+              "**肺**，再來**陰道**"
+            ],
+            [
+              "肺 = ？期",
+              "**III**；肺以外的遠處 = **IV**"
+            ],
+            [
+              "4 分的項目",
+              "> 12 個月、hCG > 100,000、**腦肝轉移**、> 8 個、失敗 ≥ 2 種藥"
+            ],
+            [
+              "≤ 6 分／≥ 7 分",
+              "**MTX 或 Act-D**／**EMA-CO**"
+            ],
+            [
+              "PSTT、ETT",
+              "**切子宮**"
+            ],
+            [
+              "陰道藍紫色腫塊",
+              "**不要切片**"
+            ],
+            [
+              "產後咳血、一直出血",
+              "驗 **hCG**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
