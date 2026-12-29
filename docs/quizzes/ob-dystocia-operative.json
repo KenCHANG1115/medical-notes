@@ -1,0 +1,871 @@
+{
+ "id": "ob-dystocia-operative",
+ "note": "ob-dystocia-operative",
+ "title": "Dystocia, Operative & Cesarean Delivery：難產、器械生產、剖腹與肩難產",
+ "version": 1,
+ "questions": [
+  {
+   "id": "ob-dystocia-operative-fc1",
+   "type": "single",
+   "tag": "難產的 3P 與異常產程",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "不正常產程（abnormal labor patterns）中的產程拖延（protraction disorders）是指下列何者？",
+   "options": [
+    "活動期延長（prolonged active phase）",
+    "活動期擴張拖延（protracted active-phase dilation）",
+    "減速期延長（prolonged deceleration phase）",
+    "潛伏期拖延（protracted latent phase）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。不是標準名稱。",
+    "**正確**。",
+    "錯。這是停滯類。",
+    "錯。"
+   ],
+   "explain": "考點：拖延 = 慢但有動。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc2",
+   "type": "single",
+   "tag": "難產的 3P 與異常產程",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "異常產程（產程遲滯）的處置，下列何者錯誤？",
+   "options": [
+    "當初胎的 latent phase 超過 20 小時，定義為 prolonged latent phase",
+    "在非緊急狀況下，prolonged latent phase 的處理方式，一般而言應考慮加 oxytocin 催生",
+    "初胎出現第一產程 protraction disorders（子宮頸擴張＜ 1.2 cm/hr）時，應考慮觀察產程並給予支持",
+    "當第二產程出現 arrest disorders 超過兩小時，應評估是否有胎頭骨盆不對稱。若無，可給與 oxytocin 繼續催生"
+   ],
+   "answer": 1,
+   "why": [
+    "正確。",
+    "**錯誤（本題答案）**。先休息、支持。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：潛伏期過長先觀察。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc3",
+   "type": "single",
+   "tag": "難產的 3P 與異常產程",
+   "sec": 1,
+   "source": "FC 111 年",
+   "stem": "難產（dystocia）的定義為產程進展異常的緩慢，一般有三個因素可造成。下列何者錯誤？",
+   "options": [
+    "pubis：symphysis shape 異常",
+    "power：uterine contractility 不夠好",
+    "passenger：fetus 過大",
+    "passage：pelvis 太窄或軟組織過多"
+   ],
+   "answer": 0,
+   "why": [
+    "**錯誤（本題答案）**。是 passage。",
+    "正確。",
+    "正確。",
+    "正確。"
+   ],
+   "explain": "考點：power、passenger、passage。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc4",
+   "type": "single",
+   "tag": "難產的 3P 與異常產程",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "難產（dystocia）的發生，與下列何條件無關？",
+   "options": [
+    "powers（uterine contractility and expulsive effort）",
+    "passenger（fetus）",
+    "passage（pelvis）",
+    "Pitocin augmentation"
+   ],
+   "answer": 3,
+   "why": [
+    "有關。",
+    "有關。",
+    "有關。",
+    "**無關（本題答案）**。那是治療。"
+   ],
+   "explain": "考點：Pitocin = oxytocin。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc5",
+   "type": "single",
+   "tag": "胎位不正",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "關於分娩時期的 presentation，下圖為何？",
+   "options": [
+    "complicated presentation",
+    "neglected presentation",
+    "brow presentation",
+    "compound presentation"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。這是指沒處理的橫位。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：頭旁邊有手 = 複合位。",
+   "img": [
+    {
+     "src": "figures/ob-dystocia-operative/w23-8.jpg",
+     "cap": "Williams Fig. 23-8A（代替原題照片）"
+    }
+   ]
+  },
+  {
+   "id": "ob-dystocia-operative-fc6",
+   "type": "single",
+   "tag": "胎位不正",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "有關單胞胎臀位陰道產之敘述，下列何者錯誤？",
+   "options": [
+    "足月時，臀位之機率為 3~4%",
+    "最適合臀位陰道產的胎兒姿勢為 frank breech",
+    "羊水量異常為臀位危險因子之一",
+    "前胎剖腹產為臀位陰道產之絕對禁忌症"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。相對禁忌。"
+   ],
+   "explain": "考點：前胎剖腹是相對禁忌。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc7",
+   "type": "single",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "關於使用產鉗生產的先決條件，下列敘述何者最不適當？",
+   "options": [
+    "破水後方能使用",
+    "胎頭不需要 engage 到骨盆",
+    "子宮頸須開全",
+    "胎兒無已知的凝血功能病變"
+   ],
+   "answer": 1,
+   "why": [
+    "適當。",
+    "**不適當（本題答案）**。",
+    "適當。",
+    "適當。"
+   ],
+   "explain": "考點：頭一定要 engaged。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc8",
+   "type": "single",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "第一胎足月的孕婦於產房待產中，下列何種情況出現時，可考慮真空吸引生產？",
+   "options": [
+    "潛伏期（latent phase）時家屬表示，因時辰良好應儘快讓胎兒娩出",
+    "第一產程中產婦疼痛難忍大聲哀嚎",
+    "第一產程中破水，內診發現臍帶掉落於陰道下半部",
+    "第二產程中出現胎心音異常減速，胎頭低位已呈現著冠（crowning）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。還在潛伏期。",
+    "錯。沒開全。",
+    "錯。要緊急剖腹。",
+    "**正確**。"
+   ],
+   "explain": "考點：開全＋頭低＋有理由。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc9",
+   "type": "single",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "以真空吸引娩出胎兒，較適合的壓力大約是多少 kg/cm²？",
+   "options": [
+    "0.2 kg/cm²",
+    "0.6 kg/cm²",
+    "1.0 kg/cm²",
+    "2.0 kg/cm²"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。吸不住。",
+    "**正確**。",
+    "錯。太強。",
+    "錯。太強。"
+   ],
+   "explain": "考點：0.6–0.8 kg/cm²。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc10",
+   "type": "single",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "下列何者為使用真空吸引器（vacuum extraction）的禁忌症？",
+   "options": [
+    "胎兒為面產式（face presentation）",
+    "妊娠 35 週",
+    "羊膜絨毛膜發炎（chorioamnionitis）",
+    "過期妊娠（post-term pregnancy）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。34 週以上可以。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：臉位不能吸。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc11",
+   "type": "single",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "如圖所示，為真空吸引輔助陰道生產，最適合放置真空吸引器之胎兒頭部位置。下列敘述何者不是放置於該處之優點？",
+   "options": [
+    "提供最大的吸引力道",
+    "幫助頭部伸展（extension）",
+    "讓胎兒頭部的最小徑經過骨盆腔出口",
+    "降低真空吸引器於輔助生產時，與胎兒頭部脫開之機會"
+   ],
+   "answer": 1,
+   "why": [
+    "是優點。",
+    "**不是（本題答案）**。是幫助彎曲。",
+    "是優點。",
+    "是優點。"
+   ],
+   "explain": "考點：flexion point。",
+   "img": [
+    {
+     "src": "figures/ob-dystocia-operative/fc-flexion.jpg",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-dystocia-operative-fc12",
+   "type": "single",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "一位 35 歲懷孕 39 週 G2P1 的經產婦，產檢時超音波檢查預估胎兒體重約 4,050 公克，下列敘述何者正確？",
+   "options": [
+    "巨嬰（fetal macrosomia）是導致肩難產之風險因子",
+    "儘快安排催生（elective induction）",
+    "超音波預估的胎兒體重，可以準確的預防肩難產",
+    "施行計畫性之剖腹生產（planned cesarean delivery）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有好處。",
+    "錯。預測不準。",
+    "錯。沒到 5000 公克。"
+   ],
+   "explain": "考點：5000；糖尿病 4500。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc13",
+   "type": "single",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "下列那一種方式不是處理肩難產的方法？",
+   "options": [
+    "Woods corkscrew maneuver",
+    "Fundal pressure",
+    "McRoberts maneuver",
+    "Delivery of the posterior shoulder"
+   ],
+   "answer": 1,
+   "why": [
+    "是。",
+    "**不是（本題答案）**。會卡更緊。",
+    "是。",
+    "是。"
+   ],
+   "explain": "考點：壓恥骨上，不壓子宮底。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc14",
+   "type": "single",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "如圖所示之生產方式，為何種肩難產輔助方法？",
+   "options": [
+    "Rubin maneuver",
+    "McRoberts maneuver",
+    "Fundal pressure",
+    "Woods corkscrew maneuver"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：大腿往肚子彎。",
+   "img": [
+    {
+     "src": "figures/ob-dystocia-operative/fc-mcroberts.jpg",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "ob-dystocia-operative-fc15",
+   "type": "single",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "肩難產最容易發生的問題是：",
+   "options": [
+    "膈神經受傷",
+    "臂神經叢受傷",
+    "鎖骨骨折",
+    "肱骨骨折"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "會，但比較少。",
+    "會，但比較少。"
+   ],
+   "explain": "考點：臂神經叢最常見。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc18",
+   "type": "single",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "肩難產的定義，是胎頭娩出後至少幾分鐘以上肩膀仍無法娩出？",
+   "options": [
+    "1 分鐘",
+    "2 分鐘",
+    "3 分鐘",
+    "4 分鐘"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：60 秒。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc19",
+   "type": "single",
+   "tag": "剖腹產",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "下列何者不是剖腹產的適應症？",
+   "options": [
+    "胎兒窘迫",
+    "產程遲滯",
+    "陰道乙型鏈球菌篩檢呈陽性",
+    "前置胎盤"
+   ],
+   "answer": 2,
+   "why": [
+    "是。",
+    "是。",
+    "**不是（本題答案）**。給 penicillin。",
+    "是。"
+   ],
+   "explain": "考點：GBS 給藥就好。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc20",
+   "type": "single",
+   "tag": "剖腹產",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "有關剖腹生產的潛在合併症，下列敘述何者錯誤？",
+   "options": [
+    "出血較自然生產多",
+    "靜脈血栓發生機率較高",
+    "對特殊的孕婦，必須考慮術前術後胰島素、抗凝血劑的銜接",
+    "骨盆底部肌肉受損機會較高"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。比較低。"
+   ],
+   "explain": "考點：剖腹保護骨盆底。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc21",
+   "type": "single",
+   "tag": "剖腹產",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "關於剖腹產時的傷口預防感染，若前胎剖腹的產婦身高 161 公分，孕前體重 60 公斤，產前體重 70 公斤，無內外科合併症且表皮清潔乾淨，產婦對盤尼西林過敏，則下列處置何者最適當？",
+   "options": [
+    "1.5 mg cefazolin 每 8 小時給與注射",
+    "120 mg gentamycin 單次給與注射",
+    "600 mg clindamycin 併 gentamycin 80 mg 單次給與注射",
+    "1.0 gm ceftriaxone 每 12 小時給與注射"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。過敏。",
+    "錯。不蓋陽性菌和厭氧菌。",
+    "**正確**。",
+    "錯。過敏，也不用重複打。"
+   ],
+   "explain": "考點：兩種藥、單次。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc22",
+   "type": "single",
+   "tag": "剖腹產",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "有關剖腹產孕婦之預防性抗生素之給予，若孕婦對 penicillin 或 cephalosporin 嚴重過敏，下列何者為最適合之預防性抗生素？",
+   "options": [
+    "clindamycin",
+    "levofloxacin",
+    "clindamycin 加上 gentamicin",
+    "clindamycin 加上 metronidazole"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。少了陰性菌。",
+    "錯。",
+    "**正確**。",
+    "錯。少了陰性菌。"
+   ],
+   "explain": "考點：clindamycin ＋ gentamicin。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc23",
+   "type": "single",
+   "tag": "前胎剖腹",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "有一位 35 歲懷孕 38 週 G2P1 的孕婦，三年前因胎位不正接受剖腹生產，此胎她想要嘗試剖腹產後陰道分娩（trial of labor after cesarean delivery, TOLAC）。若與選擇性重複剖腹生產（elective repeat cesarean delivery）比較，下列何者於 TOLAC 時對母體之風險（maternal complication）較不會增加？",
+   "options": [
+    "輸血（transfusion）",
+    "子宮切除（hysterectomy）",
+    "子宮感染（uterine infection）",
+    "子宮裂開（uterine dehiscence）"
+   ],
+   "answer": 1,
+   "why": [
+    "會增加。",
+    "**不增加（本題答案）**。",
+    "會增加。",
+    "會增加。"
+   ],
+   "explain": "考點：子宮切除差不多。"
+  },
+  {
+   "id": "ob-dystocia-operative-fc24",
+   "type": "single",
+   "tag": "前胎剖腹",
+   "sec": 6,
+   "source": "FC 109 年",
+   "stem": "33 歲王小姐，G3P2、第一胎於 5 年前足月陰道生產，第二胎於 2 年前因前置胎盤接受剖腹生產，目前懷孕第三胎，胎位為正常頭位。關於本次生產方式的諮詢，下列何者錯誤？",
+   "options": [
+    "曾經陰道生產過，這胎嘗試陰道生產的成功率明顯提高",
+    "若考慮陰道生產，因有子宮破裂的風險，建議到有完整急救設備並可隨時緊急剖婦產的醫院待產",
+    "若考慮陰道生產，前次手術為子宮下段橫切術比傳統直切術造成子宮破裂的發生率低，較為安全",
+    "若考慮陰道生產，不建議施打減痛分娩，因產婦對疼痛不敏感可能延誤子宮破裂的診斷"
+   ],
+   "answer": 3,
+   "why": [
+    "正確。",
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。可以打。"
+   ],
+   "explain": "考點：破裂先看胎心音。"
+  },
+  {
+   "id": "ob-dystocia-operative-n01",
+   "type": "single",
+   "tag": "難產的 3P 與異常產程",
+   "sec": 1,
+   "source": "自編",
+   "stem": "初產，開到 7 公分，已破水，收縮 230 Montevideo units。3 小時沒進展，胎心音正常。照現在的共識？",
+   "options": [
+    "還可以再等，滿 4 小時才算停滯",
+    "已經停滯，立刻剖腹",
+    "用產鉗",
+    "用真空吸引"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。收縮夠要 4 小時。",
+    "錯。還沒到。",
+    "錯。沒開全。",
+    "錯。沒開全。"
+   ],
+   "explain": "考點：收縮夠 4 小時，不夠 6 小時。"
+  },
+  {
+   "id": "ob-dystocia-operative-n02",
+   "type": "single",
+   "tag": "胎位不正",
+   "sec": 2,
+   "source": "自編",
+   "stem": "圖中的臉位，下巴一直朝向薦骨，已開全。怎麼生？",
+   "options": [
+    "剖腹",
+    "真空吸引",
+    "等它自然產",
+    "壓子宮底"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。頭不能再彎過恥骨。",
+    "錯。臉位不能吸。",
+    "錯。不轉就出不來。",
+    "錯。"
+   ],
+   "explain": "考點：下巴朝後 → 剖腹。",
+   "img": [
+    {
+     "src": "figures/ob-dystocia-operative/w23-4.jpg",
+     "cap": "Williams Fig. 23-4"
+    }
+   ]
+  },
+  {
+   "id": "ob-dystocia-operative-n03",
+   "type": "single",
+   "tag": "胎位不正",
+   "sec": 2,
+   "source": "自編",
+   "stem": "37 週初產，臀位，羊水正常，胎盤在後壁。下一步？",
+   "options": [
+    "討論外轉術",
+    "等到 41 週",
+    "立刻剖腹",
+    "產鉗"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。37 週起可以做。",
+    "錯。錯過時機。",
+    "錯。沒有急的理由。",
+    "錯。"
+   ],
+   "explain": "考點：外轉從 37 週起。"
+  },
+  {
+   "id": "ob-dystocia-operative-n04",
+   "type": "single",
+   "tag": "胎位不正",
+   "sec": 2,
+   "source": "自編",
+   "stem": "人工破水後胎心突然掉到 70，內診摸到搏動的帶子，開 5 公分。手要做什麼？",
+   "options": [
+    "把頭往上推，同時準備緊急剖腹",
+    "把臍帶塞回去",
+    "真空吸引",
+    "壓子宮底"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。會讓血管痙攣，也耽誤時間。",
+    "錯。沒開全。",
+    "錯。壓更緊。"
+   ],
+   "explain": "考點：臍帶脫垂先解除壓迫。"
+  },
+  {
+   "id": "ob-dystocia-operative-n05",
+   "type": "single",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "自編",
+   "stem": "真空吸引後 2 小時，新生兒頭皮整片腫、會波動、超過骨縫，心跳 190、臉色蒼白。最可能？",
+   "options": [
+    "帽狀腱膜下出血",
+    "頭血腫",
+    "產瘤（caput）",
+    "顏面神經受傷"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。會休克。",
+    "錯。不過骨縫。",
+    "錯。是水腫，不會休克。",
+    "錯。"
+   ],
+   "explain": "考點：過骨縫＋休克。"
+  },
+  {
+   "id": "ob-dystocia-operative-n06",
+   "type": "single",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "自編",
+   "stem": "圖中醫師在做什麼？",
+   "options": [
+    "拉出後手臂",
+    "McRoberts",
+    "Zavanelli",
+    "外轉術"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是彎大腿。",
+    "錯。那是推回去。",
+    "錯。"
+   ],
+   "explain": "考點：後手臂出來，兩肩距離變短。",
+   "img": [
+    {
+     "src": "figures/ob-dystocia-operative/w27-3.jpg",
+     "cap": "Williams Fig. 27-3"
+    }
+   ]
+  },
+  {
+   "id": "ob-dystocia-operative-n07",
+   "type": "single",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "自編",
+   "stem": "肩難產出生的寶寶，右手垂直、內轉、手腕彎，手指會抓。傷到哪裡？",
+   "options": [
+    "C5–6（Erb）",
+    "C8–T1（Klumpke）",
+    "顏面神經",
+    "膈神經"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是手掌手指不會動。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：手指會動 = 上段。"
+  },
+  {
+   "id": "ob-dystocia-operative-n08",
+   "type": "single",
+   "tag": "剖腹產",
+   "sec": 5,
+   "source": "自編",
+   "stem": "剖腹產的 cefazolin 什麼時候給？",
+   "options": [
+    "劃刀前 60 分鐘內",
+    "夾臍帶後",
+    "縫完皮膚後",
+    "術後第 1 天開始吃 7 天"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。感染會比較多。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：劃刀前一次就好。"
+  },
+  {
+   "id": "ob-dystocia-operative-n09",
+   "type": "single",
+   "tag": "前胎剖腹",
+   "sec": 6,
+   "source": "自編",
+   "stem": "上次因 26 週早產做傳統直切剖腹。這胎頭位，想自然產。建議？",
+   "options": [
+    "不建議，安排剖腹",
+    "可以試",
+    "用 misoprostol 催熟",
+    "等陣痛再說"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。破裂率高。",
+    "錯。",
+    "錯。更危險。",
+    "錯。還沒陣痛就可能破。"
+   ],
+   "explain": "考點：直切不能試。"
+  },
+  {
+   "id": "ob-dystocia-operative-c01",
+   "type": "case",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：肩難產",
+   "stem": "32 歲，妊娠糖尿病控制不好，40 週。第二產程 2.5 小時，頭出來後又縮回貼著會陰。",
+   "steps": [
+    {
+     "stem": "這是？",
+     "options": [
+      "肩難產",
+      "胎盤早剝",
+      "臍帶脫垂",
+      "子宮外翻"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。Turtle sign。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "Turtle sign。"
+    },
+    {
+     "stem": "叫人之後，第一個動作？",
+     "options": [
+      "McRoberts ＋恥骨上加壓",
+      "壓子宮底",
+      "用力拉頭",
+      "Zavanelli"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。禁忌。",
+      "錯。會扯傷神經。",
+      "錯。最後手段。"
+     ],
+     "explain": "先做最簡單的。"
+    },
+    {
+     "stem": "30 秒後還是不出來。下一步？",
+     "options": [
+      "拉出後手臂或旋轉肩膀",
+      "再等 5 分鐘",
+      "真空吸引",
+      "給 terbutaline"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。會缺氧。",
+      "錯。頭已經出來了。",
+      "錯。"
+     ],
+     "explain": "換下一招，不要等。"
+    },
+    {
+     "stem": "寶寶出來了。媽媽接下來最要注意？",
+     "options": [
+      "產後出血",
+      "低血鈉",
+      "子癇症",
+      "過期妊娠"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。收縮不良和裂傷。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "子宮撐很大，產程又長。"
+    }
+   ]
+  },
+  {
+   "id": "ob-dystocia-operative-f01",
+   "type": "flash",
+   "tag": "難產的 3P 與異常產程",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "難產的 3P？",
+   "back": "**力量、胎兒、產道**。"
+  },
+  {
+   "id": "ob-dystocia-operative-f02",
+   "type": "flash",
+   "tag": "難產的 3P 與異常產程",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "停滯要等多久（新標準）？",
+   "back": "≥ 6 公分、已破水；收縮夠 **4 小時**，不夠 **6 小時**。"
+  },
+  {
+   "id": "ob-dystocia-operative-f03",
+   "type": "flash",
+   "tag": "胎位不正",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "哪種臀位最不會臍帶脫垂？",
+   "back": "**Frank**（腳伸直在臉旁）。"
+  },
+  {
+   "id": "ob-dystocia-operative-f04",
+   "type": "flash",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "器械生產的條件？",
+   "back": "**開全、破水、engaged、知道方向、膀胱空、麻醉夠**。"
+  },
+  {
+   "id": "ob-dystocia-operative-f05",
+   "type": "flash",
+   "tag": "器械生產：產鉗與真空吸引",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "吸引杯放哪裡？",
+   "back": "矢狀縫上，**後囟門前 3 公分**。"
+  },
+  {
+   "id": "ob-dystocia-operative-f06",
+   "type": "flash",
+   "tag": "肩難產",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "肩難產第一步？",
+   "back": "**McRoberts ＋恥骨上加壓**。"
+  },
+  {
+   "id": "ob-dystocia-operative-f07",
+   "type": "flash",
+   "tag": "剖腹產",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "剖腹抗生素，青黴素嚴重過敏？",
+   "back": "**Clindamycin ＋ gentamicin**。"
+  },
+  {
+   "id": "ob-dystocia-operative-f08",
+   "type": "flash",
+   "tag": "前胎剖腹",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "前胎剖腹試產，破裂的第一個徵象？",
+   "back": "**胎心音變差**。"
+  }
+ ]
+}

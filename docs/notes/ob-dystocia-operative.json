@@ -1,0 +1,989 @@
+{
+  "id": "ob-dystocia-operative",
+  "title": "Dystocia, Operative & Cesarean Delivery：難產、器械生產、剖腹與肩難產",
+  "title_en": "Dystocia, Malpresentation, Operative Vaginal Delivery, Shoulder Dystocia, Cesarean Delivery and TOLAC",
+  "title_zh": "異常產程、胎位不正、產鉗與真空吸引、肩難產、剖腹產、前胎剖腹後陰道產",
+  "specialty": "婦產科",
+  "sources": [
+    "Williams Obstetrics 26e - Ch.23 Abnormal Labor (p.433–443)；Ch.27 (p.501–504)；Ch.28 Breech (p.518–528)；Ch.29 Operative Vaginal Delivery (p.533–544)；Ch.30 Cesarean (p.547–560)；Ch.31 Prior Cesarean (p.572–580)；Ch.33 (p.607–609)",
+    "First Choice 醫學(六) 第1冊上 2025 - 第一篇 乙、A (p.102–107) 6 題；乙、B (p.114–121) 10 題；乙、C 肩難產 (p.122–129) 7 題；戊 (p.203) 1 題"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "ob-labor-induction",
+      "name": "正常生產、會陰裂傷與引產"
+    },
+    {
+      "id": "ob-fetal-monitoring",
+      "name": "胎兒評估與胎心音監視"
+    },
+    {
+      "id": "ob-diabetes-thyroid",
+      "name": "妊娠糖尿病、甲狀腺與肥胖"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 24 題｜最常考：**肩難產**、**產鉗和真空吸引的條件**、**前胎剖腹**\n1. 產程卡住 → 想 **3P**：**力量、胎兒、產道**\n2. 還在第一產程 → 先補**力量**：破水、oxytocin；真的不動 → **剖腹**\n3. 已**開全**、頭**夠低** → 可以用**產鉗或真空**；條件少一項就不行\n4. 頭出來、肩膀卡住 → **McRoberts ＋恥骨上加壓**；**不可以壓子宮底**\n5. 胎位不正 → 臀位先考慮**外轉**；橫位、額位 → **剖腹**\n6. 剖腹後的下一胎 → 看**上次怎麼切**：低位橫切可以試，**傳統直切不行**"
+        }
+      ]
+    },
+    {
+      "title": "難產的 3P 與異常產程　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "3P",
+            "什麼問題",
+            "例子"
+          ],
+          "rows": [
+            [
+              "**Power 力量**",
+              "收縮不夠、用力不夠",
+              "< 200 Montevideo units、太累"
+            ],
+            [
+              "**Passenger 胎兒**",
+              "太大、**姿勢不好**",
+              "枕後位、臉位、大寶寶"
+            ],
+            [
+              "**Passage 產道**",
+              "骨盆太窄、軟組織擋住",
+              "男型骨盆、肥胖、肌瘤"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "異常",
+            "初產",
+            "經產",
+            "先做什麼"
+          ],
+          "rows": [
+            [
+              "**潛伏期過長**",
+              "> 20 小時",
+              "> 14 小時",
+              "**休息、支持**；不是剖腹的理由"
+            ],
+            [
+              "**活動期拖延**（變慢）",
+              "< 1.2 cm／小時",
+              "< 1.5 cm／小時",
+              "觀察、支持；收縮弱 → 破水、oxytocin"
+            ],
+            [
+              "**活動期停滯**（不動）",
+              "> 2 小時",
+              "> 2 小時",
+              "沒有頭骨盆不合 → oxytocin；有 → 剖腹"
+            ],
+            [
+              "**下降拖延**",
+              "< 1 cm／小時",
+              "< 2 cm／小時",
+              "看收縮、看胎位"
+            ],
+            [
+              "**下降停滯**",
+              "> 1 小時（FC 寫 2 小時）",
+              "一樣",
+              "器械或剖腹"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**現在說「停滯」要等更久**\n- 條件：開到 **≥ 6 公分**、**已破水**\n- 收縮夠 → 等 **4 小時**沒進展；收縮不夠、已用 oxytocin → 等 **6 小時**\n- 第二產程：初產用力至少 **3 小時**、經產 **2 小時**\n- **考試**：題目出現 1.2、1.5、2 小時，就用上面的**舊表**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼要分「拖延」和「停滯」？**\n- 拖延 = **慢，但有在動** → 通常可以等\n- 停滯 = **完全不動** → 要找原因：力量不夠還是真的過不去\n- 力量可以用 oxytocin 補；**頭骨盆不合**硬催 → 子宮破裂"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 3P 是 power、passenger、**passage**；**沒有 pubis**（FC 111 年）\n- Pitocin 是**治療**，不是難產的原因（FC 104 年）\n- 潛伏期過長一般先**休息觀察**，不是先上 oxytocin（FC 113 年）。Williams 表格也列出 oxytocin 或破水，考試照官方答案\n- **Protraction** 就是「拖延」：選**活動期擴張拖延**（FC 113 年）。減速期延長屬於**停滯**類"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.23 p.433–437（Table 23-2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、B p.114–115；考題 p.117–118、121"
+        }
+      ]
+    },
+    {
+      "title": "胎位不正：臀位、臉位、額位、橫位、複合位　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "胎位",
+            "內診摸到",
+            "怎麼生"
+          ],
+          "rows": [
+            [
+              "**臉位 face**",
+              "嘴、鼻、顴骨",
+              "**下巴朝前**可以自然產；**下巴朝後**不行"
+            ],
+            [
+              "**額位 brow**",
+              "前囟門、眼眶；摸不到下巴",
+              "多半會變成別的位；一直是額位 → **剖腹**"
+            ],
+            [
+              "**橫位 transverse**",
+              "肋骨、肩胛骨",
+              "產程開始 → **剖腹**；還沒破水可試外轉"
+            ],
+            [
+              "**複合位 compound**",
+              "頭**旁邊有一隻手**",
+              "多半**不要動它**，會自己縮回去"
+            ],
+            [
+              "**臀位 breech**",
+              "屁股或腳",
+              "見下表"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-dystocia-operative/w23-4.jpg",
+          "label": "Williams Fig. 23-4　臉位，下巴朝後",
+          "caption": "右邊是恥骨，左下是薦骨。",
+          "explain": "**【怎麼看】**臉朝下、頭往後仰到底；下巴朝向**左下的薦骨**。脖子已經仰到極限，不能再伸。\n**【考點】**下巴朝後 → 頭**不能彎**過恥骨 → 除非自己轉到前面，否則**剖腹**。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "臀位種類",
+            "髖",
+            "膝",
+            "臍帶脫垂"
+          ],
+          "rows": [
+            [
+              "**Frank 伸腿臀位**",
+              "彎",
+              "**直**（腳在臉旁邊）",
+              "**最少，0.5%**"
+            ],
+            [
+              "Complete 完全臀位",
+              "彎",
+              "彎",
+              "約 5%"
+            ],
+            [
+              "**Footling 足位**",
+              "直",
+              "腳在最下面",
+              "**最多，15%**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 足月臀位 **3–4%**；越早週數越多\n- 風險：**早產、多胞胎、羊水過多或過少、子宮異常、前置胎盤、胎兒異常**\n- **外轉術（ECV）**：**37 週起**，成功率 **50–60%**\n- 不能外轉：**本來就不能自然產的人**（如前置胎盤）\n- 臀位自然產要選人：**frank**、體重適中、頭不能仰、**有經驗的醫師**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼臀位的 frank 最適合自然產？**\n- 屁股加大腿**夠大**，可以先把子宮頸撐開 → 後面的頭比較不會卡\n- 又把出口**塞滿** → 臍帶掉不下來\n- 足位的腳很細 → 子宮頸沒開全就掉出來 → **頭卡住、臍帶脫垂**"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **臍帶脫垂**：破水後**突然**胎心掉、摸到搏動的帶子\n- 手留在陰道**把頭往上推** → **緊急剖腹**\n- 不要把臍帶塞回去"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 前胎剖腹是臀位自然產的**相對**禁忌，不是絕對（FC 111 年）\n- 頭旁邊有手 → **compound presentation**（FC 112 年）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.23 p.440–443（Fig. 23-4～23-8）；Ch.28 p.518–522、528（Table 28-1）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、A 考題 p.104–105"
+        }
+      ]
+    },
+    {
+      "title": "器械生產：產鉗與真空吸引　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 什麼時候用：**第二產程太久、媽媽沒力、媽媽有心肺病、胎心音不好**\n- 必要條件：**開全、已破水、頭已 engaged、知道頭的方向、膀胱排空、麻醉夠、沒有頭骨盆不合**\n- 胎兒不能有：**凝血病、骨頭太脆的病**\n- 真空另外要 **≥ 34 週**，而且**不能是臉位**\n- 要**隨時願意放棄** → 改剖腹"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "分類",
+            "Station"
+          ],
+          "rows": [
+            [
+              "**Outlet 出口**",
+              "頭皮**不用撥開就看得到**，頭到骨盆底"
+            ],
+            [
+              "**Low 低位**",
+              "**≥ +2**，還沒到骨盆底"
+            ],
+            [
+              "**Mid 中位**",
+              "0 到 +2"
+            ],
+            [
+              "High 高位",
+              "0 以上 → **現在不做**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "產鉗",
+            "真空吸引"
+          ],
+          "rows": [
+            [
+              "媽媽",
+              "**3、4 度裂傷較多**",
+              "較少"
+            ],
+            [
+              "寶寶",
+              "**顏面神經**受傷、臉部壓痕",
+              "**頭血腫、帽狀腱膜下出血、視網膜出血**、黃疸"
+            ],
+            [
+              "旋轉",
+              "受過訓練可以",
+              "**不可以扭轉**"
+            ],
+            [
+              "臉位",
+              "下巴朝前可以用",
+              "**不行**"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-dystocia-operative/w29-15.jpg",
+          "label": "Williams Fig. 29-15　真空吸引杯放的位置",
+          "caption": "從頭頂往下看。上面的小三角是後囟門，下面的大菱形是前囟門。",
+          "explain": "**【怎麼看】**藍色杯子的圓心在**矢狀縫**上，離**後囟門 3 公分、前囟門 6 公分** → 這就是 **flexion point**。\n**【考點】**在這裡拉，頭會**更彎**（flexion），不是伸展。太靠前 → 頭仰起來，徑變大，也容易脫落。"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 真空壓力：**0.6–0.8 kg/cm²**（約 450–600 mmHg）\n- 收縮時、媽媽用力時才拉；方向順著產道\n- 拉了沒下來、一直脫落 → **停，改剖腹**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼一定要開全、頭要夠低？**\n- 沒開全 → 夾到**子宮頸** → 撕裂大出血\n- 頭還高 → 最寬的地方**還沒過入口** → 硬拉就是頭骨骨折、顱內出血"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼真空吸引要怕帽狀腱膜下出血？**\n- 吸力把頭皮往外拉 → 血管斷 → 血流進**整個頭皮下的大空間**\n- 這裡沒有骨縫擋住 → 可以流掉**很多血** → 休克\n- 頭血腫在骨膜下，**不過骨縫**，所以量少"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「頭不需要 engage」→ **錯**（FC 113 年）\n- 還在**第一產程**、臍帶脫垂 → 不能吸，要**剖腹**（FC 109 年）\n- 35 週、絨毛膜羊膜炎、過期都**不是**真空禁忌；**臉位是**（FC 106 年）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.29 p.533–536、542–543（Table 29-1、29-3、Fig. 29-15）；Ch.33 p.607–609"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、B p.115；考題 p.117、119–121"
+        }
+      ]
+    },
+    {
+      "title": "肩難產　★ 7 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 頭出來了，**前肩卡在恥骨後面**\n- 徵象：**turtle sign**，頭又縮回去貼著會陰\n- 時間定義：頭出來到身體出來 **> 60 秒**\n- 最重要的風險：**大寶寶**；還有**糖尿病、肥胖、以前肩難產、器械生產、過期**\n- 但**一半以上沒有風險**，**不能準確預測**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "順序",
+            "做法",
+            "原理"
+          ],
+          "rows": [
+            [
+              "1",
+              "**叫人**，請媽媽先不要用力，記時間",
+              "頭出來後臍帶被壓著，在跟時間賽跑"
+            ],
+            [
+              "2",
+              "**McRoberts**：大腿往肚子**用力彎**",
+              "**骨盆轉向**、腰薦變平；骨盆沒有變大"
+            ],
+            [
+              "2",
+              "＋**恥骨上加壓**：往下、往側",
+              "前肩內收，轉成斜的"
+            ],
+            [
+              "3",
+              "**拉出後手臂**",
+              "兩肩距離變短"
+            ],
+            [
+              "3",
+              "**Rubin、Woods** 旋轉",
+              "肩膀轉到斜徑"
+            ],
+            [
+              "3",
+              "Gaskin：**四肢著地**",
+              "換個姿勢讓後肩出來"
+            ],
+            [
+              "4",
+              "折斷鎖骨、**Zavanelli**（頭推回去再剖腹）",
+              "最後手段"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-dystocia-operative/w27-2.jpg",
+          "label": "Williams Fig. 27-2　McRoberts 加恥骨上加壓",
+          "caption": "助手一手彎大腿，一手壓恥骨上方。",
+          "explain": "**【怎麼看】**大腿貼到肚子上 = McRoberts。助手的拳頭在**恥骨上緣**，不是在子宮底。\n**【考點】**兩招**一起做**，是第一步。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-dystocia-operative/w27-3.jpg",
+          "label": "Williams Fig. 27-3　拉出後手臂",
+          "caption": "A：手沿著後面的上臂伸進去。B：手肘彎著，掃過胸前。C：抓住手，拉出來。",
+          "explain": "**【怎麼看】**進去的是**下面（後面）**那隻手臂。薦骨那邊空間比較大，手才進得去。\n**【考點】**併發症：**肱骨骨折**。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "併發症",
+            "重點"
+          ],
+          "rows": [
+            [
+              "**臂神經叢受傷**（寶寶）",
+              "**最常見**，約 11%。**Erb（C5–6）**：手臂垂直、內轉、手腕彎；手指還會動"
+            ],
+            [
+              "鎖骨、肱骨骨折",
+              "約 2%，多半會好"
+            ],
+            [
+              "缺氧腦病變",
+              "超過 **5 分鐘**風險大增"
+            ],
+            [
+              "媽媽",
+              "**產後出血**、嚴重裂傷"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "預估體重多少才考慮直接剖腹",
+            ""
+          ],
+          "rows": [
+            [
+              "**沒有糖尿病**",
+              "**> 5000 公克**"
+            ],
+            [
+              "**有糖尿病**",
+              "**> 4500 公克**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼壓子宮底是禁忌？**\n- 前肩已經**卡在恥骨上** → 從上面壓，只會**卡得更緊**\n- 還會讓**臂神經拉傷、子宮破裂**\n- 要壓的是**恥骨上方**，把肩膀推開"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼糖尿病媽媽 4500 就要考慮剖腹？**\n- 同樣體重，糖尿病的寶寶**肩膀比頭大**\n- 頭過得去，**肩膀過不去**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 4050 公克、沒有糖尿病 → **不用**引產，也**不用**剖腹；只要知道它是風險（FC 113 年）\n- **Fundal pressure 不是**處理方法（FC 109 年）\n- 最容易發生的問題是**臂神經叢受傷**，不是骨折（FC 107 年）\n- 107 年和 105 年各有一題給了兩個以上的答案，見考題區"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.27 p.501–504（Fig. 27-2～27-4）；Ch.33 p.609"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、C p.122–127；考題 p.127–129"
+        }
+      ]
+    },
+    {
+      "title": "剖腹產　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "分類",
+            "適應症"
+          ],
+          "rows": [
+            [
+              "胎兒",
+              "**胎心音不好、胎位不正、臍帶脫垂**"
+            ],
+            [
+              "產程",
+              "**頭骨盆不合、停滯、器械失敗**"
+            ],
+            [
+              "胎盤",
+              "**前置胎盤、前置血管、植入性胎盤**"
+            ],
+            [
+              "媽媽",
+              "**活動性生殖器皰疹、HIV 病毒量高、子宮頸癌、以前傳統直切**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "跟自然產比",
+            "剖腹產"
+          ],
+          "rows": [
+            [
+              "出血、感染、**血栓**",
+              "**比較多**"
+            ],
+            [
+              "下一胎：**前置、植入性胎盤**",
+              "**比較多**，次數越多越多"
+            ],
+            [
+              "寶寶短暫呼吸快",
+              "比較多 → 沒有理由**不要早於 39 週**"
+            ],
+            [
+              "會陰裂傷、**骨盆底受傷**",
+              "**比較少**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "預防性抗生素",
+            "劑量"
+          ],
+          "rows": [
+            [
+              "**一般**",
+              "**Cefazolin 1 g** 一次（≥ 80 公斤用 2 g），**劃刀前 60 分鐘內**"
+            ],
+            [
+              "已破水或已在產程中",
+              "再加 **azithromycin 500 mg**"
+            ],
+            [
+              "**嚴重青黴素過敏**",
+              "**Clindamycin 900 mg ＋ gentamicin 5 mg/kg** 一次"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "子宮切法",
+            "用在",
+            "下一胎"
+          ],
+          "rows": [
+            [
+              "**低位橫切**",
+              "大部分",
+              "破裂率**最低**，可以試自然產"
+            ],
+            [
+              "**傳統直切**",
+              "下段進不去：很早產、前壁前置胎盤、背朝下的橫位",
+              "破裂率高，**一定要剖腹**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼過敏要用兩種藥？**\n- **Clindamycin** 打皮膚的**陽性菌**和**厭氧菌**\n- **Gentamicin** 補**陰性菌**\n- 只用一種，陰道來的混合菌蓋不完"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **GBS 陽性不是剖腹理由** → 產程中給 **penicillin**（FC 111 年）\n- 剖腹**不會**讓骨盆底更容易受傷，是相反（FC 112 年）\n- FC 112 年正確選項的劑量（clindamycin 600 mg、gentamicin 80 mg）比 Williams 低；考的是**藥的組合**和**單次**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.30 p.547–551、559–560（Table 30-1）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、A 考題 p.103；乙、B p.116、118–119；戊 考題 p.203"
+        }
+      ]
+    },
+    {
+      "title": "前胎剖腹：可不可以試自然產　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "上次的切口",
+            "子宮破裂率",
+            "可不可以試"
+          ],
+          "rows": [
+            [
+              "**一次低位橫切**",
+              "**0.2–0.9%**",
+              "**可以**"
+            ],
+            [
+              "兩次低位橫切",
+              "0.9–1.8%",
+              "可以討論"
+            ],
+            [
+              "**傳統直切**",
+              "**2–9%**",
+              "**不行**"
+            ],
+            [
+              "T 形",
+              "4–9%",
+              "**不行**"
+            ],
+            [
+              "以前子宮破裂過",
+              "2–32%",
+              "**不行**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "比較容易成功",
+            "比較不容易"
+          ],
+          "rows": [
+            [
+              "**以前自然產過**",
+              "肥胖、高齡"
+            ],
+            [
+              "上次原因不會重來：**臀位、前置胎盤**",
+              "上次是**產程停滯**"
+            ],
+            [
+              "**自己陣痛**",
+              "**要引產**、過 40 週、大寶寶"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "試自然產跟直接再剖比",
+            ""
+          ],
+          "rows": [
+            [
+              "**比較多**",
+              "**子宮破裂或裂開、輸血、子宮感染**"
+            ],
+            [
+              "**差不多**",
+              "**子宮切除**（0.2% 比 0.3%）、死亡"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 要在**可以立刻剖腹**的醫院\n- **不用 misoprostol**；oxytocin 可以，但要小心\n- **可以打減痛分娩**\n- 子宮破裂最早、最常見的徵象：**胎心音變差**\n- 還有：頭**又縮上去**、收縮停、出血、休克 → **立刻開刀**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼低位橫切比傳統直切安全？**\n- 子宮**下段**薄、產程中**不太收縮** → 疤不會被一直拉\n- 上段是**收縮的主力** → 直切的疤每次收縮都被扯 → 有時**還沒陣痛就破**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「不建議打減痛，因為會延誤診斷」→ **錯**（FC 109 年）。破裂主要靠**胎心音**發現，不是靠痛\n- 試自然產**不會增加子宮切除**（FC 113 年）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.31 p.572–579（Table 31-2～31-4）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "乙、A 考題 p.102、107"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 109 年）：什麼情況可以考慮真空吸引",
+          "text": "1. 先看**開全了沒**：潛伏期、第一產程 → 都不行\n2. 第一產程臍帶脫垂 → 急，但沒開全 → **剖腹**\n3. 第二產程、頭已經**著冠** → 頭夠低\n4. 又有**胎心音異常** → 有理由要快\n5. 條件和理由都有 → **真空吸引**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 109 年）：33 歲 G3P2，第一胎自然產，第二胎因前置胎盤剖腹。這胎頭位，想自然產",
+          "text": "1. 先問切口：**低位橫切** → 可以試；直切 → 不行\n2. 成功率：**自然產過**＋上次原因是前置胎盤（這次沒有）→ **很高**\n3. 這胎再確認**胎盤位置** → 前壁前置要怕**植入性胎盤**\n4. 地點：能**立刻剖腹**\n5. 可以打減痛；全程看**胎心音**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：第二產程，頭出來後馬上縮回去。母親妊娠糖尿病",
+          "text": "1. 頭縮回去 = **turtle sign** → 肩難產\n2. **叫人**、記時間、請媽媽先別用力\n3. **McRoberts ＋恥骨上加壓**\n4. 沒出來 → **後手臂**或 **Rubin／Woods**；需要空間再剪會陰\n5. 還不行 → 四肢著地 → 最後 **Zavanelli**\n6. 出來後：寶寶看**兩手會不會動**；媽媽看**出血和裂傷**"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.27 p.501–504；Ch.29 p.533–534；Ch.31 p.573–578"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊上",
+          "pages": "考題 p.107、119"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊上原頁影像核對；題號為本篇重編。來源：乙、A 生產評估 6 題、乙、B 分娩 10 題、乙、C 肩難產 7 題、戊 1 題。第 5 題原題附臨床照片，這裡改放 Williams 示意圖。第 16、17 題官方給兩個以上的答案，不放進小測驗。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "難產與異常產程（§難產的 3P 與異常產程）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：不正常產程（abnormal labor patterns）中的產程拖延（protraction disorders）是指下列何者？（A 活動期延長（prolonged active phase） B 活動期擴張拖延（protracted active-phase dilation） C 減速期延長（prolonged deceleration phase） D 潛伏期拖延（protracted latent phase））（FC 113 年）",
+          "text": "**答：(B)。** 慢，但還在動。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：異常產程（產程遲滯）的處置，下列何者錯誤？（A 當初胎的 latent phase 超過 20 小時，定義為 prolonged latent phase B 在非緊急狀況下，prolonged latent phase 的處理方式，一般而言應考慮加 oxytocin 催生 C 初胎出現第一產程 protraction disorders（子宮頸擴張＜ 1.2 cm/hr）時，應考慮觀察產程並給予支持 D 當第二產程出現 arrest disorders 超過兩小時，應評估是否有胎頭骨盆不對稱。若無，可給與 oxytocin 繼續催生）（FC 113 年）",
+          "text": "**答：(B)。** 潛伏期先休息、支持。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：難產（dystocia）的定義為產程進展異常的緩慢，一般有三個因素可造成。下列何者錯誤？（A pubis：symphysis shape 異常 B power：uterine contractility 不夠好 C passenger：fetus 過大 D passage：pelvis 太窄或軟組織過多）（FC 111 年）",
+          "text": "**答：(A)。** 第三個 P 是 passage。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：難產（dystocia）的發生，與下列何條件無關？（A powers（uterine contractility and expulsive effort） B passenger（fetus） C passage（pelvis） D Pitocin augmentation）（FC 104 年）",
+          "text": "**答：(D)。** 那是治療。"
+        },
+        {
+          "type": "heading",
+          "text": "胎位不正（§胎位不正）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：關於分娩時期的 presentation，下圖為何？（A complicated presentation B neglected presentation C brow presentation D compound presentation）（FC 112 年）",
+          "text": "**答：(D)。** 胎兒的手和頭一起在產道。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-dystocia-operative/w23-8.jpg",
+          "label": "第 5 題替代圖（Williams Fig. 23-8A）",
+          "caption": "原題是臨床照片，這裡用課本示意圖代替。",
+          "explain": "**【怎麼看】**頭的前面多了**一隻手**，兩個部位一起往下 = **compound**。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：有關單胞胎臀位陰道產之敘述，下列何者錯誤？（A 足月時，臀位之機率為 3~4% B 最適合臀位陰道產的胎兒姿勢為 frank breech C 羊水量異常為臀位危險因子之一 D 前胎剖腹產為臀位陰道產之絕對禁忌症）（FC 111 年）",
+          "text": "**答：(D)。** 是相對禁忌。"
+        },
+        {
+          "type": "heading",
+          "text": "器械生產（§器械生產）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：關於使用產鉗生產的先決條件，下列敘述何者最不適當？（A 破水後方能使用 B 胎頭不需要 engage 到骨盆 C 子宮頸須開全 D 胎兒無已知的凝血功能病變）（FC 113 年）",
+          "text": "**答：(B)。** 一定要 engaged。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：第一胎足月的孕婦於產房待產中，下列何種情況出現時，可考慮真空吸引生產？（A 潛伏期（latent phase）時家屬表示，因時辰良好應儘快讓胎兒娩出 B 第一產程中產婦疼痛難忍大聲哀嚎 C 第一產程中破水，內診發現臍帶掉落於陰道下半部 D 第二產程中出現胎心音異常減速，胎頭低位已呈現著冠（crowning））（FC 109 年）",
+          "text": "**答：(D)。** 開全、頭低、有理由要快。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：以真空吸引娩出胎兒，較適合的壓力大約是多少 kg/cm²？（A 0.2 kg/cm² B 0.6 kg/cm² C 1.0 kg/cm² D 2.0 kg/cm²）（FC 108 年）",
+          "text": "**答：(B)。** 0.6–0.8。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：下列何者為使用真空吸引器（vacuum extraction）的禁忌症？（A 胎兒為面產式（face presentation） B 妊娠 35 週 C 羊膜絨毛膜發炎（chorioamnionitis） D 過期妊娠（post-term pregnancy））（FC 106 年）",
+          "text": "**答：(A)。** 臉不能吸。週數界線是 34 週。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：如圖所示，為真空吸引輔助陰道生產，最適合放置真空吸引器之胎兒頭部位置。下列敘述何者不是放置於該處之優點？（A 提供最大的吸引力道 B 幫助頭部伸展（extension） C 讓胎兒頭部的最小徑經過骨盆腔出口 D 降低真空吸引器於輔助生產時，與胎兒頭部脫開之機會）（FC 106 年）",
+          "text": "**答：(B)。** 是幫助彎曲（flexion）。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-dystocia-operative/fc-flexion.jpg",
+          "label": "第 11 題附圖（FC 原圖）",
+          "caption": "虛線圓是吸引杯。",
+          "explain": "**【怎麼看】**圓心離後囟門 3 公分、前囟門 6 公分 = **flexion point**。"
+        },
+        {
+          "type": "heading",
+          "text": "肩難產（§肩難產）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：一位 35 歲懷孕 39 週 G2P1 的經產婦，產檢時超音波檢查預估胎兒體重約 4,050 公克，下列敘述何者正確？（A 巨嬰（fetal macrosomia）是導致肩難產之風險因子 B 儘快安排催生（elective induction） C 超音波預估的胎兒體重，可以準確的預防肩難產 D 施行計畫性之剖腹生產（planned cesarean delivery））（FC 113 年）",
+          "text": "**答：(A)。** 沒到 5000，不用提早處理。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：下列那一種方式不是處理肩難產的方法？（A Woods corkscrew maneuver B Fundal pressure C McRoberts maneuver D Delivery of the posterior shoulder）（FC 109 年）",
+          "text": "**答：(B)。** 壓子宮底會卡更緊。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：如圖所示之生產方式，為何種肩難產輔助方法？（A Rubin maneuver B McRoberts maneuver C Fundal pressure D Woods corkscrew maneuver）（FC 108 年）",
+          "text": "**答：(B)。** 大腿往肚子彎，再加恥骨上加壓。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/ob-dystocia-operative/fc-mcroberts.jpg",
+          "label": "第 14 題附圖（FC 原圖）",
+          "caption": "右上小圖的箭頭是恥骨上加壓的方向。",
+          "explain": "**【怎麼看】**助手把大腿壓向肚子 = **McRoberts**。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：肩難產最容易發生的問題是：（A 膈神經受傷 B 臂神經叢受傷 C 鎖骨骨折 D 肱骨骨折）（FC 107 年）",
+          "text": "**答：(B)。** 臂神經叢。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：下列何者不是新生兒臂神經叢受損（neonatal brachial plexus injuries）的危險因子？（A 早產（prematurity） B 肩難產（shoulder dystocia） C 多產婦（multiparous mothers） D 高出生體重（大於 4,500 公克））（FC 107 年）",
+          "text": "**答：(A)(C)(D)。** 官方三個都給分；確定的只有肩難產。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：有關肩難產的發生，多與母體或胎兒的客觀條件相關。下列何者為與母親相關的肩難產危險因子（maternal risk factor）？（A nulliparity B obesity C advanced maternal age D chronic hypertension）（FC 105 年）",
+          "text": "**答：(B)(C)。** 官方兩個都給分。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：肩難產的定義，是胎頭娩出後至少幾分鐘以上肩膀仍無法娩出？（A 1 分鐘 B 2 分鐘 C 3 分鐘 D 4 分鐘）（FC 104 年）",
+          "text": "**答：(A)。** 60 秒。"
+        },
+        {
+          "type": "heading",
+          "text": "剖腹產（§剖腹產）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：下列何者不是剖腹產的適應症？（A 胎兒窘迫 B 產程遲滯 C 陰道乙型鏈球菌篩檢呈陽性 D 前置胎盤）（FC 111 年）",
+          "text": "**答：(C)。** 產程中給抗生素就好。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：有關剖腹生產的潛在合併症，下列敘述何者錯誤？（A 出血較自然生產多 B 靜脈血栓發生機率較高 C 對特殊的孕婦，必須考慮術前術後胰島素、抗凝血劑的銜接 D 骨盆底部肌肉受損機會較高）（FC 112 年）",
+          "text": "**答：(D)。** 自然產才比較傷骨盆底。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：關於剖腹產時的傷口預防感染，若前胎剖腹的產婦身高 161 公分，孕前體重 60 公斤，產前體重 70 公斤，無內外科合併症且表皮清潔乾淨，產婦對盤尼西林過敏，則下列處置何者最適當？（A 1.5 mg cefazolin 每 8 小時給與注射 B 120 mg gentamycin 單次給與注射 C 600 mg clindamycin 併 gentamycin 80 mg 單次給與注射 D 1.0 gm ceftriaxone 每 12 小時給與注射）（FC 112 年）",
+          "text": "**答：(C)。** 兩種藥、一次就好。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：有關剖腹產孕婦之預防性抗生素之給予，若孕婦對 penicillin 或 cephalosporin 嚴重過敏，下列何者為最適合之預防性抗生素？（A clindamycin B levofloxacin C clindamycin 加上 gentamicin D clindamycin 加上 metronidazole）（FC 107 年）",
+          "text": "**答：(C)。** 陽性菌、厭氧菌、陰性菌都要蓋。"
+        },
+        {
+          "type": "heading",
+          "text": "前胎剖腹（§前胎剖腹：可不可以試自然產）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：有一位 35 歲懷孕 38 週 G2P1 的孕婦，三年前因胎位不正接受剖腹生產，此胎她想要嘗試剖腹產後陰道分娩（trial of labor after cesarean delivery, TOLAC）。若與選擇性重複剖腹生產（elective repeat cesarean delivery）比較，下列何者於 TOLAC 時對母體之風險（maternal complication）較不會增加？（A 輸血（transfusion） B 子宮切除（hysterectomy） C 子宮感染（uterine infection） D 子宮裂開（uterine dehiscence））（FC 113 年）",
+          "text": "**答：(B)。** 大型研究兩組差不多。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：33 歲王小姐，G3P2、第一胎於 5 年前足月陰道生產，第二胎於 2 年前因前置胎盤接受剖腹生產，目前懷孕第三胎，胎位為正常頭位。關於本次生產方式的諮詢，下列何者錯誤？（A 曾經陰道生產過，這胎嘗試陰道生產的成功率明顯提高 B 若考慮陰道生產，因有子宮破裂的風險，建議到有完整急救設備並可隨時緊急剖婦產的醫院待產 C 若考慮陰道生產，前次手術為子宮下段橫切術比傳統直切術造成子宮破裂的發生率低，較為安全 D 若考慮陰道生產，不建議施打減痛分娩，因產婦對疼痛不敏感可能延誤子宮破裂的診斷）（FC 109 年）",
+          "text": "**答：(D)。** 可以打減痛。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "難產三原因",
+              "**力量、胎兒、產道**"
+            ],
+            [
+              "潛伏期 > 20 小時",
+              "**休息、支持**"
+            ],
+            [
+              "慢但有動／完全不動",
+              "**拖延／停滯**"
+            ],
+            [
+              "下巴朝後的臉位",
+              "**剖腹**"
+            ],
+            [
+              "手和頭一起出來",
+              "**複合位**，先不動它"
+            ],
+            [
+              "臀位 37 週",
+              "**外轉**"
+            ],
+            [
+              "破水後胎心突然掉",
+              "**臍帶脫垂**：手推頭、剖腹"
+            ],
+            [
+              "產鉗、真空",
+              "**開全、破水、engaged、知道方向**"
+            ],
+            [
+              "真空 < 34 週、臉位",
+              "**不行**"
+            ],
+            [
+              "杯子放哪裡",
+              "**後囟門前 3 公分**"
+            ],
+            [
+              "Turtle sign",
+              "**McRoberts ＋恥骨上加壓**"
+            ],
+            [
+              "壓子宮底",
+              "**禁止**"
+            ],
+            [
+              "肩難產最常見傷害",
+              "**臂神經叢（Erb）**"
+            ],
+            [
+              "預估 > 5000／糖尿病 > 4500",
+              "**考慮剖腹**"
+            ],
+            [
+              "剖腹抗生素",
+              "**Cefazolin，劃刀前**"
+            ],
+            [
+              "青黴素嚴重過敏",
+              "**Clindamycin ＋ gentamicin**"
+            ],
+            [
+              "傳統直切",
+              "**下次一定剖腹**"
+            ],
+            [
+              "試自然產時胎心變差",
+              "**子宮破裂**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
