@@ -1,0 +1,623 @@
+{
+ "id": "gyn-vulvar-vaginal-cancer",
+ "note": "gyn-vulvar-vaginal-cancer",
+ "title": "Vulvar & Vaginal Cancer：外陰癌與陰道癌",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc1",
+   "type": "single",
+   "tag": "外陰的腫塊與癌前病變",
+   "sec": 1,
+   "source": "FC 106 年",
+   "stem": "24 歲的婦女，在門診時被發現大陰唇有一小於 1 公分但突起的小腫瘤，經切片檢查後，最有可能的診斷為：",
+   "options": [
+    "原位癌（carcinoma in situ）",
+    "黑色素腫瘤（melanoma）",
+    "上皮內包性囊腫（epidermal inclusion cyst）",
+    "汗管腺瘤（hidradenoma）"
+   ],
+   "answer": 2,
+   "why": [
+    "較少。",
+    "較少。",
+    "**正確**。",
+    "較少見。"
+   ],
+   "explain": "考點：年輕、大陰唇、小於 1 公分。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc2",
+   "type": "single",
+   "tag": "外陰的腫塊與癌前病變",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "Bowen's disease 是那一個部位的疾病？",
+   "options": [
+    "子宮體",
+    "子宮頸",
+    "陰道",
+    "外陰"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。皮膚的 SCC in situ。"
+   ],
+   "explain": "考點：Bowen disease 現在歸在 VIN。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc3",
+   "type": "single",
+   "tag": "外陰癌：誰會得、長什麼樣",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "下列何者不是 vulvar cancer 的 risk factors 之一？",
+   "options": [
+    "human papillomavirus（HPV）infection",
+    "lichen sclerosus",
+    "nulliparity",
+    "history of cervical cancer"
+   ],
+   "answer": 2,
+   "why": [
+    "是危險因子。",
+    "是。",
+    "**不是（本題答案）**。",
+    "是。同樣是 HPV。"
+   ],
+   "explain": "考點：HPV、lichen sclerosus、子宮頸癌病史、抽菸。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc4",
+   "type": "single",
+   "tag": "外陰癌：誰會得、長什麼樣",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "外陰癌（vulvar cancer）最常見的細胞型態為：",
+   "options": [
+    "adenocarcinoma",
+    "squamous cell carcinoma",
+    "basal cell carcinoma",
+    "Paget disease"
+   ],
+   "answer": 1,
+   "why": [
+    "很少。",
+    "**正確**。約 90%。",
+    "約 2–3%。",
+    "不到 1%。"
+   ],
+   "explain": "考點：外陰是皮膚，所以多是 SCC。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc5",
+   "type": "single",
+   "tag": "外陰癌：淋巴與分期",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "關於外陰扁平上皮癌（squamous cell carcinoma of the vulva）T1a 的深度侵犯，有一個最重要的臨界點，只要侵犯深度不超過這個臨界值，幾乎不會有腹股溝淋巴的轉移，臨界值深度為何？",
+   "options": [
+    "1 mm（1毫米）",
+    "2 mm（2毫米）",
+    "3 mm（3毫米）",
+    "5 mm（5毫米）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。1.1–2 mm 已有 7.7%。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：≤ 1 mm 幾乎 0%。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc6",
+   "type": "single",
+   "tag": "外陰癌：淋巴與分期",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "60 歲婦女，被診斷為外陰癌，病灶約有 1.5 公分大，基質侵犯約為 1.5 mm，檢查發現單側的鼠蹊部淋巴結轉移，此婦女疾病之分期為第幾期？",
+   "options": [
+    "第一期（stage I）",
+    "第二期（stage II）",
+    "第三期（stage III）",
+    "第四期（stage IV）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。有淋巴結了。",
+    "錯。第 II 期淋巴結是陰性。",
+    "**正確**。",
+    "錯。沒有固定、潰瘍或遠處轉移。"
+   ],
+   "explain": "考點：腹股溝淋巴結陽性 = III。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc7",
+   "type": "single",
+   "tag": "外陰癌的治療",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "有關處置外陰癌（vulvar cancer），最近的處置原則，不包括下列何者？",
+   "options": [
+    "對所有的病患都應該根據其狀況，做個別式（individualization）的治療",
+    "不必一定要執行常規（routine）的骨盆腔淋巴結去除手術（pelvic lymph node dissection）",
+    "針對腹股溝淋巴有轉移（multiple positive groin nodes）的病患，手術後的放射線治療是必須的。目的要降低腹股溝（groin）處的復發。因為這類病患一旦有腹股溝處的復發，幾乎均會死亡",
+    "因外陰癌（vulvar cancer）的病患，淋巴的轉移，是沿著腹股溝的淋巴結轉移，應常規執行外陰癌根除術及雙側的腹股溝淋巴結去除手術（groin lymph nodes dissection）"
+   ],
+   "answer": 3,
+   "why": [
+    "是現在的原則。",
+    "是。",
+    "是。",
+    "**不包括（本題答案）**。這是舊做法。"
+   ],
+   "explain": "考點：個別化，偏一側的只做同側。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc8",
+   "type": "single",
+   "tag": "陰道癌",
+   "sec": 5,
+   "source": "FC 109 年",
+   "stem": "原發性的陰道癌（vaginal cancer），並不多見，最常發生在陰道的那個部位？",
+   "options": [
+    "上三分之一的陰道後壁（upper one-third of the vagina on the posterior wall）",
+    "上三分之一的陰道前壁（upper one-third of the vagina on the anterior wall）",
+    "下三分之一的陰道後壁（lower one-third of the vagina on the posterior wall）",
+    "下三分之一的陰道前壁（lower one-third of the vagina on the anterior wall）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。前壁上段要想 clear cell。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：上 1/3 後壁，會被鴨嘴蓋住。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc9",
+   "type": "single",
+   "tag": "陰道癌",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "下列何者不是陰道癌（vaginal cancer）常見的特徵？",
+   "options": [
+    "常發生於陰道後壁",
+    "常見於陰道上部",
+    "常伴隨陰道疼痛",
+    "陰道上皮贅瘤（vaginal intraepithelial neoplasia）有進展成侵襲陰道癌（invasive vaginal cancer）的可能性"
+   ],
+   "answer": 2,
+   "why": [
+    "是常見特徵。",
+    "是。",
+    "**不是（本題答案）**。痛是晚期。",
+    "是。"
+   ],
+   "explain": "考點：最常見是不痛的出血。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-fc10",
+   "type": "single",
+   "tag": "前陰道壁的腫塊：尿道憩室",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "38 歲女性，到婦產門診就診，主訴有下列典型症狀 dysuria、dribbling、dyspareunia，同時臨床骨盆檢查發現前陰道壁有一腫塊，下列何者被公認為最佳診斷之影像工具？",
+   "options": [
+    "靜脈腎盂攝影（intravenous pyelography）",
+    "解尿膀胱尿道攝影（voiding cystourethrography）",
+    "腎臟輸尿管膀胱攝影（kidney, ureter, bladder, KUB）",
+    "核磁共振（magnetic resonance imaging）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。看腎臟和輸尿管。",
+    "錯。顯影劑可能進不去。",
+    "錯。看結石。",
+    "**正確**。軟組織最清楚。"
+   ],
+   "explain": "考點：尿道憩室 → MRI。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n01",
+   "type": "single",
+   "tag": "外陰的腫塊與癌前病變",
+   "sec": 1,
+   "source": "自編",
+   "stem": "65 歲，外陰一塊像濕疹的紅斑，擦藥 1 年沒好。切片如圖，表皮下半層有許多泡泡狀的大細胞，mucicarmine 陽性。診斷？",
+   "options": [
+    "Paget disease",
+    "Melanoma",
+    "念珠菌感染",
+    "Lichen sclerosus"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。Mucicarmine 陰性。",
+    "錯。",
+    "錯。皮膚白又薄。"
+   ],
+   "explain": "考點：治不好的「濕疹」要切片。",
+   "img": [
+    {
+     "src": "figures/gyn-vulvar-vaginal-cancer/b16-20.jpg",
+     "cap": "Berek Fig. 16-20"
+    }
+   ]
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n02",
+   "type": "single",
+   "tag": "外陰的腫塊與癌前病變",
+   "sec": 1,
+   "source": "自編",
+   "stem": "哪一種外陰癌前病變最該切除，不適合只用雷射或藥膏？",
+   "options": [
+    "Differentiated VIN（dVIN）",
+    "LSIL（VIN 1）",
+    "Condyloma",
+    "表皮囊腫"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。變癌較快、較常，要有標本。",
+    "錯。不用治療。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：dVIN 和 lichen sclerosus 有關，和 HPV 無關。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n03",
+   "type": "single",
+   "tag": "外陰癌：誰會得、長什麼樣",
+   "sec": 2,
+   "source": "自編",
+   "stem": "外陰腫塊切片如圖，看到一圈圈粉紅色的角蛋白珠。診斷？",
+   "options": [
+    "Squamous cell carcinoma",
+    "Adenocarcinoma",
+    "Melanoma",
+    "Clear cell carcinoma"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。要看到腺體。",
+    "錯。",
+    "錯。要看到 hobnail cell。"
+   ],
+   "explain": "考點：keratin pearl = SCC。",
+   "img": [
+    {
+     "src": "figures/gyn-vulvar-vaginal-cancer/b40-1.jpg",
+     "cap": "Berek Fig. 40-1"
+    }
+   ]
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n04",
+   "type": "single",
+   "tag": "外陰癌：淋巴與分期",
+   "sec": 3,
+   "source": "自編",
+   "stem": "外陰癌的淋巴先到圖中左邊的淺層淋巴結。它叫什麼？",
+   "options": [
+    "Inguinal nodes",
+    "Obturator nodes",
+    "Para-aortic nodes",
+    "Presacral nodes"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。再到 femoral、pelvic。",
+    "錯。子宮頸癌較先到。",
+    "錯。卵巢癌要看。",
+    "錯。"
+   ],
+   "explain": "考點：inguinal → femoral → pelvic。",
+   "img": [
+    {
+     "src": "figures/gyn-vulvar-vaginal-cancer/b40-3.jpg",
+     "cap": "Berek Fig. 40-3"
+    }
+   ]
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n05",
+   "type": "single",
+   "tag": "外陰癌：淋巴與分期",
+   "sec": 3,
+   "source": "自編",
+   "stem": "依 FIGO **2021** 分期，外陰癌轉移到 1 顆腹股溝淋巴結，轉移灶 7 mm，沒有穿出包膜。第幾期？",
+   "options": [
+    "IIIB",
+    "IIIA",
+    "II",
+    "IVA"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。> 5 mm。",
+    "錯。這是 2009 版的分法。",
+    "錯。",
+    "錯。要固定或潰瘍。"
+   ],
+   "explain": "考點：新版只看大小，5 mm 為界。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n06",
+   "type": "single",
+   "tag": "外陰癌的治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "外陰左側 1.8 公分，侵犯 0.8 mm，淋巴結摸不到。治療？",
+   "options": [
+    "局部廣泛切除，不清腹股溝",
+    "根除性外陰切除＋兩側腹股溝清除",
+    "只照放射線",
+    "同側腹股溝清除就好"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。IA。",
+    "錯。過度治療。",
+    "錯。",
+    "錯。原發病灶也要切。"
+   ],
+   "explain": "考點：≤ 2 cm 而且 ≤ 1 mm。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n07",
+   "type": "single",
+   "tag": "外陰癌的治療",
+   "sec": 4,
+   "source": "自編",
+   "stem": "哪一位**不適合**做 sentinel node？",
+   "options": [
+    "腹股溝已經摸到固定的腫塊",
+    "單一病灶 3 公分",
+    "侵犯 3 mm",
+    "影像沒有可疑淋巴結"
+   ],
+   "answer": 0,
+   "why": [
+    "**不適合（本題答案）**。要先切片，再（化）放療。",
+    "適合。< 4 cm。",
+    "適合。> 1 mm。",
+    "適合。"
+   ],
+   "explain": "考點：單一、< 4 cm、> 1 mm、淋巴結陰性。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n08",
+   "type": "single",
+   "tag": "陰道癌",
+   "sec": 5,
+   "source": "自編",
+   "stem": "18 歲，陰道上段前壁腫塊，切片如圖，有 hobnail cell。最該問什麼？",
+   "options": [
+    "媽媽懷孕時有沒有用 DES",
+    "有沒有喝酒",
+    "有沒有出國",
+    "有沒有吃避孕藥"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Clear cell adenocarcinoma。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：DES → vaginal adenosis → clear cell。",
+   "img": [
+    {
+     "src": "figures/gyn-vulvar-vaginal-cancer/b38-10.jpg",
+     "cap": "Berek Fig. 38-10"
+    }
+   ]
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n09",
+   "type": "single",
+   "tag": "陰道癌",
+   "sec": 5,
+   "source": "自編",
+   "stem": "2 歲女童，陰道出血，陰道口冒出像葡萄串的腫塊。最可能？",
+   "options": [
+    "Sarcoma botryoides",
+    "葡萄胎",
+    "Clear cell adenocarcinoma",
+    "尿道憩室"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Embryonal rhabdomyosarcoma。",
+    "錯。",
+    "錯。多在十幾歲以後。",
+    "錯。"
+   ],
+   "explain": "考點：幼兒＋葡萄狀。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-n10",
+   "type": "single",
+   "tag": "陰道癌",
+   "sec": 5,
+   "source": "自編",
+   "stem": "腫瘤同時侵犯陰道上段和子宮頸外口。應該歸為？",
+   "options": [
+    "子宮頸癌",
+    "陰道癌",
+    "外陰癌",
+    "內膜癌"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。碰到子宮頸外口就不算。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：跨到子宮頸算子宮頸癌，跨到外陰算外陰癌。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-c01",
+   "type": "case",
+   "tag": "外陰癌的治療",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：一直癢的外陰",
+   "stem": "70 歲，外陰癢 5 年，擦藥膏沒好。左邊大陰唇一個 3 公分潰瘍，離中線 2.5 公分。周圍皮膚白、薄。腹股溝摸不到腫塊。",
+   "steps": [
+    {
+     "stem": "第一步？",
+     "options": [
+      "切片",
+      "換一種抗黴菌藥膏",
+      "直接照放射線",
+      "3 個月後再看"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。會再延誤。",
+      "錯。還沒有診斷。",
+      "錯。"
+     ],
+     "explain": "停經後的潰瘍一定要切片。"
+    },
+    {
+     "stem": "切片：keratinizing SCC，侵犯 3 mm。她的背景病變最可能是？",
+     "options": [
+      "Lichen sclerosus",
+      "Condyloma",
+      "Bartholin 囊腫",
+      "念珠菌感染"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。白、薄、癢。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "年長、單一、keratinizing → 不是 HPV 那條路。"
+    },
+    {
+     "stem": "影像沒有可疑淋巴結。腹股溝怎麼處理？",
+     "options": [
+      "左側 sentinel node",
+      "不用處理",
+      "常規兩側全部清除",
+      "清骨盆淋巴結"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。單一、< 4 cm、偏一側。",
+      "錯。侵犯超過 1 mm。",
+      "錯。過度治療。",
+      "錯。不是常規。"
+     ],
+     "explain": "離中線 ≥ 2 cm → 先做同側。"
+    },
+    {
+     "stem": "後來確定 3 顆腹股溝淋巴結陽性，其中 1 顆穿出包膜。接下來？",
+     "options": [
+      "腹股溝和骨盆放射線",
+      "觀察就好",
+      "只擦類固醇",
+      "再切一次外陰"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。IIIC。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "≥ 2 顆或穿出包膜 → 術後放射線。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f01",
+   "type": "flash",
+   "tag": "外陰的腫塊與癌前病變",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "Bowen disease 是什麼？",
+   "back": "外陰（皮膚）的 **SCC in situ**。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f02",
+   "type": "flash",
+   "tag": "外陰癌：誰會得、長什麼樣",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "外陰癌的兩條路？",
+   "back": "年輕：**HPV**；年長：**lichen sclerosus、dVIN**。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f03",
+   "type": "flash",
+   "tag": "外陰癌：淋巴與分期",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "侵犯多深以內不用清腹股溝？",
+   "back": "**≤ 1 mm**（而且腫瘤 ≤ 2 cm）。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f04",
+   "type": "flash",
+   "tag": "外陰癌：淋巴與分期",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "外陰癌腹股溝淋巴結陽性是第幾期？",
+   "back": "第 **III** 期。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f05",
+   "type": "flash",
+   "tag": "外陰癌的治療",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "什麼時候要處理兩側腹股溝？",
+   "back": "**靠近中線**，或**同側已經陽性**。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f06",
+   "type": "flash",
+   "tag": "陰道癌",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "原發陰道癌最常見的位置和症狀？",
+   "back": "**上 1/3 後壁**；**不痛的出血**。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f07",
+   "type": "flash",
+   "tag": "陰道癌",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "陰道癌的主要治療？",
+   "back": "**放射線**；只有第 I 期上段小病灶適合手術。"
+  },
+  {
+   "id": "gyn-vulvar-vaginal-cancer-f08",
+   "type": "flash",
+   "tag": "前陰道壁的腫塊：尿道憩室",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "前陰道壁腫塊＋三個 D？",
+   "back": "**尿道憩室** → **MRI**。"
+  }
+ ]
+}

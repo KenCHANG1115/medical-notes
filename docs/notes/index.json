@@ -748,6 +748,13 @@
           "name": "Epithelial Ovarian Cancer：上皮性卵巢癌"
         },
         {
+          "heading": "婦科：外陰與陰道"
+        },
+        {
+          "id": "gyn-vulvar-vaginal-cancer",
+          "name": "Vulvar & Vaginal Cancer：外陰癌與陰道癌"
+        },
+        {
           "heading": "婦科：感染與內膜異位"
         },
         {

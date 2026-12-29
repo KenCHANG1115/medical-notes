@@ -1486,6 +1486,17 @@
    }
   },
   {
+   "id": "gyn-vulvar-vaginal-cancer",
+   "note": "gyn-vulvar-vaginal-cancer",
+   "title": "Vulvar & Vaginal Cancer：外陰癌與陰道癌",
+   "counts": {
+    "fc": 10,
+    "single": 20,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "gyn-infections",
    "note": "gyn-infections",
    "title": "Vaginitis, Cervicitis & PID：陰道炎、子宮頸炎與骨盆腔發炎",

@@ -1,0 +1,927 @@
+{
+  "id": "gyn-vulvar-vaginal-cancer",
+  "title": "Vulvar & Vaginal Cancer：外陰癌與陰道癌",
+  "title_en": "Vulvar Squamous Cell Carcinoma, VIN, Lichen Sclerosus, Paget Disease, Bartholin Gland Carcinoma, Vaginal Cancer, VAIN, Clear Cell Adenocarcinoma, Sarcoma Botryoides, Urethral Diverticulum",
+  "title_zh": "外陰癌、陰道癌、外陰上皮內瘤變、硬化性苔癬、腹股溝淋巴結、FIGO 2021 分期、尿道憩室",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.40 Vulvar Cancer (p.2694–2745); Ch.38 Vaginal Cancer (p.2514–2523); Ch.16 VAIN & VIN (p.947–959); Ch.10 (p.505–524); Ch.29 (p.1671, 1698)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第二篇 乙、L 陰道癌與外陰癌 (p.320–326) 9 題；丁 (p.407) 1 題",
+    "Olawaiye AB et al. Cancer of the vulva: 2025 update. Int J Gynaecol Obstet 2025;171(Suppl 1):36–47. https://doi.org/10.1002/ijgo.70390 (via PubMed)",
+    "Adams TS et al. Cancer of the vagina: 2025 update. Int J Gynaecol Obstet 2025;171(Suppl 1):48–59. https://doi.org/10.1002/ijgo.70325 (via PubMed)"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "gyn-hpv-cin",
+      "name": "HPV、篩檢、陰道鏡與 CIN"
+    },
+    {
+      "id": "gyn-cervical-cancer",
+      "name": "子宮頸癌"
+    },
+    {
+      "id": "gyn-anatomy-cycle",
+      "name": "骨盆解剖與月經週期"
+    },
+    {
+      "id": "gyn-hn-melanoma-sarcoma",
+      "name": "婦癌、頭頸癌、黑色素瘤與肉瘤"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 10 題｜最常考：**1 mm 界線**、**淋巴結陽性 = 第 III 期**、**陰道癌在上 1/3 後壁**\n1. 停經後**外陰一直癢**、有腫塊或潰瘍 → 先**切片**，不要只開藥膏\n2. 外陰癌九成是 **SCC**；兩條路：年輕走 **HPV**，年長走 **lichen sclerosus**\n3. 先走**腹股溝**淋巴結 → 有沒有轉移，決定預後\n4. 侵犯 **≤ 1 mm** 幾乎不轉移 → **不用清**腹股溝\n5. 陰道的癌多半是**別處轉移來的**；原發的在**上 1/3 後壁**，表現是**不痛的出血**\n6. 陰道緊貼膀胱和直腸，刀不好開 → 主要靠**放射線**"
+        }
+      ]
+    },
+    {
+      "title": "外陰的腫塊與癌前病變　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "看到什麼",
+            "想到",
+            "怎麼做"
+          ],
+          "rows": [
+            [
+              "年輕人，**大陰唇小於 1 公分**的小突起",
+              "**Epidermal inclusion cyst**（最常見）",
+              "沒症狀不用處理；發炎化膿才引流"
+            ],
+            [
+              "陰道口後下方的囊腫",
+              "Bartholin duct cyst",
+              "摸到**硬塊**，或治療都不好 → **切片**"
+            ],
+            [
+              "菜花狀",
+              "Condyloma（HPV 6、11）",
+              "**又大又連成片** → 先切片再治療"
+            ],
+            [
+              "白、薄、皺、很癢",
+              "**Lichen sclerosus**",
+              "**強效類固醇藥膏**（clobetasol 0.05%）"
+            ],
+            [
+              "**像濕疹**的紅斑，治不好",
+              "**Paget disease**",
+              "切片"
+            ],
+            [
+              "黑色或變色的斑",
+              "痣、VIN、**melanoma**",
+              "**整個切下來**送驗"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **Bowen disease** = 皮膚的 **SCC in situ**；在婦科指的是**外陰**\n- 現在外陰的原位癌統一叫 **VIN**，不再用 Bowen 這類舊名\n- 外陰的病光看**分不出來** → **有懷疑就切片**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "HSIL（舊名 VIN 2–3、usual type）",
+            "dVIN（differentiated type）"
+          ],
+          "rows": [
+            [
+              "誰",
+              "較年輕",
+              "年紀大"
+            ],
+            [
+              "原因",
+              "**HPV 16**、抽菸、免疫差",
+              "**Lichen sclerosus**"
+            ],
+            [
+              "數量",
+              "常**多個**",
+              "常**一個**"
+            ],
+            [
+              "變成癌",
+              "較慢（沒治療約 9%）",
+              "**較快、較常**"
+            ],
+            [
+              "處理",
+              "切除、雷射或 **imiquimod**",
+              "**切除**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 HSIL 可以用雷射或藥膏，dVIN 一定要切？**\n- 雷射和藥膏**沒有標本** → 藏在裡面的癌會漏掉\n- dVIN 變癌的機會高 → 要切下來，看有沒有已經侵犯\n- HSIL 常多個、病人又年輕 → 全切太傷；先切片排除侵犯，再選破壞小的方法"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 24 歲、大陰唇、小於 1 公分、突起 → 不要先想到癌，最常見是**表皮囊腫**（FC 106 年）\n- **VIN 1**（現在叫 LSIL）不算癌前病變，不用治療\n- Paget disease 在這裡是**外陰**的，不是乳房或骨頭的"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.10 p.505–509、524；Ch.16 p.952–959；Ch.40 p.2697、2735"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：外陰癌（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70390，經 PubMed 取得）",
+          "pages": "36–47"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、L p.325；考題 p.326、407"
+        }
+      ]
+    },
+    {
+      "title": "外陰癌：誰會得、長什麼樣　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "兩條路",
+            "HPV 這條",
+            "不是 HPV 這條"
+          ],
+          "rows": [
+            [
+              "型態",
+              "**Basaloid、warty**",
+              "**Keratinizing**"
+            ],
+            [
+              "比例",
+              "約 40%",
+              "**約 60%**"
+            ],
+            [
+              "年紀",
+              "較年輕",
+              "**年紀大**"
+            ],
+            [
+              "前身",
+              "HSIL",
+              "**Lichen sclerosus、dVIN**"
+            ],
+            [
+              "病灶",
+              "多個",
+              "一個"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**危險因子**：**HPV**、**lichen sclerosus**、**以前有子宮頸癌或 CIN**、抽菸、免疫差\n- 沒生過小孩（nulliparity）**不是**\n**表現**：平均 65 歲；最常見症狀是**癢**；最常見徵象是**腫塊或潰瘍**\n**位置**：**大小陰唇 60%** > 陰蒂 15% > 會陰 10%\n**細胞**：**SCC 約 90%** > melanoma"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-vulvar-vaginal-cancer/b40-1.jpg",
+          "label": "Berek Fig. 40-1　外陰 SCC（keratinizing type）",
+          "caption": "顯微鏡下的外陰鱗狀細胞癌。",
+          "explain": "**【怎麼看】**\n- 粉紅色一圈一圈、像洋蔥的是**角蛋白珠**（keratin pearl）\n- 旁邊一團團的是往下長的鱗狀癌細胞\n\n**【考點】**Keratin pearl → **squamous cell carcinoma**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "少見的外陰癌",
+            "記一件事"
+          ],
+          "rows": [
+            [
+              "**Melanoma**",
+              "第二常見；看**厚度**，用皮膚的 **AJCC** 分期，不用 FIGO"
+            ],
+            [
+              "**Paget disease**",
+              "上皮內的**腺癌**；少數底下另有侵襲性腺癌（FC 寫 20–30%）；切了還是常復發"
+            ],
+            [
+              "Bartholin gland carcinoma",
+              "常被當成囊腫或膿瘍 → 晚發現"
+            ],
+            [
+              "Verrucous carcinoma",
+              "像大菜花；要從**底部**切片才分得出來"
+            ],
+            [
+              "Basal cell carcinoma",
+              "約 2–3%"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-vulvar-vaginal-cancer/b16-20.jpg",
+          "label": "Berek Fig. 16-20　外陰 Paget disease",
+          "caption": "上面是表皮，下面是真皮。",
+          "explain": "**【怎麼看】**\n- 表皮的**下半層**擠滿細胞質**泡泡、偏白**的大細胞 = **Paget cell**\n- 這些細胞還在**表皮裡面**\n\n**【考點】**Paget cell 的 **mucicarmine 染色陽性**；melanoma 陰性"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼外陰癌的病人還要看子宮頸和陰道？**\n- 同一種 **HPV** 會感染整個下生殖道\n- 外陰有病灶 → 子宮頸、陰道、肛門可能也有\n- 所以要做**抹片＋陰道鏡**，從外陰看到子宮頸"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 外陰癌九成是 SCC；FC 該題詳解寫的 83.4% 其實是**陰道癌**的數字，答案不受影響（FC 110 年）\n- 切片時**不要把小病灶整個切掉**：之後開刀會找不到邊界（melanoma 例外，要整個切）\n- 「一直癢、擦藥膏沒好」是最常見的**延誤診斷**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.40 p.2695–2703、2725–2729、2735–2739（Table 40-1、Fig. 40-1）；Ch.16 p.957–958（Fig. 16-20）"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：外陰癌（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70390，經 PubMed 取得）",
+          "pages": "36–47"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、L p.323–324；考題 p.325–326"
+        }
+      ]
+    },
+    {
+      "title": "外陰癌：淋巴與分期　★ 2 題",
+      "content": [
+        {
+          "type": "figure",
+          "src": "figures/gyn-vulvar-vaginal-cancer/b40-3.jpg",
+          "label": "Berek Fig. 40-3　腹股溝與股淋巴結",
+          "caption": "綠色是淋巴結。圖的左邊只掀開皮膚，右邊打開到深層。",
+          "explain": "**【怎麼看】**\n- 左邊：**淺**的 **inguinal nodes**，在筋膜上面\n- 右邊：**深**的 **femoral nodes**，在股血管的**內側**\n- 再往上穿過腹股溝韌帶 → **骨盆**淋巴結\n\n**【考點】**順序：**inguinal → femoral → pelvic**。腹股溝沒有轉移，骨盆很少有（0.6%）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "侵犯多深",
+            "淋巴結轉移"
+          ],
+          "rows": [
+            [
+              "**≤ 1 mm**",
+              "**0%**"
+            ],
+            [
+              "1.1–2 mm",
+              "7.7%"
+            ],
+            [
+              "2.1–3 mm",
+              "8.3%"
+            ],
+            [
+              "3.1–5 mm",
+              "26.7%"
+            ],
+            [
+              "> 5 mm",
+              "34.2%"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-vulvar-vaginal-cancer/b40-2.jpg",
+          "label": "Berek Fig. 40-2　早期侵犯",
+          "caption": "上面紫色厚層是表皮，下面粉紅色是基質。",
+          "explain": "**【怎麼看】**\n- 表皮底部有**不規則的細胞團**往下掉進基質\n- 周圍密密麻麻的小藍點是**發炎細胞** → 提示已經侵犯\n\n**【考點】**超過 **1 mm** → 要處理腹股溝淋巴結"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**FIGO 2021 新分期（2025 版沿用；melanoma 除外）**\n- **IA**：≤ 2 cm，**而且** ≤ 1 mm\n- **IB**：> 2 cm，**或** > 1 mm\n- **II**：到**下 1/3** 尿道、陰道、肛門；淋巴結**陰性**\n- **IIIA**：到**上 2/3** 尿道、陰道，或膀胱、直腸**黏膜**；或淋巴結轉移 **≤ 5 mm**\n- **IIIB**：淋巴結轉移 **> 5 mm**\n- **IIIC**：淋巴結轉移**穿出包膜**\n- **IVA**：**黏在骨盆骨**，或淋巴結**固定、潰瘍**\n- **IVB**：**遠處轉移**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "哪裡和 FC 表格不同",
+            "FC、Berek（2009 版）",
+            "FIGO 2021"
+          ],
+          "rows": [
+            [
+              "膀胱、直腸黏膜，上段尿道、陰道",
+              "**IVA**",
+              "**IIIA**"
+            ],
+            [
+              "IIIA 和 IIIB 怎麼分",
+              "看**大小和幾顆**",
+              "**只看大小**，5 mm 為界"
+            ],
+            [
+              "1 顆，7 mm",
+              "IIIA",
+              "**IIIB**"
+            ],
+            [
+              "3 顆，都 3 mm",
+              "IIIB",
+              "**IIIA**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- **不管新舊版**：腹股溝淋巴結**陽性 = 第 III 期**\n- **淋巴結**是最重要的預後因子\n- 5 年存活（Berek）：I **79%**、II 59%、III 43%、IV **13%**\n- 陽性幾顆：0 顆 **81%** → 1 顆 63% → 2 顆 30% → ≥ 4 顆 **13%**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 1 mm 這麼重要？**\n- 表皮裡面**沒有淋巴管**，淋巴管在底下的真皮\n- 侵犯很淺 → 還碰不到夠大的淋巴管 → 幾乎不轉移\n- 清腹股溝的代價是**腳腫一輩子** → 沒必要就不做"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 1.5 公分、侵犯 1.5 mm、單側淋巴結陽性 → **第 III 期**，不要被「腫瘤很小」騙（FC 105 年）\n- IA 要**兩個條件都符合**：≤ 2 cm **而且** ≤ 1 mm\n- **骨盆**淋巴結轉移不是第 III 期，是**第 IV 期**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：侵犯深度從哪裡量",
+          "text": "- Berek、FC（2009 版）：從旁邊**最淺的真皮乳頭**往下量\n- FIGO 2021：從旁邊**最深、沒有腫瘤的異常 rete ridge 底部**往下量\n- 新量法起點較低 → 量出來會**淺一點** → 有些人從 IB 變 IA\n- 考試只考 **1 mm**，不考怎麼量"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.40 p.2702–2710（Table 40-3～40-6、Fig. 40-2、40-3）"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：外陰癌（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70390，經 PubMed 取得）",
+          "pages": "36–47（Table 2）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、L p.323–324；考題 p.326"
+        }
+      ]
+    },
+    {
+      "title": "外陰癌的治療　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**兩個問題分開想：外陰怎麼切？腹股溝怎麼辦？**\n- 原則：**個別化**，能治好的前提下**切越少越好**\n- **不再**常規清骨盆淋巴結，**不再**人人清兩側腹股溝"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "情況",
+            "外陰",
+            "腹股溝"
+          ],
+          "rows": [
+            [
+              "**IA**",
+              "局部廣泛切除",
+              "**不用**"
+            ],
+            [
+              "**IB**，偏一側（離中線 ≥ 2 cm、< 4 cm）",
+              "根除性局部切除",
+              "**同側**就好"
+            ],
+            [
+              "**IB**，靠近或跨過**中線**",
+              "根除性局部切除",
+              "**兩側**"
+            ],
+            [
+              "同側淋巴結**陽性**",
+              "—",
+              "**對側也要**處理"
+            ],
+            [
+              "很大、侵犯尿道或肛門",
+              "**化放療**先縮小，再切剩下的",
+              "影像、切片後決定"
+            ],
+            [
+              "淋巴結**固定、潰瘍**",
+              "—",
+              "切片後先**（化）放療**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sentinel node 的條件",
+            ""
+          ],
+          "rows": [
+            [
+              "幾個病灶",
+              "**一個**"
+            ],
+            [
+              "多大",
+              "**< 4 cm**"
+            ],
+            [
+              "多深",
+              "**> 1 mm**"
+            ],
+            [
+              "腹股溝",
+              "觸診和影像都**陰性**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼要做 sentinel node？**\n- 早期病人只有 25–35% 有淋巴結轉移 → 其他人是**白清**的\n- 全清：**25% 腳水腫**；只拿 sentinel node：**2%**\n- 但要很準：腹股溝一旦復發，**九成以上會死**"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**手術後要加放射線（腹股溝＋骨盆）**\n- **≥ 2 顆**淋巴結陽性\n- **穿出包膜**\n- 淋巴結清得不夠\n**切緣**：病理上最好 **≥ 8 mm**；太近又不能再切 → 考慮局部放射線"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼中線的病灶要做兩側？**\n- 陰蒂、前段小陰唇、會陰的淋巴管**左右相通**\n- 偏一側的小腫瘤，同側陰性時對側有轉移 **< 1%**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「所有外陰癌都要根除切除＋**兩側**腹股溝清除」→ **錯**，是舊觀念（FC 108 年）\n- 腹股溝**只照放射線不能代替手術**：試驗中只照的復發 19%，手術組 0%\n- 切腹股溝要清 **inguinal ＋ femoral**，只清淺層的復發較多"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：sentinel node 陽性之後（GROINSS-V II）",
+          "text": "- 轉移 **≤ 2 mm** → 直接**放射線**，可以不再清\n- 轉移 **> 2 mm** → **先清**腹股溝，再視情況放射線\n- 理由：> 2 mm 只照放射線，腹股溝復發 **22%**；有開刀的 **6.9%**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.40 p.2696、2710–2722"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：外陰癌（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70390，經 PubMed 取得）",
+          "pages": "36–47"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、L p.324；考題 p.326"
+        }
+      ]
+    },
+    {
+      "title": "陰道癌　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 陰道裡的癌**八成以上是轉移來的**；原發只占婦癌約 **1–3%**\n- 位置：**上 1/3、後壁**\n- 症狀：**不痛的出血** > 分泌物；**痛是晚期**才有\n- 細胞：**SCC** 最多（80–90%）\n- 危險因子和子宮頸癌一樣：**HPV**、以前有子宮頸癌或 CIN、抽菸\n- **VAIN**（陰道的癌前病變）**可以**變成侵襲癌"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "腫瘤跨到哪裡",
+            "算什麼癌"
+          ],
+          "rows": [
+            [
+              "陰道＋**子宮頸**",
+              "**子宮頸癌**"
+            ],
+            [
+              "陰道＋**外陰**",
+              "**外陰癌**"
+            ],
+            [
+              "子宮頸癌治療後 **5 年內**又長在陰道",
+              "當成**復發**"
+            ],
+            [
+              "超過 **5 年**",
+              "算**新的**陰道癌"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼容易漏看？**\n- 腫瘤在**上段後壁** → 剛好被**鴨嘴的下葉蓋住**\n- 所以放鴨嘴要**轉一圈**，把四面都看過，再用手摸"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "年紀",
+            "想到",
+            "重點"
+          ],
+          "rows": [
+            [
+              "**嬰幼兒**",
+              "**Sarcoma botryoides**（embryonal rhabdomyosarcoma）",
+              "陰道口冒出**像葡萄**的東西；**化療＋小範圍手術**"
+            ],
+            [
+              "約 19 歲",
+              "**Clear cell adenocarcinoma**",
+              "媽媽懷孕時吃 **DES**；上 1/3 **前壁**；97% 有 **vaginal adenosis**"
+            ],
+            [
+              "停經後",
+              "**SCC**",
+              "上 1/3 **後壁**"
+            ],
+            [
+              "年長",
+              "Melanoma",
+              "**下 1/3**；5 年存活約 10–15%"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-vulvar-vaginal-cancer/b38-10.jpg",
+          "label": "Berek Fig. 38-10　陰道 clear cell carcinoma",
+          "caption": "顯微鏡下的腺癌。",
+          "explain": "**【怎麼看】**\n- 很多**圓形空洞**，是腺體的小管\n- 管壁細胞的核往洞裡**凸出來**，像鞋釘 = **hobnail cell**\n\n**【考點】**Hobnail cell ＋ 年輕 → **clear cell**，問媽媽有沒有用過 **DES**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-vulvar-vaginal-cancer/b38-11.jpg",
+          "label": "Berek Fig. 38-11　Sarcoma botryoides",
+          "caption": "小孩陰道的胚胎型橫紋肌肉瘤。",
+          "explain": "**【怎麼看】**整片都是**又小又深、形狀不一**的原始細胞，排得很亂，**沒有腺體，也沒有角蛋白珠**\n\n**【考點】**題目給**幼兒＋葡萄狀腫塊＋出血** → 就選它，不需要看懂切片"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "FIGO 分期（臨床分期）",
+            "到哪裡",
+            "5 年存活"
+          ],
+          "rows": [
+            [
+              "**I**",
+              "只在陰道壁",
+              "74%"
+            ],
+            [
+              "**II**",
+              "到陰道旁，還沒到骨盆壁",
+              "54%"
+            ],
+            [
+              "**III**",
+              "到**骨盆壁**，或骨盆、腹股溝**淋巴結**",
+              "34%"
+            ],
+            [
+              "**IVA**",
+              "**膀胱、直腸黏膜**，或超出真骨盆",
+              "15%（IV 全部）"
+            ],
+            [
+              "**IVB**",
+              "遠處",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "治療",
+            "誰"
+          ],
+          "rows": [
+            [
+              "**放射線**（體外＋近接）",
+              "**大部分人**；局部晚期加 cisplatin 做 **CCRT**"
+            ],
+            [
+              "手術",
+              "**第 I 期、上段、小**：根除性陰道切除＋骨盆淋巴結，子宮還在就一起切"
+            ],
+            [
+              "骨盆腔臟器切除",
+              "放療後**中央**復發；或第 IVA 期已有瘻管"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼陰道癌主要靠放射線？**\n- 前面貼**膀胱、尿道**，後面貼**直腸** → 要切乾淨，常常得一起拿掉\n- 放射線可以**保留器官**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 陰道癌「常伴隨疼痛」→ **錯**，最常見是**出血**（FC 106 年）\n- **下 1/3** 的陰道癌走**腹股溝**淋巴結；上段走**骨盆**\n- 外陰癌是**手術**分期；陰道癌是**臨床**分期\n- 膀胱黏膜侵犯：陰道癌是 **IVA**；外陰癌新版是 **IIIA**\n- 良性原因切了子宮，以前也沒有 CIN 2–3 → **不用**再做陰道抹片"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：不同書的存活率",
+          "text": "- FC：I 90%、II 70%、III 40%、IV 13%\n- Berek（合併 1,671 人）：74%、54%、34%、15%\n- FIGO 2025 引用 MD Anderson 193 人（疾病別存活）：I 85%、II 78%、III–IVA 58%\n- 考試記**順序**就好：期別越高越差"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.38 p.2514–2523（Table 38-6、38-7、Fig. 38-10、38-11）"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：陰道癌（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70325，經 PubMed 取得）",
+          "pages": "48–59"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、L p.320–322；考題 p.322–323"
+        }
+      ]
+    },
+    {
+      "title": "前陰道壁的腫塊：尿道憩室　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**前陰道壁**腫塊＋**三個 D** → **urethral diverticulum**\n- **D**ysuria：小便痛\n- **D**ribbling：尿完還滴\n- **D**yspareunia：性交痛\n**最佳影像：MRI**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼會有這三個 D？**\n- 尿道旁的腺體反覆發炎、堵住 → 破進尿道 → 變成一個**小袋子**\n- 袋子裡**積尿** → 尿完還滴；**發炎** → 小便痛；**被壓到** → 性交痛"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "檢查",
+            "為什麼不是最好"
+          ],
+          "rows": [
+            [
+              "**MRI**",
+              "**軟組織最清楚**，看得到袋子的大小、位置，也看得到腫瘤"
+            ],
+            [
+              "VCUG",
+              "開口小或堵住時，顯影劑**進不去**"
+            ],
+            [
+              "IVP",
+              "主要看腎臟和輸尿管"
+            ],
+            [
+              "KUB",
+              "只看得到結石和骨頭"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 陰道**前壁**腫塊想**尿道、膀胱**；**側壁**的囊腫想 **Gartner duct cyst**（胚胎留下來的，通常不用處理）\n- 陰道癌多在**後壁** → 前壁＋三個 D 先想憩室"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.29 p.1671、1698；Ch.10 p.513"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "考題 p.323"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 105 年）：60 歲，外陰癌約 1.5 公分，基質侵犯約 1.5 mm，單側鼠蹊部淋巴結轉移。第幾期？",
+          "text": "1. 先看**腫瘤**：1.5 公分，≤ 2 cm；但侵犯 1.5 mm，**> 1 mm** → 沒有淋巴結的話是 IB\n2. 再看**鄰近器官**：沒提到\n3. 最後看**淋巴結**：腹股溝陽性 → 直接跳到**第 III 期**\n4. 要分 A、B、C → 還要知道轉移**多大**、有沒有**穿出包膜**；題目沒給，也不用\n5. → **第 III 期**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 106 年）：38 歲，dysuria、dribbling、dyspareunia，前陰道壁有腫塊。最佳影像？",
+          "text": "1. 腫塊在**前壁** → 前壁貼著尿道和膀胱\n2. 三個 D → **尿道憩室**\n3. 要看的是**軟組織裡的小袋子**，不是腎臟，也不是結石 → IVP、KUB 出局\n4. VCUG 要顯影劑流進去才看得到，會漏\n5. → **MRI**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：72 歲，外陰癢好多年，擦過很多藥膏。陰蒂旁 2.5 公分潰瘍，周圍皮膚白、薄。腹股溝摸不到腫塊",
+          "text": "1. 停經後＋長期癢＋**潰瘍** → 不要再換藥膏，**切片**\n2. 周圍白、薄 → 背景是 **lichen sclerosus**，走的是**非 HPV** 那條路\n3. 切片：keratinizing SCC，侵犯 4 mm → > 1 mm → **要處理淋巴結**\n4. 影像沒有可疑淋巴結；單一病灶、< 4 cm → 可以做 **sentinel node**；**靠近中線** → **兩側**都要\n5. 右側 sentinel node 有 7 mm 轉移、穿出包膜 → **IIIC**\n6. > 2 mm → 清腹股溝；穿出包膜 → 再加**放射線**\n7. 之後繼續擦強效類固醇，**終身追蹤**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.40 p.2696–2722；Ch.29 p.1671"
+        },
+        {
+          "type": "source",
+          "book": "FIGO Cancer Report 2025：外陰癌（Int J Gynaecol Obstet 171 Suppl 1，doi 10.1002/ijgo.70390，經 PubMed 取得）",
+          "pages": "36–47"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "考題 p.323、326"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下乙、L 原頁影像核對（其中 1 題在丁部 p.407），共 10 題；題號為本篇重編。官方答案都沒有更動。FC 的外陰癌分期表是 2009 版，新版見〈外陰癌：淋巴與分期〉；第 6 題的答案新舊版都一樣。"
+        },
+        {
+          "type": "heading",
+          "text": "外陰的腫塊與癌前病變（§外陰的腫塊與癌前病變）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：24 歲的婦女，在門診時被發現大陰唇有一小於 1 公分但突起的小腫瘤，經切片檢查後，最有可能的診斷為：（A 原位癌（carcinoma in situ） B 黑色素腫瘤（melanoma） C 上皮內包性囊腫（epidermal inclusion cyst） D 汗管腺瘤（hidradenoma））（FC 106 年）",
+          "text": "**答：(C)。** 年輕、大陰唇、小 → 表皮囊腫最常見。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：Bowen's disease 是那一個部位的疾病？（A 子宮體 B 子宮頸 C 陰道 D 外陰）（FC 107 年）",
+          "text": "**答：(D)。** 皮膚的 SCC in situ。"
+        },
+        {
+          "type": "heading",
+          "text": "外陰癌：危險因子與細胞（§外陰癌：誰會得、長什麼樣）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：下列何者不是 vulvar cancer 的 risk factors 之一？（A human papillomavirus（HPV）infection B lichen sclerosus C nulliparity D history of cervical cancer）（FC 111 年）",
+          "text": "**答：(C)。** Nulliparity 是內膜癌、卵巢癌的。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：外陰癌（vulvar cancer）最常見的細胞型態為：（A adenocarcinoma B squamous cell carcinoma C basal cell carcinoma D Paget disease）（FC 110 年）",
+          "text": "**答：(B)。** 約 90%。"
+        },
+        {
+          "type": "heading",
+          "text": "外陰癌：淋巴與分期（§外陰癌：淋巴與分期）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：關於外陰扁平上皮癌（squamous cell carcinoma of the vulva）T1a 的深度侵犯，有一個最重要的臨界點，只要侵犯深度不超過這個臨界值，幾乎不會有腹股溝淋巴的轉移，臨界值深度為何？（A 1 mm（1毫米） B 2 mm（2毫米） C 3 mm（3毫米） D 5 mm（5毫米））（FC 106 年）",
+          "text": "**答：(A)。** ≤ 1 mm 不用清腹股溝。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：60 歲婦女，被診斷為外陰癌，病灶約有 1.5 公分大，基質侵犯約為 1.5 mm，檢查發現單側的鼠蹊部淋巴結轉移，此婦女疾病之分期為第幾期？（A 第一期（stage I） B 第二期（stage II） C 第三期（stage III） D 第四期（stage IV））（FC 105 年）",
+          "text": "**答：(C)。** 腹股溝淋巴結陽性 = III。"
+        },
+        {
+          "type": "heading",
+          "text": "外陰癌的治療（§外陰癌的治療）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：有關處置外陰癌（vulvar cancer），最近的處置原則，不包括下列何者？（A 對所有的病患都應該根據其狀況，做個別式（individualization）的治療 B 不必一定要執行常規（routine）的骨盆腔淋巴結去除手術（pelvic lymph node dissection） C 針對腹股溝淋巴有轉移（multiple positive groin nodes）的病患，手術後的放射線治療是必須的。目的要降低腹股溝（groin）處的復發。因為這類病患一旦有腹股溝處的復發，幾乎均會死亡 D 因外陰癌（vulvar cancer）的病患，淋巴的轉移，是沿著腹股溝的淋巴結轉移，應常規執行外陰癌根除術及雙側的腹股溝淋巴結去除手術（groin lymph nodes dissection））（FC 108 年）",
+          "text": "**答：(D)。** 現在是個別化，不是人人清兩側。"
+        },
+        {
+          "type": "heading",
+          "text": "陰道癌（§陰道癌）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：原發性的陰道癌（vaginal cancer），並不多見，最常發生在陰道的那個部位？（A 上三分之一的陰道後壁（upper one-third of the vagina on the posterior wall） B 上三分之一的陰道前壁（upper one-third of the vagina on the anterior wall） C 下三分之一的陰道後壁（lower one-third of the vagina on the posterior wall） D 下三分之一的陰道前壁（lower one-third of the vagina on the anterior wall））（FC 109 年）",
+          "text": "**答：(A)。** 上 1/3 後壁。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：下列何者不是陰道癌（vaginal cancer）常見的特徵？（A 常發生於陰道後壁 B 常見於陰道上部 C 常伴隨陰道疼痛 D 陰道上皮贅瘤（vaginal intraepithelial neoplasia）有進展成侵襲陰道癌（invasive vaginal cancer）的可能性）（FC 106 年）",
+          "text": "**答：(C)。** 最常見是不痛的出血。"
+        },
+        {
+          "type": "heading",
+          "text": "尿道憩室（§前陰道壁的腫塊：尿道憩室）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：38 歲女性，到婦產門診就診，主訴有下列典型症狀 dysuria、dribbling、dyspareunia，同時臨床骨盆檢查發現前陰道壁有一腫塊，下列何者被公認為最佳診斷之影像工具？（A 靜脈腎盂攝影（intravenous pyelography） B 解尿膀胱尿道攝影（voiding cystourethrography） C 腎臟輸尿管膀胱攝影（kidney, ureter, bladder, KUB） D 核磁共振（magnetic resonance imaging））（FC 106 年）",
+          "text": "**答：(D)。** 三個 D＋前壁 = 尿道憩室 → MRI。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "停經後外陰一直癢、潰瘍",
+              "**切片**"
+            ],
+            [
+              "年輕人大陰唇小突起",
+              "**表皮囊腫**"
+            ],
+            [
+              "Bowen disease",
+              "外陰 **SCC in situ**"
+            ],
+            [
+              "外陰像濕疹、治不好",
+              "**Paget disease**"
+            ],
+            [
+              "白、薄、皺、癢",
+              "**Lichen sclerosus** → 強效類固醇"
+            ],
+            [
+              "外陰癌最常見的細胞",
+              "**SCC 約 90%**"
+            ],
+            [
+              "淋巴順序",
+              "**Inguinal → femoral → pelvic**"
+            ],
+            [
+              "≤ 2 cm 而且 ≤ 1 mm",
+              "**IA**，不清淋巴結"
+            ],
+            [
+              "腹股溝淋巴結陽性",
+              "**第 III 期**"
+            ],
+            [
+              "中線的病灶",
+              "**兩側**腹股溝"
+            ],
+            [
+              "≥ 2 顆陽性或穿出包膜",
+              "術後**放射線**"
+            ],
+            [
+              "陰道癌的位置、症狀",
+              "**上 1/3 後壁**；**不痛的出血**"
+            ],
+            [
+              "跨子宮頸／跨外陰",
+              "算**子宮頸癌**／算**外陰癌**"
+            ],
+            [
+              "陰道癌主要治療",
+              "**放射線**"
+            ],
+            [
+              "幼兒、葡萄狀腫塊",
+              "**Sarcoma botryoides**"
+            ],
+            [
+              "媽媽吃 DES",
+              "**Clear cell adenocarcinoma**"
+            ],
+            [
+              "前壁腫塊＋三個 D",
+              "尿道憩室 → **MRI**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
