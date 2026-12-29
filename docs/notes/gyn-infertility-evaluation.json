@@ -1,0 +1,1204 @@
+{
+  "id": "gyn-infertility-evaluation",
+  "title": "Infertility Evaluation：不孕的評估",
+  "title_en": "Infertility, Ovulation Detection, Ovarian Reserve, AMH, Antral Follicle Count, Hysterosalpingography, Hydrosalpinx, Mullerian Anomalies, Asherman Syndrome, Clomiphene, Letrozole, Male Infertility, Semen Analysis, CBAVD, IUI",
+  "title_zh": "不孕症、排卵偵測、卵巢庫存、子宮輸卵管攝影、輸卵管水腫、子宮畸形、子宮腔沾黏、排卵藥、男性不孕、精液分析、人工授精",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.36 Infertility (p.2216–2277); Ch.8 (p.351–352)",
+    "Williams Obstetrics 26e - Ch.3 Congenital Genitourinary Abnormalities (p.40–45)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第三篇 乙、不孕症 A 概論 (p.484–495) 19 題；C 女性不孕 (p.509–514) 6 題；D 男性不孕 (p.515–519) 6 題；F 子宮腔沾黏 (p.526–527)",
+    "WHO guideline for the prevention, diagnosis, and treatment of infertility. Hum Reprod 2026;41(1):25–38. https://doi.org/10.1093/humrep/deaf212 (via PubMed)",
+    "ASRM Practice Committee. Fertility evaluation of infertile women: a committee opinion. Fertil Steril 2026;126(6):1027–1036. https://doi.org/10.1016/j.fertnstert.2026.08.686 (via PubMed; text read at asrm.org)",
+    "Boitrelle F et al. The Sixth Edition of the WHO Manual for Human Semen Analysis. Life 2021;11:1368. https://pmc.ncbi.nlm.nih.gov/articles/PMC8706130/"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "gyn-anatomy-cycle",
+      "name": "骨盆解剖與月經週期"
+    },
+    {
+      "id": "gyn-secondary-amenorrhea-pcos",
+      "name": "續發性無月經與 PCOS"
+    },
+    {
+      "id": "gyn-endometriosis",
+      "name": "子宮內膜異位與腺肌症"
+    },
+    {
+      "id": "gyn-infections",
+      "name": "婦科感染"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 31 題｜最常考：**卵巢庫存（AMH、AFC、FSH）**、**HSG 看圖**、**受精順序**、**clomiphene**\n1. 先確定算不算不孕：< 35 歲試 **1 年**；≥ 35 歲試 **半年**\n2. 第一步永遠是**問病史**，而且**兩個人一起看**\n3. 要懷孕需要四樣東西，一樣一樣查：\n   - **精子** → 精液分析\n   - **卵** → 有沒有排卵、庫存夠不夠\n   - **管子** → 子宮輸卵管攝影（HSG）\n   - **房間** → 子宮腔有沒有異常\n4. 哪一樣壞了就修哪一樣；**都正常** = 不明原因不孕"
+        }
+      ]
+    },
+    {
+      "title": "什麼時候算不孕、第一步做什麼　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "女方年紀",
+            "沒避孕多久沒懷孕，開始檢查"
+          ],
+          "rows": [
+            [
+              "**< 35 歲**",
+              "**12 個月**"
+            ],
+            [
+              "**≥ 35 歲**",
+              "**6 個月**"
+            ],
+            [
+              "**> 40 歲**",
+              "**馬上**評估"
+            ],
+            [
+              "任何年紀，已知有問題（沒月經、內膜異位、輸卵管阻塞）",
+              "**馬上**評估，不用等"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 正常夫妻試一年，約 **90%** 會懷孕；所以用 1 年當界線\n- 每個月的懷孕機會平均只有約 **15%** → 試兩三個月沒中是正常的\n- 初診**第一步 = 問兩個人的病史**：性生活、月經、以前懷孕、感染、手術、用藥\n- 接著三項基本檢查：**精液分析、確認排卵、輸卵管通不通**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "原因",
+            "比例（FC）",
+            "比例（Berek）"
+          ],
+          "rows": [
+            [
+              "**女方**",
+              "50%",
+              "33–40%"
+            ],
+            [
+              "**男方**",
+              "30%",
+              "單獨 17–28%；**參與其中可到 50%**"
+            ],
+            [
+              "**不明**",
+              "20%",
+              "8–28%"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼一定要男女一起查？**\n- 男方因素很常見，而且精液分析**便宜、不痛**\n- 只查太太，可能做了一堆侵入性檢查，才發現問題在先生"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「女性最常見是輸卵管阻塞，所以先做 HSG」→ **錯**，先問病史（FC 107 年）\n- **子宮肌瘤**很常見，但很少是不孕的原因；真的會影響的是**撐到子宮腔**的那種（FC 109 年）\n- 女方原因最常見的是**排卵問題**和**輸卵管問題**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2218–2225（Table 36-1）、2268–2269"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 不孕女性評估 2026（Fertil Steril 2026;126:1027–36，doi 10.1016/j.fertnstert.2026.08.686）",
+          "pages": "1027–1036"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、A p.484–485；考題 p.491、493"
+        }
+      ]
+    },
+    {
+      "title": "有沒有排卵　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**排卵前後的時間**\n- LH **開始上升** → **34–36 小時**後排卵\n- LH **到最高點** → **10–12 小時**後排卵\n- 排卵後，黃體分泌**黃體素** → 體溫上升"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "方法",
+            "看什麼",
+            "能不能預測",
+            "重點"
+          ],
+          "rows": [
+            [
+              "**尿液 LH 試紙**",
+              "LH 上升",
+              "**能**，還沒排就知道",
+              "**抓同房時間最好**的方法"
+            ],
+            [
+              "基礎體溫（BBT）",
+              "黃體素讓體溫升高",
+              "**不能**，升高時已經排完",
+              "要連測幾個月；**兩段式**才有排卵"
+            ],
+            [
+              "**黃體期黃體素**",
+              "下次月經**前 7 天**抽血",
+              "不能",
+              "**> 3 ng/mL** = 有排卵"
+            ],
+            [
+              "連續超音波",
+              "濾泡長大，然後**消失**",
+              "能",
+              "最直接，但要一直回診"
+            ],
+            [
+              "子宮頸黏液",
+              "變多、變稀、可拉絲",
+              "大概",
+              "排卵前 2–3 天最多"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼體溫不能拿來抓同房時間？**\n- 體溫是**黃體素**推高的，黃體素要**排卵之後**才有\n- 所以看到體溫升高時，卵已經出來了；卵只能活**不到 1 天**\n- LH 在排卵**之前**升高 → 看到陽性，還來得及"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**最容易懷孕的 6 天**：排卵前 5 天＋排卵當天\n- 精子在好的子宮頸黏液裡可以活好幾天 → **精子先到，等卵**\n- 不想算日子 → 整個週期**每週 2–3 次**就夠了"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **第 5 天**照超音波數濾泡，是看**庫存**，不是看有沒有排卵（FC 111 年）\n- 血中**雌激素**不能確定排卵：它在週期裡有**兩個高峰**（FC 106 年）\n- 體溫**單相**（一直平的）= **沒有**排卵（FC 104 年）\n- 懷孕時維持高溫的是**黃體素**，不是雌激素；吃合成黃體素，體溫也會升高\n- 月經規則、25–35 天一次 → 多半有排卵，ASRM 2026 認為**不必再驗**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2250–2253"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 不孕女性評估 2026（Fertil Steril 2026;126:1027–36，doi 10.1016/j.fertnstert.2026.08.686）",
+          "pages": "1027–1036"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、A p.485；考題 p.489–490、493–495"
+        }
+      ]
+    },
+    {
+      "title": "卵巢庫存：還剩多少卵　★ 6 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "檢查",
+            "哪天做",
+            "庫存**變少**時",
+            "記法"
+          ],
+          "rows": [
+            [
+              "**AMH**",
+              "**任何一天**",
+              "**下降**",
+              "小濾泡的**顆粒細胞**做的；濾泡少就少"
+            ],
+            [
+              "**AFC**（竇卵泡數）",
+              "月經**第 2–5 天**，陰道超音波",
+              "**下降**（兩邊加起來 **< 4** 很差）",
+              "直接數 2–10 mm 的小濾泡"
+            ],
+            [
+              "**第 3 天 FSH**",
+              "月經**第 2–4 天**",
+              "**上升**（> 10 變差，> 15 衰退）",
+              "腦垂體在**大聲催**"
+            ],
+            [
+              "第 3 天 LH",
+              "—",
+              "**不能**用來看庫存",
+              "LH 是管排卵的"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼庫存少，FSH 反而升高？**\n- 卵巢會做 inhibin B 和雌激素，叫腦垂體「夠了」\n- 濾泡少 → 煞車變弱 → 腦垂體**一直催** → FSH 升高\n- AMH 是濾泡**自己**做的，不聽腦垂體指揮 → 所以**哪天抽都可以**"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**AMH 四件事**\n- 由 **preantral 和小 antral follicle** 分泌\n- **不受** FSH、LH 影響（gonadotropin-independent）\n- **可以預測**打排卵針的反應：< 1 ng/mL 反應差；> 3.5 ng/mL 容易**過度**反應\n- FC 的說法：**≥ 2 ng/mL 正常**\n**年紀**\n- 女性生育力 **30 幾歲開始下降**，35–37 歲後掉得很快"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「AMH 2 ng/mL 代表卵巢功能不佳」→ **錯**（FC 111 年）\n- 「AMH 不能預測對 FSH 的反應」→ **錯**，這正是它最有用的地方（FC 108 年）\n- 第 3 天雌激素**下降**不是庫存變少的指標；老化時反而常**偏高**\n- AMH 低 ≠ **不會自然懷孕**：它看的是**數量**，不是品質"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**新指引怎麼看這些檢查**\n- **WHO 2025**：判斷庫存低，**年紀**比檢查更重要\n- **ASRM 2026**：這些檢查用來**規劃治療**；預測自然懷孕很差；**不建議**一直重複驗 AMH\n- **ASRM 2026**：**clomiphene challenge test**、inhibin B **不建議**做了（FC 還有列 CCCT）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：Clomiphene citrate challenge test（CCCT）",
+          "text": "- 第 3 天驗 FSH → 第 5–9 天每天吃 clomiphene 100 mg → 第 10 天再驗 FSH\n- 兩次都 < 15 = 正常；**有一次 > 15** = 庫存不足（FC 的標準）\n- 原理：藥會讓 FSH 先升高，健康的卵巢能把它壓回來"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2245–2249"
+        },
+        {
+          "type": "source",
+          "book": "WHO 不孕指引 2025（Hum Reprod 2026;41:25–38，doi 10.1093/humrep/deaf212，經 PubMed 取得）",
+          "pages": "Table 4"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 不孕女性評估 2026（Fertil Steril 2026;126:1027–36，doi 10.1016/j.fertnstert.2026.08.686）",
+          "pages": "1027–1036"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、A p.486、510；考題 p.488–490、492、495"
+        }
+      ]
+    },
+    {
+      "title": "輸卵管：HSG 與阻塞　★ 5 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**HSG（子宮輸卵管攝影）**：從子宮頸打顯影劑，照 X 光\n- 看**兩件事**：輸卵管**通不通**＋子宮腔**形狀**\n- 時間：月經乾淨後、排卵前 → **第 7–11 天**（Berek 寫 7–12 天）\n- **通** = 顯影劑從兩端**流進腹腔、散開**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/fc-106b-q-hsg.png",
+          "label": "FC 106 年考題　正常的 HSG",
+          "caption": "不孕女性的子宮輸卵管攝影，白色是顯影劑。",
+          "explain": "**【怎麼看】**\n1. 中間白色**倒三角形** = 正常的子宮腔\n2. 兩個上角各拉出一條**細線** = 輸卵管\n3. 線的末端，顯影劑**散開成一片** = 流進腹腔了\n\n**【考點】**兩邊都有散開 → **兩側輸卵管暢通**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 HSG 要選第 7–11 天？**\n- **太早**：還在出血，血塊會被當成病灶，也可能把血推進腹腔\n- **太晚**：可能已經**懷孕**，不能照 X 光；內膜也變厚，看不清楚"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "HSG 看到",
+            "意思",
+            "下一步"
+          ],
+          "rows": [
+            [
+              "**近端**阻塞，尤其**兩側**",
+              "常是子宮**痙攣**，不是真的塞住",
+              "**重做** HSG 或腹腔鏡通色素"
+            ],
+            [
+              "**遠端**阻塞、鼓成一大包",
+              "**Hydrosalpinx**（輸卵管水腫）",
+              "先處理再做試管"
+            ],
+            [
+              "子宮腔有缺損",
+              "息肉、黏膜下肌瘤、沾黏",
+              "**子宮鏡**"
+            ],
+            [
+              "子宮腔分成兩個",
+              "雙角或中隔",
+              "**3D 超音波或 MRI**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**輸卵管怎麼治**\n- **Hydrosalpinx**：做試管**之前**，先**切除**或**從近端夾斷**\n- 一邊塞、一邊通 → 可以先試自然懷孕或人工授精\n- 兩邊都塞 → **試管嬰兒**為主；**< 35 歲、輕到中度** → 可先手術（WHO 2025）\n- 只打排卵針或人工授精**沒有用**：精卵碰不到面"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 hydrosalpinx 要先處理？**\n- 裡面的液體有**發炎物質**，會**倒流回子宮**\n- 胚胎被沖走或受傷 → 試管成功率下降\n- 切掉或夾斷 → 水流不進子宮"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- CT **不是**不孕的優先檢查；一般超音波（沒打顯影劑）**看不出**輸卵管通不通（FC 112 年）\n- MRI 也**不是**篩檢工具，用在分辨子宮畸形\n- 34 歲、兩側 hydrosalpinx、先生正常 → 選**腹腔鏡手術**，不是人工授精或排卵藥（FC 105 年）\n- 腹腔鏡是看輸卵管和骨盆的**黃金標準**，但**不是**每個人都要做"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**HSG 前要不要吃抗生素？**\n- **FC**：建議都吃預防性抗生素\n- **Berek**：每個人都吃有爭議；**高危險群**才考慮。照完才發現 hydrosalpinx → **要吃 doxycycline**\n- 兩邊都同意：有**遠端阻塞**的人**要**用（感染風險 > 10%）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：不想照 X 光、想順便提高懷孕率",
+          "text": "- **HyCoSy**（打顯影劑的超音波）：WHO 2025 認為和 HSG **都可以**選\n- **油性**顯影劑：試驗中活產率 38%，水性 28%；可能是把管子裡的黏液沖開\n- **披衣菌抗體**陽性但 HSG 正常 → 還是要想到輸卵管旁沾黏\n- PID 得過 1、2、3 次，輸卵管性不孕約 8%、20%、40%"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2261–2266"
+        },
+        {
+          "type": "source",
+          "book": "WHO 不孕指引 2025（Hum Reprod 2026;41:25–38，doi 10.1093/humrep/deaf212，經 PubMed 取得）",
+          "pages": "Table 4、5"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、A p.486–487、C p.510–511；考題 p.488、491、493–494、514"
+        }
+      ]
+    },
+    {
+      "title": "子宮：畸形、肌瘤、沾黏　★ 3 題",
+      "content": [
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/w3-5.jpg",
+          "label": "Williams Fig. 3-5　Müllerian 畸形分類",
+          "caption": "紅色是子宮和輸卵管；淡色虛線是沒長出來的部分。",
+          "explain": "**【怎麼看】**兩條 Müllerian duct 要做三件事：**長出來 → 靠攏 → 中間的牆消失**\n\n- 沒長出來 → **Agenesis（I）**\n- 只長一條 → **Unicornuate（II）**\n- 完全沒靠攏 → **Didelphys（III）**：兩個子宮、兩個子宮頸\n- 只靠攏一半 → **Bicornuate（IV）**：外面凹下去\n- 靠攏了，牆沒消失 → **Septate（V）**：外面是平的\n\n**【考點】**看到任何一種 → 記得查**腎臟**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/b8-8.jpg",
+          "label": "Berek Fig. 8-8　HSG 看子宮畸形",
+          "caption": "黑色是顯影劑。A 正常，B 雙角子宮，C 雙子宮，D 雙子宮加雙陰道。",
+          "explain": "**【怎麼看】**\n- A：一個三角形，兩邊流出來\n- B：上面分成兩個角，下面**合成一個**\n- C、D：從下到上都是**兩個**分開的腔\n\n**【考點】**HSG 只看得到**裡面**，看不到子宮外面 → 分不出雙角和中隔"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/w3-7.jpg",
+          "label": "Williams Fig. 3-7　雙角、中隔、弓形怎麼分",
+          "caption": "上排是 3D 陰道超音波，下排是示意圖。",
+          "explain": "**【怎麼看】看外面的輪廓**\n- A **Bicornuate**：外面**凹下去 > 1 cm**（藍色箭頭）\n- B **Septate**：外面**平的**或只有一點凹；裡面的牆長、**角度尖**\n- C **Arcuate**：外面平，裡面只有一點點凹，角度鈍\n\n**【考點】**外面凹 = 雙角；外面平 = 中隔"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/fc-108-q-mri.png",
+          "label": "FC 108 年考題　年輕女性的骨盆 MRI",
+          "caption": "左圖是冠狀切面，右圖是橫切面；箭頭指兩個子宮角。",
+          "explain": "**【怎麼看】**\n1. 左圖：子宮像一個 **V 或愛心**，上緣中間**凹下去**\n2. 右圖：兩個角各自有一條亮亮的內膜，離得很開\n3. 兩個角在下面連在一起\n\n**【考點】**外面凹 **> 1 cm** → **雙角子宮**"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/fc-106a-q-hsg.png",
+          "label": "FC 106 年考題　32 歲女性的 HSG",
+          "caption": "黑色是顯影劑；箭頭指子宮腔。",
+          "explain": "**【怎麼看】**\n1. 正常應該是倒三角形，這裡只有**一條細細、歪向一邊的香蕉形**\n2. 只有**一條**輸卵管顯影，而且是通的\n\n**【考點】**只看到一個角 → **單角子宮**；還要用 MRI 找有沒有**殘餘角**，因為沒相通的殘餘角顯影劑進不去"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼一定要分清楚雙角和中隔？**\n- **中隔**：只是裡面多一片牆 → **子宮鏡**剪掉就好\n- **雙角**：外面本來就凹 → 用子宮鏡往上剪會**剪穿子宮**；通常**不開刀**"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 子宮畸形主要造成**流產、早產、胎位不正**，比較少直接造成不孕\n- **中隔＋反覆流產** → **子宮鏡**中隔切除\n- **看子宮腔的黃金標準 = 子宮鏡**；看畸形最好的影像 = **MRI**\n- 會影響懷孕的肌瘤：**黏膜下**、撐到子宮腔的肌層內 → 先切除"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "子宮腔沾黏（Asherman）",
+            ""
+          ],
+          "rows": [
+            [
+              "最主要原因",
+              "**懷孕後的刮除術**（流產、產後胎盤滯留），約 90%；還有**結核**"
+            ],
+            [
+              "表現",
+              "月經**變少或沒來**、不孕、反覆流產"
+            ],
+            [
+              "診斷",
+              "**子宮鏡**；HSG 看到**填充缺損**，但常有偽陽性"
+            ],
+            [
+              "治療",
+              "**子宮鏡**剪開沾黏；術後可用雌激素、放支架預防再黏"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 中隔切除用**子宮鏡**，不是腹腔鏡（FC 110 年）\n- HSG 看到兩個腔 → 要再靠**超音波**分中隔和雙角（FC 110 年）\n- 發現**近端**阻塞 → 不能直接當真，可能只是痙攣（FC 110 年）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**中隔要不要切？（WHO 2025）**\n- **只有不孕、沒有反覆流產** → 建議**不要**常規切中隔\n- 反覆流產的人是另一回事 → 見〈反覆流產〉\n**懷疑子宮腔有問題**：先做**打生理食鹽水的超音波（SIS）**，比 HSG 好"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2266–2270；Ch.8 p.351–352（Fig. 8-8）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.3 p.40–45（Fig. 3-5、3-7）"
+        },
+        {
+          "type": "source",
+          "book": "WHO 不孕指引 2025（Hum Reprod 2026;41:25–38，doi 10.1093/humrep/deaf212，經 PubMed 取得）",
+          "pages": "Table 4、5"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、C p.509–510、F p.526–527；考題 p.491、494、512"
+        }
+      ]
+    },
+    {
+      "title": "沒排卵怎麼治：clomiphene　★ 4 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "WHO 分類",
+            "FSH、LH",
+            "雌激素",
+            "例子",
+            "治療"
+          ],
+          "rows": [
+            [
+              "**I**　上面沒下指令",
+              "**低**",
+              "**低**",
+              "**厭食**、過度運動、Kallmann",
+              "恢復體重；**gonadotropin** 或脈衝 GnRH"
+            ],
+            [
+              "**II**　指令亂掉（70–85%）",
+              "正常",
+              "正常",
+              "**PCOS**",
+              "減重；**letrozole**、clomiphene"
+            ],
+            [
+              "**III**　卵巢沒卵",
+              "**高**",
+              "**低**",
+              "早發性卵巢功能不全",
+              "**卵子捐贈**"
+            ],
+            [
+              "高泌乳激素",
+              "低",
+              "低",
+              "腺瘤、藥物",
+              "**Dopamine agonist**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**Clomiphene 怎麼作用**\n1. 是 **SERM**，在**下視丘**擋住雌激素受體\n2. 大腦以為雌激素不夠 → GnRH 增加 → **FSH 增加** → 濾泡長大\n**用法**：月經第 5 天內開始，每天 50 mg，連吃 **5 天**；沒排卵下次加到 100 mg\n**副作用**：**內膜變薄、子宮頸黏液變少**、多胞胎約 7–8%、熱潮紅；**視力模糊要馬上停**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 clomiphene 對厭食症沒效？**\n- 它的工作是「**騙大腦雌激素不夠**」\n- 厭食的人雌激素**本來就很低**，大腦也已經**停工** → 騙也沒用\n- 所以要直接給 **FSH＋LH**，跳過大腦"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Clomiphene 沒效時",
+            "可以嗎",
+            "為什麼"
+          ],
+          "rows": [
+            [
+              "加 **metformin**",
+              "可以",
+              "降低胰島素抗性，尤其肥胖的人"
+            ],
+            [
+              "換 **aromatase inhibitor**（letrozole）",
+              "可以",
+              "少做雌激素 → 大腦放出更多 FSH"
+            ],
+            [
+              "換 **gonadotropin**",
+              "可以",
+              "直接給 FSH；多胞胎和 OHSS 風險高"
+            ],
+            [
+              "腹腔鏡卵巢打洞",
+              "可以",
+              "減少男性素；多胞胎少"
+            ],
+            [
+              "**Dopamine antagonist**",
+              "**不行**",
+              "泌乳激素**升高**，更不排卵"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "同樣是 SERM",
+            "子宮內膜",
+            "記法"
+          ],
+          "rows": [
+            [
+              "**Clomiphene**",
+              "**抑制**，內膜變薄",
+              "所以可能不好著床"
+            ],
+            [
+              "**Tamoxifen**",
+              "**刺激**，內膜變厚",
+              "所以停經後出血要切片"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「clomiphene 主要治療 WHO **第 I 型**」→ **錯**，是第 **II** 型（FC 106 年）\n- 「tamoxifen 會抑制子宮內膜」→ **錯**（FC 106 年）\n- **Agonist** 和 **antagonist** 差一個字：高泌乳用 **agonist**，抗精神病藥是 **antagonist**（FC 109 年）\n- 高泌乳激素的首選是 dopamine agonist，但 clomiphene 考題的答案是**厭食症**效果最差（FC 107 年）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**PCOS 現在首選 letrozole**\n- 試驗：活產率 **27.5%**，clomiphene **19.1%**\n- **WHO 2025**：letrozole 優先；不能用時，clomiphene **加 metformin**；再來 gonadotropin；最後試管\n- 高泌乳激素：WHO 2025 建議 **cabergoline** 優於 bromocriptine"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2253–2261"
+        },
+        {
+          "type": "source",
+          "book": "WHO 不孕指引 2025（Hum Reprod 2026;41:25–38，doi 10.1093/humrep/deaf212，經 PubMed 取得）",
+          "pages": "Table 5"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、C p.509–511；考題 p.512–514"
+        }
+      ]
+    },
+    {
+      "title": "男性不孕與受精　★ 6 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**受精的順序**\n**射精 → 獲能（capacitation）→ 頂體反應（acrosome reaction）→ 皮質反應（cortical reaction）**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "步驟",
+            "誰做的",
+            "在做什麼",
+            "比喻"
+          ],
+          "rows": [
+            [
+              "**Capacitation**",
+              "精子，在**女性生殖道**裡",
+              "去掉表面膽固醇，鈣流入，尾巴用力擺",
+              "暖身"
+            ],
+            [
+              "**Acrosome reaction**",
+              "精子頭部",
+              "放出酵素，**穿過透明帶**",
+              "開鎖"
+            ],
+            [
+              "**Cortical reaction**",
+              "**卵子**",
+              "放出顆粒，讓透明帶變硬，**擋住其他精子**",
+              "關門"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼順序不會亂？**\n- 沒暖身就打不開鎖；沒進門，卵子就不會關門\n- 所以「關門」一定**最後**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "精液分析（WHO 2021 下限）",
+            "數值",
+            "低於叫什麼"
+          ],
+          "rows": [
+            [
+              "量",
+              "**1.4 mL**",
+              "太少要想逆行射精、輸精管缺失"
+            ],
+            [
+              "濃度",
+              "**1600 萬/mL**",
+              "**Oligo**zoospermia"
+            ],
+            [
+              "總活動力",
+              "**42%**",
+              "**Astheno**zoospermia"
+            ],
+            [
+              "前進活動力",
+              "**30%**",
+              "**Astheno**zoospermia"
+            ],
+            [
+              "正常型態",
+              "**4%**",
+              "**Terato**zoospermia"
+            ],
+            [
+              "完全沒有精子",
+              "—",
+              "**Azoo**spermia"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 收集前禁慾 **2–7 天**（FC 寫 2–5 天、不要超過 7 天），**1 小時內**送到，不要用一般保險套\n- 一般精液分析看**量、濃度、活動力、型態、白血球**；**看不到「穿透力」**\n- 精子從頭做到好約 **72–75 天** → 異常要**隔約 3 個月**再驗一次\n- 這些是「正常男性最低的 5%」，**不是**能不能生的分界線"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "無精症",
+            "在哪裡壞",
+            "FSH",
+            "睪丸",
+            "例子",
+            "取精"
+          ],
+          "rows": [
+            [
+              "**Pretesticular**",
+              "大腦",
+              "**低**",
+              "小",
+              "Kallmann、外來**睪固酮**",
+              "給 gonadotropin，可能恢復"
+            ],
+            [
+              "**Testicular**",
+              "睪丸",
+              "**高**",
+              "**小**",
+              "**Klinefelter（47,XXY）**、Y 微缺失、化療",
+              "**TESE**＋ICSI，不一定有"
+            ],
+            [
+              "**Posttesticular**",
+              "管子",
+              "**正常**",
+              "**正常**",
+              "**CBAVD**、結紮、感染",
+              "**MESA／TESE**＋ICSI，多半有"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼輸精管缺失（CBAVD）要想到 cystic fibrosis？**\n- **CFTR** 壞掉 → 分泌物太黏 → 胎兒時期輸精管就**塞住、退化**\n- 很多人是**輕微突變**，肺沒事，只有不孕才被發現\n- 要驗**太太**有沒有帶因 → 避免小孩得病"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**發現沒有精子，第一步 = 隔幾週再驗一次＋抽血**\n- 不要一次就下結論，也不要直接切睪丸或做 ICSI\n- 確定後：身體檢查 → **FSH、LH、testosterone、prolactin** → **染色體**、Y 微缺失\n**輕度異常** → 先**人工授精（IUI）**；**很嚴重** → **ICSI**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 「精子穿透力」**不在**一般精液分析裡（FC 104 年）\n- 太太都正常，精液濃度 1100 萬、活動力 38% → 只差一點 → 先 **IUI**，不是試管（FC 107 年）\n- 不要給不孕男性**睪固酮**：它會關掉 FSH 和 LH → 精子更少\n- **Kartagener**：精子有，但**不會游**；**Klinefelter**：睪丸做不出來；兩個都**不是**輸精管缺失（FC 110 年）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**同房測試（postcoital test）已經不建議**\n- ASRM 2026：主觀、每次結果不一樣、預測不了懷孕\n**精索靜脈曲張（WHO 2025）**：**摸得到**、精液又異常 → 建議治療\n**精液正常** → **不用**重驗；**不正常** → 至少隔 **11 週**再驗（WHO 2025）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：FC 兩個地方要小心",
+          "text": "- FC 寫皮質反應是「精子皮質顆粒」；Berek：顆粒是**卵子**放的。答案順序不受影響\n- FC 的總活動力寫「> 42% 或快速前進 > 30%」；WHO 第 6 版是總活動力 42%、**前進**活動力 30%\n- WHO 2010 年版的下限是：量 1.5 mL、濃度 1500 萬、前進活動力 32%、型態 4%；舊題可能用這組"
+        },
+        {
+          "type": "collapsible",
+          "summary": "延伸：IUI 要多少精子才夠",
+          "text": "- 看**總活動精子數** = 量 × 濃度 × 活動力\n- 上面那位先生：3 mL × 1100 萬 × 38% ≈ **1250 萬**\n- Berek：處理後最好 ≥ **500–1000 萬** → 他夠，所以先 IUI\n- **ICSI** 的時機：活動精子 < 200 萬、活動力 < 5%，或開刀取出的精子"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2226–2245（Table 36-2～36-6）"
+        },
+        {
+          "type": "source",
+          "book": "WHO 精液手冊第 6 版數值，引自 Boitrelle 2021（Life 11:1368，PMC8706130）",
+          "pages": "Table 2"
+        },
+        {
+          "type": "source",
+          "book": "WHO 不孕指引 2025（Hum Reprod 2026;41:25–38，doi 10.1093/humrep/deaf212，經 PubMed 取得）",
+          "pages": "Table 4、6"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 不孕女性評估 2026（Fertil Steril 2026;126:1027–36，doi 10.1016/j.fertnstert.2026.08.686）",
+          "pages": "1027–1036"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "乙、D p.515–517；考題 p.517–519"
+        }
+      ]
+    },
+    {
+      "title": "都查不出原因怎麼辦",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**不明原因不孕**要**全部**符合\n- 試了 **12 個月**以上\n- 兩人病史、身體檢查正常\n- **有排卵、輸卵管通、精液正常**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "步驟（WHO 2025）",
+            "做法"
+          ],
+          "rows": [
+            [
+              "**第一線**",
+              "**再等 3–6 個月**，教容易懷孕的時間"
+            ],
+            [
+              "**第二線**",
+              "**排卵藥（clomiphene 或 letrozole）＋ IUI**，約 3–6 個週期"
+            ],
+            [
+              "**第三線**",
+              "**試管嬰兒（IVF）**；**不必**加 ICSI"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼可以先等？**\n- 試一年沒中的不明原因夫妻，**下一年還有約 20%** 會自己懷孕，三年內超過一半\n- 但年紀大的等不起 → **≥ 38 歲**直接試管，活產率比較高（Berek 引用 FORT-T）"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 不明原因時，**只吃 clomiphene** 不做 IUI，和「等」差不多\n- **常規腹腔鏡**不是標準步驟；有經痛、懷疑內膜異位才做"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2273–2277"
+        },
+        {
+          "type": "source",
+          "book": "WHO 不孕指引 2025（Hum Reprod 2026;41:25–38，doi 10.1093/humrep/deaf212，經 PubMed 取得）",
+          "pages": "Table 4、7"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 107 年）：30 歲，結婚 3 年沒避孕。月經規則 28 天、不痛；抽血、HSG 正常；AFC 10。先生：3 mL、1100 萬/mL、活動力 38%、正常型態 6%。先做什麼？",
+          "text": "1. **卵**：月經規則、AFC 10 → 有排卵、庫存夠 → 不用排卵藥，更不用捐卵\n2. **管子、房間**：HSG 正常 → 精卵碰得到面\n3. **精子**：濃度 1100 萬（< 1600 萬）、活動力 38%（< 42%）→ 兩項**差一點點**\n4. 算總活動精子：3 × 1100 萬 × 38% ≈ **1250 萬** → 夠做 IUI\n5. → **人工授精（IUI）**；幾次沒成功再試管"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 105 年）：34 歲，不孕 5 年，兩側 hydrosalpinx，卵巢正常，先生精液正常。下一步？",
+          "text": "1. **卵**和**精子**都正常 → 給排卵藥、打排卵針都**沒修到壞的地方**\n2. **管子**兩邊都塞 → 人工授精把精子送進子宮，還是**碰不到卵**\n3. 最後可能要試管 → 但水腫的液體會**倒流**傷胚胎\n4. 所以**先處理輸卵管** → **腹腔鏡**整型、造口或切除"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：29 歲，不孕 14 個月。半年前流產刮除過，之後月經變得很少。月經前一週黃體素 11 ng/mL。先生精液正常",
+          "text": "1. 月經變少，但黃體素 11（> 3）→ **有排卵** → 問題不在荷爾蒙\n2. 時間點：**刮除之後**才變少 → 想**子宮腔沾黏（Asherman）**\n3. 為什麼荷爾蒙正常卻沒什麼月經？→ 內膜的**基底層受傷**，長不出來\n4. HSG 或 SIS 看到**填充缺損** → 確診要用**子宮鏡**，同時剪開沾黏\n5. 陷阱：不要因為「月經少」就開排卵藥，她本來就有排卵\n6. 之後懷孕要提醒產科：**植入性胎盤**的風險較高"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.36 p.2238、2265–2266、2270"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "考題 p.514、519；F p.526–527"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下第三篇乙的 A、C、D 原頁影像核對，共 31 題；題號為本篇重編。官方答案都沒有更動。試管嬰兒與 OHSS 的題目在下一篇；同頁的「胎兒性器官分化」1 題在〈骨盆解剖與月經週期〉。"
+        },
+        {
+          "type": "heading",
+          "text": "定義與第一步（§什麼時候算不孕、第一步做什麼）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：一對不孕的夫婦，在初診時，第一步該做的是：（A 了解夫婦的病史包括：婚姻生活、性生活、月經病史及以前做過的檢查 B 分析夫婦血液中的性荷爾蒙 C 女性不孕的最大原因是輸卵管阻塞，所以安排子宮輸卵管攝影 D 男性不孕的最大原因是精蟲製造過程異常，所以安排精液檢查）（FC 107 年）",
+          "text": "**答：(A)。** 先問病史，再決定檢查。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：造成不孕症的原因，下列何者相對上發生不孕症狀的比率較少？（A 排卵障礙 B 輸卵管阻塞 C 子宮肌瘤 D 男性因素）（FC 109 年）",
+          "text": "**答：(C)。** 肌瘤很少是不孕的主因。"
+        },
+        {
+          "type": "heading",
+          "text": "有沒有排卵（§有沒有排卵）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：試管嬰兒療程中，取卵的時機點必須搭配黃體化激素潮放（LH surge）的時間以利卵細胞成熟，正常女性生理週期在 LH surge 開始之後多久會排卵（ovulation）？（A 10～12 小時 B 22～24 小時 C 34～36 小時 D 46～48 小時）（FC 111 年）",
+          "text": "**答：(C)。** 從**開始**算 34–36 小時；從**高峰**算 10–12 小時。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：下列何種方式，不適合用來判斷病患是否有排卵？（A 請患者每天測量基礎體溫並記錄 B 在預期月經來之前一週測量血中黃體素濃度 C 在月經週期第五天進行陰道超音波檢查，測量濾泡的大小與數量 D 在月經結束後每天檢測尿液中的黃體激素（luteinizing hormone, LH））（FC 111 年）",
+          "text": "**答：(C)。** 第 5 天數濾泡是看庫存。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：下列那一種方法無法確定是否排卵？（A 基礎體溫 B 血液黃體素 C 超音波 D 血液雌激素）（FC 106 年）",
+          "text": "**答：(D)。** 雌激素有兩個高峰，分不出來。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：想要受孕，下列何者是推算同房時間最好的方法？（A 基礎體溫表溫度改變的時間 B 尿液測 LH（luteinizing hormone） C 血清中 progesterone 濃度 D 子宮頸分泌物變多，變稀時）（FC 105 年）",
+          "text": "**答：(B)。** LH 在排卵前就升高。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：關於基礎體溫（basal body temperature），下列敘述何者正確？（A 單相（monophasic）體溫確定為排卵 B 懷孕時，雌激素使體溫維持高溫 C 服用 synthetic progestational agent 後，基礎體溫會升高 D 根據基礎體溫表，最高受孕機率是在高溫期後 2 天）（FC 104 年）",
+          "text": "**答：(C)。** 黃體素會讓體溫升高。"
+        },
+        {
+          "type": "heading",
+          "text": "卵巢庫存（§卵巢庫存：還剩多少卵）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：下列何項檢查不適合用來評估育齡女性之卵巢庫存量（ovarian reserve）？（A serum day 3 FSH B serum day 3 LH C serum anti-Müllerian hormone（AMH） D antral follicle count（AFC））（FC 112 年）",
+          "text": "**答：(B)。** LH 不行。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：下列何者最能表示卵巢中卵泡的庫存量下降？（A 月經第三天 FSH 下降 B 月經第三天雌二醇（estradiol）下降 C 兩側卵巢竇濾泡（antral follicle）總數小於 4 D 抗穆勒氏管激素（anti-Müllerian hormone）上升）（FC 111 年）",
+          "text": "**答：(C)。** AFC 少、AMH 低、FSH 高。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：有關卵巢功能（ovarian reserve）的敘述，下列何者錯誤？（A 月經任何一天抽血檢驗 Anti-Müllerian Hormone（AMH），可以了解卵巢功能 B 血清 Anti-Müllerian Hormone（AMH）濃度 2 ng/mL 代表卵巢功能不佳 C 月經第三天超音波測量竇卵泡數目（Antral Follicle Count, AFC），可以了解卵巢功能 D 月經第三天超音波測量竇卵泡數目（Antral Follicle Count, AFC）3 顆代表卵巢功能不佳）（FC 111 年）",
+          "text": "**答：(B)。** 2 ng/mL 算正常。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：有關抗穆勒氏賀爾蒙（antimüllerian hormone, AMH）敘述，下列何者錯誤？（A 用來評估婦女卵子庫存量和卵巢刺激反應的檢測工具之一 B 是由較小的卵泡例如竇前卵泡或竇卵泡（pre-antral and small antral follicles）所分泌 C AMH 的值不受到性腺激素的影響（gonadotropin-independent） D AMH 值無法用來預測卵巢對於 FSH 刺激的反應）（FC 108 年）",
+          "text": "**答：(D)。** 可以預測。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：有關評估卵子庫存量（ovarian reserve）下降的結果，下列何者正確？（A 濾泡刺激素（follicle stimulating hormone, FSH）基礎值下降 B 女性的卵子庫存量與年齡無關 C 抗穆勒氏賀爾蒙（antimüllerian hormone, AMH）下降 D 超音波測量竇卵泡計數量（antral follicle count, AFC）上升）（FC 108 年）",
+          "text": "**答：(C)。** AMH 和 AFC 都下降，FSH 上升。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：女性生育能力與卵巢功能和年紀息息相關，下列何者正確？（A 20 幾歲開始下降 B 30 幾歲開始下降 C 40 幾歲開始下降 D 50 幾歲開始下降）（FC 104 年）",
+          "text": "**答：(B)。** 30 幾歲開始，35 歲後變快。"
+        },
+        {
+          "type": "heading",
+          "text": "輸卵管（§輸卵管：HSG 與阻塞）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q14：30 歲已婚婦女在無避孕措施的性生活之下，想懷孕但經過 18 個月無懷孕跡象，下列相關影像檢查之敘述，何者最不恰當？（A 應優先施行電腦斷層檢查 B 未注射顯影劑之經陰道超音波無法觀察輸卵管是否通暢 C 輸卵管攝影可觀察輸卵管是否通暢 D 磁振造影大多不適合做為篩檢工具）（FC 112 年）",
+          "text": "**答：(A)。** CT 有輻射，也看不出通不通。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q15：下列何者是不孕症婦女最需要接受的影像檢查項目之一？（A 膀胱攝影檢查 B 子宮輸卵管攝影檢查 C 下消化道鋇劑攝影檢查 D 電腦斷層檢查）（FC 109 年）",
+          "text": "**答：(B)。** HSG 同時看輸卵管和子宮腔。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q16：不孕症女性，子宮輸卵管攝影檢查呈現如圖，下列敘述何者最正確？（A 子宮頸狹窄 B 兩側輸卵管暢通 C 先天性雙子宮 D 子宮內粘連）（FC 106 年）",
+          "text": "**答：(B)。** 子宮腔正常，兩邊都有顯影劑散開。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/fc-106b-q-hsg.png",
+          "label": "第 16 題附圖（FC 原圖）",
+          "caption": "白色是顯影劑。",
+          "explain": "**【怎麼看】**中間倒三角形正常；兩側都有細線，末端**散開到腹腔** = 通。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q17：子宮輸卵管攝影（hysterosalpingography）是用來評估女性不孕症的一項檢查，下列檢查日期何者最好？（A 月經週期第 3 天 B 月經週期第 8 天 C 月經週期第 14 天 D 月經週期第 21 天）（FC 105 年）",
+          "text": "**答：(B)。** 月經乾淨後、排卵前。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q18：34 歲婦女，不孕症 5 年，經檢查發現雙側輸卵管水腫（hydrosalpinx），卵巢功能正常，先生精液檢查正常，下一步應建議她做何治療？（A 人工授精 B 打排卵針增加懷孕機會 C 吃排卵藥增加懷孕機會 D 腹腔鏡輸卵管整型、造口或切除手術）（FC 105 年）",
+          "text": "**答：(D)。** 先處理水腫，再談試管。"
+        },
+        {
+          "type": "heading",
+          "text": "子宮（§子宮：畸形、肌瘤、沾黏）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q19：一位年輕女性磁振造影檢查呈現如圖，箭號所指之敘述何者最正確？（A 雙角子宮 B 雙子宮 C 子宮經血滯留 D 單角子宮）（FC 108 年）",
+          "text": "**答：(A)。** 外緣凹 > 1 cm，下面相連。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/fc-108-q-mri.png",
+          "label": "第 19 題附圖（FC 原圖）",
+          "caption": "左：冠狀切面；右：橫切面。",
+          "explain": "**【怎麼看】**上緣中間**凹下去**，兩個角在下面**連在一起** = 雙角子宮。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q20：32 歲女性，子宮輸卵管攝影檢查呈現如圖，箭號所指之敘述何者最正確？（A 子宮肌瘤 B 單角子宮 C 子宮內膜異位 D 子宮（輸卵管）外孕）（FC 106 年）",
+          "text": "**答：(B)。** 只有一個角、一條輸卵管。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-infertility-evaluation/fc-106a-q-hsg.png",
+          "label": "第 20 題附圖（FC 原圖）",
+          "caption": "黑色是顯影劑。",
+          "explain": "**【怎麼看】**子宮腔**細長、偏一邊**，只看到**一條**輸卵管 = 單角子宮。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q21：有關評估子宮輸卵管攝影檢查（hysterosalpingography, HSG）的結果，下列何者正確？（A 通常需另外藉助超音波的幫助，來區別中膈（septate）或雙角（bicornuate）子宮異常 B 若診斷確定為中膈子宮異常合併習慣性流產時，可以藉由腹腔鏡中膈切除來改善預後 C 有遠端輸卵管阻塞時，不建議使用抗生素預防子宮輸卵管攝影檢查時所產生的感染 D 當子宮輸卵管攝影檢查發現有近端輸卵管阻塞時，就可以確定診斷，直接接受手術或試管嬰兒治療）（FC 110 年）",
+          "text": "**答：(A)。** HSG 看不到子宮外緣。"
+        },
+        {
+          "type": "heading",
+          "text": "誘導排卵（§沒排卵怎麼治：clomiphene）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q22：在以 clomiphene 藥物誘發排卵的不孕症治療過程中，若發現有抗性仍然無法順利排卵時，下列何種處理不列入考慮？（A 配合 metformin 治療 B 以 aromatase inhibitors 治療 C 以 gonadotropins 治療 D 以 dopamine antagonist 治療）（FC 109 年）",
+          "text": "**答：(D)。** 會讓泌乳激素升高。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q23：clomiphene 通常對下列那一種排卵異常的不孕症患者，誘發排卵的效果較差？（A 厭食症 B 多囊性卵巢症候群 C 泌乳激素過高 D 不明原因不孕症）（FC 107 年）",
+          "text": "**答：(A)。** 下視丘已經停工，騙不動。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q24：關於激素（hormone）的激動劑（agonist）與抑制劑（antagonist）之敘述，下列何者錯誤？（A 激動劑（agonist）與抑制劑（antagonist）都須先與受體結合，才能啟動後續之作用 B 抑制劑（antagonist）與受體結合後，會阻斷受體訊息的傳遞 C Clomiphene 是雌激素的抑制劑（antagonist），會抑制子宮內膜的生長 D Tamoxifen 是雌激素的抑制劑（antagonist），會抑制子宮內膜的生長）（FC 106 年）",
+          "text": "**答：(D)。** Tamoxifen 在內膜是刺激。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q25：有關排卵藥 clomiphene citrate 敘述，下列何者錯誤？（A 主要可以治療促性腺激素低下型低性腺功能症（hypogonadotropic hypogonadism WHO group I）患者的無排卵現象 B 選擇性雌激素接受器調節劑，可以影響雌激素負回饋反應，刺激濾泡發育 C 治療的副作用可能包括子宮頸黏液分泌減少、子宮內膜生長受損以及多胞胎妊娠 D 某些病患治療後仍然無法排卵時，可以結合胰島素增敏劑 metformin，增加排卵的機會）（FC 106 年）",
+          "text": "**答：(A)。** 它主要治第 II 型（PCOS）。"
+        },
+        {
+          "type": "heading",
+          "text": "男性不孕與受精（§男性不孕與受精）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q26：受精（fertilization）的過程依序為何？①capacitation ②acrosome reaction ③cortical reaction（A ①②③ B ②①③ C ③①② D ①③②）（FC 110 年）",
+          "text": "**答：(A)。** 暖身 → 開鎖 → 關門。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q27：依順序排列出精子成熟至受精的過程：①頂體反應（acrosomal reaction）②皮層反應（cortical reaction）③獲能（capacitation）④射精（ejaculation）（A ①②③④ B ④③②① C ④③①② D ①②④③）（FC 107 年）",
+          "text": "**答：(C)。** 射精 → 獲能 → 頂體 → 皮層。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q28：24 歲男性接受不孕症檢查時，發現患者精液中沒有精蟲，同時伴隨兩側輸精管有先天性缺少（CBAVD）時，常與下列何種疾病相關？（A Cystic fibrosis B Kallmann's syndrome C Kartagener's syndrome D Klinefelter syndrome）（FC 110 年）",
+          "text": "**答：(A)。** CFTR 基因。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q29：無精蟲症是男性不孕症原因之一，如精液檢驗發現無精蟲症時，下列何者為最佳做法？（A 解釋無精蟲症可能原因之後，休息數星期後再次檢驗精液或抽血檢查 B 安排睪丸切片，用以分析阻塞性或非阻塞性無精蟲症 C 安排單一精蟲注射試管嬰兒 D 告知領養小孩是唯一選擇）（FC 109 年）",
+          "text": "**答：(A)。** 先確認，再找原因。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q30：30 歲 G0P0 的女性，因為結婚三年皆沒有避孕，和丈夫想進行不孕症諮詢。自從 11 歲初經之後，月經皆規則 28 天一次，每次經期持續 5 天且沒有經痛。抽血檢查及輸卵管攝影（hysterosalpingography）結果皆正常，量測的 antral follicle count 為 10。丈夫的精液分析（semen analysis）結果為：semen volume 3 mL，sperm concentration 11,000,000/mL，total motility 38%，normal forms 6%。建議他們優先接受那一種醫療輔助生殖（assisted reproductive technologies）最為合理？（A 試管嬰兒（in vitro fertilization） B 卵子捐贈 C 人工授精（intrauterine insemination） D clomiphene citrate）（FC 107 年）",
+          "text": "**答：(C)。** 精液只差一點，太太正常 → IUI。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q31：下列何項無法由簡單的精液檢查（semen analysis）得知？（A 精子活動力（sperm motility） B 精子濃度（sperm concentration） C 精子外觀正常比例（sperm morphology） D 精子穿透力（sperm penetration））（FC 104 年）",
+          "text": "**答：(D)。** 穿透力要另外做功能測試。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "< 35 歲／≥ 35 歲",
+              "試 **12 個月**／**6 個月**"
+            ],
+            [
+              "不孕初診第一步",
+              "**問兩人的病史**"
+            ],
+            [
+              "三項基本檢查",
+              "**精液、排卵、輸卵管**"
+            ],
+            [
+              "抓同房時間",
+              "**尿液 LH**"
+            ],
+            [
+              "LH 開始上升／高峰到排卵",
+              "**34–36** 小時／**10–12** 小時"
+            ],
+            [
+              "確認有排卵",
+              "月經前 7 天黃體素 **> 3**"
+            ],
+            [
+              "庫存下降",
+              "AMH ↓、AFC ↓（< 4）、**FSH ↑**"
+            ],
+            [
+              "任何一天都能抽",
+              "**AMH**"
+            ],
+            [
+              "HSG 的日子",
+              "第 **7–11** 天"
+            ],
+            [
+              "兩側近端阻塞",
+              "先想**痙攣**，重做"
+            ],
+            [
+              "Hydrosalpinx",
+              "試管前先**切除或夾斷**"
+            ],
+            [
+              "子宮外緣凹 > 1 cm",
+              "**雙角**；外緣平 = **中隔**"
+            ],
+            [
+              "HSG 只有一個角",
+              "**單角子宮**"
+            ],
+            [
+              "刮除後月經變少",
+              "**Asherman** → 子宮鏡"
+            ],
+            [
+              "厭食、過度運動沒排卵",
+              "WHO I → **gonadotropin**，clomiphene 沒效"
+            ],
+            [
+              "PCOS 要懷孕",
+              "**Letrozole**"
+            ],
+            [
+              "Clomiphene／tamoxifen 對內膜",
+              "變**薄**／變**厚**"
+            ],
+            [
+              "受精順序",
+              "**獲能 → 頂體 → 皮質**"
+            ],
+            [
+              "沒有輸精管",
+              "**CFTR**，太太也要驗"
+            ],
+            [
+              "沒有精子",
+              "先**再驗一次**＋抽血"
+            ],
+            [
+              "精液輕度異常",
+              "**IUI**；很嚴重 → **ICSI**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

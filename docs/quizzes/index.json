@@ -1519,6 +1519,17 @@
    }
   },
   {
+   "id": "gyn-infertility-evaluation",
+   "note": "gyn-infertility-evaluation",
+   "title": "Infertility Evaluation：不孕的評估",
+   "counts": {
+    "fc": 31,
+    "single": 42,
+    "case": 1,
+    "flash": 9
+   }
+  },
+  {
    "id": "gyn-acute-pelvic-pain",
    "note": "gyn-acute-pelvic-pain",
    "title": "Acute Pelvic Pain：子宮外孕、卵巢扭轉與囊腫破裂",
