@@ -1,0 +1,1105 @@
+{
+ "id": "gyn-incontinence-prolapse",
+ "note": "gyn-incontinence-prolapse",
+ "title": "Urinary Incontinence & Pelvic Organ Prolapse：尿失禁、尿路動力學與骨盆器官脫垂",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-incontinence-prolapse-fc1",
+   "type": "single",
+   "tag": "排尿怎麼控制：三條神經",
+   "sec": 1,
+   "source": "FC 107 年",
+   "stem": "關於下尿路的神經支配，下列敘述何者最為正確？",
+   "options": [
+    "交感神經主要為抑制膀胱收縮，關閉膀胱頸及關閉尿道，並不會經由下腹神經（hypogastric nerve）",
+    "副交感神經主要讓逼尿肌收縮，產生排尿功能，主要經由下腹神經（hypogastric nerve）",
+    "體神經主要支配外括約肌和其他骨盆底肌肉，主要經由陰部神經（pudendal nerve）",
+    "感覺神經主要途經骨盆神經及陰部神經"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。就是經由下腹神經。",
+    "錯。是骨盆神經。",
+    "**正確**。",
+    "錯。三條都有感覺。"
+   ],
+   "explain": "考點：交感下腹、副交感骨盆、體神經陰部。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc2",
+   "type": "single",
+   "tag": "漏尿分哪幾種",
+   "sec": 2,
+   "source": "FC 109 年",
+   "stem": "下列那一種 urinary incontinence 於女性最常見？",
+   "options": [
+    "急迫性尿失禁（urge urinary incontinence）",
+    "應力性尿失禁（stress urinary incontinence）",
+    "混合型尿失禁（mixed incontinence）",
+    "溢流型尿失禁（overflow incontinence）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。第二名。",
+    "**正確**。",
+    "錯。",
+    "錯。最少。"
+   ],
+   "explain": "考點：應力性最多。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc3",
+   "type": "single",
+   "tag": "漏尿分哪幾種",
+   "sec": 2,
+   "source": "FC 113 年",
+   "stem": "關於婦女尿失禁之敘述，下列何者錯誤？",
+   "options": [
+    "白種人有較高的應力性尿失禁（stress urinary incontinence）盛行率",
+    "胎次（parity）對急迫性尿失禁（urgency urinary incontinence）的影響較小，並非其危險因子",
+    "應力性尿失禁（stress urinary incontinence）最高的盛行率是在 50 歲左右",
+    "隨著年齡增長，年紀愈大，應力性尿失禁（stress urinary incontinence）發生率也愈高"
+   ],
+   "answer": 3,
+   "why": [
+    "對。",
+    "對。",
+    "對。",
+    "**錯（本題答案）**。50 歲後下降。"
+   ],
+   "explain": "考點：應力性看生產，急迫性看年紀。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc4",
+   "type": "single",
+   "tag": "漏尿分哪幾種",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "10 歲女生被媽媽帶來門診，她媽媽陳述此小女生自小即常尿濕褲子，而自出生後即持續的包尿布，但此小女生卻很健康快樂，在學校也表現的不錯。此一小女生最有可能罹患什麼病？",
+   "options": [
+    "應力性尿失禁（stress incontinence）",
+    "尿道憩室（urethral diverticula）",
+    "膀胱陰道瘻管（vesico vaginal fistula）",
+    "輸尿管異位（ectopic ureter）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。小孩不會。",
+    "錯。",
+    "錯。她沒有開過刀。",
+    "**正確**。"
+   ],
+   "explain": "考點：出生就一直漏。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc5",
+   "type": "single",
+   "tag": "檢查：從最簡單的開始",
+   "sec": 3,
+   "source": "FC 113 年",
+   "stem": "關於尿失禁（urinary incontinence）的敘述，下列何者最不適當？",
+   "options": [
+    "年紀、肥胖、慢性咳嗽、曾骨盆腔手術為其危險因子",
+    "可以病史詢問、理學檢查、咳嗽測試及解尿後餘尿量測試來診斷",
+    "小便日記、尿液檢查、棉墊測試及尿路動力學檢查是簡單的診斷工具",
+    "Q-tip 測試已不再建議使用"
+   ],
+   "answer": 2,
+   "why": [
+    "對。",
+    "對。",
+    "**錯（本題答案）**。尿路動力學很複雜。",
+    "對。"
+   ],
+   "explain": "考點：哪些是簡單工具。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc6",
+   "type": "single",
+   "tag": "檢查：從最簡單的開始",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "53 歲的停經婦女，生過 3 個小孩，主訴急迫性尿失禁已經 1 週，下列何項檢查是比較合適的處置？",
+   "options": [
+    "尿液檢查及培養",
+    "尿道壓力測量（urethral pressure profile）",
+    "靜脈腎盂造影（IVP）",
+    "膀胱尿道鏡檢查"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。太早。",
+    "錯。",
+    "錯。太侵入。"
+   ],
+   "explain": "考點：先排除感染。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc7",
+   "type": "single",
+   "tag": "檢查：從最簡單的開始",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "臨床上測量有無尿道過度移動（urethral hypermobility），常會作 cotton swab test 並使用測角器（goniometer）來測量尿道靜止及移動角度變化，下列何者為診斷尿道過度移動的準則（criteria）？",
+   "options": [
+    "a resting urethral angle > 30 degrees or a maximal straining angle > 30 degrees",
+    "a resting urethral angle > 30 degrees and a maximal straining angle > 30 degrees",
+    "a resting urethral angle > 30 degrees or a maximal straining angle > 45 degrees",
+    "a resting urethral angle > 30 degrees and a maximal straining angle > 45 degrees"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。是「或」。",
+    "錯。都是 30 度。",
+    "錯。"
+   ],
+   "explain": "考點：30 度、或。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc8",
+   "type": "single",
+   "tag": "檢查：從最簡單的開始",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "棉墊試驗（pad test）常被廣泛應用於以病患主導的研究，來了解尿失禁治療成效，在 24 小時的棉墊試驗（24-hour pad test）棉墊重量增加大於多少公克以上才算是異常？",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：24 小時 4 g。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc9",
+   "type": "single",
+   "tag": "檢查：從最簡單的開始",
+   "sec": 3,
+   "source": "FC 108 年",
+   "stem": "為了解患者主觀敘述之頻尿是否為真實，須採用下列何種測試或工具來作為評估，是否有頻尿的證據？",
+   "options": [
+    "膀胱紀錄／排尿日記（bladder chart／voiding diary）",
+    "一小時的護墊試驗（1-hour pad test）",
+    "填充期膀胱內壓測量法（filling phase cystometry）",
+    "無壓力尿流測量法（free uroflowmetry）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。看漏多少。",
+    "錯。看壓力。",
+    "錯。看流速。"
+   ],
+   "explain": "考點：排尿日記。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc10",
+   "type": "single",
+   "tag": "檢查：從最簡單的開始",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "對於夜尿量（nocturnal urinary volume）及夜間多尿症（nocturnal polyuria）的定義，下列何者正確？①計算夜尿量應該包含睡前最後一次排尿量（the last void before going to bed） ②計算夜尿量應該包含早上起床第一次排尿量（the first void after rising in the morning） ③在 65 歲以上之婦女如果夜尿量大於 24 小時尿量的 33%，則可定義為夜間多尿症 ④在 65 歲以上之婦女如果夜尿量大於 24 小時尿量的 22%，則可定義為夜間多尿症",
+   "options": [
+    "僅①③",
+    "僅②③",
+    "①②③",
+    "①②④"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。睡前那次不算。",
+    "**正確**。",
+    "錯。",
+    "錯。是 33%。"
+   ],
+   "explain": "考點：早上第一次算進去。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc11",
+   "type": "single",
+   "tag": "尿路動力學怎麼看",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "對於正常女性尿動力學檢查數值，下列何者錯誤？",
+   "options": [
+    "殘餘尿量（residual urine）< 50 mL",
+    "初感尿意（first desire to void）發生介於 150 and 250 mL 灌注液量",
+    "強烈尿意（strong desire to void）發生在小於 250 mL 灌注液量",
+    "膀胱容量（cystometric capacity）介於 400 and 600 mL 灌注液量"
+   ],
+   "answer": 2,
+   "why": [
+    "對。",
+    "對。",
+    "**錯（本題答案）**。要 > 250 mL。",
+    "對。"
+   ],
+   "explain": "考點：正常值。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc12",
+   "type": "single",
+   "tag": "尿路動力學怎麼看",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "一位 62 歲女性於 50 歲時停經，這一年多來常有頻尿、夜尿、尿急及急迫性尿失禁之情形，因此造成日常生活困擾而就醫。理學檢查發現有第三度膀胱脫垂之現象，尿液分析無菌尿、血尿或尿路感染之情形。解尿日記發現白天解尿次數超過八次以上，晚上夜尿（nocturia）情形超過 3 至 5 次以上。尿路動力學檢查於膀胱灌注期發現如下圖之情形，其初次解尿感覺（first desire to void）之容積為 116 c.c.、膀胱最大容積（maximum bladder capacity）為 250 c.c.。據此尿動力學之發現，此患者最適合之診斷為：",
+   "options": [
+    "逼尿肌不穩定（detrusor instability）",
+    "間質性膀胱炎（interstitial cystitis）",
+    "尿道症候群（urethral syndrome）",
+    "尿動力學應力性尿失禁（urodynamic stress incontinence）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。她不痛。",
+    "錯。",
+    "錯。不是用力才漏。"
+   ],
+   "explain": "考點：灌注期逼尿肌有波。",
+   "img": [
+    {
+     "src": "figures/gyn-incontinence-prolapse/fc-104-q-uds.png",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc13",
+   "type": "single",
+   "tag": "應力性尿失禁怎麼治",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "凱格爾運動（Kegel exercises）最主要的目的是：",
+   "options": [
+    "加強生產後腹部肌肉的力量",
+    "增強膀胱及近端尿道的肌肉力量",
+    "預防生產後骨盆肌肉的神經受傷",
+    "降低老化產生之肌肉萎縮現象"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：練骨盆底。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc14",
+   "type": "single",
+   "tag": "應力性尿失禁怎麼治",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "關於尿失禁（urinary incontinence）的手術治療，下列敘述何者錯誤？",
+   "options": [
+    "恥骨後陰道懸吊手術（retropubic colposuspension surgery, Burch procedure）：縫線固定到 Cooper ligament",
+    "無張力陰道吊帶手術（tension-free vaginal tape, TVT）：以無張力下，將吊帶放置在膀胱頸處",
+    "經閉孔吊帶手術（transobturator tape, TOT）比無張力陰道吊帶手術（tension-free vaginal tape, TVT），較無腸道及血管的損傷",
+    "無張力陰道吊帶手術（tension-free vaginal tape, TVT）比經閉孔吊帶手術（transobturator tape, TOT），較常發生膀胱穿孔"
+   ],
+   "answer": 1,
+   "why": [
+    "對。",
+    "**錯（本題答案）**。是尿道中段。",
+    "對。",
+    "對。"
+   ],
+   "explain": "考點：TVT 在尿道中段。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc15",
+   "type": "single",
+   "tag": "應力性尿失禁怎麼治",
+   "sec": 5,
+   "source": "FC 111 年",
+   "stem": "目前臨床上應力性尿失禁的無張力吊帶手術，如：經閉孔吊帶手術（transobturator tape, TOT）或無張力陰道吊帶手術（tension-free vaginal tape, TVT）等，是將吊帶（polypropylene tape）置放在尿道下方何位置？",
+   "options": [
+    "尿道膀胱頸處",
+    "尿道近端",
+    "尿道中段處",
+    "尿道遠端處"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。那是筋膜吊帶。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：midurethral。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc16",
+   "type": "single",
+   "tag": "應力性尿失禁怎麼治",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "下列那項因子目前不被認為是壓力性尿失禁（stress urinary incontinence）的女性患者，在接受恥骨後尿道固定術（retropubic urethropexy）會是手術失敗的危險因子？",
+   "options": [
+    "低 Valsalva leak-point pressure",
+    "低 maximal urethral closure pressure",
+    "膀胱鏡（cystoscopy）或螢光透視（fluoroscopy）檢查下發現有張開的膀胱頸（open bladder neck）",
+    "高移動尿道（urethral hypermobility）"
+   ],
+   "answer": 3,
+   "why": [
+    "是危險因子。",
+    "是危險因子。",
+    "是危險因子。",
+    "**不是（本題答案）**。這種人適合懸吊。"
+   ],
+   "explain": "考點：ISD 才會失敗。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc17",
+   "type": "single",
+   "tag": "急迫性尿失禁與膀胱過動症",
+   "sec": 6,
+   "source": "FC 112 年",
+   "stem": "有關治療尿失禁的藥物，下列敘述何者正確？",
+   "options": [
+    "尿道和膀胱頸的張力受 muscarinic receptor 調控",
+    "根據 WHI 的研究，口服女性荷爾蒙及黃體素有助於尿失禁的改善",
+    "用 DDAVP（arginine vasopressin）治療 nocturnal enuresis 有可能造成致命的 hypernatremia",
+    "抗毒蕈鹼類的藥物是副交感神經的拮抗劑，可以用來治療急迫性尿失禁"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。是 α 受體。",
+    "錯。會更糟。",
+    "錯。是低血鈉。",
+    "**正確**。"
+   ],
+   "explain": "考點：擋副交感 → 膀胱不亂縮。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc18",
+   "type": "single",
+   "tag": "急迫性尿失禁與膀胱過動症",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "一位 52 歲停經後的婦女，除了主訴頻尿、尿急和急迫性尿失禁外，看起來身體狀況還算健康，針對她的主訴你會建議她接受何種治療最適合？",
+   "options": [
+    "放鬆的技巧（relaxation techniques）",
+    "抗乙醯膽鹼藥物（anticholinergic medication）",
+    "白天每小時解小便一次",
+    "膀胱訓練（bladder training）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。第二步。",
+    "錯。太密了。",
+    "**正確**。"
+   ],
+   "explain": "考點：膀胱訓練第一線。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc20",
+   "type": "single",
+   "tag": "尿滯留、溢流性與肛門失禁",
+   "sec": 7,
+   "source": "FC 110 年",
+   "stem": "女性急性尿滯留（acute urinary retention）最常見的原因為何？",
+   "options": [
+    "陰道生產後",
+    "骨盆腔手術或尿失禁手術之後",
+    "尿道感染",
+    "逼尿肌收縮不良（detrusor underactivity）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：手術後最多。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc21",
+   "type": "single",
+   "tag": "尿滯留、溢流性與肛門失禁",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "關於肛門失禁（anal incontinence）的敘述，下列何者正確？",
+   "options": [
+    "屬於直腸功能失調（disorders of rectal function），不常發生於婦女",
+    "單指表示大便由陰道排出",
+    "是指肛門會不自主的（involuntary）排氣或排便",
+    "大部分的患者會積極尋求醫治"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。不少見。",
+    "錯。那是瘻管。",
+    "**正確**。",
+    "錯。多半不好意思說。"
+   ],
+   "explain": "考點：排氣也算。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc22",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "FC 112 年",
+   "stem": "下列有關 Pelvic Organ Prolapse Quantification（POP-Q）的敘述何者正確？",
+   "options": [
+    "包含對 A、B、C、D 點、genital hiatus、perineal body、和 vagina 長度的描述",
+    "對突出 hymen 外的點，記錄為「-」（負號）",
+    "子宮頸下垂的程度（stage）是以 Aa 點決定",
+    "膀胱下垂的程度（stage）是以 C 點決定"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。外面是正。",
+    "錯。看 C。",
+    "錯。看 Ba。"
+   ],
+   "explain": "考點：POP-Q 九個數字。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc23",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "FC 109 年",
+   "stem": "依照 International Continence Society 所提出 Pelvic Organ Prolapse Quantification system（POPQ）Point Aa 點大概與何解剖構造位置相當？",
+   "options": [
+    "尿道口（urethral os）",
+    "膀胱頸（bladder neck）",
+    "子宮頸內口（cervical internal os）",
+    "坐骨棘（ischial spine）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：Aa = 往內 3 cm = 膀胱頸。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc24",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "FC 109 年",
+   "stem": "骨盆陰道檢查時，將 ring forceps 以 45 度角度伸入陰道，並將兩圓孔端張開置放於 lateral fornix，可作為何種骨盆缺陷之區分？",
+   "options": [
+    "直腸膨出（rectocele）",
+    "尿道膨出（urethrocele）",
+    "膀胱膨出（cystocele）",
+    "小腸膨出（enterocele）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。那是後壁。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：撐住兩側前壁。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc25",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "FC 106 年",
+   "stem": "下列何種骨盆腔脫垂，在病理生理及解剖構造上較符合疝氣（hernia）的定義？",
+   "options": [
+    "尿道膨出（urethrocele）",
+    "膀胱膨出（cystocele）",
+    "小腸膨出（enterocele）",
+    "直腸膨出（rectocele）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。只是牆壁鬆。",
+    "**正確**。有腹膜包著小腸。",
+    "錯。"
+   ],
+   "explain": "考點：真正的疝氣。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc26",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "FC 106 年",
+   "stem": "依照 International Continence Society 所提出 Pelvic Organ Prolapse Quantification system（POP-Q）不同部位缺陷之定量測量，其數值之呈現可用另一種方式：以一條直線數字串方式來表示，如 -3, -4, -8, -10, -3, -3, 11, 4, 3。但是，此列數值於何測量部位是不合情理？",
+   "options": [
+    "Point Aa",
+    "Point Ba",
+    "Point C",
+    "Point D"
+   ],
+   "answer": 1,
+   "why": [
+    "合理。",
+    "**不合理（本題答案）**。不會比 −3 更負。",
+    "合理。",
+    "合理。"
+   ],
+   "explain": "考點：Ba 最少是 −3。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc27",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "FC 105 年",
+   "stem": "一位 68 歲的婦女，4 年前曾因有脫垂及尿失禁接受過子宮全切除及尿失禁治療手術（burch operation），現在已無尿失禁但主訴有腫塊於陰道口膨出，她認為此一症狀可能與她的下背痛有關聯，因為背痛的症狀在早上最輕微，但隨著時間的變化越來越嚴重。若你為這位婦女行理學檢查時，最可能會發現：",
+   "options": [
+    "cystocele",
+    "rectocele",
+    "enterocele",
+    "vaginal vault prolapse"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。Burch 已拉住前壁。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：子宮切除後 → 陰道頂。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc28",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "FC 104 年",
+   "stem": "李小姐，50 歲已婚的臺灣人，體重 96 公斤，目前還有性生活。在三年前時，因為有子宮肌瘤而接受經腹部全子宮切除術（total abdominal hysterectomy）。她沒有抽煙，在某一所護理之家當護理助手，並且此份工作和提重物有關。她本身因為有氣喘（asthma）的病史而有慢性咳嗽（chronic cough）。她目前有兩位小孩，年紀為 20 及 23 歲，兩位都是經由陰道生產，其中出生體重最重的為 4.0 公斤。最近 10 個月來，她感覺到腹部有下墜感以及頭痛的症狀，當她站立整天，下墜感越大，她也抱怨尿的流量不好以及感覺膀胱無法完全排空，而她自述並沒有小便失禁或是腸道症狀。下列關於造成她形成陰道脫垂（prolapse）的危險因子，何者最不相關？",
+   "options": [
+    "經陰道生產的過大胎兒",
+    "肥胖",
+    "曾經接受子宮切除",
+    "目前還有性生活"
+   ],
+   "answer": 3,
+   "why": [
+    "相關。",
+    "相關。",
+    "相關。",
+    "**不相關（本題答案）**。"
+   ],
+   "explain": "考點：腹壓、生產、手術。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc29",
+   "type": "single",
+   "tag": "泌尿道感染與間質性膀胱炎",
+   "sec": 9,
+   "source": "FC 109 年",
+   "stem": "25 歲 G2P1 孕婦，妊娠 13 週，因外陰搔癢求診。尿液細菌培養檢驗出現 100,000 cfu/mL 大腸桿菌（E. Coli），並無其他性傳染疾病徵候。此孕婦並無解尿困難、解尿疼痛、頻尿及漏尿症狀；亦無下腹部及腰部壓痛、疼痛症狀，體溫正常，此時的最適當處置為：",
+   "options": [
+    "不需治療",
+    "出現泌尿道感染症狀時開始治療",
+    "立即給予抗生素治療",
+    "目前不需治療，待產時給與抗生素治療"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：懷孕的無症狀菌尿要治。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc30",
+   "type": "single",
+   "tag": "泌尿道感染與間質性膀胱炎",
+   "sec": 9,
+   "source": "FC 105 年",
+   "stem": "關於懷孕婦女的膀胱炎或急性腎盂腎炎的敘述，下列何者錯誤？",
+   "options": [
+    "因為尿滯留，使得泌尿道是懷孕婦女最常見的感染位置",
+    "發生的單純膀胱炎（simple cystitis），給予單一劑量之抗生素，通常都可治療",
+    "泌尿道感染的最常見致病菌與非懷孕期婦女相同，為 Escherichia coli",
+    "發生腎盂腎炎，由於產生合併症的機會大，通常須較非懷孕時予以更積極的治療"
+   ],
+   "answer": 1,
+   "why": [
+    "對。",
+    "**錯（本題答案）**。單次不夠。",
+    "對。",
+    "對。"
+   ],
+   "explain": "考點：懷孕 = 複雜性。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc31",
+   "type": "single",
+   "tag": "泌尿道感染與間質性膀胱炎",
+   "sec": 9,
+   "source": "FC 103 年",
+   "stem": "18 歲的女性，主訴從昨天起至今一直有頻尿、尿急和恥骨上方疼痛的現象。她並陳述前三天才第一次有性經驗，可是她的性伴侶有使用保險套避孕。下列敘述何者正確？",
+   "options": [
+    "膀胱發炎男人比女人更易發生",
+    "導尿之尿液檢查，若發現有細菌或白血球大於 30 顆／HPF，則強烈懷疑其有尿路感染",
+    "使用保險套可預防尿路感染",
+    "十幾歲的婦女比停經後的婦女更易有無症狀的菌尿症"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。女性多。",
+    "**正確**。",
+    "錯。防性病。",
+    "錯。停經後較多。"
+   ],
+   "explain": "考點：導尿的尿最準。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-fc32",
+   "type": "single",
+   "tag": "泌尿道感染與間質性膀胱炎",
+   "sec": 9,
+   "source": "FC 108 年",
+   "stem": "32 歲未婚年輕女性，因一年多來頻尿、夜尿、尿急及漲尿後下腹痛所困擾而就醫。理學檢查並無子宮、膀胱脫垂之現象，尿液分析無菌尿或尿路感染之情形。解尿日記發現白天解尿次數超過十次以上，晚上夜尿（nocturia）情形超過 3 至 5 次以上。膀胱尿動力學檢查無逼尿肌不穩定（detrusor overactivity）之情形，但是初次解尿感覺（first desire to void）容積為 86 c.c.、膀胱最大容積（maximum bladder capacity）為 180 c.c.。於靜脈注射麻醉下接受膀胱鏡檢查，膀胱在灌注 400 c.c. 食鹽水 5 分鐘後，開始引流膀胱內食鹽水，膀胱鏡下呈現下圖之變化（其變化順序依次為 a → b → c → d），此患者最適合之診斷為：",
+   "options": [
+    "膀胱結石（bladder stone）",
+    "膀胱腫瘤（bladder tumor）",
+    "間質性膀胱炎（interstitial cystitis）",
+    "膀胱憩室（bladder diverticulum）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。"
+   ],
+   "explain": "考點：脹尿痛＋點狀出血。",
+   "img": [
+    {
+     "src": "figures/gyn-incontinence-prolapse/fc-108-q-cysto.jpg",
+     "cap": "FC 彩圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n01",
+   "type": "single",
+   "tag": "排尿怎麼控制：三條神經",
+   "sec": 1,
+   "source": "自編",
+   "stem": "看圖：存尿時，哪兩條神經在工作？",
+   "options": [
+    "Hypogastric 和 pudendal",
+    "Pelvic 和 pudendal",
+    "只有 pelvic",
+    "只有 vagus"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。Pelvic 是排尿。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：交感＋體神經 = 存尿。",
+   "img": [
+    {
+     "src": "figures/gyn-incontinence-prolapse/b29-2.jpg",
+     "cap": "Berek Fig. 29-2"
+    }
+   ]
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n02",
+   "type": "single",
+   "tag": "漏尿分哪幾種",
+   "sec": 2,
+   "source": "自編",
+   "stem": "放射治療子宮頸癌後 1 年，白天晚上一直從陰道流水。最可能？",
+   "options": [
+    "膀胱陰道瘻管",
+    "應力性尿失禁",
+    "輸尿管異位",
+    "膀胱過動症"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不會一直流。",
+    "錯。那是天生的。",
+    "錯。"
+   ],
+   "explain": "考點：放療、手術後一直漏。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n03",
+   "type": "single",
+   "tag": "尿路動力學怎麼看",
+   "sec": 4,
+   "source": "自編",
+   "stem": "看圖：漏尿時 Pdet 升高、Pabd 是平的。診斷？",
+   "options": [
+    "逼尿肌過動",
+    "應力性尿失禁",
+    "膀胱沒力",
+    "正常"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。那是 Pabd 高、Pdet 平。",
+    "錯。",
+    "錯。88 mL 就急了。"
+   ],
+   "explain": "考點：看 Pdet。",
+   "img": [
+    {
+     "src": "figures/gyn-incontinence-prolapse/b29-9.jpg",
+     "cap": "Berek Fig. 29-9"
+    }
+   ]
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n04",
+   "type": "single",
+   "tag": "尿路動力學怎麼看",
+   "sec": 4,
+   "source": "自編",
+   "stem": "咳嗽時漏尿，Valsalva leak point pressure 是 45 cmH₂O。代表什麼？",
+   "options": [
+    "內因性括約肌無力（ISD）",
+    "尿道正常",
+    "膀胱過動",
+    "尿道阻塞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。< 60。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：LPP < 60 = ISD。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n05",
+   "type": "single",
+   "tag": "應力性尿失禁怎麼治",
+   "sec": 5,
+   "source": "自編",
+   "stem": "TVT 手術中，醫師為什麼一定要做**膀胱鏡**？",
+   "options": [
+    "看有沒有穿破膀胱",
+    "看有沒有膀胱癌",
+    "測膀胱容量",
+    "放輸尿管支架"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。針從恥骨後面穿過，離膀胱很近。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：TVT 的膀胱穿孔。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n06",
+   "type": "single",
+   "tag": "急迫性尿失禁與膀胱過動症",
+   "sec": 6,
+   "source": "自編",
+   "stem": "膀胱過動症，依現在的做法，第一步是什麼？",
+   "options": [
+    "膀胱訓練和生活調整",
+    "薦神經刺激",
+    "α-agonist",
+    "膀胱切除"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。後面才用。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：行為治療先。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n07",
+   "type": "single",
+   "tag": "急迫性尿失禁與膀胱過動症",
+   "sec": 6,
+   "source": "自編",
+   "stem": "82 歲，失智，膀胱過動，行為治療沒效。血壓 128/76，餘尿 20 mL。哪一種藥較適合？",
+   "options": [
+    "Mirabegron",
+    "Oxybutynin",
+    "Imipramine",
+    "DDAVP"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。不影響認知。",
+    "錯。會讓失智更糟。",
+    "錯。也有抗膽鹼作用、心律不整。",
+    "錯。低血鈉。"
+   ],
+   "explain": "考點：老人避開抗膽鹼藥。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n08",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "自編",
+   "stem": "Ba = +3，C = −6，Bp = −3，tvl = 9。哪裡掉？第幾期？",
+   "options": [
+    "膀胱（前壁），第 3 期",
+    "子宮，第 3 期",
+    "直腸，第 2 期",
+    "膀胱，第 1 期"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Ba 最低，+3 超過 +1，還沒到 +7。",
+    "錯。C 還在裡面。",
+    "錯。Bp 正常。",
+    "錯。"
+   ],
+   "explain": "考點：看最低點；tvl − 2 = 7 才第 4 期。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n09",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "自編",
+   "stem": "看圖：要看**直腸**有沒有掉，看哪一點？",
+   "options": [
+    "Bp",
+    "Ba",
+    "C",
+    "D"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。後壁。",
+    "錯。膀胱。",
+    "錯。子宮頸。",
+    "錯。後穹窿。"
+   ],
+   "explain": "考點：p = posterior。",
+   "img": [
+    {
+     "src": "figures/gyn-incontinence-prolapse/b30-9.jpg",
+     "cap": "Berek Fig. 30-9"
+    }
+   ]
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n10",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "自編",
+   "stem": "86 歲，心臟衰竭，子宮完全掉出來，子宮托一直掉。先生已過世，不再有性生活。哪種手術最適合？",
+   "options": [
+    "Colpocleisis",
+    "Sacrocolpopexy",
+    "經陰道放網膜",
+    "中段尿道吊帶"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。時間短、出血少。",
+    "錯。經腹部，太大。",
+    "錯。美國已停售。",
+    "錯。治漏尿的。"
+   ],
+   "explain": "考點：陰道閉合術。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-n11",
+   "type": "single",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "自編",
+   "stem": "嚴重脫垂，現在不漏尿。開刀把脫垂推回去後，最可能出現什麼新問題？",
+   "options": [
+    "應力性尿失禁",
+    "腎結石",
+    "輸尿管異位",
+    "間質性膀胱炎"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。尿道不再被折住。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：開刀前先推回去再咳嗽。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-c01",
+   "type": "case",
+   "tag": "應力性尿失禁怎麼治",
+   "sec": 5,
+   "source": "自編題組",
+   "title": "題組：咳嗽就漏尿",
+   "stem": "48 歲，生過 3 胎，BMI 29。咳嗽、跳繩就漏尿，不會突然很急。",
+   "steps": [
+    {
+     "stem": "第一次門診要做哪些？",
+     "options": [
+      "驗尿、咳嗽測試、餘尿量",
+      "尿路動力學",
+      "膀胱鏡",
+      "腎臟超音波"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。診斷清楚不用先做。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "從簡單的開始。"
+    },
+    {
+     "stem": "驗尿正常，咳嗽馬上漏，餘尿 15 mL。先怎麼治？",
+     "options": [
+      "減重＋Kegel",
+      "Oxybutynin",
+      "口服雌激素",
+      "間歇導尿"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。那是急迫性。",
+      "錯。會更糟。",
+      "錯。她解得乾淨。"
+     ],
+     "explain": "應力性先練肌肉。"
+    },
+    {
+     "stem": "練了 6 個月還是漏，她想開刀。首選？",
+     "options": [
+      "中段尿道吊帶",
+      "Colpocleisis",
+      "膀胱打 botulinum toxin",
+      "薦神經刺激"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。治脫垂。",
+      "錯。治急迫性。",
+      "錯。治急迫性。"
+     ],
+     "explain": "無張力，放在尿道中段。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f01",
+   "type": "flash",
+   "tag": "排尿怎麼控制：三條神經",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "交感、副交感、體神經，各管什麼？",
+   "back": "交感 **存尿**；副交感 **排尿**；體神經 **外括約肌**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f02",
+   "type": "flash",
+   "tag": "漏尿分哪幾種",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "出生就一直漏尿，但發育正常？",
+   "back": "**輸尿管異位**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f03",
+   "type": "flash",
+   "tag": "檢查：從最簡單的開始",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "所有漏尿的第一個檢查？",
+   "back": "**驗尿**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f04",
+   "type": "flash",
+   "tag": "尿路動力學怎麼看",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "Pdet 怎麼算？",
+   "back": "**Pves − Pabd**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f05",
+   "type": "flash",
+   "tag": "尿路動力學怎麼看",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "第一次想尿和膀胱容量的正常值？",
+   "back": "**150–250 mL**；**400–600 mL**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f06",
+   "type": "flash",
+   "tag": "應力性尿失禁怎麼治",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "TVT 和 TOT 各自較多的併發症？",
+   "back": "TVT **膀胱穿孔**；TOT **腿和鼠蹊痛**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f07",
+   "type": "flash",
+   "tag": "急迫性尿失禁與膀胱過動症",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "抗膽鹼藥的副作用？",
+   "back": "**口乾、便秘、視力模糊、認知變差**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f08",
+   "type": "flash",
+   "tag": "骨盆器官脫垂",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "POP-Q：膀胱、子宮、直腸看哪一點？",
+   "back": "**Ba、C、Bp**。"
+  },
+  {
+   "id": "gyn-incontinence-prolapse-f09",
+   "type": "flash",
+   "tag": "泌尿道感染與間質性膀胱炎",
+   "sec": 9,
+   "source": "必背速記",
+   "front": "間質性膀胱炎的痛有什麼特色？",
+   "back": "**脹尿時痛，解完就好**，驗尿正常。"
+  }
+ ]
+}

@@ -1563,6 +1563,17 @@
    }
   },
   {
+   "id": "gyn-incontinence-prolapse",
+   "note": "gyn-incontinence-prolapse",
+   "title": "Urinary Incontinence & Pelvic Organ Prolapse：尿失禁、尿路動力學與骨盆器官脫垂",
+   "counts": {
+    "fc": 31,
+    "single": 42,
+    "case": 1,
+    "flash": 9
+   }
+  },
+  {
    "id": "gyn-acute-pelvic-pain",
    "note": "gyn-acute-pelvic-pain",
    "title": "Acute Pelvic Pain：子宮外孕、卵巢扭轉與囊腫破裂",
