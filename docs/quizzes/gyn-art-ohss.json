@@ -1,0 +1,919 @@
+{
+ "id": "gyn-art-ohss",
+ "note": "gyn-art-ohss",
+ "title": "ART & OHSS：人工生殖與卵巢過度刺激",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-art-ohss-fc1",
+   "type": "single",
+   "tag": "哪些算人工生殖、台灣法律怎麼規定",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "下列何者不屬於輔助生殖科技（assisted reproductive technology, ART）？",
+   "options": [
+    "體外受精（in vitro fertilization, IVF）",
+    "配子輸卵管內植入（gamete intrafallopian transfer, GIFT）",
+    "人工授精（intrauterine insemination, IUI）",
+    "胚胎著床前遺傳檢驗（pre-implantation genetic testing, PGT）"
+   ],
+   "answer": 2,
+   "why": [
+    "算。",
+    "算。要取卵。",
+    "**不算（本題答案）**。",
+    "算。"
+   ],
+   "explain": "考點：ART = 體外處理卵子或胚胎。"
+  },
+  {
+   "id": "gyn-art-ohss-fc2",
+   "type": "single",
+   "tag": "哪些算人工生殖、台灣法律怎麼規定",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "下列何者為不需取卵的人工輔助生殖技術？",
+   "options": [
+    "人工授精（intrauterine insemination）",
+    "試管嬰兒（in vitro fertilization）",
+    "卵細胞質內精蟲注射（intracytoplasmic sperm injection）",
+    "胚胎著床前基因診斷（preimplantation genetic diagnosis）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。要取卵。",
+    "錯。要取卵。",
+    "錯。要先有胚胎。"
+   ],
+   "explain": "考點：IUI 只處理精子。"
+  },
+  {
+   "id": "gyn-art-ohss-fc3",
+   "type": "single",
+   "tag": "哪些算人工生殖、台灣法律怎麼規定",
+   "sec": 1,
+   "source": "FC 104 年",
+   "stem": "關於人工生殖技術（assisted reproductive technology）之敘述，下列何者正確？",
+   "options": [
+    "為增加懷孕率，植入的胚胎數越多越好",
+    "所謂人工生殖技術是指經過取卵過程之相關治療",
+    "預防 FSH surge 是人工生殖技術中很重要的一環",
+    "誘導排卵時，GnRH-antagonist 可抑制 FSH surge"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。多胞胎會增加。",
+    "**正確**。",
+    "錯。是 LH surge。",
+    "錯。擋的是 LH surge。"
+   ],
+   "explain": "考點：ART 要取卵；要擋的是 LH。"
+  },
+  {
+   "id": "gyn-art-ohss-fc4",
+   "type": "single",
+   "tag": "哪些算人工生殖、台灣法律怎麼規定",
+   "sec": 1,
+   "source": "FC 103 年",
+   "stem": "下列何者為目前臺灣法律不容許的醫療行為？",
+   "options": [
+    "捐贈卵子",
+    "捐贈精子",
+    "代理孕母",
+    "冷凍胚胎"
+   ],
+   "answer": 2,
+   "why": [
+    "可以，要無償。",
+    "可以，要無償。",
+    "**不容許（本題答案）**。",
+    "可以。"
+   ],
+   "explain": "考點：法律要求太太用自己的子宮懷孕。"
+  },
+  {
+   "id": "gyn-art-ohss-fc5",
+   "type": "single",
+   "tag": "第一步",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "有關誘發排卵前 LH surge 所需的性激素血中濃度之敘述，下列何者正確？",
+   "options": [
+    "Progesterone 血中濃度要高於 15 ng/mL，而且維持此高濃度的時間必須超過 50 小時",
+    "Progesterone 血中濃度要高於 5 ng/mL，而且維持此高濃度的時間必須超過 50 小時",
+    "E2（estradiol）血中濃度要高於 200 pg/mL，而且維持此高濃度的時間必須超過 50 小時",
+    "E2（estradiol）血中濃度要高於 100 pg/mL，而且維持此高濃度的時間必須超過 50 小時"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。太低。"
+   ],
+   "explain": "考點：雌激素 200、50 小時 → 正回饋。"
+  },
+  {
+   "id": "gyn-art-ohss-fc6",
+   "type": "single",
+   "tag": "第一步",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "試管嬰兒療程中以 controlled ovarian stimulation 得以同時使多顆濾泡成熟至排卵前的階段，最主要是因為額外給予下列那一種荷爾蒙？",
+   "options": [
+    "Estradiol，因為高雌性素的環境，能持續支持長大中的濾泡",
+    "FSH，因為高濃度的 FSH，能持續支持長大中的濾泡",
+    "LH，因為 LH 會增加 steroid 製造，讓較小的濾泡持續有生成雌性素的原料",
+    "Estradiol，因為高濃度的雌性素會負回饋抑制下視丘，進而延遲 LH surge 讓更多濾泡可以生長"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。高雌激素會引發 LH surge。"
+   ],
+   "explain": "考點：FSH 一直夠 → 大家一起長。"
+  },
+  {
+   "id": "gyn-art-ohss-fc7",
+   "type": "single",
+   "tag": "第一步",
+   "sec": 2,
+   "source": "FC 104 年",
+   "stem": "有關 GnRH 促進劑（gonadotropin-releasing hormone agonist），下列敘述何者最正確？",
+   "options": [
+    "半衰期比內生性 GnRH 短",
+    "作用在腦下垂體",
+    "無法作用在子宮內膜",
+    "可皮下、肌肉注射及口服投予"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。比較長。",
+    "**正確**。",
+    "錯。內膜也有受體。",
+    "錯。沒有口服。"
+   ],
+   "explain": "考點：agonist 作用在腦垂體。"
+  },
+  {
+   "id": "gyn-art-ohss-fc8",
+   "type": "single",
+   "tag": "第二步：破卵與取卵",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "有關卵巢濾泡生長的敘述，下列何者正確？",
+   "options": [
+    "卵巢濾泡生長至 1 公分後顆粒細胞分泌抗穆勒氏管荷爾蒙（AMH）抑制成熟濾泡的生長",
+    "在黃體期卵巢濾泡主要生成抑制素 B（inhibin B），抑制腦下垂體分泌濾泡刺激素（FSH）",
+    "臨床上會使用人類絨毛膜刺激激素（hCG）在卵巢濾泡生長至 1.3 公分時代替促黃體激素（LH）高峰誘發排卵",
+    "臨床上會在人類絨毛膜刺激激素（hCG）注射後約 36 小時取卵"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。長大後 AMH 減少。",
+    "錯。黃體期是 inhibin A。",
+    "錯。要 17–18 mm。",
+    "**正確**。"
+   ],
+   "explain": "考點：hCG 後 36 小時。"
+  },
+  {
+   "id": "gyn-art-ohss-fc9",
+   "type": "single",
+   "tag": "第二步：破卵與取卵",
+   "sec": 3,
+   "source": "FC 110 年",
+   "stem": "施行人工輔助生殖技術（ART）時，當使用人類絨毛促性腺激素（hCG）來幫助卵子最後成熟，下列敘述何者正確？",
+   "options": [
+    "因為人類絨毛促性腺激素和黃體化激素（LH）同源性高，可以與其接受器交叉反應，但是人類絨毛促性腺激素半衰期較短",
+    "當卵巢濾泡大小至少兩顆到達 17～18 mm 時，施打人類絨毛促性腺激素來誘發排卵",
+    "取卵會在人類絨毛促性腺激素施打後 12～14 小時手術",
+    "使用促性腺激素釋放激素拮抗劑（antagonist）療程時，當卵子很多的時候，使用人類絨毛促性腺激素來幫助卵子最後成熟，可以減少產生卵巢過度刺激的危險"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。半衰期較長。",
+    "**正確**。",
+    "錯。34–36 小時。",
+    "錯。會增加 OHSS。"
+   ],
+   "explain": "考點：2 顆 17–18 mm 就破卵。"
+  },
+  {
+   "id": "gyn-art-ohss-fc10",
+   "type": "single",
+   "tag": "第二步：破卵與取卵",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "不孕症婦女接受試管嬰兒治療，打 human chorionic gonadotropin（hCG）誘導排卵後，多久進行取卵最適當？",
+   "options": [
+    "12 至 14 小時",
+    "24 至 26 小時",
+    "34 至 36 小時",
+    "50 至 56 小時"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。",
+    "錯。",
+    "**正確**。",
+    "錯。已經排掉了。"
+   ],
+   "explain": "考點：34–36 小時。"
+  },
+  {
+   "id": "gyn-art-ohss-fc11",
+   "type": "single",
+   "tag": "第二步：破卵與取卵",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "取卵的時機一般是在絨毛性腺激素（human chorionic gonadotropin）注射後幾小時？",
+   "options": [
+    "20～24",
+    "34～36",
+    "40～44",
+    "48～52"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：34–36 小時。"
+  },
+  {
+   "id": "gyn-art-ohss-fc12",
+   "type": "single",
+   "tag": "第三步",
+   "sec": 4,
+   "source": "FC 113 年",
+   "stem": "關於人工生殖技術的敘述，下列何者錯誤？",
+   "options": [
+    "刺激排卵療程長療程可預防早發性 LH surge",
+    "癌症病患欲保留生育機會，可治療前冷凍卵子或精子",
+    "習慣性流產的夫妻，無已知的染色體異常，可用著床前基因診斷（Preimplantation Genetic Diagnosis, PGD）以增加著床率",
+    "單一囊胚植入可降低多胞胎機率"
+   ],
+   "answer": 2,
+   "why": [
+    "對。",
+    "對。",
+    "**錯誤（本題答案）**。",
+    "對。"
+   ],
+   "explain": "考點：染色體正常的夫妻，PGD 沒有證明能增加著床率。"
+  },
+  {
+   "id": "gyn-art-ohss-fc13",
+   "type": "single",
+   "tag": "第三步",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "有關胚胎植入前基因診斷（preimplantation genetic diagnosis）技術的敘述，下列何者錯誤？",
+   "options": [
+    "須要配合試管嬰兒療程施行",
+    "當結果是正常女性（46, XX）時，最有可能是培養處理時，母親細胞污染所造成",
+    "可排除染色體異常的胚胎",
+    "當婦女有習慣性流產的病史，可減少流產的機會"
+   ],
+   "answer": 1,
+   "why": [
+    "對。",
+    "**錯誤（本題答案）**。就是正常女性胚胎。",
+    "對。",
+    "這題當成對的。"
+   ],
+   "explain": "考點：46,XX 是正常結果。"
+  },
+  {
+   "id": "gyn-art-ohss-fc14",
+   "type": "single",
+   "tag": "第三步",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "有關試管嬰兒療程中，胚胎培養與植入的敘述，下列何者錯誤？",
+   "options": [
+    "胚胎培養的初期（pre-compaction），建議培養基需要較多的丙酮酸（pyruvate）來模擬輸卵管的環境",
+    "胚胎培養的後期（post-compaction），建議培養基需要較多非必需胺基酸（non-essential amino acids）來模擬子宮的環境",
+    "當患者條件正常時，囊胚期胚胎植入相較於分裂中的胚胎植入有較高的著床率",
+    "胚胎培養至囊胚期相較於分裂中的胚胎，有較高的機會沒有胚胎可以植入"
+   ],
+   "answer": 1,
+   "why": [
+    "對。",
+    "**錯誤（本題答案）**。必需、非必需都要。",
+    "對。",
+    "對。"
+   ],
+   "explain": "考點：前期 pyruvate，後期葡萄糖＋胺基酸。"
+  },
+  {
+   "id": "gyn-art-ohss-fc15",
+   "type": "single",
+   "tag": "第四步",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "下列何者為最常見造成異卵雙胞（dizygotic twins）的原因？",
+   "options": [
+    "高齡產婦（advanced maternal age）",
+    "人工生殖技術（assisted reproductive technology）",
+    "多產次的婦女（high parity）",
+    "種族（racial predisposition）"
+   ],
+   "answer": 1,
+   "why": [
+    "有關，但不是最主要。",
+    "**正確**。",
+    "有關，但不是最主要。",
+    "有關，但不是最主要。"
+   ],
+   "explain": "考點：放多個胚胎 → 異卵雙胞。"
+  },
+  {
+   "id": "gyn-art-ohss-fc16",
+   "type": "single",
+   "tag": "第四步",
+   "sec": 5,
+   "source": "FC 107 年",
+   "stem": "施行人工輔助生殖技術（ART）時，發生黃體功能不足（Luteal phase defect）的原因不包含：",
+   "options": [
+    "排卵期間無法產生足夠的促性腺激素和黃體素",
+    "取卵手術時，破壞卵巢顆粒細胞",
+    "使用陰道黃體素治療取代肌肉注射",
+    "使用的藥物抑制內生性黃體生成激素（LH）的生成"
+   ],
+   "answer": 2,
+   "why": [
+    "是原因。",
+    "是原因。",
+    "**不是（本題答案）**。效果相當。",
+    "是原因。"
+   ],
+   "explain": "考點：LH 被壓住＋顆粒細胞被吸走。"
+  },
+  {
+   "id": "gyn-art-ohss-fc17",
+   "type": "single",
+   "tag": "OHSS：成因與誰會得",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "下列何者最不可能是卵巢過度刺激症候群（ovarian hyperstimulation syndrome）的危險因子？",
+   "options": [
+    "年輕病患",
+    "BMI 小於 18.5",
+    "Antral follicle count 小於 4",
+    "當次週期成功懷孕"
+   ],
+   "answer": 2,
+   "why": [
+    "是危險因子。",
+    "是危險因子。",
+    "**不是（本題答案）**。",
+    "是危險因子。"
+   ],
+   "explain": "考點：濾泡少 = 不容易 OHSS。"
+  },
+  {
+   "id": "gyn-art-ohss-fc18",
+   "type": "single",
+   "tag": "OHSS：成因與誰會得",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "關於卵巢過度刺激症候群（ovarian hyperstimulation syndrome）之敘述，下列何者正確？",
+   "options": [
+    "注射 human chorionic gonadotropin 時，血液中的動情素濃度愈高者，愈不會發生卵巢過度刺激症候群",
+    "為降低卵巢過度刺激症候群的發生，可考慮將胚胎冷凍",
+    "卵巢過度刺激症候群會有腹脹、呼吸困難、腹水等症狀，不會有生命危險",
+    "多囊性卵巢婦女較不會產生卵巢過度刺激症候群"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。愈高愈危險。",
+    "**正確**。",
+    "錯。會死人。",
+    "錯。PCOS 是高風險。"
+   ],
+   "explain": "考點：冷凍 → 不懷孕 → 沒有內生 hCG。"
+  },
+  {
+   "id": "gyn-art-ohss-fc19",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "FC 112 年",
+   "stem": "試管嬰兒療程中，下列何者不是預防卵巢過度刺激症候群（ovarian hyperstimulation syndrome, OHSS）的方法？",
+   "options": [
+    "減少促性腺激素（gonadotropin）注射劑量",
+    "若使用 GnRH 拮抗劑（GnRH antagonist）療程，破卵針（ovulation trigger）不用 hCG，改用 GnRH 促效劑（GnRH agonist）",
+    "植入二個胚胎",
+    "從注射 hCG 當天開始，給與 cabergoline 每天 0.5 mg，連續 8 天"
+   ],
+   "answer": 2,
+   "why": [
+    "可以預防。",
+    "可以預防。",
+    "**不行（本題答案）**。",
+    "可以預防。"
+   ],
+   "explain": "考點：懷孕會讓 OHSS 更嚴重。"
+  },
+  {
+   "id": "gyn-art-ohss-fc20",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "FC 110 年",
+   "stem": "有關卵巢過度刺激症候群，下列敘述何者錯誤？",
+   "options": [
+    "是醫源性造成",
+    "用長療程刺激排卵可抑制其發生",
+    "當週期不植入胚胎，可降低其發生機會",
+    "病因與微血管通透性增加有關"
+   ],
+   "answer": 1,
+   "why": [
+    "對。",
+    "**錯誤（本題答案）**。",
+    "對。",
+    "對。"
+   ],
+   "explain": "考點：長療程是危險因子。"
+  },
+  {
+   "id": "gyn-art-ohss-fc21",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "30 歲已婚女性，因為男性因素不孕症的原因，接受試管嬰兒療程（in vitro fertilization）。接受超音波導引取卵手術的隔天，因為噁心、腹漲、呼吸喘等不適回到醫院，診斷是卵巢過度刺激症候群（ovarian hyperstimulation syndrome）。下列何項作法可以降低這項疾病的發生機會？",
+   "options": [
+    "增加療程中 gonadotropin 的劑量",
+    "選用 GnRH agonist 誘發排卵（ovulation trigger）接著冷凍胚胎（cryopreservation）於下次植入",
+    "選用 GnRH agonist 的長療程（long protocol）",
+    "於取卵後的黃體期支持（luteal support）中施打 human chorionic gonadotropin（hCG）"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。更糟。",
+    "**正確**。",
+    "錯。是危險因子。",
+    "錯。hCG 是兇手。"
+   ],
+   "explain": "考點：agonist 破卵＋冷凍。"
+  },
+  {
+   "id": "gyn-art-ohss-fc22",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "FC 108 年",
+   "stem": "施行人工輔助生殖技術（ART）使用促性腺激素藥物刺激後，如何避免卵巢過度刺激症候群（OHSS）的發生，下列何者正確？",
+   "options": [
+    "使用人類絨毛促性腺激素（hCG）取代以黃體生成激素（LH）刺激排卵",
+    "使用促性腺激素釋放激素促進劑（agonist）療程時，以促性腺激素釋放激素拮抗劑（antagonist）刺激排卵",
+    "追蹤測量發現雌激素值過高時，不考慮完全停止促性腺激素藥物刺激",
+    "取卵後使用 Cabergoline 可能可以抑制血管內皮生長因子（VEGF）產生"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。hCG 更危險。",
+    "錯。兩個字對調了。",
+    "錯。可以考慮停。",
+    "**正確**。"
+   ],
+   "explain": "考點：療程用 antagonist，破卵用 agonist。"
+  },
+  {
+   "id": "gyn-art-ohss-fc23",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "FC 105 年",
+   "stem": "25 歲女性，3 天前胚胎植入，因呼吸不適至急診求診，超音波下可見雙側卵巢皆大於 8 公分，大量腹水，病患主訴尿量減少。下列敘述何者最不正確？",
+   "options": [
+    "應趕快給予利尿劑",
+    "在輸液選擇方面，saline 優於 lactated Ringer’s solution",
+    "臥床可降低卵巢扭轉的風險",
+    "若病患成功懷孕，症狀可能加重"
+   ],
+   "answer": 0,
+   "why": [
+    "**不正確（本題答案）**。先補水。",
+    "對。她容易低鈉高鉀。",
+    "這題當成對的。",
+    "對。"
+   ],
+   "explain": "考點：尿少是因為血管裡沒水。"
+  },
+  {
+   "id": "gyn-art-ohss-fc24",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "有關卵巢過度刺激症（OHSS），下列何者最正確？",
+   "options": [
+    "發生機會和取卵數無關",
+    "早發性 OHSS 和外生性 hCG 無關",
+    "發現寡尿時，趕快給予利尿劑",
+    "腹水造成壓迫或呼吸困難，需抽掉腹水"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。愈多愈危險。",
+    "錯。有關。",
+    "錯。先補水。",
+    "**正確**。"
+   ],
+   "explain": "考點：抽腹水 → 呼吸和尿量都變好。"
+  },
+  {
+   "id": "gyn-art-ohss-n01",
+   "type": "single",
+   "tag": "哪些算人工生殖、台灣法律怎麼規定",
+   "sec": 1,
+   "source": "自編",
+   "stem": "兩側輸卵管都塞住，先生精液正常。哪個方法**沒有**意義？",
+   "options": [
+    "IUI",
+    "IVF",
+    "ICSI",
+    "冷凍胚胎植入"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。精子還是走不到卵那裡。",
+    "有意義，跳過輸卵管。",
+    "可以做。",
+    "可以做。"
+   ],
+   "explain": "考點：IUI 至少要一邊輸卵管通。"
+  },
+  {
+   "id": "gyn-art-ohss-n02",
+   "type": "single",
+   "tag": "哪些算人工生殖、台灣法律怎麼規定",
+   "sec": 1,
+   "source": "自編",
+   "stem": "依台灣《人工生殖法》，一次最多可以植入幾個胚胎？",
+   "options": [
+    "4 個",
+    "1 個",
+    "2 個",
+    "6 個"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。5 個以上禁止。",
+    "錯。這是建議，不是法律上限。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：法律上限 4；醫學上盡量放 1 個。"
+  },
+  {
+   "id": "gyn-art-ohss-n03",
+   "type": "single",
+   "tag": "第一步",
+   "sec": 2,
+   "source": "自編",
+   "stem": "看圖：哪一種療程只在最後幾天才加上擋 LH 的藥？",
+   "options": [
+    "Antagonist",
+    "Long（luteal）",
+    "Long（follicular）",
+    "Short（flare）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。橘色那一小段。",
+    "錯。上個月第 21 天就開始。",
+    "錯。",
+    "錯。一開始就有。"
+   ],
+   "explain": "考點：antagonist 馬上有效，所以最後才加。",
+   "img": [
+    {
+     "src": "figures/gyn-art-ohss/b36-5.jpg",
+     "cap": "Berek Fig. 36-5"
+    }
+   ]
+  },
+  {
+   "id": "gyn-art-ohss-n04",
+   "type": "single",
+   "tag": "第一步",
+   "sec": 2,
+   "source": "自編",
+   "stem": "長療程的病人濾泡長了 25 顆。為什麼**不能**改用 GnRH agonist 破卵？",
+   "options": [
+    "腦垂體已經沒有反應",
+    "會過敏",
+    "Agonist 會殺死卵子",
+    "藥價太高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：只有拮抗劑療程可以用 agonist 破卵。"
+  },
+  {
+   "id": "gyn-art-ohss-n05",
+   "type": "single",
+   "tag": "第三步",
+   "sec": 4,
+   "source": "自編",
+   "stem": "看圖：現在最常用哪一種胚胎切片？",
+   "options": [
+    "第 5 天取 trophectoderm",
+    "第 3 天取 blastomere",
+    "第 1 天取 polar body",
+    "取 inner cell mass"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。拿的是將來的胎盤。",
+    "錯。損失太大。",
+    "錯。只看得到媽媽那邊。",
+    "錯。那是胎兒。"
+   ],
+   "explain": "考點：外圈變胎盤，裡面變胎兒。",
+   "img": [
+    {
+     "src": "figures/gyn-art-ohss/b36-7.jpg",
+     "cap": "Berek Fig. 36-7"
+    }
+   ]
+  },
+  {
+   "id": "gyn-art-ohss-n06",
+   "type": "single",
+   "tag": "第三步",
+   "sec": 4,
+   "source": "自編",
+   "stem": "夫妻兩人都帶 α-thalassemia，想避免生下重型的小孩。IVF 時要做哪一種檢測？",
+   "options": [
+    "PGT-M",
+    "PGT-A",
+    "PGT-SR",
+    "不能檢測"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。M = monogenic，單一基因。",
+    "錯。A 看數目。",
+    "錯。SR 看結構。",
+    "錯。"
+   ],
+   "explain": "考點：M 基因、A 數目、SR 結構。"
+  },
+  {
+   "id": "gyn-art-ohss-n07",
+   "type": "single",
+   "tag": "第四步",
+   "sec": 5,
+   "source": "自編",
+   "stem": "要減少試管嬰兒的多胞胎，最有效的方法？",
+   "options": [
+    "單一胚胎植入",
+    "改用 ICSI",
+    "多補黃體素",
+    "改用拮抗劑療程"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。這是減少 OHSS。"
+   ],
+   "explain": "考點：放一個就好。"
+  },
+  {
+   "id": "gyn-art-ohss-n08",
+   "type": "single",
+   "tag": "OHSS：成因與誰會得",
+   "sec": 6,
+   "source": "自編",
+   "stem": "OHSS 造成血管漏水，最主要的物質？",
+   "options": [
+    "VEGF",
+    "Prolactin",
+    "AMH",
+    "Inhibin B"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。hCG 讓顆粒細胞大量製造。",
+    "錯。",
+    "錯。AMH 高是危險因子，不是原因。",
+    "錯。"
+   ],
+   "explain": "考點：hCG → VEGF → 漏水。"
+  },
+  {
+   "id": "gyn-art-ohss-n09",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "自編",
+   "stem": "PCOS，26 歲，AMH 9。要做 IVF，哪一組最能避免 OHSS？",
+   "options": [
+    "Antagonist 療程＋agonist 破卵＋全冷凍",
+    "長療程＋hCG 破卵＋新鮮植入",
+    "Antagonist 療程＋hCG 破卵＋植入兩個",
+    "長療程＋黃體期補 hCG"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。三個都是危險因子。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：三招一起用。"
+  },
+  {
+   "id": "gyn-art-ohss-n10",
+   "type": "single",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "自編",
+   "stem": "OHSS 住院，Hct 50%，尿很少，肚子很脹、喘。補水和 albumin 後還是沒尿。下一步？",
+   "options": [
+    "抽腹水",
+    "馬上切除卵巢",
+    "限水",
+    "打 hCG"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。壓力下降，腎臟血流變好。",
+    "錯。",
+    "錯。她血管裡是乾的。",
+    "錯。更糟。"
+   ],
+   "explain": "考點：補水 → albumin → 抽腹水。"
+  },
+  {
+   "id": "gyn-art-ohss-c01",
+   "type": "case",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "自編題組",
+   "title": "題組：取卵後越來越脹",
+   "stem": "28 歲，PCOS。IVF 取到 26 顆卵，用 hCG 破卵。取卵後第 4 天腹脹、噁心、體重兩天多了 3 公斤。",
+   "steps": [
+    {
+     "stem": "最可能的診斷？",
+     "options": [
+      "OHSS",
+      "子宮外孕",
+      "骨盆腔發炎",
+      "黃體不足"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。還沒植入。",
+      "錯。沒有發燒。",
+      "錯。"
+     ],
+     "explain": "PCOS＋26 顆＋hCG。"
+    },
+    {
+     "stem": "她原本排好明天植入胚胎。應該？",
+     "options": [
+      "取消，全部冷凍",
+      "照樣放一個",
+      "放兩個增加機會",
+      "再打一次 hCG"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。懷孕會更嚴重。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "不讓她現在有內生 hCG。"
+    },
+    {
+     "stem": "隔天 Hct 48%、Na 130、K 5.3、尿 300 mL/天。第一個處置？",
+     "options": [
+      "Normal saline 補水",
+      "Furosemide",
+      "Lactated Ringer's",
+      "限水"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。還沒補水。",
+      "錯。含鉀，鈉也較低。",
+      "錯。"
+     ],
+     "explain": "血管裡是乾的，又低鈉高鉀。"
+    },
+    {
+     "stem": "住院還要記得加什麼？",
+     "options": [
+      "Heparin 預防血栓",
+      "口服避孕藥",
+      "Estrogen 貼片",
+      "Clomiphene"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。血濃＋雌激素高。",
+      "錯。更容易血栓。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "OHSS 會死人，血栓是原因之一。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-art-ohss-f01",
+   "type": "flash",
+   "tag": "哪些算人工生殖、台灣法律怎麼規定",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "IUI 算不算 ART？為什麼？",
+   "back": "**不算**。沒有在體外處理卵子或胚胎。"
+  },
+  {
+   "id": "gyn-art-ohss-f02",
+   "type": "flash",
+   "tag": "第一步",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "多少雌激素、多久，會引發 LH surge？",
+   "back": "**> 200 pg/mL、> 50 小時**。"
+  },
+  {
+   "id": "gyn-art-ohss-f03",
+   "type": "flash",
+   "tag": "第二步：破卵與取卵",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "什麼時候破卵？什麼時候取卵？",
+   "back": "≥ 2 顆 **17–18 mm** 破卵；**34–36 小時**後取卵。"
+  },
+  {
+   "id": "gyn-art-ohss-f04",
+   "type": "flash",
+   "tag": "第三步",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "第 1、3、5 天的胚胎？",
+   "back": "**兩個 pronuclei → 8 個細胞 → blastocyst**。"
+  },
+  {
+   "id": "gyn-art-ohss-f05",
+   "type": "flash",
+   "tag": "第四步",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "IVF 後為什麼要補黃體素？",
+   "back": "**LH 被壓住**＋顆粒細胞**被吸走**。"
+  },
+  {
+   "id": "gyn-art-ohss-f06",
+   "type": "flash",
+   "tag": "OHSS：成因與誰會得",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "OHSS 早發、晚發的 hCG 各從哪來？",
+   "back": "早：**破卵針**；晚：**懷孕**。"
+  },
+  {
+   "id": "gyn-art-ohss-f07",
+   "type": "flash",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "OHSS 預防三招？",
+   "back": "**Antagonist** 療程、**agonist** 破卵、**全冷凍**（可加 cabergoline）。"
+  },
+  {
+   "id": "gyn-art-ohss-f08",
+   "type": "flash",
+   "tag": "OHSS",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "OHSS 尿少，處理順序？",
+   "back": "**補水 → albumin → 抽腹水**；最後才想利尿劑。"
+  }
+ ]
+}

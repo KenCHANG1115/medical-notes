@@ -1530,6 +1530,17 @@
    }
   },
   {
+   "id": "gyn-art-ohss",
+   "note": "gyn-art-ohss",
+   "title": "ART & OHSS：人工生殖與卵巢過度刺激",
+   "counts": {
+    "fc": 24,
+    "single": 34,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "gyn-acute-pelvic-pain",
    "note": "gyn-acute-pelvic-pain",
    "title": "Acute Pelvic Pain：子宮外孕、卵巢扭轉與囊腫破裂",
