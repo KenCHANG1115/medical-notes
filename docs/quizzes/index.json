@@ -1541,6 +1541,17 @@
    }
   },
   {
+   "id": "gyn-recurrent-loss",
+   "note": "gyn-recurrent-loss",
+   "title": "Recurrent Pregnancy Loss：反覆流產",
+   "counts": {
+    "fc": 8,
+    "single": 17,
+    "case": 1,
+    "flash": 7
+   }
+  },
+  {
    "id": "gyn-acute-pelvic-pain",
    "note": "gyn-acute-pelvic-pain",
    "title": "Acute Pelvic Pain：子宮外孕、卵巢扭轉與囊腫破裂",

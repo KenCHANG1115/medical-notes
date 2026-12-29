@@ -1,0 +1,519 @@
+{
+ "id": "gyn-recurrent-loss",
+ "note": "gyn-recurrent-loss",
+ "title": "Recurrent Pregnancy Loss：反覆流產",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-recurrent-loss-fc1",
+   "type": "single",
+   "tag": "染色體：父母的平衡轉位",
+   "sec": 2,
+   "source": "FC 108 年",
+   "stem": "30 歲女性，已有連續 4 次懷孕都在第一孕期就自然流產，醫師建議做夫妻的染色體檢查，結果夫妻中一方有異常，最有可能的異常是：",
+   "options": [
+    "trisomy 18",
+    "balanced translocation",
+    "Turner syndrome",
+    "Klinefelter syndrome"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。這種人活不到生育年齡。",
+    "**正確**。",
+    "錯。",
+    "錯。這種人多半是不孕。"
+   ],
+   "explain": "考點：總量沒變，所以本人正常。"
+  },
+  {
+   "id": "gyn-recurrent-loss-fc2",
+   "type": "single",
+   "tag": "子宮：中隔最重要",
+   "sec": 3,
+   "source": "FC 112 年",
+   "stem": "於早期懷孕發生流產的孕婦，約有多少比率會有先天性子宮異常？",
+   "options": [
+    "1～5%",
+    "5～10%",
+    "20～30%",
+    "35～40%"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：5–10%；多數早期流產是染色體問題。"
+  },
+  {
+   "id": "gyn-recurrent-loss-fc3",
+   "type": "single",
+   "tag": "子宮：中隔最重要",
+   "sec": 3,
+   "source": "FC 107 年",
+   "stem": "28 歲 G3P0 的女性，因長期為經痛、經血過多（heavy menstrual bleeding）和性交疼痛所困擾，自述前三次懷孕都在 12 週內就自然流產，子宮輸卵管攝影（hysterosalpingography）影像如圖所示。建議接受子宮鏡（hysteroscope）中膈切除手術，下列何者是手術後最可能改善的情況？",
+   "options": [
+    "經痛",
+    "經血過多",
+    "習慣性流產",
+    "性交疼痛"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。中隔不會經痛。",
+    "錯。",
+    "**正確**。",
+    "錯。要想內膜異位。"
+   ],
+   "explain": "考點：中隔只和流產有關。",
+   "img": [
+    {
+     "src": "figures/gyn-recurrent-loss/fc-107-q-hsg.png",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-recurrent-loss-fc4",
+   "type": "single",
+   "tag": "子宮：中隔最重要",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "有關評估子宮異常造成習慣性流產的敘述，下列何者正確？",
+   "options": [
+    "中膈子宮（septate uterus）為最常見與習慣性流產有關的先天性穆勒氏管異常",
+    "穆勒氏管異常常伴隨泌尿道異常，特別是婦女有中膈子宮異常時",
+    "漿膜下（subserous）子宮肌瘤，常與習慣性流產有關",
+    "Kallmann's syndrome 造成的子宮內病變，與習慣性流產有關"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。中隔很少合併泌尿道異常。",
+    "錯。是黏膜下。",
+    "錯。是下視丘的問題。"
+   ],
+   "explain": "考點：中隔 = 最相關的子宮畸形。"
+  },
+  {
+   "id": "gyn-recurrent-loss-fc5",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 4,
+   "source": "FC 107 年",
+   "stem": "30 歲 G3P0A3 的女性，因為三次小於 10 週的習慣性流產，和丈夫一同前來求診。她之前做過唯一一次的檢查是自體抗體：lupus anticoagulant 陰性，anti-β2-glycoprotein 1 Ab 陰性，anticardiolipin IgG high positive。這對夫妻想知道習慣性流產的原因。下列何項建議最不適合？",
+   "options": [
+    "告知太太有抗磷脂質症候群（antiphospholipid syndrome），應立即開始服用 aspirin",
+    "安排經陰道超音波、子宮輸卵管攝影或子宮腔鏡",
+    "抽血檢查甲狀腺功能",
+    "12 週後再追蹤一次自體抗體濃度"
+   ],
+   "answer": 0,
+   "why": [
+    "**最不適合（本題答案）**。只驗一次。",
+    "適合。",
+    "適合。",
+    "適合。"
+   ],
+   "explain": "考點：抗體要隔 12 週兩次陽性。"
+  },
+  {
+   "id": "gyn-recurrent-loss-fc6",
+   "type": "single",
+   "tag": "荷爾蒙：甲狀腺最常考",
+   "sec": 5,
+   "source": "FC 110 年",
+   "stem": "29 歲有甲狀腺低下合併習慣性流產的不孕症婦女，接受不孕症治療後目前妊娠 5 週，下列何種狀況，在懷孕初期最須要考慮補充甲狀腺素？",
+   "options": [
+    "甲狀腺刺激激素（TSH）4.5 mIU/L 以及抗甲狀腺抗體陽性",
+    "甲狀腺刺激激素（TSH）2.0 mIU/L 以及抗甲狀腺抗體陽性",
+    "甲狀腺刺激激素（TSH）4.5 mIU/L 以及抗甲狀腺抗體陰性",
+    "甲狀腺刺激激素（TSH）2.0 mIU/L 以及抗甲狀腺抗體陰性"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。TSH 正常。",
+    "錯。抗體陽性的更需要。",
+    "錯。都正常。"
+   ],
+   "explain": "考點：TSH 高＋抗體陽性。"
+  },
+  {
+   "id": "gyn-recurrent-loss-fc7",
+   "type": "single",
+   "tag": "荷爾蒙：甲狀腺最常考",
+   "sec": 5,
+   "source": "FC 106 年",
+   "stem": "35 歲習慣性流產女性 G3P0SA3，因為不孕症合併月經異常至門診求診，月經週期第 3 天賀爾蒙指數濾泡刺激激素（FSH）5.4 IU/L，黃體化激素（LH）3.0 IU/L，甲狀腺刺激激素（TSH）5.87 mIU/L 以及泌乳激素（PRL）15 ng/mL，其他檢查包括抗甲狀腺抗體陽性以及甲狀腺素 free T4 正常。下列何者是首先建議的治療方法？",
+   "options": [
+    "人工授精（IUI）",
+    "試管嬰兒（IVF）合併植入前胚胎鑑定",
+    "甲狀腺素 levothyroxine 治療",
+    "Bromocriptine 減少泌乳激素合成"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。她是留不住。",
+    "錯。先處理甲狀腺。",
+    "**正確**。",
+    "錯。PRL 15 正常。"
+   ],
+   "explain": "考點：TSH > 4＋抗體陽性 → 補。"
+  },
+  {
+   "id": "gyn-recurrent-loss-fc8",
+   "type": "single",
+   "tag": "子宮頸閉鎖不全",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "28 歲女性到門診作孕前諮商，她於一年前第一次懷孕，卻在妊娠 18 週時出現子宮頸閉鎖不全進而發生流產，她想瞭解預防性子宮頸環紮術，下列何者為這位女性接受預防性子宮頸環紮術的理想時間點以及施行預防性子宮頸環紮術的禁忌症？",
+   "options": [
+    "子宮頸一開始無痛性擴張時／之前接受過子宮頸圓錐狀切除手術",
+    "受孕之前／母親有糖尿病",
+    "於妊娠 6～12 週／高齡產婦",
+    "於妊娠 12～16 週／早期破水"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。太晚；錐狀切除是危險因子。",
+    "錯。",
+    "錯。太早；高齡不是禁忌。",
+    "**正確**。"
+   ],
+   "explain": "考點：12–14 週；破水不能綁。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n01",
+   "type": "single",
+   "tag": "什麼叫反覆流產、什麼時候開始查",
+   "sec": 1,
+   "source": "自編",
+   "stem": "27 歲，兩次 8 週流產，中間沒有生過小孩。她問要不要檢查。最適當的回答？",
+   "options": [
+    "可以開始檢查了",
+    "滿 3 次再來",
+    "滿 5 次再來",
+    "不用檢查，直接做試管"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。2 次和 3 次查出問題的比例差不多。",
+    "錯。這是舊的說法。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：2 次就查。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n02",
+   "type": "single",
+   "tag": "什麼叫反覆流產、什麼時候開始查",
+   "sec": 1,
+   "source": "自編",
+   "stem": "第三次流產的組織，驗出 trisomy 16。這代表什麼？",
+   "options": [
+    "這次是偶然，下次機會反而較好",
+    "夫妻一定有染色體異常",
+    "她有 APS",
+    "以後都會流產"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。數目異常多半是分裂時的意外。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：流掉異常的胚胎，預後較好。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n03",
+   "type": "single",
+   "tag": "染色體：父母的平衡轉位",
+   "sec": 2,
+   "source": "自編",
+   "stem": "要找**父母**的平衡轉位，用哪一種檢查？",
+   "options": [
+    "G-banding karyotype",
+    "Array（染色體晶片）",
+    "NIPT",
+    "Factor V Leiden"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。看得到位置換了。",
+    "錯。總量沒變，晶片看不到。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：平衡 = 總量不變 → 晶片看不到。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n04",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "下列哪一個符合傳統 APS 的**臨床**條件？",
+   "options": [
+    "一次 16 週、外觀正常的胎兒死亡",
+    "一次 6 週流產",
+    "兩次 7 週流產",
+    "一次 37 週早產"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。≥ 10 週，一次就算。",
+    "錯。",
+    "錯。要連續 3 次。",
+    "錯。"
+   ],
+   "explain": "考點：< 10 週要 3 次；≥ 10 週只要 1 次。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n05",
+   "type": "single",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "確定 APS、三次早期流產、沒有血栓病史。懷孕後怎麼治療？",
+   "options": [
+    "低劑量 aspirin＋預防劑量 heparin",
+    "只吃 aspirin",
+    "Warfarin",
+    "IVIG"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。不夠。",
+    "錯。會致畸。",
+    "錯。"
+   ],
+   "explain": "考點：兩個一起。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n06",
+   "type": "single",
+   "tag": "荷爾蒙：甲狀腺最常考",
+   "sec": 5,
+   "source": "自編",
+   "stem": "反覆流產，TSH 1.8、free T4 正常、抗 TPO 抗體陽性。依 ASRM 2026？",
+   "options": [
+    "不用補甲狀腺素",
+    "馬上補 levothyroxine",
+    "切除甲狀腺",
+    "給 methimazole"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。試驗證明沒有幫助。",
+    "錯。TSH > 4 才補。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：看 TSH，不是看抗體。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n07",
+   "type": "single",
+   "tag": "子宮頸閉鎖不全",
+   "sec": 6,
+   "source": "自編",
+   "stem": "看圖：這個手術在防止什麼？",
+   "options": [
+    "第二孕期子宮頸無痛打開",
+    "第一孕期染色體異常流產",
+    "前置胎盤",
+    "子宮破裂"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。McDonald 環紮。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：像束口袋，機械性綁住。",
+   "img": [
+    {
+     "src": "figures/gyn-recurrent-loss/w11-3.jpg",
+     "cap": "Williams Fig. 11-3"
+    }
+   ]
+  },
+  {
+   "id": "gyn-recurrent-loss-n08",
+   "type": "single",
+   "tag": "該查什麼、不該查什麼、找不到原因怎麼辦",
+   "sec": 7,
+   "source": "自編",
+   "stem": "不明原因反覆流產。哪一個做法最有根據？",
+   "options": [
+    "早期超音波追蹤和情緒支持",
+    "IVIG",
+    "每天打 heparin",
+    "Intralipid"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒效。",
+    "錯。沒有 APS 不要打。",
+    "錯。"
+   ],
+   "explain": "考點：下一胎 50–80% 會自己成功。"
+  },
+  {
+   "id": "gyn-recurrent-loss-n09",
+   "type": "single",
+   "tag": "該查什麼、不該查什麼、找不到原因怎麼辦",
+   "sec": 7,
+   "source": "自編",
+   "stem": "反覆流產，自己和家人都沒有血栓。哪一項**不用**常規檢查？",
+   "options": [
+    "Factor V Leiden",
+    "TSH",
+    "Lupus anticoagulant",
+    "子宮腔"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。要查。",
+    "錯。要查。",
+    "錯。要查。"
+   ],
+   "explain": "考點：遺傳性血栓體質，不建議常規查。"
+  },
+  {
+   "id": "gyn-recurrent-loss-c01",
+   "type": "case",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：流產三次的夫妻",
+   "stem": "31 歲，連續三次 7–9 週流產，每次都有看到胚胎。月經規則，沒有血栓病史。",
+   "steps": [
+    {
+     "stem": "第一輪檢查，哪一組最完整？",
+     "options": [
+      "夫妻染色體、子宮腔影像、APS 抗體、TSH",
+      "NK cell、HLA、細胞激素",
+      "Factor V Leiden、protein C/S",
+      "只驗黃體素"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。四樣。",
+      "錯。沒有用。",
+      "錯。不建議常規。",
+      "錯。"
+     ],
+     "explain": "染色體、子宮、APS、荷爾蒙。"
+    },
+    {
+     "stem": "Lupus anticoagulant 陽性，其他都正常。下一步？",
+     "options": [
+      "12 週後再驗",
+      "馬上開始 warfarin",
+      "告訴她確定是 APS",
+      "安排試管嬰兒"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。還差一次。",
+      "錯。"
+     ],
+     "explain": "可能只是暫時升高。"
+    },
+    {
+     "stem": "12 週後還是陽性，而且她懷孕 5 週了。治療？",
+     "options": [
+      "Aspirin＋heparin",
+      "只補黃體素",
+      "IVIG",
+      "環紮"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。她是第一孕期流產。"
+     ],
+     "explain": "APS 確診 → 兩個藥一起。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-recurrent-loss-f01",
+   "type": "flash",
+   "tag": "什麼叫反覆流產、什麼時候開始查",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "反覆流產，幾次開始查？",
+   "back": "**2 次**（ASRM 2026：不必連續，生化懷孕也算）。"
+  },
+  {
+   "id": "gyn-recurrent-loss-f02",
+   "type": "flash",
+   "tag": "染色體：父母的平衡轉位",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "父母最常見的染色體異常？用什麼查？",
+   "back": "**Balanced translocation**；**G-banding karyotype**。"
+  },
+  {
+   "id": "gyn-recurrent-loss-f03",
+   "type": "flash",
+   "tag": "子宮：中隔最重要",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "和反覆流產最有關的子宮畸形？",
+   "back": "**中隔** → 子宮鏡切除。"
+  },
+  {
+   "id": "gyn-recurrent-loss-f04",
+   "type": "flash",
+   "tag": "抗磷脂症候群（APS）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "APS 三種抗體？要隔多久？",
+   "back": "**Lupus anticoagulant、anticardiolipin、anti-β2GPI**；隔 **12 週**。"
+  },
+  {
+   "id": "gyn-recurrent-loss-f05",
+   "type": "flash",
+   "tag": "荷爾蒙：甲狀腺最常考",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "什麼時候補甲狀腺素？",
+   "back": "**TSH > 4**，尤其抗體陽性。"
+  },
+  {
+   "id": "gyn-recurrent-loss-f06",
+   "type": "flash",
+   "tag": "子宮頸閉鎖不全",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "環紮的時間和禁忌？",
+   "back": "**12–14 週**；**破水、感染、出血、宮縮**不能做。"
+  },
+  {
+   "id": "gyn-recurrent-loss-f07",
+   "type": "flash",
+   "tag": "該查什麼、不該查什麼、找不到原因怎麼辦",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "不明原因佔多少？下一胎機會？",
+   "back": "約 **50%**；**50–80%** 會成功。"
+  }
+ ]
+}

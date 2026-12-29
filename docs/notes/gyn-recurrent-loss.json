@@ -1,0 +1,765 @@
+{
+  "id": "gyn-recurrent-loss",
+  "title": "Recurrent Pregnancy Loss：反覆流產",
+  "title_en": "Recurrent Pregnancy Loss, Recurrent Miscarriage, Habitual Abortion, Balanced Translocation, Septate Uterus, Antiphospholipid Syndrome, Lupus Anticoagulant, Subclinical Hypothyroidism, Cervical Insufficiency, Cerclage",
+  "title_zh": "反覆流產、習慣性流產、平衡轉位、中隔子宮、抗磷脂症候群、甲狀腺低下、子宮頸閉鎖不全、環紮",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.33 Recurrent Pregnancy Loss (p.1961–2008)",
+    "Williams Obstetrics 26e - Ch.11 First- and Second-Trimester Pregnancy Loss (p.203–207)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第三篇 甲、女性內分泌學 H 反覆性流產 (p.475–482) 8 題",
+    "ASRM Practice Committee. Recurrent pregnancy loss: a committee opinion. Fertil Steril 2026;125(6):1023–1041. https://doi.org/10.1016/j.fertnstert.2026.03.001 (via PubMed; text read at asrm.org)",
+    "Barbhaiya M et al. The 2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria. Arthritis Rheumatol 2023;75(10):1687–1702. https://doi.org/10.1002/art.42624 (via PubMed, abstract)"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "gyn-infertility-evaluation",
+      "name": "不孕的評估"
+    },
+    {
+      "id": "ob-abortion-ethics",
+      "name": "流產與倫理"
+    },
+    {
+      "id": "ob-preterm-twins",
+      "name": "早產與雙胞胎"
+    },
+    {
+      "id": "ob-diabetes-thyroid",
+      "name": "妊娠糖尿病與甲狀腺"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 8 題｜最常考：**中隔子宮**、**APS**、**甲狀腺低下**\n1. 流 1 次很常見，多半是**運氣**（胚胎染色體不對）\n2. 流 **2 次以上** → 開始找原因\n3. 只找**這四樣**：**父母染色體、子宮形狀、APS 抗體、荷爾蒙**\n4. 找到什麼就治什麼；**一半的人找不到**\n5. 找不到也不用絕望：下一胎**多半會成功**\n6. **第二孕期、不痛**就掉出來 → 另外想**子宮頸閉鎖不全**"
+        }
+      ]
+    },
+    {
+      "title": "什麼叫反覆流產、什麼時候開始查",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "誰說的",
+            "定義"
+          ],
+          "rows": [
+            [
+              "**傳統**",
+              "**連續 3 次**以上"
+            ],
+            [
+              "**FC**",
+              "**2 次**以上臨床懷孕（超音波看得到）；或連續 3 次（含生化懷孕）"
+            ],
+            [
+              "**ASRM 2026**",
+              "**2 次**以上；**不必連續**；**生化懷孕也算**；不算葡萄胎和子宮外孕"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**流 2 次就可以開始查**\n- 查出問題的比例，流 2 次和 3 次**差不多**\n- 單次流產很常見：約 **15%**；連續 2 次約 2%，連續 3 次約 **0.3%**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "流產的機會",
+            ""
+          ],
+          "rows": [
+            [
+              "年紀愈大愈高",
+              "35–39 歲 25%；40–44 歲 **50%**；≥ 45 歲 **93%**"
+            ],
+            [
+              "週數愈小愈高",
+              "≤ 6 週 40%；6–10 週 15%；> 10 週 **3%**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼第一孕期流產，多半不是媽媽的錯？**\n- **一半以上**是胚胎染色體**數目**不對，最常見是 trisomy\n- 這是精卵分裂時的**意外**，不是遺傳，也不會每次都發生\n- 所以流掉的組織**拿去驗染色體**很有用：不正常 → 這次是運氣，下次機會**比較好**"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**流產組織怎麼驗（ASRM 2026）**\n- 建議每個反覆流產的人都驗，用 **array**（晶片）\n- 不用養細胞，成功率高；傳統 karyotype 常常**養不起來**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1961–1964、1991–1996"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 反覆流產意見書 2026（Fertil Steril 2026;125:1023–41，doi 10.1016/j.fertnstert.2026.03.001）",
+          "pages": "1023–1041"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、H p.475、477"
+        }
+      ]
+    },
+    {
+      "title": "染色體：父母的平衡轉位　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**反覆流產的夫妻，父母染色體異常約 2–5%**\n- 最常見：**balanced translocation**（平衡轉位）\n- 其次：inversion"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼爸媽健康，小孩卻一直流掉？**\n- 平衡轉位 = 兩條染色體**交換了一段**，總量沒少 → 本人**完全正常**\n- 做精子或卵子時要分一半 → 可能分到**多一段或少一段** → 流產\n**為什麼不是 trisomy 18 或 Turner？**\n- 那些是**數目**異常，會出現在**流掉的胚胎**，不會是健康爸媽的核型"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "怎麼查",
+            "看得到什麼"
+          ],
+          "rows": [
+            [
+              "**G-banding karyotype**（父母抽血）",
+              "看得到平衡轉位"
+            ],
+            [
+              "Array（晶片）",
+              "**看不到**平衡轉位，因為總量沒變；適合驗**流產組織**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**查到了怎麼辦**\n- 遺傳諮詢\n- **自然懷孕**再做絨毛或羊水檢查；或 **IVF＋PGT-SR**\n- 自然懷孕的活產率也不低（約 7 成），IVF **沒有證明**比較好"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 連續 4 次第一孕期流產、夫妻一方染色體異常 → **balanced translocation**（FC 108 年）\n- 同源染色體的 Robertsonian translocation（如 21;21）→ 幾乎沒有正常配子 → 考慮**捐精或捐卵**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1963–1964、1996–1998"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 反覆流產意見書 2026（Fertil Steril 2026;125:1023–41，doi 10.1016/j.fertnstert.2026.03.001）",
+          "pages": "1023–1041"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、H p.477；考題 p.480"
+        }
+      ]
+    },
+    {
+      "title": "子宮：中隔最重要　★ 3 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "子宮異常",
+            "和反覆流產",
+            "怎麼辦"
+          ],
+          "rows": [
+            [
+              "**中隔子宮**",
+              "**關係最大**，生殖預後最差",
+              "**子宮鏡**切中隔"
+            ],
+            [
+              "**黏膜下**肌瘤",
+              "撐到子宮腔",
+              "子宮鏡切除"
+            ],
+            [
+              "子宮腔沾黏",
+              "內膜太少",
+              "子宮鏡剪開"
+            ],
+            [
+              "息肉",
+              "關係不確定",
+              "可以考慮切"
+            ],
+            [
+              "**漿膜下**肌瘤",
+              "**沒關係**",
+              "不用管"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼中隔會流產？**\n- 中隔是**纖維**，血管少、內膜差\n- 胚胎剛好著床在上面 → **血不夠** → 掉下來"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-recurrent-loss/fc-107-q-hsg.png",
+          "label": "FC 107 年考題　三次 12 週內流產的 HSG",
+          "caption": "白色是顯影劑。",
+          "explain": "**【怎麼看】**\n1. 子宮腔分成兩條，像一個 **V**\n2. 兩條在下面**合在一起**，只有一個子宮頸\n3. 兩邊輸卵管都有顯影\n\n**【考點】**HSG 只看得到裡面 → 可能是**中隔**或**雙角**；題目已經說要做**中隔切除**，就當中隔\n→ 手術後最可能改善的是**習慣性流產**，不是經痛或經血多"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n- 早期流產的孕婦，約 **5–10%** 有先天子宮異常\n- 檢查：**打水超音波（SIS）、3D 超音波、HSG、子宮鏡**，選一個\n- 其他的 Müllerian 異常常合併**腎臟、泌尿道**異常；**中隔很少**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 中隔切完，**經痛、性交痛、經血過多不會好** → 那要找內膜異位（FC 107 年）\n- 「中隔子宮特別常合併泌尿道異常」→ **錯**（FC 106 年）\n- 「**漿膜下**肌瘤常造成反覆流產」→ **錯**，是**黏膜下**（FC 106 年）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**中隔要不要切？看有沒有反覆流產**\n- **有反覆流產** → ASRM 2026：可以和病人討論後做\n- **只有不孕、沒流產過** → WHO 2025：**不要**常規切\n- 唯一的隨機試驗人數太少（活產 31% 比 35%），還沒有定論；考試仍選「切了改善流產」"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1973–1974、1998"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.11 p.204"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 反覆流產意見書 2026（Fertil Steril 2026;125:1023–41，doi 10.1016/j.fertnstert.2026.03.001）",
+          "pages": "1023–1041"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、H p.476–477；考題 p.479–481"
+        }
+      ]
+    },
+    {
+      "title": "抗磷脂症候群（APS）　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**臨床一項＋抽血一項 = APS**（傳統標準，考試用）\n\n**臨床（有一項就算）**\n- **血栓**：動脈、靜脈、小血管都算\n- **連續 3 次以上** < 10 週流產\n- **1 次以上** ≥ 10 週、外觀正常的胎兒死亡\n- 因嚴重子癲前症或胎盤功能不全，**< 34 週**早產\n\n**抽血（有一項就算，而且隔 12 週要再陽性）**\n- **Lupus anticoagulant**\n- **Anticardiolipin** IgG 或 IgM（中高濃度）\n- **Anti-β2-glycoprotein I** IgG 或 IgM"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼要隔 12 週再驗一次？**\n- 感染或發炎時，抗體會**暫時**升高，過幾週就消失\n- 只驗一次就說是 APS → 她會白白打好幾個月的針\n**為什麼會流產？**\n- 抗體讓胎盤血管**容易凝血**，也直接傷害 trophoblast → 胎盤長不好"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**治療：低劑量 aspirin ＋ heparin**（預防劑量）\n- 只吃 aspirin **不夠**\n- 以前有過血栓 → heparin 要用**治療劑量**\n- 治療後活產率約 **70–90%**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 三次 < 10 週流產，**只驗一次** anticardiolipin 很高 → **還不能診斷**，也不要馬上吃藥；先 12 週後再驗，**同時**查子宮和甲狀腺（FC 107 年）\n- **遺傳性**血栓體質（factor V Leiden、protein C/S）**不用**常規查，除非自己或家人有血栓"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**2023 ACR/EULAR 新標準：改成計分**\n- 臨床和抽血**各要 ≥ 3 分**；更嚴格，主要給**研究**用\n- 所以新標準不能拿來決定要不要治療；考題目前還是用上面的傳統標準"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1973、1985–1986、2005–2007"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.11 p.204–205（Table 11-4）"
+        },
+        {
+          "type": "source",
+          "book": "2023 ACR/EULAR APS 分類標準（Arthritis Rheumatol 2023;75:1687–1702，doi 10.1002/art.42624，經 PubMed 取得，僅讀摘要）",
+          "pages": "1687–1702"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、H p.476；考題 p.481"
+        }
+      ]
+    },
+    {
+      "title": "荷爾蒙：甲狀腺最常考　★ 2 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "問題",
+            "驗什麼",
+            "怎麼治"
+          ],
+          "rows": [
+            [
+              "**甲狀腺低下**",
+              "**TSH**",
+              "**Levothyroxine**"
+            ],
+            [
+              "糖尿病控制不好",
+              "HbA1c",
+              "懷孕**前**就控制好"
+            ],
+            [
+              "高泌乳激素",
+              "Prolactin（有症狀才驗）",
+              "Dopamine agonist"
+            ],
+            [
+              "PCOS、胰島素抗性",
+              "臨床判斷",
+              "減重；metformin 可考慮"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**考試規則：TSH > 4 ＋ 抗甲狀腺抗體陽性 → 補 levothyroxine**\n- 就算 **free T4 正常**（subclinical）也補\n- 補好了再談人工授精或試管"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼懷孕初期特別需要甲狀腺素？**\n- 胎兒的甲狀腺要到第二孕期才夠用，前面**全靠媽媽**\n- 媽媽需求突然增加；有抗體的人甲狀腺**沒有備用電力** → 應付不來"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- TSH 5.87、抗體陽性、free T4 正常、prolactin 15 → **先補甲狀腺素**；prolactin 正常，不用 bromocriptine（FC 106 年）\n- 四個選項比 TSH 和抗體 → 選「**TSH 最高＋抗體陽性**」（FC 110 年）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**只有抗體陽性、TSH 正常 → 不用補（ASRM 2026）**\n- 試驗證明：補了活產率**沒有增加**\n- 所以 ASRM 2026 也**不建議**常規驗甲狀腺抗體，驗 **TSH** 就好\n- **TSH < 4** → 不用治療"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1974、1993、1999"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.11 p.204–205"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 反覆流產意見書 2026（Fertil Steril 2026;125:1023–41，doi 10.1016/j.fertnstert.2026.03.001）",
+          "pages": "1023–1041"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、H p.476；考題 p.479、482"
+        }
+      ]
+    },
+    {
+      "title": "子宮頸閉鎖不全　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**第二孕期、不痛、子宮頸自己打開** → 胎兒掉出來\n- 危險因子：**錐狀切除**、生產裂傷、反覆擴張刮除、先天異常\n- 下一胎：**12–14 週**做**預防性環紮**（FC 選項寫 12–16 週）"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼選 12–14 週？**\n- **太早**：第一孕期本來就容易自然流產，還沒篩完染色體\n- **太晚**：子宮頸已經變軟、打開 → 失敗率高"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-recurrent-loss/w11-3.jpg",
+          "label": "Williams Fig. 11-3　McDonald 環紮",
+          "caption": "從陰道看子宮頸；粗線是縫線。",
+          "explain": "**【怎麼看】**\n1. A、B：線沿著子宮頸**繞一圈**，位置盡量靠近 internal os\n2. C、D：像**束口袋**一樣拉緊，打結\n\n**【考點】**這是**機械性**把子宮頸綁住 → 如果已經破水、感染、宮縮，綁住只會更糟"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "不能環紮",
+            "為什麼"
+          ],
+          "rows": [
+            [
+              "**破水**",
+              "感染會往上跑"
+            ],
+            [
+              "**子宮內感染**",
+              "要趕快生，不是綁住"
+            ],
+            [
+              "出血、**胎盤剝離**",
+              "同上"
+            ],
+            [
+              "已經規則宮縮",
+              "綁了會撕裂子宮頸"
+            ],
+            [
+              "胎兒死亡或無法存活",
+              "沒有意義"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 做過**錐狀切除**是**危險因子**，不是禁忌；高齡、糖尿病也不是禁忌（FC 113 年）\n- 懷孕**前**就做，不是標準時間"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**17-OHPC 針劑不再用**：美國 FDA 在 2023 年撤銷核准。FC 還寫著；現在說的黃體素是**陰道黃體素**（詳見〈早產〉）"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.11 p.205–207（Fig. 11-3）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1998"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、H p.477–478；考題 p.478"
+        }
+      ]
+    },
+    {
+      "title": "該查什麼、不該查什麼、找不到原因怎麼辦",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "**要查**",
+            "**不用常規查**"
+          ],
+          "rows": [
+            [
+              "流產組織的染色體（array）",
+              "遺傳性血栓體質、MTHFR"
+            ],
+            [
+              "子宮腔（SIS、3D 超音波、HSG 或子宮鏡）",
+              "NK cell、細胞激素、HLA"
+            ],
+            [
+              "APS 三種抗體（隔 12 週兩次）",
+              "黴漿菌、尿漿菌培養"
+            ],
+            [
+              "TSH；有危險因子再驗 HbA1c、prolactin",
+              "抗甲狀腺抗體（ASRM 2026）"
+            ],
+            [
+              "父母染色體（流產組織沒驗或顯示不平衡轉位）",
+              "為了黃體不足做內膜切片"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**約 50% 找不到原因**\n- **最重要的治療 = 陪伴＋早期超音波追蹤**\n- 下一胎**自然成功的機會仍有 50–80%**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "3 次流產後，下一胎成功率",
+            ""
+          ],
+          "rows": [
+            [
+              "25 歲",
+              "86%"
+            ],
+            [
+              "30 歲",
+              "80%"
+            ],
+            [
+              "35 歲",
+              "73%"
+            ],
+            [
+              "40 歲以上",
+              "**59%**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "不明原因時，有人會用",
+            "有沒有效"
+          ],
+          "rows": [
+            [
+              "**Aspirin ± heparin**",
+              "**沒效**；沒有 APS 不要打"
+            ],
+            [
+              "**IVIG、intralipid、類固醇**",
+              "**沒效**，還有副作用"
+            ],
+            [
+              "先生的白血球免疫",
+              "沒效，**有害**"
+            ],
+            [
+              "**陰道黃體素**",
+              "整體沒有明顯好處；**懷孕早期有出血**又流過的人，可以考慮"
+            ],
+            [
+              "IVF＋PGT-A",
+              "沒有證明能增加活產"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**FC 和新指引不一樣的地方**\n- FC：不明原因「目前 **IVIG** 有較多實證」→ **ASRM 2026：IVIG 無效，不建議**\n- FC：血栓因素要查 protein S/C → **ASRM 2026：不建議**常規查\n- FC：可考慮驗**精子 DNA 斷裂** → ASRM 2026：不明原因時**可以**驗，但沒有證明能改善結果"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼很多「偏方」看起來有效？**\n- 反覆流產的人，**什麼都不做**，下一胎也多半會成功\n- 沒有對照組，就會以為是那個藥的功勞"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1989–1995、2000–2008"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.11 p.204（Table 11-3）"
+        },
+        {
+          "type": "source",
+          "book": "ASRM 反覆流產意見書 2026（Fertil Steril 2026;125:1023–41，doi 10.1016/j.fertnstert.2026.03.001）",
+          "pages": "1023–1041"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、H p.475–477"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 107 年）：30 歲，三次 < 10 週流產。唯一驗過一次：anticardiolipin IgG 很高，其他抗體陰性。哪個建議最不適合？",
+          "text": "1. 三次 < 10 週 → 符合 APS 的**臨床**條件\n2. 抗體陽性，但**只驗一次** → 抽血條件**還沒過**\n3. 所以「告訴她是 APS，馬上吃 aspirin」→ **不適合**\n4. 該做的：**12 週後再驗**\n5. 等的時候別閒著：查**子宮**（超音波、HSG）和**甲狀腺**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 106 年）：35 歲，流產 3 次。FSH 5.4、LH 3.0、TSH 5.87、PRL 15，抗甲狀腺抗體陽性，free T4 正常。先做什麼？",
+          "text": "1. FSH 5.4 → 庫存還好；PRL 15 → 正常 → bromocriptine 不用\n2. **TSH 5.87** 偏高＋fT4 正常 → **subclinical hypothyroidism**\n3. 加上抗體陽性 → 懷孕後更撐不住\n4. IUI 和試管都是「讓她懷孕」→ 但她的問題是**留不住**\n5. → 先補 **levothyroxine**"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：29 歲。第一胎 11 週心跳停止，第二胎 20 週沒有痛就掉出來，第三胎 21 週也一樣。兩年前做過錐狀切除",
+          "text": "1. 三次流產，但**型態不同** → 不要全部用一個原因解釋\n2. 11 週那次 → 最可能是**胚胎染色體**，運氣\n3. 20、21 週、**不痛** → **子宮頸閉鎖不全**；線索：**錐狀切除**\n4. APS 也會在 10 週後胎死腹中 → 差別：APS 是**先死再掉**，她是**活著掉出來**\n5. 下一胎：**12–14 週環紮**；做之前確認胎兒正常、沒有感染、沒有破水\n6. 陷阱：不要因為「流產三次」就只開 heparin"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.33 p.1985、1998"
+        },
+        {
+          "type": "source",
+          "book": "Williams Obstetrics 26e",
+          "pages": "Ch.11 p.205–206"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "考題 p.481–482"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下第三篇甲 H 原頁影像核對，共 8 題；題號為本篇重編。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "染色體（§染色體：父母的平衡轉位）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：30 歲女性，已有連續 4 次懷孕都在第一孕期就自然流產，醫師建議做夫妻的染色體檢查，結果夫妻中一方有異常，最有可能的異常是：（A trisomy 18 B balanced translocation C Turner syndrome D Klinefelter syndrome）（FC 108 年）",
+          "text": "**答：(B)。** 本人正常，但配子會不平衡。"
+        },
+        {
+          "type": "heading",
+          "text": "子宮（§子宮：中隔最重要）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：於早期懷孕發生流產的孕婦，約有多少比率會有先天性子宮異常？（A 1～5% B 5～10% C 20～30% D 35～40%）（FC 112 年）",
+          "text": "**答：(B)。** 5–10%。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：28 歲 G3P0 的女性，因長期為經痛、經血過多（heavy menstrual bleeding）和性交疼痛所困擾，自述前三次懷孕都在 12 週內就自然流產，子宮輸卵管攝影（hysterosalpingography）影像如圖所示。建議接受子宮鏡（hysteroscope）中膈切除手術，下列何者是手術後最可能改善的情況？（A 經痛 B 經血過多 C 習慣性流產 D 性交疼痛）（FC 107 年）",
+          "text": "**答：(C)。** 中隔只和流產有關。"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-recurrent-loss/fc-107-q-hsg.png",
+          "label": "第 3 題附圖（FC 原圖）",
+          "caption": "白色是顯影劑。",
+          "explain": "**【怎麼看】**子宮腔分成兩條，在下面**合在一起** → 題目說做中隔切除 = 中隔子宮。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：有關評估子宮異常造成習慣性流產的敘述，下列何者正確？（A 中膈子宮（septate uterus）為最常見與習慣性流產有關的先天性穆勒氏管異常 B 穆勒氏管異常常伴隨泌尿道異常，特別是婦女有中膈子宮異常時 C 漿膜下（subserous）子宮肌瘤，常與習慣性流產有關 D Kallmann's syndrome 造成的子宮內病變，與習慣性流產有關）（FC 106 年）",
+          "text": "**答：(A)。** 是黏膜下肌瘤；Kallmann 是下視丘問題。"
+        },
+        {
+          "type": "heading",
+          "text": "APS（§抗磷脂症候群）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：30 歲 G3P0A3 的女性，因為三次小於 10 週的習慣性流產，和丈夫一同前來求診。她之前做過唯一一次的檢查是自體抗體：lupus anticoagulant 陰性，anti-β2-glycoprotein 1 Ab 陰性，anticardiolipin IgG high positive。這對夫妻想知道習慣性流產的原因。下列何項建議最不適合？（A 告知太太有抗磷脂質症候群（antiphospholipid syndrome），應立即開始服用 aspirin B 安排經陰道超音波、子宮輸卵管攝影或子宮腔鏡 C 抽血檢查甲狀腺功能 D 12 週後再追蹤一次自體抗體濃度）（FC 107 年）",
+          "text": "**答：(A)。** 要隔 12 週兩次陽性才算。"
+        },
+        {
+          "type": "heading",
+          "text": "荷爾蒙（§荷爾蒙：甲狀腺最常考）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：29 歲有甲狀腺低下合併習慣性流產的不孕症婦女，接受不孕症治療後目前妊娠 5 週，下列何種狀況，在懷孕初期最須要考慮補充甲狀腺素？（A 甲狀腺刺激激素（TSH）4.5 mIU/L 以及抗甲狀腺抗體陽性 B 甲狀腺刺激激素（TSH）2.0 mIU/L 以及抗甲狀腺抗體陽性 C 甲狀腺刺激激素（TSH）4.5 mIU/L 以及抗甲狀腺抗體陰性 D 甲狀腺刺激激素（TSH）2.0 mIU/L 以及抗甲狀腺抗體陰性）（FC 110 年）",
+          "text": "**答：(A)。** TSH 高＋抗體陽性。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：35 歲習慣性流產女性 G3P0SA3，因為不孕症合併月經異常至門診求診，月經週期第 3 天賀爾蒙指數濾泡刺激激素（FSH）5.4 IU/L，黃體化激素（LH）3.0 IU/L，甲狀腺刺激激素（TSH）5.87 mIU/L 以及泌乳激素（PRL）15 ng/mL，其他檢查包括抗甲狀腺抗體陽性以及甲狀腺素 free T4 正常。下列何者是首先建議的治療方法？（A 人工授精（IUI） B 試管嬰兒（IVF）合併植入前胚胎鑑定 C 甲狀腺素 levothyroxine 治療 D Bromocriptine 減少泌乳激素合成）（FC 106 年）",
+          "text": "**答：(C)。** Subclinical hypothyroidism＋抗體陽性。"
+        },
+        {
+          "type": "heading",
+          "text": "子宮頸閉鎖不全（§子宮頸閉鎖不全）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：28 歲女性到門診作孕前諮商，她於一年前第一次懷孕，卻在妊娠 18 週時出現子宮頸閉鎖不全進而發生流產，她想瞭解預防性子宮頸環紮術，下列何者為這位女性接受預防性子宮頸環紮術的理想時間點以及施行預防性子宮頸環紮術的禁忌症？（A 子宮頸一開始無痛性擴張時／之前接受過子宮頸圓錐狀切除手術 B 受孕之前／母親有糖尿病 C 於妊娠 6～12 週／高齡產婦 D 於妊娠 12～16 週／早期破水）（FC 113 年）",
+          "text": "**答：(D)。** 兩個都對的只有 D。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "流產幾次開始查",
+              "**2 次**"
+            ],
+            [
+              "第一孕期單次流產",
+              "胚胎**染色體數目**異常"
+            ],
+            [
+              "夫妻一方染色體異常",
+              "**Balanced translocation**"
+            ],
+            [
+              "最有關的子宮畸形",
+              "**中隔** → 子宮鏡切除"
+            ],
+            [
+              "有關的肌瘤",
+              "**黏膜下**，不是漿膜下"
+            ],
+            [
+              "APS 抽血",
+              "三種抗體，**隔 12 週**兩次陽性"
+            ],
+            [
+              "APS 治療",
+              "**Aspirin＋heparin**"
+            ],
+            [
+              "TSH > 4＋抗體陽性",
+              "**Levothyroxine**"
+            ],
+            [
+              "只有抗體陽性、TSH 正常",
+              "不用補"
+            ],
+            [
+              "第二孕期、不痛",
+              "**子宮頸閉鎖不全** → 12–14 週環紮"
+            ],
+            [
+              "破水、感染、出血、宮縮",
+              "**不能**環紮"
+            ],
+            [
+              "找不到原因",
+              "**陪伴＋追蹤**；下一胎多半成功"
+            ],
+            [
+              "IVIG、沒有 APS 卻打 heparin",
+              "**沒效**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
