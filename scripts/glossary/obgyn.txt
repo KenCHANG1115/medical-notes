@@ -1,0 +1,420 @@
+# dept: 婦產科
+# 縮寫（同義寫法用逗號） | 英文全名 | 中文 | 補充一句（可省略）
+# 某一篇意思不同：縮寫 @筆記id | …
+# 一整類寫法：/正規式/ | …
+# 最後一段 skip: 不收的字（一定知道的、出處代號、人名、題目裡的選項）
+
+/G\d+P\d+(?:(?:SA|AA|A)\d+)*/ | Gravida, Para, Abortus | 懷孕史代碼 | G 懷孕幾次、P 生過幾次、SA 自然流產、AA 人工流產、A 流產
+5-FU | 5-Fluorouracil | 氟尿嘧啶 | 化療藥
+17-OHP | 17-Hydroxyprogesterone | 17-羥基黃體素 | 升高要想到先天性腎上腺增生（CAH）
+17-OHPC | 17α-Hydroxyprogesterone caproate | 己酸羥孕酮 | 以前用來預防早產的針劑（Makena），美國已撤銷核准
+21-OH | 21-Hydroxylase | 21-羥化酶
+AA | Arterioarterial (anastomosis) | 動脈接動脈的血管吻合
+VV | Venovenous (anastomosis) | 靜脈接靜脈的血管吻合
+AAP | American Academy of Pediatrics | 美國兒科醫學會
+ABC | Airway, Breathing, Circulation | 呼吸道、呼吸、循環
+AC | Abdominal circumference | 胎兒腹圍
+ACEI | Angiotensin-converting enzyme inhibitor | 血管收縮素轉化酶抑制劑 | 降壓藥，字尾 -pril；懷孕不能用
+ACOG | American College of Obstetricians and Gynecologists | 美國婦產科醫學會
+ACR | American College of Radiology | 美國放射學會
+ACR/EULAR | American College of Rheumatology / European Alliance of Associations for Rheumatology | 美國風濕病學會／歐洲風濕病學聯盟
+ACTH | Adrenocorticotropic hormone | 促腎上腺皮質激素
+ADA | American Diabetes Association | 美國糖尿病學會
+AE-PCOS | Androgen Excess and PCOS Society | 雄性素過多與多囊性卵巢學會
+AEDF | Absent end-diastolic flow | 臍動脈舒張末期沒有血流
+AFC | Antral follicle count | 竇狀濾泡數 | 用超音波數，評估卵巢庫存
+AFE | Amniotic fluid embolism | 羊水栓塞
+AFI | Amniotic fluid index | 羊水指數 | 四個象限最深水池相加
+AFLP | Acute fatty liver of pregnancy | 妊娠急性脂肪肝
+AFP | Alpha-fetoprotein | 甲型胎兒蛋白
+AGC | Atypical glandular cells | 非典型腺細胞
+AHA | American Heart Association | 美國心臟協會
+AIS | Androgen insensitivity syndrome | 雄性素不敏感症候群 | 46,XY，有乳房、沒有子宮、陰毛少
+AIS @gyn-hpv-cin | Adenocarcinoma in situ | 子宮頸原位腺癌
+AJCC | American Joint Committee on Cancer | 美國癌症聯合委員會 | 訂 TNM 分期的組織
+ALP | Alkaline phosphatase | 鹼性磷酸酶
+ALT, GPT | Alanine aminotransferase | 丙胺酸轉胺酶 | 肝功能指數，舊名 GPT
+AST, GOT | Aspartate aminotransferase | 天門冬胺酸轉胺酶 | 肝功能指數，舊名 GOT
+ALTS | ASCUS-LSIL Triage Study | 抹片 ASC-US／LSIL 分流試驗 | 試驗名稱
+AMH | Anti-Müllerian hormone | 抗穆勒氏管激素 | 睪丸做的讓子宮、輸卵管退化；成年女性用來看卵巢庫存
+AML | Acute myeloid leukemia | 急性骨髓性白血病
+APS | Antiphospholipid syndrome | 抗磷脂抗體症候群
+ARB | Angiotensin receptor blocker | 血管收縮素受體阻斷劑 | 降壓藥，字尾 -sartan；懷孕不能用
+ARDS | Acute respiratory distress syndrome | 急性呼吸窘迫症候群
+ART | Assisted reproductive technology | 人工生殖技術
+ASC | Atypical squamous cells | 非典型鱗狀細胞
+ASC-H | Atypical squamous cells, cannot exclude HSIL | 非典型鱗狀細胞，不能排除高度病變
+ASC-US | Atypical squamous cells of undetermined significance | 意義未明的非典型鱗狀細胞
+ASCCP | American Society for Colposcopy and Cervical Pathology | 美國陰道鏡暨子宮頸病理學會 | 訂抹片異常處理指引的學會
+ASCO | American Society of Clinical Oncology | 美國臨床腫瘤學會
+ASRM | American Society for Reproductive Medicine | 美國生殖醫學會
+ATFP | Arcus tendineus fasciae pelvis | 骨盆筋膜腱弓 | 陰道側壁掛在這條線上
+ATLA | Arcus tendineus levator ani | 提肛肌腱弓 | 提肛肌從這條線長出來
+AUA/SUFU | American Urological Association / Society of Urodynamics, Female Pelvic Medicine & Urogenital Reconstruction | 美國泌尿科醫學會／尿動力與女性骨盆重建學會
+AUB | Abnormal uterine bleeding | 不正常子宮出血
+AV | Arteriovenous | 動脈接靜脈的
+Act-D | Actinomycin D | 放線菌素 D | 化療藥
+BBT | Basal body temperature | 基礎體溫 | 排卵後因黃體素而上升
+BEP | Bleomycin, etoposide, cisplatin | 惡性生殖細胞瘤的化療組合 | P 是 cisplatin（商品名 Platinol）
+BPD | Biparietal diameter | 胎兒頭骨雙頂徑
+BPP | Biophysical profile | 胎兒生理評估 | NST ＋ 超音波四項，滿分 10 分
+BRAF | B-Raf proto-oncogene | 致癌基因 BRAF
+KRAS | Kirsten rat sarcoma viral oncogene | 致癌基因 KRAS
+BRCA | Breast cancer susceptibility gene | 乳癌易感基因 | 修補 DNA 雙股斷裂；突變會增加乳癌、卵巢癌
+BRCA1 | Breast cancer gene 1 | 乳癌易感基因 1 | 卵巢癌風險比 BRCA2 高
+BRCA2 | Breast cancer gene 2 | 乳癌易感基因 2
+BUN | Blood urea nitrogen | 血中尿素氮
+BV | Bacterial vaginosis | 細菌性陰道炎
+CA-125, CA125, CA 125 | Cancer antigen 125 | 癌抗原 125 | 上皮性卵巢癌的標記；月經、內膜異位、發炎也會升高
+CA19-9, CA 19-9, CA-199 | Carbohydrate antigen 19-9 | 醣類抗原 19-9
+CAH | Congenital adrenal hyperplasia | 先天性腎上腺增生
+CAIS | Complete androgen insensitivity syndrome | 完全型雄性素不敏感症候群
+PAIS | Partial androgen insensitivity syndrome | 部分型雄性素不敏感症候群
+CBAVD | Congenital bilateral absence of the vas deferens | 先天性兩側輸精管缺失
+CCAM | Congenital cystic adenomatoid malformation | 先天性肺囊狀腺瘤樣畸形
+CCCT | Clomiphene citrate challenge test | clomiphene 刺激試驗 | 舊的卵巢庫存檢查
+CCRT | Concurrent chemoradiotherapy | 同步化學放射治療
+CDC | Centers for Disease Control and Prevention | 美國疾病管制與預防中心
+CEA | Carcinoembryonic antigen | 癌胚抗原
+CFTR | Cystic fibrosis transmembrane conductance regulator | 囊狀纖維化跨膜傳導調節蛋白 | 氯離子通道
+CFU | Colony-forming unit | 菌落形成單位
+CGG | Cytosine-guanine-guanine | CGG 三核苷酸重複
+CHAP | Chronic Hypertension and Pregnancy | 慢性高血壓孕婦的治療試驗 | 試驗名稱
+CHMP | Committee for Medicinal Products for Human Use | 歐洲藥品管理局的人用藥品委員會
+CIN | Cervical intraepithelial neoplasia | 子宮頸上皮內瘤變 | 1、2、3 級看不正常細胞占上皮多厚
+CIS | Carcinoma in situ | 原位癌
+CMA | Chromosomal microarray analysis | 染色體微陣列分析 | 能找到核型看不到的微小缺失、重複
+CMV | Cytomegalovirus | 巨細胞病毒
+COEIN | Coagulopathy, Ovulatory dysfunction, Endometrial, Iatrogenic, Not otherwise classified | 凝血異常、排卵異常、內膜本身、醫療造成、未分類 | 子宮出血的非結構性原因
+PALM | Polyp, Adenomyosis, Leiomyoma, Malignancy and hyperplasia | 息肉、肌腺症、肌瘤、惡性與增生 | 子宮出血的結構性原因
+PALM-COEIN | PALM (structural causes) – COEIN (nonstructural causes) | 不正常子宮出血的病因分類 | PALM 看得到的結構問題；COEIN 看不到的功能問題
+CPAP | Continuous positive airway pressure | 持續性正壓呼吸
+CPR | Cardiopulmonary resuscitation | 心肺復甦術
+CPR @ob-fetal-monitoring | Cerebroplacental ratio | 腦胎盤血流比 | 中大腦動脈 PI ÷ 臍動脈 PI；變低代表血流優先送到腦
+CRH | Corticotropin-releasing hormone | 促腎上腺皮質激素釋放激素
+CRL | Crown-rump length | 頭臀長 | 第一孕期估週數最準
+CRP | C-reactive protein | C 反應蛋白
+CSF | Cerebrospinal fluid | 腦脊髓液
+CST | Contraction stress test | 宮縮壓力試驗 | 看宮縮時胎心音有沒有晚期減速
+OCT | Oxytocin challenge test | 催產素激發試驗 | 用 oxytocin 引起宮縮的 CST
+CTA | Computed tomography angiography | 電腦斷層血管攝影
+CVS | Chorionic villus sampling | 絨毛膜取樣
+CXR | Chest X-ray | 胸部 X 光
+CYP17 | Cytochrome P450 17α-hydroxylase | 17α-羥化酶 | 胎盤沒有這個酵素，要靠胎兒腎上腺
+CYP21 | Cytochrome P450 21-hydroxylase | 21-羥化酶 | 缺乏是 CAH 最常見的原因
+D5S | 5% Dextrose in saline | 含 5% 葡萄糖的食鹽水
+D&C | Dilation and curettage | 子宮頸擴張與刮除術
+D&E | Dilation and evacuation | 子宮頸擴張與內容物取出術 | 第二孕期用
+DCDA | Dichorionic diamniotic | 雙絨毛膜、雙羊膜（雙胞胎）
+MCDA | Monochorionic diamniotic | 單絨毛膜、雙羊膜（雙胞胎） | 會發生雙胞胎輸血症候群
+MCMA | Monochorionic monoamniotic | 單絨毛膜、單羊膜（雙胞胎） | 最怕臍帶互相纏繞
+DDAVP | Desmopressin (1-deamino-8-D-arginine vasopressin) | 去氨加壓素 | 讓尿變少，用在夜尿
+DES | Diethylstilbestrol | 己烯雌酚 | 早年用的合成雌激素；女兒易有陰道亮細胞癌
+DHEAS, DHEA-S | Dehydroepiandrosterone sulfate | 硫酸脫氫表雄酮 | 幾乎都來自腎上腺
+DHT | Dihydrotestosterone | 二氫睪固酮 | 讓男性外生殖器成形
+DIAPPERS | Delirium, Infection, Atrophic vaginitis, Pharmaceuticals, Psychological, Excess urine, Restricted mobility, Stool impaction | 暫時性尿失禁的可逆原因口訣 | 譫妄、感染、萎縮、藥物、心理、尿多、行動不便、便祕
+DIC | Disseminated intravascular coagulation | 瀰漫性血管內凝血
+DM | Diabetes mellitus | 糖尿病
+DMPA | Depot medroxyprogesterone acetate | 長效黃體素避孕針 | 三個月打一次
+DOC | 11-Deoxycorticosterone | 11-去氧皮質固酮 | 有留鈉作用，堆積會高血壓、低血鉀
+DSD | Differences (disorders) of sex development | 性發展差異
+DSM-5 | Diagnostic and Statistical Manual of Mental Disorders, 5th edition | 精神疾病診斷與統計手冊第五版
+DUB | Dysfunctional uterine bleeding | 功能不良性子宮出血 | 舊名，現在改用 AUB
+DV | Ductus venosus | 胎兒靜脈導管
+DVP | Deepest vertical pocket | 最深羊水池的垂直深度
+DVT | Deep vein thrombosis | 深部靜脈栓塞
+E2 | Estradiol | 雌二醇 | 停經前最主要的雌激素
+E2 @ob-hemorrhage | Prostaglandin E2 | 前列腺素 E2 | 藥名 dinoprostone；misoprostol 是 E1，不是 E2
+E2 @gyn-hpv-cin | HPV early protein 2 | HPV 早期蛋白 E2 | 平常壓住 E6、E7；病毒嵌入宿主時常被打斷
+E6 | HPV early protein 6 | HPV 早期蛋白 E6 | 讓 p53 被分解
+E7 | HPV early protein 7 | HPV 早期蛋白 E7 | 抑制 Rb
+ECC | Endocervical curettage | 子宮頸管搔刮術 | 刮取子宮頸管內的組織，檢查陰道鏡看不到的地方；孕婦禁做
+ECV | External cephalic version | 胎頭外轉術 | 隔著肚皮把臀位轉成頭位
+EFI | Endometriosis Fertility Index | 內膜異位生育指數 | 預測手術後自然懷孕的機會
+EIC | Endometrial intraepithelial carcinoma | 子宮內膜上皮內癌 | 漿液性內膜癌的前身
+EIN | Endometrial intraepithelial neoplasia | 子宮內膜上皮內瘤變 | 相當於有 atypia 的增生
+LBW | Low birth weight | 低出生體重 | < 2,500 g
+VLBW | Very low birth weight | 極低出生體重 | < 1,500 g
+ELBW | Extremely low birth weight | 超低出生體重 | < 1,000 g
+ELISA | Enzyme-linked immunosorbent assay | 酵素免疫分析法
+EMA | European Medicines Agency | 歐洲藥品管理局
+EMA-CO | Etoposide, methotrexate, actinomycin D, cyclophosphamide, vincristine (Oncovin) | 高風險滋養層腫瘤的化療組合
+EPDS | Edinburgh Postnatal Depression Scale | 愛丁堡產後憂鬱量表
+ER | Estrogen receptor | 雌激素受體
+PR | Progesterone receptor | 黃體素受體
+ER/PR | Estrogen receptor / progesterone receptor | 雌激素受體／黃體素受體
+FRC | Functional residual capacity | 功能性肺餘容量 | 平靜吐氣後肺裡剩的氣
+ERV | Expiratory reserve volume | 吐氣儲備容積
+RV | Residual volume | 肺餘容積
+TLC | Total lung capacity | 肺總量
+VT | Tidal volume | 潮氣容積 | 平靜呼吸一次的量
+FEV₁ | Forced expiratory volume in 1 second | 第一秒用力吐氣量
+ESHRE | European Society of Human Reproduction and Embryology | 歐洲人類生殖與胚胎學會
+ESR | Erythrocyte sedimentation rate | 紅血球沉降速率
+ESS | Endometrial stromal sarcoma | 子宮內膜間質肉瘤
+EST | Endodermal sinus tumor | 內胚竇瘤 | 就是 yolk sac tumor，標記 AFP
+ETT | Epithelioid trophoblastic tumor | 類上皮滋養層腫瘤 | 對化療反應差，要切子宮
+PSTT | Placental site trophoblastic tumor | 胎盤部位滋養層腫瘤 | 對化療反應差，要切子宮
+FETO | Fetoscopic endoluminal tracheal occlusion | 胎兒鏡氣管阻塞術 | 用在嚴重的先天性橫膈疝氣
+FGR | Fetal growth restriction | 胎兒生長遲滯
+IUGR | Intrauterine growth restriction | 子宮內生長遲滯 | FGR 的舊名
+FHA | Functional hypothalamic amenorrhea | 功能性下視丘性無月經
+FIGO | International Federation of Gynecology and Obstetrics (Fédération Internationale de Gynécologie et d'Obstétrique) | 國際婦產科聯盟 | 婦癌分期用它的版本
+FL | Femur length | 胎兒股骨長
+FM | Fetal movement | 胎動
+FMR1, FMR | Fragile X messenger ribonucleoprotein 1 | X 染色體脆折症基因 | 舊全名是 fragile X mental retardation 1
+FORT-T | Forty and Over Treatment Trial | 38–42 歲不孕症治療試驗 | 試驗名稱
+FOXL2 | Forkhead box L2 | 基因 FOXL2 | 成人型顆粒細胞瘤的特徵突變
+FSH | Follicle-stimulating hormone | 濾泡刺激激素
+FXAS | Fragile X-associated tremor/ataxia syndrome | X 染色體脆折相關顫抖／共濟失調症候群 | 前突變的人老了可能發生；一般縮寫是 FXTAS
+GAG | Glycosaminoglycan | 葡萄糖胺聚醣 | 膀胱內面的保護層
+GBS | Group B Streptococcus | 乙型鏈球菌
+GCT | Glucose challenge test | 葡萄糖耐量篩檢（50 g） | 不用空腹
+OGTT | Oral glucose tolerance test | 口服葡萄糖耐量試驗
+GDM | Gestational diabetes mellitus | 妊娠糖尿病
+GFR | Glomerular filtration rate | 腎絲球過濾率
+GIFT | Gamete intrafallopian transfer | 禮物嬰兒：精卵輸卵管植入術 | 在體內受精
+GOG | Gynecologic Oncology Group | 美國婦癌研究團隊 | 後面的數字是試驗編號
+GROINSS-V | Groningen International Study on Sentinel Nodes in Vulvar Cancer | 外陰癌前哨淋巴結國際研究 | 試驗名稱
+GSM | Genitourinary syndrome of menopause | 更年期泌尿生殖症候群
+GTD | Gestational trophoblastic disease | 妊娠滋養層疾病 | 包含葡萄胎和惡性的 GTN
+GTN | Gestational trophoblastic neoplasia | 妊娠滋養層腫瘤 | 需要化療的惡性那一群
+GTT | Gestational trophoblastic tumor | 妊娠滋養層腫瘤（舊名）
+GVBD | Germinal vesicle breakdown | 胚泡（卵核）崩解 | 代表第一次減數分裂重新啟動
+GnRH | Gonadotropin-releasing hormone | 性腺激素釋放激素
+GnRHa | Gonadotropin-releasing hormone analogue | 性腺激素釋放激素類似物
+HAPO | Hyperglycemia and Adverse Pregnancy Outcome | 高血糖與不良懷孕結果研究 | 研究名稱
+HBIG | Hepatitis B immune globulin | B 型肝炎免疫球蛋白
+HBV | Hepatitis B virus | B 型肝炎病毒
+HBeAg | Hepatitis B e antigen | B 型肝炎 e 抗原 | 陽性代表病毒量多、傳染力強
+HBsAg | Hepatitis B surface antigen | B 型肝炎表面抗原 | 陽性代表帶有病毒
+HC | Head circumference | 胎兒頭圍
+HE4 | Human epididymis protein 4 | 人類副睪蛋白 4 | 卵巢癌標記
+EL @ob-hypertension | Elevated liver enzymes | 肝指數上升 | HELLP 中間的 EL
+LP @ob-hypertension | Low platelets | 血小板低下 | HELLP 最後的 LP
+HELLP | Hemolysis, Elevated Liver enzymes, Low Platelets | 溶血、肝指數上升、血小板低下症候群
+HER2 | Human epidermal growth factor receptor 2 | 人類表皮生長因子受體 2
+HIFU | High-intensity focused ultrasound | 高強度聚焦超音波（海扶刀）
+HIPEC | Hyperthermic intraperitoneal chemotherapy | 腹腔溫熱化療
+HLA | Human leukocyte antigen | 人類白血球抗原
+HLA-G | Human leukocyte antigen G | 人類白血球抗原 G | 絨毛外滋養層用它讓 NK 細胞不攻擊
+HPF | High-power field | 高倍視野
+HPV | Human papillomavirus | 人類乳突病毒
+HRD | Homologous recombination deficiency | 同源重組修復缺失 | DNA 修補能力差，對 PARP 抑制劑較有效
+HRT | Hormone replacement therapy | 荷爾蒙補充療法
+MHT | Menopausal hormone therapy | 更年期荷爾蒙治療
+HSG | Hysterosalpingography | 子宮輸卵管攝影
+HSIL | High-grade squamous intraepithelial lesion | 高度鱗狀上皮內病變 | 大致對應 CIN 2、3
+LSIL | Low-grade squamous intraepithelial lesion | 低度鱗狀上皮內病變 | 大致對應 CIN 1
+HSV | Herpes simplex virus | 單純疱疹病毒
+HSV-2 | Herpes simplex virus type 2 | 第二型單純疱疹病毒
+HTLV | Human T-cell lymphotropic virus | 人類嗜 T 淋巴球病毒
+HUS | Hemolytic uremic syndrome | 溶血性尿毒症候群
+TTP | Thrombotic thrombocytopenic purpura | 血栓性血小板低下紫斑症
+Hb | Hemoglobin | 血紅素
+HbA | Adult hemoglobin | 成人血紅素（α2β2）
+HbA₂ | Hemoglobin A2 | 血紅素 A2（α2δ2） | β 型地中海貧血帶因者會升高
+HbF | Fetal hemoglobin | 胎兒血紅素（α2γ2）
+HbA1c, HbA1C | Glycated hemoglobin | 糖化血色素
+Hct | Hematocrit | 血比容
+H&E | Hematoxylin and eosin | 蘇木素－伊紅染色
+HyCoSy | Hysterosalpingo-contrast sonography | 輸卵管顯影超音波
+ICG | Indocyanine green | 靛氰綠 | 螢光染劑，用來找前哨淋巴結
+ICP | Intrahepatic cholestasis of pregnancy | 妊娠肝內膽汁淤積
+ICSI | Intracytoplasmic sperm injection | 單一精蟲顯微注射
+IGFBP-1 | Insulin-like growth factor-binding protein 1 | 類胰島素生長因子結合蛋白 1 | 陰道驗到代表可能破水
+PAMG-1 | Placental alpha-microglobulin-1 | 胎盤 α 微球蛋白 1 | 陰道驗到代表可能破水
+IP | Infundibulopelvic (ligament) | 骨盆漏斗韌帶 | 卵巢動靜脈走在裡面
+IPC | Intermittent pneumatic compression | 間歇性充氣壓迫
+ISD | Intrinsic sphincter deficiency | 內因性尿道括約肌無力
+IUD | Intrauterine device | 子宮內避孕器
+IUI | Intrauterine insemination | 子宮腔內人工授精
+IVF | In vitro fertilization | 體外受精（試管嬰兒）
+IVIG | Intravenous immunoglobulin | 靜脈注射免疫球蛋白
+IVP | Intravenous pyelography | 靜脈腎盂攝影
+IgA | Immunoglobulin A | 免疫球蛋白 A
+IgG | Immunoglobulin G | 免疫球蛋白 G | 唯一能大量通過胎盤的抗體
+IgM | Immunoglobulin M | 免疫球蛋白 M | 分子大，過不了胎盤
+K-B | Kleihauer-Betke (test) | 胎兒紅血球酸洗脫試驗 | 看媽媽血裡有多少胎兒紅血球
+KNDy | Kisspeptin, neurokinin B, dynorphin | 下視丘 KNDy 神經元 | 和熱潮紅有關
+NK3 | Neurokinin 3 (receptor) | 神經激肽 3 受體 | 拮抗劑用來治熱潮紅
+KOH | Potassium hydroxide | 氫氧化鉀 | 滴在分泌物上找念珠菌、聞胺臭味
+KUB | Kidneys, ureters, bladder | 腎臟、輸尿管、膀胱 X 光（腹部平片）
+L/S | Lecithin/sphingomyelin ratio | 卵磷脂／鞘磷脂比值 | 羊水裡驗，看胎兒肺成熟度
+PG | Phosphatidylglycerol | 磷脂醯甘油 | 羊水裡出現代表胎兒肺較成熟
+LACC | Laparoscopic Approach to Cervical Cancer | 子宮頸癌微創與開腹手術比較試驗 | 試驗名稱
+LDH | Lactate dehydrogenase | 乳酸脫氫酶
+LDL | Low-density lipoprotein | 低密度脂蛋白
+LEEP | Loop electrosurgical excision procedure | 子宮頸電圈環切術
+LGV | Lymphogranuloma venereum | 花柳性淋巴肉芽腫 | 披衣菌 L1–L3 型
+LH | Luteinizing hormone | 黃體成長激素
+LH/FSH | Luteinizing hormone / follicle-stimulating hormone ratio | LH 與 FSH 的比值
+LION | Lymphadenectomy in Ovarian Neoplasms | 卵巢癌淋巴結廓清試驗 | 試驗名稱
+LMP | Last menstrual period | 最後一次月經（第一天）
+LMS | Leiomyosarcoma | 平滑肌肉瘤
+LMWH | Low-molecular-weight heparin | 低分子量肝素
+LNG | Levonorgestrel | 左炔諾孕酮 | 合成黃體素
+LNG-IUD | Levonorgestrel-releasing intrauterine device | 含黃體素的子宮內避孕器 | 例如 Mirena
+LNG-IUS | Levonorgestrel-releasing intrauterine system | 含黃體素的子宮內投藥系統 | 例如 Mirena
+LOA | Left occiput anterior | 左枕前位
+LOP | Left occiput posterior | 左枕後位
+ROA | Right occiput anterior | 右枕前位
+ROP | Right occiput posterior | 右枕後位
+ROT | Right occiput transverse | 右枕橫位
+LPP | Leak point pressure | 漏尿點壓力 | 越低代表括約肌越無力
+MUCP | Maximum urethral closure pressure | 最大尿道閉合壓 | 越低代表括約肌越無力
+LR | Lactated Ringer's (solution) | 乳酸林格氏液
+LV | Lateral ventricle | 側腦室
+LVSI | Lymphovascular space invasion | 淋巴血管間隙侵犯
+MAP | Mean arterial pressure | 平均動脈壓
+MCA | Middle cerebral artery | 中大腦動脈 | 胎兒流速變快代表貧血
+MCH | Mean corpuscular hemoglobin | 平均紅血球血紅素量
+MCV | Mean corpuscular volume | 平均紅血球體積
+MVC | Mean corpuscular volume | 平均紅血球體積 | 原圖把 MCV 印成 MVC
+MDS | Myelodysplastic syndrome | 骨髓造血不良症候群
+MEC | Medical Eligibility Criteria for Contraceptive Use | 避孕方法醫療適用標準 | 1 可以用 → 4 絕對不能用
+MESA | Microsurgical epididymal sperm aspiration | 顯微副睪取精術
+TESE | Testicular sperm extraction | 睪丸取精術
+MMR | Mismatch repair | DNA 錯配修復 | 壞掉要想到 Lynch syndrome
+MMR @ob-prenatal-care | Measles, mumps, rubella (vaccine) | 麻疹、腮腺炎、德國麻疹疫苗 | 活疫苗，懷孕不能打
+MMRd, dMMR | Mismatch repair deficient | 錯配修復缺失
+pMMR | Mismatch repair proficient | 錯配修復正常
+MSI | Microsatellite instability | 微衛星不穩定 | 錯配修復壞掉的結果
+MPA | Medroxyprogesterone acetate | 醋酸甲羥孕酮 | 合成黃體素
+MRKH | Mayer-Rokitansky-Küster-Hauser (syndrome) | 先天性子宮陰道發育不全 | 46,XX，卵巢正常、有陰毛
+MRSA | Methicillin-resistant Staphylococcus aureus | 抗藥性金黃色葡萄球菌
+MTHFR | Methylenetetrahydrofolate reductase | 亞甲基四氫葉酸還原酶
+MTX | Methotrexate | 甲胺蝶呤 | 葉酸拮抗劑，用在外孕和滋養層腫瘤
+MgSO4 | Magnesium sulfate | 硫酸鎂 | 預防和治療子癇症
+MoM | Multiple of the median | 中位數倍數 | 和同週數的中位數相比是幾倍
+NAAT | Nucleic acid amplification test | 核酸擴增檢測
+NACT | Neoadjuvant chemotherapy | 術前輔助化療
+NAMS | North American Menopause Society | 北美更年期學會 | 現在改名 The Menopause Society
+NDDG | National Diabetes Data Group | 美國國家糖尿病資料小組 | 較舊的 100 g OGTT 標準
+NETDC | New England Trophoblastic Disease Center | 新英格蘭滋養層疾病中心
+NICHD | National Institute of Child Health and Human Development | 美國國家兒童健康與人類發展研究院 | 訂胎心音名詞定義
+NIH | National Institutes of Health | 美國國家衛生研究院
+NIPT | Noninvasive prenatal testing | 非侵入性產前檢測 | 驗媽媽血裡的胎盤 DNA；是篩檢，不是診斷
+NK | Natural killer (cell) | 自然殺手細胞
+NSAID | Nonsteroidal anti-inflammatory drug | 非類固醇消炎止痛藥
+NSMP | No specific molecular profile | 無特定分子特徵型 | 內膜癌四個分子型之一
+NST | Nonstress test | 無壓力試驗 | 沒有宮縮時看胎動後心跳有沒有加速
+NT | Nuchal translucency | 頸部透明帶
+NYHA | New York Heart Association | 紐約心臟協會（心衰竭功能分級）
+O-RADS | Ovarian-Adnexal Reporting and Data System | 卵巢與附屬器影像報告系統
+OASIS | Obstetric anal sphincter injuries | 產科肛門括約肌損傷 | 第 3、4 度裂傷
+OHSS | Ovarian hyperstimulation syndrome | 卵巢過度刺激症候群
+OMI | Oocyte maturation inhibitor | 卵母細胞成熟抑制物 | 讓卵停在第一次減數分裂
+PAPP-A | Pregnancy-associated plasma protein A | 妊娠相關血漿蛋白 A | 第一孕期唐氏症篩檢用
+PARP | Poly(ADP-ribose) polymerase | 聚腺苷二磷酸核糖聚合酶 | 修補 DNA 單股斷裂
+PCO | Polycystic ovary | 多囊性卵巢（影像表現）
+PCOS | Polycystic ovary syndrome | 多囊性卵巢症候群
+PMOS | Polyendocrine metabolic ovarian syndrome | 多囊性卵巢症候群（PCOS）2026 年的新名稱
+PE | Pulmonary embolism | 肺栓塞
+PET | Positron emission tomography | 正子斷層造影
+PFS | Progression-free survival | 無惡化存活期
+PGD | Preimplantation genetic diagnosis | 著床前基因診斷 | PGT 的舊名
+PGT | Preimplantation genetic testing | 著床前基因檢測
+PGT-A | Preimplantation genetic testing for aneuploidy | 著床前染色體數目檢測
+PGT-M | Preimplantation genetic testing for monogenic disorders | 著床前單基因疾病檢測
+PGT-SR | Preimplantation genetic testing for structural rearrangements | 著床前染色體結構重排檢測
+PGE1 | Prostaglandin E1 | 前列腺素 E1 | misoprostol 是它的類似物
+PGE2 | Prostaglandin E2 | 前列腺素 E2 | 藥名 dinoprostone
+PGF2α | Prostaglandin F2α | 前列腺素 F2α | 讓子宮和血管收縮
+PI | Pulsatility index | 搏動指數 | 杜卜勒血流阻力的指標，越高阻力越大
+RI | Resistance index | 阻力指數 | 杜卜勒血流阻力的指標
+S/D | Systolic/diastolic ratio | 收縮期／舒張期流速比 | 越高代表胎盤阻力越大
+PI3K | Phosphatidylinositol 3-kinase | 磷脂醯肌醇 3-激酶 | 細胞生長訊號路徑
+PID | Pelvic inflammatory disease | 骨盆腔發炎
+PKD1 | Polycystic kidney disease 1 (gene) | 多囊腎基因 1
+PKU | Phenylketonuria | 苯酮尿症
+PMDD | Premenstrual dysphoric disorder | 經前不悅症 | 比 PMS 嚴重，影響生活
+PMS | Premenstrual syndrome | 經前症候群
+POI | Primary ovarian insufficiency | 早發性卵巢功能不全 | 40 歲以前卵巢失去功能
+POLE | DNA polymerase epsilon | DNA 聚合酶 ε | 突變的內膜癌預後最好
+POLEmut | POLE-mutated | POLE 突變型 | 內膜癌四個分子型裡預後最好
+PTEN | Phosphatase and tensin homolog | 抑癌基因 PTEN
+POP-Q, POPQ | Pelvic Organ Prolapse Quantification (system) | 骨盆器官脫垂量化分期系統
+PROM | Prelabor rupture of membranes | 產前破水 | 還沒陣痛就破水
+PPROM | Preterm prelabor rupture of membranes | 早產早期破水 | 未滿 37 週，還沒陣痛就破水
+PRES | Posterior reversible encephalopathy syndrome | 後部可逆性腦病變症候群 | 子癇症常見的腦部影像
+PRISM | Progesterone in Spontaneous Miscarriage | 早期出血孕婦用黃體素的試驗 | 試驗名稱
+PRL | Prolactin | 泌乳激素
+PROLONG | Progestin's Role in Optimizing Neonatal Gestation | 17-OHPC 預防早產的確認試驗 | 試驗名稱
+PTU | Propylthiouracil | 丙硫氧嘧啶 | 抗甲狀腺藥，第一孕期優先用
+PUL | Pregnancy of unknown location | 位置不明的懷孕 | 驗孕陽性，超音波還看不到在哪裡
+PaCO₂ | Partial pressure of arterial carbon dioxide | 動脈血二氧化碳分壓
+PlGF | Placental growth factor | 胎盤生長因子
+sFlt-1 | Soluble fms-like tyrosine kinase-1 | 可溶性 VEGF 受體 1 | 搶走 VEGF、PlGF，造成子癲前症
+sEng | Soluble endoglin | 可溶性內皮因子
+RDS | Respiratory distress syndrome | 新生兒呼吸窘迫症候群 | 早產兒表面張力素不足
+REDF | Reversed end-diastolic flow | 臍動脈舒張末期血流倒流
+ROMA | Risk of Ovarian Malignancy Algorithm | 卵巢惡性腫瘤風險計算 | CA-125 ＋ HE4 ＋ 停經狀態
+ROV | Right ovary | 右側卵巢
+RRSO | Risk-reducing salpingo-oophorectomy | 預防性輸卵管卵巢切除
+RSV | Respiratory syncytial virus | 呼吸道融合病毒
+Rb | Retinoblastoma protein | 視網膜母細胞瘤蛋白 | 抑癌蛋白，管細胞週期的煞車
+Rh | Rhesus (factor) | Rh 血型（D 抗原）
+SCC | Squamous cell carcinoma | 鱗狀細胞癌
+SCJ | Squamocolumnar junction | 鱗柱交界
+SERM | Selective estrogen receptor modulator | 選擇性雌激素受體調節劑 | 例如 clomiphene、tamoxifen
+SGA | Small for gestational age | 小於妊娠週數
+SHAPE | Simple Hysterectomy and Pelvic Node Assessment | 低風險子宮頸癌單純子宮切除試驗 | 試驗名稱
+SHBG | Sex hormone-binding globulin | 性荷爾蒙結合球蛋白
+SHOX | Short stature homeobox (gene) | 身高相關基因 SHOX | Turner 少一份所以矮
+SIS | Saline infusion sonography | 生理食鹽水灌注超音波
+SLE | Systemic lupus erythematosus | 全身性紅斑性狼瘡
+SMA | Spinal muscular atrophy | 脊髓性肌肉萎縮症
+SMFM | Society for Maternal-Fetal Medicine | 美國母胎醫學會
+SMN1 | Survival motor neuron 1 (gene) | 運動神經元存活基因 1
+SNRI | Serotonin-norepinephrine reuptake inhibitor | 血清素與正腎上腺素回收抑制劑
+SSRI | Selective serotonin reuptake inhibitor | 選擇性血清素回收抑制劑
+SRY | Sex-determining region Y (gene) | Y 染色體性別決定基因
+SS-A | Sjögren's syndrome-related antigen A | 就是 anti-Ro 抗體的抗原
+SUI | Stress urinary incontinence | 應力性尿失禁 | 咳嗽、用力時漏
+UUI | Urgency urinary incontinence | 急迫性尿失禁 | 突然很急、來不及
+T3 | Triiodothyronine | 三碘甲狀腺素
+T4 | Thyroxine | 四碘甲狀腺素
+fT4 | Free thyroxine | 游離四碘甲狀腺素
+T2-FLAIR | T2-weighted fluid-attenuated inversion recovery | 壓住水訊號的 T2 磁振影像
+T2WI | T2-weighted imaging | T2 加權磁振影像 | 水是亮的
+TAPS | Twin anemia-polycythemia sequence | 雙胞胎貧血－多血序列
+TRAP | Twin reversed arterial perfusion (sequence) | 雙胞胎動脈逆流灌注序列
+TTTS | Twin-twin transfusion syndrome | 雙胞胎輸血症候群
+TBG | Thyroxine-binding globulin | 甲狀腺素結合球蛋白
+TGF-β | Transforming growth factor beta | 轉化生長因子 β
+TNF-α | Tumor necrosis factor alpha | 腫瘤壞死因子 α
+TOA | Tubo-ovarian abscess | 輸卵管卵巢膿瘍
+TOLAC | Trial of labor after cesarean | 剖腹產後嘗試陰道生產
+TOT | Transobturator tape | 經閉孔中段尿道吊帶
+TVT | Tension-free vaginal tape | 無張力陰道吊帶（恥骨後）
+TRAb | TSH receptor antibody | 促甲狀腺素受體抗體 | Graves disease 的標記
+TRH | Thyrotropin-releasing hormone | 促甲狀腺素釋放激素
+TSH | Thyroid-stimulating hormone | 促甲狀腺激素
+TXA | Tranexamic acid | 傳明酸 | 止血藥，抑制血塊溶解
+UAE | Uterine artery embolization | 子宮動脈栓塞術
+UKCTOCS | United Kingdom Collaborative Trial of Ovarian Cancer Screening | 英國卵巢癌篩檢試驗 | 試驗名稱
+US | Ultrasound | 超音波
+VAIN | Vaginal intraepithelial neoplasia | 陰道上皮內瘤變
+VIN | Vulvar intraepithelial neoplasia | 外陰上皮內瘤變
+dVIN | Differentiated vulvar intraepithelial neoplasia | 分化型外陰上皮內瘤變 | 和 lichen sclerosus 有關，不是 HPV
+VCUG | Voiding cystourethrography | 排尿性膀胱尿道攝影
+VEGF | Vascular endothelial growth factor | 血管內皮生長因子
+VVF | Vesicovaginal fistula | 膀胱陰道瘻管
+VariZIG | Varicella-zoster immune globulin | 水痘帶狀疱疹免疫球蛋白
+WHI | Women's Health Initiative | 美國婦女健康倡議研究 | 荷爾蒙治療風險的大型試驗
+WOMAN | World Maternal Antifibrinolytic (trial) | 產後大出血用傳明酸的試驗 | 試驗名稱
+cAMP | Cyclic adenosine monophosphate | 環磷酸腺苷
+fFN | Fetal fibronectin | 胎兒纖維網狀蛋白 | 陰性代表短期內早產機會小
+hCG | Human chorionic gonadotropin | 人類絨毛膜性腺激素
+hPL | Human placental lactogen | 人類胎盤泌乳素
+rASRM | Revised American Society for Reproductive Medicine (classification) | 修訂版 ASRM 內膜異位分期
+uE3 | Unconjugated estriol | 游離雌三醇
+
+skip: CT DNA mRNA MRI HIV CD4 BP HR BMI WBC CBC COVID-19 FDA WHO ABO PCR QT XY XO XXY XYY IU IU/L U/L mIU mIU/L mU/L mEq/L I/O PubMed UpToDate FC
+skip: AE AM CM TR EL LP CO CO2 HCO HbA PaCO FEV PGF2 TGF TNF OH OHP OHPC FU CA E1 SSRI/SNRI T/DHT S/C C/S
+skip: AOG AT BB BC CD CIR EK GME HJ JCO JCO-26-02412 JS JU LA MD MMWR NDA PT RR-4 WA Risk-Based MYFEMBREE NEJMoa1800566 NEJMoa2201295 NEJMoa2303966 NEJMoa2308900 NEJMoa2405404
+skip: PMC10477934 PMC10482588 PMC10952771 PMC11631070 PMC7147428 PMC8706130 KEYNOTE-A18 SOLO1 E-MOTIVE YEARS T380A DICER1
+skip: Anti-M Anti-Ro Anti-Sm B-Lynch Call-Exner Dana-Farber Dandy-Walker DeLancey Dilapan-S AmniSure Fitz-Hugh Li-Fraumeni McCune McDonald McIndoe McRoberts Schiller-Duval Sertoli-Leydig Twin-Twin Actinomycin-D
+skip: CIN1 IA2-IIA IAm IICm III-IVA IIIC1p IIIa IIa IIa2 IIb IIc
+skip: FSH/LH/Estradiol Gonadotropin-Releasing Jarisch-Herxheimer Kleihauer-Betke Mayer-Rokitansky-K Progesterone-Releasing

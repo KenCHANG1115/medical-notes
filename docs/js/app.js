@@ -9,6 +9,7 @@
   let tocData = {};      // docs/search/toc.json: { note id: [[section title, [h3, ...]], ...] }
   let depts = [];        // [{ name, items }] in display order; items = notes and { heading } labels
   let navDept = '';      // department listed in the sidebar
+  let glossary = {};     // docs/glossary.json: { department: { terms, notes, patterns } }
   const IMAGE_BUCKET = 'note-images';
 
   const SUPABASE_URL = 'https://firvfvkadexbdrsfuzpk.supabase.co';
@@ -29,6 +30,8 @@
       const resp = await fetch('search/toc.json', { cache: 'no-cache' });
       if (resp.ok) tocData = await resp.json();
     } catch {}
+    // Clicks on abbreviations simply do nothing until this has arrived.
+    fetch('glossary.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : {})).then(g => { glossary = g; }).catch(() => {});
     depts = buildDepts();
     if (window.MNQuiz) {
       await window.MNQuiz.init({
@@ -55,6 +58,7 @@
     setupHighlightToolbar();
     setupImageDrag();
     setupAnnotations();
+    setupAbbrHover();
   }
 
   // ── User identity ──
@@ -1077,6 +1081,7 @@
   const DRAFT_KEY = 'mn-ann-draft';   // unsaved text survives leaving the note or closing the tab
   let anns = [];         // rows of the note on screen, in reading order; sec/found are set by markAnnotations
   let popIds = '';       // ids shown in the box, or '' while it is closed or an editor
+  let popAbbr = null;    // abbreviation explained in the box, see abbrAt
   let popAt = null;      // () => rect of the words the box belongs to
   let writing = null;    // { noteId, id, anchor, start } while the box is an editor
 
@@ -1181,7 +1186,7 @@
       p.className = 'ann-pop';
       p.hidden = true;
       p.setAttribute('role', 'dialog');
-      p.setAttribute('aria-label', '註解');
+      p.setAttribute('aria-label', '說明與註解');
       document.body.appendChild(p);
     }
     return p;
@@ -1202,6 +1207,7 @@
     const p = document.getElementById('annPop');
     if (p) { p.hidden = true; p.innerHTML = ''; }
     popIds = '';
+    popAbbr = null;
     writing = null;
     if (window.CSS && CSS.highlights) CSS.highlights.delete('mn-ann-draft');
   }
@@ -1219,13 +1225,19 @@
     return true;
   }
 
-  function openAnn(ids, el) {
+  // Explanation of an abbreviation (hit, from abbrAt) and / or the annotations on the clicked words (el).
+  function openAnn(ids, el, hit) {
     if (!closePop(true)) return;
     const rows = anns.filter(a => ids.includes(String(a.id)));
-    if (!rows.length) return;
+    if (!rows.length && !hit) return;
     popIds = ids.join();
-    popAt = () => (el.isConnected ? el : annMarks(ids[ids.length - 1])[0] || el).getBoundingClientRect();
-    annPop().innerHTML = rows.map(a => {
+    popAbbr = hit || null;
+    popAt = () => {
+      const r = hit && hit.range.getBoundingClientRect();
+      if (r && r.width) return r;
+      return (el.isConnected ? el : annMarks(ids[ids.length - 1])[0] || el).getBoundingClientRect();
+    };
+    annPop().innerHTML = (hit ? abbrHtml(hit) : '') + rows.map(a => {
       const own = a.user_name === userName;
       return `<div class="ann-item"><div class="ann-body">${esc(a.body)}</div><div class="ann-foot">` +
         `<span>${own ? '' : esc(a.user_name) + '　'}${new Date(a.created_at).toLocaleDateString('zh-TW')}</span>` +
@@ -1389,6 +1401,89 @@
     setTimeout(() => marks.forEach(m => m.classList.remove('ann-flash')), 1500);
   }
 
+  // ── Abbreviations ──
+  // The words are looked up under the pointer, so the text of the note carries no marks for them.
+  const abbrIndex = { note: null, data: null, re: null, terms: null, patterns: null };
+
+  // What the abbreviations mean in this note: its own meanings come before the department's.
+  function abbrTerms() {
+    const id = currentNote && currentNote.id;
+    if (abbrIndex.note !== id || abbrIndex.data !== glossary) {
+      const sets = depts.filter(d => glossary[d.name] && deptHas(d, id)).map(d => glossary[d.name]);
+      const terms = new Map();
+      for (const g of sets) for (const k in g.terms) if (!terms.has(k)) terms.set(k, g.terms[k]);
+      for (const g of sets) for (const k in g.notes[id] || {}) terms.set(k, g.notes[id][k]);
+      const patterns = sets.flatMap(g => g.patterns);
+      const keys = [...terms.keys()].sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&'));
+      const re = keys.length ? new RegExp(`(?:${patterns.map(p => p[0]).concat(keys).join('|')})(?![A-Za-z0-9₀-₉])`, 'g') : null;
+      Object.assign(abbrIndex, { note: id, data: glossary, re, terms, patterns });
+    }
+    return abbrIndex;
+  }
+
+  // The abbreviation under the pointer: { word, info: [English, Chinese, more], range, block }, or null.
+  function abbrAt(e) {
+    const page = document.getElementById('notePage');
+    if (!currentNote || !e.target.closest || !page.contains(e.target) || e.target.closest('a, button, input, .img-container, .img-dropzone')) return null;
+    const { re, terms, patterns } = abbrTerms();
+    if (!re) return null;
+    let node, offset;
+    if (document.caretPositionFromPoint) {
+      const c = document.caretPositionFromPoint(e.clientX, e.clientY);
+      if (c) ({ offsetNode: node, offset } = c);
+    } else if (document.caretRangeFromPoint) {
+      const r = document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (r) ({ startContainer: node, startOffset: offset } = r);
+    }
+    if (!node || node.nodeType !== Node.TEXT_NODE || !page.contains(node)) return null;
+    let block = node.parentElement;
+    // Source tags stand side by side without a space between them.
+    while (block !== page && !block.matches('.source-tag') && getComputedStyle(block).display === 'inline') block = block.parentElement;
+    const { flat, pieces } = flattenText(block);
+    const at = flatOffset(pieces, node, offset);
+    re.lastIndex = 0;
+    for (let m; (m = re.exec(flat)) && m.index <= at;) {
+      if (m.index && /[A-Za-z0-9]/.test(flat[m.index - 1])) { re.lastIndex = m.index + 1; continue; }
+      const end = m.index + m[0].length;
+      if (at > end) continue;
+      const range = textRange(pieces, m.index, end);
+      // The caret is the nearest one, which may be far from a pointer in empty space.
+      const on = [...range.getClientRects()].some(r => e.clientX >= r.left - 1 && e.clientX <= r.right + 1 && e.clientY >= r.top - 2 && e.clientY <= r.bottom + 2);
+      if (on) return { word: m[0], info: terms.get(m[0]) || patterns.find(p => new RegExp(`^(?:${p[0]})$`).test(m[0])).slice(1), range, block };
+    }
+    return null;
+  }
+
+  function abbrHtml({ word, info: [en, zh, more] }) {
+    return `<div class="ann-item abbr-item"><div><b>${esc(word)}</b>${esc(en)}</div><div class="abbr-zh">${esc(zh)}</div>` +
+      (more ? `<div class="abbr-more">${esc(more)}</div>` : '') +
+      '<div class="ann-foot"><span></span><button type="button" data-act="add">加註解</button></div></div>';
+  }
+
+  async function annotateAbbr(hit) {
+    const range = hit.range.cloneRange();
+    const anchor = getTextAnchor({ getRangeAt: () => range, toString: () => range.toString() });
+    if (!userName) await promptUserName();
+    addAnnotationFromSelection(anchor, range);
+  }
+
+  // A light background while the mouse is on a word that can be explained.
+  function setupAbbrHover() {
+    if (!(window.CSS && CSS.highlights && window.Highlight)) return;
+    const page = document.getElementById('notePage');
+    let last = null, frame = 0;
+    const show = hit => {
+      page.classList.toggle('on-abbr', !!hit);
+      if (hit) CSS.highlights.set('mn-abbr', new Highlight(hit.range)); else CSS.highlights.delete('mn-abbr');
+    };
+    page.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse') return;
+      last = e;
+      if (!frame) frame = requestAnimationFrame(() => { frame = 0; if (last) show(last.buttons ? null : abbrAt(last)); });
+    });
+    page.addEventListener('pointerleave', () => { last = null; show(null); });
+  }
+
   function setupAnnotations() {
     // All annotations on the clicked words, including one that covers a longer phrase around them.
     const idsAt = mark => {
@@ -1396,19 +1491,21 @@
       for (let m = mark; m; m = m.parentElement.closest('.ann-mark')) ids.unshift(m.dataset.ann);
       return ids;
     };
+    // Is the box open for exactly these words?
+    const sameSpot = (ids, hit) => !!(ids.length || hit) && !annPop().hidden && !writing && ids.join() === popIds &&
+      (hit ? !!popAbbr && !hit.range.compareBoundaryPoints(Range.START_TO_START, popAbbr.range) : !popAbbr);
     document.addEventListener('pointerdown', e => {
       const p = document.getElementById('annPop');
       if (!p || p.hidden || p.contains(e.target) || e.target.closest('#hlToast')) return;
-      const mark = e.target.closest('.ann-mark');
-      if (mark && idsAt(mark).join() === popIds) return;   // the click below closes it
+      if (sameSpot(idsAt(e.target.closest('.ann-mark')), abbrAt(e))) return;   // the click below closes it
       closePop();
     });
     document.getElementById('notePage').addEventListener('click', e => {
-      const mark = e.target.closest('.ann-mark');
-      if (!mark || !window.getSelection().isCollapsed) return;
-      if (mark.closest('summary')) e.preventDefault();
+      const mark = e.target.closest('.ann-mark'), hit = abbrAt(e);
+      if ((!mark && !hit) || !window.getSelection().isCollapsed) return;
+      if (e.target.closest('summary')) e.preventDefault();
       const ids = idsAt(mark);
-      if (ids.join() === popIds) hidePop(); else openAnn(ids, mark);
+      if (sameSpot(ids, hit)) hidePop(); else openAnn(ids, mark || hit.block, hit);
     });
     document.getElementById('annotationPanel').addEventListener('click', e => {
       const card = e.target.closest('.ann-card');
@@ -1419,6 +1516,7 @@
       if (!btn) return;
       const id = Number(btn.dataset.id);
       if (btn.dataset.act === 'edit') editAnnotation(id);
+      else if (btn.dataset.act === 'add') annotateAbbr(popAbbr);
       else if (btn.dataset.act === 'delete') { btn.disabled = true; deleteAnnotation(id).finally(() => { btn.disabled = false; }); }
       else if (btn.dataset.act === 'save') saveAnnotation();
       else { dropDraft(); hidePop(); }

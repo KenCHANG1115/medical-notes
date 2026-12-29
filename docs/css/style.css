@@ -208,6 +208,8 @@ body[data-view="note"] .right-panel { display: flex; }
 .ann-mark .ann-mark { text-decoration: none; }
 .ann-mark:hover { background: var(--accent-light); }
 ::highlight(mn-ann-draft) { background-color: #f0e2c0; }
+::highlight(mn-abbr) { background-color: var(--accent-light); }
+#notePage.on-abbr, #notePage.on-abbr * { cursor: pointer; }
 .ann-pop {
   position: absolute;
   z-index: 25;
@@ -221,6 +223,10 @@ body[data-view="note"] .right-panel { display: flex; }
 }
 .ann-pop[hidden] { display: none; }
 .ann-item + .ann-item { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border); }
+.abbr-item { line-height: 1.6; }
+.abbr-item b { margin-right: 0.5rem; color: var(--text-link); }
+.abbr-zh { font-weight: 600; }
+.abbr-more { color: var(--text-secondary); }
 .ann-pop textarea {
   display: block;
   width: 100%;
