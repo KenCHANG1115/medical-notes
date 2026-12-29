@@ -1530,6 +1530,17 @@
    }
   },
   {
+   "id": "gyn-endoscopy-complications",
+   "note": "gyn-endoscopy-complications",
+   "title": "Laparoscopy, Hysteroscopy & Surgical Complications：腹腔鏡、子宮鏡與手術併發症",
+   "counts": {
+    "fc": 29,
+    "single": 39,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "ob-physiology-placenta",
    "note": "ob-physiology-placenta",
    "title": "Maternal-Fetal Physiology & Placenta：孕期生理與胎盤",

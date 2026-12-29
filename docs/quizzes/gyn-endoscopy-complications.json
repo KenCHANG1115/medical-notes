@@ -1,0 +1,1071 @@
+{
+ "id": "gyn-endoscopy-complications",
+ "note": "gyn-endoscopy-complications",
+ "title": "Laparoscopy, Hysteroscopy & Surgical Complications：腹腔鏡、子宮鏡與手術併發症",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-endoscopy-complications-fc1",
+   "type": "single",
+   "tag": "腹腔鏡：誰適合、怎麼進去",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "關於腹腔鏡手術所使用的導氣針（insufflation needle），下列敘述何者最不適當？",
+   "options": [
+    "導氣針（insufflation needle）穿過腹壁時會有觸聽回饋感覺",
+    "瘦的病人以 45 度角插入",
+    "胖的病人以 30 度角插入",
+    "正確的針頭位置判斷的方法是由 insufflator 測得的初始腹膜內壓力小於 8~10 mmHg"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。要接近 90 度。",
+    "適當。"
+   ],
+   "explain": "考點：越胖越直。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc2",
+   "type": "single",
+   "tag": "腹腔鏡：誰適合、怎麼進去",
+   "sec": 1,
+   "source": "FC 113 年",
+   "stem": "下列選項何者較不適用於腹腔鏡微創手術？",
+   "options": [
+    "6 公分漿液層下子宮肌瘤（subserosal myoma）",
+    "子宮外孕",
+    "不孕症手術",
+    "第二期子宮頸癌"
+   ],
+   "answer": 3,
+   "why": [
+    "可以。",
+    "首選。",
+    "常用。",
+    "**最不適用（本題答案）**。"
+   ],
+   "explain": "考點：範圍大的癌症不適合。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc3",
+   "type": "single",
+   "tag": "腹腔鏡：誰適合、怎麼進去",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "對於腹腔鏡在婦科手術的應用，下列敘述何者最不適當？",
+   "options": [
+    "與剖腹手術相比，腹腔鏡手術有住院天期短，疼痛較輕，恢復較快的優勢",
+    "大部分輸卵管上的子宮外孕，都可以用腹腔鏡手術處理",
+    "卵巢腫瘤使用腹腔鏡手術，應謹慎評估其惡性風險，必要時將腫瘤於腹腔中完整置入標本袋後再取出",
+    "子宮肌瘤因有惡性肉瘤的風險，宜用剖腹手術，不適合用腹腔鏡手術"
+   ],
+   "answer": 3,
+   "why": [
+    "適當。",
+    "適當。",
+    "適當。",
+    "**最不適當（本題答案）**。肉瘤很少。"
+   ],
+   "explain": "考點：懷疑肉瘤才避免絞碎。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc4",
+   "type": "single",
+   "tag": "腹腔鏡：誰適合、怎麼進去",
+   "sec": 1,
+   "source": "FC 112 年",
+   "stem": "有關腹腔鏡手術的準備，確認導氣針（insufflation needle; Veress needle）安全進入腹膜腔，下列何者錯誤？",
+   "options": [
+    "比較瘦的病人，進針角度應比較斜，與脊椎水平約成 45 度，減少傷及後腹腔血管的風險",
+    "如使用 Veress needle，有 “click” 的聲響，通常表示進入腹膜腔",
+    "進入腹膜腔的壓力顯示，一般在 10~15 mmHg",
+    "輕壓劍突軟骨，可見腹內壓力增加可以作為進入腹膜腔的檢測方式"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。應 < 8–10 mmHg。",
+    "正確。"
+   ],
+   "explain": "考點：10–15 是開刀時的壓力。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc5",
+   "type": "single",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "腹腔鏡手術時，如發生二氧化碳氣體栓塞（carbon dioxide embolus）之併發症，下列處置何者較少考慮使用？",
+   "options": [
+    "將二氧化碳從患者腹腔體內抽吸出來",
+    "將病患擺位為右側躺（right lateral decubitus position）",
+    "置入大孔徑中央靜脈導管（large-bore central venous line）將氣體抽吸出來",
+    "將病患擺位為頭部低於右心房的水平面（head below the level of the right atrium）"
+   ],
+   "answer": 1,
+   "why": [
+    "要做。",
+    "**較少考慮（本題答案）**。要左側躺。",
+    "要做。",
+    "要做。"
+   ],
+   "explain": "考點：左側躺＋頭低。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc6",
+   "type": "single",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "FC 112 年",
+   "stem": "腹腔鏡手術過程中，需於患者腹腔內充入二氧化碳（carbon dioxide）以提供手術中之操作空間，下列何者不是二氧化碳氣體栓塞（carbon dioxide embolus）併發症之症狀？",
+   "options": [
+    "hypertension",
+    "cardiac arrhythmia",
+    "pulmonary edema",
+    "heart murmurs"
+   ],
+   "answer": 0,
+   "why": [
+    "**不是（本題答案）**。是低血壓。",
+    "會。",
+    "會。",
+    "會。"
+   ],
+   "explain": "考點：栓塞 → 低血壓。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc7",
+   "type": "single",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "當執行腹腔鏡手術時，腹內氣壓大於 20 毫米汞柱的手術併發症中，下列何種情況最不容易發生？",
+   "options": [
+    "hypotension",
+    "hypercarbia",
+    "carbon dioxide embolus",
+    "hyperglycemia"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**最不容易（本題答案）**。"
+   ],
+   "explain": "考點：和血糖無關。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc8",
+   "type": "single",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "FC 110 年",
+   "stem": "腹腔鏡手術時，腹腔內的二氧化碳長時間壓力過高，可能產生的併發症，下列何者錯誤？",
+   "options": [
+    "氣體栓塞",
+    "心律不整",
+    "高血壓",
+    "胃酸逆流"
+   ],
+   "answer": 2,
+   "why": [
+    "會。",
+    "會。",
+    "**錯誤（本題答案）**。回心血少。",
+    "會。"
+   ],
+   "explain": "考點：壓力高 → 低血壓。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc9",
+   "type": "single",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "FC 103 年",
+   "stem": "當施行腹腔鏡手術時，如果長時間腹內壓大於 20 mmHg，會有下列何種併發症？①二氧化碳栓塞（CO2 embolus）②血中二氧化碳濃度過高 ③靜脈回流血減少而導致低血壓",
+   "options": [
+    "僅①③",
+    "僅①②",
+    "僅③",
+    "①②③"
+   ],
+   "answer": 3,
+   "why": [
+    "少了②。",
+    "少了③。",
+    "少了①②。",
+    "**正確**。"
+   ],
+   "explain": "考點：三個都會。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc10",
+   "type": "single",
+   "tag": "看懂腹腔鏡畫面",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "一位年輕婦女，因慢性下腹痛而接受腹腔鏡進一步檢查於插管麻醉後，置放導尿管（Foley’s catheter）排空膀胱內尿液。腹腔鏡初步骨盆腔診視之情形如圖所示，標示＊處之解剖名稱為：",
+   "options": [
+    "子宮薦椎韌帶（uterosacral ligament）",
+    "圓韌帶（round ligament）",
+    "闊韌帶（broad ligament）",
+    "卵巢懸吊韌帶（suspensory ovarian ligament）"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。在子宮後面。",
+    "錯。在前外側。",
+    "錯。是一片腹膜。",
+    "錯。在卵巢外側。"
+   ],
+   "explain": "考點：先找子宮，再分前後。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/fc-109-usl.png",
+     "cap": "FC 彩圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc11",
+   "type": "single",
+   "tag": "看懂腹腔鏡畫面",
+   "sec": 3,
+   "source": "FC 106 年",
+   "stem": "在腹腔鏡骨盆手術中常會使用子宮托（uterine manipulator）來調整子宮位置，子宮托由陰道置放於子宮腔內，由坐在患者屁股端的助手來操弄以調整子宮位置，讓手術能夠順利執行。如欲使下列腹腔鏡圖中 A 之構造能夠明顯呈現，則助手應如何操控子宮托？",
+   "options": [
+    "移動子宮托讓子宮長軸方向朝向患者腹部及頭部之方向",
+    "移動子宮托讓子宮長軸方向朝向患者右側壁及背部之方向",
+    "移動子宮托讓子宮長軸方向朝向患者左側壁及背部之方向",
+    "將子宮托回拉（使子宮朝助手方向移動）並讓子宮長軸方向朝向患者背部之方向"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。會蓋住後面。"
+   ],
+   "explain": "考點：看後面 → 子宮往前上頂。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/fc-106-abcd.png",
+     "cap": "FC 彩圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc12",
+   "type": "single",
+   "tag": "看懂腹腔鏡畫面",
+   "sec": 3,
+   "source": "FC 109 年",
+   "stem": "如圖所示，為 laparoscopic Burch colposuspension 雙側陰道旁筋膜（paravaginal fascia）懸吊後之腹腔鏡手術圖片，iliopectineal ligament（Cooper’s ligament）為圖中下列何者文字標示之處？",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。恥骨聯合。",
+    "錯。尿道旁組織。",
+    "**正確**。",
+    "錯。膀胱。"
+   ],
+   "explain": "考點：縫線綁在 Cooper 韌帶。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/fc-109-burch.png",
+     "cap": "FC 彩圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc13",
+   "type": "single",
+   "tag": "看懂腹腔鏡畫面",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "一年輕婦女因慢性下腹痛而接受腹腔鏡檢查，於手術室麻醉插管後，置放導尿管（Foley catheter）排空膀胱尿液，再進行腹腔鏡檢查。腹腔鏡骨盆腔診視之情況如下圖，發現於子宮（uterus）前膀胱處有一長條及球狀突出物（箭頭指引處），依據圖示，此突出物最適合之診斷為：",
+   "options": [
+    "子宮肌瘤（uterine myoma）",
+    "卵巢腫瘤（ovarian tumor）",
+    "子宮內膜瘜肉（endometrial polyp）",
+    "導尿管水球（Foley catheter balloon）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。息肉在子宮腔裡。",
+    "**正確**。"
+   ],
+   "explain": "考點：管＋球 = 尿管。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/fc-103-foley.png",
+     "cap": "FC 彩圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc14",
+   "type": "single",
+   "tag": "看懂腹腔鏡畫面",
+   "sec": 3,
+   "source": "FC 103 年",
+   "stem": "一位 19 歲 G0P0 女性，因急性盲腸炎接受腹腔鏡手術，術中意外發現子宮異常（如下圖）。下列敘述何者正確？",
+   "options": [
+    "導因於 mullerian ducts 發育不良所致",
+    "需同時進行子宮異常修復手術",
+    "懷孕時容易胎兒異常",
+    "容易有性交疼痛症狀"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。雙角子宮。",
+    "錯。沒症狀不用修。",
+    "錯。胎兒不會畸形。",
+    "錯。"
+   ],
+   "explain": "考點：Müllerian duct 沒合併好。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/fc-103-uterus.png",
+     "cap": "FC 彩圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc15",
+   "type": "single",
+   "tag": "腹腔鏡的傷害",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "下列何者不是腹腔鏡子宮切除的併發症？",
+   "options": [
+    "皮下氣腫（subcutaneous emphysema）",
+    "腸穿孔（bowel perforation）",
+    "外髂動脈損傷（external iliac artery injury）",
+    "子宮穿孔（uterine perforation）"
+   ],
+   "answer": 3,
+   "why": [
+    "會。",
+    "會。",
+    "會。",
+    "**不是（本題答案）**。子宮已拿掉。"
+   ],
+   "explain": "考點：子宮穿孔是子宮鏡的併發症。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc16",
+   "type": "single",
+   "tag": "腹腔鏡的傷害",
+   "sec": 4,
+   "source": "FC 109 年",
+   "stem": "在做腹腔鏡卵巢切除時，下列何種截斷骨盆漏斗韌帶（infundibulopelvic ligament）的方式最不恰當？",
+   "options": [
+    "以體外打結的方式綁住",
+    "以內視鏡血管夾夾住",
+    "利用雙極電刀切割（cutting）",
+    "利用單極電刀凝結（coagulation）"
+   ],
+   "answer": 3,
+   "why": [
+    "可以。",
+    "可以。",
+    "可以。",
+    "**最不恰當（本題答案）**。"
+   ],
+   "explain": "考點：單極熱傷害大。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc17",
+   "type": "single",
+   "tag": "腹腔鏡的傷害",
+   "sec": 4,
+   "source": "FC 108 年",
+   "stem": "在腹腔鏡手術置入側邊套管（trocar）時，常因為套管位置太接近身體中線而傷到血管，而造成腹壁出血和血腫，則最有可能傷到的血管是：",
+   "options": [
+    "表淺迴旋動脈（superficial circumflex artery）",
+    "胃左動脈（left gastric artery）",
+    "表淺外陰部動脈（superficial external pudendal artery）",
+    "下腹壁動脈（inferior epigastric artery）"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：走在腹直肌後面。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc18",
+   "type": "single",
+   "tag": "膀胱、輸尿管與瘻管",
+   "sec": 5,
+   "source": "FC 112 年",
+   "stem": "有關腹腔鏡子宮切除手術時，下列何者不是輸尿管容易受傷的位置？",
+   "options": [
+    "跨過骨盆上緣的位置",
+    "穿過子宮動脈下緣的位置",
+    "靠近子宮頸的位置",
+    "在 psoas muscle 上的位置"
+   ],
+   "answer": 3,
+   "why": [
+    "容易。",
+    "容易。",
+    "容易。",
+    "**不容易（本題答案）**。"
+   ],
+   "explain": "考點：三個危險點：骨盆上緣、子宮動脈下、子宮頸旁。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc19",
+   "type": "single",
+   "tag": "膀胱、輸尿管與瘻管",
+   "sec": 5,
+   "source": "FC 104 年",
+   "stem": "一位接受子宮切除手術後婦女之膀胱攝影檢查如圖，下列敘述何者最正確？",
+   "options": [
+    "先天性雙陰道",
+    "膀胱陰道瘻管",
+    "膀胱腫瘤",
+    "膀胱脫垂"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。",
+    "**正確**。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：膀胱和陰道相通。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/fc-104-cystogram.png",
+     "cap": "FC 原圖"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc20",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "子宮鏡手術時，如果以生理食鹽水作為介質，其壓力最好不可高於患者的：",
+   "options": [
+    "平均動脈壓",
+    "收縮壓",
+    "舒張壓",
+    "顱內壓"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。太高。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：壓力 < MAP。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc21",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "FC 113 年",
+   "stem": "子宮鏡可以用來診斷子宮腔內病灶，下列何者較少考慮使用子宮鏡來診斷？",
+   "options": [
+    "停經後不正常出血（postmenopausal bleeding）",
+    "習慣性流產（recurrent pregnancy loss）",
+    "輸卵管水腫（hydrosalpinx）",
+    "試管嬰兒胚胎植入的事前評估（assessment prior to embryo transfer）"
+   ],
+   "answer": 2,
+   "why": [
+    "可以。",
+    "可以。",
+    "**較少考慮（本題答案）**。",
+    "可以。"
+   ],
+   "explain": "考點：子宮鏡只看子宮腔。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc22",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "FC 110 年",
+   "stem": "下列關於診斷性子宮鏡敘述，何者較不適當？",
+   "options": [
+    "常建議不孕症病人接受檢查",
+    "對於不明原因子宮出血有診斷幫助",
+    "不可於門診使用",
+    "對於子宮腔的檢查，診斷性子宮鏡優於子宮輸卵管攝影（HSG）"
+   ],
+   "answer": 2,
+   "why": [
+    "適當。",
+    "適當。",
+    "**較不適當（本題答案）**。",
+    "適當。"
+   ],
+   "explain": "考點：門診就能做。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc23",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "FC 107 年",
+   "stem": "子宮鏡手術可能產生的併發症的敘述，下列何者錯誤？",
+   "options": [
+    "術前須建立測血液中的電解質當作基準",
+    "最好每 5 分鐘計算灌入液與流出液的差別",
+    "灌入與流出差異未達兩公升以上，無須給與利尿劑",
+    "灌注壓力 70~80 mmHg 是適合的"
+   ],
+   "answer": 2,
+   "why": [
+    "正確。",
+    "正確。",
+    "**錯誤（本題答案）**。",
+    "正確。"
+   ],
+   "explain": "考點：無電解質液 1 L 就要處理。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc24",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "FC 105 年",
+   "stem": "40 歲已婚女性，因子宮內膜息肉接受子宮鏡手術，子宮鏡使用單極電燒（monopolar）。手術時畫面清晰良好但發現電燒無法作用，經流動護士檢查電燒機功能正常，且電源接觸良好，下列何種子宮腔擴張介質（distention media）為造成無法電燒之可能原因？",
+   "options": [
+    "蒸餾水（distilled water）",
+    "葡萄聚糖（dextran 70）",
+    "生理食鹽水（normal saline）",
+    "氨基乙酸（glycine）"
+   ],
+   "answer": 2,
+   "why": [
+    "不導電，可以燒。",
+    "不導電。",
+    "**正確**。導電。",
+    "不導電。"
+   ],
+   "explain": "考點：單極＋食鹽水 = 燒不起來。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc25",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "FC 104 年",
+   "stem": "關於手術性子宮腔鏡與子宮擴張液（distention media）的選擇，下列敘述何者正確？",
+   "options": [
+    "若使用單極電刀，則子宮擴張液應使用含離子之液體，如乳酸林格氏液（lactated Ringer’s solution）",
+    "若使用雙極電刀，則子宮擴張液應使用不含離子之液體，如山梨糖醇（sorbital）",
+    "單極電刀在子宮擴張液中能產生電燒的效果是來自於電流的功率密度（power density）",
+    "若使用雙極電刀，則子宮擴張液不可使用生理食鹽水"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。要不導電的。",
+    "錯。用食鹽水。",
+    "**正確**。",
+    "錯。就是用食鹽水。"
+   ],
+   "explain": "考點：單極配不導電，雙極配食鹽水。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc26",
+   "type": "single",
+   "tag": "手術後：發燒、感染、血栓",
+   "sec": 7,
+   "source": "FC 109 年",
+   "stem": "婦科手術後，若有敗血症（septicemia）引起 alveolar-capillary membrane 的微血管側受損，使肺部微血管通透性增加，而造成肺部的併發症，稱為：",
+   "options": [
+    "Pulmonary edema",
+    "Pulmonary hypertension",
+    "Respiratory permeability defect",
+    "Acute respiratory distress syndrome"
+   ],
+   "answer": 3,
+   "why": [
+    "不夠精確。",
+    "錯。",
+    "錯。沒有這個病名。",
+    "**正確**。"
+   ],
+   "explain": "考點：敗血症＋通透性增加。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc27",
+   "type": "single",
+   "tag": "手術後：發燒、感染、血栓",
+   "sec": 7,
+   "source": "FC 106 年",
+   "stem": "下列何者為手術後發燒（febrile morbidity）的定義？",
+   "options": [
+    "術後 24 小時後，有任 2 次至少間隔 4 小時的體溫高於 38℃",
+    "術後 24 小時後，有任 2 次至少間隔 4 小時的體溫高於 39.5℃",
+    "術後 24 小時內，體溫有 1 次高於 38.3℃",
+    "術後 24 小時內，體溫有 1 次高於 39.5℃"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。太高。",
+    "錯。24 小時內不算。",
+    "錯。"
+   ],
+   "explain": "考點：24 小時後、2 次、38°C。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc28",
+   "type": "single",
+   "tag": "手術後：發燒、感染、血栓",
+   "sec": 7,
+   "source": "FC 104 年",
+   "stem": "一般婦科手術後，最常見的術後感染部位是：",
+   "options": [
+    "lung",
+    "vaginal cuff",
+    "incision wound",
+    "urinary tract"
+   ],
+   "answer": 3,
+   "why": [
+    "較少。",
+    "第二梯隊。",
+    "第二梯隊。",
+    "**正確**。"
+   ],
+   "explain": "考點：尿管造成。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-fc29",
+   "type": "single",
+   "tag": "手術後：發燒、感染、血栓",
+   "sec": 7,
+   "source": "FC 103 年",
+   "stem": "對於進行婦科大手術的病人，為了防止深部靜脈血栓症（deep vein thrombosis），下列何種處置最佳？",
+   "options": [
+    "elastic stocking",
+    "low-dose heparin",
+    "standard-dose heparin",
+    "external pneumatic leg compression"
+   ],
+   "answer": 3,
+   "why": [
+    "效果較弱。",
+    "有效但增加出血。",
+    "出血更多。",
+    "**正確**。"
+   ],
+   "explain": "考點：充氣壓迫不增加出血。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-n01",
+   "type": "single",
+   "tag": "腹腔鏡：誰適合、怎麼進去",
+   "sec": 1,
+   "source": "自編",
+   "stem": "看圖：最左邊的瘦病人，肚臍正下方是什麼？所以針要怎麼進？",
+   "options": [
+    "主動脈分叉；斜 45 度",
+    "膀胱；直 90 度",
+    "子宮；往頭側",
+    "胃；平行皮膚"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：瘦的人直插會打到大血管。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/b26-11.jpg",
+     "cap": "Berek Fig. 26-11"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-n02",
+   "type": "single",
+   "tag": "腹腔鏡：誰適合、怎麼進去",
+   "sec": 1,
+   "source": "自編",
+   "stem": "以前做過兩次剖腹手術，肚臍下有長疤。第一支針比較安全的位置？",
+   "options": [
+    "左上腹，先排空胃",
+    "疤痕正中間",
+    "右下腹",
+    "恥骨上方"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。避開沾黏。",
+    "錯。沾黏最多。",
+    "錯。",
+    "錯。可能打到膀胱。"
+   ],
+   "explain": "考點：怕沾黏 → 左上腹。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-n03",
+   "type": "single",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "自編",
+   "stem": "腹腔鏡中，病人脖子摸起來沙沙的，end-tidal CO₂ 上升。下一步？",
+   "options": [
+    "停止手術、放氣，照胸部 X 光",
+    "加大壓力",
+    "轉成右側躺",
+    "打利尿劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。怕縱膈氣腫、氣胸。",
+    "錯。更糟。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：氣腫到脖子 = 警訊。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-n04",
+   "type": "single",
+   "tag": "腹腔鏡的傷害",
+   "sec": 4,
+   "source": "自編",
+   "stem": "看圖：A 的電刀外皮破了。最危險的後果？",
+   "options": [
+    "畫面外的腸子被燒到",
+    "電刀沒電",
+    "皮膚電板掉落",
+    "水中毒"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。那是子宮鏡。"
+   ],
+   "explain": "考點：單極會漏電到旁邊。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/b26-29.jpg",
+     "cap": "Berek Fig. 26-29"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-n05",
+   "type": "single",
+   "tag": "腹腔鏡的傷害",
+   "sec": 4,
+   "source": "自編",
+   "stem": "腹腔鏡手術後第 3 天，肚子越來越痛、發燒、吐。先想到？",
+   "options": [
+    "腸子受傷",
+    "正常傷口痛",
+    "CO₂ 還沒吸收",
+    "焦慮"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。應該一天比一天好。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：變差就找受傷。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-n06",
+   "type": "single",
+   "tag": "膀胱、輸尿管與瘻管",
+   "sec": 5,
+   "source": "自編",
+   "stem": "子宮切除後 10 天一直漏尿。膀胱灌亮藍，陰道棉條沒變色；靜脈打 indigo carmine，棉條變藍。診斷？",
+   "options": [
+    "輸尿管陰道瘻管",
+    "膀胱陰道瘻管",
+    "應力性尿失禁",
+    "泌尿道感染"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。灌膀胱就會變藍。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：雙染料試驗。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-n07",
+   "type": "single",
+   "tag": "膀胱、輸尿管與瘻管",
+   "sec": 5,
+   "source": "自編",
+   "stem": "腹腔鏡子宮切除中，尿袋突然鼓起來都是氣。最可能？",
+   "options": [
+    "膀胱破了",
+    "輸尿管斷了",
+    "腸子破了",
+    "CO₂ 栓塞"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。CO₂ 從破洞進膀胱。",
+    "較少這樣。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：尿袋有氣。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-n08",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "自編",
+   "stem": "用 glycine 做子宮鏡肌瘤切除，deficit 已經 1.6 L，還剩一點點沒切。怎麼辦？",
+   "options": [
+    "停止手術，驗血鈉，考慮利尿劑",
+    "快點切完",
+    "換成更高的壓力",
+    "改灌蒸餾水繼續"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。已超過上限。",
+    "錯。吸更多。",
+    "錯。更低張。"
+   ],
+   "explain": "考點：無電解質液上限 1–1.5 L。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-n09",
+   "type": "single",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "自編",
+   "stem": "看圖：這台機器螢幕上的 765 mL 代表？",
+   "options": [
+    "進到病人身體裡的水",
+    "灌進去的總水量",
+    "尿量",
+    "出血量"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。灌進去減掉收回來。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：deficit。",
+   "img": [
+    {
+     "src": "figures/gyn-endoscopy-complications/b26-47.jpg",
+     "cap": "Berek Fig. 26-47"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-n10",
+   "type": "single",
+   "tag": "手術後：發燒、感染、血栓",
+   "sec": 7,
+   "source": "自編",
+   "stem": "68 歲，卵巢癌開腹手術超過 3 小時，以前有過 DVT。怎麼預防血栓？",
+   "options": [
+    "IPC＋LMWH，並考慮用 28 天",
+    "只穿彈性襪",
+    "只要早點下床",
+    "等腿腫再說"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。Caprini > 4。",
+    "不夠。",
+    "不夠。",
+    "錯。"
+   ],
+   "explain": "考點：高危險要兩種一起用。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-c01",
+   "type": "case",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "自編題組",
+   "title": "題組：子宮鏡做到一半",
+   "stem": "36 歲，黏膜下肌瘤，用單極電刀、glycine 做子宮鏡切除，已經 70 分鐘。",
+   "steps": [
+    {
+     "stem": "單極為什麼要用 glycine？",
+     "options": [
+      "它不導電",
+      "它比較便宜",
+      "它是等張食鹽水",
+      "它會殺菌"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "不是重點。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "食鹽水會讓電流散掉。"
+    },
+    {
+     "stem": "護理師報 deficit 1.2 L。最該驗什麼？",
+     "options": [
+      "血鈉",
+      "肝功能",
+      "血脂",
+      "CA-125"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "超過 1 L 要驗電解質。"
+    },
+    {
+     "stem": "突然子宮撐不起來，畫面全黑。最可能？",
+     "options": [
+      "子宮穿孔",
+      "電燒機壞了",
+      "病人醒了",
+      "肌瘤太硬"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "最常見的手術併發症。"
+    },
+    {
+     "stem": "穿孔時電刀正在通電。下一步？",
+     "options": [
+      "停手，腹腔鏡或開腹檢查",
+      "繼續把肌瘤切完",
+      "放 IUD",
+      "回家觀察，不用交代"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。怕燒到腸子。",
+      "錯。",
+      "錯。",
+      "錯。"
+     ],
+     "explain": "帶電的器械穿孔一定要看內臟。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-endoscopy-complications-f01",
+   "type": "flash",
+   "tag": "腹腔鏡：誰適合、怎麼進去",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "針進到腹腔時的壓力？",
+   "back": "**< 8–10 mmHg**。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-f02",
+   "type": "flash",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "CO₂ 栓塞擺什麼姿勢？",
+   "back": "**左側躺、頭低**。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-f03",
+   "type": "flash",
+   "tag": "打氣",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "腹內壓太高，血壓會怎樣？",
+   "back": "**降低**：回心血變少。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-f04",
+   "type": "flash",
+   "tag": "腹腔鏡的傷害",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "旁邊套管太靠中線會打到？",
+   "back": "**下腹壁動脈**。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-f05",
+   "type": "flash",
+   "tag": "膀胱、輸尿管與瘻管",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "輸尿管最容易受傷的三個地方？",
+   "back": "**骨盆上緣、子宮動脈下方、子宮頸旁**。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-f06",
+   "type": "flash",
+   "tag": "子宮鏡：灌什麼水、灌多少",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "單極和雙極各配什麼水？",
+   "back": "單極：**glycine、sorbitol、mannitol**；雙極：**食鹽水**。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-f07",
+   "type": "flash",
+   "tag": "手術後：發燒、感染、血栓",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "術後發燒的定義？",
+   "back": "**24 小時後，2 次 ≥ 38°C，隔 4 小時**。"
+  },
+  {
+   "id": "gyn-endoscopy-complications-f08",
+   "type": "flash",
+   "tag": "手術後：發燒、感染、血栓",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "婦科術後最常見的感染？",
+   "back": "**泌尿道感染**。"
+  }
+ ]
+}
