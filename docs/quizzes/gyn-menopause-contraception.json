@@ -1,0 +1,638 @@
+{
+ "id": "gyn-menopause-contraception",
+ "note": "gyn-menopause-contraception",
+ "title": "Menopause & Contraception：更年期、荷爾蒙治療與避孕",
+ "version": 1,
+ "questions": [
+  {
+   "id": "gyn-menopause-contraception-fc1",
+   "type": "single",
+   "tag": "更年期：定義與荷爾蒙",
+   "sec": 1,
+   "source": "FC 109 年",
+   "stem": "停經婦女的血中 FSH、estradiol（E2）會呈現下列何項組合？",
+   "options": [
+    "FSH < 40 mIU/mL，E2 < 30 pg/mL",
+    "FSH > 40 mIU/mL，E2 > 30 pg/mL",
+    "FSH < 40 mIU/mL，E2 > 30 pg/mL",
+    "FSH > 40 mIU/mL，E2 < 30 pg/mL"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。FSH 會很高。",
+    "錯。E2 會低。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：FSH 高、E2 低。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc2",
+   "type": "single",
+   "tag": "更年期：定義與荷爾蒙",
+   "sec": 1,
+   "source": "FC 105 年",
+   "stem": "停經後，婦女體內何種荷爾蒙不再合成及分泌？",
+   "options": [
+    "雌激素（estrogen）",
+    "雄性素（androgen）",
+    "黃體素（progesterone）",
+    "黃體化激素（LH）"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。脂肪還會做一點 estrone。",
+    "錯。卵巢間質還在做。",
+    "**正確**。",
+    "錯。LH 反而升高。"
+   ],
+   "explain": "考點：沒排卵 → 沒黃體。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc3",
+   "type": "single",
+   "tag": "停經後出血",
+   "sec": 2,
+   "source": "FC 111 年",
+   "stem": "對於沒有服用荷爾蒙的停經後婦女，下列何者為子宮異常出血最常見的原因？",
+   "options": [
+    "子宮內膜癌",
+    "子宮肌瘤",
+    "子宮內膜增生",
+    "萎縮性子宮內膜炎"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。最不能漏，但不是最常見。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：最常見 = 萎縮。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc4",
+   "type": "single",
+   "tag": "停經後出血",
+   "sec": 2,
+   "source": "FC 105 年",
+   "stem": "70 歲女性，因停經後陰道出血至門診求診，最常見的原因為何？",
+   "options": [
+    "子宮內膜癌",
+    "子宮內膜增生",
+    "子宮肌瘤",
+    "萎縮性子宮內膜"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。要排除，但不是最常見。",
+    "錯。",
+    "錯。",
+    "**正確**。"
+   ],
+   "explain": "考點：最常見 = 萎縮。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc5",
+   "type": "single",
+   "tag": "症狀，和不用全身荷爾蒙的治療",
+   "sec": 3,
+   "source": "FC 105 年",
+   "stem": "58 歲婦女，停經 2 年，無婦科開刀病史，無熱潮紅，心悸症狀，但會有陰部乾澀，性交疼痛的困擾，其最適當的治療為：",
+   "options": [
+    "口服大豆異黃酮",
+    "口服雌激素與黃體素",
+    "口服雌激素",
+    "陰部雌激素局部使用"
+   ],
+   "answer": 3,
+   "why": [
+    "錯。沒有比安慰劑好。",
+    "錯。沒有熱潮紅，不用全身。",
+    "錯。有子宮還會傷內膜。",
+    "**正確**。"
+   ],
+   "explain": "考點：局部症狀 → 局部治療。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc6",
+   "type": "single",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "FC 110 年",
+   "stem": "57 歲女性，G2P2，年輕時因為子宮肌瘤併貧血之故已切除子宮，乳房超音波發現有纖維腺囊腫。近來因為有熱潮紅和夜汗等症狀，影響睡眠，情緒和記憶力，故求診。下列那項治療是最不建議的？",
+   "options": [
+    "transdermal estradiol",
+    "oral estradiol",
+    "oral estradiol + medroxyprogesterone",
+    "hypothalamus neurokinin receptor B antagonist"
+   ],
+   "answer": 2,
+   "why": [
+    "可以。",
+    "可以。",
+    "**最不建議（本題答案）**。沒有子宮不用黃體素。",
+    "可以，不含荷爾蒙。"
+   ],
+   "explain": "考點：先問子宮還在不在。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc7",
+   "type": "single",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "FC 106 年",
+   "stem": "52 歲女性，身高 160 公分，體重 58 公斤，主訴失眠、熱潮紅及焦慮，骨質密度掃描呈現骨質稀少（osteopenia），最近的一次月經為兩年前，之前沒有手術史或是內科病史。給與此病患荷爾蒙治療最適合的理由為下列何者？",
+   "options": [
+    "降低阿茲海默症之風險",
+    "降低靜脈栓塞疾病之風險",
+    "降低骨質疏鬆之風險",
+    "降低子宮內膜癌之風險"
+   ],
+   "answer": 2,
+   "why": [
+    "錯。不能用來預防失智。",
+    "錯。血栓會增加。",
+    "**正確**。",
+    "錯。單用雌激素反而增加。"
+   ],
+   "explain": "考點：MHT 減少骨折。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc8",
+   "type": "single",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "FC 105 年",
+   "stem": "50 歲婦女，6 年前因子宮肌瘤切除子宮，主訴心悸、熱潮紅、失眠，血液中 FSH 濃度 50 mIU/mL，最適當的藥物治療為：",
+   "options": [
+    "雌激素",
+    "黃體素",
+    "雌激素合併黃體素",
+    "雄性素"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。沒有子宮不用加。",
+    "錯。"
+   ],
+   "explain": "考點：沒子宮 → 單用雌激素。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc9",
+   "type": "single",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "FC 104 年",
+   "stem": "下列何者不是停經後婦女接受荷爾蒙治療的禁忌症（contraindication）？",
+   "options": [
+    "未確定診斷之子宮出血",
+    "肝臟疾病",
+    "乳癌",
+    "高血壓"
+   ],
+   "answer": 3,
+   "why": [
+    "是禁忌。",
+    "是禁忌。",
+    "是禁忌。",
+    "**不是禁忌（本題答案）**。"
+   ],
+   "explain": "考點：高血壓不是 MHT 禁忌。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc11",
+   "type": "single",
+   "tag": "口服避孕藥",
+   "sec": 6,
+   "source": "FC 106 年",
+   "stem": "下列何者並非口服避孕藥（oral contraceptive pills）之絕對禁忌症？",
+   "options": [
+    "原因尚不明之陰道出血",
+    "長期每天抽 2 包菸的 40 歲女性",
+    "過去健檢時肝指數曾經稍高，後續門診追蹤皆正常，也無肝臟疾病",
+    "過去曾有肺栓塞"
+   ],
+   "answer": 2,
+   "why": [
+    "考題算禁忌。",
+    "是禁忌。35 歲以上重度抽菸。",
+    "**不是禁忌（本題答案）**。",
+    "是禁忌。"
+   ],
+   "explain": "考點：現在沒肝病就可以。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc12",
+   "type": "single",
+   "tag": "口服避孕藥",
+   "sec": 6,
+   "source": "FC 103 年",
+   "stem": "下列何者不屬於荷爾蒙避孕藥的禁忌症？",
+   "options": [
+    "有血栓之病史或目前有血栓",
+    "未控制良好之高血壓（severe hypertension）",
+    "乳癌",
+    "胃潰瘍"
+   ],
+   "answer": 3,
+   "why": [
+    "是禁忌。",
+    "是禁忌。",
+    "是禁忌。",
+    "**不是禁忌（本題答案）**。"
+   ],
+   "explain": "考點：避孕藥怕血栓，不怕胃。"
+  },
+  {
+   "id": "gyn-menopause-contraception-fc13",
+   "type": "single",
+   "tag": "未成年來拿避孕藥：通報",
+   "sec": 8,
+   "source": "FC 108 年",
+   "stem": "一位 13 歲女學生前來婦產科看診，要求醫師開給她避孕藥，這位女學生表示已經有性行為，且是出於自願，並要求醫師絕對不能告訴其家人或學校，醫師應該如何處理？",
+   "options": [
+    "給予性衛教與輔導即可",
+    "報告父母／監護人或社會局",
+    "報告學校當局",
+    "尊重病人的隱私權不予揭露"
+   ],
+   "answer": 1,
+   "why": [
+    "錯。還要通報。",
+    "**正確**。",
+    "錯。",
+    "錯。未滿 14 歲，自願也不算。"
+   ],
+   "explain": "考點：未滿 16 歲，24 小時內通報。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n01",
+   "type": "single",
+   "tag": "更年期：定義與荷爾蒙",
+   "sec": 1,
+   "source": "自編",
+   "stem": "48 歲，10 個月沒有月經，有熱潮紅，沒有吃藥。下一步？",
+   "options": [
+    "還不能說停經，但不用抽血，先處理症狀",
+    "抽 FSH 才能診斷",
+    "確定停經",
+    "照頭部 MRI"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。要滿 12 個月；≥ 45 歲不用抽血。",
+    "錯。這年紀不用。",
+    "錯。還差 2 個月。",
+    "錯。"
+   ],
+   "explain": "考點：12 個月，回頭看。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n02",
+   "type": "single",
+   "tag": "症狀，和不用全身荷爾蒙的治療",
+   "sec": 3,
+   "source": "自編",
+   "stem": "乳癌病人正在吃 **tamoxifen**，熱潮紅很嚴重。哪一個**不要**用？",
+   "options": [
+    "Paroxetine",
+    "Venlafaxine",
+    "Gabapentin",
+    "認知行為治療"
+   ],
+   "answer": 0,
+   "why": [
+    "**不要用（本題答案）**。會讓 tamoxifen 失效。",
+    "可以。",
+    "可以。",
+    "可以。"
+   ],
+   "explain": "考點：paroxetine 擋住活化 tamoxifen 的酵素。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n03",
+   "type": "single",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "看圖：哪一句對？",
+   "options": [
+    "乳癌增加出現在「雌激素＋黃體素」組",
+    "單用雌激素讓乳癌增加",
+    "50–59 歲用荷爾蒙，總死亡增加",
+    "70 歲以後才開始最安全"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。沒有增加。",
+    "錯。反而少（21 比 31）。",
+    "錯。愈早愈安全。"
+   ],
+   "explain": "考點：timing hypothesis。",
+   "img": [
+    {
+     "src": "figures/gyn-menopause-contraception/b18-1.jpg",
+     "cap": "Berek Fig. 18-1"
+    }
+   ]
+  },
+  {
+   "id": "gyn-menopause-contraception-n04",
+   "type": "single",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "自編",
+   "stem": "53 歲，熱潮紅嚴重，BMI 33，有子宮。想降低血栓風險，哪一種最好？",
+   "options": [
+    "雌激素**貼片**＋口服微粒化黃體素",
+    "口服雌激素",
+    "複方口服避孕藥",
+    "只用雌激素貼片"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。貼片跳過肝臟。",
+    "錯。血栓多，又少了黃體素。",
+    "錯。劑量更高。",
+    "錯。有子宮要加黃體素。"
+   ],
+   "explain": "考點：貼片＋保護內膜。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n05",
+   "type": "single",
+   "tag": "停經後骨質疏鬆",
+   "sec": 5,
+   "source": "自編",
+   "stem": "關於骨質，哪一個**正確**？",
+   "options": [
+    "約 30 歲達到高峰",
+    "70 歲以後女性掉得比男性快",
+    "停經後頭幾年掉得最慢",
+    "負重運動會讓骨頭變少"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。一樣快。",
+    "錯。最快。",
+    "錯。會增加。"
+   ],
+   "explain": "考點：FC 107 年同一題的重點。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n06",
+   "type": "single",
+   "tag": "口服避孕藥",
+   "sec": 6,
+   "source": "自編",
+   "stem": "32 歲，偏頭痛前會看到閃光。想避孕。哪一個**不可以**？",
+   "options": [
+    "複方口服避孕藥",
+    "銅 IUD",
+    "LNG-IUD",
+    "植入劑"
+   ],
+   "answer": 0,
+   "why": [
+    "**不可以（本題答案）**。有預兆的偏頭痛 = MEC 4。",
+    "可以。",
+    "可以。",
+    "可以。"
+   ],
+   "explain": "考點：有預兆 → 中風。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n07",
+   "type": "single",
+   "tag": "口服避孕藥",
+   "sec": 6,
+   "source": "自編",
+   "stem": "肺結核正在吃 rifampin，同時吃避孕藥。最擔心什麼？",
+   "options": [
+    "避孕藥失效",
+    "血栓增加",
+    "肺結核惡化",
+    "雌激素過高"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。肝臟酵素變多。",
+    "錯。",
+    "錯。",
+    "錯。反而太低。"
+   ],
+   "explain": "考點：酵素誘導 → 分解太快。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n08",
+   "type": "single",
+   "tag": "其他避孕方法與緊急避孕",
+   "sec": 7,
+   "source": "自編",
+   "stem": "看圖：經血過多又要避孕，選哪一個？為什麼？",
+   "options": [
+    "右邊，會放 levonorgestrel，內膜變薄",
+    "左邊，銅會止血",
+    "左邊，不含荷爾蒙",
+    "兩個一樣"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。銅會讓血更多。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：LNG-IUD 減少經血。",
+   "img": [
+    {
+     "src": "figures/gyn-menopause-contraception/b14-4-5.jpg",
+     "cap": "Berek Fig. 14-4、14-5"
+    }
+   ]
+  },
+  {
+   "id": "gyn-menopause-contraception-n09",
+   "type": "single",
+   "tag": "其他避孕方法與緊急避孕",
+   "sec": 7,
+   "source": "自編",
+   "stem": "無防護性行為後第 4 天，想要**最有效**的緊急避孕。",
+   "options": [
+    "銅 IUD",
+    "Levonorgestrel",
+    "複方避孕藥吃兩倍",
+    "太晚了，沒辦法"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。5 天內都有效。",
+    "錯。效果較差。",
+    "錯。",
+    "錯。5 天內都可以。"
+   ],
+   "explain": "考點：銅 IUD > ulipristal > levonorgestrel。"
+  },
+  {
+   "id": "gyn-menopause-contraception-n10",
+   "type": "single",
+   "tag": "其他避孕方法與緊急避孕",
+   "sec": 7,
+   "source": "自編",
+   "stem": "哪一種避孕方法可以**防性病**？",
+   "options": [
+    "保險套",
+    "IUD",
+    "避孕藥",
+    "結紮"
+   ],
+   "answer": 0,
+   "why": [
+    "**正確**。",
+    "錯。",
+    "錯。",
+    "錯。"
+   ],
+   "explain": "考點：只有保險套。"
+  },
+  {
+   "id": "gyn-menopause-contraception-c01",
+   "type": "case",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "自編題組",
+   "title": "題組：熱潮紅",
+   "stem": "54 歲，停經 3 年。每天熱潮紅十幾次，睡不好。血壓 146/88，沒有血栓、乳癌病史，有子宮。",
+   "steps": [
+    {
+     "stem": "可以用荷爾蒙嗎？",
+     "options": [
+      "可以，年紀和停經時間都合適",
+      "不行，她有高血壓",
+      "不行，停經超過 1 年",
+      "不行，要先切子宮"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。不是 MHT 禁忌。",
+      "錯。10 年內都可以。",
+      "錯。"
+     ],
+     "explain": "< 60 歲、10 年內。"
+    },
+    {
+     "stem": "怎麼開？",
+     "options": [
+      "雌激素＋黃體素",
+      "只用雌激素",
+      "只用黃體素",
+      "複方避孕藥"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。她有子宮。",
+      "錯。",
+      "錯。停經了不用這麼高的劑量。"
+     ],
+     "explain": "有子宮就要加。"
+    },
+    {
+     "stem": "用了 8 個月後，突然陰道出血。下一步？",
+     "options": [
+      "查子宮內膜（超音波或切片）",
+      "停藥就好",
+      "加倍黃體素",
+      "那是正常月經，不用管"
+     ],
+     "answer": 0,
+     "why": [
+      "**正確**。",
+      "錯。",
+      "錯。",
+      "錯。停經後出血都要查。"
+     ],
+     "explain": "最不能漏的是內膜癌。"
+    }
+   ]
+  },
+  {
+   "id": "gyn-menopause-contraception-f01",
+   "type": "flash",
+   "tag": "更年期：定義與荷爾蒙",
+   "sec": 1,
+   "source": "必背速記",
+   "front": "停經後 FSH 和 E2？",
+   "back": "**FSH > 40、E2 < 30**。"
+  },
+  {
+   "id": "gyn-menopause-contraception-f02",
+   "type": "flash",
+   "tag": "停經後出血",
+   "sec": 2,
+   "source": "必背速記",
+   "front": "停經後出血最常見的原因？最不能漏的？",
+   "back": "**萎縮**；**內膜癌**。"
+  },
+  {
+   "id": "gyn-menopause-contraception-f03",
+   "type": "flash",
+   "tag": "症狀，和不用全身荷爾蒙的治療",
+   "sec": 3,
+   "source": "必背速記",
+   "front": "只有陰道乾澀，用什麼？",
+   "back": "**局部雌激素**，不用加黃體素。"
+  },
+  {
+   "id": "gyn-menopause-contraception-f04",
+   "type": "flash",
+   "tag": "更年期荷爾蒙治療（MHT）",
+   "sec": 4,
+   "source": "必背速記",
+   "front": "開 MHT 前先問哪兩件事？",
+   "back": "**子宮還在嗎**；**< 60 歲或停經 10 年內**嗎。"
+  },
+  {
+   "id": "gyn-menopause-contraception-f05",
+   "type": "flash",
+   "tag": "停經後骨質疏鬆",
+   "sec": 5,
+   "source": "必背速記",
+   "front": "骨質疏鬆的 T-score？第一線藥？",
+   "back": "**≤ −2.5**；**bisphosphonate**。"
+  },
+  {
+   "id": "gyn-menopause-contraception-f06",
+   "type": "flash",
+   "tag": "口服避孕藥",
+   "sec": 6,
+   "source": "必背速記",
+   "front": "抽菸什麼情況不能吃複方避孕藥？",
+   "back": "**≥ 35 歲，每天 ≥ 15 支**。"
+  },
+  {
+   "id": "gyn-menopause-contraception-f07",
+   "type": "flash",
+   "tag": "其他避孕方法與緊急避孕",
+   "sec": 7,
+   "source": "必背速記",
+   "front": "最有效的緊急避孕？",
+   "back": "**銅 IUD**，5 天內。"
+  },
+  {
+   "id": "gyn-menopause-contraception-f08",
+   "type": "flash",
+   "tag": "未成年來拿避孕藥：通報",
+   "sec": 8,
+   "source": "必背速記",
+   "front": "13 歲說自願性行為，醫師要做什麼？",
+   "back": "**24 小時內通報**。"
+  }
+ ]
+}

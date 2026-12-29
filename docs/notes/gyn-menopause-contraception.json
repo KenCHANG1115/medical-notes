@@ -1,0 +1,946 @@
+{
+  "id": "gyn-menopause-contraception",
+  "title": "Menopause & Contraception：更年期、荷爾蒙治療與避孕",
+  "title_en": "Menopause, Menopausal Hormone Therapy, Hot Flashes, Vasomotor Symptoms, Genitourinary Syndrome of Menopause, WHI, Fezolinetant, Osteoporosis, Oral Contraceptive, IUD, Emergency Contraception, Ulipristal, Levonorgestrel",
+  "title_zh": "更年期、停經、荷爾蒙治療、熱潮紅、陰道乾澀、停經後出血、骨質疏鬆、避孕藥、子宮內避孕器、緊急避孕、未成年通報",
+  "specialty": "婦產科",
+  "sources": [
+    "Berek & Novak's Gynecology 16e - Ch.14 Family Planning (p.769–826); Ch.18 Menopause (p.1022–1047)",
+    "First Choice 醫學(六) 第1冊下 2025 - 第三篇 甲 F 更年期 (p.464–470)、G 骨質疏鬆 (p.471–474)；第二篇 丙 D 口服避孕藥 (p.381–383)、丁 (p.407) 13 題",
+    "The 2022 hormone therapy position statement of The North American Menopause Society. Menopause 2022;29(7):767–794. https://doi.org/10.1097/GME.0000000000002028 (via PubMed, abstract)",
+    "The 2023 nonhormone therapy position statement of The North American Menopause Society. Menopause 2023;30(6):573–590. https://doi.org/10.1097/GME.0000000000002200 (via PubMed, abstract)",
+    "FDA. FDA Approves Labeling Changes to Menopausal Hormone Therapy Products. 2026-02-12. https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products",
+    "FDA. FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant). 2024-12-16. https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due (search summary)",
+    "CDC. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1_appendix.htm",
+    "衛生福利部／食品藥物管理署 緊急避孕藥說明 2026-06. https://www.mohw.gov.tw/cp-16-87087-1.html (search summary)",
+    "全國法規資料庫 - 刑法 §227、§227-1、§229-1；性侵害犯罪防治法 §11. https://law.moj.gov.tw/"
+  ],
+  "generated": "2026-12-29",
+  "updated": "2026-12-29",
+  "related": [
+    {
+      "id": "gyn-secondary-amenorrhea-pcos",
+      "name": "續發性無月經、POI 與 PCOS"
+    },
+    {
+      "id": "gyn-endometrial-cancer",
+      "name": "子宮內膜增生與內膜癌"
+    },
+    {
+      "id": "endo-calcium-bone",
+      "name": "鈣與骨骼"
+    },
+    {
+      "id": "ob-abortion-ethics",
+      "name": "流產與倫理"
+    }
+  ],
+  "sections": [
+    {
+      "title": "讀前說明：一條主線",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**一條主線**　FC 13 題｜最常考：**荷爾蒙怎麼選**、**停經後出血**、**避孕藥禁忌**\n1. 更年期 = **卵巢沒卵了** → 雌激素低、**FSH 高**\n2. 有症狀才治：**熱潮紅** → 全身荷爾蒙；**只有陰道乾** → 局部\n3. 開荷爾蒙前問一句：**子宮還在嗎？** 在 → 要加黃體素\n4. 再問：有沒有**乳癌、血栓、中風、心臟病、肝病、不明出血**\n5. 避孕藥的雌激素劑量**高得多** → 同樣怕血栓，還多怕**抽菸、高血壓、偏頭痛**"
+        }
+      ]
+    },
+    {
+      "title": "更年期：定義與荷爾蒙　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**停經（menopause）= 連續 12 個月沒有月經**，回頭看才算\n- 台灣平均 **50–51 歲**\n- **FSH > 40、E2 < 30** = 停經後的樣子\n- ≥ 45 歲＋有症狀 → **不用抽血**就能診斷\n- 子宮已切除，或正在吃避孕藥 → 看不到月經變化 → 才看 **FSH**"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "停經的年紀",
+            "叫什麼"
+          ],
+          "rows": [
+            [
+              "**< 40 歲**",
+              "**早發性卵巢功能不全**（POI）→ 要找原因"
+            ],
+            [
+              "40–45 歲",
+              "Early menopause，約 5%"
+            ],
+            [
+              "45–55 歲",
+              "正常"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼 FSH 會這麼高？**\n- 腦下垂體叫卵巢長卵 → 卵巢沒卵 → **沒有雌激素和 inhibin 回去喊停** → 只好一直大聲喊\n**為什麼停經後「完全沒有」的是黃體素？**\n- 黃體素來自**黃體** → 沒排卵就沒有黃體\n- 雄性素：卵巢間質還在做\n- 雌激素：**脂肪**把雄性素變成 **estrone** → 還有一點點"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "階段",
+            "月經",
+            "FSH"
+          ],
+          "rows": [
+            [
+              "生育晚期",
+              "週期**變短**",
+              "稍微上升；inhibin B 先掉"
+            ],
+            [
+              "轉換期早期",
+              "兩次週期差 **≥ 7 天**",
+              "繼續上升"
+            ],
+            [
+              "轉換期晚期",
+              "超過 **60 天**沒來",
+              "> 25"
+            ],
+            [
+              "停經",
+              "12 個月沒來",
+              "**> 40**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- FSH、E2 的組合 → **FSH > 40、E2 < 30**（FC 109 年）\n- 停經後「不再合成」的 → **黃體素**，不是雌激素（FC 105 年）"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.18 p.1023–1025"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、F p.464–466；考題 p.468–469"
+        }
+      ]
+    },
+    {
+      "title": "停經後出血　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**最常見的原因 = 萎縮性子宮內膜（內膜萎縮）**\n- **最不能漏的 = 子宮內膜癌** → 所以每個人都要查\n- 先做**陰道超音波量內膜**，或直接**內膜切片**"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼萎縮也會流血？**\n- 沒有雌激素 → 內膜變得很薄 → 血管露在表面，一碰就破"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n題目問「**最常見**」→ **萎縮**；問「**要先排除**」→ **內膜癌**。FC 111、105 年都考「最常見」"
+        },
+        "內膜厚度 4 mm 的用法和切片時機，見〈子宮內膜增生、內膜癌與子宮肉瘤〉。",
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、F p.465；考題 p.468、470"
+        }
+      ]
+    },
+    {
+      "title": "症狀，和不用全身荷爾蒙的治療　★ 1 題",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "症狀",
+            "特色",
+            "首選"
+          ],
+          "rows": [
+            [
+              "**熱潮紅、夜間盜汗**",
+              "約 75–80% 會有；多半**自己慢慢好**",
+              "**全身性荷爾蒙**（最有效）"
+            ],
+            [
+              "**GSM**：陰道乾、性交痛、頻尿、反覆尿道感染",
+              "至少 50%；**不治療會愈來愈差**",
+              "潤滑劑、保濕劑 → **陰道局部雌激素**"
+            ],
+            [
+              "失眠、情緒差",
+              "常常是半夜熱醒造成的",
+              "先治熱潮紅"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼只有陰道乾，就不要吃藥？**\n- 局部低劑量**幾乎不進血液** → 沒有血栓、乳癌的顧慮\n- 所以有子宮的人，用低劑量局部雌激素也**不用**加黃體素\n- 陰道有出血 → 一樣要查"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n58 歲、**沒有**熱潮紅、只有陰部乾澀和性交痛 → **陰部局部雌激素**（FC 105 年）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "不能用荷爾蒙時，熱潮紅怎麼辦",
+            ""
+          ],
+          "rows": [
+            [
+              "**SSRI / SNRI**",
+              "如 paroxetine、venlafaxine"
+            ],
+            [
+              "Gabapentin",
+              "睡前吃，適合夜間盜汗"
+            ],
+            [
+              "**Fezolinetant**",
+              "擋住下視丘的 **neurokinin B** 受體"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼擋 neurokinin B 有用？**\n- 雌激素沒了 → 下視丘的 KNDy 神經元**太興奮** → 旁邊的體溫中樞以為太熱 → 流汗散熱\n- 擋住它 → 不熱，而且**不含荷爾蒙**"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n**Paroxetine** 會讓 **tamoxifen** 失效（擋住活化酵素）→ 吃 tamoxifen 的乳癌病人不要用"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**NAMS 2023 非荷爾蒙治療**\n- 建議：認知行為治療、催眠、SSRI/SNRI、gabapentin、**fezolinetant**\n- **不建議**：大豆、黑升麻這類草藥、針灸、clonidine、pregabalin\n- 美國 FDA 2024-12 在 fezolinetant 加上**肝損傷**黑框警語 → 前 2 個月**每月**驗肝功能，之後第 3、6、9 個月再驗"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.18 p.1026–1033"
+        },
+        {
+          "type": "source",
+          "book": "NAMS 非荷爾蒙治療立場聲明 2023（Menopause 2023;30:573–590，doi 10.1097/GME.0000000000002200，經 PubMed 取得，僅讀摘要）",
+          "pages": "573–590"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、F p.465；考題 p.469"
+        }
+      ]
+    },
+    {
+      "title": "更年期荷爾蒙治療（MHT）　★ 4 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**兩個問題就決定處方**\n1. **有沒有子宮？**\n   - 有 → **雌激素＋黃體素**\n   - **切掉了 → 只用雌激素**\n2. **年紀？** **< 60 歲，或停經 10 年內**開始 → 好處大於壞處"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼有子宮一定要加黃體素？**\n- 只有雌激素 → 內膜一直長 → **增生 → 內膜癌**\n- 黃體素叫內膜停下來\n**為什麼沒有子宮就不要加？**\n- 沒有內膜要保護，反而多了**乳癌**風險（WHI：E＋P 增加乳癌，單用 E 沒有）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "適合用",
+            "不能用"
+          ],
+          "rows": [
+            [
+              "明顯的**熱潮紅**",
+              "**乳癌**、內膜癌"
+            ],
+            [
+              "預防**骨質疏鬆**",
+              "**血栓、中風、冠心病**"
+            ],
+            [
+              "早發性卵巢功能不全（用到平均停經年齡）",
+              "**活動性肝病**、膽囊疾病"
+            ],
+            [
+              "",
+              "**原因不明的陰道出血**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **高血壓不是 MHT 的禁忌**（FC 104 年）；但嚴重高血壓是**避孕藥**的禁忌 → 兩張表不要混\n- **不可以**為了預防**心臟病或失智**而用\n- 不會降低血栓、內膜癌的風險；會降低的是**骨鬆骨折**（FC 106 年）\n- 57 歲、子宮已切除 → 最不建議的是**雌激素＋MPA**（FC 110 年）"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-menopause-contraception/b18-1.jpg",
+          "label": "Berek Fig. 18-1　WHI 試驗，依年齡分",
+          "caption": "每 10,000 人年的發生數。深色 = 吃荷爾蒙，淺色 = 安慰劑。",
+          "explain": "**【怎麼看】**\n1. 上半 = 雌激素＋黃體素；下半 = 只有雌激素\n2. 先看最左邊 **50–59 歲**：兩條差不多，**總死亡反而少**（21 比 31）\n3. 再看最右邊 **70–79 歲**：冠心病、中風、肺栓塞都**多很多**\n4. **乳癌**：上半變多，下半沒有變多\n\n**【考點】**同一種藥，**愈早開始愈安全** = timing hypothesis；乳癌是**加了黃體素**才增加"
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼愈早開始愈安全？**\n- 血管還乾淨時 → 雌激素幫忙保護\n- 血管已經有斑塊 → 雌激素讓血更容易凝 → **斑塊上長血栓**\n**為什麼貼片比口服安全？**\n- 口服要**先過肝臟** → 肝臟多做凝血因子 → 血栓\n- 貼的、擦的**跳過肝臟** → 觀察研究看不到血栓增加"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "風險增加",
+            "風險降低"
+          ],
+          "rows": [
+            [
+              "血栓、缺血性中風",
+              "**骨折**"
+            ],
+            [
+              "乳癌（**E＋P** > 5 年）",
+              "大腸癌（E＋P）"
+            ],
+            [
+              "內膜癌（**單用 E** 又有子宮）",
+              "第二型糖尿病"
+            ],
+            [
+              "膽囊疾病、尿失禁（全身性）",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**FDA 2026 年改了黑框警語**\n- 心血管、**乳癌、失智**的敘述，從黑框裡**拿掉**（2025-11 開始，2026-02 核准第一批 6 種藥）\n- 理由：60 歲前或停經 10 年內開始的人，總死亡率和骨折都下降\n- 「拿掉黑框」**不等於**沒有風險 → **禁忌症沒有改**，也還是不能拿來預防心臟病\n- NAMS 2022 的原則一樣：**< 60 歲或 10 年內**，治療熱潮紅和預防骨鬆"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.18 p.1028、1040–1046（Fig. 18-1）"
+        },
+        {
+          "type": "source",
+          "book": "NAMS 荷爾蒙治療立場聲明 2022（Menopause 2022;29:767–794，doi 10.1097/GME.0000000000002028，經 PubMed 取得，僅讀摘要）",
+          "pages": "767–794"
+        },
+        {
+          "type": "source",
+          "book": "美國 FDA 新聞稿 2026-02-12（更年期荷爾蒙標示變更）",
+          "pages": "網頁全文"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、F p.466–467；考題 p.468–470"
+        }
+      ]
+    },
+    {
+      "title": "停經後骨質疏鬆　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**T-score**（和年輕人比）　**≤ −2.5 = 骨質疏鬆**\n- −1 到 −2.5 = 低骨量（osteopenia）；≥ −1 = 正常\n- 髖部或脊椎有**脆弱性骨折** → 直接要治療\n- 停經前的女性看 **Z-score**（和同年紀比）"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "骨頭的一生",
+            ""
+          ],
+          "rows": [
+            [
+              "約 **30 歲**",
+              "最強（高峰）"
+            ],
+            [
+              "35 歲以後",
+              "每年掉 0.5–1%"
+            ],
+            [
+              "**停經後頭幾年**",
+              "掉**最快**，每年 1–3%"
+            ],
+            [
+              "**70 歲以後**",
+              "男女**一樣快**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼停經後掉最快？**\n- 雌激素平常**壓住破骨細胞**；突然沒了 → 破骨細胞大開工"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "藥",
+            "記一件事"
+          ],
+          "rows": [
+            [
+              "**Bisphosphonate**（第一線）",
+              "空腹、大杯水、**坐直 30 分鐘**；少見：下顎骨壞死、非典型股骨骨折"
+            ],
+            [
+              "Denosumab",
+              "半年一針；**不能突然停**，會快速掉骨"
+            ],
+            [
+              "Raloxifene",
+              "降低**乳癌**；但增加**血栓和熱潮紅**"
+            ],
+            [
+              "Teriparatide",
+              "唯一這張表裡**長骨頭**的藥；嚴重時用"
+            ],
+            [
+              "MHT",
+              "有效；沒有熱潮紅時**不當第一線**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\nFC 107 年考「何者錯誤」，官方答案 **A 或 C 都給分**：高峰在 30 歲左右（不是 35–40）；70 歲以上男女一樣快（不是女性較快）"
+        },
+        "診斷流程和用藥細節，見內分泌的〈鈣與骨骼〉。",
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.18 p.1034–1040"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "甲、G p.471–474"
+        }
+      ]
+    },
+    {
+      "title": "口服避孕藥　★ 2 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**複方（雌激素＋黃體素）怎麼避孕？**\n1. **主要：壓住 FSH 和 LH → 不排卵**\n2. 子宮頸黏液變稠 → 精子過不去\n3. 內膜變薄 → 不好著床"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "**絕對不能吃複方**（MEC 4）",
+            "為什麼"
+          ],
+          "rows": [
+            [
+              "**≥ 35 歲＋每天 ≥ 15 支菸**",
+              "心肌梗塞、中風"
+            ],
+            [
+              "**血栓病史**（高復發風險）、**中風、缺血性心臟病**",
+              "雌激素讓血更容易凝"
+            ],
+            [
+              "血壓 **≥ 160/100**",
+              "中風"
+            ],
+            [
+              "**有預兆的偏頭痛**（aura）",
+              "缺血性中風"
+            ],
+            [
+              "**現在有乳癌**",
+              "荷爾蒙敏感"
+            ],
+            [
+              "失代償**肝硬化**、肝腺瘤",
+              "肝臟要代謝它；腺瘤會變大"
+            ],
+            [
+              "SLE＋**抗磷脂抗體**陽性或不明",
+              "血栓"
+            ],
+            [
+              "**產後 21 天內**",
+              "產後本來就容易血栓"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼這些幾乎都是同一個原因？**\n- 雌激素讓**肝臟多做凝血因子** → 血栓\n- 只要「本來就容易塞住」的人，都不能再加\n- 所以替代品 = **沒有雌激素**的：progestin-only、避孕針、植入劑、IUD"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- **肝指數曾經稍高、現在正常**、沒有肝病 → **可以吃**（FC 106 年）\n- **胃潰瘍**不是禁忌（FC 103 年）\n- 沒有預兆的偏頭痛 → 可以吃（MEC 2）"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**原因不明的陰道出血**\n- 考題（FC 106 年）把它當成**絕對禁忌**\n- CDC 2024：複方避孕藥是 **2**（可以用，但要趕快查原因）；**IUD 才是 4**（不能放）\n- 考試照題目選；臨床上**先查原因**最重要"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "藥物交互作用",
+            "結果"
+          ],
+          "rows": [
+            [
+              "**Rifampin**",
+              "避孕藥**失效**"
+            ],
+            [
+              "**Phenytoin、carbamazepine、phenobarbital、topiramate**",
+              "避孕藥**失效**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼會失效？** 這些藥讓**肝臟酵素變多** → 把避孕藥太快分解掉"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "吃避孕藥的額外好處",
+            "壞處"
+          ],
+          "rows": [
+            [
+              "**卵巢癌、內膜癌**減少",
+              "靜脈血栓增加 3–5 倍（絕對人數很少）"
+            ],
+            [
+              "經痛、經血量、貧血改善",
+              "**子宮頸癌**可能稍微增加"
+            ],
+            [
+              "痘痘、多毛改善",
+              "乳癌：爭議，影響很小"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼卵巢癌會減少？** 不排卵 → 卵巢表面不用每個月**破一次、補一次** → 出錯機會變少"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.14 p.773、795–811"
+        },
+        {
+          "type": "source",
+          "book": "CDC U.S. Medical Eligibility Criteria 2024（MMWR 73(RR-4) 附錄）",
+          "pages": "Table D1"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "丙、D p.381–383"
+        }
+      ]
+    },
+    {
+      "title": "其他避孕方法與緊急避孕",
+      "content": [
+        {
+          "type": "table",
+          "headers": [
+            "方法",
+            "第一年懷孕（一般使用）",
+            "記一件事"
+          ],
+          "rows": [
+            [
+              "**植入劑**",
+              "**0.05%**",
+              "最有效；會不規則出血"
+            ],
+            [
+              "**LNG-IUD**（Mirena）",
+              "**0.2%**",
+              "**經血變少**；也治經血過多"
+            ],
+            [
+              "**銅 IUD**",
+              "0.8%",
+              "沒有荷爾蒙；**經血變多、經痛**"
+            ],
+            [
+              "結紮（女／男）",
+              "0.5%／0.15%",
+              "永久"
+            ],
+            [
+              "DMPA 針",
+              "6%",
+              "3 個月一針；**變胖、骨密度下降**；停針後**慢慢才恢復**排卵"
+            ],
+            [
+              "口服避孕藥、貼片、環",
+              "8–9%",
+              "完美使用只有 0.3%"
+            ],
+            [
+              "**保險套**",
+              "**18%**",
+              "唯一**防性病**"
+            ],
+            [
+              "什麼都不做",
+              "85%",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼「一般使用」和「完美使用」差這麼多？**\n- 差在**會不會忘記**。放進去就不用管的（IUD、植入劑）→ 兩個數字一樣"
+        },
+        {
+          "type": "figure",
+          "src": "figures/gyn-menopause-contraception/b14-4-5.jpg",
+          "label": "Berek Fig. 14-4、14-5　兩種 IUD",
+          "caption": "左 = 銅 T380A；右 = LNG-IUD（Mirena）。",
+          "explain": "**【怎麼看】**\n1. 左邊：直桿和兩側橫臂都**繞著銅** → 銅離子讓精子過不去\n2. 右邊：直桿中間一個**圓柱** = 裝 levonorgestrel 的藥管 → 內膜變薄、黏液變稠\n\n**【考點】**經血過多 → 選**右邊**；不能用荷爾蒙（**乳癌**）→ 選**左邊**"
+        },
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**IUD 不能放**：懷孕、**現在有 PID 或化膿性子宮頸炎**、原因不明出血\n- 沒有生過小孩**可以**放\n- 感染風險只在**放入後 20 天內**稍高"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "緊急避孕",
+            "時間",
+            "特色"
+          ],
+          "rows": [
+            [
+              "**銅 IUD**",
+              "5 天內",
+              "**最有效**，之後還能繼續避孕"
+            ],
+            [
+              "**Ulipristal** 30 mg",
+              "**5 天內**",
+              "比 LNG 有效；BMI > 30 選它；**5 天後**再開始吃避孕藥"
+            ],
+            [
+              "**Levonorgestrel** 1.5 mg",
+              "愈早愈好",
+              "最容易取得"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**事後藥是墮胎藥嗎？**\n- **不是**。它是讓**排卵延後**；已經著床就沒有用\n- 所以排卵過了才吃，效果很差"
+        },
+        {
+          "type": "callout",
+          "style": "guideline",
+          "text": "**台灣（衛福部 2026 年說明）**\n- Levonorgestrel 和 ulipristal 都是**處方藥**，適應症都是 **120 小時內**\n- 正在評估「藥師指示」試辦；查詢時還沒有開放"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.14 p.776（Table 14-1）、784–786、816–826"
+        },
+        {
+          "type": "source",
+          "book": "CDC U.S. Medical Eligibility Criteria 2024（MMWR 73(RR-4) 附錄）",
+          "pages": "Table B1、D1"
+        }
+      ]
+    },
+    {
+      "title": "未成年來拿避孕藥：通報　★ 1 題",
+      "content": [
+        {
+          "type": "callout",
+          "style": "key",
+          "text": "**必背**\n**未滿 16 歲有性行為 → 不管自不自願，都要通報**\n- 24 小時內通報**社會局**（性侵害犯罪防治法 §11）\n- 醫事人員知道就要報，**不需要**本人同意"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "對方年齡",
+            "刑法 §227"
+          ],
+          "rows": [
+            [
+              "**< 14 歲**",
+              "3 年以上、10 年以下"
+            ],
+            [
+              "**14–16 歲**",
+              "7 年以下"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**為什麼她說「自願」也不算？**\n- 法律認為這個年紀**還沒有能力同意**\n- 她可能被大人利用卻不自知 → 通報是**保護**，不是處罰她"
+        },
+        {
+          "type": "callout",
+          "style": "trap",
+          "text": "⚠️ **陷阱**\n- 13 歲、自願、要求保密 → 仍然選「**報告父母／監護人或社會局**」（FC 108 年）\n- 不是報告學校；也不是「衛教就好」\n- 如果對方**也未滿 18 歲** → 要告訴才論罪（§229-1），但醫師**還是要通報**"
+        },
+        "通報之外，該做的醫療照做：驗孕、性病篩檢、避孕、心理支持。",
+        {
+          "type": "source",
+          "book": "全國法規資料庫",
+          "pages": "刑法 §227、§229-1；性侵害犯罪防治法 §11（112-02-15 修正）"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "丁、其他 p.407"
+        }
+      ]
+    },
+    {
+      "title": "臨床推理演練",
+      "content": [
+        "前兩題用本篇的 **FC 原題**示範推理順序，第 3 題是自編推理示範（不是考題）。先遮住步驟自己推一次，再打開核對。",
+        {
+          "type": "collapsible",
+          "summary": "演練 1（FC 110 年）：57 歲，子宮已切除，乳房纖維腺瘤。熱潮紅、盜汗，睡不好。哪一種最不建議？",
+          "text": "1. 熱潮紅影響生活 → 有治療的理由\n2. 57 歲 < 60 → 年紀可以\n3. 纖維腺瘤是**良性** → 不是禁忌\n4. **子宮還在嗎？切掉了** → 不用保護內膜 → 不需要黃體素\n5. → 最不建議 **estradiol＋medroxyprogesterone**：沒有好處，多了乳癌風險\n6. 貼片、口服雌激素、NK3 受體拮抗劑都可以"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 2（FC 105 年）：58 歲，停經 2 年，沒有開過刀。沒有熱潮紅，但陰部乾澀、性交疼痛。怎麼治療？",
+          "text": "1. 問題在哪裡？**只在陰道**\n2. 有沒有全身症狀？**沒有** → 不需要全身荷爾蒙\n3. → **局部雌激素**\n4. 她有子宮，要不要加黃體素？低劑量局部 → **不用**\n5. 陷阱：看到「有子宮」就選「口服雌激素＋黃體素」"
+        },
+        {
+          "type": "collapsible",
+          "summary": "演練 3（自編）：38 歲，每天抽一包菸，月經量很多到貧血，超音波正常。想避孕，暫時不想生",
+          "text": "1. **38 歲＋每天 20 支** → 複方避孕藥 = **MEC 4**，不行\n2. 貼片和陰道環也有雌激素 → 一樣不行\n3. 她還有**經血過多** → 銅 IUD 會**更多血** → 不好\n4. → **LNG-IUD**：沒有雌激素、避孕最有效的一群、經血變少\n5. 放之前：驗孕、排除感染；38 歲經血過多，照 AUB 流程查原因\n6. 順便：**勸她戒菸**"
+        },
+        {
+          "type": "source",
+          "book": "Berek & Novak 16e",
+          "pages": "Ch.14 p.784–786；Ch.18 p.1032、1045"
+        },
+        {
+          "type": "source",
+          "book": "CDC U.S. Medical Eligibility Criteria 2024（MMWR 73(RR-4) 附錄）",
+          "pages": "Table D1"
+        },
+        {
+          "type": "source",
+          "book": "First Choice 醫學(六) 第1冊下",
+          "pages": "考題 p.468–469"
+        }
+      ]
+    },
+    {
+      "title": "考題練習與速查表",
+      "content": [
+        {
+          "type": "callout",
+          "style": "logic",
+          "text": "**題目註記：** 題目依 FC 醫學(六)第1冊下第三篇甲 F、G，第二篇丙 D 與丁原頁影像核對，共 13 題；題號為本篇重編。第 10 題官方公布 A、C 都給分。官方答案都沒有更動。"
+        },
+        {
+          "type": "heading",
+          "text": "定義與荷爾蒙（§更年期：定義與荷爾蒙）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q1：停經婦女的血中 FSH、estradiol（E2）會呈現下列何項組合？（A FSH < 40 mIU/mL，E2 < 30 pg/mL B FSH > 40 mIU/mL，E2 > 30 pg/mL C FSH < 40 mIU/mL，E2 > 30 pg/mL D FSH > 40 mIU/mL，E2 < 30 pg/mL）（FC 109 年）",
+          "text": "**答：(D)。** 卵巢沒反應 → FSH 高、E2 低。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q2：停經後，婦女體內何種荷爾蒙不再合成及分泌？（A 雌激素（estrogen） B 雄性素（androgen） C 黃體素（progesterone） D 黃體化激素（LH））（FC 105 年）",
+          "text": "**答：(C)。** 沒有排卵就沒有黃體。"
+        },
+        {
+          "type": "heading",
+          "text": "停經後出血（§停經後出血）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q3：對於沒有服用荷爾蒙的停經後婦女，下列何者為子宮異常出血最常見的原因？（A 子宮內膜癌 B 子宮肌瘤 C 子宮內膜增生 D 萎縮性子宮內膜炎）（FC 111 年）",
+          "text": "**答：(D)。** 最常見是萎縮；最不能漏是癌。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q4：70 歲女性，因停經後陰道出血至門診求診，最常見的原因為何？（A 子宮內膜癌 B 子宮內膜增生 C 子宮肌瘤 D 萎縮性子宮內膜）（FC 105 年）",
+          "text": "**答：(D)。** 同上。"
+        },
+        {
+          "type": "heading",
+          "text": "症狀治療（§症狀，和不用全身荷爾蒙的治療）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q5：58 歲婦女，停經 2 年，無婦科開刀病史，無熱潮紅，心悸症狀，但會有陰部乾澀，性交疼痛的困擾，其最適當的治療為：（A 口服大豆異黃酮 B 口服雌激素與黃體素 C 口服雌激素 D 陰部雌激素局部使用）（FC 105 年）",
+          "text": "**答：(D)。** 只有局部症狀 → 局部治療。"
+        },
+        {
+          "type": "heading",
+          "text": "MHT（§更年期荷爾蒙治療（MHT））"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q6：57 歲女性，G2P2，年輕時因為子宮肌瘤併貧血之故已切除子宮，乳房超音波發現有纖維腺囊腫。近來因為有熱潮紅和夜汗等症狀，影響睡眠，情緒和記憶力，故求診。下列那項治療是最不建議的？（A transdermal estradiol B oral estradiol C oral estradiol + medroxyprogesterone D hypothalamus neurokinin receptor B antagonist）（FC 110 年）",
+          "text": "**答：(C)。** 沒有子宮，不需要黃體素。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q7：52 歲女性，身高 160 公分，體重 58 公斤，主訴失眠、熱潮紅及焦慮，骨質密度掃描呈現骨質稀少（osteopenia），最近的一次月經為兩年前，之前沒有手術史或是內科病史。給與此病患荷爾蒙治療最適合的理由為下列何者？（A 降低阿茲海默症之風險 B 降低靜脈栓塞疾病之風險 C 降低骨質疏鬆之風險 D 降低子宮內膜癌之風險）（FC 106 年）",
+          "text": "**答：(C)。** MHT 保護骨頭。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q8：50 歲婦女，6 年前因子宮肌瘤切除子宮，主訴心悸、熱潮紅、失眠，血液中 FSH 濃度 50 mIU/mL，最適當的藥物治療為：（A 雌激素 B 黃體素 C 雌激素合併黃體素 D 雄性素）（FC 105 年）",
+          "text": "**答：(A)。** 沒有子宮 → 單用雌激素。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q9：下列何者不是停經後婦女接受荷爾蒙治療的禁忌症（contraindication）？（A 未確定診斷之子宮出血 B 肝臟疾病 C 乳癌 D 高血壓）（FC 104 年）",
+          "text": "**答：(D)。** 高血壓不是 MHT 的禁忌。"
+        },
+        {
+          "type": "heading",
+          "text": "骨質疏鬆（§停經後骨質疏鬆）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q10：關於骨質密度之敘述，下列何者錯誤？（A 約於 35～40 歲時達到最強最硬，之後逐漸流失 B 停經後 2～3 年，流失最快最多 C 70 歲以上，骨質流失速率女性比男性快 D 抗地心引力之運動，可以增加骨質密度）（FC 107 年）",
+          "text": "**答：(A) 或 (C)。** 高峰約 30 歲；70 歲後男女一樣快。"
+        },
+        {
+          "type": "heading",
+          "text": "避孕藥（§口服避孕藥）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q11：下列何者並非口服避孕藥（oral contraceptive pills）之絕對禁忌症？（A 原因尚不明之陰道出血 B 長期每天抽 2 包菸的 40 歲女性 C 過去健檢時肝指數曾經稍高，後續門診追蹤皆正常，也無肝臟疾病 D 過去曾有肺栓塞）（FC 106 年）",
+          "text": "**答：(C)。** 現在沒有肝病就可以吃。"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q12：下列何者不屬於荷爾蒙避孕藥的禁忌症？（A 有血栓之病史或目前有血栓 B 未控制良好之高血壓（severe hypertension） C 乳癌 D 胃潰瘍）（FC 103 年）",
+          "text": "**答：(D)。** 胃潰瘍無關。"
+        },
+        {
+          "type": "heading",
+          "text": "未成年（§未成年來拿避孕藥：通報）"
+        },
+        {
+          "type": "collapsible",
+          "summary": "Q13：一位 13 歲女學生前來婦產科看診，要求醫師開給她避孕藥，這位女學生表示已經有性行為，且是出於自願，並要求醫師絕對不能告訴其家人或學校，醫師應該如何處理？（A 給予性衛教與輔導即可 B 報告父母／監護人或社會局 C 報告學校當局 D 尊重病人的隱私權不予揭露）（FC 108 年）",
+          "text": "**答：(B)。** 未滿 14 歲，自願也不算。"
+        },
+        {
+          "type": "heading",
+          "text": "速查表"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "看到",
+            "想到"
+          ],
+          "rows": [
+            [
+              "停經後抽血",
+              "**FSH > 40、E2 < 30**"
+            ],
+            [
+              "停經後完全沒有的",
+              "**黃體素**"
+            ],
+            [
+              "停經後出血最常見",
+              "**萎縮**；先排除**內膜癌**"
+            ],
+            [
+              "只有陰道乾",
+              "**局部雌激素**"
+            ],
+            [
+              "熱潮紅、有子宮",
+              "雌激素＋黃體素"
+            ],
+            [
+              "熱潮紅、**沒子宮**",
+              "**只用雌激素**"
+            ],
+            [
+              "熱潮紅、有乳癌",
+              "SSRI/SNRI、gabapentin、fezolinetant"
+            ],
+            [
+              "MHT 何時開始",
+              "**< 60 歲或停經 10 年內**"
+            ],
+            [
+              "高血壓",
+              "不是 MHT 禁忌；**≥ 160/100** 是避孕藥禁忌"
+            ],
+            [
+              "T-score ≤ −2.5",
+              "骨質疏鬆 → **bisphosphonate**"
+            ],
+            [
+              "≥ 35 歲＋每天 ≥ 15 支菸",
+              "不能吃複方避孕藥"
+            ],
+            [
+              "有預兆的偏頭痛",
+              "不能吃複方避孕藥"
+            ],
+            [
+              "經血過多＋要避孕",
+              "**LNG-IUD**"
+            ],
+            [
+              "最有效的緊急避孕",
+              "**銅 IUD**（5 天內）"
+            ],
+            [
+              "未滿 16 歲有性行為",
+              "**24 小時內通報**"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

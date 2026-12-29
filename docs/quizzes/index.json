@@ -1552,6 +1552,17 @@
    }
   },
   {
+   "id": "gyn-menopause-contraception",
+   "note": "gyn-menopause-contraception",
+   "title": "Menopause & Contraception：更年期、荷爾蒙治療與避孕",
+   "counts": {
+    "fc": 12,
+    "single": 22,
+    "case": 1,
+    "flash": 8
+   }
+  },
+  {
    "id": "gyn-acute-pelvic-pain",
    "note": "gyn-acute-pelvic-pain",
    "title": "Acute Pelvic Pain：子宮外孕、卵巢扭轉與囊腫破裂",
