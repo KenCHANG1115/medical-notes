@@ -809,7 +809,7 @@
 
   function specOfNote(noteId) {
     const idx = api.notesIndex() || {};
-    for (const cat of ['specialties', 'physicalExam', 'zhaoAnatomy'])
+    for (const cat of ['specialties', 'physicalExam'])
       for (const g of idx[cat] || []) if ((g.diseases || []).some(d => d.id === noteId)) return g.name;
     return '其他';
   }

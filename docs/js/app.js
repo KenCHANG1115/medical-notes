@@ -53,6 +53,7 @@
     setupRouting();
     setupMobileMenu();
     setupHighlightToolbar();
+    setupImageDrag();
   }
 
   // ── User identity ──
@@ -92,7 +93,6 @@
   const CATEGORIES = [
     { key: 'specialties' },
     { key: 'physicalExam', merge: '理學檢查' },
-    { key: 'zhaoAnatomy', merge: '老趙解剖學' },
   ];
 
   function buildDepts() {
@@ -364,7 +364,6 @@
     if (note.specialty) html += `<span>${esc(note.specialty)}</span>`;
     if (note.sources) html += `<span>Sources: ${esc(note.sources.join(', '))}</span>`;
     if (note.generated) html += `<span>${esc(note.generated)}</span>`;
-    if (note.video_id) html += `<span><a href="https://www.youtube.com/watch?v=${encodeURIComponent(note.video_id)}" target="_blank" rel="noopener">▶ YouTube 影片</a></span>`;
     html += '</div>';
     if (note.sections && note.sections[0] && /^讀前說明/.test(note.sections[0].title)) html += legendHtml(note);
     if (window.MNQuiz) html += window.MNQuiz.noteButton(note.id);
@@ -375,7 +374,7 @@
       html += `<h2>${esc(sec.title)}</h2>`;
       html += renderContent(sec.content);
       html += `<div class="img-container" id="img-sec-${idx}"></div>`;
-      html += `<div class="img-dropzone" data-sec="${idx}">Drag & drop image here</div>`;
+      html += `<div class="img-dropzone" data-sec="${idx}">放在這裡，加到這一段</div>`;
       html += '</div>';
     });
 
@@ -544,14 +543,6 @@
     s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
     s = s.replace(/\*(.+?)\*/g, '<em>$1</em>');
     s = s.replace(/`(.+?)`/g, '<code style="background:var(--bg-sidebar);padding:0.1rem 0.3rem;border-radius:3px;font-size:0.85em;">$1</code>');
-    // Video notes: 〔mm:ss〕/〔h:mm:ss〕 → link to that second of the YouTube video.
-    if (currentNote && currentNote.video_id) {
-      const vid = encodeURIComponent(currentNote.video_id);
-      s = s.replace(/〔((?:\d+:)?\d{1,2}:\d{2})〕/g, (m, ts) => {
-        const sec = ts.split(':').reduce((acc, p) => acc * 60 + Number(p), 0);
-        return `<a class="video-ts" href="https://www.youtube.com/watch?v=${vid}&t=${sec}s" target="_blank" rel="noopener">${m}</a>`;
-      });
-    }
     return s.replace(/\n/g, '<br>');
   }
 
@@ -597,6 +588,17 @@
   }
 
   // ── Image Upload System ──
+  // The drop areas stay hidden until an image file is dragged over the page.
+  function setupImageDrag() {
+    const hasFiles = e => e.dataTransfer && [...e.dataTransfer.types].includes('Files') && document.body.dataset.view === 'note';
+    const end = () => document.body.classList.remove('dragging-file');
+    window.addEventListener('dragenter', e => { if (hasFiles(e)) document.body.classList.add('dragging-file'); });
+    window.addEventListener('dragleave', e => { if (!e.relatedTarget) end(); });
+    // A file dropped outside an area would otherwise replace the page.
+    window.addEventListener('dragover', e => { if (hasFiles(e)) e.preventDefault(); });
+    window.addEventListener('drop', e => { if (hasFiles(e)) e.preventDefault(); end(); });
+  }
+
   function setupDropZones() {
     document.querySelectorAll('.img-dropzone').forEach(zone => {
       zone.addEventListener('dragover', e => {
@@ -617,21 +619,6 @@
           await uploadImage(file, secIdx);
         }
       });
-      zone.addEventListener('click', () => {
-        const input = document.createElement('input');
-        input.type = 'file';
-        input.accept = 'image/*';
-        input.multiple = true;
-        input.addEventListener('change', async () => {
-          if (!input.files.length) return;
-          if (!userName) await promptUserName();
-          const secIdx = parseInt(zone.dataset.sec);
-          for (const file of input.files) {
-            await uploadImage(file, secIdx);
-          }
-        });
-        input.click();
-      });
     });
   }
 
@@ -640,18 +627,13 @@
     const ext = file.name.split('.').pop() || 'png';
     const path = `${currentNote.id}/${secIdx}/${Date.now()}.${ext}`;
 
-    const zone = document.querySelector(`.img-dropzone[data-sec="${secIdx}"]`);
-    if (zone) { zone.textContent = 'Uploading...'; zone.classList.add('uploading'); }
+    showToast('圖片上傳中…');
 
     const { error: uploadErr } = await supabaseClient.storage
       .from(IMAGE_BUCKET)
       .upload(path, file, { contentType: file.type });
 
-    if (uploadErr) {
-      if (zone) { zone.textContent = 'Upload failed'; zone.classList.remove('uploading'); }
-      setTimeout(() => { if (zone) zone.textContent = 'Drag & drop image here'; }, 2000);
-      return;
-    }
+    if (uploadErr) { showToast('圖片上傳失敗，請再拖一次'); return; }
 
     const caption = '';
     await supabaseClient.from('note_images').insert({
@@ -662,7 +644,7 @@
       user_name: userName,
     });
 
-    if (zone) { zone.textContent = 'Drag & drop image here'; zone.classList.remove('uploading'); }
+    showToast('圖片已加到這一段');
     await loadNoteImages(currentNote.id);
   }
 

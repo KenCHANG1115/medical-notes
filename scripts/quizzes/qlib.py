@@ -296,7 +296,7 @@ def STEP(stem, opts, ans, why, explain, reveal=None, img=None):
 def note_order():
     idx = json.load(open(os.path.join(NOTES, 'index.json'), encoding='utf-8'))
     order, n = {}, 0
-    for cat in ['specialties', 'physicalExam', 'zhaoAnatomy']:
+    for cat in ['specialties', 'physicalExam']:
         for g in idx.get(cat, []):
             for d in g['diseases']:
                 if 'id' in d and d['id'] not in order: order[d['id']] = n; n += 1
