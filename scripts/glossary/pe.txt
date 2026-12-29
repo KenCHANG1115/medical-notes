@@ -1,0 +1,80 @@
+# dept: 理學檢查
+
+AAN | American Academy of Neurology | 美國神經學學會
+ACL | Anterior cruciate ligament | 前十字韌帶
+PCL | Posterior cruciate ligament | 後十字韌帶
+LCL | Lateral collateral ligament | 外側副韌帶
+MCL | Medial collateral ligament | 內側副韌帶
+ATFL | Anterior talofibular ligament | 前距腓韌帶 | 腳踝內翻扭傷最常傷到
+ACP | American College of Physicians | 美國內科醫師學會
+AP | Anteroposterior | 前後（徑）
+ASIA | American Spinal Injury Association | 美國脊髓損傷協會（評分）
+ASIS | Anterior superior iliac spine | 髂前上棘
+PSIS | Posterior superior iliac spine | 髂後上棘
+AUA | American Urological Association | 美國泌尿科醫學會（症狀分數）
+BS | Bowel sounds | 腸音
+CN5 | Cranial nerve V (trigeminal) | 第五對顱神經（三叉）
+CN7 | Cranial nerve VII (facial) | 第七對顱神經（顏面）
+CN8 | Cranial nerve VIII (vestibulocochlear) | 第八對顱神經（聽、平衡）
+CN9 | Cranial nerve IX (glossopharyngeal) | 第九對顱神經（舌咽）
+CN11 | Cranial nerve XI (accessory) | 第十一對顱神經（副）
+DD | Differential diagnosis | 鑑別診斷
+DISH | Diffuse idiopathic skeletal hyperostosis | 瀰漫性原發性骨質增生症
+ECRB | Extensor carpi radialis brevis | 橈側伸腕短肌 | 網球肘
+ECU | Extensor carpi ulnaris | 尺側伸腕肌
+EOM | Extraocular movements | 眼球運動
+ER @here | External rotation | 外旋
+ERLS | External rotation lag sign | 外旋遲滯徵象 | 棘下肌斷裂
+IRLS | Internal rotation lag sign | 內旋遲滯徵象 | 肩胛下肌斷裂
+FABER | Flexion, Abduction, External Rotation | 髖屈曲＋外展＋外旋測試（Patrick 測試）
+FADIR | Flexion, Adduction, Internal Rotation | 髖屈曲＋內收＋內旋測試 | 髖臼唇、夾擠
+FAIR | Flexion, Adduction, Internal Rotation | 髖屈曲＋內收＋內旋測試 | 梨狀肌症候群
+FACES | Wong-Baker FACES pain scale | 臉譜疼痛量表
+FET | Forced expiratory time | 用力吐氣時間 | ≥ 9 秒想到阻塞性肺病
+JNC | Joint National Committee | 美國高血壓聯合委員會（指引）
+JOMAC | Judgment, Orientation, Memory, Abstract thinking, Calculation | 高級皮質功能口訣 | 判斷、定向、記憶、抽象、計算
+LLQ | Left lower quadrant | 左下腹
+LUQ | Left upper quadrant | 左上腹
+RLQ | Right lower quadrant | 右下腹
+RUQ | Right upper quadrant | 右上腹
+LQQOPERA | Location, Quality, Quantity, Onset, Precipitating, Exaggerating, Relieving, Accompanying | 問症狀的口訣 | 位置、性質、程度、開始、誘因、加重、緩解、伴隨
+LSD | Lysergic acid diethylamide | 迷幻藥 LSD
+MAL | Midaxillary line | 腋中線
+MAS | Modified Ashworth Scale | 改良式 Ashworth 痙攣量表
+MRC | Medical Research Council (scale) | 肌力 0–5 分量表
+MSK | Musculoskeletal | 肌肉骨骼
+NAVEL | Nerve, Artery, Vein, Empty space, Lymphatics | 股三角由外到內的口訣
+NC/AT | Normocephalic, atraumatic | 頭型正常、沒有外傷
+NRS | Numeric rating scale | 數字疼痛量表
+VAS | Visual analog scale | 視覺類比疼痛量表
+OSCE | Objective Structured Clinical Examination | 客觀結構式臨床技能測驗
+PMI | Point of maximal impulse | 心尖搏動最強點
+PNS | Peripheral nervous system | 周邊神經系統
+RML | Right middle lobe | 右中葉
+ROM | Range of motion | 關節活動度
+SCM | Sternocleidomastoid muscle | 胸鎖乳突肌
+SITS | Supraspinatus, Infraspinatus, Teres minor, Subscapularis | 旋轉肌袖四條肌肉
+SLRT | Straight leg raising test | 直腿抬高測試 | 坐骨神經痛
+SP | Standardized patient | 標準化病人
+VE | Verbal score not testable, endotracheal tube | 語言分數無法評估：插管
+DES @here | Diethylstilbestrol | 己烯雌酚 | 媽媽懷孕時用，女兒容易陰道透明細胞癌
+VT @here | Verbal score not testable, tracheostomy | 語言分數無法評估：氣切
+VA @here | Verbal score not testable, aphasia | 語言分數無法評估：失語
+MS @pe-msk-upper | Multiple sclerosis | 多發性硬化症
+MS @pe-neuro-motor-sensory | Multiple sclerosis | 多發性硬化症
+DP @here | Dorsalis pedis (artery) | 足背動脈
+LR @here | Likelihood ratio | 概似比 | > 10 或 < 0.1 最有用
+NE @here | Neurological examination | 神經學檢查
+PE @here | Physical examination | 理學檢查
+T3 @pe-thorax-lungs | Third thoracic vertebra | 第 3 胸椎
+T4 @pe-thorax-lungs | Fourth thoracic vertebra | 第 4 胸椎
+APL @here | Abductor pollicis longus | 外展拇長肌
+CVA @here | Costovertebral angle | 肋脊角 | 叩痛想到腎盂腎炎
+GBS @here | Guillain-Barré syndrome | 格林巴利症候群
+ABCDE @here | Airway, Breathing, Circulation, Disability, Exposure | 外傷初步評估順序
+MCL @pe-thorax-lungs | Midclavicular line | 鎖骨中線
+MCL @pe-abdomen | Midclavicular line | 鎖骨中線
+ACS @here | American Cancer Society | 美國癌症協會
+
+skip: E4V5M6 JBJS RJ Mini-Cog
+skip: McGill McMurray

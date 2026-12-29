@@ -1,0 +1,226 @@
+# dept: 胸腔內科
+
+AAH | Atypical adenomatous hyperplasia | 非典型腺瘤樣增生 | 肺腺癌的前身
+AIS | Adenocarcinoma in situ | 原位腺癌
+MIA | Minimally invasive adenocarcinoma | 微浸潤腺癌
+GGO | Ground-glass opacity | 毛玻璃樣病變
+GGN | Ground-glass nodule | 毛玻璃結節
+PSN | Part-solid nodule | 部分實質結節
+ADC @here | Adenocarcinoma | 腺癌
+NSCLC | Non-small cell lung cancer | 非小細胞肺癌
+SCLC | Small cell lung cancer | 小細胞肺癌
+LDCT | Low-dose computed tomography | 低劑量電腦斷層
+NLST | National Lung Screening Trial | 美國肺癌篩檢試驗 | 試驗名稱
+EGFR | Epidermal growth factor receptor | 表皮生長因子受體
+ALK | Anaplastic lymphoma kinase | 間變性淋巴瘤激酶
+ROS1 | ROS proto-oncogene 1 | 致癌基因 ROS1
+RET | Rearranged during transfection (proto-oncogene) | 致癌基因 RET
+MET | MET proto-oncogene (hepatocyte growth factor receptor) | 致癌基因 MET
+NTRK | Neurotrophic tyrosine receptor kinase | 神經營養酪胺酸受體激酶基因
+V600E | Valine-to-glutamate substitution at codon 600 (BRAF) | BRAF 基因第 600 位點突變
+G12C | Glycine-to-cysteine substitution at codon 12 (KRAS) | KRAS 基因第 12 位點突變
+L858R | Leucine-to-arginine substitution at codon 858 (EGFR) | EGFR 基因 exon 21 的突變
+T790M | Threonine-to-methionine substitution at codon 790 (EGFR) | EGFR 抗藥性突變
+TTF-1 | Thyroid transcription factor 1 | 甲狀腺轉錄因子 1 | 肺腺癌、甲狀腺癌會陽性
+NSE | Neuron-specific enolase | 神經元特異性烯醇酶
+NCAM | Neural cell adhesion molecule | 神經細胞黏附分子（CD56）
+SBRT | Stereotactic body radiotherapy | 立體定位放射治療
+EBUS | Endobronchial ultrasound | 支氣管內視鏡超音波
+TNM | Tumor, Node, Metastasis | 腫瘤大小、淋巴結、遠端轉移 | 癌症分期
+ADCC | Antibody-dependent cellular cytotoxicity | 抗體依賴性細胞毒殺作用
+SVC | Superior vena cava | 上腔靜脈
+SIADH | Syndrome of inappropriate antidiuretic hormone secretion | 抗利尿激素分泌不當症候群
+PTHrP | Parathyroid hormone-related protein | 副甲狀腺素相關蛋白 | 癌症高血鈣的常見原因
+PTH | Parathyroid hormone | 副甲狀腺素
+ABCD | Adenosine, Beta-blocker, Calcium channel blocker, Digoxin | 窄 QRS 規則心搏過速用藥口訣
+ABD | Amiodarone, Beta-blocker, Digoxin | 窄 QRS 不規則心搏過速、心功能差時的用藥口訣
+ABG | Arterial blood gas | 動脈血氣體分析
+AG @here | Aminoglycoside | 胺基糖苷類抗生素 | 會壓住結核菌，讓診斷延遲
+BE | Base excess | 鹼基過剩
+PAO₂ | Partial pressure of alveolar oxygen | 肺泡氧分壓
+PaO₂ | Partial pressure of arterial oxygen | 動脈血氧分壓
+SaO₂ | Arterial oxygen saturation | 動脈血氧飽和度
+SpO₂ | Peripheral oxygen saturation (pulse oximetry) | 指尖血氧飽和度
+FiO₂ | Fraction of inspired oxygen | 吸入氧氣濃度
+ScvO₂ | Central venous oxygen saturation | 中心靜脈血氧飽和度
+ETCO₂, PETCO₂ | End-tidal carbon dioxide | 吐氣末二氧化碳
+P/F | PaO₂/FiO₂ ratio | 動脈血氧分壓除以吸入氧濃度 | ≤ 300 符合 ARDS 的缺氧條件
+V/Q | Ventilation/perfusion | 通氣／灌流
+2,3-BPG | 2,3-Bisphosphoglycerate | 2,3-雙磷酸甘油酸 | 讓血紅素比較容易放出氧氣
+MetHb | Methemoglobin | 變性血紅素
+ABPA | Allergic bronchopulmonary aspergillosis | 過敏性支氣管肺麴菌症
+ICS | Inhaled corticosteroid | 吸入型類固醇
+LABA | Long-acting beta2-agonist | 長效 β2 致效劑
+SABA | Short-acting beta2-agonist | 短效 β2 致效劑
+LAMA | Long-acting muscarinic antagonist | 長效抗膽鹼藥
+SAMA | Short-acting muscarinic antagonist | 短效抗膽鹼藥
+LTRA | Leukotriene receptor antagonist | 白三烯受體拮抗劑
+AIR | Anti-inflammatory reliever | 抗發炎緩解藥 | 需要時吸 ICS-formoterol
+MART | Maintenance-and-reliever therapy | 同一支吸入器兼保養與緩解
+GINA | Global Initiative for Asthma | 全球氣喘創議組織
+GOLD | Global Initiative for Chronic Obstructive Lung Disease | 全球慢性阻塞性肺病創議組織
+ABE | GOLD groups A, B, and E | COPD 分組 | E 是有惡化風險的那一組
+CAT | COPD Assessment Test | COPD 症狀問卷
+mMRC | Modified Medical Research Council dyspnea scale | 改良版呼吸困難量表 | 0–4 級
+FVC | Forced vital capacity | 用力肺活量
+PEF, PEFR | Peak expiratory flow (rate) | 尖峰吐氣流速
+DLCO | Diffusing capacity of the lung for carbon monoxide | 肺部一氧化碳擴散能力
+VA | Alveolar volume | 肺泡容積
+IRV | Inspiratory reserve volume | 吸氣儲備容積
+MIP | Maximal inspiratory pressure | 最大吸氣壓力 | 低代表呼吸肌無力
+PC₂₀ | Provocative concentration causing a 20% fall in FEV₁ | 讓 FEV₁ 下降 20% 的藥物濃度
+PD₂₀ | Provocative dose causing a 20% fall in FEV₁ | 讓 FEV₁ 下降 20% 的藥物劑量
+FeNO | Fractional exhaled nitric oxide | 呼氣一氧化氮濃度 | 高代表第二型發炎
+ILC2 | Group 2 innate lymphoid cell | 第二型先天淋巴細胞
+TSLP | Thymic stromal lymphopoietin | 胸腺基質淋巴生成素 | 上皮放出的警報素
+TH1 | T helper type 1 (cell) | 第一型輔助 T 細胞
+TH2 | T helper type 2 (cell) | 第二型輔助 T 細胞
+CCL17 | C-C motif chemokine ligand 17 | 趨化因子 CCL17 | 吸引 Th2 細胞
+CCL22 | C-C motif chemokine ligand 22 | 趨化因子 CCL22 | 吸引 Th2 細胞
+IgE | Immunoglobulin E | 免疫球蛋白 E
+NF-κB | Nuclear factor kappa B | 核因子 κB | 開啟發炎基因
+AP-1 | Activator protein 1 | 活化蛋白 1 | 轉錄因子
+JNK | c-Jun N-terminal kinase | c-Jun N 端激酶
+HIF-1 | Hypoxia-inducible factor 1 | 缺氧誘導因子 1
+HDAC2 | Histone deacetylase 2 | 組蛋白去乙醯酶 2 | 類固醇靠它關掉發炎基因
+MMP12 | Matrix metalloproteinase 12 | 基質金屬蛋白酶 12 | 分解彈性蛋白
+PDE | Phosphodiesterase | 磷酸二酯酶
+PDE4 | Phosphodiesterase type 4 | 第 4 型磷酸二酯酶
+ILD, ILDs | Interstitial lung disease | 間質性肺病
+IPF | Idiopathic pulmonary fibrosis | 特發性肺纖維化
+IIP | Idiopathic interstitial pneumonia | 特發性間質性肺炎
+UIP | Usual interstitial pneumonia | 尋常性間質性肺炎 | IPF 的典型影像與病理
+NSIP | Nonspecific interstitial pneumonia | 非特異性間質性肺炎
+COP | Cryptogenic organizing pneumonia | 隱源性器質化肺炎
+AIP @here | Acute interstitial pneumonia | 急性間質性肺炎
+DIP @here | Desquamative interstitial pneumonia | 脫屑性間質性肺炎
+RB-ILD | Respiratory bronchiolitis-associated interstitial lung disease | 呼吸性細支氣管炎相關間質性肺病 | 和吸菸有關
+LIP | Lymphocytic interstitial pneumonia | 淋巴球性間質性肺炎
+HP | Hypersensitivity pneumonitis | 過敏性肺炎
+CTD | Connective tissue disease | 結締組織疾病
+SSc | Systemic sclerosis | 全身性硬化症（硬皮症）
+RA | Rheumatoid arthritis | 類風濕性關節炎
+CWP | Coal workers' pneumoconiosis | 煤礦工人塵肺症
+PMF | Progressive massive fibrosis | 進行性大量纖維化 | 塵肺症的嚴重型
+SiO₂ | Silicon dioxide (free silica) | 二氧化矽（游離矽）
+HRCT | High-resolution computed tomography | 高解析度電腦斷層
+BAL | Bronchoalveolar lavage | 支氣管肺泡沖洗
+CF | Cystic fibrosis | 囊狀纖維化
+HPOA | Hypertrophic pulmonary osteoarthropathy | 肥厚性肺骨關節病變 | 杵狀指、長骨痛，想到肺癌
+AZA | Azathioprine | 硫唑嘌呤 | 免疫抑制劑
+MMF | Mycophenolate mofetil | 黴酚酸酯 | 免疫抑制劑
+TPMT | Thiopurine methyltransferase | 硫嘌呤甲基轉移酶
+AHI | Apnea-hypopnea index | 呼吸中止－低通氣指數 | 每小時次數，≥ 5 不正常
+OSAHS | Obstructive sleep apnea-hypopnea syndrome | 阻塞性睡眠呼吸中止－低通氣症候群
+AMS @here | Acute mountain sickness | 急性高山病
+HACE | High-altitude cerebral edema | 高海拔腦水腫
+HAPE | High-altitude pulmonary edema | 高海拔肺水腫
+CAP | Community-acquired pneumonia | 社區型肺炎
+HAP | Hospital-acquired pneumonia | 院內型肺炎 | 住院 ≥ 48 小時才發生
+VAP | Ventilator-associated pneumonia | 呼吸器相關肺炎 | 插管 ≥ 48 小時才發生
+CURB-65 | Confusion, Urea, Respiratory rate, Blood pressure, age ≥ 65 | 社區型肺炎嚴重度分數
+CRB-65 | Confusion, Respiratory rate, Blood pressure, age ≥ 65 | 不用抽血的肺炎嚴重度分數
+PSI | Pneumonia Severity Index | 肺炎嚴重度指數
+LPF | Low-power field | 低倍視野
+FQ | Fluoroquinolone | 氟喹諾酮類抗生素 | 字尾 -floxacin
+BL | Beta-lactam | β-內醯胺類抗生素
+CA-MRSA | Community-associated methicillin-resistant Staphylococcus aureus | 社區型 MRSA
+ESBL | Extended-spectrum beta-lactamase | 超廣效 β-內醯胺酶 | 分解第三代頭孢菌素
+GNB | Gram-negative bacilli | 革蘭氏陰性桿菌
+PCP | Pneumocystis pneumonia | 肺囊蟲肺炎
+PCV | Pneumococcal conjugate vaccine | 結合型肺炎鏈球菌疫苗
+PCV13 | 13-valent pneumococcal conjugate vaccine | 13 價結合型肺炎鏈球菌疫苗
+PPV23 | 23-valent pneumococcal polysaccharide vaccine | 23 價多醣體肺炎鏈球菌疫苗
+COVID | Coronavirus disease | 新冠病毒感染
+MTB | Mycobacterium tuberculosis | 結核分枝桿菌
+NTM | Nontuberculous mycobacteria | 非結核分枝桿菌
+MAC | Mycobacterium avium complex | 鳥型分枝桿菌群
+LTBI | Latent tuberculosis infection | 潛伏結核感染
+IGRA | Interferon-gamma release assay | 丙型干擾素釋放試驗 | 抽血驗結核感染，不受卡介苗影響
+TST | Tuberculin skin test | 結核菌素皮膚試驗
+ESAT-6 | Early secretory antigenic target 6 | 結核菌特異抗原 | IGRA 用它刺激 T 細胞
+CFP-10 | Culture filtrate protein 10 | 結核菌特異抗原 | IGRA 用它刺激 T 細胞
+NAA | Nucleic acid amplification | 核酸擴增檢驗
+BCG | Bacille Calmette-Guérin | 卡介苗
+INH | Isoniazid | 抗結核藥 isoniazid | 補 vitamin B6 預防神經病變
+RIF | Rifampin (rifampicin) | 抗結核藥 rifampin | 尿液變橘紅色；藥物交互作用多
+PZA | Pyrazinamide | 抗結核藥 pyrazinamide | 尿酸會升高
+EMB | Ethambutol | 抗結核藥 ethambutol | 視神經炎
+HRE | Isoniazid (H), rifampin (R), ethambutol (E) | 三種抗結核藥的組合
+RZ | Rifampin (R), pyrazinamide (Z) | 兩種抗結核藥的組合
+MDR | Multidrug-resistant | 多重抗藥 | 結核：至少 INH ＋ RIF 抗藥
+XDR | Extensively drug-resistant | 廣泛抗藥
+DOT | Directly observed therapy | 都治：關懷員看著病人吃藥
+BPaLM | Bedaquiline, pretomanid, linezolid, moxifloxacin | 抗藥性結核的六個月組合
+IRIS | Immune reconstitution inflammatory syndrome | 免疫重建發炎症候群
+MTB/RIF | Mycobacterium tuberculosis / rifampin resistance (assay) | 同時驗結核菌與 rifampin 抗藥的核酸檢驗
+CTPA | Computed tomography pulmonary angiography | 肺動脈電腦斷層攝影
+CTEPH | Chronic thromboembolic pulmonary hypertension | 慢性血栓栓塞性肺高壓
+PAH | Pulmonary arterial hypertension | 肺動脈高壓
+PICC | Peripherally inserted central catheter | 周邊置入中心靜脈導管
+PE | Pulmonary embolism | 肺栓塞
+G20210A | Prothrombin gene G20210A mutation | 凝血酶原基因突變 | 容易血栓
+VOD | Veno-occlusive disease | 肝靜脈阻塞病
+EGDT | Early goal-directed therapy | 早期目標導向治療
+SSC | Surviving Sepsis Campaign | 敗血症存活運動（國際指引）
+SOFA | Sequential Organ Failure Assessment | 器官衰竭評估分數
+qSOFA | Quick Sequential Organ Failure Assessment | 快速器官衰竭評估分數 | 意識、呼吸 ≥ 22、收縮壓 ≤ 100
+NE | Norepinephrine | 正腎上腺素
+GCS | Glasgow Coma Scale | 昏迷指數
+SBT | Spontaneous breathing trial | 自發呼吸測試 | 看能不能拔管
+RSBI | Rapid shallow breathing index | 淺快呼吸指數 | < 105 較可能脫離呼吸器
+NIF | Negative inspiratory force | 最大吸氣負壓
+PIP @here | Peak inspiratory pressure | 最大吸氣壓力（呼吸器）
+NIPPV | Noninvasive positive-pressure ventilation | 非侵襲性正壓呼吸器
+VV-ECMO | Venovenous extracorporeal membrane oxygenation | 靜脈－靜脈葉克膜 | 只支持肺
+BLS | Basic life support | 基本救命術
+C-A-B | Circulation, Airway, Breathing | 先壓胸、再呼吸道、再呼吸
+AED | Automated external defibrillator | 自動體外去顫器
+ROSC | Return of spontaneous circulation | 恢復自發性循環
+TTM | Targeted temperature management | 目標溫度管理
+pVT | Pulseless ventricular tachycardia | 無脈性心室心搏過速 | 要電擊
+IO | Intraosseous | 骨內注射
+ATLS | Advanced Trauma Life Support | 高級創傷救命術
+TCA | Tricyclic antidepressant | 三環抗憂鬱劑
+ATS | American Thoracic Society | 美國胸腔學會
+ERS | European Respiratory Society | 歐洲呼吸學會
+IDSA | Infectious Diseases Society of America | 美國感染症醫學會
+USPSTF | US Preventive Services Task Force | 美國預防服務工作小組
+EULAR | European Alliance of Associations for Rheumatology | 歐洲風濕病學聯盟
+GERD | Gastroesophageal reflux disease | 胃食道逆流
+IBD | Inflammatory bowel disease | 發炎性腸道疾病
+CNS | Central nervous system | 中樞神經系統
+ANCA | Antineutrophil cytoplasmic antibody | 抗嗜中性球細胞質抗體
+GPA | Granulomatosis with polyangiitis | 肉芽腫性多血管炎 | 舊稱 Wegener
+EGPA | Eosinophilic granulomatosis with polyangiitis | 嗜酸性肉芽腫性多血管炎 | 舊稱 Churg-Strauss
+MPA | Microscopic polyangiitis | 顯微性多血管炎
+dsDNA | Double-stranded DNA | 雙股 DNA
+aCL | Anticardiolipin antibody | 抗心磷脂抗體
+CAPS | Catastrophic antiphospholipid syndrome | 災難性抗磷脂症候群
+CCP | Cyclic citrullinated peptide | 環瓜胺酸胜肽 | 抗 CCP 抗體是類風濕性關節炎的標記
+RV/TLC | Residual volume / total lung capacity | 肺餘容積占肺總量的比例 | 高代表空氣滯留
+PA @here | Posteroanterior | 後前位（X 光從背後往前照）
+BT @here | Body temperature | 體溫
+FEF₂₅–₇₅ | Forced expiratory flow at 25–75% of FVC | 用力吐氣中段流速 | 反映小氣道
+PCO₂ | Partial pressure of carbon dioxide | 二氧化碳分壓
+VKOR | Vitamin K epoxide reductase | 維生素 K 環氧化物還原酶 | warfarin 抑制它
+CEA @here | Carcinoembryonic antigen | 癌胚抗原 | 腺癌的標記，間皮瘤陰性
+ADA @here | Adenosine deaminase | 腺苷去胺酶 | 結核性肋膜積水會升高
+RR @here | Respiratory rate | 呼吸速率
+RR @chest-imaging-pft | RR interval | RR 間期（兩個 R 波之間）
+RR @chest-tb-treatment | Rifampin-resistant | 對 rifampin 抗藥
+PAS @here | Para-aminosalicylic acid | 對胺基水楊酸 | 二線抗結核藥
+PAS @critical-bls-acls | Procainamide, Amiodarone, Sotalol | 寬 QRS 心搏過速用藥的口訣
+ART @here | Antiretroviral therapy | 抗反轉錄病毒治療（HIV）
+HES @here | Hydroxyethyl starch | 羥乙基澱粉（膠體輸液） | 敗血症不建議用
+TV @here | Tidal volume | 潮氣容積
+PC @here | Pressure control | 壓力控制（呼吸器模式）
+CAP @chest-lung-cancer-dx | Cyclophosphamide, doxorubicin (Adriamycin), cisplatin (Platinol) | 胸腺瘤化療組合
+T3 @chest-lung-cancer-tx | Tumor stage T3 | 腫瘤大小與侵犯範圍第 3 級
+T4 @chest-lung-cancer-tx | Tumor stage T4 | 腫瘤大小與侵犯範圍第 4 級
+ACR @here | American College of Rheumatology | 美國風濕病學會
+
+RV @here | Residual volume | 肺餘容積 | 用力吐完後還留在肺裡的氣
+UA @here | Uric acid | 尿酸
+skip: ADAURA AVERT CASSINI PANTHER ARDSNet HCPLive GeneXpert N/L T/D XDR-TB Acid-Base R-R IHD MAHA PDF
+skip: McConnell

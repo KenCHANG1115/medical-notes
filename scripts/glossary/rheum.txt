@@ -1,0 +1,90 @@
+# dept: 免疫風濕科
+
+ACPA | Anticitrullinated protein antibody | 抗瓜胺酸化蛋白抗體（anti-CCP） | 類風濕性關節炎的標記
+ASAS | Assessment of SpondyloArthritis international Society | 國際脊椎關節炎評估學會（準則）
+AS @here | Ankylosing spondylitis | 僵直性脊椎炎
+SpA | Spondyloarthritis | 脊椎關節炎
+axSpA | Axial spondyloarthritis | 中軸型脊椎關節炎
+PsA | Psoriatic arthritis | 乾癬性關節炎
+ReA | Reactive arthritis | 反應性關節炎
+CASPAR | Classification Criteria for Psoriatic Arthritis | 乾癬性關節炎分類準則
+OA | Osteoarthritis | 退化性關節炎
+BAFF/BLyS | B-cell activating factor / B-lymphocyte stimulator | B 細胞活化因子 | belimumab 擋它
+C1-INH | C1 esterase inhibitor | C1 酯酶抑制蛋白 | 缺乏造成遺傳性血管性水腫
+HAE | Hereditary angioedema | 遺傳性血管性水腫
+CD40L | CD40 ligand | CD40 配體 | 缺乏造成高 IgM 症候群
+CDAI | Clinical Disease Activity Index | 臨床疾病活性指數（類風濕性關節炎）
+SDAI | Simplified Disease Activity Index | 簡易疾病活性指數（類風濕性關節炎）
+DAS28 | Disease Activity Score in 28 joints | 28 個關節疾病活性分數
+SLEDAI | Systemic Lupus Erythematosus Disease Activity Index | 狼瘡疾病活性指數
+SLICC | Systemic Lupus International Collaborating Clinics | 狼瘡國際合作組織（分類準則）
+CHCC | Chapel Hill Consensus Conference | Chapel Hill 血管炎分類
+CMC1 | First carpometacarpal (joint) | 第一腕掌關節
+DIP | Distal interphalangeal (joint) | 遠端指間關節
+PIP | Proximal interphalangeal (joint) | 近端指間關節
+MTP | Metatarsophalangeal (joint) | 蹠趾關節
+CYC | Cyclophosphamide | 環磷醯胺
+HCQ | Hydroxychloroquine | 羥氯奎寧 | 要追蹤視網膜
+LEF | Leflunomide | 抗風濕藥 leflunomide
+SSZ | Sulfasalazine | 抗風濕藥 sulfasalazine
+RTX | Rituximab | 抗 CD20 抗體 rituximab
+Cyclosporine-A | Cyclosporine A | 環孢靈
+DMARD | Disease-modifying antirheumatic drug | 疾病修飾抗風濕藥
+csDMARD | Conventional synthetic disease-modifying antirheumatic drug | 傳統合成抗風濕藥 | MTX、SSZ、HCQ、LEF
+bDMARD | Biologic disease-modifying antirheumatic drug | 生物製劑抗風濕藥
+ULT | Urate-lowering therapy | 降尿酸治療
+MSU | Monosodium urate | 單鈉尿酸鹽（痛風結晶）
+HPRT | Hypoxanthine-guanine phosphoribosyltransferase | 次黃嘌呤鳥糞嘌呤磷酸核糖轉移酶 | 缺乏是 Lesch-Nyhan
+NLRP3 | NOD-like receptor family pyrin domain-containing 3 | 發炎體 NLRP3 | 被尿酸結晶活化，放出 IL-1β
+NLR | NOD-like receptor | NOD 樣受體 | 在細胞質
+TLR | Toll-like receptor | Toll 樣受體
+TLR4 | Toll-like receptor 4 | Toll 樣受體 4 | 認內毒素
+PRR | Pattern recognition receptor | 模式辨識受體
+PAMP | Pathogen-associated molecular pattern | 病原相關分子模式
+DAMP | Damage-associated molecular pattern | 損傷相關分子模式
+APC @here | Antigen-presenting cell | 抗原呈現細胞
+MHC | Major histocompatibility complex | 主要組織相容性複合體
+DP, DQ, DR | Human leukocyte antigen class II (DP, DQ, DR) | 人類白血球抗原第二類分子 | 把抗原給 CD4 T 細胞
+TCR | T-cell receptor | T 細胞受體
+FKBP-12, FKBP12 | FK506-binding protein 12 | FK506 結合蛋白 | tacrolimus、sirolimus 先和它結合
+FoxP3 | Forkhead box P3 | 調節型 T 細胞的關鍵轉錄因子
+GATA-3 | GATA-binding protein 3 | Th2 的關鍵轉錄因子
+ROR | Retinoic acid-related orphan receptor | Th17 的關鍵轉錄因子（RORγt）
+PM | Polymyositis | 多發性肌炎
+DM @here | Dermatomyositis | 皮肌炎
+IBM | Inclusion body myositis | 包涵體肌炎 | > 50 歲、手指屈肌與大腿無力
+IMNM | Immune-mediated necrotizing myopathy | 免疫媒介壞死性肌病變
+MDA5 | Melanoma differentiation-associated protein 5 | 皮肌炎抗體 MDA5 | 快速惡化的間質性肺病
+SAE | Small ubiquitin-like modifier-activating enzyme | 皮肌炎抗體 SAE
+SCLE | Subacute cutaneous lupus erythematosus | 亞急性皮膚型紅斑性狼瘡
+MCTD | Mixed connective tissue disease | 混合型結締組織病 | anti-U1 RNP
+UCTD | Undifferentiated connective tissue disease | 未分化結締組織病
+RNP | Ribonucleoprotein | 核糖核蛋白
+U1-RNP | U1 small nuclear ribonucleoprotein | U1 小核核糖核蛋白 | 抗體是混合型結締組織病的標記
+SSB | Sjögren's syndrome-related antigen B (La) | 乾燥症相關抗原 B（La）
+SS-A/SS-B | Sjögren's syndrome-related antigens A and B | 乾燥症相關抗原 A 與 B
+PM/Scl | Polymyositis/scleroderma (antibody) | 多發性肌炎與硬皮症重疊的抗體
+CREST | Calcinosis, Raynaud, Esophageal dysmotility, Sclerodactyly, Telangiectasia | 侷限型硬皮症的五個表現 | 鈣化、雷諾氏、食道蠕動差、指硬化、微血管擴張
+dcSSc | Diffuse cutaneous systemic sclerosis | 瀰漫型全身性硬化症
+lcSSc | Limited cutaneous systemic sclerosis | 侷限型全身性硬化症
+GAVE | Gastric antral vascular ectasia | 胃竇血管擴張（西瓜胃）
+RA-ILD | Rheumatoid arthritis-associated interstitial lung disease | 類風濕性關節炎相關間質性肺病
+RS3PE | Remitting seronegative symmetrical synovitis with pitting edema | 緩解型血清陰性對稱性滑膜炎合併凹陷性水腫
+T-LGL | T-cell large granular lymphocyte (leukemia) | T 細胞大顆粒淋巴球（白血病）
+TILL | Tumor necrosis factor inhibitor-induced lupus-like syndrome | 抗 TNF 藥引起的狼瘡樣症候群
+WAS | Wiskott-Aldrich syndrome | Wiskott-Aldrich 症候群 | 血小板少、濕疹、反覆感染
+IgG4-RD | Immunoglobulin G4-related disease | IgG4 相關疾病
+cANCA | Cytoplasmic antineutrophil cytoplasmic antibody | 細胞質型抗嗜中性球細胞質抗體 | 肉芽腫性多血管炎
+HBV-PAN | Hepatitis B virus-associated polyarteritis nodosa | B 肝相關結節性多動脈炎
+MACE | Major adverse cardiovascular events | 主要不良心血管事件
+MMPs | Matrix metalloproteinases | 基質金屬蛋白酶 | 分解軟骨
+STIR | Short tau inversion recovery | 抑脂的 MRI 序列 | 看骨髓水腫
+PICO | Population, Intervention, Comparison, Outcome | 實證醫學問題的四個要素
+RF | Rheumatoid factor | 類風濕因子
+MS @here | Multiple sclerosis | 多發性硬化症
+E2 @here | Prostaglandin E2 | 前列腺素 E2
+ACR @here | American College of Rheumatology | 美國風濕病學會
+PAD @here | Peptidylarginine deiminase | 把 arginine 變成 citrulline 的酵素 | 產生 ACPA 的抗原
+
+skip: C3/C4 C3/C4/CH50 CRP/ESR ESR/CRP EULAR/ACR II/V III/IV/V La/SSB SSB/La SSA/Ro SSA/SSB Sm/RNP PLEX/IVIG PR3/MPO RF/ACPA cANCA/PR3
+skip: RI

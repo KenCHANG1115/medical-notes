@@ -1,0 +1,250 @@
+# dept: 新陳代謝科
+
+A-I | Apolipoprotein A-I | 載脂蛋白 A-I | HDL 的主要蛋白，活化 LCAT
+C-II | Apolipoprotein C-II | 載脂蛋白 C-II | 活化 LPL
+C-III | Apolipoprotein C-III | 載脂蛋白 C-III | 抑制 LPL
+ApoA-I | Apolipoprotein A-I | 載脂蛋白 A-I | HDL 的主要蛋白，活化 LCAT
+ApoA-V | Apolipoprotein A-V | 載脂蛋白 A-V | 幫助 LPL 分解三酸甘油脂
+ApoB | Apolipoprotein B | 載脂蛋白 B
+ApoB-100, ApoB100 | Apolipoprotein B-100 | 載脂蛋白 B-100 | 肝臟做的，在 VLDL、IDL、LDL 上
+ApoB-48, ApoB48 | Apolipoprotein B-48 | 載脂蛋白 B-48 | 腸道做的，在乳糜微粒上
+ApoC | Apolipoprotein C | 載脂蛋白 C
+ApoC-II | Apolipoprotein C-II | 載脂蛋白 C-II | 活化 LPL
+ApoC-III | Apolipoprotein C-III | 載脂蛋白 C-III | 抑制 LPL
+ApoE | Apolipoprotein E | 載脂蛋白 E | 讓肝臟收回殘餘脂蛋白
+APOA5 | Apolipoprotein A5 (gene) | 載脂蛋白 A-V 基因
+APOB | Apolipoprotein B (gene) | 載脂蛋白 B 基因
+APOC2 | Apolipoprotein C2 (gene) | 載脂蛋白 C-II 基因
+ABCA1 | ATP-binding cassette transporter A1 | 把膽固醇送出細胞的轉運蛋白 | Tangier 病
+ABCG5 | ATP-binding cassette transporter G5 | 把植物固醇排出去的轉運蛋白 | 缺陷造成谷固醇血症
+ABCG8 | ATP-binding cassette transporter G8 | 把植物固醇排出去的轉運蛋白 | 缺陷造成谷固醇血症
+ABCC8 | ATP-binding cassette transporter C8 (gene) | 磺醯尿素受體基因
+ANGPTL3 | Angiopoietin-like 3 | 類血管生成素 3 | 會抑制 LPL
+CETP | Cholesteryl ester transfer protein | 膽固醇酯轉運蛋白
+LCAT | Lecithin-cholesterol acyltransferase | 卵磷脂膽固醇醯基轉移酶 | 讓 HDL 成熟
+LPL | Lipoprotein lipase | 脂蛋白脂解酶 | 在微血管分解三酸甘油脂
+HL @here | Hepatic lipase | 肝脂酶
+GPIHBP1 | Glycosylphosphatidylinositol-anchored high-density lipoprotein-binding protein 1 | 把 LPL 固定在微血管壁的蛋白
+LMF1 | Lipase maturation factor 1 | 脂解酶成熟因子 1
+MTP, MTTP | Microsomal triglyceride transfer protein | 微粒體三酸甘油脂轉運蛋白 | 組裝 VLDL、乳糜微粒
+NPC1L1 | Niemann-Pick C1-like 1 | 腸道吸收膽固醇的蛋白 | ezetimibe 的作用點
+SR-BI | Scavenger receptor class B type I | 清道夫受體 B1 | 肝臟靠它收 HDL 的膽固醇
+LDLR | Low-density lipoprotein receptor | LDL 受體
+LDL-C | Low-density lipoprotein cholesterol | 低密度脂蛋白膽固醇
+HDL | High-density lipoprotein | 高密度脂蛋白
+HDL-C | High-density lipoprotein cholesterol | 高密度脂蛋白膽固醇
+VLDL | Very-low-density lipoprotein | 極低密度脂蛋白
+IDL | Intermediate-density lipoprotein | 中密度脂蛋白
+Lp-X | Lipoprotein X | 膽汁淤積時出現的異常脂蛋白
+HMG-CoA | 3-Hydroxy-3-methylglutaryl coenzyme A | 羥甲基戊二酸單醯輔酶 A | statin 抑制它的還原酶
+FH | Familial hypercholesterolemia | 家族性高膽固醇血症
+HeFH | Heterozygous familial hypercholesterolemia | 異型合子家族性高膽固醇血症
+HoFH | Homozygous familial hypercholesterolemia | 同型合子家族性高膽固醇血症
+ARH | Autosomal recessive hypercholesterolemia | 體染色體隱性高膽固醇血症
+FCHL | Familial combined hyperlipidemia | 家族性混合型高血脂
+FCS | Familial chylomicronemia syndrome | 家族性乳糜微粒血症
+FDBL | Familial dysbetalipoproteinemia | 家族性異常 β 脂蛋白血症 | 第 III 型，手掌黃色瘤
+FPLD | Familial partial lipodystrophy | 家族性部分脂肪營養不良
+PCSK9i | PCSK9 inhibitor | PCSK9 抑制劑
+EPA | Eicosapentaenoic acid | 二十碳五烯酸 | omega-3 脂肪酸
+DHA | Docosahexaenoic acid | 二十二碳六烯酸 | omega-3 脂肪酸
+CoQ10 | Coenzyme Q10 | 輔酶 Q10
+SAMS | Statin-associated muscle symptoms | statin 相關肌肉症狀
+NCEP | National Cholesterol Education Program | 美國國家膽固醇教育計畫
+NIH | National Institutes of Health | 美國國家衛生研究院
+NNH | Number needed to harm | 傷害人數 | 治療幾個人會多一個人受害
+DDI | Drug-drug interaction | 藥物交互作用
+T1DM | Type 1 diabetes mellitus | 第一型糖尿病
+LADA | Latent autoimmune diabetes in adults | 成人潛伏性自體免疫糖尿病
+MODY | Maturity-onset diabetes of the young | 年輕發作的成年型糖尿病 | 單一基因、體染色體顯性
+GCK | Glucokinase | 葡萄糖激酶 | β 細胞的血糖感測器；MODY 2
+HNF-1 | Hepatocyte nuclear factor 1 | 肝細胞核因子 1 | HNF-1α 是 MODY 3，對 SU 有效
+IPF-1 | Insulin promoter factor 1 | 胰島素啟動子因子 1 | MODY 4
+FPG | Fasting plasma glucose | 空腹血糖
+IFG | Impaired fasting glucose | 空腹血糖異常
+IGT | Impaired glucose tolerance | 葡萄糖耐受不良
+NGT | Normal glucose tolerance | 葡萄糖耐受正常
+eAG | Estimated average glucose | 估算平均血糖
+CGM | Continuous glucose monitoring | 連續血糖監測
+TIR | Time in range | 血糖在目標範圍內的時間比例
+AID | Automated insulin delivery | 自動胰島素輸注系統
+HHS | Hyperglycemic hyperosmolar state | 高血糖高滲透壓狀態
+OHB | Hydroxybutyrate (beta-) | β-羥基丁酸 | DKA 最主要的酮體
+HAAF | Hypoglycemia-associated autonomic failure | 低血糖相關自主神經失調 | 反覆低血糖後變成沒有警覺
+GAD | Glutamic acid decarboxylase | 麩胺酸脫羧酶 | 抗體是第一型糖尿病的標記
+GAD65 | Glutamic acid decarboxylase 65 | 麩胺酸脫羧酶 65 | 抗體是第一型糖尿病的標記
+IA-2, IA-2A | Islet antigen 2 (antibody) | 胰島抗原 2（抗體）
+IAA | Insulin autoantibody | 胰島素自體抗體
+ICA512 | Islet cell antigen 512 | 胰島細胞抗原 512（就是 IA-2）
+ZnT8 | Zinc transporter 8 | 鋅轉運蛋白 8 | 抗體是第一型糖尿病的標記
+IAPP | Islet amyloid polypeptide | 胰島類澱粉胜肽（amylin）
+GIP | Glucose-dependent insulinotropic polypeptide | 葡萄糖依賴型促胰島素胜肽
+GLP-1RA | Glucagon-like peptide-1 receptor agonist | GLP-1 受體致效劑 | 字尾 -glutide；減重、保護心腎
+DPP-4i | Dipeptidyl peptidase-4 inhibitor | DPP-4 抑制劑 | 字尾 -gliptin
+SU | Sulfonylurea | 磺醯尿素類降血糖藥 | 會低血糖
+SUR | Sulfonylurea receptor | 磺醯尿素受體
+K-ATP | ATP-sensitive potassium channel | ATP 敏感性鉀通道 | 關閉後 β 細胞分泌胰島素
+GLUT | Glucose transporter | 葡萄糖轉運蛋白
+GLUT4 | Glucose transporter type 4 | 第 4 型葡萄糖轉運蛋白 | 肌肉、脂肪，要靠胰島素
+IRS | Insulin receptor substrate | 胰島素受體受質
+PI3 | Phosphatidylinositol 3 | 磷脂醯肌醇 3（激酶）
+PPAR | Peroxisome proliferator-activated receptor | 過氧化體增殖活化受體 | TZD、fibrate 的作用點
+PPARG | Peroxisome proliferator-activated receptor gamma (gene) | PPAR-γ 基因
+NPH | Neutral protamine Hagedorn (insulin) | 中效胰島素
+RI | Regular insulin | 短效（常規）胰島素
+AGEs | Advanced glycation end products | 晚期糖化終產物
+VEGF-A | Vascular endothelial growth factor A | 血管內皮生長因子 A
+BDR | Background diabetic retinopathy | 背景期糖尿病視網膜病變
+NPDR | Nonproliferative diabetic retinopathy | 非增殖性糖尿病視網膜病變
+PPDR | Preproliferative diabetic retinopathy | 前增殖期糖尿病視網膜病變
+PDR | Proliferative diabetic retinopathy | 增殖性糖尿病視網膜病變 | 長新生血管
+IRMA | Intraretinal microvascular abnormalities | 視網膜內微血管異常
+DSPN | Distal symmetric polyneuropathy | 遠端對稱性多發神經病變 | 手套襪子型
+LOPS | Loss of protective sensation | 失去保護性感覺
+DSMES | Diabetes self-management education and support | 糖尿病自我管理衛教與支持
+MNT | Medical nutrition therapy | 醫學營養治療
+DCCT | Diabetes Control and Complications Trial | 第一型糖尿病嚴格控糖試驗 | 試驗名稱
+EDIC | Epidemiology of Diabetes Interventions and Complications | DCCT 的後續追蹤 | 研究名稱
+UKPDS | United Kingdom Prospective Diabetes Study | 英國第二型糖尿病前瞻研究 | 研究名稱
+ACCORD | Action to Control Cardiovascular Risk in Diabetes | 糖尿病嚴格控制與心血管風險試驗 | 試驗名稱
+ADVANCE | Action in Diabetes and Vascular Disease: Preterax and Diamicron MR Controlled Evaluation | 糖尿病嚴格控制與血管疾病試驗 | 試驗名稱
+VADT | Veterans Affairs Diabetes Trial | 美國退伍軍人糖尿病試驗 | 試驗名稱
+NICE-SUGAR | Normoglycemia in Intensive Care Evaluation–Survival Using Glucose Algorithm Regulation | 加護病房嚴格控糖試驗 | 試驗名稱
+DPP | Diabetes Prevention Program | 糖尿病預防計畫 | 研究名稱
+MASLD | Metabolic dysfunction-associated steatotic liver disease | 代謝功能障礙相關脂肪肝 | 舊稱 NAFLD
+MASH | Metabolic dysfunction-associated steatohepatitis | 代謝功能障礙相關脂肪肝炎 | 舊稱 NASH
+D5W | 5% dextrose in water | 5% 葡萄糖水
+TPN | Total parenteral nutrition | 全靜脈營養
+TEN @here | Total enteral nutrition | 全腸道營養（管灌）
+KPO₄ | Potassium phosphate | 磷酸鉀
+KCl | Potassium chloride | 氯化鉀
+HCO₃, HCO3 | Bicarbonate | 碳酸氫根
+PCO2 | Partial pressure of carbon dioxide | 二氧化碳分壓
+UTI | Urinary tract infection | 泌尿道感染
+KP | Klebsiella pneumoniae | 克雷伯氏肺炎桿菌
+AVP | Arginine vasopressin | 精胺酸血管加壓素（就是 ADH）
+SIAD | Syndrome of inappropriate antidiuresis | 不當抗利尿症候群 | SIADH 的新名稱
+GH | Growth hormone | 生長激素
+IGF-1, IGF-I | Insulin-like growth factor 1 | 類胰島素生長因子 1 | 篩檢肢端肥大症
+IGF-II | Insulin-like growth factor 2 | 類胰島素生長因子 2
+IGF-1R | Insulin-like growth factor 1 receptor | 類胰島素生長因子 1 受體 | teprotumumab 的作用點
+HPA | Hypothalamic-pituitary-adrenal (axis) | 下視丘－腦垂體－腎上腺軸
+HPL | Human placental lactogen | 人類胎盤泌乳素
+POMC | Pro-opiomelanocortin | 前腦啡黑細胞促素皮促素 | ACTH 的前驅物；多了皮膚變黑
+DST | Dexamethasone suppression test | dexamethasone 抑制試驗 | 篩檢庫欣氏症候群
+IPSS | Inferior petrosal sinus sampling | 岩下竇採血 | 分辨腦垂體還是異位 ACTH
+AVS | Adrenal venous sampling | 腎上腺靜脈採血 | 分單側還是雙側醛固酮過多
+PRA | Plasma renin activity | 血漿腎素活性
+HU | Hounsfield unit | 電腦斷層密度單位
+CYP21A2 | Cytochrome P450 family 21 subfamily A member 2 (gene) | 21-羥化酶基因 | CAH 最常見的缺陷
+PPGL | Pheochromocytoma and paraganglioma | 嗜鉻細胞瘤與副神經節瘤
+MIBG, I-MIBG | Metaiodobenzylguanidine | 核醫掃描示蹤劑 MIBG | 找嗜鉻細胞瘤
+VMA | Vanillylmandelic acid | 香草扁桃酸 | 兒茶酚胺的代謝物
+SDHx | Succinate dehydrogenase genes | 琥珀酸去氫酶基因群 | 遺傳性副神經節瘤
+F-DOPA | Fluorodopa | 氟化多巴 | 正子攝影示蹤劑
+Ga-DOTATATE | Gallium-68 DOTA-octreotate | 鎵-68 體抑素受體正子攝影 | 找神經內分泌瘤
+VHL | Von Hippel-Lindau disease | 逢希伯－林道症候群 | 血管母細胞瘤、腎細胞癌、嗜鉻細胞瘤
+NF1 | Neurofibromatosis type 1 | 第一型神經纖維瘤病
+MEN | Multiple endocrine neoplasia | 多發性內分泌腫瘤
+MEN1 | Multiple endocrine neoplasia type 1 | 第 1 型多發性內分泌腫瘤 | 副甲狀腺、胰臟、腦垂體
+MEN2 | Multiple endocrine neoplasia type 2 | 第 2 型多發性內分泌腫瘤 | RET 突變；甲狀腺髓質癌
+MEN2A | Multiple endocrine neoplasia type 2A | 第 2A 型多發性內分泌腫瘤 | 髓質癌、嗜鉻細胞瘤、副甲狀腺
+MEN2B, MEN3 | Multiple endocrine neoplasia type 2B (type 3) | 第 2B 型多發性內分泌腫瘤 | 髓質癌、嗜鉻細胞瘤、黏膜神經瘤、Marfan 體型
+MMMP | Medullary thyroid cancer, Marfanoid, Mucosal neuroma, Pheochromocytoma | MEN 2B 的口訣
+CDKN1B | Cyclin-dependent kinase inhibitor 1B (gene) | 細胞週期抑制蛋白 p27 基因 | MEN 4
+PRKAR1A | Protein kinase cAMP-dependent type I regulatory subunit alpha (gene) | 蛋白激酶 A 調節次單元基因 | Carney complex
+AIRE | Autoimmune regulator (gene) | 自體免疫調節基因 | APS-1
+APS-1 | Autoimmune polyendocrine syndrome type 1 | 第 1 型自體免疫多腺體症候群 | 念珠菌、副甲狀腺低下、Addison
+APS-2 | Autoimmune polyendocrine syndrome type 2 | 第 2 型自體免疫多腺體症候群 | Addison、甲狀腺病、第一型糖尿病
+IPEX | Immune dysregulation, polyendocrinopathy, enteropathy, X-linked | 免疫失調、多發內分泌病、腸病變 X 性聯症候群
+FOXP3 | Forkhead box P3 (gene) | 調節型 T 細胞的關鍵基因
+POEMS | Polyneuropathy, Organomegaly, Endocrinopathy, Monoclonal protein, Skin changes | POEMS 症候群 | 多發神經病變、器官腫大、內分泌異常、單株蛋白、皮膚變化
+NET, NETs | Neuroendocrine tumor | 神經內分泌瘤
+ZES | Zollinger-Ellison syndrome | 胃泌素瘤症候群
+PUD | Peptic ulcer disease | 消化性潰瘍
+EUS | Endoscopic ultrasound | 內視鏡超音波
+KAL, KAL1, ANOS1 | Kallmann syndrome gene 1 (anosmin 1) | Kallmann 症候群的基因 | 嗅覺喪失 ＋ 性腺低下
+PHPT | Primary hyperparathyroidism | 原發性副甲狀腺亢進
+iPTH | Intact parathyroid hormone | 完整副甲狀腺素
+FHH | Familial hypocalciuric hypercalcemia | 家族性低尿鈣高血鈣症 | 不用開刀
+PHP | Pseudohypoparathyroidism | 偽副甲狀腺低下 | 身體對 PTH 沒反應
+AHO | Albright hereditary osteodystrophy | Albright 遺傳性骨失養症 | 矮胖、圓臉、第四掌骨短
+FGF-23 | Fibroblast growth factor 23 | 纖維母細胞生長因子 23 | 讓腎臟排磷
+OAF | Osteoclast-activating factor | 噬骨細胞活化因子
+RANKL | Receptor activator of nuclear factor kappa-B ligand | RANK 配體 | 活化噬骨細胞；denosumab 擋它
+DXA, DEXA | Dual-energy X-ray absorptiometry | 雙能量 X 光骨密度檢查
+FRAX | Fracture Risk Assessment Tool | 骨折風險評估工具
+VFA | Vertebral fracture assessment | 脊椎骨折評估
+MRONJ | Medication-related osteonecrosis of the jaw | 藥物相關顎骨壞死
+RTA | Renal tubular acidosis | 腎小管酸中毒
+hsTSH | High-sensitivity thyroid-stimulating hormone | 高敏感度促甲狀腺激素
+rhTSH | Recombinant human thyroid-stimulating hormone | 基因重組促甲狀腺激素
+TSH-R | Thyroid-stimulating hormone receptor | 促甲狀腺激素受體
+TSI | Thyroid-stimulating immunoglobulin | 甲狀腺刺激免疫球蛋白 | Graves disease
+TPO | Thyroid peroxidase | 甲狀腺過氧化酶
+MIT | Monoiodotyrosine | 一碘酪胺酸
+DIT | Diiodotyrosine | 二碘酪胺酸
+NIS | Sodium-iodide symporter | 鈉碘共同轉運蛋白 | 甲狀腺吸碘的門
+MMI | Methimazole | 抗甲狀腺藥 methimazole
+ATD | Antithyroid drug | 抗甲狀腺藥
+SSKI | Saturated solution of potassium iodide | 飽和碘化鉀溶液
+RAIU | Radioactive iodine uptake | 放射碘攝取率
+AIT | Amiodarone-induced thyrotoxicosis | amiodarone 引起的甲狀腺毒症
+BWPS | Burch-Wartofsky Point Scale | 甲狀腺風暴評分 | ≥ 45 分很可能是
+TS1, TS2 | Thyroid storm 1 (definite), 2 (suspected) | 日本標準的確定、疑似甲狀腺風暴
+SPECS | Signs, Soft tissue, Proptosis, Extraocular muscle, Corneal, Sight loss | Graves 眼病變分級口訣（NO SPECS）
+EUGOGO | European Group on Graves' Orbitopathy | 歐洲 Graves 眼病變小組
+ATA | American Thyroid Association | 美國甲狀腺學會
+MNG | Multinodular goiter | 多結節甲狀腺腫
+FNA | Fine-needle aspiration | 細針抽吸
+AUS | Atypia of undetermined significance | 意義未明的非典型細胞（甲狀腺細胞學第 III 類）
+FN | Follicular neoplasm | 濾泡性腫瘤（甲狀腺細胞學第 IV 類）
+SFM | Suspicious for malignancy | 疑似惡性（甲狀腺細胞學第 V 類）
+NIFTP | Noninvasive follicular thyroid neoplasm with papillary-like nuclear features | 非侵襲性濾泡性甲狀腺腫瘤 | 不算癌症
+TI-RADS | Thyroid Imaging Reporting and Data System | 甲狀腺超音波報告系統
+TR1, TR2, TR3, TR4, TR5 | TI-RADS category 1–5 | 甲狀腺超音波風險分級 | 1 良性 → 5 高度可疑
+PTC | Papillary thyroid carcinoma | 甲狀腺乳突癌
+FTC | Follicular thyroid carcinoma | 甲狀腺濾泡癌
+MTC | Medullary thyroid carcinoma | 甲狀腺髓質癌
+ATC | Anaplastic thyroid carcinoma | 甲狀腺未分化癌
+CTNNB1 | Catenin beta 1 (gene) | β-catenin 基因
+TERT | Telomerase reverse transcriptase | 端粒酶反轉錄酶
+PAX8 | Paired box gene 8 | 配對盒基因 8
+TRK | Tropomyosin receptor kinase | 原肌球蛋白受體激酶
+ERK | Extracellular signal-regulated kinase | 細胞外訊號調節激酶
+RAS @here | Rat sarcoma (gene family) | 致癌基因 RAS
+MBq | Megabecquerel | 百萬貝克 | 放射活性單位
+PSA | Prostate-specific antigen | 攝護腺特異抗原
+G6PD | Glucose-6-phosphate dehydrogenase | 葡萄糖-6-磷酸去氫酶（蠶豆症）
+IFN | Interferon | 干擾素
+HAART | Highly active antiretroviral therapy | 高效能抗反轉錄病毒治療（雞尾酒療法）
+GRADE | Grading of Recommendations Assessment, Development and Evaluation | 證據與建議分級方法
+mTOR | Mechanistic target of rapamycin | 哺乳類雷帕黴素標靶蛋白 | sirolimus、everolimus 抑制它
+PTPN22 | Protein tyrosine phosphatase non-receptor type 22 (gene) | 自體免疫疾病的易感基因
+CN | Cranial nerve | 顱神經
+V1/V2 | Ophthalmic (V1) and maxillary (V2) divisions of the trigeminal nerve | 三叉神經第一、二分支
+RAA | Renin-angiotensin-aldosterone | 腎素－血管收縮素－醛固酮
+RDA | Recommended dietary allowance | 每日建議攝取量
+XR | Extended release | 長效緩釋劑型
+XL | Extended release | 長效緩釋劑型
+IgG4 | Immunoglobulin G4 | 免疫球蛋白 G4
+LH/E2 | Luteinizing hormone / estradiol | 黃體成長激素／雌二醇
+
+/(?:HLA-)?D[RQP]B?\d+(?:[\/-]D?[RQP]?\d+)?/ | Human leukocyte antigen class II (HLA-DR, -DQ, -DP) | 人類白血球抗原第二類的型別 | 和自體免疫疾病的體質有關
+AIP @here | Aryl hydrocarbon receptor-interacting protein (gene) | 家族性腦垂體腺瘤的基因 | 年輕人生長激素瘤
+ANC | Absolute neutrophil count | 絕對嗜中性球數 | < 500 是嚴重低下
+EU-TIRADS | European Thyroid Imaging Reporting and Data System | 歐洲甲狀腺超音波報告系統
+PR @here | Pulse rate | 脈搏
+ATP | Adenosine triphosphate | 腺苷三磷酸 | 細胞的能量貨幣
+ATP III | Adult Treatment Panel III (National Cholesterol Education Program) | 美國膽固醇教育計畫第三版成人治療指引
+AR @here | Autosomal recessive | 體染色體隱性遺傳
+MR @here | Mineralocorticoid receptor | 礦物皮質素受體 | 醛固酮作用的受體
+TC @here | Total cholesterol | 總膽固醇
+TR @here | TI-RADS category (thyroid nodule) | 甲狀腺結節超音波風險等級
+T4 @endo-calcium-bone | Fourth thoracic vertebra | 第 4 胸椎
+APS @here | Autoimmune polyendocrine syndrome | 自體免疫性多腺體症候群
+(AD) | Answer choices A and D | 選項 A 與 D（考題給分）
+
+ACR | American College of Radiology | 美國放射學會
+skip: UNICEF NovoNorm NovoRapid OCR T/Z siRNA DiGeorge IgG4-RD NO TG/5
+skip: Martin/Hopkins

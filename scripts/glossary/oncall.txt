@@ -1,0 +1,51 @@
+# dept: 值班守則
+
+ABCDEF | Assess pain, Both awakening and breathing trials, Choice of sedation, Delirium, Early mobility, Family | 加護病房預防譫妄的照護組合
+AEIOU-TIPS | Alcohol, Epilepsy/Electrolytes, Insulin, Overdose, Uremia, Trauma, Infection, Psychogenic, Stroke | 意識改變原因的口訣
+ARBs | Angiotensin receptor blockers | 血管收縮素受體阻斷劑
+CAM | Confusion Assessment Method | 譫妄評估法 | 急性波動＋注意力差，加思考混亂或意識改變
+CAM-ICU | Confusion Assessment Method for the Intensive Care Unit | 加護病房譫妄評估法
+CDI | Clostridioides difficile infection | 困難梭菌感染
+CPP | Cerebral perfusion pressure | 腦灌流壓 | 平均動脈壓減顱內壓
+ICP | Intracranial pressure | 顱內壓
+D10W | 10% dextrose in water | 10% 葡萄糖水
+DC | Differential count | 白血球分類
+DNR | Do not resuscitate | 不施行心肺復甦術
+H-K | Hydrogen-potassium (exchange) | 氫鉀（交換）
+HEENT | Head, eyes, ears, nose, and throat | 頭、眼、耳、鼻、喉
+HFNC | High-flow nasal cannula | 高流量鼻導管
+HINTS | Head Impulse, Nystagmus, Test of Skew | 分辨中樞與周邊眩暈的床邊檢查 | 頭部推動試驗正常反而像中風
+HTN | Hypertension | 高血壓
+IVD | Intravenous drip | 靜脈滴注
+IVP @here | Intravenous push | 靜脈推注
+MACHINE | Medications, Acidosis, Cellular destruction, Hypoaldosteronism, Intake, Nephrons, Excretion | 高血鉀原因的口訣
+MAR | Medication administration record | 給藥紀錄
+NCSE | Nonconvulsive status epilepticus | 非抽搐性癲癇重積
+NSAIDS | Nonsteroidal anti-inflammatory drugs | 非類固醇抗發炎藥
+PAM | Pralidoxime (2-PAM) | 有機磷中毒的解毒劑 pralidoxime
+PDE-5 | Phosphodiesterase type 5 | 第 5 型磷酸二酯酶 | sildenafil 抑制它
+PLR | Passive leg raise | 被動抬腿試驗 | 看輸液有沒有用
+PPPD | Persistent postural-perceptual dizziness | 持續性姿勢－知覺性頭暈
+Port-A | Implantable venous access port | 人工血管（植入式靜脈導管）
+RRT | Rapid response team | 快速反應小組
+SBAR | Situation, Background, Assessment, Recommendation | 交班四步驟 | 狀況、背景、評估、建議
+STAT | Immediately (statim) | 立刻執行
+SpO2 | Peripheral oxygen saturation (pulse oximetry) | 指尖血氧飽和度
+VBG | Venous blood gas | 靜脈血氣體分析
+VOR | Vestibulo-ocular reflex | 前庭眼反射
+PR | PR interval | PR 間期 | 心電圖上心房到心室的傳導時間
+PCA @here | Patient-controlled analgesia | 病人自控式止痛
+SBP @confusion-decreased-consciousness | Spontaneous bacterial peritonitis | 自發性細菌性腹膜炎 | 腹水 PMN ≥ 250
+SBP @oncall-fever | Spontaneous bacterial peritonitis | 自發性細菌性腹膜炎 | 腹水 PMN ≥ 250
+PR @oncall-nausea-vomiting | Per rectum | 肛門給藥
+PR @oncall-constipation-diarrhea | Per rectum | 肛門給藥
+ASA @oncall-stroke-weakness | Aspirin (acetylsalicylic acid) | 阿斯匹靈
+RR @here | Respiratory rate | 呼吸速率
+AMS @here | Altered mental status | 意識改變
+CAST @here | Chinese Acute Stroke Trial | 急性中風早期給 aspirin 的試驗
+IST @here | International Stroke Trial | 急性中風早期給 aspirin 的試驗
+CVS @here | Cardiovascular system | 心血管系統
+CVA @here | Costovertebral angle | 肋脊角 | 叩痛想到腎盂腎炎
+
+skip: E2V3M5 HIGH III/VI Kernig/Brudzinski PT/INR QT/QU T-U Ca/K/TSH
+skip: PS

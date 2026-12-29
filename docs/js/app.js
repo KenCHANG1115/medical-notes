@@ -1454,8 +1454,9 @@
     return null;
   }
 
+  // Some entries carry the words before them to tell two meanings apart, e.g. 結核、MAC; only the abbreviation is shown.
   function abbrHtml({ word, info: [en, zh, more] }) {
-    return `<div class="ann-item abbr-item"><div><b>${esc(word)}</b>${esc(en)}</div><div class="abbr-zh">${esc(zh)}</div>` +
+    return `<div class="ann-item abbr-item"><div><b>${esc(word.replace(/^.*[（：、]/, ''))}</b>${esc(en)}</div><div class="abbr-zh">${esc(zh)}</div>` +
       (more ? `<div class="abbr-more">${esc(more)}</div>` : '') +
       '<div class="ann-foot"><span></span><button type="button" data-act="add">加註解</button></div></div>';
   }

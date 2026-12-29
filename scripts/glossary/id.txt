@@ -1,0 +1,137 @@
+# dept: 感染科
+BT @here | Body temperature | 體溫
+
+ABP | Acute bacterial prostatitis | 急性細菌性前列腺炎
+CBP | Chronic bacterial prostatitis | 慢性細菌性前列腺炎
+CPPS | Chronic pelvic pain syndrome | 慢性骨盆腔疼痛症候群
+EPS | Expressed prostatic secretions | 前列腺按摩液
+VB1, VB2, VB3 | Voided bladder specimen 1, 2, 3 | 分段尿液檢體 | 1 前段、2 中段、3 按摩後
+ABU, ASB | Asymptomatic bacteriuria | 無症狀菌尿 | 多半不治療，孕婦和泌尿手術前例外
+CA-ASB | Catheter-associated asymptomatic bacteriuria | 導尿管相關無症狀菌尿
+CAUTI | Catheter-associated urinary tract infection | 導尿管相關泌尿道感染
+UPEC | Uropathogenic Escherichia coli | 泌尿道致病性大腸桿菌
+XGP | Xanthogranulomatous pyelonephritis | 黃色肉芽腫性腎盂腎炎
+ACTG | AIDS Clinical Trials Group | 美國愛滋臨床試驗組
+HPTN | HIV Prevention Trials Network | HIV 預防試驗網
+DHHS | Department of Health and Human Services | 美國衛生與公共服務部
+USPHS | United States Public Health Service | 美國公共衛生署
+TIS | Tumor, Immune status, Systemic illness | 卡波西氏肉瘤分期
+APOBEC3 | Apolipoprotein B mRNA-editing enzyme catalytic polypeptide-like 3 | 細胞抗 HIV 的酵素 | 讓病毒基因大量突變
+SAMHD1 | SAM and HD domain-containing protein 1 | 細胞抗 HIV 的酵素 | 把 dNTP 用光
+TRIM5 | Tripartite motif-containing protein 5 | 細胞抗 HIV 的蛋白 | 攻擊病毒外殼
+MX2 | Myxovirus resistance 2 | 干擾素誘導的抗病毒蛋白
+dNTP | Deoxynucleoside triphosphate | 去氧核苷三磷酸 | 做 DNA 的原料
+cDNA | Complementary DNA | 互補 DNA
+ATV | Atazanavir | HIV 蛋白酶抑制劑 atazanavir | 間接膽紅素上升
+AZT | Zidovudine (azidothymidine) | HIV 藥 zidovudine | 貧血
+ABC @here | Abacavir | HIV 藥 abacavir | 用前驗 HLA-B5701
+3TC | Lamivudine | HIV、B 肝藥 lamivudine
+FTC | Emtricitabine | HIV、B 肝藥 emtricitabine
+BIC | Bictegravir | HIV 嵌入酶抑制劑 bictegravir
+CAB | Cabotegravir | HIV 嵌入酶抑制劑 cabotegravir
+CAB-LA | Long-acting cabotegravir | 長效針劑 cabotegravir
+DTG | Dolutegravir | HIV 嵌入酶抑制劑 dolutegravir
+EVG | Elvitegravir | HIV 嵌入酶抑制劑 elvitegravir
+RAL | Raltegravir | HIV 嵌入酶抑制劑 raltegravir
+DOR | Doravirine | HIV 非核苷類藥 doravirine
+EFV | Efavirenz | HIV 非核苷類藥 efavirenz | 惡夢、頭暈
+ETR | Etravirine | HIV 非核苷類藥 etravirine
+NVP | Nevirapine | HIV 非核苷類藥 nevirapine | 皮疹、肝毒性
+RPV | Rilpivirine | HIV 非核苷類藥 rilpivirine | 不能配 PPI
+DRV | Darunavir | HIV 蛋白酶抑制劑 darunavir
+IDV | Indinavir | HIV 蛋白酶抑制劑 indinavir | 腎結石
+INSTI | Integrase strand transfer inhibitor | 嵌入酶抑制劑 | 字尾 -tegravir
+NNRTI | Non-nucleoside reverse transcriptase inhibitor | 非核苷類反轉錄酶抑制劑
+PI | Protease inhibitor | 蛋白酶抑制劑 | 字尾 -navir
+CCR2 | C-C chemokine receptor type 2 | 趨化因子受體 CCR2
+CCR5 | C-C chemokine receptor type 5 | 趨化因子受體 CCR5 | HIV 的輔助受體
+CXCR4 | C-X-C chemokine receptor type 4 | 趨化因子受體 CXCR4 | HIV 的輔助受體
+CXCR6 | C-X-C chemokine receptor type 6 | 趨化因子受體 CXCR6
+HIV-1 | Human immunodeficiency virus type 1 | 人類免疫缺乏病毒第 1 型
+HIV-2 | Human immunodeficiency virus type 2 | 人類免疫缺乏病毒第 2 型 | NNRTI 無效
+HAD | HIV-associated dementia | HIV 相關失智
+HAND | HIV-associated neurocognitive disorders | HIV 相關神經認知障礙
+NAT | Nucleic acid test | 核酸檢驗
+RT-PCR | Reverse transcription polymerase chain reaction | 反轉錄聚合酶連鎖反應
+PEP | Postexposure prophylaxis | 暴露後預防性投藥
+nPEP | Nonoccupational postexposure prophylaxis | 非職業性暴露後預防
+PrEP | Preexposure prophylaxis | 暴露前預防性投藥
+PMTCT | Prevention of mother-to-child transmission | 預防母子垂直傳染
+PGL | Persistent generalized lymphadenopathy | 持續性全身淋巴結腫大
+DILS | Diffuse infiltrative lymphocytosis syndrome | 瀰漫性浸潤淋巴球增多症候群 | HIV，像乾燥症
+GALT | Gut-associated lymphoid tissue | 腸道相關淋巴組織
+LPS | Lipopolysaccharide | 脂多醣（內毒素）
+IC50 | Half-maximal inhibitory concentration | 半數抑制濃度
+KS | Kaposi sarcoma | 卡波西氏肉瘤
+KSHV | Kaposi sarcoma-associated herpesvirus | 卡波西氏肉瘤相關疱疹病毒（HHV-8）
+HHV-6 | Human herpesvirus 6 | 人類疱疹病毒第 6 型 | 嬰兒玫瑰疹
+HHV-8 | Human herpesvirus 8 | 人類疱疹病毒第 8 型 | 卡波西氏肉瘤
+HTLV-1 | Human T-lymphotropic virus type 1 | 人類 T 細胞白血病病毒第 1 型
+PCNSL | Primary central nervous system lymphoma | 原發性中樞神經淋巴瘤
+PEL | Primary effusion lymphoma | 原發性積液淋巴瘤
+JC | John Cunningham (virus) | JC 病毒 | 造成 PML
+PORN | Progressive outer retinal necrosis | 進行性外層視網膜壞死 | 水痘帶狀疱疹病毒
+NIP | Nonspecific interstitial pneumonitis | 非特異性間質性肺炎
+CPK | Creatine phosphokinase | 肌酸磷酸激酶
+IVIg | Intravenous immune globulin | 靜脈注射免疫球蛋白
+VZIG | Varicella-zoster immune globulin | 水痘帶狀疱疹免疫球蛋白
+AmB | Amphotericin B | 抗黴菌藥 amphotericin B
+AmpC | AmpC beta-lactamase | 染色體型 β-內醯胺酶 | 用 cefepime 或 carbapenem
+KPC | Klebsiella pneumoniae carbapenemase | 克雷伯氏菌碳青黴烯酶
+CRE | Carbapenem-resistant Enterobacterales | 抗碳青黴烯腸桿菌
+PBP | Penicillin-binding protein | 青黴素結合蛋白 | β-內醯胺類藥的作用點
+PBP2a | Penicillin-binding protein 2a | 變異的青黴素結合蛋白 | MRSA 靠它抗藥
+PABA | Para-aminobenzoic acid | 對胺基苯甲酸 | 細菌做葉酸的原料
+AUC/MIC | Area under the curve to minimum inhibitory concentration ratio | 藥物曲線下面積與最小抑菌濃度比 | vancomycin 目標 400–600
+BCYE | Buffered charcoal yeast extract (agar) | 培養退伍軍人菌的培養基
+TSS | Toxic shock syndrome | 中毒性休克症候群
+TSST-1 | Toxic shock syndrome toxin 1 | 中毒性休克症候群毒素 1 | 超抗原
+STSS | Streptococcal toxic shock syndrome | 鏈球菌中毒性休克症候群
+SSSS | Staphylococcal scalded skin syndrome | 葡萄球菌燙傷樣皮膚症候群
+SJS | Stevens-Johnson syndrome | 史蒂芬－強生症候群 | 嚴重藥物皮膚反應
+TEN | Toxic epidermal necrolysis | 毒性表皮溶解症 | 脫皮 > 30%
+SNAP | Sulfa for Nocardia, Actinomyces use Penicillin | 奴卡氏菌用磺胺、放線菌用青黴素的口訣
+MIS-C | Multisystem inflammatory syndrome in children | 兒童多系統發炎症候群 | 新冠之後
+SARS | Severe acute respiratory syndrome | 嚴重急性呼吸道症候群
+SFTS | Severe fever with thrombocytopenia syndrome | 發熱伴血小板減少綜合症 | 蜱傳染
+NS1 | Nonstructural protein 1 | 非結構蛋白 1 | 登革熱早期抗原
+OX-K | Proteus mirabilis OX-K antigen | 變形桿菌 OX-K 抗原 | 恙蟲病血清凝集試驗
+IFA | Indirect immunofluorescence assay | 間接免疫螢光法
+FUO | Fever of unknown origin | 不明熱
+TOCC | Travel, Occupation, Contact, Cluster | 旅遊史、職業、接觸史、群聚
+G-CSF | Granulocyte colony-stimulating factor | 顆粒球群落刺激因子 | 升白血球針
+GABA | Gamma-aminobutyric acid | γ-胺基丁酸 | 抑制性神經傳導物質
+GC | Gonococcus | 淋病雙球菌
+GU | Gonococcal urethritis | 淋病性尿道炎
+NGU | Nongonococcal urethritis | 非淋病性尿道炎
+VDRL | Venereal Disease Research Laboratory (test) | 梅毒非螺旋體試驗 | 篩檢、追蹤療效；CSF 可用
+RPR | Rapid plasma reagin | 梅毒非螺旋體試驗 | 篩檢、追蹤療效
+FTA | Fluorescent treponemal antibody (test) | 梅毒螢光螺旋體抗體試驗
+FTA-ABS | Fluorescent treponemal antibody absorption (test) | 梅毒螢光螺旋體抗體吸收試驗 | 確認感染
+TPPA, TP-PA | Treponema pallidum particle agglutination (assay) | 梅毒螺旋體顆粒凝集試驗 | 確認感染
+TPHA | Treponema pallidum hemagglutination assay | 梅毒螺旋體血球凝集試驗 | 確認感染
+MU | Million units | 百萬單位
+DS | Double strength | 雙倍劑量錠
+SS @here | Single strength | 單一劑量錠
+VCA | Viral capsid antigen | 病毒外殼抗原 | EBV 感染的抗體目標
+EB | Epstein-Barr (virus) | EB 病毒
+MMSE | Mini-Mental State Examination | 簡易智能量表 | 滿分 30
+KPS | Karnofsky Performance Status | 體能狀態分數 | 100 正常、0 死亡
+PPD | Purified protein derivative | 結核菌素（皮膚試驗）
+PCV15 | 15-valent pneumococcal conjugate vaccine | 15 價結合型肺炎鏈球菌疫苗
+PCV20 | 20-valent pneumococcal conjugate vaccine | 20 價結合型肺炎鏈球菌疫苗
+PPSV23 | 23-valent pneumococcal polysaccharide vaccine | 23 價多醣體肺炎鏈球菌疫苗
+CIDP | Chronic inflammatory demyelinating polyradiculoneuropathy | 慢性發炎性去髓鞘多發神經根病變
+TH17 | T helper type 17 (cell) | 第 17 型輔助 T 細胞
+Ro/La | Ro (SSA) and La (SSB) antigens | Ro（SSA）與 La（SSB）抗原 | 乾燥症抗體
+UL97 | Unique long region 97 (CMV gene) | CMV 激酶基因 | 突變造成 ganciclovir 抗藥
+ART @here | Antiretroviral therapy | 抗反轉錄病毒治療（HIV）
+CVA @here | Costovertebral angle | 肋脊角 | 叩痛想到腎盂腎炎
+OI @here | Opportunistic infection | 伺機性感染
+RR @here | Respiratory rate | 呼吸速率
+RR @urinary-tract-infection | Relative risk | 相對風險
+GBS @here | Guillain-Barré syndrome | 格林巴利症候群 | 上行性無力
+MMR @here | Measles, mumps, rubella (vaccine) | 麻疹、腮腺炎、德國麻疹疫苗
+
+MRA @infective-endocarditis | Magnetic resonance angiography | 磁振血管攝影
+skip: A/B/C AND Ag/Ab Arthropod-Borne Rodent-Borne Catheter-Associated Enterococcus/S Gal-Gal IIIb SPA NIH/CDC/IDSA GOT/GPT WBC/HPF Weil-Felix

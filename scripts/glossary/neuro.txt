@@ -1,0 +1,339 @@
+# dept: 神經內科
+
+A2A | Adenosine A2A (receptor) | 腺苷 A2A（受體） | istradefylline、咖啡因抑制它
+A3243G | Adenine-to-guanine change at mitochondrial nucleotide 3243 | 粒線體 DNA 突變 | MELAS 最常見
+AAV | Adeno-associated virus | 腺相關病毒 | 基因治療的載體
+ACA | Anterior cerebral artery | 前大腦動脈 | 對側下肢無力
+AICA | Anterior inferior cerebellar artery | 前下小腦動脈
+PICA | Posterior inferior cerebellar artery | 後下小腦動脈 | 外側延腦症候群
+PCA @here | Posterior cerebral artery | 後大腦動脈
+PCom | Posterior communicating artery | 後交通動脈 | 動脈瘤會壓到第三對腦神經
+ICA | Internal carotid artery | 內頸動脈
+SCA | Superior cerebellar artery | 上小腦動脈
+AChEI | Acetylcholinesterase inhibitor | 乙醯膽鹼酯酶抑制劑 | donepezil
+AD @here | Alzheimer's disease | 阿茲海默症
+ADCY5 | Adenylate cyclase 5 (gene) | 腺苷酸環化酶 5 基因 | 遺傳性異動症
+ADEM | Acute disseminated encephalomyelitis | 急性瀰漫性腦脊髓炎
+ADL | Activities of daily living | 日常生活功能
+ALAS1 | 5′-Aminolevulinate synthase 1 | 肝臟的 ALA 合成酶 | givosiran 抑制它
+ALDH7A1 | Aldehyde dehydrogenase 7 family member A1 (gene) | 吡哆醇依賴性癲癇的基因 | 給 vitamin B6
+ALS | Amyotrophic lateral sclerosis | 肌萎縮性側索硬化症（漸凍人）
+PLS | Primary lateral sclerosis | 原發性側索硬化 | 只有上運動神經元
+MND | Motor neuron disease | 運動神經元疾病
+UMN | Upper motor neuron | 上運動神經元 | 痙攣、反射增強、Babinski
+LMN | Lower motor neuron | 下運動神經元 | 萎縮、肌束顫動、反射減弱
+SMA | Spinal muscular atrophy | 脊髓性肌肉萎縮症
+SMN | Survival motor neuron (protein) | 運動神經元存活蛋白
+SOD | Superoxide dismutase | 超氧化物歧化酶
+SOD1 | Superoxide dismutase 1 (gene) | 超氧化物歧化酶 1 基因 | 家族性 ALS
+TARDBP | TAR DNA-binding protein (TDP-43 gene) | TDP-43 的基因
+TDP-43 | TAR DNA-binding protein 43 | TDP-43 蛋白 | ALS、額顳葉失智的沉積物
+FUS | Fused in sarcoma (gene/protein) | FUS 蛋白 | ALS、額顳葉失智
+AMAN | Acute motor axonal neuropathy | 急性運動軸突神經病變 | Guillain-Barré 的一型
+AMSAN | Acute motor-sensory axonal neuropathy | 急性運動感覺軸突神經病變 | Guillain-Barré 的一型
+CISP | Chronic immune sensory polyradiculopathy | 慢性免疫性感覺神經根病變
+DADS | Distal acquired demyelinating symmetric neuropathy | 遠端後天對稱性去髓鞘神經病變
+MMN, MMCB | Multifocal motor neuropathy (with conduction block) | 多灶性運動神經病變（合併傳導阻滯） | 抗 GM1，IVIG 有效
+MAG | Myelin-associated glycoprotein | 髓鞘相關醣蛋白
+GM1 | Ganglioside GM1 | 神經節苷脂 GM1 | 抗 GQ1b 是 Miller Fisher，抗 GM1 是運動型
+GD1a | Ganglioside GD1a | 神經節苷脂 GD1a | 抗 GQ1b 是 Miller Fisher，抗 GM1 是運動型
+GQ1b | Ganglioside GQ1b | 神經節苷脂 GQ1b | 抗 GQ1b 是 Miller Fisher，抗 GM1 是運動型
+GT1a | Ganglioside GT1a | 神經節苷脂 GT1a | 抗 GQ1b 是 Miller Fisher，抗 GM1 是運動型
+CMT | Charcot-Marie-Tooth disease | 遺傳性運動感覺神經病變
+CMT1 | Charcot-Marie-Tooth disease type 1 | 遺傳性運動感覺神經病變第 1 型 | 去髓鞘型
+CMT1A | Charcot-Marie-Tooth disease type 1A | 第 1A 型 | PMP22 重複，最常見
+CMT1B | Charcot-Marie-Tooth disease type 1B | 第 1B 型 | MPZ 突變
+CMT1E | Charcot-Marie-Tooth disease type 1E | 第 1E 型 | PMP22 點突變、耳聾
+CMT2 | Charcot-Marie-Tooth disease type 2 | 第 2 型 | 軸突型
+CMT2A | Charcot-Marie-Tooth disease type 2A | 遺傳性運動感覺神經病變第 2A 型 | 軸突型
+CMT2D | Charcot-Marie-Tooth disease type 2D | 遺傳性運動感覺神經病變第 2D 型 | 軸突型
+CMTX | X-linked Charcot-Marie-Tooth disease | X 性聯型遺傳性運動感覺神經病變
+PMP22 | Peripheral myelin protein 22 (gene) | 周邊髓鞘蛋白 22 基因
+MPZ | Myelin protein zero (gene) | 髓鞘蛋白零基因
+NCS | Nerve conduction study | 神經傳導檢查
+NCV | Nerve conduction velocity | 神經傳導速度
+EMG | Electromyography | 肌電圖
+EP | Evoked potential | 誘發電位
+VEP | Visual evoked potential | 視覺誘發電位 | P100 延遲想到視神經炎
+BAEP | Brainstem auditory evoked potential | 腦幹聽覺誘發電位
+SSEP | Somatosensory evoked potential | 體感覺誘發電位
+CMAP | Compound muscle action potential | 複合肌肉動作電位
+MUP | Motor unit potential | 運動單位電位 | 神經病變大又寬，肌肉病變小又短
+RNS | Repetitive nerve stimulation | 重複神經刺激 | 遞減是重症肌無力，遞增是 LEMS
+QSART | Quantitative sudomotor axon reflex test | 定量排汗軸突反射試驗
+NMJ | Neuromuscular junction | 神經肌肉接合處
+MuSK | Muscle-specific kinase | 肌肉特異性激酶 | 重症肌無力的另一種抗體
+LRP4 | Low-density lipoprotein receptor-related protein 4 | 重症肌無力的另一種抗體目標
+DAP | Diaminopyridine | 二胺基吡啶 | 3,4-DAP 治療 LEMS
+PLEX | Plasma exchange | 血漿置換
+BMD | Becker muscular dystrophy | 貝克氏肌肉失養症
+DM1 | Myotonic dystrophy type 1 | 第一型肌強直性營養不良 | CTG 重複
+DM2 | Myotonic dystrophy type 2 | 第二型肌強直性營養不良 | CCTG 重複，近端無力
+PROMM | Proximal myotonic myopathy | 近端肌強直性肌病變（就是 DM2）
+FSHD | Facioscapulohumeral muscular dystrophy | 顏面肩胛肱型肌肉失養症 | 翼狀肩胛
+HypoKPP | Hypokalemic periodic paralysis | 低血鉀週期性麻痺
+CACNA1A | Calcium voltage-gated channel subunit alpha1 A (gene) | P/Q 型鈣通道基因 | 偏癱性偏頭痛、SCA6
+CACNA1S | Calcium voltage-gated channel subunit alpha1 S (gene) | 骨骼肌鈣通道基因 | 低血鉀週期性麻痺
+P/Q | P/Q-type calcium channel | P/Q 型鈣離子通道
+ATP1A2 | ATPase Na⁺/K⁺ transporting subunit alpha 2 (gene) | 鈉鉀幫浦基因 | 偏癱性偏頭痛
+SCN1A | Sodium voltage-gated channel alpha subunit 1 (gene) | 鈉離子通道基因 | Dravet 症候群
+HMGCR | 3-Hydroxy-3-methylglutaryl-CoA reductase | HMG-CoA 還原酶 | 抗體見於 statin 相關壞死性肌病
+SRP | Signal recognition particle | 訊號辨識顆粒 | 抗體見於壞死性肌病，嚴重
+NXP2 | Nuclear matrix protein 2 | 核基質蛋白 2 | 皮肌炎抗體，和癌症、鈣化有關
+TIF1 | Transcription intermediary factor 1 | 轉錄中介因子 1 | 皮肌炎抗體，和癌症有關
+PMR | Polymyalgia rheumatica | 風濕性多肌痛
+POLG | DNA polymerase gamma (gene) | 粒線體 DNA 聚合酶基因
+AMPA | α-Amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (receptor) | AMPA 型麩胺酸受體
+GluR3 | Glutamate receptor 3 | 麩胺酸受體 3 | Rasmussen 腦炎
+LGI1 | Leucine-rich glioma-inactivated 1 | 自體免疫腦炎的抗原 LGI1 | 臉臂肌張力發作、低血鈉
+CRMP-5, CRMP5 | Collapsin response mediator protein 5 | 副腫瘤抗原 CRMP5 | 小細胞肺癌
+GFAP | Glial fibrillary acidic protein | 膠質纖維酸性蛋白
+APOE | Apolipoprotein E (gene) | 載脂蛋白 E 基因 | ε4 提高阿茲海默風險
+ApoE2 | Apolipoprotein E2 | 載脂蛋白 E2
+APP | Amyloid precursor protein | 類澱粉前驅蛋白 | 第 21 對染色體
+PSEN | Presenilin (gene) | 早老素基因
+PSEN1, PSEN-1 | Presenilin 1 (gene) | 早老素 1 基因 | 家族性阿茲海默最常見
+PSEN2 | Presenilin 2 (gene) | 早老素 2 基因
+NFT | Neurofibrillary tangle | 神經纖維糾結 | 過度磷酸化的 tau
+ARIA | Amyloid-related imaging abnormalities | 類澱粉相關影像異常 | 抗類澱粉抗體的副作用：水腫、微出血
+MCI | Mild cognitive impairment | 輕度認知障礙 | 日常生活仍獨立
+MBI | Mild behavioral impairment | 輕度行為障礙
+MoCA | Montreal Cognitive Assessment | 蒙特利爾認知評估 | ≥ 26 正常
+CDR | Clinical Dementia Rating | 臨床失智評分 | 0.5 極輕、1 輕、2 中、3 重
+DLB | Dementia with Lewy bodies | 路易氏體失智症 | 波動、視幻覺、巴金森、REM 睡眠行為障礙
+PDD | Parkinson disease dementia | 巴金森病失智
+FTD | Frontotemporal dementia | 額顳葉失智
+FTLD | Frontotemporal lobar degeneration | 額顳葉退化（病理名稱）
+LATE | Limbic-predominant age-related TDP-43 encephalopathy | 邊緣系統為主的老化相關 TDP-43 腦病變
+PART | Primary age-related tauopathy | 原發性老化相關 tau 病變
+MAPT | Microtubule-associated protein tau (gene) | tau 蛋白基因
+GRN | Progranulin (gene) | 顆粒蛋白前驅物基因
+CAA | Cerebral amyloid angiopathy | 腦類澱粉血管病變 | 老人腦葉出血
+CADASIL | Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy | 遺傳性腦小血管病變 | NOTCH3，偏頭痛＋中風＋失智
+NOTCH3 | Notch receptor 3 (gene) | NOTCH3 基因 | CADASIL
+CJD | Creutzfeldt-Jakob disease | 庫賈氏病
+sCJD | Sporadic Creutzfeldt-Jakob disease | 散發型庫賈氏病
+vCJD | Variant Creutzfeldt-Jakob disease | 變異型庫賈氏病 | 吃到狂牛症牛肉
+BSE | Bovine spongiform encephalopathy | 牛海綿狀腦病（狂牛症）
+GSS | Gerstmann-Sträussler-Scheinker disease | 遺傳性普利昂病 | 小腦運動失調
+FFI | Fatal familial insomnia | 致死性家族性失眠症
+PRNP | Prion protein (gene) | 普利昂蛋白基因
+PrP, PrPc | (Cellular) prion protein | （正常的）普利昂蛋白
+PrPSc | Scrapie prion protein | 致病型普利昂蛋白
+PSWC | Periodic sharp wave complexes | 週期性尖波複合波 | 庫賈氏病腦波，每秒約 1 次
+RT-QuIC | Real-time quaking-induced conversion | 即時震動誘導轉化試驗 | 驗腦脊髓液的普利昂
+SSPE | Subacute sclerosing panencephalitis | 亞急性硬化性全腦炎 | 麻疹後數年
+PARESIS | Personality, Affect, Reflexes, Eye, Sensorium, Intellect, Speech | 麻痺性失智的口訣
+MHA-TP | Microhemagglutination assay for Treponema pallidum | 梅毒螺旋體血球凝集試驗
+LCMV | Lymphocytic choriomeningitis virus | 淋巴球性脈絡叢腦膜炎病毒
+GPB | Gram-positive bacilli | 革蘭氏陽性桿菌
+PD @here | Parkinson's disease | 巴金森氏病
+PSP | Progressive supranuclear palsy | 進行性上核麻痺 | 垂直凝視麻痺、早期往後跌倒
+MSA | Multiple system atrophy | 多系統萎縮 | 早期自律神經失調
+CBD | Corticobasal degeneration | 皮質基底核退化
+CBS | Corticobasal syndrome | 皮質基底核症候群
+GBA1 | Glucosylceramidase beta 1 (gene) | 葡萄糖腦苷脂酶基因 | 巴金森氏病最常見的遺傳風險
+LRRK2 | Leucine-rich repeat kinase 2 (gene) | LRRK2 基因 | 顯性遺傳的巴金森氏病
+DA | Dopamine | 多巴胺
+DDC | Dopa decarboxylase | 多巴脫羧酶 | carbidopa 抑制它
+COMT | Catechol-O-methyltransferase | 兒茶酚-O-甲基轉移酶 | entacapone 抑制它
+MAO-A | Monoamine oxidase A | 單胺氧化酶 A
+MAO-B | Monoamine oxidase B | 單胺氧化酶 B | rasagiline、selegiline 抑制它
+VMAT2 | Vesicular monoamine transporter 2 | 囊泡單胺轉運蛋白 2 | tetrabenazine 抑制它
+MPTP | 1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine | 會造成巴金森的毒物 MPTP
+MPP | 1-Methyl-4-phenylpyridinium | MPTP 的毒性代謝物（MPP⁺）
+GPi | Globus pallidus internus | 內側蒼白球 | 基底核的輸出站
+SNc | Substantia nigra pars compacta | 黑質緻密部 | 分泌多巴胺
+SNr | Substantia nigra pars reticulata | 黑質網狀部 | 基底核的輸出站
+STN | Subthalamic nucleus | 視丘下核 | 病變造成半身芭蕾舞症
+VIM | Ventral intermediate nucleus | 視丘腹中間核 | 顫抖的深腦刺激位置
+VL | Ventrolateral nucleus | 視丘腹外側核 | 運動
+VPL | Ventral posterolateral nucleus | 視丘腹後外側核 | 身體感覺
+VPM | Ventral posteromedial nucleus | 視丘腹後內側核 | 臉部感覺
+LGN | Lateral geniculate nucleus | 外側膝狀體 | 視覺中繼站
+MGN | Medial geniculate nucleus | 內側膝狀體 | 聽覺中繼站
+DBS | Deep brain stimulation | 深腦刺激術
+HD | Huntington's disease | 亨丁頓舞蹈症
+HDL-1 | Huntington disease-like 1 | 類亨丁頓疾病第 1 型
+HDL-2 | Huntington disease-like 2 | 類亨丁頓疾病第 2 型
+HDL-4 | Huntington disease-like 4 | 類亨丁頓疾病第 4 型
+JPH3 | Junctophilin 3 (gene) | HDL-2 的基因
+DRPLA | Dentatorubral-pallidoluysian atrophy | 齒狀核紅核蒼白球肌萎縮症 | CAG 重複
+NKX2-1 | NK2 homeobox 1 (gene) | NKX2-1 基因 | 良性遺傳性舞蹈症
+PKAN | Pantothenate kinase-associated neurodegeneration | 泛酸激酶相關神經退化 | 腦鐵沉積
+VPS13A | Vacuolar protein sorting 13 homolog A (gene) | 舞蹈症棘紅血球增多症的基因
+ASLO | Antistreptolysin O | 抗鏈球菌溶血素 O 抗體
+MLF | Medial longitudinal fasciculus | 內側縱束 | 病變造成核間性眼肌麻痺
+INO | Internuclear ophthalmoplegia | 核間性眼肌麻痺 | 病灶側眼睛不能內收
+PPRF | Paramedian pontine reticular formation | 橋腦旁正中網狀結構 | 水平凝視中樞
+RAPD | Relative afferent pupillary defect | 相對性傳入瞳孔缺損 | 視神經病變
+CPA | Cerebellopontine angle | 小腦橋腦角
+SO4 | Superior oblique, cranial nerve IV | 上斜肌由第四對腦神經支配
+LR6 | Lateral rectus, cranial nerve VI | 外直肌由第六對腦神經支配
+COWS | Cold Opposite, Warm Same | 冷熱水測試口訣 | 快相：冷水往對側，溫水往同側
+BPPV | Benign paroxysmal positional vertigo | 良性陣發性姿勢性眩暈
+BBB | Blood-brain barrier | 血腦障壁
+MS @here | Multiple sclerosis | 多發性硬化症
+NMO | Neuromyelitis optica | 泛視神經脊髓炎
+NMOSD | Neuromyelitis optica spectrum disorder | 泛視神經脊髓炎譜系疾病
+NMO-IgG | Neuromyelitis optica immunoglobulin G | 抗 AQP4 抗體 | 泛視神經脊髓炎的標記
+AQP4, AQP-4 | Aquaporin 4 | 水通道蛋白 4 | 泛視神經脊髓炎的抗原
+MOG | Myelin oligodendrocyte glycoprotein | 髓鞘寡突膠細胞醣蛋白
+MOGAD | Myelin oligodendrocyte glycoprotein antibody-associated disease | 抗 MOG 抗體相關疾病
+JCV | John Cunningham virus | JC 病毒 | 造成 PML
+VLCFA | Very-long-chain fatty acids | 極長鏈脂肪酸 | 腎上腺腦白質失養症
+SCD | Subacute combined degeneration | 亞急性合併退化 | 缺 B12，後柱＋皮質脊髓徑
+HMB | Hydroxymethylbilane (synthase) | 羥甲基膽素烷（合成酶） | 急性間歇性紫質症
+AIP | Acute intermittent porphyria | 急性間歇性紫質症 | 腹痛、周邊無力、精神症狀
+RNAi | RNA interference | RNA 干擾
+EEG | Electroencephalogram | 腦電圖
+MEG | Magnetoencephalography | 腦磁圖
+PLED, PLEDs | Periodic lateralized epileptiform discharges | 週期性側化癲癇樣放電 | 疱疹腦炎
+ILAE | International League Against Epilepsy | 國際抗癲癇聯盟
+GTCS | Generalized tonic-clonic seizure | 全身性強直陣攣發作
+JME | Juvenile myoclonic epilepsy | 青少年肌躍性癲癇 | 早上手抖掉東西；避免 carbamazepine
+LGS | Lennox-Gastaut syndrome | Lennox-Gastaut 症候群 | 多種發作、慢棘慢波
+SHE | Sleep-related hypermotor epilepsy | 睡眠相關過動癲癇
+CHRNA4 | Cholinergic receptor nicotinic alpha 4 subunit (gene) | 菸鹼受體基因 | 睡眠相關過動癲癇
+EPC | Epilepsia partialis continua | 持續性局部癲癇
+SUDEP | Sudden unexpected death in epilepsy | 癲癇猝死
+EFHC1 | EF-hand domain-containing 1 (gene) | 青少年肌躍性癲癇的基因
+GABRA1 | Gamma-aminobutyric acid type A receptor subunit alpha 1 (gene) | GABA-A 受體基因
+GABA-B | Gamma-aminobutyric acid type B (receptor) | GABA-B 受體
+GLUT-1 | Glucose transporter type 1 | 第 1 型葡萄糖轉運蛋白 | 缺乏時用生酮飲食
+BZD | Benzodiazepine | 苯二氮平類鎮靜藥
+CBZ | Carbamazepine | 抗癲癇藥 carbamazepine | 用前驗 HLA-B*1502
+PHT | Phenytoin | 抗癲癇藥 phenytoin
+VPA | Valproic acid | 抗癲癇藥 valproate | 孕婦避免
+LEV | Levetiracetam | 抗癲癇藥 levetiracetam
+VNS | Vagus nerve stimulation | 迷走神經刺激術
+TSC | Tuberous sclerosis complex | 結節性硬化症
+TSC1 | Tuberous sclerosis complex 1 (hamartin gene) | 結節性硬化症基因 1（hamartin）
+TSC2 | Tuberous sclerosis complex 2 (tuberin gene) | 結節性硬化症基因 2（tuberin）
+SEGA | Subependymal giant cell astrocytoma | 室管膜下巨細胞星狀細胞瘤
+NF2 | Neurofibromatosis type 2 | 第二型神經纖維瘤病 | 雙側聽神經瘤
+SW | Sturge-Weber syndrome | Sturge-Weber 症候群 | 臉部葡萄酒色斑
+GBM @here | Glioblastoma | 膠質母細胞瘤
+IDH | Isocitrate dehydrogenase | 異檸檬酸去氫酶 | 有突變的膠質瘤預後較好
+HD-MTX | High-dose methotrexate | 高劑量 methotrexate
+SRS | Stereotactic radiosurgery | 立體定位放射手術
+Gd-DTPA | Gadolinium diethylenetriamine pentaacetic acid | 含釓的 MRI 顯影劑
+ICHD-3 | International Classification of Headache Disorders, 3rd edition | 國際頭痛分類第三版
+TAC | Trigeminal autonomic cephalalgia | 三叉自律神經頭痛
+PH @here | Paroxysmal hemicrania | 陣發性偏側頭痛 | indomethacin 有效
+SUNCT | Short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing | 短暫單側神經痛樣頭痛合併結膜充血流淚
+SUNA | Short-lasting unilateral neuralgiform headache attacks with cranial autonomic symptoms | 短暫單側神經痛樣頭痛合併自律神經症狀
+MOH | Medication-overuse headache | 藥物過度使用頭痛
+NDPH | New daily persistent headache | 新發每日持續性頭痛
+IIH | Idiopathic intracranial hypertension | 原發性顱內高壓 | 年輕肥胖女性、視乳頭水腫
+RCVS | Reversible cerebral vasoconstriction syndrome | 可逆性腦血管收縮症候群 | 反覆雷擊頭痛
+CSD | Cortical spreading depression | 皮質擴散性抑制 | 偏頭痛預兆
+CGRP | Calcitonin gene-related peptide | 降鈣素基因相關胜肽 | 偏頭痛藥的目標
+PACAP | Pituitary adenylate cyclase-activating polypeptide | 腦垂體腺苷酸環化酶活化胜肽
+DHE | Dihydroergotamine | 二氫麥角胺
+FHM1 | Familial hemiplegic migraine type 1 | 家族性偏癱性偏頭痛第 1 型
+FHM2 | Familial hemiplegic migraine type 2 | 家族性偏癱性偏頭痛第 2 型
+FHM3 | Familial hemiplegic migraine type 3 | 家族性偏癱性偏頭痛第 3 型
+5-HT | 5-Hydroxytryptamine (serotonin) | 血清素
+HT1 | 5-Hydroxytryptamine type 1 (receptor) | 血清素第 1 型受體
+HT1B | 5-Hydroxytryptamine type 1B (receptor) | 血清素 1B 型受體 | triptan 作用在 1B／1D，讓血管收縮
+HT1F | 5-Hydroxytryptamine type 1F (receptor) | 血清素 1F 型受體 | lasmiditan 作用在這裡，不收縮血管
+CVST | Cerebral venous sinus thrombosis | 腦靜脈竇血栓
+CVT | Cerebral venous thrombosis | 腦靜脈血栓
+ESUS | Embolic stroke of undetermined source | 來源不明的栓塞型中風
+TOAST | Trial of Org 10172 in Acute Stroke Treatment | 缺血性中風的病因分類
+NIHSS | National Institutes of Health Stroke Scale | 美國國衛院腦中風量表 | 0–42 分，越高越嚴重
+FAST | Face, Arm, Speech, Time | 中風辨識口訣 | 臉歪、手垂、講話不清、趕快送醫
+BE-FAST | Balance, Eyes, Face, Arm, Speech, Time | 中風辨識口訣 | 加上平衡和眼睛
+RACE | Rapid Arterial Occlusion Evaluation (scale) | 到院前大血管阻塞量表
+ASPECTS | Alberta Stroke Program Early CT Score | 早期梗塞 CT 分數 | 10 分正常，越低梗塞越大
+PC-ASPECTS | Posterior circulation Acute Stroke Prognosis Early CT Score | 後循環早期梗塞 CT 分數
+mRS | Modified Rankin Scale | 中風後失能量表 | 0 正常 → 6 死亡
+EVT | Endovascular thrombectomy | 動脈內取栓
+IVT | Intravenous thrombolysis | 靜脈血栓溶解
+rtPA | Recombinant tissue plasminogen activator | 基因重組組織胞漿素原活化劑（alteplase）
+CEA @here | Carotid endarterectomy | 頸動脈內膜切除術
+CAS | Carotid artery stenting | 頸動脈支架置放
+EC-IC | Extracranial-intracranial (bypass) | 顱外－顱內動脈繞道
+PFO | Patent foramen ovale | 開放性卵圓孔
+IVH | Intraventricular hemorrhage | 腦室內出血
+SDH | Subdural hematoma | 硬腦膜下血腫 | 橋靜脈，新月形
+EDH | Epidural hematoma | 硬腦膜外血腫 | 中腦膜動脈，雙凸形
+VP | Ventriculoperitoneal (shunt) | 腦室腹腔（引流）
+TGA | Transient global amnesia | 暫時性全面失憶
+NCCT | Noncontrast computed tomography | 無顯影劑電腦斷層
+CTP | Computed tomography perfusion | 電腦斷層灌流檢查
+CBF | Cerebral blood flow | 腦血流量
+CBV | Cerebral blood volume | 腦血流容積
+MTT | Mean transit time | 平均通過時間
+DWI | Diffusion-weighted imaging | 擴散加權影像 | 急性梗塞會亮
+FLAIR | Fluid-attenuated inversion recovery | 液體衰減反轉回復影像 | 腦脊髓液變黑，看水腫和病灶
+SWI | Susceptibility-weighted imaging | 磁敏感加權影像 | 看微小出血
+MRV | Magnetic resonance venography | 磁振靜脈攝影
+fMRI | Functional magnetic resonance imaging | 功能性磁振造影
+KRIT1 | KRIT1 ankyrin repeat-containing (CCM1 gene) | 家族性海綿狀血管瘤基因 1
+CCM2 | Cerebral cavernous malformation 2 (gene) | 家族性海綿狀血管瘤基因 2
+PDCD10 | Programmed cell death 10 (CCM3 gene) | 家族性海綿狀血管瘤基因 3
+PTT | Partial thromboplastin time | 部分凝血活酶時間
+B-NR | Level of evidence B, nonrandomized | 證據等級 B：非隨機研究
+B-R | Level of evidence B, randomized | 證據等級 B：隨機試驗
+C-LD | Level of evidence C, limited data | 證據等級 C：資料有限
+C-EO | Level of evidence C, expert opinion | 證據等級 C：專家意見
+CREST | Carotid Revascularization Endarterectomy vs Stenting Trial | 頸動脈開刀與支架比較試驗 | 試驗名稱
+DELIRIUMS | Mnemonic for causes of delirium | 譫妄誘因的口訣 | 藥物、感染、電解質等
+NMS | Neuroleptic malignant syndrome | 抗精神病藥惡性症候群 | 僵硬、高燒、意識改變
+CO | Carbon monoxide | 一氧化碳
+REM | Rapid eye movement (sleep) | 快速動眼期（睡眠）
+NREM | Non-rapid eye movement (sleep) | 非快速動眼期（睡眠）
+RBD | REM sleep behavior disorder | 快速動眼期睡眠行為障礙 | 把夢演出來，巴金森前兆
+RLS | Restless legs syndrome | 不寧腿症候群
+URGE | Urge to move, Rest induced, Gets better with activity, Evening and night | 不寧腿症候群診斷口訣
+PLMS | Periodic limb movements of sleep | 睡眠週期性肢體抽動
+PSG | Polysomnography | 多項睡眠生理檢查
+MSLT | Multiple Sleep Latency Test | 多次入睡潛伏時間試驗 | 診斷猝睡症
+DSWPD | Delayed sleep-wake phase disorder | 延遲型睡眠清醒週期障礙
+ASWPD | Advanced sleep-wake phase disorder | 提前型睡眠清醒週期障礙
+UPPP | Uvulopalatopharyngoplasty | 懸壅垂顎咽整形術
+DTR | Deep tendon reflex | 深腱反射
+MCP | Metacarpophalangeal (joint) | 掌指關節
+SLR | Straight leg raise | 直腿抬高測試 | 坐骨神經痛
+SSA | Sjögren's syndrome-related antigen A (Ro) | 乾燥症相關抗原 A（Ro）
+
+/SCA\d+/ | Spinocerebellar ataxia | 脊髓小腦共濟失調 | 數字是型別
+/(?<![A-Z])(?:CCTG|CAG|CTG|GAA|CGG|GGGGCC)/ | Nucleotide repeat sequence | DNA 核苷酸重複序列 | 重複太多次造成疾病，次數越多越早發病
+RAS @here | Rat sarcoma (gene family) | 致癌基因 RAS
+ER @here | Extended release | 長效緩釋劑型
+CA1 @here | Cornu ammonis 1 | 海馬迴 CA1 區 | 很怕缺氧
+AB @here | Answer choices A and B | 選項 A 與 B（考題給分）
+ET @here | Essential tremor | 原發性顫抖
+HC @here | Hemicrania continua | 持續性偏側頭痛 | indomethacin 有效
+MR @here | Magnetic resonance | 磁振
+UK @here | United Kingdom | 英國 | UK Brain Bank 巴金森症診斷準則
+T3 @here | Third thoracic (spinal level) | 第 3 胸椎（髓）節
+T4 @localization-spinal-peripheral | Fourth thoracic (spinal level) | 第 4 胸椎（髓）節
+ADC @here | Apparent diffusion coefficient | 表觀擴散係數 | 急性梗塞時變暗
+DAT @here | Dopamine transporter | 多巴胺轉運體（掃描）
+GBS @here | Guillain-Barré syndrome | 格林巴利症候群 | 上行性無力、反射消失
+HSP @here | Hereditary spastic paraplegia | 遺傳性痙攣性下肢麻痺
+LAM @here | Lymphangioleiomyomatosis | 肺淋巴管平滑肌增生症 | 結節性硬化症可合併
+NPH @here | Normal pressure hydrocephalus | 常壓性水腦 | 步態、認知、尿失禁
+SAA @here | Seed amplification assay | 種子擴增檢測 | 驗異常的 α-synuclein
+TRAP @here | Tremor, Rigidity, Akinesia (bradykinesia), Postural instability | 巴金森症四大動作症狀口訣
+ABCD² | Age, Blood pressure, Clinical features, Duration, Diabetes | TIA 後短期中風風險分數
+SCA @parkinsonism | Spinocerebellar ataxia | 脊髓小腦共濟失調
+SCA @hyperkinetic-movement-disorders | Spinocerebellar ataxia | 脊髓小腦共濟失調
+
+GN @cns-infection-meningitis | Gram-negative | 革蘭氏陰性
+MIP @neuroimaging | Maximum intensity projection | 最大強度投影 | 把一段厚度裡最亮的點疊成一張，看血管用
+COX @nmj-muscle | Cytochrome c oxidase | 細胞色素 c 氧化酶 | 粒線體的酵素；和 aspirin 的 COX 不同
+DM 皮疹 | Dermatomyositis (rash) | 皮肌炎的皮疹 | heliotrope、Gottron
+DM @nmj-muscle | Myotonic dystrophy | 肌強直性營養不良
+AD @sleep-tga-porphyria | Autosomal dominant | 體染色體顯性遺傳
+AD @brain-tumor | Autosomal dominant | 體染色體顯性遺傳
+MRA @here | Magnetic resonance angiography | 磁振血管攝影
+AML @brain-tumor | Angiomyolipoma | 血管肌肉脂肪瘤
+MDS @parkinsonism | Movement Disorder Society | 國際動作障礙學會
+MG | Myasthenia gravis | 重症肌無力
+skip: ACAS ACST ACTIVE-A ADAGIO ARISTOTLE ARUBA ATACH-2 CHANCE CHARISMA DAWN DECIMAL DEFUSE-3 DESTINY ECASS ECST ENRICH HAMLET ICSS INTERACT2 ISAT MATCH MGTX NASCET NINDS POINT RE-SPECT SAMMPRIS SAPPHIRE SPARCL SPRINT SPS3 STICH-II THALES TO-ACT WARSS WASID
+skip: Argyll-Robertson Brown-S D/G/H E/J F/I V2/V3 OK KCC NaOH H1N1 DQB1 SCA1/2/3/6/7 SCA1/2/3/6/7/17 tRNA-Leu Video-EEG HT1B/1D Tay-Sachs SJS/TEN TSC1/TSC2
+skip: McLeod RE

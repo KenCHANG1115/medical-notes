@@ -1,0 +1,486 @@
+# dept: 心臟內科
+
+AAA | Abdominal aortic aneurysm | 腹主動脈瘤
+AACC | Age, Aspirin, CAD, CK-MB/troponin | TIMI 風險分數口訣的一部分
+ABI | Ankle-brachial index | 踝肱血壓比 | < 0.9 想到周邊動脈疾病
+ABPM | Ambulatory blood pressure monitoring | 24 小時動態血壓監測
+HBPM | Home blood pressure monitoring | 居家血壓監測
+OBPM | Office blood pressure measurement | 診間血壓測量
+AOBP | Automated office blood pressure | 無人自動診間血壓
+SBP | Systolic blood pressure | 收縮壓
+DBP | Diastolic blood pressure | 舒張壓
+ACC | American College of Cardiology | 美國心臟學院
+ACCP | American College of Chest Physicians | 美國胸腔醫師學會
+HRS @here | Heart Rhythm Society | 美國心律學會
+HFSA | Heart Failure Society of America | 美國心衰竭學會
+ASA | American Stroke Association | 美國中風協會
+ESC | European Society of Cardiology | 歐洲心臟學會
+TSOC | Taiwan Society of Cardiology | 中華民國心臟學會
+JACC | Journal of the American College of Cardiology | 美國心臟學院期刊
+STS | Society of Thoracic Surgeons | 美國胸腔外科醫師學會 | 也指它的手術死亡風險分數
+SCAI | Society for Cardiovascular Angiography and Interventions | 美國心血管攝影暨介入學會 | 休克分 A–E 級用它的版本
+CCS | Canadian Cardiovascular Society | 加拿大心血管學會 | 心絞痛分 I–IV 級用它的版本
+ECDP | Expert Consensus Decision Pathway | 專家共識處置流程
+COR | Class of recommendation | 建議等級 | 1 該做、2a／2b 可考慮、3 不要做
+LOE | Level of evidence | 證據等級
+ACE | Angiotensin-converting enzyme | 血管收縮素轉化酶
+ARNI | Angiotensin receptor-neprilysin inhibitor | 血管收縮素受體與 neprilysin 抑制劑 | sacubitril-valsartan
+MRA | Mineralocorticoid receptor antagonist | 礦物皮質素受體拮抗劑 | 例如 spironolactone、finerenone
+RAAS | Renin-angiotensin-aldosterone system | 腎素－血管收縮素－醛固酮系統
+RAS | Renin-angiotensin system | 腎素－血管收縮素系統
+DRI | Direct renin inhibitor | 直接腎素抑制劑 | aliskiren
+CCB | Calcium channel blocker | 鈣離子通道阻斷劑
+DHP | Dihydropyridine | 二氫吡啶類鈣離子阻斷劑 | 主要擴張血管，字尾 -dipine
+HCTZ | Hydrochlorothiazide | 氫氯噻嗪 | thiazide 類利尿劑
+H-ISDN | Hydralazine-isosorbide dinitrate | hydralazine 加硝酸鹽的合併治療
+NTG | Nitroglycerin | 硝化甘油
+SL | Sublingual | 舌下含服
+SGLT2 | Sodium-glucose cotransporter 2 | 鈉－葡萄糖共同轉運蛋白 2
+SGLT2i | Sodium-glucose cotransporter 2 inhibitor | SGLT2 抑制劑 | 字尾 -gliflozin；讓糖從尿排出
+GDMT | Guideline-directed medical therapy | 指引建議的藥物治療
+ACHD | Adult congenital heart disease | 成人先天性心臟病
+ACLS | Advanced cardiovascular life support | 高級心臟救命術
+ACM | Arrhythmogenic cardiomyopathy | 致心律不整型心肌症
+ARVC | Arrhythmogenic right ventricular cardiomyopathy | 致心律不整型右心室心肌症 | 舊稱 ARVD
+ARVD | Arrhythmogenic right ventricular dysplasia | 致心律不整型右心室發育不良 | ARVC 的舊稱
+DCM | Dilated cardiomyopathy | 擴張型心肌症
+HCM | Hypertrophic cardiomyopathy | 肥厚型心肌症
+HOCM | Hypertrophic obstructive cardiomyopathy | 阻塞性肥厚型心肌症
+RCM | Restrictive cardiomyopathy | 限制型心肌症
+LVNC | Left ventricular noncompaction | 左心室非緻密化
+PPCM | Peripartum cardiomyopathy | 周產期心肌症
+CTRCD | Cancer therapy-related cardiac dysfunction | 癌症治療相關心臟功能障礙
+ACS | Acute coronary syndrome | 急性冠心症
+NSTE-ACS | Non-ST-segment elevation acute coronary syndrome | 非 ST 上升型急性冠心症 | 包含 NSTEMI 和不穩定型心絞痛
+STEMI | ST-segment elevation myocardial infarction | ST 上升型心肌梗塞
+NSTEMI | Non-ST-segment elevation myocardial infarction | 非 ST 上升型心肌梗塞
+MI | Myocardial infarction | 心肌梗塞
+MINOCA | Myocardial infarction with nonobstructive coronary arteries | 冠狀動脈沒有明顯阻塞的心肌梗塞
+UA | Unstable angina | 不穩定型心絞痛
+CAD | Coronary artery disease | 冠狀動脈疾病
+ASCVD | Atherosclerotic cardiovascular disease | 動脈粥狀硬化心血管疾病
+CVD | Cardiovascular disease | 心血管疾病
+PAD | Peripheral artery disease | 周邊動脈疾病
+CVA | Cerebrovascular accident | 腦中風
+TIA | Transient ischemic attack | 暫時性腦缺血
+ICH | Intracerebral hemorrhage | 腦內出血
+SAH | Subarachnoid hemorrhage | 蜘蛛膜下腔出血
+AVM | Arteriovenous malformation | 動靜脈畸形
+AD | Autosomal dominant | 體染色體顯性遺傳
+ADH | Antidiuretic hormone | 抗利尿激素
+ADHF | Acute decompensated heart failure | 急性失代償性心衰竭
+HF | Heart failure | 心衰竭
+HFrEF | Heart failure with reduced ejection fraction | 射出分率降低的心衰竭 | LVEF ≤ 40%
+HFmrEF | Heart failure with mildly reduced ejection fraction | 射出分率輕度降低的心衰竭 | LVEF 41–49%
+HFpEF | Heart failure with preserved ejection fraction | 射出分率正常的心衰竭 | LVEF ≥ 50%
+HFimpEF | Heart failure with improved ejection fraction | 射出分率改善的心衰竭 | 原本 ≤ 40%，後來 > 40%
+HFrecEF | Heart failure with recovered ejection fraction | 射出分率恢復的心衰竭
+H₂FPEF | Heavy, Hypertensive, atrial Fibrillation, Pulmonary hypertension, Elder, Filling pressure | HFpEF 的診斷分數 | 肥胖、降壓藥、心房顫動、肺高壓、年齡、充填壓
+HFA-PEFF | Heart Failure Association: Pretest assessment, Echocardiography and natriuretic peptide, Functional testing, Final etiology | 歐洲的 HFpEF 診斷流程與分數
+EF | Ejection fraction | 射出分率
+LVEF | Left ventricular ejection fraction | 左心室射出分率
+LVEDD | Left ventricular end-diastolic diameter | 左心室舒張末期直徑
+EDD | End-diastolic diameter | 舒張末期直徑
+LVEDP | Left ventricular end-diastolic pressure | 左心室舒張末期壓力
+LVEDV | Left ventricular end-diastolic volume | 左心室舒張末期容積
+LVESD | Left ventricular end-systolic diameter | 左心室收縮末期直徑
+LVH | Left ventricular hypertrophy | 左心室肥厚
+LVOT | Left ventricular outflow tract | 左心室出口
+LVOTO | Left ventricular outflow tract obstruction | 左心室出口阻塞
+LVAD | Left ventricular assist device | 左心室輔助器
+VAD | Ventricular assist device | 心室輔助器
+MCS | Mechanical circulatory support | 機械循環支持
+IABP | Intra-aortic balloon pump | 主動脈內氣球幫浦
+ECMO | Extracorporeal membrane oxygenation | 體外膜氧合（葉克膜）
+VA-ECMO | Venoarterial extracorporeal membrane oxygenation | 靜脈－動脈葉克膜 | 同時支持心臟和肺
+EECP | Enhanced external counterpulsation | 體外反搏治療
+LAP | Left atrial pressure | 左心房壓
+RVH | Right ventricular hypertrophy | 右心室肥厚
+RVOT | Right ventricular outflow tract | 右心室出口
+RVEDP | Right ventricular end-diastolic pressure | 右心室舒張末期壓力
+RVSP | Right ventricular systolic pressure | 右心室收縮壓
+RVR | Rapid ventricular response | 心室反應過快
+RVol | Regurgitant volume | 逆流量
+ERO | Effective regurgitant orifice | 有效逆流孔面積
+RF @here | Regurgitant fraction | 逆流分率
+SVI | Stroke volume index | 心搏量指數
+CI | Cardiac index | 心臟指數 | 心輸出量 ÷ 體表面積
+SVR | Systemic vascular resistance | 全身血管阻力
+PVR | Pulmonary vascular resistance | 肺血管阻力
+CVP | Central venous pressure | 中心靜脈壓
+JVP | Jugular venous pressure | 頸靜脈壓 | 反映右心房壓
+PASP | Pulmonary artery systolic pressure | 肺動脈收縮壓
+PCWP | Pulmonary capillary wedge pressure | 肺微血管楔壓 | 反映左心房壓
+PCW | Pulmonary capillary wedge | 肺微血管楔壓
+PAOP | Pulmonary artery occlusion pressure | 肺動脈阻塞壓 | 和 PCWP 是同一個東西
+PAWP | Pulmonary artery wedge pressure | 肺動脈楔壓 | 和 PCWP 是同一個東西
+Qp/Qs | Pulmonary-to-systemic flow ratio | 肺循環與體循環血流比 | > 1 代表左向右分流
+AF | Atrial fibrillation | 心房顫動
+AIVR | Accelerated idioventricular rhythm | 加速性心室自主節律 | 常在心梗再灌流後出現，多半不用治療
+AVB | Atrioventricular block | 房室傳導阻滯
+AVNRT | Atrioventricular nodal reentrant tachycardia | 房室結折返性心搏過速
+AVRT | Atrioventricular reentrant tachycardia | 房室折返性心搏過速 | 經過副路徑
+ORT | Orthodromic reciprocating tachycardia | 正向房室折返性心搏過速
+PJRT | Permanent junctional reciprocating tachycardia | 持續性交界性折返性心搏過速
+PSVT | Paroxysmal supraventricular tachycardia | 陣發性上心室性心搏過速
+SVT | Supraventricular tachycardia | 上心室性心搏過速
+MAT | Multifocal atrial tachycardia | 多源性心房心搏過速
+IST | Inappropriate sinus tachycardia | 不適當竇性心搏過速
+POTS | Postural orthostatic tachycardia syndrome | 姿勢性直立心搏過速症候群
+VT | Ventricular tachycardia | 心室心搏過速
+NSVT | Nonsustained ventricular tachycardia | 非持續性心室心搏過速 | 30 秒內自己停
+CPVT | Catecholaminergic polymorphic ventricular tachycardia | 兒茶酚胺性多形性心室心搏過速
+VF | Ventricular fibrillation | 心室顫動
+PEA | Pulseless electrical activity | 無脈性電氣活動 | 不可電擊
+PVC, VPC | Premature ventricular contraction (complex) | 心室早期收縮
+WPW | Wolff-Parkinson-White syndrome | 預激症候群 | 短 PR ＋ delta 波
+RBBB | Right bundle branch block | 右束支阻滯
+LBBB | Left bundle branch block | 左束支阻滯
+LAFB | Left anterior fascicular block | 左前分支阻滯
+LPFB | Left posterior fascicular block | 左後分支阻滯
+CTI | Cavotricuspid isthmus | 下腔靜脈與三尖瓣之間的峽部 | 典型心房撲動的必經之路
+DAD | Delayed afterdepolarization | 延遲後去極化
+EAD | Early afterdepolarization | 早期後去極化
+LQTS | Long QT syndrome | 長 QT 症候群
+LQT1 | Long QT syndrome type 1 | 長 QT 症候群第 1 型
+LQT2 | Long QT syndrome type 2 | 長 QT 症候群第 2 型
+LQT3 | Long QT syndrome type 3 | 長 QT 症候群第 3 型
+QTc | Corrected QT interval | 校正後的 QT 間期
+QRS | QRS complex | QRS 波群 | 心室去極化
+aVR | Augmented vector right | 加壓肢導（右手）
+aVL | Augmented vector left | 加壓肢導（左手） | 看高側壁
+aVF | Augmented vector foot | 加壓肢導（左腳） | 看下壁
+V3R, V4R, V6R | Right-sided precordial leads | 右胸導程 | V4R 用來找右心室梗塞
+RaVL | R wave in lead aVL | aVL 導程的 R 波高度
+RV5 | R wave in lead V5 | V5 導程的 R 波高度
+RV6 | R wave in lead V6 | V6 導程的 R 波高度
+SV1 | S wave in lead V1 | V1 導程的 S 波深度
+SV3 | S wave in lead V3 | V3 導程的 S 波深度
+SIII | S wave in lead III | 第 III 導程的 S 波深度
+S1Q3T3, S1-Q3-T3 | S wave in lead I, Q wave and inverted T wave in lead III | 第 I 導程有 S 波、第 III 導程有 Q 波和 T 波倒置 | 急性右心負荷，想到肺栓塞
+RRIAHI | Rate, Rhythm, Interval, Axis, Hypertrophy, Ischemia/Infarction | 心電圖判讀六步口訣
+RAte, RHythm | Rate, Rhythm, Interval, Axis, Hypertrophy, Ischemia/Infarction | 心電圖判讀六步口訣的前兩步
+EG | Electrogram | 心內電圖
+SAN | Sinoatrial node | 竇房結
+SA | Sinoatrial | 竇房的
+ATP @here | Antitachycardia pacing | 抗心搏過速節律 | 去顫器放一串比 VT 快的節律來中止 VT
+CRT | Cardiac resynchronization therapy | 心臟再同步治療
+CRT-D | Cardiac resynchronization therapy with defibrillator | 有去顫功能的心臟再同步治療
+CRTs | Cardiac resynchronization therapy devices | 心臟再同步裝置
+CCM | Cardiac contractility modulation | 心臟收縮力調節
+CIED | Cardiac implantable electronic device | 心臟植入式電子裝置
+ICD, ICDs | Implantable cardioverter-defibrillator | 植入式去顫器
+DDD | Dual pacing, dual sensing, dual response | 雙腔節律器模式 | 心房心室都能節律、感應、抑制或觸發
+DDDR | Dual pacing, dual sensing, dual response, rate-modulated | 有頻率反應的雙腔節律器模式
+TCP | Transcutaneous pacing | 經皮節律
+PFA | Pulsed field ablation | 脈衝電場消融
+CHA₂DS₂-VASc, CHA2DS2-VASc | Congestive heart failure, Hypertension, Age ≥ 75 (2), Diabetes, Stroke (2), Vascular disease, Age 65–74, Sex category | 心房顫動中風風險分數
+CHA2DS2-VA | CHA₂DS₂-VASc without the sex category | 去掉性別那一分的心房顫動中風風險分數
+HAS-BLED | Hypertension, Abnormal renal/liver function, Stroke, Bleeding, Labile INR, Elderly, Drugs/alcohol | 抗凝血出血風險分數
+DOAC | Direct oral anticoagulant | 直接口服抗凝血劑 | 和 NOAC 是同一類
+NOAC | Non-vitamin K antagonist oral anticoagulant | 非維生素 K 拮抗劑口服抗凝血劑 | 和 DOAC 是同一類
+OAC | Oral anticoagulant | 口服抗凝血劑
+VKA | Vitamin K antagonist | 維生素 K 拮抗劑 | warfarin
+INR | International normalized ratio | 國際標準化凝血比值
+aPTT | Activated partial thromboplastin time | 活化部分凝血活酶時間
+UFH | Unfractionated heparin | 未分段肝素
+HIT | Heparin-induced thrombocytopenia | 肝素引起的血小板低下 | 反而會血栓
+PCC | Prothrombin complex concentrate | 凝血酶原複合濃縮物
+FFP | Fresh frozen plasma | 新鮮冷凍血漿
+CrCl, CCr | Creatinine clearance | 肌酸酐清除率
+DAPT | Dual antiplatelet therapy | 雙重抗血小板治療 | aspirin ＋ P2Y12 抑制劑
+P2Y12 | P2Y12 adenosine diphosphate receptor | 血小板的 ADP 受體 | clopidogrel、ticagrelor 的作用點
+ADP | Adenosine diphosphate | 二磷酸腺苷
+COX | Cyclooxygenase | 環氧合酶
+COX-1 | Cyclooxygenase-1 | 環氧合酶 1
+IIb/IIIa | Glycoprotein IIb/IIIa | 血小板醣蛋白 IIb/IIIa | 接 fibrinogen，讓血小板互相黏住
+GP | Glycoprotein | 醣蛋白
+tPA | Tissue plasminogen activator | 組織胞漿素原活化劑 | 血栓溶解劑（alteplase）
+rPA | Reteplase (recombinant plasminogen activator) | 血栓溶解劑 reteplase
+TNK | Tenecteplase | 血栓溶解劑 tenecteplase
+PCI | Percutaneous coronary intervention | 經皮冠狀動脈介入治療
+CABG | Coronary artery bypass grafting | 冠狀動脈繞道手術
+LIMA | Left internal mammary artery | 左內乳動脈
+D2B | Door-to-balloon time | 到院至打通血管的時間
+D2N | Door-to-needle time | 到院至施打血栓溶解劑的時間
+FMC | First medical contact | 第一次接觸醫療人員
+EMS | Emergency medical services | 緊急醫療救護
+CCU | Coronary care unit | 心臟加護病房
+FFR | Fractional flow reserve | 血流儲備分率
+iFR | Instantaneous wave-free ratio | 瞬時無波比率
+IVUS | Intravascular ultrasound | 血管內超音波
+OCT | Optical coherence tomography | 光學同調斷層掃描
+DES | Drug-eluting stent | 塗藥支架
+LAD | Left anterior descending artery | 左前降支
+LCX, LCx | Left circumflex artery | 左迴旋支
+RCA | Right coronary artery | 右冠狀動脈
+TIMI | Thrombolysis in Myocardial Infarction | TIMI 風險分數／血流分級
+GRACE | Global Registry of Acute Coronary Events | 急性冠心症死亡風險分數
+HEART | History, ECG, Age, Risk factors, Troponin | 急診胸痛風險分數
+CK | Creatine kinase | 肌酸激酶
+CK-MB | Creatine kinase-MB | 肌酸激酶 MB 型 | 心肌較多，可用來看再梗塞
+URL | Upper reference limit | 正常值上限
+BNP | B-type natriuretic peptide | B 型利鈉胜肽 | 心室被撐大時分泌
+NT-proBNP | N-terminal pro-B-type natriuretic peptide | N 端前 B 型利鈉胜肽
+ANP | Atrial natriuretic peptide | 心房利鈉胜肽
+hsCRP | High-sensitivity C-reactive protein | 高敏感度 C 反應蛋白
+CAC | Coronary artery calcium | 冠狀動脈鈣化分數
+CCTA | Coronary computed tomography angiography | 冠狀動脈電腦斷層血管攝影
+CMR | Cardiac magnetic resonance | 心臟磁振造影
+LGE | Late gadolinium enhancement | 延遲顯影 | 代表纖維化或疤痕
+FDG | Fluorodeoxyglucose | 氟化去氧葡萄糖 | 正子攝影的顯影劑
+SPECT | Single-photon emission computed tomography | 單光子電腦斷層
+TTE | Transthoracic echocardiography | 經胸心臟超音波
+TEE | Transesophageal echocardiography | 經食道心臟超音波
+GLS | Global longitudinal strain | 整體縱向應變 | 比 EF 更早看出收縮變差
+GS | Global strain | 整體縱向應變
+DSA | Digital subtraction angiography | 數位減影血管攝影
+IMH | Intramural hematoma | 主動脈壁內血腫
+IVS | Interventricular septum | 心室中膈
+AR | Aortic regurgitation | 主動脈瓣逆流
+AS | Aortic stenosis | 主動脈瓣狹窄
+MR | Mitral regurgitation | 二尖瓣逆流
+MS | Mitral stenosis | 二尖瓣狹窄
+MV | Mitral valve | 二尖瓣
+MVA | Mitral valve area | 二尖瓣面積
+MVP | Mitral valve prolapse | 二尖瓣脫垂
+MVR | Mitral valve replacement | 二尖瓣置換
+TV | Tricuspid valve | 三尖瓣
+TR | Tricuspid regurgitation | 三尖瓣逆流
+TS | Tricuspid stenosis | 三尖瓣狹窄
+PS @here | Pulmonic stenosis | 肺動脈瓣狹窄
+BAV | Bicuspid aortic valve | 雙葉主動脈瓣
+OS | Opening snap | 開瓣音 | 二尖瓣狹窄的特徵
+SAM | Systolic anterior motion | 二尖瓣收縮期前移 | 肥厚型心肌症造成出口阻塞
+AVR | Aortic valve replacement | 主動脈瓣置換
+SAVR | Surgical aortic valve replacement | 外科主動脈瓣置換
+TAVI, TAVR | Transcatheter aortic valve implantation (replacement) | 經導管主動脈瓣置換
+TF | Transfemoral | 經股動脈
+TEER | Transcatheter edge-to-edge repair | 經導管瓣膜邊對邊修補
+PMBC, PMBV | Percutaneous mitral balloon commissurotomy (valvotomy) | 經皮氣球二尖瓣擴張術
+VHD | Valvular heart disease | 瓣膜性心臟病
+CVC | Comprehensive valve center | 綜合瓣膜中心
+RHD | Rheumatic heart disease | 風濕性心臟病
+ARF | Acute rheumatic fever | 急性風濕熱
+GAS | Group A Streptococcus | A 群鏈球菌
+ASO | Antistreptolysin O | 抗鏈球菌溶血素 O 抗體 | 證明最近有 A 群鏈球菌感染
+IE | Infective endocarditis | 感染性心內膜炎
+NVE | Native valve endocarditis | 自體瓣膜心內膜炎
+PVE | Prosthetic valve endocarditis | 人工瓣膜心內膜炎
+NBTE | Nonbacterial thrombotic endocarditis | 非細菌性血栓性心內膜炎
+HACEK | Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella | 五種口腔革蘭氏陰性菌 | 會造成心內膜炎，長得慢
+CoNS | Coagulase-negative staphylococci | 凝固酶陰性葡萄球菌
+VGS | Viridans group streptococci | 草綠色鏈球菌
+MSSA | Methicillin-susceptible Staphylococcus aureus | 對 methicillin 有感受性的金黃色葡萄球菌
+VRE | Vancomycin-resistant enterococci | 抗 vancomycin 腸球菌
+MIC | Minimum inhibitory concentration | 最小抑菌濃度
+PCN | Penicillin | 青黴素
+PWID | People who inject drugs | 注射藥物者
+IVDU | Intravenous drug user | 靜脈注射藥物者
+ISCVID | International Society for Cardiovascular Infectious Diseases | 國際心血管感染學會
+ASD | Atrial septal defect | 心房中膈缺損
+VSD | Ventricular septal defect | 心室中膈缺損
+VSR | Ventricular septal rupture | 心室中膈破裂
+PDA | Patent ductus arteriosus | 開放性動脈導管
+TOF | Tetralogy of Fallot | 法洛氏四重症
+PAPVR | Partial anomalous pulmonary venous return | 部分肺靜脈回流異常
+ATTR | Transthyretin amyloidosis | 轉甲狀腺素蛋白類澱粉沉積症
+ATTRv | Variant (hereditary) transthyretin amyloidosis | 遺傳（變異）型 TTR 類澱粉沉積症
+ATTRwt | Wild-type transthyretin amyloidosis | 野生型 TTR 類澱粉沉積症 | 老年男性較多
+ATTR-CM | Transthyretin amyloid cardiomyopathy | 轉甲狀腺素蛋白類澱粉心肌症
+TTR | Transthyretin | 轉甲狀腺素蛋白
+AL | Immunoglobulin light-chain amyloidosis | 輕鏈型類澱粉沉積症
+AApoA1 | Apolipoprotein A-I amyloidosis | 載脂蛋白 A-I 類澱粉沉積症 | 較少見的型別
+AApoA4 | Apolipoprotein A-IV amyloidosis | 載脂蛋白 A-IV 類澱粉沉積症 | 較少見的型別
+ALECT2 | Leukocyte cell-derived chemotaxin 2 amyloidosis | LECT2 類澱粉沉積症 | 較少見的型別
+PYP | Pyrophosphate | 焦磷酸鹽骨掃描 | 用來找 TTR 心臟類澱粉
+DPD | 3,3-Diphosphono-1,2-propanodicarboxylic acid | 骨掃描示蹤劑 | 用來找 TTR 心臟類澱粉
+HMDP | Hydroxymethylene diphosphonate | 骨掃描示蹤劑 | 用來找 TTR 心臟類澱粉
+MDP | Methylene diphosphonate | 一般骨掃描示蹤劑 | 不能用來找 TTR 心臟類澱粉
+SPEP | Serum protein electrophoresis | 血清蛋白電泳
+UPEP | Urine protein electrophoresis | 尿液蛋白電泳
+IFE | Immunofixation electrophoresis | 免疫固定電泳
+SIFE | Serum immunofixation electrophoresis | 血清免疫固定電泳
+UIFE | Urine immunofixation electrophoresis | 尿液免疫固定電泳
+sFLC | Serum free light chain | 血清游離輕鏈
+MGUS | Monoclonal gammopathy of undetermined significance | 意義未明的單株免疫球蛋白增高
+VCd | Bortezomib (Velcade), cyclophosphamide, dexamethasone | 漿細胞疾病的化療組合
+AMP | Adenosine monophosphate | 單磷酸腺苷
+ATPase | Adenosine triphosphatase | 三磷酸腺苷水解酶 | 用 ATP 當能量的幫浦
+MHC @here | Myosin heavy chain | 肌凝蛋白重鏈
+MMP | Matrix metalloproteinase | 基質金屬蛋白酶 | 分解膠原
+VCAM-1 | Vascular cell adhesion molecule 1 | 血管細胞黏附分子 1
+SERCA2 | Sarco/endoplasmic reticulum Ca²⁺-ATPase 2 | 肌漿網鈣幫浦
+cGMP | Cyclic guanosine monophosphate | 環磷酸鳥苷 | 讓血管平滑肌放鬆
+sGC | Soluble guanylyl cyclase | 可溶性鳥苷酸環化酶
+NO | Nitric oxide | 一氧化氮 | 擴張血管
+eNOS | Endothelial nitric oxide synthase | 內皮型一氧化氮合成酶
+iNOS | Inducible nitric oxide synthase | 誘導型一氧化氮合成酶
+PDE5 | Phosphodiesterase type 5 | 第 5 型磷酸二酯酶 | sildenafil 抑制它，不能和 nitrate 併用
+sFLT1 | Soluble fms-like tyrosine kinase-1 | 可溶性 VEGF 受體 1 | 搶走 VEGF
+INa | Sodium current | 鈉電流
+ICa-L | L-type calcium current | L 型鈣電流
+IKr | Rapid delayed rectifier potassium current | 快速延遲整流鉀電流
+IKs | Slow delayed rectifier potassium current | 慢速延遲整流鉀電流
+IK1 | Inward rectifier potassium current | 內向整流鉀電流 | 維持休息時的膜電位
+SCN5A | Sodium voltage-gated channel alpha subunit 5 (gene) | 心臟鈉離子通道基因
+KCNQ1 | Potassium voltage-gated channel subfamily Q member 1 (gene) | 鉀離子通道基因（IKs） | LQT1
+KCNH2 | Potassium voltage-gated channel subfamily H member 2 (gene) | 鉀離子通道基因（IKr） | LQT2
+RYR2 | Ryanodine receptor 2 (gene) | 心肌釋放鈣離子的受體基因 | 突變造成 CPVT
+CASQ2 | Calsequestrin 2 (gene) | 肌漿網儲鈣蛋白基因
+PLN | Phospholamban (gene) | 受磷蛋白基因 | 調節心肌鈣幫浦
+MYH7 | Myosin heavy chain 7 (gene) | β 肌凝蛋白重鏈基因
+MYBPC3 | Myosin-binding protein C3 (gene) | 肌凝蛋白結合蛋白 C 基因
+MYL2 | Myosin light chain 2 (gene) | 肌凝蛋白輕鏈 2 基因
+MYL3 | Myosin light chain 3 (gene) | 肌凝蛋白輕鏈 3 基因
+TNNT2 | Troponin T2, cardiac type (gene) | 心肌 troponin T 基因
+TNNI3 | Troponin I3, cardiac type (gene) | 心肌 troponin I 基因
+TPM1 | Tropomyosin 1 (gene) | 原肌凝蛋白基因
+ACTC1 | Actin alpha cardiac muscle 1 (gene) | 心肌肌動蛋白基因
+TTN | Titin (gene) | 肌聯蛋白基因 | 擴張型心肌症最常見的遺傳原因
+LMNA | Lamin A/C (gene) | 核纖層蛋白 A/C 基因
+EMD | Emerin (gene) | 核膜蛋白 emerin 基因
+DMD | Duchenne muscular dystrophy; dystrophin gene | 杜興氏肌肉失養症／肌肉萎縮蛋白基因
+DMPK | Dystrophia myotonica protein kinase (gene) | 第一型肌強直性營養不良的基因
+FLNC | Filamin C (gene) | 細絲蛋白 C 基因
+PKP2 | Plakophilin 2 (gene) | 橋粒蛋白基因 | ARVC
+DSP | Desmoplakin (gene) | 橋粒斑蛋白基因
+DSG2 | Desmoglein 2 (gene) | 橋粒芯蛋白 2 基因
+DSC2 | Desmocollin 2 (gene) | 橋粒膠蛋白 2 基因
+JUP | Junction plakoglobin (gene) | 連結斑珠蛋白基因
+TMEM43 | Transmembrane protein 43 (gene) | 跨膜蛋白 43 基因
+RBM20 | RNA-binding motif protein 20 (gene) | RNA 結合蛋白 20 基因
+PRKAG2 | Protein kinase AMP-activated non-catalytic subunit gamma 2 (gene) | AMP 活化蛋白激酶 γ2 次單元基因
+LAMP2 | Lysosomal-associated membrane protein 2 (gene) | 溶小體膜蛋白 2 基因 | Danon 病
+GLA | Galactosidase alpha (gene) | α-半乳糖苷酶基因 | Fabry 病
+FXN | Frataxin (gene) | frataxin 基因 | Friedreich 共濟失調
+TAZ | Tafazzin (gene) | tafazzin 基因 | Barth 症候群
+HFE | Homeostatic iron regulator (gene) | 鐵調節基因 | 血色素沉著症
+MELAS | Mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes | 粒線體腦肌病變、乳酸中毒及類中風發作
+MERRF | Myoclonic epilepsy with ragged red fibers | 肌陣攣癲癇合併破碎紅纖維 | 粒線體疾病
+EDS | Ehlers-Danlos syndrome | 鬆皮症候群 | 膠原蛋白異常
+OI | Osteogenesis imperfecta | 成骨不全症
+FMD | Fibromuscular dysplasia | 纖維肌肉發育不良 | 年輕女性腎動脈狹窄
+HES @here | Hypereosinophilic syndrome | 高嗜酸性球症候群
+GCM | Giant cell myocarditis | 巨細胞心肌炎
+EMB @here | Endomyocardial biopsy | 心內膜心肌切片
+ICI | Immune checkpoint inhibitor | 免疫檢查點抑制劑
+HHV6 | Human herpesvirus 6 | 人類疱疹病毒第 6 型
+EBV | Epstein-Barr virus | EB 病毒
+VZV | Varicella-zoster virus | 水痘帶狀疱疹病毒
+ARR | Aldosterone-to-renin ratio | 醛固酮／腎素比值
+OSA | Obstructive sleep apnea | 阻塞性睡眠呼吸中止症
+CSA | Central sleep apnea | 中樞型睡眠呼吸中止症
+ASV | Adaptive servo-ventilation | 適應性伺服通氣 | 中樞型睡眠呼吸中止的呼吸器；HFrEF 不能用
+NIV | Noninvasive ventilation | 非侵襲性呼吸器
+BiPAP | Bilevel positive airway pressure | 雙相正壓呼吸
+PEEP | Positive end-expiratory pressure | 吐氣末正壓
+PND | Paroxysmal nocturnal dyspnea | 陣發性夜間呼吸困難
+CKD | Chronic kidney disease | 慢性腎臟病
+AKI | Acute kidney injury | 急性腎損傷
+eGFR | Estimated glomerular filtration rate | 估算腎絲球過濾率
+UACR | Urine albumin-to-creatinine ratio | 尿液白蛋白／肌酸酐比值
+UPCR | Urine protein-to-creatinine ratio | 尿液蛋白／肌酸酐比值
+GN | Glomerulonephritis | 腎絲球腎炎
+SZC | Sodium zirconium cyclosilicate | 降鉀的離子結合劑
+AEIOU | Acidosis, Electrolytes, Intoxication, Overload, Uremia | 緊急透析適應症口訣 | 酸中毒、高血鉀、中毒、水分過多、尿毒症
+COPD | Chronic obstructive pulmonary disease | 慢性阻塞性肺病
+DKA | Diabetic ketoacidosis | 糖尿病酮酸中毒
+ANA | Antinuclear antibody | 抗核抗體
+EPO | Erythropoietin | 紅血球生成素
+TSAT | Transferrin saturation | 運鐵蛋白飽和度
+TG | Triglyceride | 三酸甘油脂
+PCSK9 | Proprotein convertase subtilisin/kexin type 9 | 前蛋白轉化酶枯草溶菌素 9 | 會讓 LDL 受體被分解
+DPP-4 | Dipeptidyl peptidase-4 | 二肽基肽酶 4 | 分解 GLP-1；抑制劑字尾 -gliptin
+GLP-1 | Glucagon-like peptide-1 | 類升糖素胜肽 1
+TZD | Thiazolidinedione | 胰島素增敏劑 | pioglitazone
+PPI | Proton pump inhibitor | 氫離子幫浦阻斷劑
+NAC | N-acetylcysteine | 乙醯半胱胺酸
+MgSO₄ | Magnesium sulfate | 硫酸鎂
+CYP450 | Cytochrome P450 | 細胞色素 P450 | 肝臟代謝藥物的酵素
+CYP3A | Cytochrome P450 3A | 細胞色素 P450 3A
+CTLA-4 | Cytotoxic T-lymphocyte-associated protein 4 | 細胞毒性 T 淋巴球抗原 4
+PD-1 | Programmed cell death protein 1 | 程序性細胞死亡蛋白 1
+PD-L1 | Programmed death-ligand 1 | 程序性死亡配體 1
+BTK | Bruton tyrosine kinase | 布魯頓酪胺酸激酶
+TKI | Tyrosine kinase inhibitor | 酪胺酸激酶抑制劑
+MEK | Mitogen-activated protein kinase kinase | 絲裂原活化蛋白激酶激酶
+MDMA | 3,4-Methylenedioxymethamphetamine | 搖頭丸
+VTE | Venous thromboembolism | 靜脈血栓栓塞
+VIIa | Activated coagulation factor VII | 活化的第七凝血因子
+VIIIa | Activated coagulation factor VIII | 活化的第八凝血因子
+SIRS | Systemic inflammatory response syndrome | 全身性發炎反應症候群
+AUC | Area under the curve | 曲線下面積
+RCT | Randomized controlled trial | 隨機對照試驗
+NNT | Number needed to treat | 需治人數 | 治療幾個人才多救一個
+QALY | Quality-adjusted life year | 品質調整後生命年
+EBM | Evidence-based medicine | 實證醫學
+DASH | Dietary Approaches to Stop Hypertension | 得舒飲食 | 多蔬果、低脂乳品的降壓飲食
+PREVENT | Predicting Risk of Cardiovascular Disease Events | 美國心臟協會的心血管風險公式
+CAST | Cardiac Arrhythmia Suppression Trial | 心律不整抑制試驗 | 心梗後用 Ic 類藥反而增加死亡
+AH | Atrium-to-His interval | 心房到希氏束的傳導時間
+HV | His-to-ventricle interval | 希氏束到心室的傳導時間
+IR | Immediate release | 速效劑型
+ISA | Intrinsic sympathomimetic activity | 內在交感活性
+CBM | Carvedilol, bisoprolol, metoprolol succinate | 三個有證據能延長心衰竭壽命的 β 阻斷劑
+MY HEART FAILS | MYocardial infarction, Hypertension, Endocarditis, Arrhythmia… | 心衰竭病因與誘發因子的口訣
+B-R | Level of evidence B, randomized | 證據等級 B：隨機試驗
+EPHESUS | Eplerenone Post-Acute Myocardial Infarction Heart Failure Efficacy and Survival Study | 心梗後心衰竭用 eplerenone 的試驗 | 試驗名稱
+
+/IL-\d+[A-Zαβγ]?/ | Interleukin | 介白素 | 白血球之間傳訊號的細胞激素，數字是編號
+/CD\d+[a-z]?/ | Cluster of differentiation | 細胞表面抗原編號 | 用來分辨是哪一種血球
+/CYP\d[A-Z]\d+/ | Cytochrome P450 enzyme | 細胞色素 P450 酵素 | 肝臟代謝藥物，後面是酵素編號
+CHA₂DS₂-VA | CHA₂DS₂-VASc without the sex category | 去掉性別那一分的心房顫動中風風險分數
+AA @here | AA (serum amyloid A) amyloidosis | AA 型類澱粉沉積症 | 慢性發炎引起
+RI @here | R wave in lead I | 第 I 導程的 R 波高度
+GCA | Giant cell arteritis | 巨細胞動脈炎 | > 50 歲頭痛、下顎跛行、失明
+DNase | Deoxyribonuclease | 去氧核糖核酸酶 | anti-DNase B 證明 A 群鏈球菌感染
+PTSD | Post-traumatic stress disorder | 創傷後壓力症候群
+RAF | Rapidly accelerated fibrosarcoma kinase | RAF 激酶 | 在 RAS 下游、MEK 上游
+TMP-SMX | Trimethoprim-sulfamethoxazole | 磺胺類複方抗生素
+SRT | Septal reduction therapy | 心室中膈縮減治療 | 開刀切除或酒精燒灼
+TXA₂ | Thromboxane A2 | 血栓素 A2 | 收縮血管、讓血小板凝集；aspirin 擋它
+VO₂max | Maximal oxygen consumption | 最大攝氧量
+Val122Ile | Valine-to-isoleucine substitution at codon 122 (TTR) | TTR 基因變異 | 美國黑人最常見
+Phe64Leu | Phenylalanine-to-leucine substitution at codon 64 (TTR) | TTR 基因變異 | 骨掃描可能陰性
+vWF | Von Willebrand factor | 類血友病因子 | 讓血小板黏在血管壁
+AV @here | Atrioventricular | 房室（心房與心室之間）
+AV 瘻管, AV 廔管 | Arteriovenous fistula | 動靜脈瘻管
+LV | Left ventricle | 左心室
+RV @here | Right ventricle | 右心室
+VA @here | Ventriculoatrial | 室房（心室傳回心房）
+ECV @here | Extracellular volume (cardiac MRI) | 細胞外容積（心臟 MRI） | 類澱粉、纖維化會上升
+PEP @here | Protein electrophoresis | 蛋白電泳
+PEP-CHF | Perindopril in Elderly People with Chronic Heart Failure (trial) | HFpEF 用 perindopril 的試驗名稱
+GLP-1 RA | Glucagon-like peptide-1 receptor agonist | GLP-1 受體促效劑 | 降糖、減重、保護心血管
+RA @hf-hfpef-acute | Right atrium | 右心房（壓力）
+RA @cmp-rcm-amyloid | Right atrium | 右心房
+RA @pericardial-disease | Right atrium | 右心房
+T4 @ihd-stable | Fourth thoracic spinal segment | 第 4 胸髓節
+PE @hypertension-treatment-aorta | Physical examination | 理學檢查
+PE @cmp-rcm-amyloid | Pericardial effusion | 心包積液
+PR @here | PR interval | PR 間期 | 心電圖上心房到心室的傳導時間
+PR 間期 | PR interval | PR 間期 | 心電圖上心房到心室的傳導時間
+PR 短 | Short PR interval | PR 間期短 | S1 變大聲
+PR 長 | Long PR interval | PR 間期長 | S1 變小聲
+PR @valve-exam-murmur | Pulmonic regurgitation | 肺動脈瓣逆流
+PR @valve-right-prosthetic | Pulmonic regurgitation | 肺動脈瓣逆流
+ESD @here | End-systolic dimension | 左心室收縮末期內徑
+RAS @hypertension-treatment-aorta | Renal artery stenosis | 腎動脈狹窄 | 雙側狹窄時用 ACEI/ARB 會急性腎衰竭
+RF @infective-endocarditis | Rheumatoid factor | 類風濕因子
+ADA @here | Adenosine deaminase | 腺苷去胺酶 | 結核性積液會升高
+
+Rb @here | Rubidium | 銣 | Rb-82 是心臟灌流 PET 用的示蹤劑
+SVR @hf-hfref-treatment | Surgical ventricular reconstruction | 外科心室重塑手術
+DES @cmp-hcm | Desmin (gene) | 結蛋白基因 | 心肌細胞骨架蛋白
+DES @cmp-rcm-amyloid | Desmin (gene) | 結蛋白基因 | 心肌細胞骨架蛋白
+PR 延長 | Prolonged PR interval | PR 間期延長 | 心房到心室傳導變慢
+PR @valve-mitral-rheumatic | Pulmonic regurgitation | 肺動脈瓣逆流
+MRA @infective-endocarditis | Magnetic resonance angiography | 磁振血管攝影
+MRA / CTA | Magnetic resonance angiography / CT angiography | 磁振血管攝影／電腦斷層血管攝影
+PVC 管路 | Polyvinyl chloride (tubing) | 聚氯乙烯（管路）
+AR @cmp-hcm | Autosomal recessive | 體染色體隱性遺傳
+skip: ECG ICU RNA PO IM IV BID TID QID QD SC BD NS QS RP RR PP RS qRS rSR UA/NSTEMI ST ST-T ST/T QRS-T TB
+skip: A-HeFT HeFT ADVOR AFFIRM ATTR-ACT ACT CARE-HF CARE CARRESS-HF CARRESS CASTLE-AF CASTLE CHARM-Preserved CHARM CIBIS COAPT CORONA COURAGE CULPRIT-SHOCK CULPRIT DANISH DAPA-HF DAPA DELIVER DIG DanGer EAST-AFNET EAST AFNET ECLS-SHOCK ECLS EMPEROR-Preserved EMPEROR-Reduced EMPEROR EMPHASIS EMPULSE FINEARTS-HF FINEARTS GISSI-HF GISSI HEART-FID HFpEF-ABA ABA I-PRESERVE PRESERVE IABP-SHOCK ISCHEMIA MITRA-FR MITRA FR NEAT-HFpEF NEAT OPTIME-CHF OPTIME CHF PARADIGM-HF PARADIGM PARAGON-HF PARAGON PASCAL PEP-CHF PIONEER-HF PIONEER POET RALES RELAX REVIVED SHIFT SHOCK STEP-HFpEF STEP STICH STRONG-HF STRONG SUMMIT SURVIVE TOPCAT TRANSFORM-HF TRANSFORM VANISH
+skip: ACC/AHA/ACCP/HRS CardioMEMS DailyMed DeBakey MitraClip TandemHeart TriClip SOBI TKM MYocardial MY FAILS RASopathies Follow-Up On-X IIa/IIb PVC/VT V7
+skip: PA PASC FID A/C I/C/T Na/K

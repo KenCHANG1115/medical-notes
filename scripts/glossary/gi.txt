@@ -1,0 +1,324 @@
+# dept: 肝膽腸胃內科
+
+AASLD | American Association for the Study of Liver Diseases | 美國肝病研究學會
+EASL | European Association for the Study of the Liver | 歐洲肝臟研究學會
+AGA | American Gastroenterological Association | 美國胃腸病學會
+ACIP | Advisory Committee on Immunization Practices | 美國免疫接種諮詢委員會
+SHEA | Society for Healthcare Epidemiology of America | 美國醫療流行病學會
+NCCN | National Comprehensive Cancer Network | 美國國家癌症資訊網（指引）
+UNOS | United Network for Organ Sharing | 美國器官分配網
+ACLF | Acute-on-chronic liver failure | 急性合併慢性肝衰竭
+ACh | Acetylcholine | 乙醯膽鹼
+ADEK | Vitamins A, D, E, and K | 四種脂溶性維生素
+ADV | Adefovir | B 肝口服藥 adefovir
+LAM | Lamivudine | B 肝口服藥 lamivudine
+TBV | Telbivudine | B 肝口服藥 telbivudine
+ETV | Entecavir | B 肝口服藥 entecavir | 強效、抗藥性低
+TDF | Tenofovir disoproxil fumarate | tenofovir（TDF 劑型） | 注意腎功能和骨密度
+TAF | Tenofovir alafenamide | tenofovir（TAF 劑型） | 對腎臟和骨頭影響較小
+AFP-L3 | Lens culinaris agglutinin-reactive fraction of alpha-fetoprotein | 甲型胎兒蛋白 L3 亞型 | 肝癌標記
+PIVKA-II | Protein induced by vitamin K absence or antagonist-II | 異常凝血酶原 | 肝癌標記，也叫 DCP
+AIDS | Acquired immunodeficiency syndrome | 後天免疫缺乏症候群（愛滋病）
+AIH | Autoimmune hepatitis | 自體免疫性肝炎
+ALB | Albumin | 白蛋白
+ADH @here | Alcohol dehydrogenase | 酒精去氫酶 | 把酒精變成乙醛
+ALDH | Aldehyde dehydrogenase | 乙醛去氫酶 | 把乙醛變成醋酸
+ALDH2 | Aldehyde dehydrogenase 2 | 乙醛去氫酶 2 | 缺乏的人喝酒會臉紅
+AMA | Antimitochondrial antibody | 抗粒線體抗體 | 原發性膽汁性膽管炎的標記
+ASMA | Anti-smooth muscle antibody | 抗平滑肌抗體 | 第 1 型自體免疫性肝炎
+LKM | Liver-kidney microsomal (antibody) | 肝腎微粒體（抗體）
+LKM1 | Liver-kidney microsomal antibody type 1 | 第 1 型肝腎微粒體抗體 | 第 2 型自體免疫性肝炎
+LKM2 | Liver-kidney microsomal antibody type 2 | 第 2 型肝腎微粒體抗體 | 藥物性肝炎
+LKM3 | Liver-kidney microsomal antibody type 3 | 第 3 型肝腎微粒體抗體 | D 型肝炎
+SLA | Soluble liver antigen (antibody) | 可溶性肝抗原（抗體）
+IAIHG | International Autoimmune Hepatitis Group | 國際自體免疫性肝炎小組（評分）
+PBC | Primary biliary cholangitis | 原發性膽汁性膽管炎 | 中年女性、AMA 陽性
+PSC | Primary sclerosing cholangitis | 原發性硬化性膽管炎 | 常合併潰瘍性結腸炎
+APACHE | Acute Physiology and Chronic Health Evaluation | 重症嚴重度評分
+BISAP | BUN, Impaired mental status, SIRS, Age > 60, Pleural effusion | 急性胰臟炎床邊嚴重度評分
+APC | Adenomatous polyposis coli (gene) | 腺瘤性息肉基因 | 突變造成家族性腺瘤性息肉症
+APR | Abdominoperineal resection | 腹會陰聯合切除術 | 肛門一起拿掉，要永久造口
+LAR | Low anterior resection | 低前位切除術 | 保留肛門
+TME | Total mesorectal excision | 全直腸繫膜切除
+ARFI | Acoustic radiation force impulse | 聲輻射力脈衝彈性影像 | 量肝臟硬度
+VCTE | Vibration-controlled transient elastography | 振動控制瞬時彈性檢查 | FibroScan，量肝臟硬度
+ELF | Enhanced Liver Fibrosis (test) | 強化肝纖維化指數
+FIB-4 | Fibrosis-4 index | 肝纖維化指數 | 用年齡、AST、ALT、血小板計算
+METAVIR | Meta-analysis of Histological Data in Viral Hepatitis | 肝切片纖維化分級 | F0–F4
+HAI | Histologic activity index | 肝切片發炎活性指數
+5-ASA | 5-Aminosalicylic acid (mesalamine) | 5-胺基水楊酸 | 潰瘍性結腸炎的第一線藥
+ASCA | Anti-Saccharomyces cerevisiae antibody | 抗釀酒酵母菌抗體 | Crohn 病較多
+UC | Ulcerative colitis | 潰瘍性結腸炎
+IBS | Irritable bowel syndrome | 腸躁症
+IBS-D | Irritable bowel syndrome with predominant diarrhea | 腹瀉型腸躁症
+FODMAP | Fermentable oligosaccharides, disaccharides, monosaccharides, and polyols | 容易在腸道發酵的短鏈醣類
+FMT | Fecal microbiota transplantation | 糞便微菌叢移植
+IPAA | Ileal pouch-anal anastomosis | 迴腸囊袋肛門吻合術
+JAK | Janus kinase | Janus 激酶 | 抑制劑字尾 -tinib，口服
+S1P | Sphingosine-1-phosphate | 鞘胺醇-1-磷酸 | 調節劑把淋巴球留在淋巴結
+Anti-TNF | Anti-tumor necrosis factor | 抗腫瘤壞死因子藥
+NOD2 | Nucleotide-binding oligomerization domain-containing protein 2 (gene) | Crohn 病的易感基因
+ATM | Ataxia telangiectasia mutated (gene) | 共濟失調微血管擴張基因 | DNA 修復
+ATP7B | ATPase copper-transporting beta (gene) | 肝臟排銅的基因 | 突變造成 Wilson 病
+AXL | AXL receptor tyrosine kinase | AXL 受體酪胺酸激酶
+BCLC | Barcelona Clinic Liver Cancer (staging) | 巴塞隆納肝癌分期
+JIS | Japan Integrated Staging (score) | 日本肝癌整合分期
+UCSF | University of California, San Francisco (criteria) | 加州大學舊金山分校換肝準則 | 比米蘭準則寬
+ICG-15 | Indocyanine green retention at 15 minutes | 靛氰綠 15 分鐘滯留率 | 肝切除前評估肝功能
+RFA | Radiofrequency ablation | 射頻燒灼（電燒）
+PEIT | Percutaneous ethanol injection therapy | 經皮酒精注射治療
+TACE | Transarterial chemoembolization | 經動脈化學栓塞
+TAE | Transarterial embolization | 經動脈栓塞
+TARE | Transarterial radioembolization | 經動脈放射栓塞（釔-90）
+SIRT | Selective internal radiation therapy | 選擇性體內放射治療（釔-90）
+STRIDE | Single Tremelimumab Regular Interval Durvalumab | 肝癌免疫組合：tremelimumab 一劑＋durvalumab
+HCC | Hepatocellular carcinoma | 肝細胞癌
+LI-RADS | Liver Imaging Reporting and Data System | 肝臟影像報告系統 | 1–5 類，5 類就是肝癌
+FNH | Focal nodular hyperplasia | 局部結節性增生 | 良性，中央有疤
+GPC3 | Glypican 3 | 磷脂醯肌醇蛋白聚糖 3 | 肝癌染色標記
+HSP70 | Heat shock protein 70 | 熱休克蛋白 70
+PRKACA-DNAJB1 | Fusion of the PRKACA and DNAJB1 genes | PRKACA 與 DNAJB1 融合基因 | 纖維板層型肝癌
+HNF1A | Hepatocyte nuclear factor 1 alpha (gene) | 肝細胞核因子 1α 基因
+PNPLA3 | Patatin-like phospholipase domain-containing 3 (gene) | 脂肪肝易感基因
+BDG | Bilirubin diglucuronide | 雙葡萄糖醛酸膽紅素
+BMG | Bilirubin monoglucuronide | 單葡萄糖醛酸膽紅素
+UCB | Unconjugated bilirubin | 非結合型膽紅素
+UGT | UDP-glucuronosyltransferase | 葡萄糖醛酸轉移酶
+UGT1A1 | UDP-glucuronosyltransferase 1A1 | 葡萄糖醛酸轉移酶 1A1 | 結合膽紅素；缺乏是 Gilbert、Crigler-Najjar
+GST | Glutathione S-transferase | 麩胱甘肽 S-轉移酶
+MRP2 | Multidrug resistance-associated protein 2 | 把結合型膽紅素打進膽小管的幫浦 | 壞掉是 Dubin-Johnson
+MRP3 | Multidrug resistance-associated protein 3 | 把結合型膽紅素送回血液的幫浦
+OATP1B1 | Organic anion transporting polypeptide 1B1 | 肝細胞吸收膽紅素與藥物的轉運蛋白 | 缺乏是 Rotor
+BSEP | Bile salt export pump | 膽鹽輸出幫浦
+MDR3 | Multidrug resistance protein 3 | 把磷脂送進膽汁的轉運蛋白
+FIC1 | Familial intrahepatic cholestasis 1 | 家族性肝內膽汁鬱積蛋白 1
+BRIC | Benign recurrent intrahepatic cholestasis | 良性復發性肝內膽汁鬱積
+PFIC | Progressive familial intrahepatic cholestasis | 進行性家族性肝內膽汁鬱積
+NTCP | Sodium taurocholate cotransporting polypeptide | 肝細胞吸收膽鹽的蛋白 | B 肝病毒從這裡進入
+UDCA | Ursodeoxycholic acid | 熊去氧膽酸
+GGT | Gamma-glutamyl transferase | γ-麩胺醯轉移酶 | 和 ALP 一起高代表來自膽道
+SLD | Steatotic liver disease | 脂肪性肝病（總稱）
+MetALD | Metabolic dysfunction- and alcohol-associated liver disease | 代謝與酒精並存的脂肪肝病
+NAFLD | Nonalcoholic fatty liver disease | 非酒精性脂肪肝 | 現在改稱 MASLD
+NASH | Nonalcoholic steatohepatitis | 非酒精性脂肪肝炎 | 現在改稱 MASH
+DF | Discriminant function | Maddrey 判別函數 | ≥ 32 代表嚴重酒精性肝炎
+MDF | Maddrey discriminant function | Maddrey 判別函數 | ≥ 32 代表嚴重酒精性肝炎
+CAGE | Cut down, Annoyed, Guilty, Eye-opener | 酗酒篩檢四題問卷
+MELD | Model for End-Stage Liver Disease | 末期肝病模式分數 | 排換肝順序
+PELD | Pediatric End-Stage Liver Disease (score) | 兒童末期肝病分數
+DILI | Drug-induced liver injury | 藥物性肝損傷
+NAPQI | N-acetyl-p-benzoquinone imine | acetaminophen 的毒性代謝物
+DAA | Direct-acting antiviral | 直接抗病毒藥 | C 肝口服藥
+SVR12 | Sustained virologic response at 12 weeks | 治療結束 12 週後仍驗不到病毒
+HAV | Hepatitis A virus | A 型肝炎病毒
+HBc | Hepatitis B core (antigen) | B 肝核心（抗原） | 抗體代表曾經感染
+HBcAg | Hepatitis B core antigen | B 肝核心抗原 | 留在肝細胞裡，血中驗不到
+HBe | Hepatitis B e (antigen) | B 肝 e（抗原）
+HBs | Hepatitis B surface (antigen) | B 肝表面（抗原） | 抗體代表有保護力
+HBxAg | Hepatitis B x antigen | B 肝 X 抗原
+HCV | Hepatitis C virus | C 型肝炎病毒
+HDV | Hepatitis D virus | D 型肝炎病毒 | 要靠 B 肝才能感染
+HDAg | Hepatitis D antigen | D 肝抗原
+HEV | Hepatitis E virus | E 型肝炎病毒 | 孕婦感染容易猛爆
+G1896A | Precore G-to-A mutation at nucleotide 1896 (HBV) | B 肝 precore 第 1896 位點突變 | 做不出 HBeAg
+M204V | Methionine-to-valine substitution at codon 204 of HBV polymerase | B 肝聚合酶 YMDD 突變 | lamivudine 抗藥
+M204I | Methionine-to-isoleucine substitution at codon 204 of HBV polymerase | B 肝聚合酶 YMDD 突變 | lamivudine 抗藥
+YMDD | Tyrosine-methionine-aspartate-aspartate motif | B 肝聚合酶的四個胺基酸片段 | 突變代表 lamivudine 抗藥
+NS2, NS3, NS4A, NS4B, NS5A, NS5B | Nonstructural protein of hepatitis C virus | C 肝病毒非結構蛋白 | NS3/4A、NS5A、NS5B 是口服藥的目標
+IL28B, IFNL3 | Interleukin 28B (interferon lambda 3) gene | 干擾素 λ3 基因 | 和 C 肝自行清除有關
+IG | Immune globulin | 免疫球蛋白
+PEG | Pegylated; polyethylene glycol | 聚乙二醇（長效化修飾）
+PAGE-B | Platelets, Age, Gender–hepatitis B score | B 肝病人的肝癌風險分數 | ≥ 10 要篩檢
+MSM | Men who have sex with men | 男男性行為者
+BRTO | Balloon-occluded retrograde transvenous obliteration | 球囊阻塞逆行靜脈栓塞術 | 治療胃靜脈曲張
+EVL | Endoscopic variceal ligation | 內視鏡靜脈曲張結紮
+NSBB | Nonselective beta-blocker | 非選擇性 β 阻斷劑 | propranolol、carvedilol；降低門脈壓
+CSPH | Clinically significant portal hypertension | 臨床顯著門脈高壓 | HVPG ≥ 10 mmHg
+HVPG | Hepatic venous pressure gradient | 肝靜脈壓力梯度
+TIPS | Transjugular intrahepatic portosystemic shunt | 經頸靜脈肝內門體分流
+SAAG | Serum-ascites albumin gradient | 血清與腹水白蛋白差 | ≥ 1.1 代表門脈高壓
+SBP @here | Spontaneous bacterial peritonitis | 自發性細菌性腹膜炎 | 腹水 PMN ≥ 250
+HPS | Hepatopulmonary syndrome | 肝肺症候群
+HRS | Hepatorenal syndrome | 肝腎症候群
+HRS-AKI | Hepatorenal syndrome with acute kidney injury | 急性型肝腎症候群 | 舊稱第 1 型
+HRS-CKD | Hepatorenal syndrome with chronic kidney disease | 慢性型肝腎症候群 | 舊稱第 2 型
+PMN | Polymorphonuclear leukocyte | 多形核白血球（嗜中性球）
+CCK | Cholecystokinin | 膽囊收縮素
+CCK2 | Cholecystokinin 2 receptor | 膽囊收縮素第 2 型受體 | 胃泌素的受體
+ECL | Enterochromaffin-like cell | 類腸嗜鉻細胞 | 分泌組織胺
+SST | Somatostatin | 體抑素 | 抑制胃酸
+VIP | Vasoactive intestinal peptide | 血管活性腸胜肽
+VIPoma | Vasoactive intestinal peptide-secreting tumor | 血管活性腸胜肽瘤 | 大量水瀉、低血鉀
+HIAA | Hydroxyindoleacetic acid | 羥基吲哚乙酸 | 5-HIAA 是血清素代謝物，診斷類癌
+PGE | Prostaglandin E | 前列腺素 E
+DU | Duodenal ulcer | 十二指腸潰瘍
+GU | Gastric ulcer | 胃潰瘍
+CagA | Cytotoxin-associated gene A | 幽門桿菌毒素相關蛋白 A | 發炎較強
+PAI | Pathogenicity island | 致病島
+VacA | Vacuolating cytotoxin A | 空泡毒素 A
+BabA | Blood group antigen-binding adhesin | 幽門桿菌黏附蛋白
+PSCA | Prostate stem cell antigen (gene) | 攝護腺幹細胞抗原基因
+P-CAB | Potassium-competitive acid blocker | 鉀離子競爭性制酸劑 | vonoprazan
+PCA @here | Proton pump inhibitor, clarithromycin, amoxicillin | 幽門桿菌三合一：PPI＋clarithromycin＋amoxicillin
+PCM | Proton pump inhibitor, clarithromycin, metronidazole | 幽門桿菌三合一：PPI＋clarithromycin＋metronidazole
+OCA | Omeprazole, clarithromycin, amoxicillin | 幽門桿菌三合一處方
+OCM | Omeprazole, clarithromycin, metronidazole | 幽門桿菌三合一處方
+OBTM | Omeprazole, bismuth, tetracycline, metronidazole | 幽門桿菌鉍劑四合一處方
+OAL | Omeprazole, amoxicillin, levofloxacin | 幽門桿菌救援處方
+OR | Odds ratio | 勝算比
+UGIB | Upper gastrointestinal bleeding | 上消化道出血
+LES | Lower esophageal sphincter | 下食道括約肌
+EoE | Eosinophilic esophagitis | 嗜酸性球性食道炎
+POEM | Peroral endoscopic myotomy | 經口內視鏡食道肌切開
+EMR | Endoscopic mucosal resection | 內視鏡黏膜切除
+ESD | Endoscopic submucosal dissection | 內視鏡黏膜下剝離
+RT | Radiotherapy | 放射治療
+CDH1 | Cadherin 1 (E-cadherin gene) | E-鈣黏蛋白基因 | 遺傳性瀰漫型胃癌
+CDKN2A | Cyclin-dependent kinase inhibitor 2A (gene) | 細胞週期抑制蛋白 p16 基因
+FAMMM | Familial atypical multiple mole melanoma syndrome | 家族性非典型多痣黑色素瘤症候群
+STK11 | Serine/threonine kinase 11 (gene) | 絲胺酸／蘇胺酸激酶 11 基因 | Peutz-Jeghers 症候群
+LKB1 | Liver kinase B1 | 肝激酶 B1（就是 STK11）
+PJS | Peutz-Jeghers syndrome | 黑斑息肉症候群
+PALB2 | Partner and localizer of BRCA2 (gene) | BRCA2 的搭檔基因
+TP53 | Tumor protein p53 (gene) | 抑癌基因 p53
+SMAD4 | SMAD family member 4 (gene) | 抑癌基因 SMAD4
+CIMP | CpG island methylator phenotype | CpG 島高度甲基化型 | 大腸癌的一種機轉
+CCND1 | Cyclin D1 (gene) | 細胞週期蛋白 D1 基因
+CCNE1 | Cyclin E1 (gene) | 細胞週期蛋白 E1 基因
+CK5/6 | Cytokeratin 5/6 | 細胞角質蛋白 5/6 | 鱗狀上皮癌標記
+CK7 | Cytokeratin 7 | 細胞角質蛋白 7
+CK20 | Cytokeratin 20 | 細胞角質蛋白 20 | 腸道來源標記
+MUC5AC | Mucin 5AC | 黏蛋白 5AC | 胃型標記
+CPS | Combined positive score | PD-L1 綜合陽性分數
+CRC | Colorectal cancer | 大腸直腸癌
+HNPCC | Hereditary nonpolyposis colorectal cancer | 遺傳性非息肉症大腸癌（Lynch 症候群）
+FAP | Familial adenomatous polyposis | 家族性腺瘤性息肉症
+MUTYH | MutY DNA glycosylase (gene) | DNA 修復基因 MUTYH | 隱性遺傳的息肉症
+EPCAM | Epithelial cell adhesion molecule (gene) | 上皮細胞黏附分子基因
+MLH1, hMLH1 | MutL homolog 1 (gene) | DNA 錯配修復基因 MLH1 | Lynch 症候群
+MSH2, hMSH2 | MutS homolog 2 (gene) | DNA 錯配修復基因 MSH2 | Lynch 症候群
+MSH6 | MutS homolog 6 (gene) | DNA 錯配修復基因 MSH6 | Lynch 症候群
+PMS2 | PMS1 homolog 2 (gene) | DNA 錯配修復基因 PMS2 | Lynch 症候群
+MSI-H | Microsatellite instability-high | 高度微衛星不穩定 | 對免疫治療反應好
+MLL4 | Mixed-lineage leukemia 4 (gene) | 組蛋白甲基轉移酶基因 MLL4
+G12D | Glycine-to-aspartate substitution at codon 12 (KRAS) | KRAS 基因第 12 位點突變
+FIT | Fecal immunochemical test | 免疫法糞便潛血檢查
+DRE | Digital rectal examination | 肛門指診
+CAPEOX | Capecitabine plus oxaliplatin | 大腸癌化療組合
+FOLFOX | Folinic acid, fluorouracil, oxaliplatin | 大腸癌化療組合
+FOLFIRINOX, mFOLFIRINOX | (Modified) folinic acid, fluorouracil, irinotecan, oxaliplatin | 胰臟癌化療組合
+NALIRIFOX | Nanoliposomal irinotecan, fluorouracil, leucovorin, oxaliplatin | 胰臟癌化療組合
+FLOT | Fluorouracil, leucovorin, oxaliplatin, docetaxel | 胃癌術前後化療組合
+MAGIC | Medical Research Council Adjuvant Gastric Infusional Chemotherapy | 胃癌圍手術期化療試驗 | 試驗名稱
+CD117 | KIT receptor (cluster of differentiation 117) | KIT 受體 | 胃腸道基質瘤標記
+KIT | KIT proto-oncogene, receptor tyrosine kinase | 致癌基因 KIT
+GIST | Gastrointestinal stromal tumor | 胃腸道基質瘤
+GIMT | Gastrointestinal mesenchymal tumor | 胃腸道間葉腫瘤
+PDGFR | Platelet-derived growth factor receptor | 血小板衍生生長因子受體
+PDGFRA | Platelet-derived growth factor receptor alpha | 血小板衍生生長因子受體 α
+STI-571, STI571 | Imatinib (signal transduction inhibitor 571) | imatinib 的研發代號
+MALT | Mucosa-associated lymphoid tissue | 黏膜相關淋巴組織
+DLBCL | Diffuse large B-cell lymphoma | 瀰漫性大 B 細胞淋巴瘤
+ERBB2, HER-2 | Erb-b2 receptor tyrosine kinase 2 (HER2) | 人類表皮生長因子受體 2
+FGFR2 | Fibroblast growth factor receptor 2 | 纖維母細胞生長因子受體 2
+FGF19 | Fibroblast growth factor 19 | 纖維母細胞生長因子 19
+IDH1 | Isocitrate dehydrogenase 1 | 異檸檬酸去氫酶 1
+IDH2 | Isocitrate dehydrogenase 2 | 異檸檬酸去氫酶 2
+VEGFA | Vascular endothelial growth factor A (gene) | 血管內皮生長因子 A 基因
+VEGFR | Vascular endothelial growth factor receptor | 血管內皮生長因子受體
+VEGFR-2 | Vascular endothelial growth factor receptor 2 | 血管內皮生長因子受體 2
+cMET | Hepatocyte growth factor receptor (MET) | 肝細胞生長因子受體
+MYC | MYC proto-oncogene | 致癌基因 MYC
+iCCA | Intrahepatic cholangiocarcinoma | 肝內膽管癌
+pCCA | Perihilar cholangiocarcinoma | 肝門型膽管癌 | 最多，又叫 Klatskin 瘤
+dCCA | Distal cholangiocarcinoma | 遠端膽管癌
+eCCA | Extrahepatic cholangiocarcinoma | 肝外膽管癌
+ECOG | Eastern Cooperative Oncology Group (performance status) | 體能狀態分級 | 0 正常 → 4 完全臥床
+ERCP | Endoscopic retrograde cholangiopancreatography | 內視鏡逆行性膽胰管攝影
+MRCP | Magnetic resonance cholangiopancreatography | 磁振膽胰管攝影
+PTCD | Percutaneous transhepatic cholangiography and drainage | 經皮穿肝膽道引流
+PTGBD | Percutaneous transhepatic gallbladder drainage | 經皮穿肝膽囊引流
+HIDA | Hepatobiliary iminodiacetic acid (scan) | 膽道核醫掃描
+PRSS1 | Serine protease 1 (cationic trypsinogen gene) | 胰蛋白酶原基因 | 遺傳性胰臟炎
+SPINK1 | Serine protease inhibitor Kazal type 1 (gene) | 胰蛋白酶抑制蛋白基因
+CFTR | Cystic fibrosis transmembrane conductance regulator (gene) | 囊狀纖維化基因（氯離子通道）
+CTRC | Chymotrypsin C (gene) | 胰凝乳蛋白酶 C 基因
+IPMN | Intraductal papillary mucinous neoplasm | 胰管內乳突狀黏液瘤
+PanIN | Pancreatic intraepithelial neoplasia | 胰臟上皮內腫瘤 | 胰臟癌前驅病變
+WON | Walled-off necrosis | 包裹性壞死 | 胰臟炎 > 4 週
+FOY | Gabexate mesylate (brand name) | gabexate 的商品名 | 胰蛋白酶抑制劑
+HISORt | Histology, Imaging, Serology, Other organ involvement, Response to therapy | 自體免疫性胰臟炎診斷準則
+TIGAR-O | Toxic-metabolic, Idiopathic, Genetic, Autoimmune, Recurrent and severe acute, Obstructive | 慢性胰臟炎病因分類
+MCT | Medium-chain triglyceride | 中鏈三酸甘油脂 | 不用膽鹽就能吸收
+K-F, KF | Kayser-Fleischer (ring) | 角膜銅環 | Wilson 病
+PiZZ, ZZ | Protease inhibitor ZZ genotype | α1-抗胰蛋白酶缺乏的 ZZ 型
+PiSZ | Protease inhibitor SZ genotype | α1-抗胰蛋白酶缺乏的 SZ 型
+C282Y | Cysteine-to-tyrosine substitution at codon 282 (HFE) | HFE 基因最常見的突變 | 血色素沉著症
+H63D | Histidine-to-aspartate substitution at codon 63 (HFE) | HFE 基因突變 | 血色素沉著症
+H1069Q | Histidine-to-glutamine substitution at codon 1069 (ATP7B) | Wilson 病常見突變
+R249S | Arginine-to-serine substitution at codon 249 (TP53) | 黃麴毒素造成的 p53 突變
+EAEC | Enteroaggregative Escherichia coli | 腸聚集性大腸桿菌
+EHEC | Enterohemorrhagic Escherichia coli | 腸出血性大腸桿菌 | O157:H7，會 HUS
+ETEC | Enterotoxigenic Escherichia coli | 產腸毒素大腸桿菌 | 旅行者腹瀉
+EIA | Enzyme immunoassay | 酵素免疫分析
+IHA | Indirect hemagglutination assay | 間接血球凝集試驗
+GDH | Glutamate dehydrogenase | 麩胺酸去氫酶 | 困難梭菌的篩檢抗原
+TCBS | Thiosulfate-citrate-bile salts-sucrose (agar) | 培養弧菌的選擇性培養基
+SARS-CoV-2 | Severe acute respiratory syndrome coronavirus 2 | 新冠病毒
+SNP | Single-nucleotide polymorphism | 單一核苷酸多型性
+STI | Sexually transmitted infection | 性傳染病
+GVHD | Graft-versus-host disease | 移植物抗宿主病
+SOS | Sinusoidal obstruction syndrome | 肝竇阻塞症候群 | 舊稱 VOD
+HHT | Hereditary hemorrhagic telangiectasia | 遺傳性出血性微血管擴張症 | 又叫 Osler-Weber-Rendu
+ITP | Immune thrombocytopenia | 免疫性血小板低下
+PNH | Paroxysmal nocturnal hemoglobinuria | 陣發性夜間血紅素尿
+RBC | Red blood cell | 紅血球
+RDW | Red cell distribution width | 紅血球大小分布寬度
+R-CHOP | Rituximab, cyclophosphamide, doxorubicin, vincristine, prednisone | B 細胞淋巴瘤的化療組合
+HL | Hodgkin lymphoma | 何杰金淋巴瘤
+NHL | Non-Hodgkin lymphoma | 非何杰金淋巴瘤
+MGN | Membranous glomerulonephritis | 膜性腎絲球腎炎
+MPGN | Membranoproliferative glomerulonephritis | 膜增生性腎絲球腎炎
+PAN | Polyarteritis nodosa | 結節性多動脈炎 | 和 B 肝有關
+PCT | Porphyria cutanea tarda | 遲發性皮膚紫質症 | 和 C 肝有關
+PML | Progressive multifocal leukoencephalopathy | 進行性多灶性白質腦病 | JC 病毒
+P-ANCA, pANCA | Perinuclear antineutrophil cytoplasmic antibody | 核周型抗嗜中性球細胞質抗體
+HCl | Hydrochloric acid | 鹽酸
+NH₄⁺ | Ammonium | 銨離子
+NPO | Nothing by mouth (nil per os) | 禁食
+NSAIDs | Nonsteroidal anti-inflammatory drugs | 非類固醇抗發炎藥
+COX-2 | Cyclooxygenase-2 | 環氧合酶 2
+DPP4 | Dipeptidyl peptidase-4 | 二肽基肽酶 4
+CCl₄ | Carbon tetrachloride | 四氯化碳
+
+/HLA-?[ABC]w?\d*(?:\*?\d{2,4})?/ | Human leukocyte antigen class I (HLA-A, -B, -C) | 人類白血球抗原第一類的型別 | 和某些疾病或藥物過敏有關
+/DR\d+/ | Human leukocyte antigen DR | 人類白血球抗原 DR 型別 | 和自體免疫疾病的體質有關
+RAS @here | Rat sarcoma (gene family: KRAS, NRAS) | 致癌基因 RAS | 突變時抗 EGFR 藥無效
+AIP @here | Autoimmune pancreatitis | 自體免疫性胰臟炎 | IgG4、用類固醇
+ICP @here | Intrahepatic cholestasis of pregnancy | 妊娠肝內膽汁鬱積
+ANC @here | Acute necrotic collection | 急性壞死積聚 | 胰臟炎 < 4 週
+PGI₂ | Prostaglandin I2 (prostacyclin) | 前列環素 | 擴張血管、抑制血小板
+PGE₂ | Prostaglandin E2 | 前列腺素 E2 | 擴張血管、保護胃黏膜
+TNFA | Tumor necrosis factor (gene) | 腫瘤壞死因子基因
+6-MP | 6-Mercaptopurine | 6-巰嘌呤 | 免疫抑制、抗癌
+E2 @here | Hepatitis C virus envelope protein 2 | C 型肝炎病毒外套膜蛋白 2
+MR @here | Magnetic resonance | 磁振
+5′-NT | 5′-Nucleotidase | 5′-核苷酸酶 | 確認 ALP 上升來自肝膽
+PG @here | Prostaglandin | 前列腺素 | 保護胃黏膜
+T3 @here | Tumor stage T3 | 腫瘤侵犯程度第 3 級
+T4 @here | Tumor stage T4 | 腫瘤侵犯程度第 4 級
+CIN @here | Chromosomal instability | 染色體不穩定 | 大腸癌最常見的分子路徑
+PAS @here | Periodic acid-Schiff (stain) | 過碘酸雪夫染色 | 染醣類
+PTC @here | Percutaneous transhepatic cholangiography | 經皮穿肝膽道攝影
+SMA @here | Superior mesenteric artery | 上腸繫膜動脈
+SMA @liver-tests-jaundice | Smooth muscle antibody | 抗平滑肌抗體 | 第 1 型自體免疫性肝炎
+SVR @here | Sustained virologic response | 持續病毒反應 | C 肝治療後測不到病毒＝治癒
+ADH @cirrhosis-ascites-he-transplant | Antidiuretic hormone | 抗利尿激素
+ADA @here | Adenosine deaminase | 腺苷去胺酶 | 結核性腹膜炎會升高
+DPD | Dihydropyrimidine dehydrogenase | 二氫嘧啶去氫酶 | 代謝 5-FU；缺乏時毒性大
+
+CN @here | Crigler-Najjar syndrome | 克果納傑氏症候群 | UGT1A1 缺乏的遺傳性間接型黃疸；第 1 型完全沒有、第 2 型剩一點
+skip: CC C/C T/T HB DRO TA GT NH IFN-α2a III/IV CCl IDSA/SHEA AASLD/IDSA T1N1M0 T3N0M0 T3N1M0 T3N2M0 T3N2M1
+skip: CheckMate Engerix-B Heplisav-B FibroScan FibroTest MAESTRO-NASH PIVENS TOPAZ-1 RETRACT-B Pre-C Pre-S1 Pre-S2 PO/NG McBurney
+skip: MAESTRO
+skip: BT MG

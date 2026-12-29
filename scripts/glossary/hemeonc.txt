@@ -1,0 +1,386 @@
+# dept: 血液腫瘤科
+
+A/G | Albumin/globulin ratio | 白蛋白／球蛋白比 | 反轉要想到球蛋白過多
+ABCB6 | ATP-binding cassette subfamily B member 6 (gene) | 家族性假性高血鉀的基因
+ABCDE | Asymmetry, Border, Color, Diameter, Evolving | 可疑痣的五個特徵 | 不對稱、邊緣不規則、顏色不均、> 6 mm、會變化
+ABL, ABL1 | ABL proto-oncogene 1 | 致癌基因 ABL1 | 和 BCR 融合造成 CML
+BCR | Breakpoint cluster region (gene) | 斷裂點叢集區基因 | 和 ABL1 融合造成 CML
+BCR-ABL, BCR-ABL1, BCR/ABL1, Bcr-Abl | BCR::ABL1 fusion | BCR 與 ABL1 融合基因（費城染色體） | CML；TKI 的作用點
+ABVD | Doxorubicin (Adriamycin), bleomycin, vinblastine, dacarbazine | 何杰金淋巴瘤的化療組合
+AVD | Doxorubicin (Adriamycin), vinblastine, dacarbazine | ABVD 去掉 bleomycin
+BEACOPP | Bleomycin, etoposide, doxorubicin, cyclophosphamide, vincristine, procarbazine, prednisone | 何杰金淋巴瘤的加強化療組合
+MOPP | Mechlorethamine, vincristine (Oncovin), procarbazine, prednisone | 早期何杰金淋巴瘤的化療組合 | 較多續發白血病
+CHOP | Cyclophosphamide, doxorubicin, vincristine (Oncovin), prednisone | 淋巴瘤的化療組合
+R-CHP | Rituximab, cyclophosphamide, doxorubicin, prednisone | R-CHOP 去掉 vincristine
+R-COP | Rituximab, cyclophosphamide, vincristine (Oncovin), prednisone | R-CHOP 去掉 doxorubicin
+BR | Bendamustine and rituximab | 惰性淋巴瘤的化療組合
+FCR | Fludarabine, cyclophosphamide, rituximab | CLL 的化療組合
+AC-T | Doxorubicin (Adriamycin) and cyclophosphamide, then a taxane | 乳癌的化療組合
+TC @here | Docetaxel (Taxotere) and cyclophosphamide | 乳癌的化療組合
+CEF | Cyclophosphamide, epirubicin, 5-fluorouracil | 乳癌的化療組合
+CMF | Cyclophosphamide, methotrexate, 5-fluorouracil | 乳癌的舊化療組合
+FOLFIRI | Folinic acid, fluorouracil, irinotecan | 大腸癌化療組合
+MVAC | Methotrexate, vinblastine, doxorubicin (Adriamycin), cisplatin | 膀胱癌的化療組合
+VMP | Bortezomib (Velcade), melphalan, prednisone | 骨髓瘤的治療組合
+VRd | Bortezomib (Velcade), lenalidomide (Revlimid), dexamethasone | 骨髓瘤的誘導治療組合
+VTD | Bortezomib (Velcade), thalidomide, dexamethasone | 骨髓瘤的誘導治療組合
+Dara-Rd | Daratumumab, lenalidomide (Revlimid), dexamethasone | 骨髓瘤的治療組合
+IMiD | Immunomodulatory drug | 免疫調節劑 | lenalidomide、thalidomide
+BCNU | Carmustine | 烷化劑 carmustine
+DTIC | Dacarbazine | 化療藥 dacarbazine
+VP-16 | Etoposide | 化療藥 etoposide
+ACD | Anemia of chronic disease | 慢性病貧血
+IDA | Iron-deficiency anemia | 缺鐵性貧血
+IRIDA | Iron-refractory iron-deficiency anemia | 口服鐵劑無效的缺鐵性貧血 | TMPRSS6 突變
+TMPRSS6 | Transmembrane serine protease 6 (gene) | 壓低 hepcidin 的蛋白酶基因
+HJV | Hemojuvelin | 鐵調素調節蛋白 | 讓 hepcidin 上升
+BMP | Bone morphogenetic protein | 骨形態發生蛋白 | 體內鐵多時讓 hepcidin 上升
+BMP-SMAD | Bone morphogenetic protein–SMAD signaling | BMP-SMAD 訊號路徑 | 體內鐵多時讓 hepcidin 上升
+SMAD | SMAD family signaling proteins | SMAD 訊號蛋白
+STAT3 | Signal transducer and activator of transcription 3 | 訊號傳遞與轉錄活化因子 3 | 發炎時讓 hepcidin 上升
+ERFE | Erythroferrone | 紅血球母細胞分泌、壓低 hepcidin 的荷爾蒙
+LSEC | Liver sinusoidal endothelial cell | 肝竇內皮細胞
+DCYTB | Duodenal cytochrome b | 十二指腸細胞色素 b | 把三價鐵還原成二價鐵
+DMT1 | Divalent metal transporter 1 | 二價金屬轉運蛋白 1 | 吸收二價鐵
+TfR1 | Transferrin receptor 1 | 運鐵蛋白受體 1
+TfR2 | Transferrin receptor 2 | 運鐵蛋白受體 2
+sTfR | Soluble transferrin receptor | 可溶性運鐵蛋白受體 | 缺鐵時上升，不受發炎影響
+TIBC | Total iron-binding capacity | 總鐵結合能力 | 缺鐵時上升
+NTBI | Non-transferrin-bound iron | 沒有和運鐵蛋白結合的鐵 | 有毒性
+FEP | Free erythrocyte protoporphyrin | 紅血球游離原紫質 | 缺鐵、鉛中毒時上升
+CHr | Reticulocyte hemoglobin content | 網狀紅血球血紅素含量 | 補鐵後最早上升
+RPI | Reticulocyte production index | 網狀紅血球產生指數 | < 2 代表骨髓反應不足
+MCHC | Mean corpuscular hemoglobin concentration | 平均紅血球血紅素濃度 | > 36 想到球形紅血球
+RBCs | Red blood cells | 紅血球
+SD | Standard deviation | 標準差
+AIHA | Autoimmune hemolytic anemia | 自體免疫性溶血性貧血
+DAT | Direct antiglobulin test | 直接抗球蛋白試驗（直接 Coombs） | 看紅血球上有沒有抗體
+IAT | Indirect antiglobulin test | 間接抗球蛋白試驗（間接 Coombs） | 看血清裡有沒有抗體
+PCH | Paroxysmal cold hemoglobinuria | 陣發性冷血紅素尿
+D-L | Donath-Landsteiner (antibody) | Donath-Landsteiner 抗體 | 陣發性冷血紅素尿
+CNSHA | Chronic nonspherocytic hemolytic anemia | 慢性非球形溶血性貧血
+HS | Hereditary spherocytosis | 遺傳性球形紅血球症
+HE | Hereditary elliptocytosis | 遺傳性橢圓形紅血球症
+HPP | Hereditary pyropoikilocytosis | 遺傳性熱變性異形紅血球症
+ANK1 | Ankyrin 1 (gene) | 錨蛋白基因 | 遺傳性球形紅血球症
+SLC4A1 | Solute carrier family 4 member 1 (band 3 gene) | 紅血球膜蛋白 band 3 基因
+SPTA1 | Spectrin alpha, erythrocytic 1 (gene) | 血影蛋白 α 基因
+SPTB | Spectrin beta, erythrocytic (gene) | 血影蛋白 β 基因
+EPB42 | Erythrocyte membrane protein band 4.2 (gene) | 紅血球膜蛋白 4.2 基因
+PIEZO1 | Piezo-type mechanosensitive ion channel component 1 (gene) | 機械感應離子通道基因 | 脫水型口形紅血球症
+KCNN4 | Potassium calcium-activated channel subfamily N member 4 (gene) | 鈣活化鉀通道基因 | 脫水型口形紅血球症
+RHAG | Rh-associated glycoprotein (gene) | Rh 相關醣蛋白基因 | 過水型口形紅血球症
+EMA | Eosin-5′-maleimide (binding test) | EMA 結合試驗 | 診斷遺傳性球形紅血球症
+SDS | Sodium dodecyl sulfate (gel electrophoresis) | 十二烷基硫酸鈉電泳
+G-6-PD | Glucose-6-phosphate dehydrogenase | 葡萄糖-6-磷酸去氫酶（蠶豆症）
+GSH | Reduced glutathione | 還原型麩胱甘肽 | 保護紅血球不被氧化
+NADH | Reduced nicotinamide adenine dinucleotide | 還原型菸鹼醯胺腺嘌呤二核苷酸
+NADPH | Reduced nicotinamide adenine dinucleotide phosphate | 還原型菸鹼醯胺腺嘌呤二核苷酸磷酸 | 維持麩胱甘肽在還原態
+P5N | Pyrimidine 5′-nucleotidase | 嘧啶 5′-核苷酸酶 | 缺乏或鉛中毒會有嗜鹼性斑點
+GPI | Glycosylphosphatidylinositol | 醣磷脂肌醇（錨） | PNH 缺的就是它
+PIGA, PIG-A | Phosphatidylinositol glycan anchor biosynthesis class A (gene) | 做 GPI 錨的基因 | 突變造成 PNH
+DAF | Decay-accelerating factor | 衰變加速因子（CD55） | 保護紅血球不被補體攻擊
+MIRL | Membrane inhibitor of reactive lysis | 膜反應性溶解抑制因子（CD59） | 保護紅血球不被補體攻擊
+MAC @here | Membrane attack complex | 補體攻膜複合體
+PNH-AA | Paroxysmal nocturnal hemoglobinuria–aplastic anemia syndrome | PNH 合併再生不良性貧血
+AA @here | Aplastic anemia | 再生不良性貧血
+PRCA | Pure red cell aplasia | 純紅血球再生不良
+FANCA | Fanconi anemia complementation group A (gene) | Fanconi 貧血最常見的基因
+DKC1 | Dyskerin pseudouridine synthase 1 (gene) | 先天性角化不良的基因
+TERC | Telomerase RNA component (gene) | 端粒酶 RNA 基因
+GATA2 | GATA-binding protein 2 (gene) | 轉錄因子 GATA2 基因 | 容易 MDS、白血病
+ALA | Aminolevulinic acid | 胺基乙醯丙酸 | 紫質前驅物
+PBG | Porphobilinogen | 膽色素原 | 急性紫質症發作時尿中上升
+ALAS2 | 5′-Aminolevulinate synthase 2 (gene) | 紅血球的 ALA 合成酶基因 | 先天性鐵芽球貧血
+AMN | Amnionless (gene) | B12 受體組成蛋白基因
+CBLA | Competitive-binding luminescence assay | 競爭結合發光法 | 驗 B12 的方法
+IF-B12 | Intrinsic factor–vitamin B12 complex | 內在因子與 B12 的複合物
+MMA | Methylmalonic acid | 甲基丙二酸 | 上升代表缺 B12，缺葉酸不會
+CoA | Coenzyme A | 輔酶 A
+THF | Tetrahydrofolate | 四氫葉酸
+MTHF | Methyltetrahydrofolate | 甲基四氫葉酸
+DHF | Dihydrofolate | 二氫葉酸
+DHFR | Dihydrofolate reductase | 二氫葉酸還原酶 | methotrexate 抑制它
+dTMP | Deoxythymidine monophosphate | 去氧胸苷酸
+dUMP | Deoxyuridine monophosphate | 去氧尿苷酸
+PCFT | Proton-coupled folate transporter | 質子耦合葉酸轉運蛋白
+NTD | Neural tube defect | 神經管缺陷
+C677T | Cytosine-to-thymine change at nucleotide 677 (MTHFR) | MTHFR 基因變異
+TCD | Transcranial Doppler | 經顱都卜勒超音波
+HBB | Hemoglobin subunit beta (gene) | β 球蛋白基因
+HBG1 | Hemoglobin subunit gamma 1 (gene) | γ 球蛋白基因 | 胎兒血紅素
+HbA2 | Hemoglobin A2 (α₂δ₂) | 血紅素 A2 | > 3.5% 支持 β 海洋性貧血帶因
+HbS | Hemoglobin S | 鐮刀型血紅素
+HbC | Hemoglobin C | 血紅素 C
+HbE | Hemoglobin E | 血紅素 E | 東南亞常見
+HbH | Hemoglobin H (β₄) | 血紅素 H | α 海洋性貧血缺三個基因
+HbAS | Sickle cell trait (hemoglobin AS) | 鐮刀型帶因者
+HbSS | Sickle cell anemia (hemoglobin SS) | 鐮刀型貧血（同型合子）
+HbSC | Hemoglobin SC disease | 血紅素 SC 病
+HbSE | Hemoglobin SE disease | 血紅素 SE 病
+HPFH | Hereditary persistence of fetal hemoglobin | 遺傳性胎兒血紅素持續存在
+HPLC | High-performance liquid chromatography | 高效液相層析 | 分析血紅素種類
+LCR | Locus control region | 基因座控制區
+SEA | Southeast Asian deletion | 東南亞型 α 球蛋白缺失 | 同一條染色體缺兩個 α 基因
+BCL11A | B-cell lymphoma/leukemia 11A (gene) | 關掉胎兒血紅素的基因 | 編輯它可讓 HbF 上升
+CRISPR | Clustered regularly interspaced short palindromic repeats | 基因編輯技術
+COHb | Carboxyhemoglobin | 一氧化碳血紅素
+EGLN1 | Egl-9 family hypoxia-inducible factor 1 (gene) | PHD2 基因
+PHD2 | Prolyl hydroxylase domain-containing protein 2 | 脯胺醯羥化酶 2 | 分解 HIF
+EPAS1 | Endothelial PAS domain protein 1 (HIF-2α gene) | HIF-2α 基因
+HIF-2 | Hypoxia-inducible factor 2 | 缺氧誘導因子 2
+PV | Polycythemia vera | 真性紅血球增多症 | JAK2 突變、EPO 低
+ET | Essential thrombocythemia | 原發性血小板增多症
+MPN | Myeloproliferative neoplasm | 骨髓增生性腫瘤
+JAK2 | Janus kinase 2 (gene) | Janus 激酶 2 基因 | V617F 突變是 PV 的標記
+JAK1 | Janus kinase 1 | Janus 激酶 1
+V617F | Valine-to-phenylalanine substitution at codon 617 (JAK2) | JAK2 基因突變 | PV > 95%，ET、骨髓纖維化約一半
+CALR | Calreticulin (gene) | 鈣網蛋白基因 | ET、骨髓纖維化
+MPL | Myeloproliferative leukemia protein (thrombopoietin receptor gene) | 血小板生成素受體基因
+CML | Chronic myeloid leukemia | 慢性骨髓性白血病
+CMML | Chronic myelomonocytic leukemia | 慢性骨髓單核球性白血病
+CLL | Chronic lymphocytic leukemia | 慢性淋巴性白血病
+SLL | Small lymphocytic lymphoma | 小淋巴球淋巴瘤 | 和 CLL 是同一個病
+MBL | Monoclonal B-cell lymphocytosis | 單株 B 淋巴球增多
+iwCLL | International Workshop on Chronic Lymphocytic Leukemia | 國際 CLL 工作小組（準則）
+LGL | Large granular lymphocyte (leukemia) | 大顆粒淋巴球（白血病）
+AML1/ETO | RUNX1::RUNX1T1 fusion | RUNX1 與 RUNX1T1 融合基因的舊名 | t(8;21)
+RUNX1 | Runt-related transcription factor 1 (gene) | 造血轉錄因子基因 RUNX1
+RUNX1T1 | RUNX1 partner transcriptional co-repressor 1 (gene) | RUNX1 的融合搭檔基因
+RUNX1-RUNX1T1 | RUNX1::RUNX1T1 fusion | t(8;21) 的融合基因 | AML 好預後
+CBF | Core-binding factor | 核心結合因子 | 這類 AML 預後較好
+CBFB | Core-binding factor subunit beta (gene) | 核心結合因子 β 基因
+MYH11 | Myosin heavy chain 11 (gene) | 平滑肌肌凝蛋白重鏈基因
+CBFB-MYH11 | CBFB::MYH11 fusion | inv(16) 的融合基因 | AML 好預後
+DEK | DEK proto-oncogene | 致癌基因 DEK
+NUP214 | Nucleoporin 214 (gene) | 核孔蛋白 214 基因
+DEK-NUP214 | DEK::NUP214 fusion | t(6;9) 的融合基因 | AML 差預後
+KMT2A | Lysine methyltransferase 2A (gene) | 組蛋白甲基轉移酶基因 | 舊名 MLL，11q23
+MLL | Mixed-lineage leukemia (gene) | KMT2A 的舊名（11q23）
+MLLT3 | MLLT3 super elongation complex subunit (gene) | KMT2A 的融合搭檔基因
+MLLT3-KMT2A, MLL-AF9 | MLLT3::KMT2A fusion | t(9;11) 的融合基因
+PML::RARA, PML-RARA, PML-RAR, PML/RAR | Promyelocytic leukemia–retinoic acid receptor alpha fusion | t(15;17) 的融合基因 | APL，用 ATRA 治療
+RARA | Retinoic acid receptor alpha (gene) | 維甲酸受體 α 基因
+APL | Acute promyelocytic leukemia | 急性前骨髓細胞白血病 | DIC、t(15;17)
+ATRA | All-trans retinoic acid | 全反式維甲酸 | 治療 APL
+ATO | Arsenic trioxide | 三氧化二砷 | 治療 APL
+NPM1 | Nucleophosmin 1 (gene) | 核磷蛋白基因 | 單獨突變預後好
+CEBPA | CCAAT enhancer-binding protein alpha (gene) | 造血轉錄因子基因 CEBPA
+bZIP | Basic leucine zipper (domain) | 鹼性亮胺酸拉鍊區
+FLT3, FLT-3 | FMS-like tyrosine kinase 3 (gene) | FMS 樣酪胺酸激酶 3 基因 | AML 常見突變
+FLT3-ITD | FLT3 internal tandem duplication | FLT3 內部串聯重複突變 | 容易復發
+ITD | Internal tandem duplication | 內部串聯重複
+DNMT1 | DNA methyltransferase 1 | DNA 甲基轉移酶 1 | azacitidine 的作用點
+DNMT3A | DNA methyltransferase 3 alpha (gene) | DNA 甲基轉移酶 3A 基因
+TET2 | Tet methylcytosine dioxygenase 2 (gene) | DNA 去甲基化基因 TET2
+ASXL1 | ASXL transcriptional regulator 1 (gene) | 染色質調節基因 ASXL1 | 預後差
+EZH2 | Enhancer of zeste homolog 2 (gene) | 組蛋白甲基轉移酶基因 EZH2 | 預後差
+SF3B1 | Splicing factor 3b subunit 1 (gene) | RNA 剪接因子基因 | 環狀鐵芽球、預後較好
+HMA | Hypomethylating agent | 去甲基化藥物 | azacitidine、decitabine
+CHIP | Clonal hematopoiesis of indeterminate potential | 意義未明的單株造血
+RAEB | Refractory anemia with excess blasts | 芽細胞過多的頑固性貧血（MDS 舊分類）
+RAEB-1 | Refractory anemia with excess blasts type 1 | 芽細胞過多的頑固性貧血第 1 型（MDS 舊分類）
+RAEB-2 | Refractory anemia with excess blasts type 2 | 芽細胞過多的頑固性貧血第 2 型（MDS 舊分類）
+RARS | Refractory anemia with ring sideroblasts | 環狀鐵芽球頑固性貧血（MDS 舊分類）
+MDS-RS | Myelodysplastic syndrome with ring sideroblasts | 有環狀鐵芽球的 MDS
+MDS-5q | Myelodysplastic neoplasm with isolated 5q deletion | 單獨 5q 缺失的 MDS | lenalidomide 有效
+MDS-SF3B1 | Myelodysplastic neoplasm with SF3B1 mutation | SF3B1 突變的 MDS | luspatercept 有效
+IPSS | International Prognostic Scoring System | MDS 國際預後分數
+IPSS-R | Revised International Prognostic Scoring System | MDS 修訂版國際預後分數
+IPSS-M | Molecular International Prognostic Scoring System | 加入基因突變的 MDS 預後分數
+FAB | French-American-British (classification) | 白血病法美英分類
+ICC | International Consensus Classification | 國際共識分類（血液腫瘤）
+ELN | European LeukemiaNet | 歐洲白血病網（指引）
+CR | Complete remission | 完全緩解
+CR1 | First complete remission | 第一次完全緩解
+CR2 | Second complete remission | 第二次完全緩解
+MRD | Measurable (minimal) residual disease | 微量殘存病灶
+MR4 | Molecular response 4 (BCR::ABL1 ≤ 0.01%) | 深度分子反應
+IS | International Scale | 國際標準化數值（BCR::ABL1）
+TFR | Treatment-free remission | 停藥後仍維持緩解
+T315I | Threonine-to-isoleucine substitution at codon 315 (ABL1) | ABL1 守門員突變 | ponatinib、asciminib 才有效
+LAP | Leukocyte alkaline phosphatase | 白血球鹼性磷酸酶 | CML 低、類白血病反應高
+TdT | Terminal deoxynucleotidyl transferase | 末端去氧核苷酸轉移酶 | 淋巴芽細胞的標記
+cyCD3 | Cytoplasmic CD3 | 細胞質內的 CD3 | T 細胞標記
+M4Eo | Acute myelomonocytic leukemia with eosinophilia | 合併嗜酸性球增多的 M4 白血病 | inv(16)
+B-ALL | B-cell acute lymphoblastic leukemia | B 細胞急性淋巴性白血病
+T-ALL | T-cell acute lymphoblastic leukemia | T 細胞急性淋巴性白血病 | 縱膈腔腫塊
+T-LBL | T-cell lymphoblastic lymphoma | T 細胞淋巴芽細胞淋巴瘤
+AITL | Angioimmunoblastic T-cell lymphoma | 血管免疫母細胞性 T 細胞淋巴瘤
+ATLL | Adult T-cell leukemia/lymphoma | 成人 T 細胞白血病／淋巴瘤 | HTLV-1
+NLPHL | Nodular lymphocyte-predominant Hodgkin lymphoma | 結節性淋巴球為主型何杰金淋巴瘤 | 爆米花細胞
+NK/T | Natural killer/T-cell (lymphoma) | 自然殺手／T 細胞（淋巴瘤） | EBV
+API2 | Apoptosis inhibitor 2 (gene) | 凋亡抑制基因 API2（BIRC3）
+MALT1 | MALT1 paracaspase (gene) | MALT 淋巴瘤的融合基因
+BCL1 | B-cell leukemia/lymphoma 1 (cyclin D1) | cyclin D1 基因 | 被套細胞淋巴瘤
+BCL2 | B-cell leukemia/lymphoma 2 | 抗凋亡蛋白 BCL2 | 濾泡淋巴瘤；venetoclax 抑制它
+BCL6 | B-cell leukemia/lymphoma 6 (gene) | 轉錄抑制基因 BCL6 | 瀰漫性大 B 細胞淋巴瘤
+MYD88 | Myeloid differentiation primary response 88 (gene) | MYD88 基因 | Waldenström 巨球蛋白血症
+IGHV | Immunoglobulin heavy-chain variable region (gene) | 免疫球蛋白重鏈可變區基因 | CLL 沒突變的預後差
+IgH | Immunoglobulin heavy chain | 免疫球蛋白重鏈
+IPI | International Prognostic Index | 淋巴瘤國際預後指數
+APLES | Age, Performance status, LDH, Extranodal sites, Stage | 淋巴瘤 IPI 的口訣
+PS | Performance status | 體能狀態
+MM | Multiple myeloma | 多發性骨髓瘤
+SMM | Smoldering multiple myeloma | 悶燃型骨髓瘤
+SLiM | Sixty percent plasma cells, Light chain ratio ≥ 100, MRI > 1 focal lesion | 骨髓瘤要治療的三項生物標記
+SLiM-CRAB | Sixty percent, Light chains, MRI; Calcium, Renal, Anemia, Bone | 骨髓瘤定義事件的口訣
+IMWG | International Myeloma Working Group | 國際骨髓瘤工作小組
+ISS | International Staging System | 骨髓瘤國際分期 | 看 β2-微球蛋白和白蛋白
+R-ISS | Revised International Staging System | 骨髓瘤修訂版國際分期 | 加上 LDH 和染色體
+BCMA | B-cell maturation antigen | B 細胞成熟抗原 | 骨髓瘤的標靶
+DKK-1 | Dickkopf-1 | 抑制造骨細胞的蛋白
+CAR | Chimeric antigen receptor | 嵌合抗原受體
+CAR-T | Chimeric antigen receptor T cell | 嵌合抗原受體 T 細胞治療
+CRS | Cytokine release syndrome | 細胞激素釋放症候群 | 用 tocilizumab
+RANK | Receptor activator of nuclear factor kappa-B | RANK 受體
+HSCT | Hematopoietic stem cell transplantation | 造血幹細胞移植
+RIC | Reduced-intensity conditioning | 減低強度的移植前處置
+GVL | Graft-versus-leukemia (effect) | 移植物抗白血病（效應）
+STR | Short tandem repeat | 短串聯重複序列
+HLH | Hemophagocytic lymphohistiocytosis | 噬血症候群
+VEXAS | Vacuoles, E1 enzyme, X-linked, Autoinflammatory, Somatic | VEXAS 症候群 | 中老年男性，發炎＋巨球性貧血
+UBA1 | Ubiquitin-like modifier-activating enzyme 1 (gene) | VEXAS 症候群的基因
+AB | Blood group AB | AB 血型
+FNHTR | Febrile nonhemolytic transfusion reaction | 發熱性非溶血性輸血反應 | 最常見
+TRALI | Transfusion-related acute lung injury | 輸血相關急性肺損傷 | 不是水分過多
+TACO | Transfusion-associated circulatory overload | 輸血相關循環負荷過重 | 用利尿劑
+PTP | Posttransfusion purpura | 輸血後紫斑
+HPA-1a | Human platelet antigen 1a | 人類血小板抗原 1a
+MNS | MNS blood group system | MNS 血型系統
+Anti-Rh | Antibody to Rh blood group antigens | 抗 Rh 血型抗體
+Anti-Fy | Antibody to Duffy blood group antigens | 抗 Duffy 血型抗體
+Anti-JK, JK | Antibody to Kidd blood group antigens | 抗 Kidd 血型抗體
+EDTA | Ethylenediaminetetraacetic acid | 乙二胺四乙酸 | 抽血管的抗凝劑，會造成假性血小板低下
+TPO-RA | Thrombopoietin receptor agonist | 血小板生成素受體致效劑 | romiplostim、eltrombopag
+Ib-IX-V, GPIb-IX-V | Glycoprotein Ib-IX-V complex | 血小板黏附 vWF 的受體 | 缺乏是 Bernard-Soulier
+STEC | Shiga toxin-producing Escherichia coli | 產志賀毒素大腸桿菌
+STEC-HUS | Shiga toxin-producing Escherichia coli–associated hemolytic uremic syndrome | 大腸桿菌引起的典型溶血性尿毒症
+PF4 | Platelet factor 4 | 血小板第四因子 | HIT 抗體的目標
+HITT | Heparin-induced thrombocytopenia with thrombosis | 肝素引起的血小板低下合併血栓
+VITT | Vaccine-induced immune thrombotic thrombocytopenia | 疫苗引起的免疫性血栓血小板低下
+aPCC | Activated prothrombin complex concentrate | 活化凝血酶原複合濃縮物 | 有抑制物的血友病止血用
+rFVIIa | Recombinant activated factor VII | 基因重組活化第七因子
+BU | Bethesda unit | 凝血因子抑制物的單位
+HMWK | High-molecular-weight kininogen | 高分子量激肽原 | 缺乏時 aPTT 長但不出血
+PK @bleeding-disorders | Prekallikrein | 前激肽釋放酶 | 缺乏時 aPTT 長但不出血
+TT | Thrombin time | 凝血酶時間
+dRVVT | Dilute Russell viper venom time | 稀釋蛇毒時間 | 驗狼瘡抗凝物
+VKORC1 | Vitamin K epoxide reductase complex subunit 1 (gene) | 維生素 K 還原酶基因 | warfarin 的作用點
+vWD | Von Willebrand disease | 類血友病
+IXa | Activated coagulation factor IX | 活化的第九凝血因子
+XIIIa | Activated coagulation factor XIII | 活化的第十三凝血因子
+VIIIc | Factor VIII coagulant activity | 第八因子凝血活性
+ISTH | International Society on Thrombosis and Haemostasis | 國際血栓止血學會
+ISTH-BAT | ISTH Bleeding Assessment Tool | 國際血栓止血學會出血評估問卷
+ADT | Androgen deprivation therapy | 雄性素剝奪治療
+LHRH | Luteinizing hormone-releasing hormone | 黃體成長激素釋放素（就是 GnRH）
+mCRPC | Metastatic castration-resistant prostate cancer | 轉移性去勢抗性攝護腺癌
+PSMA | Prostate-specific membrane antigen | 攝護腺特異膜抗原
+Lu-PSMA-617 | Lutetium-177 PSMA-617 | 鎦-177 標靶放射治療 | 轉移性攝護腺癌
+PSAP | Prostate-specific acid phosphatase | 攝護腺酸性磷酸酶
+AI | Aromatase inhibitor | 芳香環酶抑制劑 | 停經後乳癌用
+SERD | Selective estrogen receptor degrader | 選擇性雌激素受體降解劑 | fulvestrant
+ESR1 | Estrogen receptor 1 (gene) | 雌激素受體基因
+PIK3CA | Phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha (gene) | PI3K 催化次單元基因 | alpelisib
+AKT | Protein kinase B | 蛋白激酶 B
+CDK | Cyclin-dependent kinase | 細胞週期蛋白依賴性激酶
+CDK4/6 | Cyclin-dependent kinase 4 and 6 | 細胞週期蛋白依賴性激酶 4/6 | palbociclib、ribociclib
+MAPK | Mitogen-activated protein kinase | 絲裂原活化蛋白激酶
+T-DM1 | Ado-trastuzumab emtansine | HER2 抗體藥物複合體
+BCS | Breast-conserving surgery | 乳房保留手術
+DCIS | Ductal carcinoma in situ | 乳管原位癌
+LCIS | Lobular carcinoma in situ | 乳小葉原位癌
+BI-RADS, BIRADS | Breast Imaging Reporting and Data System | 乳房影像報告系統 | 0–6 級，4 級以上要切片
+BRCA-1 | Breast cancer gene 1 | 乳癌易感基因 1
+BRCA-2 | Breast cancer gene 2 | 乳癌易感基因 2
+CHEK2, CHK2 | Checkpoint kinase 2 (gene) | 細胞週期檢查點激酶 2 基因
+SSO | Society of Surgical Oncology | 美國外科腫瘤學會
+IHC | Immunohistochemistry | 免疫組織化學染色
+FISH | Fluorescence in situ hybridization | 螢光原位雜交
+CUP | Cancer of unknown primary | 原發不明癌
+CDX2 | Caudal-type homeobox 2 | 腸道分化標記
+LCA | Leukocyte common antigen | 白血球共同抗原（CD45） | 淋巴瘤標記
+PLAP | Placental alkaline phosphatase | 胎盤型鹼性磷酸酶 | 精母細胞瘤標記
+OCT3/4 | Octamer-binding transcription factor 3/4 | 生殖細胞瘤標記
+SALL4 | Spalt-like transcription factor 4 | 生殖細胞瘤標記
+SOX-10 | SRY-box transcription factor 10 | 黑色素瘤標記
+HMB-45 | Human melanoma black 45 | 黑色素瘤標記
+HCG | Human chorionic gonadotropin | 人類絨毛膜性腺激素
+NSGCT | Nonseminomatous germ cell tumor | 非精母細胞生殖細胞瘤
+RCC | Renal cell carcinoma | 腎細胞癌
+VEGF-TKI, VEGFR-TKI | Vascular endothelial growth factor (receptor) tyrosine kinase inhibitor | 抗血管新生的標靶藥
+TURBT | Transurethral resection of bladder tumor | 經尿道膀胱腫瘤切除
+MIBC | Muscle-invasive bladder cancer | 肌層侵犯膀胱癌
+NMIBC | Non-muscle-invasive bladder cancer | 非肌層侵犯膀胱癌
+FGFR | Fibroblast growth factor receptor | 纖維母細胞生長因子受體
+FGFR3 | Fibroblast growth factor receptor 3 | 纖維母細胞生長因子受體 3
+EV @genitourinary-cancers | Enfortumab vedotin | 抗體藥物複合體 enfortumab vedotin
+RB, RB1 | Retinoblastoma (gene) | 視網膜母細胞瘤抑癌基因
+NPC | Nasopharyngeal carcinoma | 鼻咽癌
+VCA-IgA | Viral capsid antigen immunoglobulin A | EBV 外殼抗原 IgA | 鼻咽癌篩檢
+VCA-IgG | Viral capsid antigen immunoglobulin G | EBV 外殼抗原 IgG | 只代表曾經感染
+EA-IgA | Early antigen immunoglobulin A | EBV 早期抗原 IgA | 鼻咽癌篩檢
+HPV-16 | Human papillomavirus type 16 | 人類乳突病毒第 16 型
+HPV-18 | Human papillomavirus type 18 | 人類乳突病毒第 18 型
+E6/E7 | HPV oncoproteins E6 and E7 | 人類乳突病毒致癌蛋白 | 讓 p53 和 Rb 失效
+EML4-ALK | EML4::ALK fusion | EML4 與 ALK 融合基因 | 非小細胞肺癌
+K-RAS | Kirsten rat sarcoma (gene) | 致癌基因 KRAS
+NRAS | Neuroblastoma RAS (gene) | 致癌基因 NRAS
+LAG-3 | Lymphocyte activation gene 3 | 淋巴球活化基因 3 | 免疫檢查點
+DPYD | Dihydropyrimidine dehydrogenase (gene) | 二氫嘧啶去氫酶基因 | 缺乏時 5-FU 毒性很大
+MGMT | O⁶-methylguanine-DNA methyltransferase | DNA 修復酶 | 甲基化的人對 temozolomide 較有效
+NF-1, NF1 | Neurofibromatosis type 1 | 第一型神經纖維瘤病
+PVNS | Pigmented villonodular synovitis | 色素絨毛結節性滑膜炎
+LEMS | Lambert-Eaton myasthenic syndrome | Lambert-Eaton 肌無力症候群 | 小細胞肺癌
+VGCC | Voltage-gated calcium channel | 電壓門控鈣離子通道
+NMDA | N-methyl-D-aspartate | N-甲基-D-天門冬胺酸（受體）
+NMDAR | N-methyl-D-aspartate receptor | NMDA 受體
+HBsAb | Hepatitis B surface antibody | B 肝表面抗體
+NK1 | Neurokinin-1 | 神經激肽-1（受體） | aprepitant，止吐
+5-HT3, HT3 | 5-Hydroxytryptamine type 3 (receptor) | 血清素第 3 型受體 | ondansetron，止吐
+IL-6R | Interleukin-6 receptor | 介白素-6 受體 | tocilizumab
+PRN | As needed (pro re nata) | 需要時使用
+USP | United States Pharmacopeia | 美國藥典
+RAS @here | Rat sarcoma (gene family: KRAS, NRAS, HRAS) | 致癌基因 RAS
+PCA @here | Patient-controlled analgesia | 病人自控式止痛
+PR @here | Progesterone receptor | 黃體素受體
+ER @here | Estrogen receptor | 雌激素受體
+PA @here | Pernicious anemia | 惡性貧血 | 自體免疫，缺內在因子
+CO @anemia-overview | Cardiac output | 心輸出量
+CO 中毒 | Carbon monoxide poisoning | 一氧化碳中毒
+EP @here | Etoposide and cisplatin | 生殖細胞瘤化療組合
+FL @here | Follicular lymphoma | 濾泡型淋巴瘤
+FN @here | Febrile neutropenia | 嗜中性球低下發燒
+GC @here | Gemcitabine and cisplatin | 膀胱癌化療組合
+HC @here | Haptocorrin | 結合 B12 的蛋白（transcobalamin I）
+IF @here | Intrinsic factor | 內在因子 | 胃壁細胞分泌，吸收 B12 要靠它
+MP @here | Melphalan and prednisone | 多發性骨髓瘤的舊治療組合
+MR @here | Magnetic resonance | 磁振
+OS @here | Overall survival | 整體存活期
+T3 @here | Tumor stage T3 | 腫瘤侵犯程度第 3 級
+T4 @genitourinary-cancers | Tumor stage T4 | 腫瘤侵犯程度第 4 級
+ACR @thrombosis-vte | American College of Rheumatology | 美國風濕病學會
+GAG @here | Codon GAG (glutamate) | 密碼子 GAG（麩胺酸） | 突變成 GTG 就是鐮刀型貧血
+IST @here | Immunosuppressive therapy | 免疫抑制治療
+MAP @here | Mitogen-activated protein (kinase) | 絲裂原活化蛋白（激酶）
+骨肉瘤 MAP | High-dose methotrexate, doxorubicin (Adriamycin), cisplatin (Platinol) | 骨肉瘤化療組合 MAP
+MMR @myeloproliferative-neoplasms | Major molecular response | 主要分子反應 | CML：BCR::ABL1 ≤ 0.1%
+PAS @here | Periodic acid-Schiff (stain) | 過碘酸雪夫染色
+PMF @here | Primary myelofibrosis | 原發性骨髓纖維化
+SAM @here | S-adenosylmethionine | S-腺苷甲硫胺酸 | 提供甲基
+TAC @here | Docetaxel (Taxotere), doxorubicin (Adriamycin), cyclophosphamide | 乳癌化療組合
+TPO @here | Thrombopoietin | 血小板生成素
+TC @anemia-megaloblastic | Transcobalamin | 運鈷胺素 | 在血中運送 B12
+CAD @here | Cold agglutinin disease | 冷凝集素病 | IgM、補體
+AA @plasma-cell-disorders | AA (serum amyloid A) amyloidosis | AA 型類澱粉沉積症 | 慢性發炎引起
+五型（RA, 舊命名（RA, 對應即可：RA | Refractory anemia | 頑固性貧血 | MDS 舊分類
+PK @here | Pyruvate kinase | 丙酮酸激酶
+
+DPD @here | Dihydropyrimidine dehydrogenase | 二氫嘧啶去氫酶 | 代謝 5-FU；缺乏時毒性大
+SAH @anemia-megaloblastic | S-adenosylhomocysteine | S-腺苷同半胱胺酸 | SAM 交出甲基後的產物，再變成 homocysteine
+NSE @acute-leukemia | Nonspecific esterase | 非特異性酯酶 | 單核球系（M4、M5）陽性
+結核、MAC | Mycobacterium avium complex | 鳥型分枝桿菌複合群
+skip: A-T87Q A/B C/E DX DNA/STR FAT RN GTG PU TA II/V/VII/IX/X/XI IVa IVb IVc IgG3 SLE/RA RIIa T2N1 MDS/AML N/L/Mo ECHELON-1 POLARIX DailyMed
+skip: BRCAPro CanRisk BRAF/MEK HFE/TfR2/HJV TTP/HUS/DIC HSV/VZV Imerslund-Gr Pelger-Hu
+skip: AD

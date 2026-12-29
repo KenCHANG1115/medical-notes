@@ -1,0 +1,272 @@
+# dept: 腎臟內科
+
+ABMR | Antibody-mediated rejection | 抗體性排斥 | 切片 C4d 陽性
+TCMR | T cell-mediated rejection | T 細胞性排斥 | 類固醇脈衝治療
+ACEi | Angiotensin-converting enzyme inhibitor | 血管收縮素轉化酶抑制劑 | 字尾 -pril
+ACTN4 | Alpha-actinin-4 (gene) | 足細胞骨架基因 | 遺傳性 FSGS
+INF2 | Inverted formin 2 (gene) | 足細胞骨架基因 | 遺傳性 FSGS
+NPHS1 | Nephrin (gene) | nephrin 基因 | 先天性腎病症候群
+NPHS2 | Podocin (gene) | podocin 基因 | 遺傳性 FSGS
+TRPC6 | Transient receptor potential cation channel C6 (gene) | 足細胞鈣通道基因 | 遺傳性 FSGS
+TRPM6 | Transient receptor potential cation channel M6 (gene) | 鎂離子通道基因 | 低血鎂
+WT1 | Wilms tumor 1 (gene) | 威爾姆氏瘤基因
+PLCE1 | Phospholipase C epsilon 1 (gene) | 磷脂酶 Cε1 基因 | 遺傳性腎病症候群
+APOL1 | Apolipoprotein L1 (gene) | 載脂蛋白 L1 基因 | 非洲裔的 FSGS 風險
+AChR | Acetylcholine receptor | 乙醯膽鹼受體
+ADAMTS13 | A disintegrin and metalloproteinase with thrombospondin type 1 motif, member 13 | 切斷 von Willebrand 因子的酶 | 缺乏造成 TTP
+ADPKD | Autosomal dominant polycystic kidney disease | 體染色體顯性多囊腎
+ADTKD | Autosomal dominant tubulointerstitial kidney disease | 體染色體顯性腎小管間質腎病
+ADHR | Autosomal dominant hypophosphatemic rickets | 體染色體顯性低磷性佝僂症
+XLH | X-linked hypophosphatemia | X 性聯低血磷症
+TIO | Tumor-induced osteomalacia | 腫瘤引起的骨軟化症
+PHEX | Phosphate-regulating endopeptidase, X-linked (gene) | X 性聯低血磷症的基因
+UMOD | Uromodulin (gene) | 尿調節素基因（Tamm-Horsfall 蛋白）
+MUC1 | Mucin 1 (gene) | 黏蛋白 1 基因
+HNF1B | Hepatocyte nuclear factor 1 beta (gene) | 肝細胞核因子 1β 基因
+AE1 | Anion exchanger 1 | 陰離子交換蛋白 1 | 換氯和碳酸氫根
+NBCe1 | Electrogenic sodium bicarbonate cotransporter 1 | 鈉－碳酸氫根共同轉運蛋白
+NHE3 | Sodium-hydrogen exchanger 3 | 鈉氫交換蛋白 3
+ATP6V1B1 | ATPase H⁺ transporting V1 subunit B1 (gene) | 排酸幫浦基因 | 遺傳性遠端腎小管酸中毒
+SLC26A4 | Solute carrier family 26 member 4 (pendrin gene) | pendrin 基因（氯／碳酸氫根交換）
+AIDP | Acute inflammatory demyelinating polyradiculoneuropathy | 急性發炎性去髓鞘多發神經根病變 | Guillain-Barré 最常見的型
+AIN | Acute interstitial nephritis | 急性間質性腎炎
+ATN | Acute tubular necrosis | 急性腎小管壞死
+AKA | Alcoholic ketoacidosis | 酒精性酮酸中毒
+AKD | Acute kidney disease | 急性腎臟病 | 不到 3 個月
+ALL | Acute lymphoblastic leukemia | 急性淋巴性白血病
+AME | Apparent mineralocorticoid excess | 類礦物皮質素過多症 | 11β-HSD2 缺乏
+SAME | Syndrome of apparent mineralocorticoid excess | 類礦物皮質素過多症候群 | 11β-HSD2 缺乏
+HSD-2, HSD2 | 11β-Hydroxysteroid dehydrogenase type 2 | 11β-羥類固醇去氫酶 2 | 不讓 cortisol 佔用醛固酮受體
+GRA | Glucocorticoid-remediable aldosteronism | 糖皮質素可治療型高醛固酮症
+FH-I | Familial hyperaldosteronism type I | 家族性高醛固酮症第 I 型
+FH-II | Familial hyperaldosteronism type II | 家族性高醛固酮症第 II 型
+FH-III | Familial hyperaldosteronism type III | 家族性高醛固酮症第 III 型
+KCNJ5 | Potassium inwardly rectifying channel J5 (gene) | 鉀離子通道基因 | 醛固酮瘤
+KCNJ2 | Potassium inwardly rectifying channel J2 (gene) | 鉀離子通道基因 | 週期性麻痺
+SCN4A | Sodium voltage-gated channel alpha subunit 4 (gene) | 骨骼肌鈉離子通道基因 | 高血鉀週期性麻痺
+FHPP | Familial hypokalemic periodic paralysis | 家族性低血鉀週期性麻痺
+TPP | Thyrotoxic periodic paralysis | 甲狀腺毒性週期性麻痺
+PHA | Pseudohypoaldosteronism | 偽低醛固酮症
+WNK1 | With-no-lysine kinase 1 | WNK 激酶 1 | 突變造成 Gordon 症候群
+WNK4 | With-no-lysine kinase 4 | WNK 激酶 4 | 突變造成 Gordon 症候群
+KLHL3 | Kelch-like protein 3 (gene) | Gordon 症候群的基因
+CUL3 | Cullin 3 (gene) | Gordon 症候群的基因
+AQP2 | Aquaporin 2 | 水通道蛋白 2 | ADH 讓它插到集尿管膜上
+AQP3 | Aquaporin 3 | 水通道蛋白 3
+V1A | Vasopressin receptor 1A | 血管加壓素 1A 受體 | 收縮血管
+V2R | Vasopressin V2 receptor | 血管加壓素 V2 受體 | 讓腎臟留水
+DI | Diabetes insipidus | 尿崩症
+NDI | Nephrogenic diabetes insipidus | 腎因性尿崩症
+GSK3 | Glycogen synthase kinase 3 | 肝醣合成酶激酶 3 | 鋰鹽會抑制它
+PKA | Protein kinase A | 蛋白激酶 A
+ECF | Extracellular fluid | 細胞外液
+ECFV | Extracellular fluid volume | 細胞外液容積
+ICF | Intracellular fluid | 細胞內液
+TBW | Total body water | 全身水分
+BW | Body weight | 體重
+CPM | Central pontine myelinolysis | 橋腦中央髓鞘溶解症 | 低血鈉矯正太快
+ODS | Osmotic demyelination syndrome | 滲透壓去髓鞘症候群 | 低血鈉矯正太快
+UNa | Urine sodium | 尿鈉濃度
+UK | Urine potassium | 尿鉀濃度
+UCl | Urine chloride | 尿氯濃度
+UCa | Urine calcium | 尿鈣濃度
+UCr, Ucr | Urine creatinine | 尿肌酸酐濃度
+SCa | Serum calcium | 血清鈣
+SCr | Serum creatinine | 血清肌酸酐
+Pcr | Plasma creatinine | 血漿肌酸酐
+PNa | Plasma sodium | 血漿鈉濃度
+PK | Plasma potassium | 血漿鉀濃度
+UAG | Urine anion gap | 尿液陰離子間隙 | 負值像腹瀉，正值像腎小管酸中毒
+TTKG | Transtubular potassium gradient | 腎小管鉀濃度梯度 | 看腎臟排鉀夠不夠
+cAG | Corrected anion gap | 校正後的陰離子間隙 | 用白蛋白校正
+FENa, FeNa | Fractional excretion of sodium | 鈉排泄分率 | < 1% 像腎前性
+FEUrea | Fractional excretion of urea | 尿素排泄分率 | 用過利尿劑時看這個，< 35% 像腎前性
+FeCl | Fractional excretion of chloride | 氯排泄分率
+FeHCO₃⁻ | Fractional excretion of bicarbonate | 碳酸氫根排泄分率
+HCO₃⁻ | Bicarbonate | 碳酸氫根
+AVF | Arteriovenous fistula | 自體動靜脈瘻管 | 洗腎首選通路
+AVG | Arteriovenous graft | 人工動靜脈血管
+PTFE | Polytetrafluoroethylene | 聚四氟乙烯（人工血管材質）
+HD | Hemodialysis | 血液透析
+APD | Automated peritoneal dialysis | 自動腹膜透析 | 夜間用機器換液
+CAPD | Continuous ambulatory peritoneal dialysis | 連續可攜式腹膜透析 | 白天手動換液
+CCPD | Continuous cycling peritoneal dialysis | 連續循環式腹膜透析
+CRRT | Continuous renal replacement therapy | 連續性腎臟替代治療 | 血壓不穩時用
+CVVH | Continuous venovenous hemofiltration | 連續性靜脈血液過濾
+CVVHD | Continuous venovenous hemodialysis | 連續性靜脈血液透析
+CVVHDF | Continuous venovenous hemodiafiltration | 連續性靜脈血液透析過濾
+SLED | Sustained low-efficiency dialysis | 持續低效率透析
+EDD | Extended daily dialysis | 延長每日透析
+DFPP | Double-filtration plasmapheresis | 雙重過濾血漿置換
+URR | Urea reduction ratio | 尿素下降率 | 看洗腎夠不夠
+Kt/V | Dialyzer clearance × time / volume of distribution of urea | 透析量指標 | 看洗腎夠不夠
+B-IC | Beta-intercalated cell | β 型間細胞 | 排鹼
+BK | Big potassium (channel) | 大電導鉀通道 | 尿流快時排鉀
+ROMK | Renal outer medullary potassium channel | 腎臟外髓質鉀通道 | 集尿管排鉀
+ENaC | Epithelial sodium channel | 上皮鈉離子通道 | amiloride 擋它，醛固酮增加它
+NCC | Sodium-chloride cotransporter | 鈉氯共同轉運蛋白 | thiazide 的作用點
+NKCC2 | Sodium-potassium-2 chloride cotransporter 2 | 鈉鉀二氯共同轉運蛋白 | furosemide 的作用點
+NaPi-2a/2c | Sodium-phosphate cotransporter 2a / 2c | 鈉磷共同轉運蛋白
+Na-K | Sodium-potassium (ATPase) | 鈉鉀（幫浦）
+DCT | Distal convoluted tubule | 遠曲小管
+CNT | Connecting tubule | 連接小管
+TAL | Thick ascending limb | 亨利氏環粗上行支
+TALH | Thick ascending limb of the loop of Henle | 亨利氏環粗上行支
+cTAL | Cortical thick ascending limb | 皮質部粗上行支
+SGLT-2 | Sodium-glucose cotransporter 2 | 鈉－葡萄糖共同轉運蛋白 2
+SGLT1 | Sodium-glucose cotransporter 1 | 鈉－葡萄糖共同轉運蛋白 1
+TXA2 | Thromboxane A2 | 血栓素 A2 | 收縮血管、讓血小板凝集
+ROS | Reactive oxygen species | 活性氧
+AGE | Advanced glycation end products | 晚期糖化終產物
+BLyS | B-lymphocyte stimulator | B 淋巴球刺激因子 | belimumab 擋它
+CI-AKI | Contrast-induced acute kidney injury | 顯影劑引起的急性腎損傷
+CKD-EPI | Chronic Kidney Disease Epidemiology Collaboration (equation) | 估算腎絲球過濾率的公式
+MDRD | Modification of Diet in Renal Disease (equation) | 估算腎絲球過濾率的公式
+CKD-MBD | Chronic kidney disease–mineral and bone disorder | 慢性腎臟病礦物質與骨病變
+KDIGO | Kidney Disease: Improving Global Outcomes | 國際腎臟病指引組織
+KDOQI | Kidney Disease Outcomes Quality Initiative | 美國腎臟病預後品質倡議（指引）
+KFRE | Kidney Failure Risk Equation | 腎衰竭風險公式
+ESKD | End-stage kidney disease | 末期腎病
+ESRD | End-stage renal disease | 末期腎病
+ESA | Erythropoiesis-stimulating agent | 紅血球生成刺激劑（EPO 類）
+HIF | Hypoxia-inducible factor | 缺氧誘導因子
+HIF-PH | Hypoxia-inducible factor prolyl hydroxylase | 缺氧誘導因子脯胺醯羥化酶 | 口服治療腎性貧血的目標
+FGF23 | Fibroblast growth factor 23 | 纖維母細胞生長因子 23 | 讓腎臟排磷
+CNI | Calcineurin inhibitor | 鈣調磷酸酶抑制劑 | cyclosporine、tacrolimus
+CsA | Cyclosporine A | 環孢靈
+ATG | Antithymocyte globulin | 抗胸腺細胞球蛋白
+CTLA-4-Ig | Cytotoxic T-lymphocyte-associated protein 4–immunoglobulin | CTLA-4 融合蛋白 | abatacept、belatacept
+IMPDH | Inosine monophosphate dehydrogenase | 肌苷酸去氫酶 | MMF 抑制它
+PTLD | Post-transplant lymphoproliferative disorder | 移植後淋巴增生疾病 | 多和 EBV 有關
+C3G | C3 glomerulopathy | C3 腎絲球病變
+C3GN | C3 glomerulonephritis | C3 腎絲球腎炎
+DDD | Dense deposit disease | 緻密沉積病
+C3NeF | C3 nephritic factor | C3 腎炎因子 | 讓補體一直活化
+CFHR | Complement factor H-related protein | 補體 H 因子相關蛋白
+CH50 | 50% hemolytic complement activity | 總補體活性
+FSGS | Focal segmental glomerulosclerosis | 局部節段性腎絲球硬化
+MCD | Minimal change disease | 微小變化病 | 兒童腎病症候群最常見
+MN | Membranous nephropathy | 膜性腎病
+PLA2R | Phospholipase A2 receptor | 磷脂酶 A2 受體 | 抗體是原發性膜性腎病的標記
+THSD7A | Thrombospondin type-1 domain-containing 7A | 膜性腎病的另一個抗原
+NELL1 | Neural epidermal growth factor-like 1 | 膜性腎病的另一個抗原 | 要找癌症
+DNAJB9 | DnaJ homolog subfamily B member 9 | 纖維性腎絲球病的標記
+GBM | Glomerular basement membrane | 腎絲球基底膜
+BM | Basement membrane | 基底膜
+NC1 | Noncollagenous domain 1 | 膠原蛋白的非膠原區 1 | Goodpasture 的抗原
+COL4A3 | Collagen type IV alpha 3 chain (gene) | 第 IV 型膠原蛋白 α3 鏈基因 | Alport 症候群
+COL4A4 | Collagen type IV alpha 4 chain (gene) | 第 IV 型膠原蛋白 α4 鏈基因 | Alport 症候群
+COL4A5 | Collagen type IV alpha 5 chain (gene) | 第 IV 型膠原蛋白 α5 鏈基因 | Alport 症候群
+RPGN | Rapidly progressive glomerulonephritis | 快速進行性腎絲球腎炎 | 新月體
+PSGN | Poststreptococcal glomerulonephritis | 鏈球菌感染後腎絲球腎炎
+DPGN | Diffuse proliferative glomerulonephritis | 瀰漫增生性腎絲球腎炎
+NAPlr | Nephritis-associated plasmin receptor | 鏈球菌感染後腎炎的抗原
+SPEB | Streptococcal pyrogenic exotoxin B | 鏈球菌致熱外毒素 B
+SBE | Subacute bacterial endocarditis | 亞急性細菌性心內膜炎
+HSP | Henoch-Schönlein purpura | IgA 血管炎（過敏性紫斑）
+IgA1 | Immunoglobulin A1 | 免疫球蛋白 A1
+Gd-IgA1 | Galactose-deficient immunoglobulin A1 | 缺半乳糖的 IgA1 | IgA 腎病的起點
+MEST-C | Mesangial, Endocapillary, Segmental sclerosis, Tubular atrophy, Crescents | IgA 腎病 Oxford 切片評分
+ISN/RPS | International Society of Nephrology / Renal Pathology Society | 狼瘡腎炎病理分類
+IV-S | Class IV, segmental | 狼瘡腎炎第 IV 級，節段性
+IV-G | Class IV, global | 狼瘡腎炎第 IV 級，全球性
+HIVAN | HIV-associated nephropathy | HIV 相關腎病變 | 塌陷型 FSGS
+HIVICK | HIV immune complex disease of the kidney | HIV 免疫複合體腎病
+COVAN | COVID-19-associated nephropathy | 新冠相關腎病變 | 塌陷型 FSGS
+LCDD | Light chain deposition disease | 輕鏈沉積病
+MGRS | Monoclonal gammopathy of renal significance | 有腎臟意義的單株免疫球蛋白病
+CRAB | Calcium elevation, Renal failure, Anemia, Bone lesions | 多發性骨髓瘤的器官傷害口訣
+MPO | Myeloperoxidase | 髓過氧化酶 | p-ANCA 的抗原
+MPO-ANCA | Myeloperoxidase antineutrophil cytoplasmic antibody | 抗髓過氧化酶 ANCA
+PR3 | Proteinase 3 | 蛋白酶 3 | c-ANCA 的抗原
+PR3-ANCA | Proteinase 3 antineutrophil cytoplasmic antibody | 抗蛋白酶 3 ANCA
+Anti-GBM | Anti-glomerular basement membrane | 抗腎絲球基底膜
+IF | Immunofluorescence | 免疫螢光染色
+EM | Electron microscopy | 電子顯微鏡
+K-W | Kimmelstiel-Wilson (nodule) | 糖尿病腎病變的結節性硬化
+HPF | High-power field | 高倍視野
+BPH | Benign prostatic hyperplasia | 良性攝護腺肥大
+TURP | Transurethral resection of the prostate | 經尿道攝護腺切除
+IVU | Intravenous urography | 靜脈注射尿路攝影
+PTCA | Percutaneous transluminal coronary angioplasty | 經皮冠狀動脈擴張術
+PTRA | Percutaneous transluminal renal angioplasty | 經皮腎動脈擴張術
+TINU | Tubulointerstitial nephritis and uveitis | 腎小管間質腎炎合併葡萄膜炎
+TLS | Tumor lysis syndrome | 腫瘤溶解症候群
+TMA | Thrombotic microangiopathy | 血栓性微血管病變
+aHUS | Atypical hemolytic uremic syndrome | 非典型溶血性尿毒症 | 補體失控
+TMP | Trimethoprim | 甲氧苄啶 | 會讓血鉀升高
+SPS | Sodium polystyrene sulfonate | 降鉀的離子交換樹脂（Kayexalate）
+D50W | 50% dextrose in water | 50% 葡萄糖水
+D5NS | 5% dextrose in normal saline | 5% 葡萄糖生理食鹽水
+NaCl | Sodium chloride | 氯化鈉
+NaHCO₃ | Sodium bicarbonate | 碳酸氫鈉
+CaCO₃ | Calcium carbonate | 碳酸鈣
+CaCl₂ | Calcium chloride | 氯化鈣
+MgCl₂ | Magnesium chloride | 氯化鎂
+MgO | Magnesium oxide | 氧化鎂
+PRBC | Packed red blood cells | 濃縮紅血球
+EKG | Electrocardiogram | 心電圖
+TdP | Torsades de pointes | 多形性心室心搏過速（QT 延長引起）
+CHF | Congestive heart failure | 充血性心衰竭
+PLT | Platelet | 血小板
+GI | Gastrointestinal | 腸胃道的
+UV | Ultraviolet | 紫外線
+URI | Upper respiratory infection | 上呼吸道感染
+TBSA | Total body surface area | 體表面積（燒傷範圍）
+SSRIs | Selective serotonin reuptake inhibitors | 選擇性血清素再吸收抑制劑
+PPI/H2 | Proton pump inhibitor / H2 blocker | 氫離子幫浦阻斷劑／H2 阻斷劑
+CXCL9 | C-X-C motif chemokine ligand 9 | 趨化因子 | 幫助辨認間質性腎炎
+IGFBP7 | Insulin-like growth factor-binding protein 7 | 類胰島素生長因子結合蛋白 7 | 急性腎損傷標記
+TIMP-2 | Tissue inhibitor of metalloproteinases 2 | 金屬蛋白酶組織抑制物 2 | 急性腎損傷標記
+KIM-1 | Kidney injury molecule 1 | 腎損傷分子 1
+NGAL | Neutrophil gelatinase-associated lipocalin | 嗜中性球明膠酶相關脂質運載蛋白 | 急性腎損傷標記
+PJP | Pneumocystis jirovecii pneumonia | 肺囊蟲肺炎
+NRTI | Nucleoside reverse transcriptase inhibitor | 核苷類反轉錄酶抑制劑
+FMF | Familial Mediterranean fever | 家族性地中海熱
+TRAPS | Tumor necrosis factor receptor-associated periodic syndrome | 腫瘤壞死因子受體相關週期性症候群
+NOMID | Neonatal-onset multisystem inflammatory disease | 新生兒多系統發炎疾病
+irAE | Immune-related adverse event | 免疫相關副作用
+CaSR | Calcium-sensing receptor | 鈣感應受體 | 副甲狀腺用它看血鈣
+CDC73 | Cell division cycle 73 (parafibromin gene) | 顎骨腫瘤型副甲狀腺亢進的基因
+GCM2 | Glial cells missing transcription factor 2 (gene) | 副甲狀腺發育基因
+GATA3 | GATA-binding protein 3 | 轉錄因子 GATA3
+GNAS | Guanine nucleotide-binding protein alpha-stimulating (gene) | Gs 蛋白 α 次單元基因 | 偽副甲狀腺低下
+pHPT | Primary hyperparathyroidism | 原發性副甲狀腺亢進
+CPPD | Calcium pyrophosphate deposition disease | 焦磷酸鈣沉積症（假性痛風）
+LMX1B | LIM homeobox transcription factor 1 beta (gene) | 指甲髕骨症候群的基因
+eDKA | Euglycemic diabetic ketoacidosis | 血糖正常的酮酸中毒 | SGLT2 抑制劑
+DPG | Diphosphoglycerate | 二磷酸甘油酸 | 2,3-DPG 就是 2,3-BPG
+MUDPILES | Methanol, Uremia, DKA, Propylene glycol, Isoniazid/Iron, Lactic acidosis, Ethylene glycol, Salicylates | 高陰離子間隙酸中毒的口訣
+GOLDMARK | Glycols, Oxoproline, L-lactate, D-lactate, Methanol, Aspirin, Renal failure, Ketoacidosis | 高陰離子間隙酸中毒的新口訣
+GM-CSF | Granulocyte-macrophage colony-stimulating factor | 顆粒球巨噬細胞群落刺激因子
+IL2 | Interleukin 2 | 介白素 2
+MgSO₄ | Magnesium sulfate | 硫酸鎂
+
+/CYP\d+[A-Z]\d+/ | Cytochrome P450 enzyme | 細胞色素 P450 酵素 | 代謝藥物、荷爾蒙或維生素 D，後面是酵素編號
+/PKD[12]/ | Polycystic kidney disease 1 or 2 (gene) | 多囊腎基因
+SBP @here | Spontaneous bacterial peritonitis | 自發性細菌性腹膜炎 | 腹水 PMN ≥ 250
+PD @here | Peritoneal dialysis | 腹膜透析
+AA @here | AA (serum amyloid A) amyloidosis | AA 型類澱粉沉積症 | 慢性發炎引起
+MAC @here | Membrane attack complex | 補體攻膜複合體（C5b-9）
+COX2 | Cyclooxygenase-2 | 環氧合酶 2
+AR @here | Autosomal recessive | 體染色體隱性遺傳
+AV @here | Arteriovenous | 動靜脈（瘻管）
+AV @electrolytes-k-ca | Atrioventricular | 房室（心房與心室之間）
+MR @here | Mineralocorticoid receptor | 礦物皮質素受體 | 醛固酮作用的受體
+PC @here | Principal cell (collecting duct) | 主細胞（集尿管） | 吸鈉、排鉀
+ACR @here | Albumin-to-creatinine ratio (urine) | 尿白蛋白／肌酸酐比值
+ART @here | Antiretroviral therapy | 抗反轉錄病毒治療（HIV）
+CIN @here | Contrast-induced nephropathy | 顯影劑腎病變
+HES @here | Hydroxyethyl starch | 羥乙基澱粉（膠體輸液） | 會增加 AKI
+PAS @here | Periodic acid-Schiff (stain) | 過碘酸雪夫染色 | 看基底膜、醣類
+SAA @here | Serum amyloid A | 血清類澱粉 A 蛋白 | 慢性發炎引起的 AA 型類澱粉
+BK @dialysis-transplantation | BK virus (polyomavirus) | BK 病毒 | 腎移植後 6 個月以上的腎病變
+
+PET @here | Peritoneal equilibration test | 腹膜平衡試驗 | 看腹膜運輸快慢，決定透析液停留多久
+GLA @here | Gamma-carboxyglutamic acid | γ-羧基麩胺酸 | matrix GLA protein 要維生素 K 活化，可防血管鈣化
+AG | Anion gap | 陰離子間隙 | Na −（Cl ＋ HCO₃）
+CTA／MRA | CT angiography / magnetic resonance angiography | 電腦斷層血管攝影／磁振血管攝影
+skip: AASK ADEMEX AURORA DAPA-CKD FHN HEMO IDEAL SHARP STARRT-AKI VITAMINS HA HI FeHCO NaHCO CaCO CaCl MgCl CeH LMX D/A B/C I/II L-Lactic
+skip: IM/SC Peaked/Tent Plasma-Lyte Henoch-Sch BUN/2 mEq/L/24h mOsm/L NaPi-2a/2c Isoniazid/Iron RBC/HPF AR/AD NOS
+skip: STARRT
+skip: TRAP
