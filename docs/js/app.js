@@ -54,6 +54,7 @@
     setupMobileMenu();
     setupHighlightToolbar();
     setupImageDrag();
+    setupAnnotations();
   }
 
   // ── User identity ──
@@ -136,6 +137,7 @@
   }
 
   function setView(v) {
+    hidePop();   // unsaved text stays in the draft
     document.body.dataset.view = v;
     document.body.classList.remove('toc-open');
     document.getElementById('sidebar').classList.remove('open');
@@ -431,16 +433,17 @@
   function setTocActive(secIdx, subId) {
     const key = secIdx + '|' + (subId || '');
     if (key === tocKey) return;
+    const newSec = !tocKey.startsWith(secIdx + '|');
     tocKey = key;
+    if (newSec) markAnnSection(secIdx);
     const toc = document.getElementById('noteToc');
     toc.querySelectorAll('.toc-link').forEach(l => l.classList.toggle('active', Number(l.dataset.sec) === secIdx));
     toc.querySelectorAll('.toc-sub').forEach(s => s.classList.toggle('show', Number(s.dataset.sec) === secIdx));
     toc.querySelectorAll('.toc-sublink').forEach(l => l.classList.toggle('active', l.dataset.target === subId));
     const el = toc.querySelector('.toc-sublink.active') || toc.querySelector('.toc-link.active');
-    const panel = document.getElementById('rightPanel');
-    if (!el || !panel.clientHeight) return;
-    const r = el.getBoundingClientRect(), p = panel.getBoundingClientRect();
-    if (r.top < p.top + 40 || r.bottom > p.bottom - 40) panel.scrollTop += r.top - p.top - p.height / 3;
+    if (!el || !toc.clientHeight) return;
+    const r = el.getBoundingClientRect(), p = toc.getBoundingClientRect();
+    if (r.top < p.top + 40 || r.bottom > p.bottom - 40) toc.scrollTop += r.top - p.top - p.height / 3;
   }
 
   function setupScrollSpy() {
@@ -742,8 +745,9 @@
           await removeHighlight(sel);
         } else if (color === 'annotate') {
           sel.removeAllRanges();
+          toolbar.style.display = 'none';
           if (!userName) await promptUserName();
-          await addAnnotationFromSelection(anchor);
+          addAnnotationFromSelection(anchor, range);
         } else {
           if (rangeOverlapsHighlight(range)) {
             sel.removeAllRanges();
@@ -769,18 +773,27 @@
     return false;
   }
 
-  function showToast(message) {
+  // action: optional { label, run, keep } button; keep = stay until it is used.
+  function showToast(message, action) {
     let toast = document.getElementById('hlToast');
     if (!toast) {
       toast = document.createElement('div');
       toast.id = 'hlToast';
       toast.className = 'hl-toast';
+      toast.setAttribute('role', 'status');
       document.body.appendChild(toast);
     }
     toast.textContent = message;
-    toast.classList.add('show');
     clearTimeout(toast.hideTimer);
-    toast.hideTimer = setTimeout(() => toast.classList.remove('show'), 2500);
+    if (action) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = action.label;
+      btn.addEventListener('click', () => { toast.classList.remove('show'); action.run(); });
+      toast.appendChild(btn);
+    }
+    toast.classList.add('show');
+    if (!action || !action.keep) toast.hideTimer = setTimeout(() => toast.classList.remove('show'), action ? 8000 : 2500);
   }
 
   // Flatten a subtree into one string the way selections are stored: text nodes in order,
@@ -819,7 +832,7 @@
   // so a short or repeated phrase can be put back in the right place later.
   function getTextAnchor(sel) {
     const range = sel.getRangeAt(0);
-    const text = sel.toString().trim();
+    let text = sel.toString().trim();
     if (!text) return null;
 
     const startEl = range.startContainer.nodeType === Node.ELEMENT_NODE
@@ -835,7 +848,17 @@
       const d = Math.abs(i - guess);
       if (d < best) { best = d; selStart = i; }
     }
-    if (selStart === -1) return { text, prefix: '', suffix: '', secIdx };
+    if (selStart === -1) {
+      // Across blocks or table cells the browser adds separators the page text doesn't have,
+      // and the words could not be found again later: take them from the page text instead.
+      const extra = pieces.find(p => p.node.parentElement.closest('.img-container, .img-dropzone'));
+      const last = extra ? extra.start : flat.length;
+      const end = section.contains(range.endContainer) ? flatOffset(pieces, range.endContainer, range.endOffset) : -1;
+      const raw = guess < 0 ? '' : flat.slice(guess, end > guess ? Math.min(end, last) : last);
+      if (!raw.trim()) return { text, prefix: '', suffix: '', secIdx };
+      selStart = guess + raw.length - raw.trimStart().length;
+      text = raw.trim();
+    }
 
     const prefix = flat.slice(Math.max(0, selStart - 30), selStart).trim();
     const suffix = flat.slice(selStart + text.length, selStart + text.length + 30).trim();
@@ -978,16 +1001,14 @@
     return n;
   }
 
-  // Wrap the occurrence of key.text whose surrounding text best matches the saved
-  // prefix/suffix. Returns true if the text exists in root (even if it was already
-  // highlighted), so the caller doesn't go looking elsewhere in the note.
-  function highlightTextInNode(root, key, color, user) {
+  // The occurrence of key.text whose surrounding text best matches the saved prefix/suffix
+  // (start = -1 when the text is not in root).
+  function findText(root, key) {
     const { flat, pieces } = flattenText(root);
     const text = key.text;
     const prefix = normContext(key.prefix), suffix = normContext(key.suffix);
-    let found = false, bestIdx = -1, bestScore = -1;
+    let bestIdx = -1, bestScore = -1;
     for (let i = flat.indexOf(text); i !== -1; i = flat.indexOf(text, i + 1)) {
-      found = true;
       const before = normContext(flat.slice(Math.max(0, i - 80), i));
       const after = normContext(flat.slice(i + text.length, i + text.length + 80));
       // Exact adjacent match dominates; pair overlap breaks ties and handles edited text.
@@ -997,21 +1018,38 @@
       const score = exact * 2 + fuzzy;
       if (score > bestScore) { bestScore = score; bestIdx = i; }
     }
-    if (bestIdx === -1) return found;
-    // The right spot is already covered (an old overlapping highlight): leave it rather
-    // than moving this one to another occurrence of the same words.
-    if (occurrenceHighlighted(pieces, bestIdx, bestIdx + text.length)) return true;
+    return { pieces, start: bestIdx, end: bestIdx + text.length };
+  }
 
-    const end = bestIdx + text.length;
+  // Wrap flat offsets start..end, one span per text node.
+  function wrapText(pieces, start, end, makeSpan) {
     for (const p of pieces) {
       const len = p.node.textContent.length;
-      const s = Math.max(bestIdx, p.start), e = Math.min(end, p.start + len);
+      const s = Math.max(start, p.start), e = Math.min(end, p.start + len);
       if (s >= e || !p.node.textContent.slice(s - p.start, e - p.start).trim()) continue;
       const range = document.createRange();
       range.setStart(p.node, s - p.start);
       range.setEnd(p.node, e - p.start);
-      range.surroundContents(makeHighlightSpan(color, user, key));
+      range.surroundContents(makeSpan());
     }
+  }
+
+  function textRange(pieces, start, end) {
+    const hit = pieces.filter(p => p.start < end && p.start + p.node.textContent.length > start);
+    const a = hit[0], b = hit[hit.length - 1], range = document.createRange();
+    range.setStart(a.node, Math.max(0, start - a.start));
+    range.setEnd(b.node, Math.min(b.node.textContent.length, end - b.start));
+    return range;
+  }
+
+  // Returns true if the text exists in root (even if it was already highlighted), so the
+  // caller doesn't go looking elsewhere in the note.
+  function highlightTextInNode(root, key, color, user) {
+    const { pieces, start, end } = findText(root, key);
+    if (start === -1) return false;
+    // The right spot is already covered (an old overlapping highlight): leave it rather
+    // than moving this one to another occurrence of the same words.
+    if (!occurrenceHighlighted(pieces, start, end)) wrapText(pieces, start, end, () => makeHighlightSpan(color, user, key));
     return true;
   }
 
@@ -1033,120 +1071,370 @@
     return span;
   }
 
-  // ── Annotation System (right sidebar) ──
-  function showAnnotationInput(quoteText) {
-    return new Promise(resolve => {
-      const overlay = document.createElement('div');
-      overlay.className = 'user-prompt-overlay';
-      overlay.innerHTML = `<div class="user-prompt-box">
-        <h2>Add Note</h2>
-        <p style="font-style:italic;color:var(--text-muted);font-size:0.8rem;max-height:2.4em;overflow:hidden;margin-bottom:0.5rem;">"${esc(quoteText.slice(0, 80))}"</p>
-        <textarea id="annInput" rows="3" placeholder="Your note..." style="width:100%;padding:0.5rem 0.75rem;border:1px solid var(--border);border-radius:4px;font-size:0.9rem;font-family:var(--font-sans);resize:vertical;margin-bottom:0.75rem;"></textarea>
-        <br><button id="annSaveBtn" style="padding:0.5rem 1.5rem;border:none;border-radius:4px;background:var(--accent);color:#fff;cursor:pointer;font-size:0.9rem;margin-right:0.5rem;">Save</button>
-        <button id="annCancelBtn" style="padding:0.5rem 1.5rem;border:1px solid var(--border);border-radius:4px;background:var(--bg-card);cursor:pointer;font-size:0.9rem;">Cancel</button>
-      </div>`;
-      document.body.appendChild(overlay);
-      const input = document.getElementById('annInput');
-      input.focus();
-      document.getElementById('annSaveBtn').addEventListener('click', () => {
-        const val = input.value.trim();
-        overlay.remove();
-        resolve(val || null);
-      });
-      document.getElementById('annCancelBtn').addEventListener('click', () => {
-        overlay.remove();
-        resolve(null);
-      });
-    });
-  }
-
-  async function addAnnotationFromSelection(anchor) {
-    if (!anchor || anchor.secIdx < 0) return;
-
-    const body = await showAnnotationInput(anchor.text);
-    if (!body) return;
-
-    if (supabaseClient) {
-      await supabaseClient.from('annotations').insert({
-        note_id: currentNote.id,
-        section_idx: anchor.secIdx,
-        anchor_text: anchor.text.slice(0, 500),
-        anchor_prefix: anchor.prefix.slice(0, 100),
-        anchor_suffix: anchor.suffix.slice(0, 100),
-        body: body.trim(),
-        user_name: userName,
-      });
-    }
-    await loadAndShowAnnotations();
-  }
+  // ── Annotations ──
+  // Annotated words get a dotted underline (.ann-mark); a click opens the note beside them.
+  // One box (#annPop) is used for reading, writing and editing.
+  const DRAFT_KEY = 'mn-ann-draft';   // unsaved text survives leaving the note or closing the tab
+  let anns = [];         // rows of the note on screen, in reading order; sec/found are set by markAnnotations
+  let popIds = '';       // ids shown in the box, or '' while it is closed or an editor
+  let popAt = null;      // () => rect of the words the box belongs to
+  let writing = null;    // { noteId, id, anchor, start } while the box is an editor
 
   async function loadAndShowAnnotations() {
     const panel = document.getElementById('annotationPanel');
-    if (!supabaseClient || !currentNote) {
-      panel.innerHTML = '';
+    anns = [];
+    if (!supabaseClient || !currentNote) { panel.innerHTML = ''; return; }
+    const noteId = currentNote.id;
+    let res;
+    try {
+      res = await supabaseClient.from('annotations').select('*').eq('note_id', noteId).order('created_at', { ascending: true });
+    } catch (error) { res = { error }; }
+    if (!currentNote || currentNote.id !== noteId) return;
+    if (res.error) {
+      panel.innerHTML = '<h3>註解</h3><p class="ann-msg">註解載入失敗，重新整理頁面可再試一次。</p>';
       return;
     }
-
-    try {
-      const { data } = await supabaseClient.from('annotations')
-        .select('*')
-        .eq('note_id', currentNote.id)
-        .order('created_at', { ascending: true });
-
-      // Nothing is shown until the note has annotations.
-      let html = '';
-      if (data && data.length) {
-        html = `<h3>註解（${data.length}）</h3>`;
-        for (const ann of data) {
-          html += `<div class="ann-card" data-sec="${ann.section_idx}" data-anchor="${esc(ann.anchor_text.slice(0, 200))}" onclick="scrollToAnchor(this)">`;
-          if (userName === ann.user_name) {
-            html += `<button class="ann-delete" onclick="event.stopPropagation();deleteAnnotation(${ann.id})" title="Delete">&times;</button>`;
-          }
-          html += `<div class="ann-quote">${esc(ann.anchor_text.slice(0, 80))}</div>`;
-          html += `<div class="ann-body">${esc(ann.body)}</div>`;
-          html += `<div class="ann-meta">${esc(ann.user_name)} &middot; ${new Date(ann.created_at).toLocaleDateString()}</div>`;
-          html += '</div>';
-        }
-      }
-      panel.innerHTML = html;
-    } catch {
-      panel.innerHTML = '<h3>註解</h3><p style="font-size:0.78rem;color:var(--text-muted);">註解載入失敗，重新整理頁面可再試一次。</p>';
-    }
+    anns = res.data || [];
+    showAnnotations();
+    offerDraft();
   }
 
-  window.scrollToAnchor = function(cardEl) {
-    const secIdx = cardEl.dataset.sec;
-    const anchor = cardEl.dataset.anchor;
-    const sec = document.querySelector(`.note-section[data-sec="${secIdx}"]`);
-    const findIn = root => {
-      if (!root || !anchor) return null;
-      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
-      let node;
-      while (node = walker.nextNode()) {
-        if (node.textContent.indexOf(anchor.slice(0, 60)) !== -1) return node.parentElement;
-      }
-      return null;
-    };
+  const annMarks = id => [...document.querySelectorAll(`#notePage .ann-mark[data-ann="${id}"]`)];
+  const annKey = a => ({ text: a.anchor_text, prefix: a.anchor_prefix || '', suffix: a.anchor_suffix || '' });
 
-    let target = findIn(sec) || findIn(document.getElementById('notePage')) || sec;
-    if (!target) return;
+  // Saved section first, then the whole note, so annotations survive section reordering.
+  function findAnchor(secIdx, key) {
+    const section = document.querySelector(`.note-section[data-sec="${secIdx}"]`);
+    const inSection = section && findText(section, key);
+    if (inSection && inSection.start !== -1) return inSection;
+    const inPage = findText(document.getElementById('notePage'), key);
+    return inPage.start !== -1 ? inPage : null;
+  }
 
-    document.body.classList.remove('toc-open');
-    const top = target.getBoundingClientRect().top + window.scrollY - jumpOffset() - 12;
-    window.scrollTo(0, top);
-    window.dispatchEvent(new Event('scroll'));
-
-    if (target !== sec) {
-      target.classList.add('ann-flash');
-      setTimeout(() => target.classList.remove('ann-flash'), 1500);
+  function markAnnotations() {
+    const page = document.getElementById('notePage');
+    const parents = new Set();
+    for (const m of page.querySelectorAll('.ann-mark')) {
+      parents.add(m.parentNode);
+      m.replaceWith(...m.childNodes);
     }
-  };
+    parents.forEach(p => p.normalize());
+    for (const a of anns) {
+      const hit = findAnchor(a.section_idx, annKey(a));
+      let first = true;
+      if (hit) wrapText(hit.pieces, hit.start, hit.end, () => {
+        const span = document.createElement('span');
+        span.className = 'ann-mark';
+        span.dataset.ann = a.id;
+        if (first) { span.tabIndex = 0; span.setAttribute('role', 'button'); first = false; }
+        return span;
+      });
+      a.found = !first;
+      a.sec = a.section_idx;
+      a.pos = Infinity;
+    }
+    const byId = new Map(anns.map(a => [String(a.id), a]));
+    page.querySelectorAll('.ann-mark').forEach((m, i) => {
+      const a = byId.get(m.dataset.ann);
+      if (a.pos !== Infinity) return;
+      a.pos = i;
+      const sec = m.closest('.note-section');
+      if (sec) a.sec = Number(sec.dataset.sec);
+    });
+    anns.sort((a, b) => a.sec - b.sec || (a.pos === b.pos ? 0 : a.pos - b.pos));
+  }
 
-  window.deleteAnnotation = async function(annId) {
-    if (!supabaseClient) return;
-    await supabaseClient.from('annotations').delete().eq('id', annId);
-    await loadAndShowAnnotations();
-  };
+  function showAnnotations() {
+    markAnnotations();
+    const panel = document.getElementById('annotationPanel');
+    let html = anns.length ? `<h3>註解（${anns.length}）</h3>` : '';   // nothing is shown until the note has annotations
+    let sec = null;
+    for (const a of anns) {
+      if (a.sec !== sec) {
+        if (sec !== null) html += '</div>';
+        sec = a.sec;
+        const s = currentNote.sections[sec];
+        html += `<div class="ann-group" data-sec="${sec}"><div class="ann-sec">${s ? esc(s.title.replace(/\s*★.*$/, '')) : ''}</div>`;
+      }
+      html += `<div class="ann-card" data-id="${a.id}" role="button" tabindex="0"><div class="ann-quote">${esc(a.anchor_text.slice(0, 80))}</div>`;
+      html += `<div class="ann-body">${esc(a.body)}</div>`;
+      if (a.user_name !== userName) html += `<div class="ann-meta">${esc(a.user_name)}</div>`;
+      html += '</div>';
+    }
+    panel.innerHTML = html + (anns.length ? '</div>' : '');
+    markAnnSection(Number(tocKey.split('|')[0]));
+  }
+
+  // The list follows the section being read.
+  function markAnnSection(secIdx) {
+    const panel = document.getElementById('annotationPanel');
+    panel.querySelectorAll('.ann-group').forEach(g => g.classList.toggle('current', Number(g.dataset.sec) === secIdx));
+    const g = panel.querySelector('.ann-group.current');
+    if (g && panel.clientHeight) panel.scrollTop += g.getBoundingClientRect().top - panel.getBoundingClientRect().top - 8;
+  }
+
+  function annPop() {
+    let p = document.getElementById('annPop');
+    if (!p) {
+      p = document.createElement('div');
+      p.id = 'annPop';
+      p.className = 'ann-pop';
+      p.hidden = true;
+      p.setAttribute('role', 'dialog');
+      p.setAttribute('aria-label', '註解');
+      document.body.appendChild(p);
+    }
+    return p;
+  }
+
+  // Below the words when there is room, otherwise above them.
+  function placePop() {
+    const p = annPop(), r = popAt();
+    p.hidden = false;
+    const left = Math.max(12, Math.min(r.left, document.documentElement.clientWidth - p.offsetWidth - 12));
+    const above = r.top - p.offsetHeight - 8, below = r.bottom + 8;
+    const top = below + p.offsetHeight > window.innerHeight - 8 && above > 8 ? above : below;
+    p.style.left = left + window.scrollX + 'px';
+    p.style.top = top + window.scrollY + 'px';
+  }
+
+  function hidePop() {
+    const p = document.getElementById('annPop');
+    if (p) { p.hidden = true; p.innerHTML = ''; }
+    popIds = '';
+    writing = null;
+    if (window.CSS && CSS.highlights) CSS.highlights.delete('mn-ann-draft');
+  }
+
+  const popText = () => { const t = document.querySelector('#annPop textarea'); return t ? t.value : ''; };
+  const unsaved = () => !!writing && popText().trim() !== writing.start.trim();
+
+  // False when the box holds text that isn't saved yet: it then stays open.
+  function closePop(tell) {
+    if (unsaved()) {
+      if (tell) showToast('註解還沒儲存；不要的話請按「取消」');
+      return false;
+    }
+    hidePop();
+    return true;
+  }
+
+  function openAnn(ids, el) {
+    if (!closePop(true)) return;
+    const rows = anns.filter(a => ids.includes(String(a.id)));
+    if (!rows.length) return;
+    popIds = ids.join();
+    popAt = () => (el.isConnected ? el : annMarks(ids[ids.length - 1])[0] || el).getBoundingClientRect();
+    annPop().innerHTML = rows.map(a => {
+      const own = a.user_name === userName;
+      return `<div class="ann-item"><div class="ann-body">${esc(a.body)}</div><div class="ann-foot">` +
+        `<span>${own ? '' : esc(a.user_name) + '　'}${new Date(a.created_at).toLocaleDateString('zh-TW')}</span>` +
+        (own ? `<button type="button" data-act="edit" data-id="${a.id}">修改</button><button type="button" data-act="delete" data-id="${a.id}">刪除</button>` : '') +
+        '</div></div>';
+    }).join('');
+    placePop();
+  }
+
+  // w = { noteId, id (when editing), anchor (when new), start (saved text) }; body = text to begin with.
+  function openEditor(w, at, body) {
+    hidePop();
+    writing = w;
+    popAt = at;
+    const p = annPop();
+    p.innerHTML = '<textarea rows="3" aria-label="註解內容" placeholder="寫下你的註解"></textarea><p class="ann-error" role="alert" hidden></p>' +
+      '<div class="ann-foot"><span>Ctrl+Enter 儲存</span><button type="button" data-act="cancel">取消</button><button type="button" data-act="save" class="primary">儲存</button></div>';
+    const input = p.querySelector('textarea');
+    input.value = body;
+    const grow = () => { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight + 2, 320) + 'px'; placePop(); };
+    input.addEventListener('input', () => { keepDraft(); grow(); });
+    placePop();
+    grow();
+    input.focus({ preventScroll: true });
+    input.setSelectionRange(body.length, body.length);
+  }
+
+  function keepDraft() {
+    try {
+      if (unsaved()) localStorage.setItem(DRAFT_KEY, JSON.stringify({ ...writing, body: popText() }));
+      else localStorage.removeItem(DRAFT_KEY);
+    } catch {}
+  }
+  function dropDraft() { try { localStorage.removeItem(DRAFT_KEY); } catch {} }
+
+  function offerDraft() {
+    let d = null;
+    try { d = JSON.parse(localStorage.getItem(DRAFT_KEY)); } catch {}
+    if (!d || d.noteId !== currentNote.id || writing) return;
+    showToast('上次有一則註解沒寫完', { label: '繼續寫', run: () => {
+      if (!currentNote || currentNote.id !== d.noteId || !closePop(true)) return;
+      const row = d.id && anns.find(a => a.id === d.id);
+      // The annotation was deleted meanwhile: continue as a new one.
+      const w = { noteId: d.noteId, id: row ? d.id : null, anchor: d.anchor, start: row ? row.body : '' };
+      const hit = findAnchor(d.anchor.secIdx, d.anchor);
+      const target = hit ? textRange(hit.pieces, hit.start, hit.end) : document.querySelector('.note-section h2');
+      showSpot(target, d.anchor.secIdx);
+      openEditor(w, () => target.getBoundingClientRect(), d.body);
+    } });
+  }
+
+  // Bring a range or element to the upper part of the window, opening any collapsible around it.
+  function showSpot(target, secIdx) {
+    const el = target.startContainer ? target.startContainer.parentElement : target;
+    for (let d = el.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;
+    document.body.classList.remove('toc-open');
+    window.scrollTo(0, target.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.3);
+    spyLocked = true;
+    setTocActive(secIdx, '');
+  }
+
+  function addAnnotationFromSelection(anchor, range) {
+    if (!anchor || anchor.secIdx < 0) { showToast('這裡不能加註解，請選段落裡的文字'); return; }
+    if (!closePop(true)) return;
+    openEditor({ noteId: currentNote.id, id: null, anchor, start: '' }, () => range.getBoundingClientRect(), '');
+    // Typing moves the selection into the box, so keep the chosen words visible.
+    if (window.CSS && CSS.highlights && window.Highlight) CSS.highlights.set('mn-ann-draft', new Highlight(range));
+  }
+
+  function editAnnotation(id) {
+    const a = anns.find(x => x.id === id);
+    if (!a) return;
+    const anchor = { text: a.anchor_text, prefix: a.anchor_prefix, suffix: a.anchor_suffix, secIdx: a.sec };
+    openEditor({ noteId: a.note_id, id, anchor, start: a.body }, popAt, a.body);
+  }
+
+  async function saveAnnotation() {
+    const w = writing, p = annPop(), body = popText().trim();
+    if (!w || w.saving) return;
+    const fail = msg => {
+      const e = p.querySelector('.ann-error');
+      e.textContent = msg;
+      e.hidden = false;
+      placePop();
+    };
+    if (!body) { fail('還沒有寫內容。'); return; }
+    const input = p.querySelector('textarea'), btn = p.querySelector('[data-act="save"]');
+    w.saving = true;
+    input.readOnly = true;
+    btn.disabled = true;
+    let res;
+    try {
+      const table = supabaseClient.from('annotations');
+      res = await (w.id ? table.update({ body }).eq('id', w.id) : table.insert({
+        note_id: w.noteId,
+        section_idx: w.anchor.secIdx,
+        anchor_text: w.anchor.text.slice(0, 500),
+        anchor_prefix: w.anchor.prefix.slice(0, 100),
+        anchor_suffix: w.anchor.suffix.slice(0, 100),
+        body,
+        user_name: userName,
+      })).select();
+    } catch (error) { res = { error }; }
+    w.saving = false;
+    const row = !res.error && res.data && res.data[0];
+    if (!row) {
+      if (writing !== w) { showToast('註解沒有存成功；回到那篇筆記可以繼續寫'); return; }
+      input.readOnly = false;
+      btn.disabled = false;
+      fail('沒有存成功，內容還在這裡。確認網路後再按一次「儲存」。');
+      return;
+    }
+    dropDraft();
+    if (writing === w) hidePop();
+    if (currentNote && currentNote.id === w.noteId) {
+      anns = anns.filter(a => a.id !== row.id).concat(row).sort((a, b) => a.id - b.id);
+      showAnnotations();
+    }
+    showToast('註解已儲存');
+  }
+
+  async function deleteAnnotation(id) {
+    const a = anns.find(x => x.id === id);
+    if (!a) return;
+    let res;
+    try { res = await supabaseClient.from('annotations').delete().eq('id', id); } catch (error) { res = { error }; }
+    if (res.error) { showToast('沒有刪除成功，請再試一次'); return; }
+    if (currentNote && currentNote.id === a.note_id) {
+      anns = anns.filter(x => x !== a);
+      hidePop();
+      showAnnotations();
+    }
+    showToast('註解已刪除', { label: '復原', run: () => restoreAnnotation(a) });
+  }
+
+  async function restoreAnnotation(a) {
+    const { note_id, section_idx, anchor_text, anchor_prefix, anchor_suffix, body, user_name, created_at } = a;
+    let res;
+    try {
+      res = await supabaseClient.from('annotations')
+        .insert({ note_id, section_idx, anchor_text, anchor_prefix, anchor_suffix, body, user_name, created_at }).select();
+    } catch (error) { res = { error }; }
+    if (res.error || !res.data || !res.data[0]) {
+      showToast('沒有復原成功', { label: '再試一次', run: () => restoreAnnotation(a), keep: true });
+      return;
+    }
+    if (currentNote && currentNote.id === note_id) { anns.push(res.data[0]); showAnnotations(); }
+    showToast('註解已復原');
+  }
+
+  // From the list to the words in the note.
+  function goToAnnotation(id) {
+    if (!closePop(true)) return;
+    const a = anns.find(x => x.id === id);
+    const marks = annMarks(id);
+    const el = marks[0] || document.querySelector(`.note-section[data-sec="${a.sec}"] h2`);
+    if (!el) return;
+    showSpot(el, a.sec);
+    openAnn([String(id)], el);
+    marks.forEach(m => m.classList.add('ann-flash'));
+    setTimeout(() => marks.forEach(m => m.classList.remove('ann-flash')), 1500);
+  }
+
+  function setupAnnotations() {
+    // All annotations on the clicked words, including one that covers a longer phrase around them.
+    const idsAt = mark => {
+      const ids = [];
+      for (let m = mark; m; m = m.parentElement.closest('.ann-mark')) ids.unshift(m.dataset.ann);
+      return ids;
+    };
+    document.addEventListener('pointerdown', e => {
+      const p = document.getElementById('annPop');
+      if (!p || p.hidden || p.contains(e.target) || e.target.closest('#hlToast')) return;
+      const mark = e.target.closest('.ann-mark');
+      if (mark && idsAt(mark).join() === popIds) return;   // the click below closes it
+      closePop();
+    });
+    document.getElementById('notePage').addEventListener('click', e => {
+      const mark = e.target.closest('.ann-mark');
+      if (!mark || !window.getSelection().isCollapsed) return;
+      if (mark.closest('summary')) e.preventDefault();
+      const ids = idsAt(mark);
+      if (ids.join() === popIds) hidePop(); else openAnn(ids, mark);
+    });
+    document.getElementById('annotationPanel').addEventListener('click', e => {
+      const card = e.target.closest('.ann-card');
+      if (card) goToAnnotation(Number(card.dataset.id));
+    });
+    annPop().addEventListener('click', e => {
+      const btn = e.target.closest('[data-act]');
+      if (!btn) return;
+      const id = Number(btn.dataset.id);
+      if (btn.dataset.act === 'edit') editAnnotation(id);
+      else if (btn.dataset.act === 'delete') { btn.disabled = true; deleteAnnotation(id).finally(() => { btn.disabled = false; }); }
+      else if (btn.dataset.act === 'save') saveAnnotation();
+      else { dropDraft(); hidePop(); }
+    });
+    document.addEventListener('keydown', e => {
+      if (e.isComposing || e.keyCode === 229) return;      // Enter / Esc belong to the input method
+      const p = document.getElementById('annPop');
+      if (e.key === 'Escape' && p && !p.hidden) closePop(true);
+      else if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && writing && p.contains(e.target)) { e.preventDefault(); saveAnnotation(); }
+      else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.ann-mark, .ann-card')) { e.preventDefault(); e.target.click(); }
+    });
+    // Images that load late move the text, so the box follows it.
+    const follow = () => { if (!annPop().hidden) placePop(); };
+    window.addEventListener('resize', follow);
+    new ResizeObserver(follow).observe(document.getElementById('notePage'));
+  }
 
   init();
 })();

@@ -157,15 +157,19 @@ kbd {
   top: 0;
   width: 260px;
   height: 100vh;
-  overflow-y: auto;
+  flex-direction: column;
   padding: 1.5rem 0.75rem;
   background: var(--bg-page);
   border-left: 1px solid var(--border);
   z-index: 5;
 }
-body[data-view="note"] .right-panel { display: block; }
+body[data-view="note"] .right-panel { display: flex; }
+/* The directory and the annotations scroll separately, so both stay in view. */
+#noteToc { flex: 0 1 auto; overflow-y: auto; }
+#noteToc:has(+ #annotationPanel:not(:empty)) { flex-shrink: 0; max-height: 50%; }
+#annotationPanel { flex: 0 1 auto; min-height: 0; overflow-y: auto; }
 .right-panel h3 { font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.4rem; padding: 0 0.6rem; }
-#annotationPanel:not(:empty) { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+#annotationPanel:not(:empty) { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
 
 .ann-card {
   background: var(--bg-card);
@@ -182,40 +186,71 @@ body[data-view="note"] .right-panel { display: block; }
   border-color: var(--accent);
 }
 
+.ann-card:focus-visible, .ann-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .ann-card .ann-quote {
-  color: var(--text-muted);
-  font-style: italic;
+  color: var(--text-secondary);
   margin-bottom: 0.3rem;
   border-left: 2px solid var(--accent-light);
   padding-left: 0.4rem;
-  max-height: 2.4em;
+  max-height: 3em;
   overflow: hidden;
 }
+.ann-group { margin-bottom: 0.9rem; }
+.ann-sec { margin-bottom: 0.35rem; padding: 0 0.6rem; font-size: 0.75rem; color: var(--text-secondary); }
+.ann-group.current .ann-sec { color: var(--text-primary); font-weight: 600; }
+.ann-group.current .ann-card { border-color: var(--accent); }
+.ann-body { color: var(--text-primary); line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ann-card .ann-meta { color: var(--text-secondary); font-size: 0.7rem; margin-top: 0.3rem; }
+.ann-msg { padding: 0 0.6rem; font-size: 0.78rem; color: var(--text-secondary); }
 
-.ann-card .ann-body {
+/* Annotated words, and the box beside them */
+.ann-mark { cursor: pointer; text-decoration: underline dotted var(--accent) 2px; text-underline-offset: 4px; border-radius: 3px; }
+.ann-mark .ann-mark { text-decoration: none; }
+.ann-mark:hover { background: var(--accent-light); }
+::highlight(mn-ann-draft) { background-color: #f0e2c0; }
+.ann-pop {
+  position: absolute;
+  z-index: 25;
+  width: min(360px, calc(100vw - 24px));
+  padding: 0.85rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  font-size: 0.95rem;
+}
+.ann-pop[hidden] { display: none; }
+.ann-item + .ann-item { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border); }
+.ann-pop textarea {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--bg-card);
   color: var(--text-primary);
-  line-height: 1.5;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
 }
-
-.ann-card .ann-meta {
-  color: var(--text-muted);
-  font-size: 0.7rem;
-  margin-top: 0.3rem;
-}
-
-.ann-card .ann-delete {
-  float: right;
-  border: none;
-  background: none;
-  color: var(--text-muted);
+.ann-pop textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.ann-foot { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.6rem; }
+.ann-foot span { flex: 1; font-size: 0.8rem; color: var(--text-secondary); }
+.ann-foot button {
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.85rem;
   cursor: pointer;
-  font-size: 0.75rem;
-  padding: 0;
 }
-
-.ann-card .ann-delete:hover {
-  color: #f44336;
-}
+.ann-foot button:hover { border-color: var(--accent); }
+.ann-foot button.primary { background: var(--text-link); border-color: var(--text-link); color: #fff; font-weight: 600; }
+.ann-foot button:disabled { opacity: 0.6; cursor: default; }
+.ann-error { margin-top: 0.5rem; font-size: 0.85rem; color: #b3261e; }
 
 @keyframes ann-flash-anim {
   0%, 100% { background: transparent; }
@@ -710,7 +745,7 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid
 
 @media (max-width: 1200px) {
   body[data-view="note"] .right-panel { display: none; }
-  body[data-view="note"].toc-open .right-panel { display: block; z-index: 30; width: min(320px, 85vw); box-shadow: -4px 0 20px rgba(0,0,0,0.12); }
+  body[data-view="note"].toc-open .right-panel { display: flex; z-index: 30; width: min(320px, 85vw); box-shadow: -4px 0 20px rgba(0,0,0,0.12); }
   body[data-view="note"] .toc-toggle {
     display: block;
     position: fixed;
@@ -744,7 +779,7 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid
   .search-box { max-width: none; max-height: none; height: 100%; border-radius: 0; }
 }
 
-/* Toast shown when a highlight would overlap an existing one */
+/* Short messages, sometimes with one button (undo) */
 .hl-toast {
   position: fixed;
   left: 50%;
@@ -763,6 +798,8 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid
   z-index: 300;
 }
 .hl-toast.show { opacity: 1; }
+.hl-toast.show button { pointer-events: auto; }
+.hl-toast button { margin-left: 0.9rem; padding: 0.25rem 0.8rem; border: 1px solid currentColor; border-radius: 6px; background: none; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
 
 /* ── 讀後小測驗 + 錯題本 ── */
 .nav-tools { display: flex; gap: 0.4rem; padding: 0.6rem 1rem 0.4rem; }
